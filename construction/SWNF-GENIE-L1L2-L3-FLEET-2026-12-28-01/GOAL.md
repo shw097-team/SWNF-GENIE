@@ -2,7 +2,7 @@
 
 - **Goal ID**：`SWNF-GENIE-L1L2-L3-FLEET-2026-12-28`
 - **Mission**：`swnf-genie-l1l2-l3-fleet-2026-12-28`
-- **Plan**：`P-SWNF-GENIE-L1L2-L3-FLEET-R2`（R2 已併入 Owner 增補指令，未重開 session）
+- **Plan**：`P-SWNF-GENIE-L1L2-L3-FLEET-R3`（R2/R3 已併入 Owner 增補指令，未重開 session）
 - **Owner 授權**：使用者本次直接指示（完整範圍）；同日 Owner 增補指令併入現行 goal/plan/tasks：
   1. L2 對 AES 票預設開啟、每票必過；跳層只留給非 AES 的單一明確票；L2 只拆到票級／席位級，不指揮 AES 內部 lane；Task 3 dogfood 改用真 AES 工單並記碰觸次數作手工 L2 成本證據。
   2. 新增「OMP 隔離試跑」任務：自有目錄安裝釘版 omp，只驗 headless 喚出→假契約＋薄投影→typed HANDOFF→乾淨退出；不常駐、不派三軌、不佔 Go/checker 優先序；試跑通不等於啟用。

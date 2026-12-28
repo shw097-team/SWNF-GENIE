@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "status": "REPO_CREATED_PUBLIC",
-  "http_status": 201,
+  "status": "REPO_ALREADY_PUBLIC_REUSED",
+  "http_status": 200,
   "repo": {
     "id": 1515496884,
     "node_id": "R_kgDOWlSltA",
@@ -70,8 +70,8 @@
     "releases_url": "https://api.github.com/repos/shw097-team/SWNF-GENIE/releases{/id}",
     "deployments_url": "https://api.github.com/repos/shw097-team/SWNF-GENIE/deployments",
     "created_at": "2026-12-28T17:51:12Z",
-    "updated_at": "2026-12-28T17:51:14Z",
-    "pushed_at": "2026-12-28T17:51:14Z",
+    "updated_at": "2026-12-28T17:51:26Z",
+    "pushed_at": "2026-12-28T17:51:20Z",
     "git_url": "git://github.com/shw097-team/SWNF-GENIE.git",
     "ssh_url": "git@github.com:shw097-team/SWNF-GENIE.git",
     "clone_url": "https://github.com/shw097-team/SWNF-GENIE.git",
@@ -80,7 +80,7 @@
     "size": 0,
     "stargazers_count": 0,
     "watchers_count": 0,
-    "language": null,
+    "language": "Python",
     "has_issues": true,
     "has_projects": true,
     "has_downloads": false,
@@ -122,6 +122,23 @@
     "squash_merge_commit_title": "COMMIT_OR_PR_TITLE",
     "merge_commit_message": "PR_TITLE",
     "merge_commit_title": "MERGE_MESSAGE",
+    "security_and_analysis": {
+      "secret_scanning": {
+        "status": "disabled"
+      },
+      "secret_scanning_push_protection": {
+        "status": "disabled"
+      },
+      "dependabot_security_updates": {
+        "status": "disabled"
+      },
+      "secret_scanning_non_provider_patterns": {
+        "status": "disabled"
+      },
+      "secret_scanning_validity_checks": {
+        "status": "disabled"
+      }
+    },
     "custom_properties": {},
     "organization": {
       "login": "shw097-team",

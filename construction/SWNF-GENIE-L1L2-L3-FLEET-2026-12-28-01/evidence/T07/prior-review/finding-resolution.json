@@ -1,29 +1,17 @@
 {
   "schema": "SWNF_T07_PRIOR_FINDING_RESOLUTION_V1",
-  "created_at_utc": "2026-12-28T17:36:19Z",
-  "prior_round": "round-3",
-  "prior_decision_digest": "sha256:2fc73679fb81024ac194607bfd484c107653334ec2568257c385051b4ba553b2",
+  "created_at_utc": "2026-12-28T18:11:41Z",
+  "prior_round": "round-5",
+  "prior_decision_digest": "sha256:13ab3e3b6d61aa0fcbc95ec537fb5014e03eae1f625e6fac934475a0f4bf1d10",
   "claim_ceiling": "TEST_ENV_ONLY",
   "host_authenticity_verified": false,
   "resolutions": [
     {
-      "finding_id": "F-07",
-      "severity": "major",
-      "status": "FIXED_BY_FINAL_RESEAL_AND_ATTESTATION",
-      "fix": "Added tests/test_seal_manifest_binding.py (positive private/public manifest binding plus negative mismatch/missing checks), rebuilt the seal/manifest after the residual path fix and added files, and generated seal/POST-PUSH-ATTESTATION.json for the final non-force push. Reviewer must verify the current seal/REMOTE-MANIFEST against receipts/evidence and POST-PUSH-ATTESTATION against SEAL-BUILD/REMOTE-READBACK/CONTENT-SEAL."
-    },
-    {
       "finding_id": "F-01",
       "severity": "minor",
-      "status": "FIXED",
-      "fix": "Corrected R-FLEET-05 compensation_ref to include fault-injection/ in finalize_closeout_residuals.py and regenerated RESIDUALS-PROPOSED.json, RESIDUALS-FOUR-COLUMNS.md, PACKET and evidence.",
-      "evidence": [
-        "evidence/T06/RESIDUALS-FOUR-COLUMNS.md",
-        "control/RESIDUALS-PROPOSED.json",
-        "fleet/l1l2-lite/residual-append/PACKET.json",
-        "evidence/T01/t6-takeover/fault-injection/FAULT-INJECTION-RECEIPT.json"
-      ]
+      "status": "FIXED_IN_FINAL_SEAL",
+      "fix": "Narrative docs now reference final seal set and post-seal artifacts; those artifacts are delivered after final seal: seal/T07-ROUND5-FINAL-REVIEW.json, seal/T11-FINAL-ATTESTATION.json, seal/PUBLIC-REPO-FINAL-READBACK.json; S4 is the final seal and S3 remains a review snapshot."
     }
   ],
-  "note": "Round-2 blocking F-07 was fixed by S1; this round fixes its residual attestation/test requirement and the residual-table path typo, then re-seals for round-4 review."
+  "note": "Round-5 overall SUPPORTED, blocking=0, major=0, minor=1 (narrative forward-reference); S4 final seal and post-seal artifacts resolve it. Round-6 will verify."
 }

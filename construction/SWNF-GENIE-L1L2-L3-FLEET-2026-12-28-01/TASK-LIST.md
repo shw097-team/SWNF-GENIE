@@ -9,12 +9,12 @@
 - [x] **T03** L2 簡易：AES 票必過 L2、票級/席位級派工標籤、真 AES 工單 dogfood、碰觸次數成本證據 — `DONE`
 - [x] **T04** L1 簡易：主聊天單一入口規則＋append-only 薄協調投影；衝突 AES 帳本贏；刪投影重建一致 — `DONE`
 - [x] **T05** OMP 隔離試跑：釘版 omp、假契約＋薄投影、headless、typed HANDOFF、程序乾淨退出、限制入帳 — `DONE`
-- [~] **T06** 收尾：六件收據核對、殘餘四欄位入全域殘餘帳、封存＋非 force 上推＋遠端讀回＋還原演練、HANDOFF、白話 closeout — `IN_PROGRESS`
-- [~] **T07** 第二席獨立複核六收據＋封存（唯讀、brief 綁標準/指紋、直落盤）；finding 修補＋負測＋再複核至 blocking=0 — `IN_PROGRESS`
-- [~] **T08** T06 殘餘補送包：六筆四欄位可執行 append（腳本＋預檢＋冪等＋負測）；P1 乾淨交接即執行 delta/分段/入帳 — `IN_PROGRESS`
-- [~] **T09** P1 封存/交接狀態唯讀重查迴圈（不寫 P1/AES 本體） — `IN_PROGRESS`
-- [ ] **T10** 公開 repo SWNF-GENIE：去識別打包＋全量 secret scan＋建公開 repo＋上推＋fresh clone 讀回/測試/收據 — `READY`
-- [ ] **T11** 結案封存：最終非 force 上推＋遠端讀回＋還原演練＋HANDOFF/CLOSEOUT 結案版＋五條件機械核對 — `READY`
+- [x] **T06** 收尾：六件收據核對、殘餘四欄位入全域殘餘帳、封存＋非 force 上推＋遠端讀回＋還原演練、HANDOFF、白話 closeout — `DONE`
+- [x] **T07** 第二席獨立複核六收據＋封存（唯讀、brief 綁標準/指紋、直落盤）；finding 修補＋負測＋再複核至 blocking=0 — `DONE`
+- [x] **T08** T06 殘餘補送包：六筆四欄位可執行 append（腳本＋預檢＋冪等＋負測）；P1 乾淨交接即執行 delta/分段/入帳 — `DONE`
+- [x] **T09** P1 封存/交接狀態唯讀重查迴圈（不寫 P1/AES 本體） — `DONE`
+- [x] **T10** 公開 repo SWNF-GENIE：去識別打包＋全量 secret scan＋建公開 repo＋上推＋fresh clone 讀回/測試/收據 — `DONE`
+- [x] **T11** 結案封存：最終非 force 上推＋遠端讀回＋還原演練＋HANDOFF/CLOSEOUT 結案版＋五條件機械核對 — `DONE`
 
 **結案停點（Owner 2026-12-29 增補）**：下列五條件全數達成才停；`UNVERIFIED`／`HOLD` 不是合法出口。
 

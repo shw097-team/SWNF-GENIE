@@ -1,55 +1,56 @@
-# HANDOFF — SWNF GENIE L1~L2 lite × L3 艦隊成軍
+# HANDOFF（結案版）— SWNF GENIE L1~L2 lite × L3 艦隊成軍
 
 - **Ticket**：`SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01`
-- **Goal / Plan**：`SWNF-GENIE-L1L2-L3-FLEET-2026-12-28` / `P-SWNF-GENIE-L1L2-L3-FLEET-R2`
+- **Goal / Plan**：`SWNF-GENIE-L1L2-L3-FLEET-2026-12-28` / `P-SWNF-GENIE-L1L2-L3-FLEET-R3`
 - **宣稱上限**：`TEST_ENV_ONLY`；`host_authenticity_verified=false`；`formal_qualification=false`；`production_release=false`
-- **狀態**：`STOP_POINT_REACHED_WITH_UNVERIFIED_RESIDUALS`；**不標 PASS／CLOSED，Owner acceptance 仍 PENDING**。
-- **停點**：T00–T05 六件任務收據已落盤；T06 封存／非 force 上推／遠端讀回／還原演練與白話 closeout 依本目錄 `seal/` 輸出為準；下一階段待 Owner 授權。
+- **狀態**：`FINAL_CLOSURE_TEST_ENV_ONLY_OWNER_ACCEPTANCE_PENDING`。**不是 PASS、不是 CLOSED、不是 Owner 驗收**；Owner acceptance 維持 `PENDING_OWNER`。
+- **公開 repo**：[`shw097-team/SWNF-GENIE`](https://github.com/shw097-team/SWNF-GENIE)（已建 public、去識別、secret-scan 通過；公開檔驗證以 repo root 的 `PUBLIC-MANIFEST.json`／`.sha256` 為準，T10 receipt 見 `evidence/T10/`）
+- **Owner 2026-12-29 定案**：不設 token／時間／工作單位額度；control files 無 budget/quota 欄位；成本只記帳回報；先前 Codex goal tokenBudget 已由 Owner reset 後清除（`control/OWNER-CORRECTION-2026-12-29-BUDGET.json`）。
+
+## 五項結案條件對照
+
+1. **第二席獨立複核（T07）**：Seat 2 以 `claude-seat2.ps1 -ReadOnly --tools Read,Glob,Grep`、模型硬門 `deepseek-v4.1-flash`、brief 綁 `PRIVATE-ENOUGH-STANDARD-v3`＋指紋、`SAME_MODEL_BOUNDED=true` 直跑 CLI；判定由 harness 直接擷取落盤。round-4 `SUPPORTED`、`blocking_count=0`、`major_count=0`；round-1/2/3 的 blocking/major findings 均已逐條修＋負測再複核；round-5 再確認 blocking/major=0（post-seal 摘要於 `seal/T07-ROUND5-FINAL-REVIEW.json`）。證據：`evidence/T07/**`。
+2. **殘餘 append 包（T08）**：六筆四欄位殘餘已落成 `fleet/l1l2-lite/residual-append/`（`PACKET.json`＋外釘 `PACKET.sha256`、`p1_gate.py`、`preflight.py`、`append_residuals.py`、`shared_event.py`、README/CONTRACT）。Negative/positive tests 10/10；阻塞 execute 實測 `ledger_unchanged=true`、exit 2。P1 clean 失敗時 fail-closed、不寫 AES；P1 一乾淨交接即以 `--execute` 補送、delta 重驗、分段並寫收據；接受者仍為獨立 acceptor（施工方不自批）。證據：`evidence/T08/**`。
+3. **P1 唯讀重查迴圈（T09）**：`P1-RECHECK-LOG.jsonl` 已有 4+ 個時點；每次只讀 P1 closure/recon/AES subject/git，記錄 subject 變動與 HOLD 狀態；不寫 P1/AES。P1 未交接是迴圈輸入，不是停工理由。證據：`evidence/T09/**`。
+4. **公開 repo（T10）**：`shw097-team/SWNF-GENIE` 已建 public。公開樹以 allowlist 匯出、去除本機絕對路徑/runtime IDs、排除 `node_modules`/runtime/DB/profile/sessions/keys/worktrees；secret scan 0 hits/0 skipped（含實際 token 值比對）；非 force push；fresh clone 讀回 manifest／tree／commit 一致、便攜測試全綠。初次公開 commit `fcd8ed10dfb864d72789961e585bce0f5367dbb0`；證據：`evidence/T10/PUBLIC-REPO-READBACK.json`、`T10-TASK-RECEIPT.json`。
+5. **結案封存（T11）**：最終 `seal/SEAL-BUILD-RESULT.json`、`seal/CONTENT-SEAL.json`、`seal/REMOTE-READBACK.json`、`seal/RESTORE-DRILL.json`、`seal/POST-PUSH-ATTESTATION.json`。非 force 新分支上推、fresh clone 讀回、還原樹逐檔比對與 restored tests（含 manifest-binding negative test）；無 force push、`main` 未變。最終封存結果以本目錄 `seal/` 為準；post-seal T11 attestation 見 `seal/T11-FINAL-ATTESTATION.json`。
 
 ## 交付摘要
 
-| 任務 | 等級 | 結果 | 主要證據 |
+| 任務 | 等級 | 狀態 | 主要證據 |
 |---|---|---|---|
-| T00 現況讀回 | S | 24/24 對帳一致；首演封存缺口由上游並行增補後完成讀回 | `evidence/T00/READBACK.json`、`evidence/T00/T00-TASK-RECEIPT.json` |
-| T01 第三席成軍 | S | OpenCode `1.19.6`；T6 受控故障接手 VALID（`PASS_BOUNDED_T6_TAKEOVER`，42.805s）；第三席預設待命 | `fleet/seat3-opencode/`、`evidence/T01/T01-TASK-RECEIPT.json` |
-| T02 checker 定版 | S | 直跑 CLI 正式路 VALID；Orca 同任務對跑 VALID；diff 入帳；Orca 降為呈現／派工台；同模型瓶頸明標 | `fleet/l1l2-lite/L3-CHECKER-CONTRACT.md`、`evidence/T02/T02-TASK-RECEIPT.json` |
-| T03 L2 簡易 | M | AES 票每票必過 L2；票級／席位級標籤；真 AES 工單 dogfood 10/10；手動碰觸 5 次、L2 CLI 約 0.223s | `fleet/l1l2-lite/L2-DISPATCH-RULES.md`、`evidence/T03/T03-TASK-RECEIPT.json` |
-| T04 L1 簡易 | M | 單一入口規則＋append-only 薄投影；刪除重建核心 digest 相同；AES 帳本衝突優先 | `fleet/l1l2-lite/L1-MAIN-ENTRY.md`、`evidence/T04/T04-TASK-RECEIPT.json` |
-| T05 OMP 隔離試跑 | M | 釘版 `@oh-my-pi/pi-coding-agent@19.8.15`＋`bun@1.5.0`；headless 假契約＋投影→typed HANDOFF→乾淨退出，1.723s；**試跑通≠啟用** | `fleet/l1l2-lite/omp-isolated-trial/`、`evidence/T05/T05-TASK-RECEIPT.json` |
+| T00 現況讀回 | S | 完成 | `evidence/T00/READBACK.json`、`T00-TASK-RECEIPT.json`（R3）、`READBACK-SUPERSESSION-R1.json` |
+| T01 第三席成軍 | S | 完成 | `fleet/seat3-opencode/`、`evidence/T01/T01-TASK-RECEIPT.json`（R3） |
+| T02 checker 定版 | S | 完成 | `fleet/l1l2-lite/L3-CHECKER-CONTRACT.md`、`evidence/T02/**` |
+| T03 L2 簡易 | M | 完成 | `fleet/l1l2-lite/L2-DISPATCH-RULES.md`、`evidence/T03/T03-TASK-RECEIPT.json`（R1） |
+| T04 L1 簡易 | M | 完成 | `fleet/l1l2-lite/L1-MAIN-ENTRY.md`、`evidence/T04/**` |
+| T05 OMP 隔離試跑 | M | 完成（未啟用） | `fleet/l1l2-lite/omp-isolated-trial/`、`evidence/T05/**` |
+| T06 收尾 | S | 完成（P1-gated append package ready） | `evidence/T06/T06-TASK-RECEIPT.json` |
+| T07 第二席獨立複核 | S | `REVIEWED_BLOCKING_ZERO` | `evidence/T07/T07-TASK-RECEIPT.json`、四輪 envelopes |
+| T08 殘餘 append 包 | S | 套件就緒；P1 clean 時執行 | `fleet/l1l2-lite/residual-append/`、`evidence/T08/T08-TASK-RECEIPT.json` |
+| T09 P1 重查迴圈 | S | 執行中 | `evidence/T09/T09-TASK-RECEIPT.json`、`P1-RECHECK-LOG.jsonl` |
+| T10 公開 repo | S | 已上推讀回 | `evidence/T10/T10-TASK-RECEIPT.json`、`PUBLIC-REPO-READBACK.json` |
+| T11 結案封存 | S | 結案封存／post-seal attestation | `seal/**` |
 
-> 註：T04 收據內的 `PASS_DELETE_REBUILD_ZERO_TRUTH_LOSS` 是局部「刪除／重建一致」測試標籤，不是本票整體 PASS；本票整體維持 `TEST_ENV_ONLY` 且保留 UNVERIFIED 殘餘。
+## P1 與全域殘餘帳（照實）
 
-## T06 封存與讀回
+- 最新 `evidence/T06/P1-DELTA.json`（17:35:41Z 快照）曾顯示 closure 與 observed AES subject 對齊（`20176581…`，1092 檔，`delta_ok=true`），但 `p1_clean_delta_basis_confirmed=false`：P1 仍為 `HOLD_PARTIAL_CONVERGENCE_DELIVERY`、R5 外審 `REJECT`、AMBP Gate A 未過、open holds 未清。後續 T09 重查 observed subject 又隨上游並行施工變動（17:57:35Z `12bc9133…`），HOLD 條件不變。
+- 因此 AES 全域殘餘帳 **0 筆送入**（`evidence/T06/GLOBAL-RESIDUAL-APPEND.json`：`BLOCKED_P1_SEAL_OR_DELTA_NOT_CONFIRMED`）；提案完整保存在 `control/RESIDUALS-PROPOSED.json`／`evidence/T06/RESIDUALS-FOUR-COLUMNS.md`。R-FLEET-01（S）是 open blocker，不是已接受殘餘；只有 P1 clean 後才由 T08 執行 M 級提案，且仍需獨立 acceptor。
+- 本票沒有寫 P1、AES 本體、Seat 2 或三軌檔案；`fleet/seat2-claude-code` 與 AES source 都未經本票修改。
 
-封存器為 `harness/seal_remote.py`；本地與遠端結果以執行後產生的下列檔案為準（`seal/` 不納入遠端 manifest，避免自引用）：
-
-- `seal/SEAL-BUILD-RESULT.json`：secret scan、archive、非 force 上推、readback 的總結果
-- `seal/RESTORE-DRILL.json`：解壓還原後逐檔 sha256 比對，以及還原樹內 L1/L2 與 checker 測試
-- `seal/REMOTE-READBACK.json`：fresh shallow clone 回讀、commit/tree、manifest 與 `main` 未變檢查
-- `seal/CONTENT-SEAL.json`：manifest sha256、archive sha256 與 vendor 釘版指紋（node_modules 不入 git）
-
-## 邊界與衝突防護
+## 邊界與憑證紀律
 
 - 只寫：`fleet/l1l2-lite/**`、`fleet/seat3-opencode/**`、本 construction 目錄、共用收據帳本票自有 segment（append-only）。
-- 三軌檔案、`source/`、答案卷、`fleet/seat2-claude-code`、AES 本體均未由本票修改。
-- P1 封存交接狀態：最新 `evidence/T06/P1-DELTA.json`（17:35:41Z）顯示 P1 closure 與 observed AES subject 已對齊（`20176581…`，1092 檔，`delta_ok=true`），但 `p1_clean_delta_basis_confirmed=false`：P1 仍為 `HOLD_PARTIAL_CONVERGENCE_DELIVERY`、R5 外審 REJECT、AMBP Gate A 未過。因此 T06 的全域殘餘帳 append 依邊界 fail-closed，狀態 `BLOCKED_P1_SEAL_OR_DELTA_NOT_CONFIRMED`。
-- 本票不建常駐 runtime／daemon／scheduler／第二帳本；L2 只派工不判完成；第三席平時不派工；OMP `formal_l2_use_enabled=false`。
+- **不建**常駐 runtime／daemon／自動分房／第二帳本；OMP 試跑通不等于啟用；第三席平時待命。
+- 公開 repo 無憑證／API key；`{env:OPENCODE_API_KEY}` 只是 env placeholder；授權 GitHub token 只讀於 child environment，未印出、未落檔／log／receipt／commit，也未上推。
+- 公開 repo 排除 `node_modules`、runtime、DB、`claude-config*`、sessions/keys、`_mocktest`、seal git worktree/archive/logs、重複 review subject snapshots；vendor 版本以 `package.json`/`package-lock.json` 與 lockfile hash 保留。
+- 證據語意：公開版是去識別衍生匯出；receipts/seal 內既有 hash 指向 raw private bytes；**公開 repo root** 的 `PUBLIC-MANIFEST.json` / `.sha256` 才是公開檔驗證依據（不在本 review subject 內）。
+- 殘餘：`R-FLEET-01`（S，P1 clean delta／全域殘餘帳入帳被 P1 HOLD 阻擋）、`R-FLEET-02`（M，非 production PAVE）、`R-FLEET-03`（M，離線 vendor 需重抓）、`R-FLEET-04`（M，same-model bounded）、`R-FLEET-05`（M，T6 為 controlled fault）、`R-FLEET-06`（M，OMP 未啟用）；四欄位見 `evidence/T06/RESIDUALS-FOUR-COLUMNS.md`。
 
-## 證據修正與揭露
+## 後續（Owner 授權後）
 
-- **T00 收據 R1**：第一次讀回（segment seq 1）是 21/24、首演未入第二席 manifest；上游並行增補封存後，seq 2 為 24/24。原 T00 收據的 `transient_unsealed_gap_observed=false` 與此歷史不符，已保留 v1 原檔於 `evidence/T00/revisions/`，以 R1 收據更正為 `true` 並 append `T00_TASK_RECEIPT_REVISION` 事件；最終讀回仍為 24/24。
-- **T01 收據 R1**：T01 完成後重跑 `validate_seat3_config.py`（設定未改、仍 27/27）造成驗證檔 hash 漂移；已保留 v1，將 T01 收據的 `evidence.config_validation` 重新綁到現行驗證檔並 append `T01_TASK_RECEIPT_REVISION`。T6 接手的 C2 因外部目錄權限為 `UNVERIFIED`、整體判定為 `FINDINGS_PRESENT`（C1/C3 `SUPPORTED`）；T6 是接手流程實測，不是全主體驗收。
-- **T02**：Orca 第一次對跑是 `error_max_turns`（max_turns=8），失敗原檔與 RCA 保留在 `evidence/T02/seat2-orca-attempt1-invalid/` 與 `RCA-ORCA-ATTEMPT1.json`；max_turns=20 重跑後才 VALID，T02 收據綁的是最終 VALID envelope。
-- **T03**：共用帳本 seq 14、16 曾記為 `UNVERIFIED_OR_FAILED`，seq 18 才是最終 `DOGFOOD_FLOW_COMPLETED`；重跑歷史未刪。
-- **T04/T05 字面 `PASS_*`**：是局部測試謂詞（刪除重建一致、OMP 接線），**不是整票 PASS／CLOSED**；T05 還保留較早 151925Z 試跑，正式收據綁 160029Z，仍 `formal_l2_use_enabled=false`。
-- 完整揭露見 `evidence/T06/EVIDENCE-RIGOR-NOTES.json`。
+1. P1 乾淨交接時：執行 `fleet/l1l2-lite/residual-append/scripts/append_residuals.py --execute`（需 preauth-pinned signer），重跑 delta／分段／入帳；接受仍需獨立 acceptor。
+2. 任何共用帳新事件後：`l1l2.py project` → `verify-projection`。
+3. OMP 正式調度、第三席常態派工、擴張艦隊或正式發布，需另行 Owner 授權。
 
-## 接續方式（Owner 授權後）
-
-1. 取得 P1 乾淨封存交接或完成 P1 delta 重驗，重新計算 subject 分段，再將 `control/RESIDUALS-PROPOSED.json` 的 R-FLEET-01..06 提案送入 AES 全域殘餘帳；接受仍需獨立 acceptor（V3-04），施工方不自批。
-2. 任何共用帳新事件後，重建薄投影並驗證：
-   `python -B fleet\l1l2-lite\l1l2.py project --ledger "<E12_SWNF_WORKSPACE>\SHARED-RECEIPT-ACCOUNT.jsonl"`
-   再跑 `verify-projection`。
-3. OMP 正式頂 L2 調度、擴張艦隊或啟用第三席常態派工，皆需另行取得 Owner 授權。
-
-**停點已到；不再自行往下擴張。**
+**本票已達 TEST_ENV_ONLY 結案狀態；不代簽 Owner 驗收，不再自行擴張。**

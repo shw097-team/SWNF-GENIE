@@ -1,0 +1,16 @@
+{
+  "schema": "SWNF_T07_ROUND5_FINAL_REVIEW_SUMMARY_V1",
+  "created_at_utc": "2026-12-28T18:11:41Z",
+  "source_decision": "<AES_WORKSPACE>\\construction\\SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01\\evidence\\T07\\round-5\\decision.json",
+  "source_envelope": "<AES_WORKSPACE>\\construction\\SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01\\evidence\\T07\\round-5\\decision-envelope.json",
+  "decision_digest": "sha256:13ab3e3b6d61aa0fcbc95ec537fb5014e03eae1f625e6fac934475a0f4bf1d10",
+  "envelope_sha256": "bd767d5680d752d8d10e03edccbf42b92a3a20a62471ceb249c3958cf7f82d04",
+  "status": "VALID",
+  "overall_verdict": "SUPPORTED",
+  "blocking_count": 0,
+  "major_count": 0,
+  "minor_count": 1,
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "host_authenticity_verified": false,
+  "note": "Round-5 SUPPORTED (blocking=0 major=0 minor=1); minor narrative forward-reference fixed for S4 final seal."
+}

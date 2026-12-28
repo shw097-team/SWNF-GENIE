@@ -1,14 +1,14 @@
 {
   "schema": "SWNF_L1_PROJECTION_DIGEST_V1",
   "segment_id": "SWNF-GENIE-L1L2-L3-FLEET-2026-12-28",
-  "ledger_event_count": 53,
-  "ledger_head_digest": "sha256:7db95a904116854f4013e748b5e1b862738e7820a0989d47b066ff42c2f98a25",
+  "ledger_event_count": 63,
+  "ledger_head_digest": "sha256:1397c1ae8757aa53a9296bb6a2eacc79c4b22dd327cd181f605eedf747474ed0",
   "core_hashes": {
-    "PROJECTION.jsonl": "9d6e47a3782c8ab4d62b49674538986d6857c23ea98acf24871f625d5f91888d",
-    "CURRENT.json": "7d273f825b922e42f95ab7e1ba46952203a7324279ba4d76d87132945b7f1615",
-    "COORDINATION.md": "50a006af80f0555ac3a7467ed8d41478626f524c62a7d6c5b672f62229138a62"
+    "PROJECTION.jsonl": "1211cefe3e67169545376e35d6d3a9d511140522e8d6d3f816f2ab80808f96d3",
+    "CURRENT.json": "44d2ad0220d42a53b47e7fe1f9753b58cfadb0a70f94b701252f27b8e394015b",
+    "COORDINATION.md": "81541f2076a91f5b2243202e95a4ee4c9b2b3e914c9d0f385354b18cff57a210"
   },
-  "core_digest": "f0d61d973ada38b5d0b4db9057966e8927a901c3280ea58885bdfee81b3d9ab0",
+  "core_digest": "1ba10a152bb8fa048e71f99da309c881593a2d62dba9bfc59ac545f96ce60d30",
   "projection_is_truth": false,
   "claim_ceiling": "TEST_ENV_ONLY"
 }

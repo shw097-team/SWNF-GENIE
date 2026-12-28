@@ -1,6 +1,6 @@
 # PLAN — SWNF GENIE L1~L2 lite × Codex + Claude + AES L3 艦隊成軍
 
-**Goal**：`SWNF-GENIE-L1L2-L3-FLEET-2026-12-28`｜**Plan**：`P-SWNF-GENIE-L1L2-L3-FLEET-R2`  
+**Goal**：`SWNF-GENIE-L1L2-L3-FLEET-2026-12-28`｜**Plan**：`P-SWNF-GENIE-L1L2-L3-FLEET-R3`  
 **模式**：JIT orchestration × HARNESS × LOOP × 動態 DAG；無 LOOP 輪次上限，每 5 輪未收斂先自我 RCA。
 
 ## R2 Owner 增補（併入，不重開 session）

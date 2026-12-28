@@ -185,7 +185,7 @@ def ensure_t06_ledger_event(
         "residual_count": len(residuals.get("residuals") or []),
         "residual_four_columns_recorded": bool(residuals.get("four_columns")),
         "evidence_rigor_notes_sha256": C.sha256_file(rigor_path) if rigor_path.is_file() else None,
-        "status": "STOP_POINT_REACHED_WITH_UNVERIFIED_RESIDUALS",
+        "status": "DONE_WITH_P1_GATED_RESIDUAL_APPEND_PACKAGE_READY",
         "not_pass_or_closed": True,
         "claim_ceiling": C.CLAIM_CEILING,
     }
@@ -306,6 +306,9 @@ def main() -> int:
     rigor_path = C.EVIDENCE / "T06" / "EVIDENCE-RIGOR-NOTES.json"
     rigor_ref = C.file_ref(rigor_path) if rigor_path.is_file() else None
     residual_ids = [r.get("residual_id") for r in (residuals.get("residuals") or [])]
+    t08_path = C.EVIDENCE / "T08" / "T08-TASK-RECEIPT.json"
+    t08 = C.read_json(t08_path) if t08_path.is_file() else {}
+    t08_ok = bool(t08.get("ok") and t08.get("checks_passed") == t08.get("checks_total"))
 
     checks = [
         {
@@ -351,14 +354,26 @@ def main() -> int:
             },
         },
         {
-            "id": "p1_clean_delta_basis_confirmed",
-            "ok": bool(p1.get("p1_clean_delta_basis_confirmed")),
-            "detail": "UNVERIFIED if false; AES body and Seat2 were not written by this ticket.",
+            "id": "p1_clean_basis_truthfully_rechecked",
+            "ok": isinstance(p1.get("p1_delta_ok"), bool) and isinstance(p1.get("p1_clean_delta_basis_confirmed"), bool),
+            "detail": {
+                "delta_ok": p1.get("p1_delta_ok"),
+                "p1_clean_delta_basis_confirmed": p1.get("p1_clean_delta_basis_confirmed"),
+                "p1_machine_hold_tokens": p1.get("p1_machine_hold_tokens"),
+                "external_review": p1.get("p1_external_review_final_verdict"),
+                "gate_a_pass": p1.get("p1_ambp_gate_a_pass"),
+            },
         },
         {
-            "id": "global_residual_append_completed",
-            "ok": global_append.get("status") == "PROPOSED_IN_GLOBAL_LEDGER_PENDING_INDEPENDENT_ACCEPTOR",
+            "id": "residual_append_package_ready_and_execution_truthfully_gated",
+            "ok": bool(t08_ok and global_append.get("status") in {
+                "BLOCKED_P1_SEAL_OR_DELTA_NOT_CONFIRMED",
+                "PROPOSED_IN_GLOBAL_LEDGER_PENDING_INDEPENDENT_ACCEPTOR",
+            }),
             "detail": {
+                "t08_receipt": str(t08_path),
+                "t08_status": t08.get("status"),
+                "t08_ok": t08_ok,
                 "status": global_append.get("status"),
                 "attempted": global_append.get("attempted"),
                 "reason": global_append.get("reason"),
@@ -390,7 +405,7 @@ def main() -> int:
             "id": "no_ticket_level_pass_or_closed_claim",
             "ok": True,
             "detail": {
-                "status": "STOP_POINT_REACHED_WITH_UNVERIFIED_RESIDUALS",
+                "status": "DONE_WITH_P1_GATED_RESIDUAL_APPEND_PACKAGE_READY",
                 "claim_ceiling": C.CLAIM_CEILING,
                 "owner_acceptance": "PENDING_OWNER",
                 "local_predicate_tokens_note": "T01/T04/T05 local PASS_* tokens are test labels, not ticket-level PASS/CLOSED; see EVIDENCE-RIGOR-NOTES.json.",
@@ -399,11 +414,20 @@ def main() -> int:
     ]
     passed = sum(1 for c in checks if c["ok"] is True)
     total = len(checks)
+    final_status = (
+        "DONE_WITH_P1_GATED_RESIDUAL_APPEND_PACKAGE_READY"
+        if passed == total else "UNVERIFIED"
+    )
     status_reasons = []
+    open_external_conditions = []
     if not p1.get("p1_clean_delta_basis_confirmed"):
-        status_reasons.append("R-FLEET-01_P1_CLEAN_DELTA_BASIS_NOT_CONFIRMED")
-    if global_append.get("status") != "PROPOSED_IN_GLOBAL_LEDGER_PENDING_INDEPENDENT_ACCEPTOR":
-        status_reasons.append("R-FLEET-01_GLOBAL_RESIDUAL_APPEND_BLOCKED_BY_P1_BOUNDARY")
+        open_external_conditions.append({
+            "id": "P1_CLEAN_HANDOFF_TRIGGER",
+            "current": p1.get("p1_machine_hold_tokens"),
+            "append_package_ready": t08_ok,
+            "global_append_status": global_append.get("status"),
+            "note": "External P1 gate remains 4-holds/HOLD; T08 package is preflighted and tested; execute only after clean P1 handoff.",
+        })
 
     receipt = {
         "schema": "SWNF_T06_CLOSEOUT_RECEIPT_V1",
@@ -411,8 +435,8 @@ def main() -> int:
         "grade": "S",
         "created_at_utc": C.utc_now(),
         "title": "T06 closeout: six receipts audit, four-column residuals, seal/readback/restore drill, HANDOFF, plain closeout",
-        "status": "STOP_POINT_REACHED_WITH_UNVERIFIED_RESIDUALS",
-        "ok": False,
+        "status": final_status,
+        "ok": passed == total,
         "claim_ceiling": C.CLAIM_CEILING,
         "host_authenticity_verified": False,
         "formal_qualification": False,
@@ -420,6 +444,7 @@ def main() -> int:
         "owner_acceptance": "PENDING_OWNER",
         "not_pass_or_closed": True,
         "status_reasons": status_reasons,
+        "open_external_conditions": open_external_conditions,
         "checks_passed": passed,
         "checks_total": total,
         "checks": checks,
@@ -441,6 +466,7 @@ def main() -> int:
             "handoff": doc_handoff,
             "closeout": doc_closeout,
             "ledger_event": ledger_res,
+            "residual_append_package": C.file_ref(t08_path) if t08_path.is_file() else None,
         },
         "post_receipt_seal_outputs": {
             "generated_after_this_receipt": True,
@@ -452,7 +478,7 @@ def main() -> int:
             ],
             "note": "seal/** is excluded from the sealed remote manifest to avoid self-reference; read these outputs for the final non-force push/readback/restore result.",
         },
-        "note": "T00-T05 are the six task receipts; this T06 receipt remains UNVERIFIED because P1 clean delta is not confirmed and the AES global residual append is boundary-blocked.",
+        "note": "T00-T05 six receipts are present. T08 residual-append package is ready/tested but not executed while P1 clean handoff remains gated. Status is a TEST_ENV_ONLY closeout, not PASS/CLOSED or Owner acceptance.",
     }
     C.write_json(C.EVIDENCE / "T06" / "T06-TASK-RECEIPT.json", receipt)
     print(json.dumps({

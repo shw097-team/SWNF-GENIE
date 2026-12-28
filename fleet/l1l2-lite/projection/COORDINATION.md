@@ -5,8 +5,8 @@
 
 - segment_id: `SWNF-GENIE-L1L2-L3-FLEET-2026-12-28`
 - canonical_ledger: `<E12_SWNF_WORKSPACE>\SHARED-RECEIPT-ACCOUNT.jsonl`
-- ledger_event_count: `53`
-- ledger_head_digest: `sha256:7db95a904116854f4013e748b5e1b862738e7820a0989d47b066ff42c2f98a25`
+- ledger_event_count: `63`
+- ledger_head_digest: `sha256:1397c1ae8757aa53a9296bb6a2eacc79c4b22dd327cd181f605eedf747474ed0`
 - projection_is_truth: `false`
 - chain_errors: `0`
 
@@ -65,3 +65,13 @@
 | 51 | T08 | T08_RESIDUAL_APPEND_PREFLIGHT | None | None | `sha256:eb022dfeb0d…` |
 | 52 | T06 | T06_PRE_SEAL_CLOSEOUT_CORRECTION | None | None | `sha256:bfea79255ca…` |
 | 53 | T10 | T10_PUBLIC_REPO_PUSHED_AND_READBACK_VERIFIED | None | None | `sha256:7db95a90411…` |
+| 54 | T10 | T10_PUBLIC_REPO_PUSHED_AND_READBACK_VERIFIED | None | None | `sha256:bf06e193acb…` |
+| 55 | T09 | P1_READONLY_RECHECK | None | None | `sha256:a2e40bbf291…` |
+| 56 | T08 | T08_PACKAGE_READY_EXECUTION_GATED | None | None | `sha256:818ad67f3ef…` |
+| 57 | T09 | T09_RECHECK_LOOP_RECEIPT | None | None | `sha256:d213e9101e3…` |
+| 58 | T07 | T07_TASK_RECEIPT | None | None | `sha256:5cc99c2328e…` |
+| 59 | T06 | T06_PRE_SEAL_CLOSEOUT_CORRECTION | None | None | `sha256:2bc5a91dc85…` |
+| 60 | T09 | P1_READONLY_RECHECK | None | None | `sha256:e60045e60cd…` |
+| 61 | T07 | SEAT2_INDEPENDENT_REVIEW | None | None | `sha256:b05db61a47a…` |
+| 62 | T07 | T07_TASK_RECEIPT_FINAL | None | None | `sha256:5f6d895258f…` |
+| 63 | T11 | T11_FINAL_SEAL_READY | None | None | `sha256:1397c1ae875…` |

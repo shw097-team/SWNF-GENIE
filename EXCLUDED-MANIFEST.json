@@ -1,9 +1,9 @@
 {
   "schema": "SWNF_PUBLIC_EXCLUDED_MANIFEST_V1",
-  "created_at_utc": "2026-12-28T17:54:40Z",
+  "created_at_utc": "2026-12-28T18:16:22Z",
   "excluded_counts_by_reason": {
-    "excluded_duplicate_review_subject": 82,
-    "excluded_local_agent_config": 9,
+    "excluded_duplicate_review_subject": 96,
+    "excluded_local_agent_config": 10,
     "excluded_local_git_stage": 92,
     "excluded_log": 7,
     "excluded_orca_local_runtime_state": 7,

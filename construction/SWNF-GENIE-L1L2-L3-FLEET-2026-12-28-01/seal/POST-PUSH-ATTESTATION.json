@@ -1,6 +1,6 @@
 {
   "schema": "SWNF_T06_POST_PUSH_ATTESTATION_V1",
-  "created_at_utc": "2026-12-28T17:41:34Z",
+  "created_at_utc": "2026-12-28T18:15:58Z",
   "claim_ceiling": "TEST_ENV_ONLY",
   "host_authenticity_verified": false,
   "not_pass_or_closed": true,
@@ -8,29 +8,29 @@
   "seal_checks_passed": 18,
   "seal_checks_total": 18,
   "remote_readback": {
-    "branch": "research/swnf-genie-l1l2-l3-fleet-2026-12-29-s2",
-    "content_commit": "76b5b60d486752446dd60b2e1f7cc5b3a5810c72",
-    "content_tree": "59d43f693238c286926b8020a6f19b4a0c7a03bb",
-    "remote_branch_head": "76b5b60d486752446dd60b2e1f7cc5b3a5810c72",
+    "branch": "research/swnf-genie-l1l2-l3-fleet-2026-12-29-final",
+    "content_commit": "560ec8b9c2d99f9cf91f812db1dfc88fb572ae61",
+    "content_tree": "bb3e717be6365ef109b77f53e7d7fd1ae20fa7c1",
+    "remote_branch_head": "560ec8b9c2d99f9cf91f812db1dfc88fb572ae61",
     "base_main_head": "bf10f1a03126dd72e6ed0ff3ef1ce9edaf89c6f1",
     "main_head_observed": "bf10f1a03126dd72e6ed0ff3ef1ce9edaf89c6f1",
     "main_unchanged": true,
-    "manifest_sha256": "b2f8115413c13fe19ac13ab30b339fc9445fd4d76ccdd93c53ebf51a780a4b2e",
-    "manifest_entries": 264,
-    "local_tree_canonical_sha256": "7c166721e4f2553ce9019bab64074e0972d85871a8f1a3689b8072fd765a1025",
-    "remote_tree_canonical_sha256": "7c166721e4f2553ce9019bab64074e0972d85871a8f1a3689b8072fd765a1025",
+    "manifest_sha256": "435b61db7fff6948a18b2c33c5c53d8c08cbe1d66721a6f406cc9b53b754208d",
+    "manifest_entries": 323,
+    "local_tree_canonical_sha256": "e79ec12f677cb65e698ba12b8a1a8fdf4d054a6d20fc085cda389af403ee76ab",
+    "remote_tree_canonical_sha256": "e79ec12f677cb65e698ba12b8a1a8fdf4d054a6d20fc085cda389af403ee76ab",
     "remote_readback_ok": true,
-    "verified_at_utc": "2026-12-28T17:41:19Z"
+    "verified_at_utc": "2026-12-28T18:15:31Z"
   },
   "content_seal": {
-    "manifest_sha256": "b2f8115413c13fe19ac13ab30b339fc9445fd4d76ccdd93c53ebf51a780a4b2e",
-    "manifest_entries": 264,
-    "tree_canonical_sha256": "7c166721e4f2553ce9019bab64074e0972d85871a8f1a3689b8072fd765a1025",
-    "created_at_utc": "2026-12-28T17:39:53Z"
+    "manifest_sha256": "435b61db7fff6948a18b2c33c5c53d8c08cbe1d66721a6f406cc9b53b754208d",
+    "manifest_entries": 323,
+    "tree_canonical_sha256": "e79ec12f677cb65e698ba12b8a1a8fdf4d054a6d20fc085cda389af403ee76ab",
+    "created_at_utc": "2026-12-28T18:14:07Z"
   },
   "restore_drill": {
     "ok": true,
-    "manifest_entries": 264,
+    "manifest_entries": 323,
     "archive_member_set_matches_manifest": true,
     "tests": [
       {
@@ -46,22 +46,26 @@
         "tests_ran": 9,
         "expected_tests": 9,
         "ok": true
+      },
+      {
+        "test": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/tests/test_seal_manifest_binding.py",
+        "exit_code": 0,
+        "tests_ran": 2,
+        "expected_tests": 2,
+        "ok": true
       }
     ]
   },
   "t06_receipt": {
-    "status": "STOP_POINT_REACHED_WITH_UNVERIFIED_RESIDUALS",
-    "created_at_utc": "2026-12-28T17:35:42Z",
-    "checks_passed": 9,
+    "status": "DONE_WITH_P1_GATED_RESIDUAL_APPEND_PACKAGE_READY",
+    "created_at_utc": "2026-12-28T18:12:26Z",
+    "checks_passed": 11,
     "checks_total": 11,
-    "failed_checks": [
-      "p1_clean_delta_basis_confirmed",
-      "global_residual_append_completed"
-    ],
-    "sha256": "92fb30c7283c4ef6925d5a025f5eecee73542e7f79227a3337315a68c799bb57"
+    "failed_checks": [],
+    "sha256": "90146ee2f3223c3b9d5ec11b34d206d222940fa70c80198611de07fc9f595b40"
   },
   "chronology_check": {
     "t06_created_before_seal_outputs": true
   },
-  "note": "Generated after the sealed commit and remote readback; stored under seal/ (excluded from remote manifest to avoid self-reference)."
+  "note": "Generated after the final sealed commit and remote readback; stored under seal/ (excluded from remote manifest)."
 }
