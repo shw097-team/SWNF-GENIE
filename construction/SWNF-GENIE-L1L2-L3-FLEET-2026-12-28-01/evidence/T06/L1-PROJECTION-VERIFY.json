@@ -1,0 +1,78 @@
+{
+  "schema": "SWNF_T06_L1_PROJECTION_VERIFY_V1",
+  "verified_at_utc": "2026-12-28T17:49:43Z",
+  "project_run": {
+    "argv": [
+      "<PYTHON>",
+      "-B",
+      "<AES_WORKSPACE>\\fleet\\l1l2-lite\\l1l2.py",
+      "project",
+      "--ledger",
+      "<E12_SWNF_WORKSPACE>\\SHARED-RECEIPT-ACCOUNT.jsonl"
+    ],
+    "cwd": "<AES_WORKSPACE>",
+    "exit_code": 0,
+    "duration_s": 0.133,
+    "stdout_tail": "{\n  \"schema\": \"SWNF_L1_PROJECTION_BUILD_V1\",\n  \"ok\": true,\n  \"projection_dir\": \"<AES_WORKSPACE>\\\\fleet\\\\l1l2-lite\\\\projection\",\n  \"event_count\": 52,\n  \"core_digest\": \"a0800d9f0ef86ac49d32007e2cbf8e03f9cbff6ba77b8ef56ee628f2ffb31cd9\",\n  \"conflict_resolved\": true,\n  \"conflict_detail\": {\n    \"exists\": true,\n    \"matches\": false,\n    \"reason\": \"PROJECTION_CONFLICT_CANONICAL_LEDGER_WINS\",\n    \"mismatches\": [\n      \"content_differs:PROJECTION.jsonl\",\n      \"content_differs:CURRENT.json\",\n      \"content_differs:COORDINATION.md\",\n      \"core_digest_differs\"\n    ]\n  },\n  \"projection_is_truth\": false,\n  \"claim_ceiling\": \"TEST_ENV_ONLY\"\n}\n",
+    "stderr_tail": ""
+  },
+  "verify_run": {
+    "argv": [
+      "<PYTHON>",
+      "-B",
+      "<AES_WORKSPACE>\\fleet\\l1l2-lite\\l1l2.py",
+      "verify-projection",
+      "--ledger",
+      "<E12_SWNF_WORKSPACE>\\SHARED-RECEIPT-ACCOUNT.jsonl"
+    ],
+    "cwd": "<AES_WORKSPACE>",
+    "exit_code": 0,
+    "duration_s": 0.127,
+    "stdout_tail": "{\n  \"schema\": \"SWNF_L1_PROJECTION_VERIFY_V1\",\n  \"ok\": true,\n  \"projection_dir\": \"<AES_WORKSPACE>\\\\fleet\\\\l1l2-lite\\\\projection\",\n  \"ledger_path\": \"<E12_SWNF_WORKSPACE>\\\\SHARED-RECEIPT-ACCOUNT.jsonl\",\n  \"existing\": {\n    \"exists\": true,\n    \"matches\": true,\n    \"reason\": \"MATCH\",\n    \"mismatches\": []\n  },\n  \"chain_errors\": [],\n  \"expected_core_digest\": \"a0800d9f0ef86ac49d32007e2cbf8e03f9cbff6ba77b8ef56ee628f2ffb31cd9\",\n  \"canonical_ledger_event_count\": 52,\n  \"projection_is_truth\": false,\n  \"claim_ceiling\": \"TEST_ENV_ONLY\"\n}\n",
+    "stderr_tail": ""
+  },
+  "project_result": {
+    "schema": "SWNF_L1_PROJECTION_BUILD_V1",
+    "ok": true,
+    "projection_dir": "<AES_WORKSPACE>\\fleet\\l1l2-lite\\projection",
+    "event_count": 52,
+    "core_digest": "a0800d9f0ef86ac49d32007e2cbf8e03f9cbff6ba77b8ef56ee628f2ffb31cd9",
+    "conflict_resolved": true,
+    "conflict_detail": {
+      "exists": true,
+      "matches": false,
+      "reason": "PROJECTION_CONFLICT_CANONICAL_LEDGER_WINS",
+      "mismatches": [
+        "content_differs:PROJECTION.jsonl",
+        "content_differs:CURRENT.json",
+        "content_differs:COORDINATION.md",
+        "core_digest_differs"
+      ]
+    },
+    "projection_is_truth": false,
+    "claim_ceiling": "TEST_ENV_ONLY"
+  },
+  "verify_result": {
+    "schema": "SWNF_L1_PROJECTION_VERIFY_V1",
+    "ok": true,
+    "projection_dir": "<AES_WORKSPACE>\\fleet\\l1l2-lite\\projection",
+    "ledger_path": "<E12_SWNF_WORKSPACE>\\SHARED-RECEIPT-ACCOUNT.jsonl",
+    "existing": {
+      "exists": true,
+      "matches": true,
+      "reason": "MATCH",
+      "mismatches": []
+    },
+    "chain_errors": [],
+    "expected_core_digest": "a0800d9f0ef86ac49d32007e2cbf8e03f9cbff6ba77b8ef56ee628f2ffb31cd9",
+    "canonical_ledger_event_count": 52,
+    "projection_is_truth": false,
+    "claim_ceiling": "TEST_ENV_ONLY"
+  },
+  "projection_dir": "<AES_WORKSPACE>\\fleet\\l1l2-lite\\projection",
+  "ledger_path": "<E12_SWNF_WORKSPACE>\\SHARED-RECEIPT-ACCOUNT.jsonl",
+  "ok": true,
+  "projection_is_truth": false,
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "host_authenticity_verified": false
+}

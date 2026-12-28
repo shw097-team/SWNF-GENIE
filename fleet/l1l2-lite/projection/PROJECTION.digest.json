@@ -1,0 +1,14 @@
+{
+  "schema": "SWNF_L1_PROJECTION_DIGEST_V1",
+  "segment_id": "SWNF-GENIE-L1L2-L3-FLEET-2026-12-28",
+  "ledger_event_count": 52,
+  "ledger_head_digest": "sha256:bfea79255ca275512316a7ffba2f6c04c14e0615fe2819ac9fe85836f0afbf85",
+  "core_hashes": {
+    "PROJECTION.jsonl": "35865d9b877b15ce3c2fe147620964899a4b6f956cd90fa354592547c501dda2",
+    "CURRENT.json": "182a47bfa1a6ebc2fea3321f0c7e6550580b2cae30d2e92f8c6f17e793e60115",
+    "COORDINATION.md": "9ae9929ca0be4ffc3a2a28c792283396d37ec2ba9f5761bff2fd1330a8a08b52"
+  },
+  "core_digest": "a0800d9f0ef86ac49d32007e2cbf8e03f9cbff6ba77b8ef56ee628f2ffb31cd9",
+  "projection_is_truth": false,
+  "claim_ceiling": "TEST_ENV_ONLY"
+}

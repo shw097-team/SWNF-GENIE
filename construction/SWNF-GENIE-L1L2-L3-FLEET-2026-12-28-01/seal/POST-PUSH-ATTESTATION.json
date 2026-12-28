@@ -1,0 +1,67 @@
+{
+  "schema": "SWNF_T06_POST_PUSH_ATTESTATION_V1",
+  "created_at_utc": "2026-12-28T17:41:34Z",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "host_authenticity_verified": false,
+  "not_pass_or_closed": true,
+  "seal_build_ok": true,
+  "seal_checks_passed": 18,
+  "seal_checks_total": 18,
+  "remote_readback": {
+    "branch": "research/swnf-genie-l1l2-l3-fleet-2026-12-29-s2",
+    "content_commit": "76b5b60d486752446dd60b2e1f7cc5b3a5810c72",
+    "content_tree": "59d43f693238c286926b8020a6f19b4a0c7a03bb",
+    "remote_branch_head": "76b5b60d486752446dd60b2e1f7cc5b3a5810c72",
+    "base_main_head": "bf10f1a03126dd72e6ed0ff3ef1ce9edaf89c6f1",
+    "main_head_observed": "bf10f1a03126dd72e6ed0ff3ef1ce9edaf89c6f1",
+    "main_unchanged": true,
+    "manifest_sha256": "b2f8115413c13fe19ac13ab30b339fc9445fd4d76ccdd93c53ebf51a780a4b2e",
+    "manifest_entries": 264,
+    "local_tree_canonical_sha256": "7c166721e4f2553ce9019bab64074e0972d85871a8f1a3689b8072fd765a1025",
+    "remote_tree_canonical_sha256": "7c166721e4f2553ce9019bab64074e0972d85871a8f1a3689b8072fd765a1025",
+    "remote_readback_ok": true,
+    "verified_at_utc": "2026-12-28T17:41:19Z"
+  },
+  "content_seal": {
+    "manifest_sha256": "b2f8115413c13fe19ac13ab30b339fc9445fd4d76ccdd93c53ebf51a780a4b2e",
+    "manifest_entries": 264,
+    "tree_canonical_sha256": "7c166721e4f2553ce9019bab64074e0972d85871a8f1a3689b8072fd765a1025",
+    "created_at_utc": "2026-12-28T17:39:53Z"
+  },
+  "restore_drill": {
+    "ok": true,
+    "manifest_entries": 264,
+    "archive_member_set_matches_manifest": true,
+    "tests": [
+      {
+        "test": "fleet/l1l2-lite/tests/test_l1l2.py",
+        "exit_code": 0,
+        "tests_ran": 14,
+        "expected_tests": 14,
+        "ok": true
+      },
+      {
+        "test": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/tests/test_checker_common.py",
+        "exit_code": 0,
+        "tests_ran": 9,
+        "expected_tests": 9,
+        "ok": true
+      }
+    ]
+  },
+  "t06_receipt": {
+    "status": "STOP_POINT_REACHED_WITH_UNVERIFIED_RESIDUALS",
+    "created_at_utc": "2026-12-28T17:35:42Z",
+    "checks_passed": 9,
+    "checks_total": 11,
+    "failed_checks": [
+      "p1_clean_delta_basis_confirmed",
+      "global_residual_append_completed"
+    ],
+    "sha256": "92fb30c7283c4ef6925d5a025f5eecee73542e7f79227a3337315a68c799bb57"
+  },
+  "chronology_check": {
+    "t06_created_before_seal_outputs": true
+  },
+  "note": "Generated after the sealed commit and remote readback; stored under seal/ (excluded from remote manifest to avoid self-reference)."
+}

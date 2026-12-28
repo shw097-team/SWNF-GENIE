@@ -1,0 +1,2558 @@
+{
+  "schema": "SWNF_PUBLIC_REPO_MANIFEST_V1",
+  "repo": "shw097-team/SWNF-GENIE",
+  "repo_url": "https://github.com/shw097-team/SWNF-GENIE",
+  "created_at_utc": "2026-12-28T17:51:11Z",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "host_authenticity_verified": false,
+  "note": "Public manifest covers sanitized export files; historical receipt/seal raw hashes are provenance only.",
+  "file_count": 281,
+  "total_public_bytes": 1926365,
+  "sanitization_replacements": 547,
+  "excluded_counts_by_reason": {
+    "excluded_duplicate_review_subject": 82,
+    "excluded_local_agent_config": 9,
+    "excluded_local_git_stage": 92,
+    "excluded_log": 5,
+    "excluded_orca_local_runtime_state": 7,
+    "excluded_segment:.git": 2,
+    "excluded_segment:__pycache__": 4,
+    "excluded_segment:_mocktest": 1,
+    "excluded_segment:node_modules": 2,
+    "excluded_segment:runtime": 2,
+    "excluded_segment:tmp": 1,
+    "excluded_suffix:.db": 1,
+    "excluded_suffix:.gz": 1
+  },
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 57,
+      "public_sha256": "c93544db8d017c3d4b17051f3cb83cd9bab7beec4be3c5ec9303a7b7562df4b6",
+      "raw_sha256": null,
+      "derived": true,
+      "replacements": 0,
+      "source": "generated"
+    },
+    {
+      "path": "EXCLUDED-MANIFEST.json",
+      "bytes": 1081,
+      "public_sha256": "1a069936061af4077b532678d8bd101b94cdc93bd57295d43bffba5f7b8de329",
+      "raw_sha256": null,
+      "derived": true,
+      "replacements": 0,
+      "source": "generated"
+    },
+    {
+      "path": "EXPORT-NOTE.md",
+      "bytes": 1178,
+      "public_sha256": "9394611b1c0cbb067cfc0dbad88527baf232a931076bdf5967665e8b9ced2360",
+      "raw_sha256": null,
+      "derived": true,
+      "replacements": 0,
+      "source": "generated"
+    },
+    {
+      "path": "PUBLIC-SECRET-SCAN.json",
+      "bytes": 1015,
+      "public_sha256": "0887a2766f242297d121a1e5bb36aca55453c27fe16de9c2e5dd2dfe096ebcd6",
+      "raw_sha256": null,
+      "derived": true,
+      "replacements": 0,
+      "source": "generated_after_scan_of_content"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3885,
+      "public_sha256": "67adb6d2c5dcb91b16d78ebb243e388a0a8a3030c904af6f650a3ed7ce0bb0a3",
+      "raw_sha256": null,
+      "derived": true,
+      "replacements": 0,
+      "source": "generated"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/.gitignore",
+      "bytes": 75,
+      "public_sha256": "eba5a838c1b42d1d7708242f2ffd94c65bfd7ec9b4dba6491f82440bd8aeebbd",
+      "raw_sha256": "eba5a838c1b42d1d7708242f2ffd94c65bfd7ec9b4dba6491f82440bd8aeebbd",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/CLOSEOUT.md",
+      "bytes": 7507,
+      "public_sha256": "6a01e3ad0af1c9906b821b3168e5ef86b428736f81cf475cb7de03a2e7892560",
+      "raw_sha256": "6a01e3ad0af1c9906b821b3168e5ef86b428736f81cf475cb7de03a2e7892560",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/GOAL.md",
+      "bytes": 7438,
+      "public_sha256": "820ea48d1c10afe2dc0efa785e9c4f980ed955f325d6af19d71277ff77bc0575",
+      "raw_sha256": "820ea48d1c10afe2dc0efa785e9c4f980ed955f325d6af19d71277ff77bc0575",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/HANDOFF.md",
+      "bytes": 5904,
+      "public_sha256": "2e8fe236fe98c5e695cdb77bf0c91a28870820069939f98b6c6628906fb08d17",
+      "raw_sha256": "cd1b5af372e29fc9fa98ab60e589df6c237b1d8333d7539b50036ac95a18ceac",
+      "derived": true,
+      "replacements": 1,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/PLAN.md",
+      "bytes": 7023,
+      "public_sha256": "51b0435c121135a12cfcb2fda95f9c4621b90b6f4e68ac0c348c815f70eb5370",
+      "raw_sha256": "42aac818cff7bc8ad31103aa547fb285ab2402281b9ec3c15f5a14c1c5ad6d55",
+      "derived": true,
+      "replacements": 1,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/TASK-LIST.md",
+      "bytes": 2721,
+      "public_sha256": "4758ef9f095542d1a512d31c2a7dd40e1b60934350729d50c14048cd8b5c6341",
+      "raw_sha256": "4758ef9f095542d1a512d31c2a7dd40e1b60934350729d50c14048cd8b5c6341",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/TASKS.tsv",
+      "bytes": 3387,
+      "public_sha256": "e78ee97b961d784a507393adb5864ea124101cd75039773bc534f0b876739298",
+      "raw_sha256": "e78ee97b961d784a507393adb5864ea124101cd75039773bc534f0b876739298",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/control/AES-EXECPLAN.json",
+      "bytes": 3853,
+      "public_sha256": "441445272de11f10c70079b2607389ff22a827ad72f017fa7005a8e1b62f7c1e",
+      "raw_sha256": "599994e2e7a278b2b88db4adb85bab55fbd867c886eac67994209336bbb2f1ec",
+      "derived": true,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/control/AES-IMPORT-NATIVE.json",
+      "bytes": 7376,
+      "public_sha256": "677866517d601e7d7aab974fd639c90d3b8a6cead61abff2ba1745da57b453bd",
+      "raw_sha256": "2bedfc098d70d43959c341b11ba69589443de7efa419e8fab26ddf9d82397232",
+      "derived": true,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/control/AES-PLAN-REVISION-INPUT.json",
+      "bytes": 5876,
+      "public_sha256": "3b467086b6d860f4ac5119b49cf608216c14734a6a65c2b8cff29558acf56008",
+      "raw_sha256": "3b467086b6d860f4ac5119b49cf608216c14734a6a65c2b8cff29558acf56008",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/control/CHECKER-SUBJECT.json",
+      "bytes": 316,
+      "public_sha256": "51e2774c497117ba6b6aa900e1f86f38a26eb6d8e899730ede3783b66fe53279",
+      "raw_sha256": "51e2774c497117ba6b6aa900e1f86f38a26eb6d8e899730ede3783b66fe53279",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/control/CONTINUATION-2026-12-29.json",
+      "bytes": 797,
+      "public_sha256": "58cd8d09d5f24a0885013e95e5a1de52f7219c26b0fa0ff9fe75d98c317d8ad0",
+      "raw_sha256": "58cd8d09d5f24a0885013e95e5a1de52f7219c26b0fa0ff9fe75d98c317d8ad0",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/control/DAG.json",
+      "bytes": 2636,
+      "public_sha256": "77479674c69f3d062ccec2f291a8d09fb3f25f2ca838efd062dd2fc637e5a03d",
+      "raw_sha256": "77479674c69f3d062ccec2f291a8d09fb3f25f2ca838efd062dd2fc637e5a03d",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/control/GOAL-CARD.json",
+      "bytes": 1890,
+      "public_sha256": "a48d81926fc4d0f934d4fa579e4efafcbbf2535929e467e47e9a1ab4ae4af985",
+      "raw_sha256": "a48d81926fc4d0f934d4fa579e4efafcbbf2535929e467e47e9a1ab4ae4af985",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/control/LOOP-LOG.jsonl",
+      "bytes": 3494,
+      "public_sha256": "68d23e43bc0a8dc3938abdd0c9aef689c42c49fd0539e9255d2f7017fe77aa2e",
+      "raw_sha256": "3ad74bbb6e26f4676c1a789787234b1c1297c10eb02fb92e2793e0ef66dd5336",
+      "derived": true,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/control/OWNER-CORRECTION-2026-12-29-BUDGET.json",
+      "bytes": 1667,
+      "public_sha256": "eef29033d1f73f9c03cc1d40de2c9e576982b374e8967bd87fb79d79dcecd229",
+      "raw_sha256": "eef29033d1f73f9c03cc1d40de2c9e576982b374e8967bd87fb79d79dcecd229",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/control/P1-BASELINE.json",
+      "bytes": 404,
+      "public_sha256": "641f7ec4329af4f5f7e54b0a22946bc5be216046604f85d87a94e8da4a607830",
+      "raw_sha256": "c0558a8a16b54dc36621f7a53ee863186bb22a399edecb14d7ef1c3b42a14aae",
+      "derived": true,
+      "replacements": 2,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/control/RESIDUALS-PROPOSED.json",
+      "bytes": 15345,
+      "public_sha256": "af3349b4e119d9ef0fa1cddce94b960ebd8f91bac2d92a0ba3d5094c82eedcf5",
+      "raw_sha256": "af3349b4e119d9ef0fa1cddce94b960ebd8f91bac2d92a0ba3d5094c82eedcf5",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/control/jit-state.json",
+      "bytes": 721,
+      "public_sha256": "396b8f63785b2fea3af46d2dbcd970c4eb12dc9d7caa0bcb12400685f0e25247",
+      "raw_sha256": "396b8f63785b2fea3af46d2dbcd970c4eb12dc9d7caa0bcb12400685f0e25247",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T00/READBACK-SUPERSESSION-R1.json",
+      "bytes": 2489,
+      "public_sha256": "c520ec7043a881646ba9f0d88aa2c4a72a5c20f03042542d5de3c33fd1135714",
+      "raw_sha256": "c520ec7043a881646ba9f0d88aa2c4a72a5c20f03042542d5de3c33fd1135714",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T00/READBACK.json",
+      "bytes": 28766,
+      "public_sha256": "df462912176e6713c5088730adee768a5e9ead8c0735f4ac8558a7c13f9b571d",
+      "raw_sha256": "742e591501bd096073bdcf048b83f0d9377005b678a29e6842fe0681c9b94bd9",
+      "derived": true,
+      "replacements": 18,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T00/T00-TASK-RECEIPT.json",
+      "bytes": 5662,
+      "public_sha256": "0fc5242c054549471b566dd9c6ebe101bead8d171e0615533d1508c0ccc43369",
+      "raw_sha256": "47e24603b3115e56464e8a5fd6c5386b3c107994ff2568ad9d272f50630ea9f4",
+      "derived": true,
+      "replacements": 5,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T00/aes-doctor.json",
+      "bytes": 1713,
+      "public_sha256": "8bc813003713f770c6d6dd02362634909c5bacea502afee35eb2d22270d3723a",
+      "raw_sha256": "2709ef4ddad219d500beb83ce77a68105dc7bd98a091f4f7109a58a672edebe1",
+      "derived": true,
+      "replacements": 2,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T00/aes-plan-validate.json",
+      "bytes": 361,
+      "public_sha256": "7d4fc37a17107b44a8bc427213b8c66969a21b1c2ecaa953afcee0c088838f7e",
+      "raw_sha256": "9d5ece347f7d5f039d2c5592284d600b56ce5ebd87869dc1de2bed34af4a94b5",
+      "derived": true,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T00/aes-version.json",
+      "bytes": 176,
+      "public_sha256": "9d9ef093da8a080f74dc62408db6df07b1074b19512dba06040231682173269c",
+      "raw_sha256": "9a8bf9da31366b534cb70b977da4da5116078fefefaab5fbcfb1a2a1fb95719f",
+      "derived": true,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T00/revisions/T00-TASK-RECEIPT.r1.json",
+      "bytes": 4021,
+      "public_sha256": "0e1770b8ad9c4e1b80d669cb74b980ec9f59914b83ae451b52719033ab48e2f2",
+      "raw_sha256": "ee8696142213ec20cb93afdbf49b6a89e30376affa2018652f42c89b2ee0a213",
+      "derived": true,
+      "replacements": 3,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T00/revisions/T00-TASK-RECEIPT.r2.json",
+      "bytes": 5431,
+      "public_sha256": "32fa3f8ac4fc83dec0555956ce9d27cf731b04631ba2218e4fe16f42263858d6",
+      "raw_sha256": "1ecab7cbd4f9bac83d7110c8e7b2946ca2c3fb8b0b1179968c67b65d01d7542a",
+      "derived": true,
+      "replacements": 5,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T00/revisions/T00-TASK-RECEIPT.v1.json",
+      "bytes": 3469,
+      "public_sha256": "53324596c8cc8598f617aadaebfd394025b9b17aec34517292cc9d4f78180c83",
+      "raw_sha256": "de449532159931057ec7c708120bf077c8041e66cb743b411806886b76047595",
+      "derived": true,
+      "replacements": 3,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T01/SEAT3-CONFIG-VALIDATION.json",
+      "bytes": 5877,
+      "public_sha256": "ea05e2256ba45319c6143f6efb8067316d44669a4098821e5b1e6a36b57a9a5b",
+      "raw_sha256": "59836d930cc89ada3f59218d3e3b1b4663d771f404cb71a663a67cb401b3fb88",
+      "derived": true,
+      "replacements": 4,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T01/T01-TASK-RECEIPT.json",
+      "bytes": 5407,
+      "public_sha256": "2abff17c47b9bbc3936555fd9256ff39a9f46a06b132305a0a0fb33ca08a3913",
+      "raw_sha256": "e864e43aa130bc00503b702e8c554317fcc48729200a39dec7141abd53fa3e58",
+      "derived": true,
+      "replacements": 6,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T01/revisions/T01-TASK-RECEIPT.r1.json",
+      "bytes": 4465,
+      "public_sha256": "df00f0c03328b6ff4027019ab5bc873f5e95ebd5d9f0bed13077482852e56df4",
+      "raw_sha256": "54e1c1e2f3f558a510ca832eb500d8570bf16006e2586d6a3303e0b1a0d70d9f",
+      "derived": true,
+      "replacements": 6,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T01/revisions/T01-TASK-RECEIPT.r2.json",
+      "bytes": 5181,
+      "public_sha256": "c4c12191fd16cbcf8bd3a44333a75a960f231f8ea2c8e573e2d625ad140969d2",
+      "raw_sha256": "e6f88918d80fc26d6592387969a28dbce66a6d5a6c80c42d2331a70cc8666276",
+      "derived": true,
+      "replacements": 6,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T01/revisions/T01-TASK-RECEIPT.v1.json",
+      "bytes": 3799,
+      "public_sha256": "b10a92c68879d63d5ecbe6ec4f94eca4dafe78f5af8dbb71229e731d38d1b392",
+      "raw_sha256": "f36fcde1e6437605e706920e1435fbe25ebb2e6d6250fb44727fea2bc681d98a",
+      "derived": true,
+      "replacements": 6,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T01/t6-takeover/T6-TAKEOVER-RECEIPT.json",
+      "bytes": 4225,
+      "public_sha256": "35579d7e7b8afa1db57820178936186aa807c013c59f7ca3bfd15b91d0d46ef4",
+      "raw_sha256": "2ba570e2f2688375190eab6e183c261ad9c792af31c339e69403d5fb44e8777c",
+      "derived": true,
+      "replacements": 1,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T01/t6-takeover/T6-TAKEOVER-TRIGGER.json",
+      "bytes": 735,
+      "public_sha256": "521fb321be441e6201d1386e2f927a3ed51d316570e4c6cda9e0353e02f3166b",
+      "raw_sha256": "5dd89661e3e2ba855640f9d47e38fdfcdcf883329969444363b49da78cb50332",
+      "derived": true,
+      "replacements": 2,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T01/t6-takeover/decision-envelope.json",
+      "bytes": 7466,
+      "public_sha256": "16702f39e35cf22e50a98c14bedcb52dc6756ca277b444cab88aae69dccc39fd",
+      "raw_sha256": "bd82b94406b127a24c05d388384b56d2971b5b642bc761d94a3e1a5481fe7f57",
+      "derived": true,
+      "replacements": 5,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T01/t6-takeover/decision.json",
+      "bytes": 3420,
+      "public_sha256": "b3911e782166f109746f62a52c56e9bfa918a47e6af6600c1149b87c88c59369",
+      "raw_sha256": "55fae976e5cefa50412a9ff53ef4c1146f4b06fb199f661c5e4a8ba02914e8c9",
+      "derived": true,
+      "replacements": 1,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T01/t6-takeover/fault-injection/FAULT-INJECTION-RECEIPT.json",
+      "bytes": 645,
+      "public_sha256": "5538d82591e38613e2220850ee95a3587d20ea4e70634f861d1a2fd69e400556",
+      "raw_sha256": "5538d82591e38613e2220850ee95a3587d20ea4e70634f861d1a2fd69e400556",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T01/t6-takeover/fault-injection/fault.stderr.txt",
+      "bytes": 83,
+      "public_sha256": "e17e5c43163392d0e24396fda90b15c9970192d0936c7bb0d45b096ba7b8863b",
+      "raw_sha256": "e17e5c43163392d0e24396fda90b15c9970192d0936c7bb0d45b096ba7b8863b",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T01/t6-takeover/fault-injection/fault.stdout.txt",
+      "bytes": 0,
+      "public_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T01/t6-takeover/out/launcher.stderr.txt",
+      "bytes": 0,
+      "public_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T01/t6-takeover/out/launcher.stdout.txt",
+      "bytes": 59321,
+      "public_sha256": "7ce664415b8d740a9c3a1c4d13bd0d5291bfe156aa2b34332c4c6ce826deb10a",
+      "raw_sha256": "18001f5777c4b7543616a1ed1caf0b56fdd2df4a33016a4f52621062a06110c0",
+      "derived": true,
+      "replacements": 3,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T01/t6-takeover/out/opencode.stderr.txt",
+      "bytes": 15504,
+      "public_sha256": "8d1a049fd5b50d805482ff159d1b9b6b5d39db9caa2bc610570a183abb041c21",
+      "raw_sha256": "3a227fdc50ddb02547ce7ce334042f1d97885474cfc66e13fc7e510bbfbda2fd",
+      "derived": true,
+      "replacements": 2,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T01/t6-takeover/out/opencode.stdout.txt",
+      "bytes": 59321,
+      "public_sha256": "7ce664415b8d740a9c3a1c4d13bd0d5291bfe156aa2b34332c4c6ce826deb10a",
+      "raw_sha256": "18001f5777c4b7543616a1ed1caf0b56fdd2df4a33016a4f52621062a06110c0",
+      "derived": true,
+      "replacements": 3,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T01/t6-takeover/out/wrapper-receipt.json",
+      "bytes": 1847,
+      "public_sha256": "04c42812921ff2363feee6876740506768bc5fb89a8ba03aa08dd577e15b3e7e",
+      "raw_sha256": "8c25c188b77d908d110c59cbea85e54e472717a26febdd6a6337e5492d8d2c03",
+      "derived": true,
+      "replacements": 4,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T01/t6-takeover/run/brief-render.json",
+      "bytes": 1246,
+      "public_sha256": "304f0beb5bb566daecf48e8308b648a61110ff2afdcfd64d96eb1534765393dd",
+      "raw_sha256": "b26465c6ae875dec0497973386b970310adfc1096678df507abaa3876a2831d5",
+      "derived": true,
+      "replacements": 4,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T01/t6-takeover/run/brief.md",
+      "bytes": 3945,
+      "public_sha256": "5b4043638ee047f378363f8226f409fd81519880f04fcc15f5c9f06008d9d4d8",
+      "raw_sha256": "7867ab0272f47266096b8cac5851944cbe33c5353342a1eb189c65f9dac237d0",
+      "derived": true,
+      "replacements": 1,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T01/t6-takeover/run/subject/C1_TRIAL-EXCERPT.json",
+      "bytes": 1155,
+      "public_sha256": "a5628dbc3a33be85823bde3dc6f389ebdf8b2fe49271df22eae4b52753a37dd9",
+      "raw_sha256": "db92a1b939f2faea2f8e93441daa51fcfb29c5e6406788d95068100c5f8c0636",
+      "derived": true,
+      "replacements": 1,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T01/t6-takeover/run/subject/C2_MANIFEST-REFERENCE.md",
+      "bytes": 422,
+      "public_sha256": "44b1dd57a3abb87f3900dd76fa9fd51e92e9d29e7eccf4cac20aec1ed2f6a911",
+      "raw_sha256": "e1b284b3fad5f034a848bc01d1fa2f4f37106f59c2b42adcdfb65bf33390f185",
+      "derived": true,
+      "replacements": 1,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T01/t6-takeover/run/subject/C3_AES-PINS-EXCERPT.json",
+      "bytes": 1137,
+      "public_sha256": "488de248c11fb014157dc1eaa8c0b78733a7a2b53f09b84d2301d330e3ba5cbc",
+      "raw_sha256": "7872bc3fbe26c36e461602e18114a8aade416e5aa85f181bdc19ace9d308c459",
+      "derived": true,
+      "replacements": 1,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T01/t6-takeover/run/subject/SUBJECT-FINGERPRINT.json",
+      "bytes": 316,
+      "public_sha256": "51e2774c497117ba6b6aa900e1f86f38a26eb6d8e899730ede3783b66fe53279",
+      "raw_sha256": "51e2774c497117ba6b6aa900e1f86f38a26eb6d8e899730ede3783b66fe53279",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T01/t6-takeover/run/subject/SUBJECT-MANIFEST.json",
+      "bytes": 668,
+      "public_sha256": "a5597dc1f9b5cee899b7b6aea7e2e29bc31a98fabcb6f69625a9d7f15f04066c",
+      "raw_sha256": "a5597dc1f9b5cee899b7b6aea7e2e29bc31a98fabcb6f69625a9d7f15f04066c",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T01/t6-takeover/run/subject/SUBJECT.md",
+      "bytes": 1257,
+      "public_sha256": "cb37b9a545cba6fb317eba6a7c9d0e6c9dea1b7a33d9b198bc3ee453acbb35f7",
+      "raw_sha256": "cb37b9a545cba6fb317eba6a7c9d0e6c9dea1b7a33d9b198bc3ee453acbb35f7",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T02/DUAL-RUN-DIFF.json",
+      "bytes": 2936,
+      "public_sha256": "2bcf8661299b847b18b875d1fbe7f9940c80bdfe62f982d30bc68fba82e58dee",
+      "raw_sha256": "2bcf8661299b847b18b875d1fbe7f9940c80bdfe62f982d30bc68fba82e58dee",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T02/RCA-ORCA-ATTEMPT1.json",
+      "bytes": 962,
+      "public_sha256": "760c859c60ee3c07513b38a90220cb2389a851b409c01c295712b222194aeb42",
+      "raw_sha256": "8d71ad012bdf7fe47fa5b9cfd4d51243ccf3bf44ba63d1c7b651df90861544a8",
+      "derived": true,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T02/T02-TASK-RECEIPT.json",
+      "bytes": 6440,
+      "public_sha256": "928ff2e0f45a3b747078dc2a67b14dfd4e1cc22371c23ece8df3d46a0ce454b4",
+      "raw_sha256": "3f79874d54b94464baa252cda90d82abc17d598f63b54a245399c45d75261fa5",
+      "derived": true,
+      "replacements": 7,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T02/dual-run/run/brief-render.json",
+      "bytes": 1208,
+      "public_sha256": "1b496fabee1b51e88de10dd53cd6e15d011cf22a556bd6438cb74ae5ec0304c7",
+      "raw_sha256": "14101d834e3d464520e70ddfcf8568b8a4d46ca1d2536d54e9f96976d0d30c9c",
+      "derived": true,
+      "replacements": 2,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T02/dual-run/run/brief.md",
+      "bytes": 3912,
+      "public_sha256": "4d2f535d9e2f2fd9042d624dfec33b3cb4e07758197bbf4a8061790c317b950a",
+      "raw_sha256": "484f1b0c25381fb89038aec72ded2e507d74d6c1f9b574d3a15fa2e90060a4be",
+      "derived": true,
+      "replacements": 1,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T02/dual-run/run/subject/C1_TRIAL-EXCERPT.json",
+      "bytes": 1155,
+      "public_sha256": "a5628dbc3a33be85823bde3dc6f389ebdf8b2fe49271df22eae4b52753a37dd9",
+      "raw_sha256": "db92a1b939f2faea2f8e93441daa51fcfb29c5e6406788d95068100c5f8c0636",
+      "derived": true,
+      "replacements": 1,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T02/dual-run/run/subject/C2_MANIFEST-REFERENCE.md",
+      "bytes": 422,
+      "public_sha256": "44b1dd57a3abb87f3900dd76fa9fd51e92e9d29e7eccf4cac20aec1ed2f6a911",
+      "raw_sha256": "e1b284b3fad5f034a848bc01d1fa2f4f37106f59c2b42adcdfb65bf33390f185",
+      "derived": true,
+      "replacements": 1,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T02/dual-run/run/subject/C3_AES-PINS-EXCERPT.json",
+      "bytes": 1137,
+      "public_sha256": "488de248c11fb014157dc1eaa8c0b78733a7a2b53f09b84d2301d330e3ba5cbc",
+      "raw_sha256": "7872bc3fbe26c36e461602e18114a8aade416e5aa85f181bdc19ace9d308c459",
+      "derived": true,
+      "replacements": 1,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T02/dual-run/run/subject/SUBJECT-FINGERPRINT.json",
+      "bytes": 316,
+      "public_sha256": "51e2774c497117ba6b6aa900e1f86f38a26eb6d8e899730ede3783b66fe53279",
+      "raw_sha256": "51e2774c497117ba6b6aa900e1f86f38a26eb6d8e899730ede3783b66fe53279",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T02/dual-run/run/subject/SUBJECT-MANIFEST.json",
+      "bytes": 668,
+      "public_sha256": "a5597dc1f9b5cee899b7b6aea7e2e29bc31a98fabcb6f69625a9d7f15f04066c",
+      "raw_sha256": "a5597dc1f9b5cee899b7b6aea7e2e29bc31a98fabcb6f69625a9d7f15f04066c",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T02/dual-run/run/subject/SUBJECT.md",
+      "bytes": 1257,
+      "public_sha256": "cb37b9a545cba6fb317eba6a7c9d0e6c9dea1b7a33d9b198bc3ee453acbb35f7",
+      "raw_sha256": "cb37b9a545cba6fb317eba6a7c9d0e6c9dea1b7a33d9b198bc3ee453acbb35f7",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T02/orca-wiring-probe/create.json",
+      "bytes": 293,
+      "public_sha256": "39c8e91ca898e8e19e85fad4f9db7bd105876828fca6fc614130147464ea0fb4",
+      "raw_sha256": "56cf109fb6dcb2229d70b21670122708df1b639db179b88aa7cbf121c438cd32",
+      "derived": true,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T02/seat2-cli/decision-envelope.json",
+      "bytes": 7944,
+      "public_sha256": "d022740b4cc21262904712073a8034026edfc12f7b864f5ccf25f407a11f3203",
+      "raw_sha256": "19df5627f441dc70b90087fa3ea152a95db0f97170b3e3ea6c2757ba16fcbb30",
+      "derived": true,
+      "replacements": 13,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T02/seat2-cli/decision.json",
+      "bytes": 3387,
+      "public_sha256": "6ac7456f683911b45c5d94be7f45c14a4a6b18c07173ec25c862cc9be267c83b",
+      "raw_sha256": "81d389ebc43e9d6f4b76c8e9b549b2debc1cbb414cc6d4c1eed3556249edd12d",
+      "derived": true,
+      "replacements": 5,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T02/seat2-cli/run-record.json",
+      "bytes": 1647,
+      "public_sha256": "2f3101b71d34a0618fbbade575ef0be82191758cedf6c9aea3303238971a962a",
+      "raw_sha256": "1ffef1f0c6a632c50e810aed3241fb013808d1adf42d300361f93d22641a9225",
+      "derived": true,
+      "replacements": 7,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T02/seat2-cli/seat2-direct.stderr.txt",
+      "bytes": 529,
+      "public_sha256": "7fdc371839949a10dcae1ef95f47ff07e76643d05b75b60617dd1163e9730c8c",
+      "raw_sha256": "7fdc371839949a10dcae1ef95f47ff07e76643d05b75b60617dd1163e9730c8c",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T02/seat2-cli/seat2-direct.stdout.txt",
+      "bytes": 5265,
+      "public_sha256": "4125cbdb4c454d84cf75e0a40a66238504e0c35fba1365c166214026dd15cb63",
+      "raw_sha256": "c031606fa6156ed2785b63dcac0c5523d53e92ad73aa7d67d9781216b108adad",
+      "derived": true,
+      "replacements": 1,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T02/seat2-orca-attempt1-invalid/decision-envelope.json",
+      "bytes": 3538,
+      "public_sha256": "1ad722d7c2aa7939427c424e4da3bbe790100713b52886f27c3a4f23799ee536",
+      "raw_sha256": "29fe924860aa51fe43f574898abcb74e0e1a622bf5d65f2933952c97ba24b608",
+      "derived": true,
+      "replacements": 3,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T02/seat2-orca-attempt1-invalid/exec-receipt.json",
+      "bytes": 1708,
+      "public_sha256": "2da633693de659d9e8a1be9e35d28527bd8af5a0326bde96d43c851ddf0ddc51",
+      "raw_sha256": "cc036fb35e2c775da2438e9cac7f9592b029c6f163687bfb165e198bed726f50",
+      "derived": true,
+      "replacements": 6,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T02/seat2-orca-attempt1-invalid/exit-code.txt",
+      "bytes": 1,
+      "public_sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+      "raw_sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T02/seat2-orca-attempt1-invalid/stderr.txt",
+      "bytes": 529,
+      "public_sha256": "7fdc371839949a10dcae1ef95f47ff07e76643d05b75b60617dd1163e9730c8c",
+      "raw_sha256": "7fdc371839949a10dcae1ef95f47ff07e76643d05b75b60617dd1163e9730c8c",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T02/seat2-orca-attempt1-invalid/stdout.txt",
+      "bytes": 1613,
+      "public_sha256": "9814dca39c09b7b51460d2f0580c7df3fe72881291ad81b19919de5603d87849",
+      "raw_sha256": "9814dca39c09b7b51460d2f0580c7df3fe72881291ad81b19919de5603d87849",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T02/seat2-orca/decision-envelope.json",
+      "bytes": 6723,
+      "public_sha256": "ffdcd8b5c77a61198524698e59cb6cab2e8402711dd024ab95bd608f9973f4bc",
+      "raw_sha256": "91a4813b5f9a6d7435b88dfc6cd31d483f0cf501f8dc8fabaa4f611c3078a37f",
+      "derived": true,
+      "replacements": 3,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T02/seat2-orca/decision.json",
+      "bytes": 3181,
+      "public_sha256": "84588ba4db96778818565ecb2865a84f2dec736fd7060912c2b245f991d8bc3c",
+      "raw_sha256": "84588ba4db96778818565ecb2865a84f2dec736fd7060912c2b245f991d8bc3c",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T02/seat2-orca/exec-receipt.json",
+      "bytes": 1735,
+      "public_sha256": "ca27abca8673e8f8f626bc9d289c50b99f2e1076862c95dc4d661b318c48e204",
+      "raw_sha256": "b29ab1437eadd6ce3b9aa4a29328d791a1b5a476c5cd0429e71a810fe9471fdc",
+      "derived": true,
+      "replacements": 6,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T02/seat2-orca/exit-code.txt",
+      "bytes": 1,
+      "public_sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+      "raw_sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T02/seat2-orca/orca-terminal-create.stderr.txt",
+      "bytes": 0,
+      "public_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T02/seat2-orca/orca-terminal-wait.stderr.txt",
+      "bytes": 0,
+      "public_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T02/seat2-orca/stderr.txt",
+      "bytes": 529,
+      "public_sha256": "7fdc371839949a10dcae1ef95f47ff07e76643d05b75b60617dd1163e9730c8c",
+      "raw_sha256": "7fdc371839949a10dcae1ef95f47ff07e76643d05b75b60617dd1163e9730c8c",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T02/seat2-orca/stdout.txt",
+      "bytes": 5064,
+      "public_sha256": "835c7b54a29b8dbf6c83384b496486863be6910b8917550a09aadac131570640",
+      "raw_sha256": "835c7b54a29b8dbf6c83384b496486863be6910b8917550a09aadac131570640",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T03/L2-TOUCH-LOG.json",
+      "bytes": 1613,
+      "public_sha256": "80c528382ac84e60b1ce778b3460e13403b0fd4c159b37daed399d8250cdffbe",
+      "raw_sha256": "23b97c4557e1ef9ea0dc525967a88e533095830121c1be25270c69f9dd3a4cb1",
+      "derived": true,
+      "replacements": 2,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T03/T03-TASK-RECEIPT.json",
+      "bytes": 8409,
+      "public_sha256": "caac174c46b5d080530c00e6846fa7e3617b4f87f9098a8660def5d0085352dc",
+      "raw_sha256": "4fd0f19215c9a74acf1a4abaac4d0a26f5f71b6e7f040398514e4a9e14e2a319",
+      "derived": true,
+      "replacements": 15,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T03/l2-tests.err.txt",
+      "bytes": 2259,
+      "public_sha256": "c62b0587d2b681d6073bd06740707c544d8c3669b1a9f2edfcdb5c2419a1cf9d",
+      "raw_sha256": "c62b0587d2b681d6073bd06740707c544d8c3669b1a9f2edfcdb5c2419a1cf9d",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T03/l2-tests.out.txt",
+      "bytes": 0,
+      "public_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T03/revisions/T03-TASK-RECEIPT.v1.json",
+      "bytes": 7308,
+      "public_sha256": "de8e5fc764686b0711b0dd1dd57094146ea3e9102935deda506fd8383b33551b",
+      "raw_sha256": "8204a9001eeeb9229a56895cb183543daadf5b4a1eddfefb0b152970a206699c",
+      "derived": true,
+      "replacements": 13,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T04/L1-REBUILD-TEST.json",
+      "bytes": 16180,
+      "public_sha256": "bbd6a075901ddad0a22d45504a4b5108790f5da0993b25cf72df65b77b98a032",
+      "raw_sha256": "d0eb5ed2bff0c8b1530f3faeabb368c62f256aa1c61362fb9df7e7e3db73a9a1",
+      "derived": true,
+      "replacements": 33,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T04/T04-TASK-RECEIPT.json",
+      "bytes": 16180,
+      "public_sha256": "bbd6a075901ddad0a22d45504a4b5108790f5da0993b25cf72df65b77b98a032",
+      "raw_sha256": "d0eb5ed2bff0c8b1530f3faeabb368c62f256aa1c61362fb9df7e7e3db73a9a1",
+      "derived": true,
+      "replacements": 33,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T05/OMP-ISOLATED-TRIAL-RECEIPT.json",
+      "bytes": 5171,
+      "public_sha256": "f4a03924a5abd52bd5a2248e688e90888c7c92c2418ad9ed42f4fd10054930a4",
+      "raw_sha256": "2c8ca20abce20b7ef855139f5aa5bc09dc6a009cd2a4898f1f14766dd3881002",
+      "derived": true,
+      "replacements": 4,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T05/T05-TASK-RECEIPT.json",
+      "bytes": 2231,
+      "public_sha256": "5d811dea43aa461cafce4385a8e670c1e56146e9a9362556b52c07079d83a8bc",
+      "raw_sha256": "cf1bfa1b172ff42186d49a3b23df5a899ba5de2d03c19eedc887b8e718e3a62a",
+      "derived": true,
+      "replacements": 1,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T06/EVIDENCE-RIGOR-NOTES.json",
+      "bytes": 3907,
+      "public_sha256": "fea71dc7743140bf7be2bfa798ca8a721467c06ccd8592aff86042313c54a8e1",
+      "raw_sha256": "fea71dc7743140bf7be2bfa798ca8a721467c06ccd8592aff86042313c54a8e1",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T06/GLOBAL-RESIDUAL-APPEND.json",
+      "bytes": 708,
+      "public_sha256": "366d002d0e5d302101a8dc4a2cf05c19b03b0a78abb98630aadc9006672c8475",
+      "raw_sha256": "366d002d0e5d302101a8dc4a2cf05c19b03b0a78abb98630aadc9006672c8475",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T06/L1-PROJECTION-VERIFY.json",
+      "bytes": 3627,
+      "public_sha256": "5603c99f8456abeed9e10db946c3f2a37a405c9e604cae714e98db5be1958086",
+      "raw_sha256": "28f8269f62849993200df94983611e86aa38647dff72b4827f595390f81a7249",
+      "derived": true,
+      "replacements": 16,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T06/P1-DELTA.json",
+      "bytes": 4317,
+      "public_sha256": "dc983b745ce02c1da04cb05e0e5b9d5ad50b600a2beb8f62833727594e8e4476",
+      "raw_sha256": "d8facf203ac03df49b4e31da4bfc55d50eb79a992a7469ddf98458ce5127caed",
+      "derived": true,
+      "replacements": 6,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T06/REGRESSION-TESTS.json",
+      "bytes": 9990,
+      "public_sha256": "2c56058417a656518ce17ec9d1912c3a3972dca9f19e54716e7e2e5c004dffbc",
+      "raw_sha256": "f8a5f1f54be5fd2ff2a794c538b725074bd6b01ff82a6b0c8796a29d2fc42154",
+      "derived": true,
+      "replacements": 10,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T06/RESIDUALS-FOUR-COLUMNS.md",
+      "bytes": 2878,
+      "public_sha256": "96d957e2a742ae658e6261bb96f863e5dabf64c7cd403f5d12108647be82b489",
+      "raw_sha256": "96d957e2a742ae658e6261bb96f863e5dabf64c7cd403f5d12108647be82b489",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T06/RESIDUALS.jsonl",
+      "bytes": 9392,
+      "public_sha256": "bad6a2131fd46fba7f73c28c127e6fcb9007326ad406a3ea43e22e535613323f",
+      "raw_sha256": "bad6a2131fd46fba7f73c28c127e6fcb9007326ad406a3ea43e22e535613323f",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T06/SIX-RECEIPTS-AUDIT.json",
+      "bytes": 4895,
+      "public_sha256": "f6fe3c638cd7f7272ff199540bfc7047896851fab7a5f9e0a1f5de149d650457",
+      "raw_sha256": "cf3e921d11c473d7424ac6d8ceb66c014ab2b7e37dd49af80da171d7f9b27a01",
+      "derived": true,
+      "replacements": 6,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T06/T06-TASK-RECEIPT.json",
+      "bytes": 12753,
+      "public_sha256": "08e64c2577e79c253d2c961ffcae115650a002ab943a2941f5abfb56df8b3d64",
+      "raw_sha256": "576882fbd8f98a197f45bb3efbee438373c7481190acfbc960d76cdfc1bfa141",
+      "derived": true,
+      "replacements": 10,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T06/finalize-t06.stdout.txt",
+      "bytes": 629,
+      "public_sha256": "609ccf6ad003c1056df8ad39e5fb3a1638c4dbd122e646ef4235f34cda548525",
+      "raw_sha256": "68108cd2c5b87a21ce03202c0e9b8cf511cef91e0eb98aaf5f50c7f394ae3597",
+      "derived": true,
+      "replacements": 1,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T06/residual-finalize.stdout.txt",
+      "bytes": 404,
+      "public_sha256": "7dcc5488891e30fdfe4d1166df72a38680f2958c04e4ad5c4ec5cf40310a3bb7",
+      "raw_sha256": "bad2c04024bff8ec1834d70f34a56e887916f915128b82021b8f905675e85952",
+      "derived": true,
+      "replacements": 1,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T07/ROUND1-FIX-RECEIPT.json",
+      "bytes": 3534,
+      "public_sha256": "90e45577fb1a7b06e329f62bca76333dec12a39fe537f873d538666d3f005ff1",
+      "raw_sha256": "90e45577fb1a7b06e329f62bca76333dec12a39fe537f873d538666d3f005ff1",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T07/prior-review-round1/finding-resolution.json",
+      "bytes": 3534,
+      "public_sha256": "90e45577fb1a7b06e329f62bca76333dec12a39fe537f873d538666d3f005ff1",
+      "raw_sha256": "90e45577fb1a7b06e329f62bca76333dec12a39fe537f873d538666d3f005ff1",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T07/prior-review-round1/round-1/decision-envelope.json",
+      "bytes": 17750,
+      "public_sha256": "90dc819f3638680f80a3504b00e45589d3fe29ed15fd3ae5e5af843e3bcb38f2",
+      "raw_sha256": "8f4b64407d9142363bb54d7ff1f753c5f022910c52eb4ca7e80c338f43cd946a",
+      "derived": true,
+      "replacements": 9,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T07/prior-review-round1/round-1/decision.json",
+      "bytes": 7452,
+      "public_sha256": "6eb4bcaae8a123aa6e62260bedd150f6798e90a64223d31d46200e3e5c834c82",
+      "raw_sha256": "6eb4bcaae8a123aa6e62260bedd150f6798e90a64223d31d46200e3e5c834c82",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T07/prior-review-round1/round-1/review-summary.json",
+      "bytes": 607,
+      "public_sha256": "451a7661c71f8742d4dd6843d1174a1994c522d00618b5a269097eb0f2a83625",
+      "raw_sha256": "451a7661c71f8742d4dd6843d1174a1994c522d00618b5a269097eb0f2a83625",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T07/prior-review-round1/round-1/run-record.json",
+      "bytes": 1646,
+      "public_sha256": "8d92694b3a86f48cb25e45748653899a182bb0705cff23e203f991803d70e0cc",
+      "raw_sha256": "c778abd420fc756c9714ae53e074b87811be7ded829fdaab359aa4f8452bace1",
+      "derived": true,
+      "replacements": 7,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T07/prior-review-round2/finding-resolution.json",
+      "bytes": 1752,
+      "public_sha256": "387028b8c0ce14e36de96fda9ee78062440f3cc44bdff2a6a42e539ee869d1d2",
+      "raw_sha256": "387028b8c0ce14e36de96fda9ee78062440f3cc44bdff2a6a42e539ee869d1d2",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T07/prior-review-round2/round-2/decision-envelope.json",
+      "bytes": 16846,
+      "public_sha256": "f2ede77a44ea3eae56bf09f7cce1625c768f1565fbfd9c97c85d1e531a2433a4",
+      "raw_sha256": "ea5250128267899a68c145335fe18875fff060081e93c0dc6247aa2281055543",
+      "derived": true,
+      "replacements": 9,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T07/prior-review-round2/round-2/decision.json",
+      "bytes": 7658,
+      "public_sha256": "0bb71e35118c5c90610c3e3e68b460df47d9e16df8c35ee2e65059bf38807a82",
+      "raw_sha256": "0bb71e35118c5c90610c3e3e68b460df47d9e16df8c35ee2e65059bf38807a82",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T07/prior-review-round2/round-2/review-summary.json",
+      "bytes": 607,
+      "public_sha256": "79d7b4e0b4189fd69024de3ae4692ad5d296a8cce8e18246fe53077a8b80a955",
+      "raw_sha256": "79d7b4e0b4189fd69024de3ae4692ad5d296a8cce8e18246fe53077a8b80a955",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T07/prior-review-round2/round-2/run-record.json",
+      "bytes": 1646,
+      "public_sha256": "1e13bb8bc271c4390f2a505693176a7a92347a03f523e926f3e10dbddcfb5518",
+      "raw_sha256": "569becf55b000ca2b8ffe318bdefaa1026cca969460ab1a70a0d568946ea10c1",
+      "derived": true,
+      "replacements": 7,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T07/prior-review/finding-resolution.json",
+      "bytes": 1626,
+      "public_sha256": "b4c9e01eb2bb56a5aec26abefd5fd3506b45bd6e6259fef203fb4b393e7d4ead",
+      "raw_sha256": "b4c9e01eb2bb56a5aec26abefd5fd3506b45bd6e6259fef203fb4b393e7d4ead",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T07/prior-review/round-3/decision-envelope.json",
+      "bytes": 16895,
+      "public_sha256": "2bbb06eb2a82b466a0b735c044a31f5aeac3472d2610f6bb26577cf08a1f81de",
+      "raw_sha256": "b33f500c5e4429111e114a722463a77f59b0d7a024e46c586d251bd2a3811734",
+      "derived": true,
+      "replacements": 9,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T07/prior-review/round-3/decision.json",
+      "bytes": 8489,
+      "public_sha256": "a6654f94161d585c20a51e8e30603a2124ba0d5d0f078590d8dd689b12d64d56",
+      "raw_sha256": "a6654f94161d585c20a51e8e30603a2124ba0d5d0f078590d8dd689b12d64d56",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T07/prior-review/round-3/review-summary.json",
+      "bytes": 607,
+      "public_sha256": "7e7662a820566da02ebd6090ebd1fbdcbd6a8fdd23a3199e9523953e3ebec161",
+      "raw_sha256": "7e7662a820566da02ebd6090ebd1fbdcbd6a8fdd23a3199e9523953e3ebec161",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T07/prior-review/round-3/run-record.json",
+      "bytes": 1647,
+      "public_sha256": "f7927e91ff9897d94041db1065c54502697d485a1c6d4c50799bd60b80e94eaa",
+      "raw_sha256": "e10d1317f841b42d5eb8783964c290a8a8a56c63c8cf6dc48414706327f398bc",
+      "derived": true,
+      "replacements": 7,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T07/round-1-attempt1-network-invalid/decision-envelope.json",
+      "bytes": 5069,
+      "public_sha256": "662e210cf9831d76d1259077bc537070b99129da4915712c13c47a9e4276e891",
+      "raw_sha256": "4708fa1293a78099076d129661e2ca9e6147851b438ef563615de3449359b4e7",
+      "derived": true,
+      "replacements": 9,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T07/round-1-attempt1-network-invalid/review-summary.json",
+      "bytes": 700,
+      "public_sha256": "169690e72816aa7077258e7e0650282dbbad714b39e8bffbbdcce9f77fcf042a",
+      "raw_sha256": "169690e72816aa7077258e7e0650282dbbad714b39e8bffbbdcce9f77fcf042a",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T07/round-1-attempt1-network-invalid/run-record.json",
+      "bytes": 1645,
+      "public_sha256": "2e5e9a0dc82f5d234ee2ac5eee086ff80ff809fea043a2bcd1aa6b9ec0de4f49",
+      "raw_sha256": "45c2b579705e5dc1facf65bcd61c0c001724928259ae8187196c96edb44406b2",
+      "derived": true,
+      "replacements": 7,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T07/round-1-attempt1-network-invalid/run/brief-render.json",
+      "bytes": 1158,
+      "public_sha256": "638cb7a0974a71576a6986cd9176abf7564a232ba3866c54918067692cb00988",
+      "raw_sha256": "61bc9b4e6169fe7ea8550106ce8ee967ade9ada8741f5df1c75bbccd49075c9e",
+      "derived": true,
+      "replacements": 2,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T07/round-1-attempt1-network-invalid/run/brief.md",
+      "bytes": 6728,
+      "public_sha256": "8f964bb37d69ebd4de196b139cf3a3fabc06d45cff7ede67d6e1f56ea726e15a",
+      "raw_sha256": "516e5b2a8fc6cc45c9731fbfdf37b94d5cb2be25250cdb5cc163063fe2b25141",
+      "derived": true,
+      "replacements": 1,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T07/round-1-attempt1-network-invalid/seat2-review.stderr.txt",
+      "bytes": 86,
+      "public_sha256": "57eda5b64dca061848db9f771cd6022fa0f2293bd9756f54a16afd2531fb46c8",
+      "raw_sha256": "57eda5b64dca061848db9f771cd6022fa0f2293bd9756f54a16afd2531fb46c8",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T07/round-1-attempt1-network-invalid/seat2-review.stdout.txt",
+      "bytes": 1302,
+      "public_sha256": "33c162fc566ed8d72254709c6378221d524e0d59c4d1758f948163528e7e94ee",
+      "raw_sha256": "33c162fc566ed8d72254709c6378221d524e0d59c4d1758f948163528e7e94ee",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T07/round-1-attempt2-max-turns-invalid/decision-envelope.json",
+      "bytes": 5112,
+      "public_sha256": "15983dce0a119663b716f0ddb45c1da1fa297bfd2f86681abb6fd73c80f16313",
+      "raw_sha256": "5bf309b4b15beb29559ed0d1db94e36992cb60ff3d835ccf988bb939b1f7d12b",
+      "derived": true,
+      "replacements": 9,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T07/round-1-attempt2-max-turns-invalid/review-summary.json",
+      "bytes": 698,
+      "public_sha256": "ccae230512fbb1ac6bb46d45931cd9847d63b58f42fba81bae46480a5604c7a2",
+      "raw_sha256": "ccae230512fbb1ac6bb46d45931cd9847d63b58f42fba81bae46480a5604c7a2",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T07/round-1-attempt2-max-turns-invalid/run-record.json",
+      "bytes": 1646,
+      "public_sha256": "7418ed1fc0dfae7fb8091c80fa522f7c6f38c21698e10c41ee75ea2f9c4afa77",
+      "raw_sha256": "b2643a61e0e42d7e4f3937d049b276750c38e68148a59e0b6fbec78cb11bc69a",
+      "derived": true,
+      "replacements": 7,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T07/round-1-attempt2-max-turns-invalid/run/brief-render.json",
+      "bytes": 1158,
+      "public_sha256": "764e0c84a4fa83d284e2615eb9422fca3cc4d23514a0447d6186313df0d9d21c",
+      "raw_sha256": "4d3b587478958a0a80fc9e9d61ab2b121fe2a04a65ca95012e89a9891342ea17",
+      "derived": true,
+      "replacements": 2,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T07/round-1-attempt2-max-turns-invalid/run/brief.md",
+      "bytes": 6728,
+      "public_sha256": "8f964bb37d69ebd4de196b139cf3a3fabc06d45cff7ede67d6e1f56ea726e15a",
+      "raw_sha256": "516e5b2a8fc6cc45c9731fbfdf37b94d5cb2be25250cdb5cc163063fe2b25141",
+      "derived": true,
+      "replacements": 1,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T07/round-1-attempt2-max-turns-invalid/seat2-review.stderr.txt",
+      "bytes": 529,
+      "public_sha256": "7fdc371839949a10dcae1ef95f47ff07e76643d05b75b60617dd1163e9730c8c",
+      "raw_sha256": "7fdc371839949a10dcae1ef95f47ff07e76643d05b75b60617dd1163e9730c8c",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T07/round-1-attempt2-max-turns-invalid/seat2-review.stdout.txt",
+      "bytes": 1645,
+      "public_sha256": "8e3ebe12c001fcedbfdc233e0c76c639a07be18c8429933d7899a9485ce06992",
+      "raw_sha256": "8e3ebe12c001fcedbfdc233e0c76c639a07be18c8429933d7899a9485ce06992",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T07/round-1/decision-envelope.json",
+      "bytes": 17750,
+      "public_sha256": "90dc819f3638680f80a3504b00e45589d3fe29ed15fd3ae5e5af843e3bcb38f2",
+      "raw_sha256": "8f4b64407d9142363bb54d7ff1f753c5f022910c52eb4ca7e80c338f43cd946a",
+      "derived": true,
+      "replacements": 9,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T07/round-1/decision.json",
+      "bytes": 7452,
+      "public_sha256": "6eb4bcaae8a123aa6e62260bedd150f6798e90a64223d31d46200e3e5c834c82",
+      "raw_sha256": "6eb4bcaae8a123aa6e62260bedd150f6798e90a64223d31d46200e3e5c834c82",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T07/round-1/review-summary.json",
+      "bytes": 607,
+      "public_sha256": "451a7661c71f8742d4dd6843d1174a1994c522d00618b5a269097eb0f2a83625",
+      "raw_sha256": "451a7661c71f8742d4dd6843d1174a1994c522d00618b5a269097eb0f2a83625",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T07/round-1/run-record.json",
+      "bytes": 1646,
+      "public_sha256": "8d92694b3a86f48cb25e45748653899a182bb0705cff23e203f991803d70e0cc",
+      "raw_sha256": "c778abd420fc756c9714ae53e074b87811be7ded829fdaab359aa4f8452bace1",
+      "derived": true,
+      "replacements": 7,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T07/round-1/run/brief-render.json",
+      "bytes": 1158,
+      "public_sha256": "8c7cd1ce6fe733c1aa51980adc3bfda96fd89e6e4db1fa3d662e8096550c85a8",
+      "raw_sha256": "dc5bb06297b1949ecd99d0ad3c4839ca3cc4b73ad48e66253f53f165c495e84c",
+      "derived": true,
+      "replacements": 2,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T07/round-1/run/brief.md",
+      "bytes": 7177,
+      "public_sha256": "0faae80740e6795c7de99a0cec7c6c73065d25807089575da1d949f10f2a627d",
+      "raw_sha256": "d59839bb211433ec9f656bbf425a60ce22e7eca668aad0b5f073813c1248b579",
+      "derived": true,
+      "replacements": 1,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T07/round-1/seat2-review.stderr.txt",
+      "bytes": 529,
+      "public_sha256": "7fdc371839949a10dcae1ef95f47ff07e76643d05b75b60617dd1163e9730c8c",
+      "raw_sha256": "7fdc371839949a10dcae1ef95f47ff07e76643d05b75b60617dd1163e9730c8c",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T07/round-1/seat2-review.stdout.txt",
+      "bytes": 9395,
+      "public_sha256": "8734cb37763d6e1387ef1a4ddc279c0f1ba9fcac6c645d612cbf0374879bafe1",
+      "raw_sha256": "8734cb37763d6e1387ef1a4ddc279c0f1ba9fcac6c645d612cbf0374879bafe1",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T07/round-2/decision-envelope.json",
+      "bytes": 16846,
+      "public_sha256": "f2ede77a44ea3eae56bf09f7cce1625c768f1565fbfd9c97c85d1e531a2433a4",
+      "raw_sha256": "ea5250128267899a68c145335fe18875fff060081e93c0dc6247aa2281055543",
+      "derived": true,
+      "replacements": 9,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T07/round-2/decision.json",
+      "bytes": 7658,
+      "public_sha256": "0bb71e35118c5c90610c3e3e68b460df47d9e16df8c35ee2e65059bf38807a82",
+      "raw_sha256": "0bb71e35118c5c90610c3e3e68b460df47d9e16df8c35ee2e65059bf38807a82",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T07/round-2/review-summary.json",
+      "bytes": 607,
+      "public_sha256": "79d7b4e0b4189fd69024de3ae4692ad5d296a8cce8e18246fe53077a8b80a955",
+      "raw_sha256": "79d7b4e0b4189fd69024de3ae4692ad5d296a8cce8e18246fe53077a8b80a955",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T07/round-2/run-record.json",
+      "bytes": 1646,
+      "public_sha256": "1e13bb8bc271c4390f2a505693176a7a92347a03f523e926f3e10dbddcfb5518",
+      "raw_sha256": "569becf55b000ca2b8ffe318bdefaa1026cca969460ab1a70a0d568946ea10c1",
+      "derived": true,
+      "replacements": 7,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T07/round-2/run/brief-render.json",
+      "bytes": 1158,
+      "public_sha256": "228adad96c2079555afa67ad07b6f38dcaa8ed888566e359d1caece801a54736",
+      "raw_sha256": "b3de7a73a0b5614a03fe6053dbd3b120c844788274e9659afeed7a7ac015dc5f",
+      "derived": true,
+      "replacements": 2,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T07/round-2/run/brief.md",
+      "bytes": 7177,
+      "public_sha256": "e2e2e77c5f0f7918d0ca295a7278228ed63d2e6211b51da313a4c60fac5c1e0a",
+      "raw_sha256": "5e09fe268df111f54e69c848eef8141a53c70fe4d13dbc125c5dc18b97bdada2",
+      "derived": true,
+      "replacements": 1,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T07/round-2/seat2-review.stderr.txt",
+      "bytes": 529,
+      "public_sha256": "7fdc371839949a10dcae1ef95f47ff07e76643d05b75b60617dd1163e9730c8c",
+      "raw_sha256": "7fdc371839949a10dcae1ef95f47ff07e76643d05b75b60617dd1163e9730c8c",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T07/round-2/seat2-review.stdout.txt",
+      "bytes": 9547,
+      "public_sha256": "7392318fec76f61dcba03593b61fbb07ae79a3a83e405aedc8ba7893d4c0b94f",
+      "raw_sha256": "7392318fec76f61dcba03593b61fbb07ae79a3a83e405aedc8ba7893d4c0b94f",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T07/round-3/decision-envelope.json",
+      "bytes": 16895,
+      "public_sha256": "2bbb06eb2a82b466a0b735c044a31f5aeac3472d2610f6bb26577cf08a1f81de",
+      "raw_sha256": "b33f500c5e4429111e114a722463a77f59b0d7a024e46c586d251bd2a3811734",
+      "derived": true,
+      "replacements": 9,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T07/round-3/decision.json",
+      "bytes": 8489,
+      "public_sha256": "a6654f94161d585c20a51e8e30603a2124ba0d5d0f078590d8dd689b12d64d56",
+      "raw_sha256": "a6654f94161d585c20a51e8e30603a2124ba0d5d0f078590d8dd689b12d64d56",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T07/round-3/review-summary.json",
+      "bytes": 607,
+      "public_sha256": "7e7662a820566da02ebd6090ebd1fbdcbd6a8fdd23a3199e9523953e3ebec161",
+      "raw_sha256": "7e7662a820566da02ebd6090ebd1fbdcbd6a8fdd23a3199e9523953e3ebec161",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T07/round-3/run-record.json",
+      "bytes": 1647,
+      "public_sha256": "f7927e91ff9897d94041db1065c54502697d485a1c6d4c50799bd60b80e94eaa",
+      "raw_sha256": "e10d1317f841b42d5eb8783964c290a8a8a56c63c8cf6dc48414706327f398bc",
+      "derived": true,
+      "replacements": 7,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T07/round-3/run/brief-render.json",
+      "bytes": 1158,
+      "public_sha256": "7078c207e0a0574448ccdef02f46c66396f10472a3aca0998f8c6432f82bc65d",
+      "raw_sha256": "aa4e911f7e3bcdca4bce4ccde37b6932395c1222af80573671c21075c5ecfafd",
+      "derived": true,
+      "replacements": 2,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T07/round-3/run/brief.md",
+      "bytes": 7177,
+      "public_sha256": "850e6058dd81325b97323629a2eb27bc190bf2df985fa1e44bd2166a3aa1a229",
+      "raw_sha256": "60bc44c80a73dbbc20fc5d81e5cab5604c0620fb9b245196f5989390358c7023",
+      "derived": true,
+      "replacements": 1,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T07/round-3/seat2-review.stderr.txt",
+      "bytes": 529,
+      "public_sha256": "7fdc371839949a10dcae1ef95f47ff07e76643d05b75b60617dd1163e9730c8c",
+      "raw_sha256": "7fdc371839949a10dcae1ef95f47ff07e76643d05b75b60617dd1163e9730c8c",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T07/round-3/seat2-review.stdout.txt",
+      "bytes": 10351,
+      "public_sha256": "ad0852460e94d946851d92ba4deb07b383957e788b2435ac7e7b0492ac5928d5",
+      "raw_sha256": "ad0852460e94d946851d92ba4deb07b383957e788b2435ac7e7b0492ac5928d5",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T07/round-4/decision-envelope.json",
+      "bytes": 16478,
+      "public_sha256": "3e13084207459f2e69a2a8e3ba0adcde21a94afb01fb815a6c765833673fdddd",
+      "raw_sha256": "05c86a085794fcdba9b13386d8d2e3d4bcc2c6cc36e40f97d3c3750e2acc0de6",
+      "derived": true,
+      "replacements": 9,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T07/round-4/decision.json",
+      "bytes": 7962,
+      "public_sha256": "21cba96417b703699ef283993aa5efe87a7ab7027003f4c3673c9f6b4f0666ba",
+      "raw_sha256": "21cba96417b703699ef283993aa5efe87a7ab7027003f4c3673c9f6b4f0666ba",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T07/round-4/review-summary.json",
+      "bytes": 600,
+      "public_sha256": "0c0f537f9202686d0e58abfbfbd1edff3956f86a3265abcc657edd9655fdf4c9",
+      "raw_sha256": "0c0f537f9202686d0e58abfbfbd1edff3956f86a3265abcc657edd9655fdf4c9",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T07/round-4/run-record.json",
+      "bytes": 1646,
+      "public_sha256": "ff8c19db03b83093e484486481acbea782e89360823502f6107f4d04c08d50c1",
+      "raw_sha256": "72865c79ce426dc77c3c8891ff22b264e99b92ac68cc2d33550a00638460344a",
+      "derived": true,
+      "replacements": 7,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T07/round-4/run/brief-render.json",
+      "bytes": 1158,
+      "public_sha256": "27bc8b73181d587acfae5f7a8ad8394b09631f1995f2d88a10ce9e4617e66628",
+      "raw_sha256": "5807538ffda53da60d15982539c02d4f442b15bb6d4c9e426b6b043171e35f7f",
+      "derived": true,
+      "replacements": 2,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T07/round-4/run/brief.md",
+      "bytes": 7177,
+      "public_sha256": "2db956440fbaf1ca9bc6fb41d4abc4d14668222fa7a38389d785566f9387aa75",
+      "raw_sha256": "c8f50e78054a75433e7259c7689493ade196165c5eccf332cf24783e6978f725",
+      "derived": true,
+      "replacements": 1,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T07/round-4/seat2-review.stderr.txt",
+      "bytes": 529,
+      "public_sha256": "7fdc371839949a10dcae1ef95f47ff07e76643d05b75b60617dd1163e9730c8c",
+      "raw_sha256": "7fdc371839949a10dcae1ef95f47ff07e76643d05b75b60617dd1163e9730c8c",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T07/round-4/seat2-review.stdout.txt",
+      "bytes": 9835,
+      "public_sha256": "1c63b224f794d0222454bc0526eb5ad29b891aace6f2ede15e785a38351eb38c",
+      "raw_sha256": "1c63b224f794d0222454bc0526eb5ad29b891aace6f2ede15e785a38351eb38c",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T08/EXECUTE-BLOCKED-CHECK.json",
+      "bytes": 4108,
+      "public_sha256": "5757ef7bedb390f78809b4b42a9a646db5aedc139b529429c92590a62b191035",
+      "raw_sha256": "18a0dc79fe2a5041aeb19dfad51e04efa8b40e5a981cb2c0e5a1110412f21875",
+      "derived": true,
+      "replacements": 6,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T08/NEGATIVE-TESTS.json",
+      "bytes": 2463,
+      "public_sha256": "d780165e53bcb9ee9a5e9ce112fd486b2c032a79e1244a0794784e8ebe94ec03",
+      "raw_sha256": "528ad3fb51b6c0bec668c7769f53cb4c328eca108d7d8ea88e73f4929e53d46f",
+      "derived": true,
+      "replacements": 2,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T08/PACKAGE-READINESS.json",
+      "bytes": 3534,
+      "public_sha256": "5f8f1ae10ebacf9949870c3e41380969e2b6f9edcfc431e01e46769eafd3ad87",
+      "raw_sha256": "5f8f1ae10ebacf9949870c3e41380969e2b6f9edcfc431e01e46769eafd3ad87",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T08/execute-blocked.out.json",
+      "bytes": 23095,
+      "public_sha256": "d29d2fad20c78e2583adaea2e8a4fb24dc5e0458a01d8d4f00d62467649d94be",
+      "raw_sha256": "e77abc719b024f6b61fb19494e8f82f6fd54f4bef59a0a76ae60ac2a3f9660e8",
+      "derived": true,
+      "replacements": 3,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T08/execute-blocked/EXECUTE-BLOCKED-20261228T170504Z.json",
+      "bytes": 22933,
+      "public_sha256": "49c70000ddf0256de4f386b5b95f499099ace79582036a62f5429b7901bade27",
+      "raw_sha256": "54db1ee00d634e26dd80410cf226282db4ceb3989612c45a11f427ca0823a97d",
+      "derived": true,
+      "replacements": 2,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T08/execute-blocked/EXECUTE-BLOCKED-20261228T172132Z.json",
+      "bytes": 23156,
+      "public_sha256": "c9d0b06ba4a1d025573a9367d957a5c58518c988d1cc335e06bf14cd83e93d71",
+      "raw_sha256": "2c6712936ae1a120639db21642ab5208dce26b87331df524845c9498a9f8db29",
+      "derived": true,
+      "replacements": 2,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T08/execute-blocked/EXECUTE-BLOCKED-20261228T174941Z.json",
+      "bytes": 23393,
+      "public_sha256": "9142f0381f2cac10f2a5de0dcdfc8b7ec5b6ce1b9d1c73440fc93eed5d9d8878",
+      "raw_sha256": "f069cb6ddeb50d7576e4d5aad632b94de98c23ab882fef7373553d9ff42395d3",
+      "derived": true,
+      "replacements": 2,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T08/preflight-run.out.json",
+      "bytes": 23718,
+      "public_sha256": "d433087d2e9d3a9fd502faffc49098efb5e033024bb1c78ab15062ff976bba2b",
+      "raw_sha256": "d2581b040dfcf7dfca4a3ef4150407c473de8f0cdf52b928fdecf8b6eea9aba4",
+      "derived": true,
+      "replacements": 3,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T08/preflight/PREFLIGHT-20261228T170359Z.json",
+      "bytes": 23107,
+      "public_sha256": "59a83adda252c591a17354e3b1d1ce9296107ee835538a2944a692d755173ab1",
+      "raw_sha256": "f15d61a4b5144d3bc6eb3dfabde23dcb89183a1767ffdaf55342453a6175966b",
+      "derived": true,
+      "replacements": 2,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T08/preflight/PREFLIGHT-20261228T174938Z.json",
+      "bytes": 23568,
+      "public_sha256": "42c9d1ab3a83faf3052bcf9ea7ffc79f7d42f71a701ef109e59c74fdcb5b45df",
+      "raw_sha256": "3be9859637a83060148bed6bfbbe90ca7f66c5831d721afd6c3ff72ca128f254",
+      "derived": true,
+      "replacements": 2,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T08/preflight/PREFLIGHT-LATEST.json",
+      "bytes": 23568,
+      "public_sha256": "42c9d1ab3a83faf3052bcf9ea7ffc79f7d42f71a701ef109e59c74fdcb5b45df",
+      "raw_sha256": "3be9859637a83060148bed6bfbbe90ca7f66c5831d721afd6c3ff72ca128f254",
+      "derived": true,
+      "replacements": 2,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T09/P1-RECHECK-LATEST.json",
+      "bytes": 4532,
+      "public_sha256": "ed51aedd3fb7a542fd7226b524b49c1306964f4c724001501f206928114140ec",
+      "raw_sha256": "ed51aedd3fb7a542fd7226b524b49c1306964f4c724001501f206928114140ec",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T09/P1-RECHECK-LOG.jsonl",
+      "bytes": 7068,
+      "public_sha256": "2a1db552c668cebb0f4eb68d49f95f8c9b8d57e627e978bee07951ab4846f7f3",
+      "raw_sha256": "70628bde21eb131159d193604c958610051f695f8edd88cd1201796a4ba55882",
+      "derived": true,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T10/build-public-repo.out.json",
+      "bytes": 867,
+      "public_sha256": "450a8b4df3b143829141e14163fb4058ea81bf50022964ceacb2ba490f60a557",
+      "raw_sha256": "7e44b0b2aca8787942c96d99796fb518ab692b4cf7375e574a8d764eb3fe36e4",
+      "derived": true,
+      "replacements": 1,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T10/build-public-repo.stdout.txt",
+      "bytes": 895,
+      "public_sha256": "2b8b305df2df75aa9b2f2d1b232d1166ccc06aa95db15e0c09db89185c0e059b",
+      "raw_sha256": "7e44b0b2aca8787942c96d99796fb518ab692b4cf7375e574a8d764eb3fe36e4",
+      "derived": true,
+      "replacements": 1,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/subject/C1_TRIAL-EXCERPT.json",
+      "bytes": 1155,
+      "public_sha256": "a5628dbc3a33be85823bde3dc6f389ebdf8b2fe49271df22eae4b52753a37dd9",
+      "raw_sha256": "db92a1b939f2faea2f8e93441daa51fcfb29c5e6406788d95068100c5f8c0636",
+      "derived": true,
+      "replacements": 1,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/subject/C2_MANIFEST-REFERENCE.md",
+      "bytes": 422,
+      "public_sha256": "44b1dd57a3abb87f3900dd76fa9fd51e92e9d29e7eccf4cac20aec1ed2f6a911",
+      "raw_sha256": "e1b284b3fad5f034a848bc01d1fa2f4f37106f59c2b42adcdfb65bf33390f185",
+      "derived": true,
+      "replacements": 1,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/subject/C3_AES-PINS-EXCERPT.json",
+      "bytes": 1137,
+      "public_sha256": "488de248c11fb014157dc1eaa8c0b78733a7a2b53f09b84d2301d330e3ba5cbc",
+      "raw_sha256": "7872bc3fbe26c36e461602e18114a8aade416e5aa85f181bdc19ace9d308c459",
+      "derived": true,
+      "replacements": 1,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/subject/SUBJECT-FINGERPRINT.json",
+      "bytes": 316,
+      "public_sha256": "51e2774c497117ba6b6aa900e1f86f38a26eb6d8e899730ede3783b66fe53279",
+      "raw_sha256": "51e2774c497117ba6b6aa900e1f86f38a26eb6d8e899730ede3783b66fe53279",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/subject/SUBJECT-MANIFEST.json",
+      "bytes": 668,
+      "public_sha256": "a5597dc1f9b5cee899b7b6aea7e2e29bc31a98fabcb6f69625a9d7f15f04066c",
+      "raw_sha256": "a5597dc1f9b5cee899b7b6aea7e2e29bc31a98fabcb6f69625a9d7f15f04066c",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/subject/SUBJECT.md",
+      "bytes": 1257,
+      "public_sha256": "cb37b9a545cba6fb317eba6a7c9d0e6c9dea1b7a33d9b198bc3ee453acbb35f7",
+      "raw_sha256": "cb37b9a545cba6fb317eba6a7c9d0e6c9dea1b7a33d9b198bc3ee453acbb35f7",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/harness/__init__.py",
+      "bytes": 77,
+      "public_sha256": "9e6e330a5adcb26df4cf514e2001e949a58bffb7610507b1ffa276aafcf0c0da",
+      "raw_sha256": "9e6e330a5adcb26df4cf514e2001e949a58bffb7610507b1ffa276aafcf0c0da",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/harness/apply_t06_evidence_corrections.py",
+      "bytes": 9737,
+      "public_sha256": "90ff85c3cad35d6247829eedaa2dda2cfcac265dd7dfb13e270e6ec2b8f69a9d",
+      "raw_sha256": "90ff85c3cad35d6247829eedaa2dda2cfcac265dd7dfb13e270e6ec2b8f69a9d",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/harness/apply_t07_round1_fixes.py",
+      "bytes": 8119,
+      "public_sha256": "273db949afed9f4e8340cb0217f786614dd2f70e8abc2d9fa06dc25e902f23ca",
+      "raw_sha256": "273db949afed9f4e8340cb0217f786614dd2f70e8abc2d9fa06dc25e902f23ca",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/harness/build_aes_plan.py",
+      "bytes": 1230,
+      "public_sha256": "d76cd44c311356c26891c4f595ac232133847d8eb0865921bddcc15cf9962daf",
+      "raw_sha256": "d76cd44c311356c26891c4f595ac232133847d8eb0865921bddcc15cf9962daf",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/harness/build_public_repo.py",
+      "bytes": 20176,
+      "public_sha256": "df2464d9895c8a739e8d9b5b755857a8f15b8dc614c08baf7b61d70267fd5786",
+      "raw_sha256": "18dc0eadf913c83ef3ce75237664bde48d24e372a1ec45b1dad039dd50dff3d0",
+      "derived": true,
+      "replacements": 2,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/harness/build_subject.py",
+      "bytes": 4976,
+      "public_sha256": "15fce98ba9ab0ccaaa255597e402928c7b70b89b3447f26ca18a428e84797091",
+      "raw_sha256": "9b5d5b7ba26778d2ee19dfd51840ef829da299eda286b76e66fc26582dd2f279",
+      "derived": true,
+      "replacements": 1,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/harness/capture_t08_readiness.py",
+      "bytes": 6210,
+      "public_sha256": "13d71ce0cba0098fb7a8cd5b8e8b6ef6a60fb87d45876a02e48c94d516181b61",
+      "raw_sha256": "13d71ce0cba0098fb7a8cd5b8e8b6ef6a60fb87d45876a02e48c94d516181b61",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/harness/checker_common.py",
+      "bytes": 12529,
+      "public_sha256": "7b5e490abcd4a996846fb289939072877cfb65dab98e342b3158b4954c0bd64b",
+      "raw_sha256": "7b5e490abcd4a996846fb289939072877cfb65dab98e342b3158b4954c0bd64b",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/harness/checker_diff.py",
+      "bytes": 4576,
+      "public_sha256": "42e8cb8cc8dcc9aae04b555833ef197a83f3c772a3973c85ea3eb23de69cc881",
+      "raw_sha256": "42e8cb8cc8dcc9aae04b555833ef197a83f3c772a3973c85ea3eb23de69cc881",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/harness/common.py",
+      "bytes": 13678,
+      "public_sha256": "9944e5f2e9ca09b58140250742248201528bb225a93277f681f8bcc6a49db330",
+      "raw_sha256": "9944e5f2e9ca09b58140250742248201528bb225a93277f681f8bcc6a49db330",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/harness/continuation_20261229.py",
+      "bytes": 7269,
+      "public_sha256": "2b542138a3cdff9dbb8c0808cb7a2ef13f0699f68eab2b3e51872d99cdf8ff6b",
+      "raw_sha256": "2b542138a3cdff9dbb8c0808cb7a2ef13f0699f68eab2b3e51872d99cdf8ff6b",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/harness/finalize_checker_tasks.py",
+      "bytes": 16437,
+      "public_sha256": "fb2dd3413105dbc384f8645a947b046db6aee6481b052df0310585c40e330e4b",
+      "raw_sha256": "fb2dd3413105dbc384f8645a947b046db6aee6481b052df0310585c40e330e4b",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/harness/finalize_closeout_residuals.py",
+      "bytes": 25383,
+      "public_sha256": "88a8ca66ce76ff387735c6bed0222b5be70a54f84d281a0250fa038d5332a730",
+      "raw_sha256": "88a8ca66ce76ff387735c6bed0222b5be70a54f84d281a0250fa038d5332a730",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/harness/finalize_t03_dogfood.py",
+      "bytes": 10928,
+      "public_sha256": "c3b8075eed2e59514e565079c03aed217d375b5bc81c8bc9e6e592e7d56a4b91",
+      "raw_sha256": "c3b8075eed2e59514e565079c03aed217d375b5bc81c8bc9e6e592e7d56a4b91",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/harness/finalize_t04_l1.py",
+      "bytes": 7956,
+      "public_sha256": "9e117bd2d093471c9981ba51500b8177d274aca3acd3cad5dfcf0b310c18025e",
+      "raw_sha256": "9e117bd2d093471c9981ba51500b8177d274aca3acd3cad5dfcf0b310c18025e",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/harness/finalize_t06.py",
+      "bytes": 20056,
+      "public_sha256": "c7b5193c64a3b9ce485a85874db28320f03b6179c1482c400e83a791997cf3ce",
+      "raw_sha256": "c7b5193c64a3b9ce485a85874db28320f03b6179c1482c400e83a791997cf3ce",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/harness/p1_recheck.py",
+      "bytes": 5682,
+      "public_sha256": "1fd574463b0437df0d2715329e23b356a05276d8c59438a28be19c1d87d6d385",
+      "raw_sha256": "1fd574463b0437df0d2715329e23b356a05276d8c59438a28be19c1d87d6d385",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/harness/public_export_scan.py",
+      "bytes": 7638,
+      "public_sha256": "d339684644c20c52172f387ed71b28731e5f6d4b91e28c2094d56633a4559637",
+      "raw_sha256": "d339684644c20c52172f387ed71b28731e5f6d4b91e28c2094d56633a4559637",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/harness/publish_public_repo.py",
+      "bytes": 16602,
+      "public_sha256": "39a281dc6f9caf991dc31b6d9a08348f00531a802613a0274bddb2625877c86f",
+      "raw_sha256": "39a281dc6f9caf991dc31b6d9a08348f00531a802613a0274bddb2625877c86f",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/harness/rebuild_residual_packet.py",
+      "bytes": 3781,
+      "public_sha256": "b69a21e11bf187da01566803e78f269a703778eeaab6fdb276f71af52bd80ae4",
+      "raw_sha256": "b69a21e11bf187da01566803e78f269a703778eeaab6fdb276f71af52bd80ae4",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/harness/render_brief.py",
+      "bytes": 3740,
+      "public_sha256": "a8385472c5f4824b1c8043c0dbd0b5887b3ca971748ed4cc312c22682ad59dc3",
+      "raw_sha256": "a8385472c5f4824b1c8043c0dbd0b5887b3ca971748ed4cc312c22682ad59dc3",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/harness/run_seat2_direct.py",
+      "bytes": 7365,
+      "public_sha256": "4d5ea39f540d8c983742390f51633a41420ca145fcf2e6949b25e9e452d0126f",
+      "raw_sha256": "66672a31d497edd9256bb7236a9b168751e16b399657a07cae350fe2e2ae3c02",
+      "derived": true,
+      "replacements": 1,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/harness/run_seat2_orca.py",
+      "bytes": 15731,
+      "public_sha256": "f9b52b8ea5d2fb0e60e605abd648c7a7de2eab5077d2f8606511df82a99a4c24",
+      "raw_sha256": "df36d9a6dda15f5958fa8b2544395dfc2ad88c72e6df906e8c8c7debba9b3dc8",
+      "derived": true,
+      "replacements": 3,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/harness/run_t6_takeover.py",
+      "bytes": 13122,
+      "public_sha256": "15670070ef93854908f6e6fa36a798fcc16efb5936d07c99aa6b2c01541bd1b0",
+      "raw_sha256": "71d27c43e6fd495e2e50a7d9cfde5ea6de1625918d46201fa6c76cf930f74f5d",
+      "derived": true,
+      "replacements": 1,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/harness/seal_remote.py",
+      "bytes": 29425,
+      "public_sha256": "6eb0079ab76a9d5b8e3dfed21694675959792cfac2085051b2343a0e12284c03",
+      "raw_sha256": "36d886f8462b7f0642a065d2311ec1b10d47f17d3ce014d140213fa9d5d909fa",
+      "derived": true,
+      "replacements": 1,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/harness/seat2_orca_exec.ps1",
+      "bytes": 4070,
+      "public_sha256": "d50286cd437b912ef69fcdb214c8020d96d99551cb99c2012799f522cea3e6ff",
+      "raw_sha256": "7476908d0150b3829225a772963ae0f5ff57675d8d9add932327510e8d3b987c",
+      "derived": true,
+      "replacements": 1,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/harness/seat2_review.py",
+      "bytes": 26053,
+      "public_sha256": "87dc43e8a9237c3672070d6c6d88855558504f74905db2a038a3afcabdbe0671",
+      "raw_sha256": "07b90c3e32d9fcaaee7d6c60eb76439a1156312af72d39090c454c3b18eb0509",
+      "derived": true,
+      "replacements": 1,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/harness/t00_finalize.py",
+      "bytes": 4974,
+      "public_sha256": "f2ed45ef4f0ec3e6f274dbbf5d8203b588c1e73ec0fda18a7be9b56bda391d6f",
+      "raw_sha256": "f2ed45ef4f0ec3e6f274dbbf5d8203b588c1e73ec0fda18a7be9b56bda391d6f",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/harness/t00_readback.py",
+      "bytes": 17297,
+      "public_sha256": "6362020e9dc1b4ef3df6f6ee9503a81cb71a497c7258a22f34c688c6eac70a3a",
+      "raw_sha256": "6362020e9dc1b4ef3df6f6ee9503a81cb71a497c7258a22f34c688c6eac70a3a",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/harness/update_task.py",
+      "bytes": 4441,
+      "public_sha256": "5dfc93e7bd6c348832c368fdbee069331959e9c7120f3934d051dffb07bca901",
+      "raw_sha256": "5dfc93e7bd6c348832c368fdbee069331959e9c7120f3934d051dffb07bca901",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/seal/CONTENT-SEAL.json",
+      "bytes": 113092,
+      "public_sha256": "1b5cc5de5bbc619dde1445a91e42bb7e1857c976ab98d6a90d32cf507227556b",
+      "raw_sha256": "2e01fca3da812d0bbf5c135cae5a13481b6f0fe101fb8b23b731dcf60d077ea6",
+      "derived": true,
+      "replacements": 10,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/seal/POST-PUSH-ATTESTATION.json",
+      "bytes": 2541,
+      "public_sha256": "c380cd544f188b84b83c6a51c76032b369548eeac4cfef2f1b5754efc85a78fb",
+      "raw_sha256": "c380cd544f188b84b83c6a51c76032b369548eeac4cfef2f1b5754efc85a78fb",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/seal/REMOTE-MANIFEST.sha256",
+      "bytes": 40043,
+      "public_sha256": "b2f8115413c13fe19ac13ab30b339fc9445fd4d76ccdd93c53ebf51a780a4b2e",
+      "raw_sha256": "b2f8115413c13fe19ac13ab30b339fc9445fd4d76ccdd93c53ebf51a780a4b2e",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/seal/REMOTE-READBACK.json",
+      "bytes": 1364,
+      "public_sha256": "61aebf4ab35869dc4544e18743d2bec2d9dc78f286ebb8fbaa0bf6a9e64fdbfb",
+      "raw_sha256": "61aebf4ab35869dc4544e18743d2bec2d9dc78f286ebb8fbaa0bf6a9e64fdbfb",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/seal/RESTORE-DRILL.json",
+      "bytes": 3195,
+      "public_sha256": "f3fb484c637ec6ea15be780736cab391dce6e0fd341c9b86dafc844287c2be5f",
+      "raw_sha256": "f3fb484c637ec6ea15be780736cab391dce6e0fd341c9b86dafc844287c2be5f",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/seal/SEAL-BUILD-RESULT.json",
+      "bytes": 118816,
+      "public_sha256": "3de41561262ccb17c04cc0c5235336f4de5aa728120ac538296633ffbdf85b12",
+      "raw_sha256": "e1c1703d01d3cf518a28c9b091fec15ccb4621074a1631f8bd81f1067be1b86f",
+      "derived": true,
+      "replacements": 1,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/seal/SECRET-SCAN.json",
+      "bytes": 311,
+      "public_sha256": "ad3eff51842b85062ea252f1e16a07d75cb88b45d25c5c7bc351c15dfc43b93b",
+      "raw_sha256": "ad3eff51842b85062ea252f1e16a07d75cb88b45d25c5c7bc351c15dfc43b93b",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/tests/test_checker_common.py",
+      "bytes": 5853,
+      "public_sha256": "eadd460ca0d3d01da974ec77816feb7a52b05165fc9f58264e9d35ea908a0d88",
+      "raw_sha256": "eadd460ca0d3d01da974ec77816feb7a52b05165fc9f58264e9d35ea908a0d88",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/tests/test_public_export_scanner.py",
+      "bytes": 2552,
+      "public_sha256": "d608084c05da1456f1c472c949df5e4bd2a361ac04c3278577f2ccf1000dc317",
+      "raw_sha256": "d608084c05da1456f1c472c949df5e4bd2a361ac04c3278577f2ccf1000dc317",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/tests/test_residual_append_package.py",
+      "bytes": 8566,
+      "public_sha256": "4b48a0eb285df7d438bbdd0246ee399b2e4c8232ea88b888b1064372aa4ced95",
+      "raw_sha256": "4b48a0eb285df7d438bbdd0246ee399b2e4c8232ea88b888b1064372aa4ced95",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/tests/test_seal_manifest_binding.py",
+      "bytes": 3731,
+      "public_sha256": "263552a71dc90c85a59e1633e9ca3e03eaaca88f1b1df09dff6e104bc3c47a00",
+      "raw_sha256": "263552a71dc90c85a59e1633e9ca3e03eaaca88f1b1df09dff6e104bc3c47a00",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/tests/test_t00_readback_consistency.py",
+      "bytes": 2738,
+      "public_sha256": "b05838d0172010de8fb2a92ce057237d436ff35ed9516bde1cd19c8c64ee8fa1",
+      "raw_sha256": "b05838d0172010de8fb2a92ce057237d436ff35ed9516bde1cd19c8c64ee8fa1",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "fleet/l1l2-lite/.gitignore",
+      "bytes": 152,
+      "public_sha256": "091d668b8f7438fb854d30747b5149a85bc97456bdce23fda0882d5eb7203f8b",
+      "raw_sha256": "091d668b8f7438fb854d30747b5149a85bc97456bdce23fda0882d5eb7203f8b",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "fleet/l1l2-lite/L1-MAIN-ENTRY.md",
+      "bytes": 1669,
+      "public_sha256": "dbb1c4ff5d41168d1d20e5b5d7a8bb8983a371d14db02720aa13bc26c4fd147e",
+      "raw_sha256": "dbb1c4ff5d41168d1d20e5b5d7a8bb8983a371d14db02720aa13bc26c4fd147e",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "fleet/l1l2-lite/L2-DISPATCH-RULES.md",
+      "bytes": 2437,
+      "public_sha256": "a306ff7ae176ba9ace394624369e59a8587b564cfb7317fc65323582cf1e7725",
+      "raw_sha256": "a306ff7ae176ba9ace394624369e59a8587b564cfb7317fc65323582cf1e7725",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "fleet/l1l2-lite/L3-CHECKER-CONTRACT.md",
+      "bytes": 2814,
+      "public_sha256": "347fb41a289e814ac6d259af38a1383fab63ddd61bfeff158defd29e50599db4",
+      "raw_sha256": "347fb41a289e814ac6d259af38a1383fab63ddd61bfeff158defd29e50599db4",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "fleet/l1l2-lite/README.md",
+      "bytes": 2506,
+      "public_sha256": "e62bb5d12d02fedb75e05f62409b9e4e36e015cdbb535d1cecd6087b24b52f38",
+      "raw_sha256": "828c62afca181f7745f19422f7c22495577aff905548ef65d69f23e634a14b3a",
+      "derived": true,
+      "replacements": 1,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "fleet/l1l2-lite/dispatches/WO-AES-L3-CHECK-001.json",
+      "bytes": 1660,
+      "public_sha256": "5c651bd519f26f4b5c3e36bc0c46c63da15f60b868e51e48a5128b4e719bf017",
+      "raw_sha256": "af53d2aeb9e1c8b7aec881c87668839bff312696fed959ecc3e1c144c7806a58",
+      "derived": true,
+      "replacements": 1,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "fleet/l1l2-lite/dogfood/L2-DOGFOOD-RECEIPT.json",
+      "bytes": 7308,
+      "public_sha256": "de8e5fc764686b0711b0dd1dd57094146ea3e9102935deda506fd8383b33551b",
+      "raw_sha256": "8204a9001eeeb9229a56895cb183543daadf5b4a1eddfefb0b152970a206699c",
+      "derived": true,
+      "replacements": 13,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "fleet/l1l2-lite/dogfood/TOUCH-LOG.json",
+      "bytes": 1613,
+      "public_sha256": "80c528382ac84e60b1ce778b3460e13403b0fd4c159b37daed399d8250cdffbe",
+      "raw_sha256": "23b97c4557e1ef9ea0dc525967a88e533095830121c1be25270c69f9dd3a4cb1",
+      "derived": true,
+      "replacements": 2,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "fleet/l1l2-lite/dogfood/WO-AES-L3-CHECK-001.json",
+      "bytes": 1356,
+      "public_sha256": "99535371c3e151346d504c09d7713061378c8c004a5cabdab427917c636eceab",
+      "raw_sha256": "061961e13310c31cd7a3ca2a542adef2e86986a401e687dc9cf38c39755f11de",
+      "derived": true,
+      "replacements": 1,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "fleet/l1l2-lite/dogfood/WO-AES-L3-CHECK-001.label.json",
+      "bytes": 760,
+      "public_sha256": "5fb1e938e5ab6ed2a2f97772afa35319660036f48d3e7d7de77d792900c1e61a",
+      "raw_sha256": "e80ec1138250ba8236b41c318f381041a997814a166bfc7739576ed525d4143b",
+      "derived": true,
+      "replacements": 1,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "fleet/l1l2-lite/l1l2.py",
+      "bytes": 24230,
+      "public_sha256": "545fb29427845fcfcebadef9a98eb829042d2b85d90213e34acef3c59f9d1699",
+      "raw_sha256": "545fb29427845fcfcebadef9a98eb829042d2b85d90213e34acef3c59f9d1699",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "fleet/l1l2-lite/omp-isolated-trial/README.md",
+      "bytes": 1998,
+      "public_sha256": "c785ea043b680d8361fea3ddd49f6cc6c71d4ae7093263432f3797b54bd8b81a",
+      "raw_sha256": "c785ea043b680d8361fea3ddd49f6cc6c71d4ae7093263432f3797b54bd8b81a",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "fleet/l1l2-lite/omp-isolated-trial/contract/FAKE-CONTRACT.json",
+      "bytes": 645,
+      "public_sha256": "7e0a53ca688f8adaaddb686faaad09b68a755c828b9fe1d10b0a6d09911082a2",
+      "raw_sha256": "7e0a53ca688f8adaaddb686faaad09b68a755c828b9fe1d10b0a6d09911082a2",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "fleet/l1l2-lite/omp-isolated-trial/contract/HANDOFF.schema.json",
+      "bytes": 1014,
+      "public_sha256": "e79e810556cc6f136098ebb0c1b618d206c220ca1047f1e030e7444df0e064f2",
+      "raw_sha256": "6ebf1ee7c6f17634807e41a2a38682ce8285e91af5fde149315d0473be26db76",
+      "derived": true,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "fleet/l1l2-lite/omp-isolated-trial/omp-config.yml",
+      "bytes": 55,
+      "public_sha256": "1f80b8caa4c6f43879ce433a977edf744f95cb8ae16a84966da988899e2c7e62",
+      "raw_sha256": "1f80b8caa4c6f43879ce433a977edf744f95cb8ae16a84966da988899e2c7e62",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "fleet/l1l2-lite/omp-isolated-trial/omp_headless_trial.py",
+      "bytes": 20691,
+      "public_sha256": "18cc7f4aa131b33e6b8d598d70826df573e9efbe50d5a472363c7de120443a80",
+      "raw_sha256": "18cc7f4aa131b33e6b8d598d70826df573e9efbe50d5a472363c7de120443a80",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "fleet/l1l2-lite/omp-isolated-trial/receipts/OMP-ISOLATED-TRIAL-RECEIPT.json",
+      "bytes": 5171,
+      "public_sha256": "f4a03924a5abd52bd5a2248e688e90888c7c92c2418ad9ed42f4fd10054930a4",
+      "raw_sha256": "2c8ca20abce20b7ef855139f5aa5bc09dc6a009cd2a4898f1f14766dd3881002",
+      "derived": true,
+      "replacements": 4,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "fleet/l1l2-lite/omp-isolated-trial/vendor/omp/package-lock.json",
+      "bytes": 41568,
+      "public_sha256": "333baa992e1779823224c1d1fcff70a205a0284b87250dde8af50c9f73d3224b",
+      "raw_sha256": "333baa992e1779823224c1d1fcff70a205a0284b87250dde8af50c9f73d3224b",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "fleet/l1l2-lite/omp-isolated-trial/vendor/omp/package.json",
+      "bytes": 91,
+      "public_sha256": "8f18326ece3a0d63fd47a462e3f4acbe60c6d4cc7956325cbdc8fff0abaac263",
+      "raw_sha256": "8f18326ece3a0d63fd47a462e3f4acbe60c6d4cc7956325cbdc8fff0abaac263",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "fleet/l1l2-lite/projection/CONFLICTS.jsonl",
+      "bytes": 6880,
+      "public_sha256": "994bc2a104f1f3d6ca47d741c0c35ecbcefb7f82dfe3d416992ecfa6f739eed7",
+      "raw_sha256": "de0a091cfa3f749dbbc0acf20fae27d72102c429a9314542de399ae9cede4ba1",
+      "derived": true,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "fleet/l1l2-lite/projection/COORDINATION.md",
+      "bytes": 4760,
+      "public_sha256": "1b61251c0fc9b2a128b34d2a3068c63695a26de9a6cc4a7c6e5a78aaa149b347",
+      "raw_sha256": "9ae9929ca0be4ffc3a2a28c792283396d37ec2ba9f5761bff2fd1330a8a08b52",
+      "derived": true,
+      "replacements": 1,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "fleet/l1l2-lite/projection/CURRENT.json",
+      "bytes": 665,
+      "public_sha256": "3292a21ce1914d5c98919fb412a863416738aa9f704608ee1de7f4fba0734cdd",
+      "raw_sha256": "182a47bfa1a6ebc2fea3321f0c7e6550580b2cae30d2e92f8c6f17e793e60115",
+      "derived": true,
+      "replacements": 1,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "fleet/l1l2-lite/projection/PROJECTION.digest.json",
+      "bytes": 676,
+      "public_sha256": "fd38216e2e2adaf9bc7c07cd39fb22f4bb13c2e6b8de875ce93d617b924f405a",
+      "raw_sha256": "fd38216e2e2adaf9bc7c07cd39fb22f4bb13c2e6b8de875ce93d617b924f405a",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "fleet/l1l2-lite/projection/PROJECTION.jsonl",
+      "bytes": 21901,
+      "public_sha256": "35865d9b877b15ce3c2fe147620964899a4b6f956cd90fa354592547c501dda2",
+      "raw_sha256": "35865d9b877b15ce3c2fe147620964899a4b6f956cd90fa354592547c501dda2",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "fleet/l1l2-lite/residual-append/CONTRACT.md",
+      "bytes": 1194,
+      "public_sha256": "f42ebcf94891adbab9e41d48eae68268ac0307067522d9838cab4a6341a54868",
+      "raw_sha256": "f42ebcf94891adbab9e41d48eae68268ac0307067522d9838cab4a6341a54868",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "fleet/l1l2-lite/residual-append/PACKET.json",
+      "bytes": 12609,
+      "public_sha256": "daf257f14b20e819afc9fda21c6cb1df707e2486cdcb5477a834508c85d63ec1",
+      "raw_sha256": "daf257f14b20e819afc9fda21c6cb1df707e2486cdcb5477a834508c85d63ec1",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "fleet/l1l2-lite/residual-append/PACKET.sha256",
+      "bytes": 66,
+      "public_sha256": "39bfe20db083e9666b746b021278dc99559466a0b340dbea4db1b99ce86e823d",
+      "raw_sha256": "39bfe20db083e9666b746b021278dc99559466a0b340dbea4db1b99ce86e823d",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "fleet/l1l2-lite/residual-append/README.md",
+      "bytes": 2632,
+      "public_sha256": "2beb25b9956fa92a78d816ea2b813f8806d6cc1a20f4a0a0d300cc956f0bd3d7",
+      "raw_sha256": "2beb25b9956fa92a78d816ea2b813f8806d6cc1a20f4a0a0d300cc956f0bd3d7",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "fleet/l1l2-lite/residual-append/scripts/append_residuals.py",
+      "bytes": 13477,
+      "public_sha256": "6964a5dfe4a82a6eafa95b94d7eac8ac66bb6792e4a97eabb0af30abeb412e82",
+      "raw_sha256": "6964a5dfe4a82a6eafa95b94d7eac8ac66bb6792e4a97eabb0af30abeb412e82",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "fleet/l1l2-lite/residual-append/scripts/p1_gate.py",
+      "bytes": 10657,
+      "public_sha256": "6fb262bf13a0f89089c09d08d862a94e37f69d61a449bf184853e03e6e907a37",
+      "raw_sha256": "0fa6f3a2f839ba92b697508b317d109b96860cf6dd5f0e5ef2367bf69b82981d",
+      "derived": true,
+      "replacements": 1,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "fleet/l1l2-lite/residual-append/scripts/preflight.py",
+      "bytes": 18451,
+      "public_sha256": "f52083d751e06d1e6264f92db11033dad895745afecc2d20dfb4709c624633de",
+      "raw_sha256": "f52083d751e06d1e6264f92db11033dad895745afecc2d20dfb4709c624633de",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "fleet/l1l2-lite/residual-append/scripts/shared_event.py",
+      "bytes": 3674,
+      "public_sha256": "22753396fb967d6f45036eecf18c9ac845fbbd800c29e699836535e08c0d531d",
+      "raw_sha256": "22753396fb967d6f45036eecf18c9ac845fbbd800c29e699836535e08c0d531d",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "fleet/l1l2-lite/state/dispatch-log.jsonl",
+      "bytes": 399,
+      "public_sha256": "df2c70bc32a2adf86df5e74fcb955a39f7ce305d54ab38d736af69454e80902d",
+      "raw_sha256": "f1ad648013741833f2bcf142f8d0a3ae30be3737258647be0354c6b3cc240731",
+      "derived": true,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "fleet/l1l2-lite/templates/CHECKER-BRIEF.template.md",
+      "bytes": 3448,
+      "public_sha256": "3017f699dba6e03ba4e8af344d2eb72a373be4e596b6f9ac4dd72a8d1d4a7225",
+      "raw_sha256": "3017f699dba6e03ba4e8af344d2eb72a373be4e596b6f9ac4dd72a8d1d4a7225",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "fleet/l1l2-lite/templates/CHECKER-DECISION.template.json",
+      "bytes": 685,
+      "public_sha256": "29bfd7a38f03a1a8c996143b4c89becd4e0d3498826e82b487b7e3eaca0da93f",
+      "raw_sha256": "29bfd7a38f03a1a8c996143b4c89becd4e0d3498826e82b487b7e3eaca0da93f",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "fleet/l1l2-lite/templates/DISPATCH-LABEL.template.json",
+      "bytes": 674,
+      "public_sha256": "48b4547f1d4008eb5216dc38a0dd18851e7ab6eb047f868f612f50470f520471",
+      "raw_sha256": "48b4547f1d4008eb5216dc38a0dd18851e7ab6eb047f868f612f50470f520471",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "fleet/l1l2-lite/templates/INDEPENDENT-REVIEW-BRIEF.template.md",
+      "bytes": 6610,
+      "public_sha256": "dfbd9e0abe64831f03caab7696fb31028686fa1aadf3567fd97aa1b27652647a",
+      "raw_sha256": "dfbd9e0abe64831f03caab7696fb31028686fa1aadf3567fd97aa1b27652647a",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "fleet/l1l2-lite/templates/WORK-ORDER.template.json",
+      "bytes": 433,
+      "public_sha256": "e14869a6b7884234b91e80dad867ccdb4451cbe89b5f366915843e2c5264c9c7",
+      "raw_sha256": "e14869a6b7884234b91e80dad867ccdb4451cbe89b5f366915843e2c5264c9c7",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "fleet/l1l2-lite/tests/test_l1l2.py",
+      "bytes": 10305,
+      "public_sha256": "7164e46a87dc544fe5b54da4930c4ceb14108bc3c2fef39c71dcc1a3020bdac8",
+      "raw_sha256": "7164e46a87dc544fe5b54da4930c4ceb14108bc3c2fef39c71dcc1a3020bdac8",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "fleet/seat3-opencode/.gitignore",
+      "bytes": 79,
+      "public_sha256": "9f8e2122f635c8893064818bb012fef16cff351928db4031db685e50d6d91d05",
+      "raw_sha256": "9f8e2122f635c8893064818bb012fef16cff351928db4031db685e50d6d91d05",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "fleet/seat3-opencode/STANDBY-RULES.md",
+      "bytes": 2890,
+      "public_sha256": "dd07b63118c404588473db2649d791c3871cc91f55d15b9e2abb3057c8a82457",
+      "raw_sha256": "dd07b63118c404588473db2649d791c3871cc91f55d15b9e2abb3057c8a82457",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "fleet/seat3-opencode/opencode.json",
+      "bytes": 2026,
+      "public_sha256": "632d032019b70fc562b4bee2393b0bb7b9ce6aa4851a32381d76fa793d4d0154",
+      "raw_sha256": "632d032019b70fc562b4bee2393b0bb7b9ce6aa4851a32381d76fa793d4d0154",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "fleet/seat3-opencode/receipts/T6-TAKEOVER-RECEIPT.json",
+      "bytes": 4225,
+      "public_sha256": "35579d7e7b8afa1db57820178936186aa807c013c59f7ca3bfd15b91d0d46ef4",
+      "raw_sha256": "2ba570e2f2688375190eab6e183c261ad9c792af31c339e69403d5fb44e8777c",
+      "derived": true,
+      "replacements": 1,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "fleet/seat3-opencode/seat3-opencode.ps1",
+      "bytes": 9124,
+      "public_sha256": "c661d532205c549aff65ead2c3768b35619750f4cf646381f1581dba79c8432f",
+      "raw_sha256": "c661d532205c549aff65ead2c3768b35619750f4cf646381f1581dba79c8432f",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "fleet/seat3-opencode/standby-policy.json",
+      "bytes": 508,
+      "public_sha256": "fddf803409c4a88c84b8e476d5d4f4484926c4687b6801d21297d3aa6640171d",
+      "raw_sha256": "fddf803409c4a88c84b8e476d5d4f4484926c4687b6801d21297d3aa6640171d",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "fleet/seat3-opencode/validate_seat3_config.py",
+      "bytes": 10194,
+      "public_sha256": "f310950dcb3b111e33b72440942da4dac7a839def9c60196c9b8da237280a4d1",
+      "raw_sha256": "f310950dcb3b111e33b72440942da4dac7a839def9c60196c9b8da237280a4d1",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "fleet/seat3-opencode/vendor/opencode/package-lock.json",
+      "bytes": 553,
+      "public_sha256": "cad2380e171270ba8cdc03876cc596b7228ef61f6fcc6e730f05b9e27bdb381f",
+      "raw_sha256": "cad2380e171270ba8cdc03876cc596b7228ef61f6fcc6e730f05b9e27bdb381f",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "fleet/seat3-opencode/vendor/opencode/package.json",
+      "bytes": 65,
+      "public_sha256": "aaab59326a0bc5da58f4437cb3c3691a3af57481f25383f7736dc486b557f5af",
+      "raw_sha256": "aaab59326a0bc5da58f4437cb3c3691a3af57481f25383f7736dc486b557f5af",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    }
+  ]
+}
