@@ -348,6 +348,7 @@ def build_public_repo(
     generated = {
         "README.md": README_TEXT,
         "EXPORT-NOTE.md": EXPORT_NOTE_TEXT,
+        ".gitattributes": "* -text\n",
         ".gitignore": "__pycache__/\n*.pyc\n.pytest_cache/\ntmp/\n*.db*\n*.key\n*.pem\n",
         "EXCLUDED-MANIFEST.json": json.dumps({
             "schema": "SWNF_PUBLIC_EXCLUDED_MANIFEST_V1",

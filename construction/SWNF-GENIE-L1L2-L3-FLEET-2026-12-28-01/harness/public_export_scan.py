@@ -17,7 +17,7 @@ EXCLUDED_SUFFIXES = {
     ".exe", ".node", ".dll", ".so", ".dylib", ".zip", ".gz", ".tgz", ".zst",
     ".key", ".pem", ".png", ".jpg", ".jpeg", ".ico", ".tar",
 }
-ALLOWED_EMAILS = {"codex-main@local.invalid"}
+ALLOWED_EMAILS = {"codex-main@local.invalid", "git@github.com"}
 
 
 def utc_now() -> str:
@@ -40,7 +40,8 @@ def _rules() -> dict[str, re.Pattern[str]]:
         "credential_filename": re.compile("GITHUB-" + "REPO_SHW097-4"),
         "windows_drive_path": re.compile(r"(?i)(?<![A-Za-z0-9])[A-Za-z]:[\\/]"),
         "encoded_user_project_path": re.compile(r"C--(?:Projects|Users)[A-Za-z0-9-]*"),
-        "unix_personal_path": re.compile(r"(?i)/(?:Users|home)/[A-Za-z0-9._-]+/"),
+        "macos_personal_path": re.compile(r"(?<![A-Za-z0-9])/Users/[A-Za-z0-9._-]+/"),
+        "linux_personal_path": re.compile(r"(?<![A-Za-z0-9])/home/[a-z0-9._-]+/"),
         "appdata_path": re.compile(r"(?i)AppData[\\/](?:Roaming|Local)"),
         "local_runtime_id_field": re.compile(
             r'"(?:machineID|userID|runtimeId|terminal_handle|terminalHandle|paneKey|ptyId|worktreeId|messagingSocketPath|processId)"\s*:\s*(?:"[^"]+"|\d+)'

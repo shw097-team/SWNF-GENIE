@@ -176,44 +176,77 @@ def main() -> int:
         print(json.dumps({"ok": False, "stage": "repo_create", "status": repo_res.get("status"), "http_status": repo_res.get("http_status")}, ensure_ascii=False, indent=2))
         return 1
 
-    # 3) Commit and non-force push to main.
-    if (stage / ".git").exists():
-        shutil.rmtree(stage / ".git", onexc=lambda f, p, _e: (os.chmod(p, 0o700), f(p)))
-    init = run(git_argv(["init", "-b", "main"]), stage)
-    if init["exit_code"] != 0:
-        # older Git fallback
-        init = run(git_argv(["init"]), stage)
-        run(git_argv(["checkout", "-b", "main"]), stage)
-    run(git_argv(["add", "-A"]), stage)
+    # 3) Commit and non-force push to main. On reuse, fast-forward an existing main.
+    if repo_res.get("status") == "REPO_ALREADY_PUBLIC_REUSED":
+        work_dir = legal_tmp / "public-repo-git"
+        if work_dir.exists():
+            shutil.rmtree(work_dir, onexc=lambda f, p, _e: (os.chmod(p, 0o700), f(p)))
+        clone_existing = run([
+            SR.GIT, "-c", "safe.directory=*", "-c", "core.autocrlf=false",
+            "clone", "--depth", "1", "--branch", "main", "--single-branch",
+            REPO_URL, str(work_dir),
+        ], C.AES_ROOT, timeout=600)
+        if clone_existing["exit_code"] != 0:
+            C.write_json(out_dir / "PUBLIC-REUSE-CLONE-FAILED.json", {
+                "exit_code": clone_existing["exit_code"], "stderr": clone_existing["stderr"][-1000:],
+            })
+            return 1
+        # Replace worktree contents with the new sanitized stage while preserving .git.
+        for child in list(work_dir.iterdir()):
+            if child.name == ".git":
+                continue
+            if child.is_dir():
+                shutil.rmtree(child, onexc=lambda f, p, _e: (os.chmod(p, 0o700), f(p)))
+            else:
+                child.unlink()
+        for p in stage.rglob("*"):
+            if p.is_file():
+                rel = p.relative_to(stage)
+                dst = work_dir / rel
+                dst.parent.mkdir(parents=True, exist_ok=True)
+                shutil.copyfile(p, dst)
+        run(git_argv(["config", "core.autocrlf", "false"]), work_dir)
+    else:
+        work_dir = stage
+        if (work_dir / ".git").exists():
+            shutil.rmtree(work_dir / ".git", onexc=lambda f, p, _e: (os.chmod(p, 0o700), f(p)))
+        init = run(git_argv(["init", "-b", "main"]), work_dir)
+        if init["exit_code"] != 0:
+            # older Git fallback
+            init = run(git_argv(["init"]), work_dir)
+            run(git_argv(["checkout", "-b", "main"]), work_dir)
+        run(git_argv(["config", "core.autocrlf", "false"]), work_dir)
+    run(git_argv(["add", "-A"]), work_dir)
     commit = run(git_argv([
         "-c", "user.name=codex-main", "-c", "user.email=codex-main@local.invalid",
         "commit", "-m", "docs(public): publish sanitized SWNF GENIE L1/L2 lite + L3 fleet construction (TEST_ENV_ONLY)",
-    ]), stage)
+    ]), work_dir)
     if commit["exit_code"] != 0:
         C.write_json(out_dir / "PUBLIC-GIT-COMMIT-FAILED.json", {k: v for k, v in commit.items() if k != "stdout"})
         return 1
-    rem = run(git_argv(["remote", "add", "origin", f"https://github.com/{OWNER}/{REPO}.git"]), stage)
-    if rem["exit_code"] != 0:
-        run(git_argv(["remote", "set-url", "origin", f"https://github.com/{OWNER}/{REPO}.git"]), stage)
+    if repo_res.get("status") != "REPO_ALREADY_PUBLIC_REUSED":
+        rem = run(git_argv(["remote", "add", "origin", f"https://github.com/{OWNER}/{REPO}.git"]), work_dir)
+        if rem["exit_code"] != 0:
+            run(git_argv(["remote", "set-url", "origin", f"https://github.com/{OWNER}/{REPO}.git"]), work_dir)
     push_env = os.environ.copy()
     push_env.update(SR.make_git_auth_env(args.token_file))
     push = run([
         SR.GIT, "-c", "safe.directory=*", "-c", "credential.helper=",
         "-c", "credential.helper=" + SR.CREDENTIAL_HELPER_INLINE,
         "push", "origin", "HEAD:refs/heads/main",
-    ], stage, env=push_env, timeout=600)
+    ], work_dir, env=push_env, timeout=600)
     (out_dir / "PUBLIC-GIT-PUSH.log").write_text(push["stdout"] + "\n---STDERR---\n" + push["stderr"], encoding="utf-8")
     if push["exit_code"] != 0:
         print(json.dumps({"ok": False, "stage": "git_push", "exit_code": push["exit_code"], "stderr_tail": push["stderr"][-600:]}, ensure_ascii=False, indent=2))
         return 1
 
-    head = run(git_argv(["rev-parse", "HEAD"]), stage)["stdout"].strip()
-    tree = run(git_argv(["rev-parse", "HEAD^{tree}"]), stage)["stdout"].strip()
+    head = run(git_argv(["rev-parse", "HEAD"]), work_dir)["stdout"].strip()
+    tree = run(git_argv(["rev-parse", "HEAD^{tree}"]), work_dir)["stdout"].strip()
 
     # 4) Fresh clone readback + manifest/scan/tests
     if rb.exists():
         shutil.rmtree(rb, onexc=lambda f, p, _e: (os.chmod(p, 0o700), f(p)))
-    clone = run([SR.GIT, "-c", "safe.directory=*", "clone", "--depth", "1", "--branch", "main", "--single-branch", REPO_URL, str(rb)], C.AES_ROOT, timeout=600)
+    clone = run([SR.GIT, "-c", "safe.directory=*", "-c", "core.autocrlf=false", "clone", "--depth", "1", "--branch", "main", "--single-branch", REPO_URL, str(rb)], C.AES_ROOT, timeout=600)
     (out_dir / "PUBLIC-READBACK-CLONE.log").write_text(clone["stdout"] + "\n---STDERR---\n" + clone["stderr"], encoding="utf-8")
     if clone["exit_code"] != 0:
         C.write_json(out_dir / "PUBLIC-READBACK-FAILED.json", {"stage": "clone", "exit_code": clone["exit_code"], "stderr": clone["stderr"][-1000:]})

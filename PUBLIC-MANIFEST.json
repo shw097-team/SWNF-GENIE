@@ -2,18 +2,18 @@
   "schema": "SWNF_PUBLIC_REPO_MANIFEST_V1",
   "repo": "shw097-team/SWNF-GENIE",
   "repo_url": "https://github.com/shw097-team/SWNF-GENIE",
-  "created_at_utc": "2026-12-28T17:51:11Z",
+  "created_at_utc": "2026-12-28T17:54:41Z",
   "claim_ceiling": "TEST_ENV_ONLY",
   "host_authenticity_verified": false,
   "note": "Public manifest covers sanitized export files; historical receipt/seal raw hashes are provenance only.",
-  "file_count": 281,
-  "total_public_bytes": 1926365,
-  "sanitization_replacements": 547,
+  "file_count": 295,
+  "total_public_bytes": 2084286,
+  "sanitization_replacements": 555,
   "excluded_counts_by_reason": {
     "excluded_duplicate_review_subject": 82,
     "excluded_local_agent_config": 9,
     "excluded_local_git_stage": 92,
-    "excluded_log": 5,
+    "excluded_log": 7,
     "excluded_orca_local_runtime_state": 7,
     "excluded_segment:.git": 2,
     "excluded_segment:__pycache__": 4,
@@ -26,6 +26,15 @@
   },
   "files": [
     {
+      "path": ".gitattributes",
+      "bytes": 8,
+      "public_sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da",
+      "raw_sha256": null,
+      "derived": true,
+      "replacements": 0,
+      "source": "generated"
+    },
+    {
       "path": ".gitignore",
       "bytes": 57,
       "public_sha256": "c93544db8d017c3d4b17051f3cb83cd9bab7beec4be3c5ec9303a7b7562df4b6",
@@ -37,7 +46,7 @@
     {
       "path": "EXCLUDED-MANIFEST.json",
       "bytes": 1081,
-      "public_sha256": "1a069936061af4077b532678d8bd101b94cdc93bd57295d43bffba5f7b8de329",
+      "public_sha256": "636162b6ed8c43beae9a24513fce618abbca64d2f75cd038d143d97a89172991",
       "raw_sha256": null,
       "derived": true,
       "replacements": 0,
@@ -54,8 +63,8 @@
     },
     {
       "path": "PUBLIC-SECRET-SCAN.json",
-      "bytes": 1015,
-      "public_sha256": "0887a2766f242297d121a1e5bb36aca55453c27fe16de9c2e5dd2dfe096ebcd6",
+      "bytes": 1044,
+      "public_sha256": "a8804772a3ec99422bb2d608d7fde6d6d026228383d6129e5a4cbc722a273494",
       "raw_sha256": null,
       "derived": true,
       "replacements": 0,
@@ -1673,6 +1682,123 @@
       "source": "sanitized_export"
     },
     {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T10/PUBLIC-EXPORT-BUILD.json",
+      "bytes": 9480,
+      "public_sha256": "d0da4be266ec7c4b883555b3ada6df4646605b37086ed22b0d25fb620699a602",
+      "raw_sha256": "d7a7bd4d028f485077fcf76d33521331ebb1e63d5115e712a335566d6050682d",
+      "derived": true,
+      "replacements": 1,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T10/PUBLIC-EXPORT-SCAN-FINAL.json",
+      "bytes": 977,
+      "public_sha256": "e2d8c1c685e1a2844acaff07b173a3e8dd0016f27328f94de53ea783f2328edf",
+      "raw_sha256": "e2d8c1c685e1a2844acaff07b173a3e8dd0016f27328f94de53ea783f2328edf",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T10/PUBLIC-READBACK-SCAN.json",
+      "bytes": 977,
+      "public_sha256": "8da6be05af8afe2737d693df842caa5b0c6174c11882807119436d48964cb1b4",
+      "raw_sha256": "8da6be05af8afe2737d693df842caa5b0c6174c11882807119436d48964cb1b4",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T10/PUBLIC-REPO-CREATE.json",
+      "bytes": 7802,
+      "public_sha256": "56547452bb08c618ec91650857898c60cce43ca5465562a5a81d3dd02aeb9d5d",
+      "raw_sha256": "56547452bb08c618ec91650857898c60cce43ca5465562a5a81d3dd02aeb9d5d",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T10/PUBLIC-REPO-READBACK.json",
+      "bytes": 33369,
+      "public_sha256": "2059d0892498ceaac7ddccbdfd00e7622934cdaad8fd613de050ccad5901e52e",
+      "raw_sha256": "823ff671ea576e6964153518b9b07b8d10b5288c0af1db7b93e323162802d77e",
+      "derived": true,
+      "replacements": 1,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T10/T10-TASK-RECEIPT.json",
+      "bytes": 28750,
+      "public_sha256": "74e10a340a88a9cdcc41402101f116f1837c353d872f61acecf2153711a03b75",
+      "raw_sha256": "24843e7114d24af9b036abf6c976c69ffada8ffc14442b76be51cb13ecb9a788",
+      "derived": true,
+      "replacements": 2,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T10/attempt1-git-eol-failure/PUBLIC-EXPORT-BUILD.json",
+      "bytes": 867,
+      "public_sha256": "7ec93972dff610a6f82f9e162597d6caa04b70cb08c78cffca88cb0ea93e03e1",
+      "raw_sha256": "581f2484fe6103d8f04f17ac74630b9d5af6993ab966f163ec4c697e5c1fab0e",
+      "derived": true,
+      "replacements": 1,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T10/attempt1-git-eol-failure/PUBLIC-EXPORT-SCAN-FINAL.json",
+      "bytes": 977,
+      "public_sha256": "e2d8c1c685e1a2844acaff07b173a3e8dd0016f27328f94de53ea783f2328edf",
+      "raw_sha256": "e2d8c1c685e1a2844acaff07b173a3e8dd0016f27328f94de53ea783f2328edf",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T10/attempt1-git-eol-failure/PUBLIC-READBACK-SCAN.json",
+      "bytes": 977,
+      "public_sha256": "8da6be05af8afe2737d693df842caa5b0c6174c11882807119436d48964cb1b4",
+      "raw_sha256": "8da6be05af8afe2737d693df842caa5b0c6174c11882807119436d48964cb1b4",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T10/attempt1-git-eol-failure/PUBLIC-REPO-CREATE.json",
+      "bytes": 7802,
+      "public_sha256": "56547452bb08c618ec91650857898c60cce43ca5465562a5a81d3dd02aeb9d5d",
+      "raw_sha256": "56547452bb08c618ec91650857898c60cce43ca5465562a5a81d3dd02aeb9d5d",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T10/attempt1-git-eol-failure/PUBLIC-REPO-READBACK.json",
+      "bytes": 33369,
+      "public_sha256": "2059d0892498ceaac7ddccbdfd00e7622934cdaad8fd613de050ccad5901e52e",
+      "raw_sha256": "823ff671ea576e6964153518b9b07b8d10b5288c0af1db7b93e323162802d77e",
+      "derived": true,
+      "replacements": 1,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T10/attempt1-git-eol-failure/RCA.json",
+      "bytes": 946,
+      "public_sha256": "fe8cec71c1f27146a1dc8d76aab73eedfb02edd296059ad76740f5fe7036509f",
+      "raw_sha256": "fe8cec71c1f27146a1dc8d76aab73eedfb02edd296059ad76740f5fe7036509f",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T10/attempt1-git-eol-failure/T10-TASK-RECEIPT.json",
+      "bytes": 28750,
+      "public_sha256": "74e10a340a88a9cdcc41402101f116f1837c353d872f61acecf2153711a03b75",
+      "raw_sha256": "24843e7114d24af9b036abf6c976c69ffada8ffc14442b76be51cb13ecb9a788",
+      "derived": true,
+      "replacements": 2,
+      "source": "sanitized_export"
+    },
+    {
       "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T10/build-public-repo.out.json",
       "bytes": 867,
       "public_sha256": "450a8b4df3b143829141e14163fb4058ea81bf50022964ceacb2ba490f60a557",
@@ -1782,9 +1908,9 @@
     },
     {
       "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/harness/build_public_repo.py",
-      "bytes": 20176,
-      "public_sha256": "df2464d9895c8a739e8d9b5b755857a8f15b8dc614c08baf7b61d70267fd5786",
-      "raw_sha256": "18dc0eadf913c83ef3ce75237664bde48d24e372a1ec45b1dad039dd50dff3d0",
+      "bytes": 20215,
+      "public_sha256": "d4798de4244ce6e47a92a0c96da14c2752e46213fb49f24cfa3d5afa5cf36e13",
+      "raw_sha256": "1129e43ed241813a186c5ddcbeb606e146a7fe5519e63535424053aff884a19b",
       "derived": true,
       "replacements": 2,
       "source": "sanitized_export"
@@ -1899,18 +2025,18 @@
     },
     {
       "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/harness/public_export_scan.py",
-      "bytes": 7638,
-      "public_sha256": "d339684644c20c52172f387ed71b28731e5f6d4b91e28c2094d56633a4559637",
-      "raw_sha256": "d339684644c20c52172f387ed71b28731e5f6d4b91e28c2094d56633a4559637",
+      "bytes": 7743,
+      "public_sha256": "a4e5995482c7b2383833ec2e56d1f720fcff48e0d54c8f56916379c69a27307b",
+      "raw_sha256": "a4e5995482c7b2383833ec2e56d1f720fcff48e0d54c8f56916379c69a27307b",
       "derived": false,
       "replacements": 0,
       "source": "sanitized_export"
     },
     {
       "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/harness/publish_public_repo.py",
-      "bytes": 16602,
-      "public_sha256": "39a281dc6f9caf991dc31b6d9a08348f00531a802613a0274bddb2625877c86f",
-      "raw_sha256": "39a281dc6f9caf991dc31b6d9a08348f00531a802613a0274bddb2625877c86f",
+      "bytes": 18334,
+      "public_sha256": "ad20b22d6e555feb5a63f97a607c66f9424021eebfeb95149291c8bded3d464d",
+      "raw_sha256": "ad20b22d6e555feb5a63f97a607c66f9424021eebfeb95149291c8bded3d464d",
       "derived": false,
       "replacements": 0,
       "source": "sanitized_export"
@@ -2295,18 +2421,18 @@
     },
     {
       "path": "fleet/l1l2-lite/projection/CONFLICTS.jsonl",
-      "bytes": 6880,
-      "public_sha256": "994bc2a104f1f3d6ca47d741c0c35ecbcefb7f82dfe3d416992ecfa6f739eed7",
-      "raw_sha256": "de0a091cfa3f749dbbc0acf20fae27d72102c429a9314542de399ae9cede4ba1",
+      "bytes": 7310,
+      "public_sha256": "d1ceb1c955a8863072e8fecfb63d31eec44cea5f8aea1410c1403edc67da5494",
+      "raw_sha256": "e24251d4215069181e6e2fa1f6fa7f42834a10a5453dde40d21e2cc29656b69d",
       "derived": true,
       "replacements": 0,
       "source": "sanitized_export"
     },
     {
       "path": "fleet/l1l2-lite/projection/COORDINATION.md",
-      "bytes": 4760,
-      "public_sha256": "1b61251c0fc9b2a128b34d2a3068c63695a26de9a6cc4a7c6e5a78aaa149b347",
-      "raw_sha256": "9ae9929ca0be4ffc3a2a28c792283396d37ec2ba9f5761bff2fd1330a8a08b52",
+      "bytes": 4860,
+      "public_sha256": "a8355ee45d23dd2ee79b56697650b5e2964441912f07a3ed9dfc637ca9854fff",
+      "raw_sha256": "50a006af80f0555ac3a7467ed8d41478626f524c62a7d6c5b672f62229138a62",
       "derived": true,
       "replacements": 1,
       "source": "sanitized_export"
@@ -2314,8 +2440,8 @@
     {
       "path": "fleet/l1l2-lite/projection/CURRENT.json",
       "bytes": 665,
-      "public_sha256": "3292a21ce1914d5c98919fb412a863416738aa9f704608ee1de7f4fba0734cdd",
-      "raw_sha256": "182a47bfa1a6ebc2fea3321f0c7e6550580b2cae30d2e92f8c6f17e793e60115",
+      "public_sha256": "e887a8a6561ea89f6b30fd54183141278b8e6002e9505da48a6e11ff9f615508",
+      "raw_sha256": "7d273f825b922e42f95ab7e1ba46952203a7324279ba4d76d87132945b7f1615",
       "derived": true,
       "replacements": 1,
       "source": "sanitized_export"
@@ -2323,17 +2449,17 @@
     {
       "path": "fleet/l1l2-lite/projection/PROJECTION.digest.json",
       "bytes": 676,
-      "public_sha256": "fd38216e2e2adaf9bc7c07cd39fb22f4bb13c2e6b8de875ce93d617b924f405a",
-      "raw_sha256": "fd38216e2e2adaf9bc7c07cd39fb22f4bb13c2e6b8de875ce93d617b924f405a",
+      "public_sha256": "825b0aeb13d37fa391e0d0bac83022a617219ba930e9276a50c9eb05689b7a63",
+      "raw_sha256": "825b0aeb13d37fa391e0d0bac83022a617219ba930e9276a50c9eb05689b7a63",
       "derived": false,
       "replacements": 0,
       "source": "sanitized_export"
     },
     {
       "path": "fleet/l1l2-lite/projection/PROJECTION.jsonl",
-      "bytes": 21901,
-      "public_sha256": "35865d9b877b15ce3c2fe147620964899a4b6f956cd90fa354592547c501dda2",
-      "raw_sha256": "35865d9b877b15ce3c2fe147620964899a4b6f956cd90fa354592547c501dda2",
+      "bytes": 22336,
+      "public_sha256": "9d6e47a3782c8ab4d62b49674538986d6857c23ea98acf24871f625d5f91888d",
+      "raw_sha256": "9d6e47a3782c8ab4d62b49674538986d6857c23ea98acf24871f625d5f91888d",
       "derived": false,
       "replacements": 0,
       "source": "sanitized_export"

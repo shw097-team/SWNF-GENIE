@@ -5,8 +5,8 @@
 
 - segment_id: `SWNF-GENIE-L1L2-L3-FLEET-2026-12-28`
 - canonical_ledger: `<E12_SWNF_WORKSPACE>\SHARED-RECEIPT-ACCOUNT.jsonl`
-- ledger_event_count: `52`
-- ledger_head_digest: `sha256:bfea79255ca275512316a7ffba2f6c04c14e0615fe2819ac9fe85836f0afbf85`
+- ledger_event_count: `53`
+- ledger_head_digest: `sha256:7db95a904116854f4013e748b5e1b862738e7820a0989d47b066ff42c2f98a25`
 - projection_is_truth: `false`
 - chain_errors: `0`
 
@@ -64,3 +64,4 @@
 | 50 | T07 | SEAT2_INDEPENDENT_REVIEW | None | None | `sha256:2fdccb374bd…` |
 | 51 | T08 | T08_RESIDUAL_APPEND_PREFLIGHT | None | None | `sha256:eb022dfeb0d…` |
 | 52 | T06 | T06_PRE_SEAL_CLOSEOUT_CORRECTION | None | None | `sha256:bfea79255ca…` |
+| 53 | T10 | T10_PUBLIC_REPO_PUSHED_AND_READBACK_VERIFIED | None | None | `sha256:7db95a90411…` |
