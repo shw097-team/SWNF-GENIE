@@ -236,7 +236,7 @@ auto-room engine, memory truth, second ledger, or a complete GENIE fleet.
 
 The main evidence is under `construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/`:
 `GOAL.md`, `PLAN.md`, `TASKS.tsv`, `TASK-LIST.md`, `HANDOFF.md`, `CLOSEOUT.md`,
-`evidence/T00`–`T06`, `seal/`, and residual records. Fleet artifacts are under
+`evidence/T00`–`T11`, `seal/`, and residual records. Fleet artifacts are under
 `fleet/l1l2-lite/` and `fleet/seat3-opencode/`.
 
 ## How to run (portable tests)
@@ -250,6 +250,7 @@ python -B -m unittest -v construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/tes
 python -B -m unittest -v construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/tests/test_t00_readback_consistency.py
 python -B -m unittest -v construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/tests/test_public_export_scanner.py
 python -B -m unittest -v construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/tests/test_seal_manifest_binding.py
+python -B -m unittest -v construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/tests/test_review_subject_zero_byte.py
 ```
 
 `vendor/.../node_modules` is intentionally absent from this public export. Vendor

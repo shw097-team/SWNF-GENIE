@@ -1,0 +1,80 @@
+{
+  "schema": "SWNF_PUBLIC_REPO_FINAL_READBACK_V1",
+  "created_at_utc": "2026-12-28T18:16:35Z",
+  "repo_url": "https://github.com/shw097-team/SWNF-GENIE",
+  "public_commit": "3473eccf9984f5103438868eb6f221516c5d5966",
+  "public_tree": "2d0ee2b532441c1fa5e4e6adc80860339953df6b",
+  "readback_head": "3473eccf9984f5103438868eb6f221516c5d5966",
+  "readback_tree": "2d0ee2b532441c1fa5e4e6adc80860339953df6b",
+  "commit_match": true,
+  "tree_match": true,
+  "manifest_check": {
+    "pin_ok": true,
+    "manifest_entries": 327,
+    "missing": [],
+    "mismatched": [],
+    "extra": [],
+    "ok": true
+  },
+  "secret_scan": {
+    "ok": true,
+    "files_scanned": 329,
+    "hits": 0,
+    "exclusion_hits": 0
+  },
+  "tests": [
+    {
+      "name": "l1l2_tests",
+      "test": "fleet/l1l2-lite/tests/test_l1l2.py",
+      "exit_code": 0,
+      "tests_ran": 14,
+      "expected_tests": 14,
+      "ok": true
+    },
+    {
+      "name": "checker_common",
+      "test": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/tests/test_checker_common.py",
+      "exit_code": 0,
+      "tests_ran": 9,
+      "expected_tests": 9,
+      "ok": true
+    },
+    {
+      "name": "residual_append",
+      "test": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/tests/test_residual_append_package.py",
+      "exit_code": 0,
+      "tests_ran": 10,
+      "expected_tests": 10,
+      "ok": true
+    },
+    {
+      "name": "t00_readback",
+      "test": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/tests/test_t00_readback_consistency.py",
+      "exit_code": 0,
+      "tests_ran": 3,
+      "expected_tests": 3,
+      "ok": true
+    },
+    {
+      "name": "public_scanner",
+      "test": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/tests/test_public_export_scanner.py",
+      "exit_code": 0,
+      "tests_ran": 4,
+      "expected_tests": 4,
+      "ok": true
+    },
+    {
+      "name": "seal_manifest_binding",
+      "test": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/tests/test_seal_manifest_binding.py",
+      "exit_code": 0,
+      "tests_ran": 2,
+      "expected_tests": 2,
+      "ok": true
+    }
+  ],
+  "ok": true,
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "host_authenticity_verified": false,
+  "owner_acceptance": "PENDING_OWNER",
+  "note": "Derived public repo refreshed after final seal; this readback receipt is post-push and stored under seal/ (outside the public manifest)."
+}

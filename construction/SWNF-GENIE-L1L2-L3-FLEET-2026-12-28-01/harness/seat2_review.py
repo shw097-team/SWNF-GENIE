@@ -162,6 +162,29 @@ def build_subject(run_dir: Path, *, round_name: str, include_prior: bool) -> dic
     for rel in evidence_allowlist:
         if copy_one(C.EVIDENCE / rel, subj, f"evidence/{rel}"):
             copied.append(f"evidence/{rel}")
+    # Zero-byte evidence artifacts are still sealed evidence: receipts declare
+    # stdout_path/stderr_path with the empty-file hash (e3b0c442...) and the
+    # sealed manifest lists them. The curated allowlist above omits empty
+    # outputs, so include every zero-byte evidence file (except state files and
+    # prior review-subject snapshots) to keep declared paths verifiable.
+    # Fixes Seat 2 round-6 minor F-01.
+    zero_byte_added: list[str] = []
+    for p in sorted(C.EVIDENCE.rglob("*")):
+        if not p.is_file() or p.stat().st_size != 0:
+            continue
+        rel = p.relative_to(C.EVIDENCE).as_posix()
+        if is_skipped_path(rel):
+            continue
+        if rel.startswith("T01/_mocktest/") or "/run/subject/" in f"/{rel}":
+            continue
+        dst_rel = f"evidence/{rel}"
+        dst = subj / dst_rel
+        if dst.is_file():
+            continue
+        dst.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(p, dst)
+        zero_byte_added.append(dst_rel)
+        copied.append(dst_rel)
     # Six receipts explicitly at top-level `receipts/` for easy accessibility.
     receipt_count = 0
     for task in ("T00", "T01", "T02", "T03", "T04", "T05"):
@@ -240,6 +263,7 @@ attached to your system prompt for the full review instructions.
 - `receipts/` — six task receipts (`T00`–`T05`) and their `revisions/` v1 copies
 - `seal/` — content seal, remote readback, restore drill, secret scan, and post-push attestation
 - `evidence/` — allowlisted evidence referenced by the receipts plus T06 residual/seal-supporting records
+- `evidence/` (also) — zero-byte sealed artifacts (empty stdout/stderr files) included so declared paths and the empty-file hash e3b0c442... can be verified
 - `docs/` — GOAL/PLAN/TASKS/TASK-LIST/HANDOFF/CLOSEOUT
 - `control/` — selected control records (residual proposals, budget correction, P1 baseline, T02 subject binding)
 - `fleet/` — selected l1l2-lite and seat3-opencode contract/product records (no node_modules/runtime/DB)
@@ -290,6 +314,8 @@ closure-blocking defects as findings in the required JSON.
         "seal_file_count": seal_files,
         "manifest_sha256": fp["manifest_sha256"],
         "copied_file_count": len(copied),
+        "zero_byte_evidence_count": len(zero_byte_added),
+        "zero_byte_evidence": zero_byte_added,
     }
 
 

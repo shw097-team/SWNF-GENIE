@@ -56,5 +56,5 @@
 
 - 本票**不設 token、時間或工作單位額度**；任何控制檔若有預算／額度／上限欄位一律清除，成本只記帳回報，不因成本縮小範圍、切片或停工。
 - 控制檔掃描：GOAL/PLAN/TASKS/TASK-LIST/control JSON 無 token/time/work-unit budget 欄位；`GOAL-CARD.json` 內「Go quota」字樣改為「Go usage」並明示非額度。
-- Codex 原生 goal 的 `tokenBudget` 欄位：本輪嘗試清除與重新建立無額度 goal；工具僅提供 create/status 更新，不能編輯 active goal 的 tokenBudget，重建立即被「unfinished goal」拒絕。此限制照實記入 `control/OWNER-CORRECTION-2026-12-29-BUDGET.json`；工作不因該欄位縮減，成本僅記帳。
+- Codex 原生 goal 的 `tokenBudget` 欄位：Owner 已清除有額度的 goal 並在同一 thread 以無 `tokenBudget` 欄位重建（`remainingTokens=null`）；結案前再次讀回目前 goal：`status=active`、`remainingTokens=null`、無 tokenBudget 欄位（`control/OWNER-CORRECTION-2026-12-29-BUDGET.json`、`control/GOAL-BUDGET-CLEARANCE-RECHECK.json`）。成本只記帳，不因成本縮減範圍。
 

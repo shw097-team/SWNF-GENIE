@@ -9,10 +9,10 @@
 
 ## 五項結案條件對照
 
-1. **第二席獨立複核（T07）**：Seat 2 以 `claude-seat2.ps1 -ReadOnly --tools Read,Glob,Grep`、模型硬門 `deepseek-v4.1-flash`、brief 綁 `PRIVATE-ENOUGH-STANDARD-v3`＋指紋、`SAME_MODEL_BOUNDED=true` 直跑 CLI；判定由 harness 直接擷取落盤。round-4 `SUPPORTED`、`blocking_count=0`、`major_count=0`；round-1/2/3 的 blocking/major findings 均已逐條修＋負測再複核；round-5 再確認 blocking/major=0（post-seal 摘要於 `seal/T07-ROUND5-FINAL-REVIEW.json`）。證據：`evidence/T07/**`。
+1. **第二席獨立複核（T07）**：Seat 2 以 `claude-seat2.ps1 -ReadOnly --tools Read,Glob,Grep`、模型硬門 `deepseek-v4.1-flash`、brief 綁 `PRIVATE-ENOUGH-STANDARD-v3`＋指紋、`SAME_MODEL_BOUNDED=true` 直跑 CLI；判定由 harness 直接擷取落盤。round-1/2/3 的 blocking/major findings 均逐條修＋負測再複核；round-4/5/6 `SUPPORTED`、blocking=0、major=0；round-6 唯一 minor（zero-byte 封存檔未入 review subject／`FILE-HASHES.json`）已修：`seat2_review.py` 動態納入所有 zero-byte evidence 檔並加負測 `tests/test_review_subject_zero_byte.py`；round-7 再複核 `SUPPORTED`、`blocking_count=0`、`major_count=0`、`minor_count=0`，確認七個 zero-byte 檔以空檔 sha256 `e3b0c442…` 入 subject（post-seal 摘要 `seal/T07-ROUND7-FINAL-REVIEW.json`）。證據：`evidence/T07/**`（round-1..7 envelopes）。
 2. **殘餘 append 包（T08）**：六筆四欄位殘餘已落成 `fleet/l1l2-lite/residual-append/`（`PACKET.json`＋外釘 `PACKET.sha256`、`p1_gate.py`、`preflight.py`、`append_residuals.py`、`shared_event.py`、README/CONTRACT）。Negative/positive tests 10/10；阻塞 execute 實測 `ledger_unchanged=true`、exit 2。P1 clean 失敗時 fail-closed、不寫 AES；P1 一乾淨交接即以 `--execute` 補送、delta 重驗、分段並寫收據；接受者仍為獨立 acceptor（施工方不自批）。證據：`evidence/T08/**`。
-3. **P1 唯讀重查迴圈（T09）**：`P1-RECHECK-LOG.jsonl` 已有 4+ 個時點；每次只讀 P1 closure/recon/AES subject/git，記錄 subject 變動與 HOLD 狀態；不寫 P1/AES。P1 未交接是迴圈輸入，不是停工理由。證據：`evidence/T09/**`。
-4. **公開 repo（T10）**：`shw097-team/SWNF-GENIE` 已建 public。公開樹以 allowlist 匯出、去除本機絕對路徑/runtime IDs、排除 `node_modules`/runtime/DB/profile/sessions/keys/worktrees；secret scan 0 hits/0 skipped（含實際 token 值比對）；非 force push；fresh clone 讀回 manifest／tree／commit 一致、便攜測試全綠。初次公開 commit `fcd8ed10dfb864d72789961e585bce0f5367dbb0`；證據：`evidence/T10/PUBLIC-REPO-READBACK.json`、`T10-TASK-RECEIPT.json`。
+3. **P1 唯讀重查迴圈（T09）**：`P1-RECHECK-LOG.jsonl` 已有 5 個時點（最後 18:29:02Z，observed subject `06206a3f…`，`delta_ok=false`，P1 仍 HOLD）；每次只讀 P1 closure/recon/AES subject/git，記錄 subject 變動與 HOLD 狀態；不寫 P1/AES。P1 未交接是迴圈輸入，不是停工理由。證據：`evidence/T09/**`。
+4. **公開 repo（T10）**：`shw097-team/SWNF-GENIE` 已建 public。公開樹以 allowlist 匯出、去除本機絕對路徑/runtime IDs、排除 `node_modules`/runtime/DB/profile/sessions/keys/worktrees；secret scan 0 hits/0 skipped（含實際 token 值比對）；非 force push；fresh clone 讀回 manifest／tree／commit 一致、便攜測試全綠。初次公開 commit `fcd8ed10dfb864d72789961e585bce0f5367dbb0`；後續 refresh 讀回見 `seal/PUBLIC-REPO-FINAL-READBACK.json`。證據：`evidence/T10/PUBLIC-REPO-READBACK.json`、`T10-TASK-RECEIPT.json`。
 5. **結案封存（T11）**：最終 `seal/SEAL-BUILD-RESULT.json`、`seal/CONTENT-SEAL.json`、`seal/REMOTE-READBACK.json`、`seal/RESTORE-DRILL.json`、`seal/POST-PUSH-ATTESTATION.json`。非 force 新分支上推、fresh clone 讀回、還原樹逐檔比對與 restored tests（含 manifest-binding negative test）；無 force push、`main` 未變。最終封存結果以本目錄 `seal/` 為準；post-seal T11 attestation 見 `seal/T11-FINAL-ATTESTATION.json`。
 
 ## 交付摘要
@@ -26,7 +26,7 @@
 | T04 L1 簡易 | M | 完成 | `fleet/l1l2-lite/L1-MAIN-ENTRY.md`、`evidence/T04/**` |
 | T05 OMP 隔離試跑 | M | 完成（未啟用） | `fleet/l1l2-lite/omp-isolated-trial/`、`evidence/T05/**` |
 | T06 收尾 | S | 完成（P1-gated append package ready） | `evidence/T06/T06-TASK-RECEIPT.json` |
-| T07 第二席獨立複核 | S | `REVIEWED_BLOCKING_ZERO` | `evidence/T07/T07-TASK-RECEIPT.json`、四輪 envelopes |
+| T07 第二席獨立複核 | S | `REVIEWED_BLOCKING_ZERO` | `evidence/T07/T07-TASK-RECEIPT.json`、round-1..7 envelopes、`seal/T07-ROUND7-FINAL-REVIEW.json` |
 | T08 殘餘 append 包 | S | 套件就緒；P1 clean 時執行 | `fleet/l1l2-lite/residual-append/`、`evidence/T08/T08-TASK-RECEIPT.json` |
 | T09 P1 重查迴圈 | S | 執行中 | `evidence/T09/T09-TASK-RECEIPT.json`、`P1-RECHECK-LOG.jsonl` |
 | T10 公開 repo | S | 已上推讀回 | `evidence/T10/T10-TASK-RECEIPT.json`、`PUBLIC-REPO-READBACK.json` |
@@ -34,7 +34,7 @@
 
 ## P1 與全域殘餘帳（照實）
 
-- 最新 `evidence/T06/P1-DELTA.json`（17:35:41Z 快照）曾顯示 closure 與 observed AES subject 對齊（`20176581…`，1092 檔，`delta_ok=true`），但 `p1_clean_delta_basis_confirmed=false`：P1 仍為 `HOLD_PARTIAL_CONVERGENCE_DELIVERY`、R5 外審 `REJECT`、AMBP Gate A 未過、open holds 未清。後續 T09 重查 observed subject 又隨上游並行施工變動（17:57:35Z `12bc9133…`），HOLD 條件不變。
+- 最新 `evidence/T06/P1-DELTA.json`（17:35:41Z 快照）曾顯示 closure 與 observed AES subject 對齊（`20176581…`，1092 檔，`delta_ok=true`），但 `p1_clean_delta_basis_confirmed=false`：P1 仍為 `HOLD_PARTIAL_CONVERGENCE_DELIVERY`、R5 外審 `REJECT`、AMBP Gate A 未過、open holds 未清。後續 T09 重查 observed subject 又隨上游並行施工變動（最後 18:29:02Z `06206a3f…`，`delta_ok=false`），HOLD 條件不變。
 - 因此 AES 全域殘餘帳 **0 筆送入**（`evidence/T06/GLOBAL-RESIDUAL-APPEND.json`：`BLOCKED_P1_SEAL_OR_DELTA_NOT_CONFIRMED`）；提案完整保存在 `control/RESIDUALS-PROPOSED.json`／`evidence/T06/RESIDUALS-FOUR-COLUMNS.md`。R-FLEET-01（S）是 open blocker，不是已接受殘餘；只有 P1 clean 後才由 T08 執行 M 級提案，且仍需獨立 acceptor。
 - 本票沒有寫 P1、AES 本體、Seat 2 或三軌檔案；`fleet/seat2-claude-code` 與 AES source 都未經本票修改。
 

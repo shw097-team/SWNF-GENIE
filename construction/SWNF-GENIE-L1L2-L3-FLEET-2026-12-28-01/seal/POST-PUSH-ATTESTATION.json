@@ -1,36 +1,37 @@
 {
   "schema": "SWNF_T06_POST_PUSH_ATTESTATION_V1",
-  "created_at_utc": "2026-12-28T18:15:58Z",
+  "created_at_utc": "2026-12-28T18:35:52Z",
   "claim_ceiling": "TEST_ENV_ONLY",
   "host_authenticity_verified": false,
   "not_pass_or_closed": true,
+  "owner_acceptance": "PENDING_OWNER",
   "seal_build_ok": true,
   "seal_checks_passed": 18,
   "seal_checks_total": 18,
   "remote_readback": {
-    "branch": "research/swnf-genie-l1l2-l3-fleet-2026-12-29-final",
-    "content_commit": "560ec8b9c2d99f9cf91f812db1dfc88fb572ae61",
-    "content_tree": "bb3e717be6365ef109b77f53e7d7fd1ae20fa7c1",
-    "remote_branch_head": "560ec8b9c2d99f9cf91f812db1dfc88fb572ae61",
+    "branch": "research/swnf-genie-l1l2-l3-fleet-2026-12-29-final-r3",
+    "content_commit": "692ff5a4d8f6fab80bc042a49ba0b1c8a033dc7f",
+    "content_tree": "4fd37c532f419e113a9f8acf6469d6a7c43be421",
+    "remote_branch_head": "692ff5a4d8f6fab80bc042a49ba0b1c8a033dc7f",
     "base_main_head": "bf10f1a03126dd72e6ed0ff3ef1ce9edaf89c6f1",
     "main_head_observed": "bf10f1a03126dd72e6ed0ff3ef1ce9edaf89c6f1",
     "main_unchanged": true,
-    "manifest_sha256": "435b61db7fff6948a18b2c33c5c53d8c08cbe1d66721a6f406cc9b53b754208d",
-    "manifest_entries": 323,
-    "local_tree_canonical_sha256": "e79ec12f677cb65e698ba12b8a1a8fdf4d054a6d20fc085cda389af403ee76ab",
-    "remote_tree_canonical_sha256": "e79ec12f677cb65e698ba12b8a1a8fdf4d054a6d20fc085cda389af403ee76ab",
+    "manifest_sha256": "4e4ce1c558f00924706cd74c000754ea37838719848f5faf3392168a41a56896",
+    "manifest_entries": 357,
+    "local_tree_canonical_sha256": "c45279dc0ac813104760ad01a0408e4faf590d3a7f027bae52716567171b4755",
+    "remote_tree_canonical_sha256": "c45279dc0ac813104760ad01a0408e4faf590d3a7f027bae52716567171b4755",
     "remote_readback_ok": true,
-    "verified_at_utc": "2026-12-28T18:15:31Z"
+    "verified_at_utc": "2026-12-28T18:35:40Z"
   },
   "content_seal": {
-    "manifest_sha256": "435b61db7fff6948a18b2c33c5c53d8c08cbe1d66721a6f406cc9b53b754208d",
-    "manifest_entries": 323,
-    "tree_canonical_sha256": "e79ec12f677cb65e698ba12b8a1a8fdf4d054a6d20fc085cda389af403ee76ab",
-    "created_at_utc": "2026-12-28T18:14:07Z"
+    "manifest_sha256": "4e4ce1c558f00924706cd74c000754ea37838719848f5faf3392168a41a56896",
+    "manifest_entries": 357,
+    "tree_canonical_sha256": "c45279dc0ac813104760ad01a0408e4faf590d3a7f027bae52716567171b4755",
+    "created_at_utc": "2026-12-28T18:34:14Z"
   },
   "restore_drill": {
     "ok": true,
-    "manifest_entries": 323,
+    "manifest_entries": 357,
     "archive_member_set_matches_manifest": true,
     "tests": [
       {
@@ -58,14 +59,90 @@
   },
   "t06_receipt": {
     "status": "DONE_WITH_P1_GATED_RESIDUAL_APPEND_PACKAGE_READY",
-    "created_at_utc": "2026-12-28T18:12:26Z",
+    "created_at_utc": "2026-12-28T18:30:46Z",
     "checks_passed": 11,
     "checks_total": 11,
     "failed_checks": [],
-    "sha256": "90146ee2f3223c3b9d5ec11b34d206d222940fa70c80198611de07fc9f595b40"
+    "sha256": "d9124a9ce7aed9013ed1c1ffb382c8daa032ff145243bbacde8e993ff64b9576"
   },
   "chronology_check": {
     "t06_created_before_seal_outputs": true
   },
+  "post_seal_checks": [
+    {
+      "id": "seal_build_ok",
+      "ok": true,
+      "detail": {
+        "checks_passed": 18,
+        "checks_total": 18
+      }
+    },
+    {
+      "id": "remote_readback_ok_main_unchanged",
+      "ok": true,
+      "detail": {
+        "commit": "692ff5a4d8f6fab80bc042a49ba0b1c8a033dc7f",
+        "branch": "research/swnf-genie-l1l2-l3-fleet-2026-12-29-final-r3",
+        "manifest_entries": 357
+      }
+    },
+    {
+      "id": "restore_drill_ok",
+      "ok": true,
+      "detail": [
+        {
+          "test": "fleet/l1l2-lite/tests/test_l1l2.py",
+          "tests_ran": 14,
+          "ok": true
+        },
+        {
+          "test": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/tests/test_checker_common.py",
+          "tests_ran": 9,
+          "ok": true
+        },
+        {
+          "test": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/tests/test_seal_manifest_binding.py",
+          "tests_ran": 2,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "manifest_matches_content_seal",
+      "ok": true,
+      "detail": {
+        "manifest_sha256": "4e4ce1c558f00924706cd74c000754ea37838719848f5faf3392168a41a56896",
+        "content_seal_manifest_sha256": "4e4ce1c558f00924706cd74c000754ea37838719848f5faf3392168a41a56896"
+      }
+    },
+    {
+      "id": "secret_scan_clean",
+      "ok": true,
+      "detail": {
+        "files_scanned": 357,
+        "hits": 0
+      }
+    },
+    {
+      "id": "chronology_receipts_before_seal_outputs",
+      "ok": true,
+      "detail": {
+        "t06_created_at_utc": "2026-12-28T18:30:46Z",
+        "t07_created_at_utc": "2026-12-28T18:30:37Z",
+        "t11_created_at_utc": "2026-12-28T18:31:28Z",
+        "seal_created_at_utc": "2026-12-28T18:34:14Z"
+      }
+    },
+    {
+      "id": "public_final_readback_ok",
+      "ok": true,
+      "detail": {
+        "public_commit": "3473eccf9984f5103438868eb6f221516c5d5966",
+        "public_tree": "2d0ee2b532441c1fa5e4e6adc80860339953df6b",
+        "manifest_entries": 327
+      }
+    }
+  ],
+  "post_seal_ok": true,
   "note": "Generated after the final sealed commit and remote readback; stored under seal/ (excluded from remote manifest)."
 }

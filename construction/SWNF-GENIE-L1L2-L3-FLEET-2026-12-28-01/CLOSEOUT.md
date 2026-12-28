@@ -11,9 +11,9 @@
 5. **T04 L1 簡易**：主聊天室單一入口規則＋append-only 薄協調投影；刪除投影重建核心 digest 相同；投影不是真相，衝突時 AES 帳本贏。
 6. **T05 OMP 隔離試跑**：釘版 OMP 19.8.15＋Bun 1.5.0，localhost mock headless 跑通假契約＋薄投影→typed HANDOFF→乾淨退出（1.723 秒）；**試跑通不等於啟用**，`formal_l2_use_enabled=false`。
 7. **T06 收尾**：六件 T00–T05 收據核對（58/58 checks）、四欄位殘餘、拼字／hash／label 修正與 additive revisions、封存／非 force 上推／遠端讀回／還原演練、HANDOFF、本 closeout。
-8. **T07 第二席獨立複核**：Seat 2 唯讀 CLI 多輪；round-4 `SUPPORTED`、`blocking_count=0`、`major_count=0`；前輪 findings 已逐條修＋負測再複核；post-seal round-5 摘要見 `seal/T07-ROUND5-FINAL-REVIEW.json`。
+8. **T07 第二席獨立複核**：Seat 2 唯讀 CLI 多輪；round-4/5/6 `SUPPORTED`、`blocking_count=0`、`major_count=0`；前輪 findings 已逐條修＋負測再複核；round-6 唯一 minor（zero-byte 封存檔未入 review subject／`FILE-HASHES.json`）已用 `seat2_review.py` 動態納入＋負測 `tests/test_review_subject_zero_byte.py` 修補；round-7 再複核 `SUPPORTED`、blocking=0、major=0、minor=0（post-seal 摘要見 `seal/T07-ROUND7-FINAL-REVIEW.json`）。
 9. **T08 殘餘補送包**：六筆四欄位做成 `fleet/l1l2-lite/residual-append/` 可執行包（腳本＋預檢＋冪等＋負測 10/10）；P1 clean 前 execute 實測 fail-closed、AES ledger 0 位元改動；P1 clean 且 pinned signer 就緒即可補送／delta／分段。
-10. **T09 P1 重查迴圈**：多次唯讀快照（4+ 時點），不寫 P1/AES；P1 未交接不是停工理由，是迴圈輸入。
+10. **T09 P1 重查迴圈**：多次唯讀快照（5 個時點；最後 18:29:02Z observed subject `06206a3f…`，P1 仍 HOLD、`delta_ok=false`），不寫 P1/AES；P1 未交接不是停工理由，是迴圈輸入。
 11. **T10 公開 repo**：[`shw097-team/SWNF-GENIE`](https://github.com/shw097-team/SWNF-GENIE) 建 public；去識別、secret scan 0 hits、非 force 上推、fresh clone 讀回＋便攜測試全綠（初次公開 commit `fcd8ed10…`；公開檔驗證以 repo root 的 `PUBLIC-MANIFEST.json`／`.sha256` 與 `evidence/T10/` receipt 為準）。
 12. **T11 結案封存**：`seal/` 最終封存＋非 force 新分支上推＋遠端讀回＋還原演練；post-seal T11 attestation 見 `seal/T11-FINAL-ATTESTATION.json`。
 
@@ -23,7 +23,7 @@
 
 - 六件任務收據：`evidence/T00/T00-TASK-RECEIPT.json` ～ `evidence/T05/T05-TASK-RECEIPT.json`
 - T06：`evidence/T06/T06-TASK-RECEIPT.json`、`SIX-RECEIPTS-AUDIT.json`、`EVIDENCE-RIGOR-NOTES.json`、`P1-DELTA.json`
-- T07：`evidence/T07/T07-TASK-RECEIPT.json`、`round-1..4/decision-envelope.json`
+- T07：`evidence/T07/T07-TASK-RECEIPT.json`、`round-1..7/decision-envelope.json`、`seal/T07-ROUND7-FINAL-REVIEW.json`
 - T08：`fleet/l1l2-lite/residual-append/`、`evidence/T08/T08-TASK-RECEIPT.json`
 - T09：`evidence/T09/P1-RECHECK-LOG.jsonl`
 - T10：`evidence/T10/T10-TASK-RECEIPT.json`、`PUBLIC-REPO-READBACK.json`、`PUBLIC-EXPORT-SCAN-FINAL.json`

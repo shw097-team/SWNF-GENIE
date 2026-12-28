@@ -2,7 +2,7 @@
   "schema": "SWNF_T06_CLOSEOUT_RECEIPT_V1",
   "task_id": "T06",
   "grade": "S",
-  "created_at_utc": "2026-12-28T18:12:26Z",
+  "created_at_utc": "2026-12-28T18:30:46Z",
   "title": "T06 closeout: six receipts audit, four-column residuals, seal/readback/restore drill, HANDOFF, plain closeout",
   "status": "DONE_WITH_P1_GATED_RESIDUAL_APPEND_PACKAGE_READY",
   "ok": true,
@@ -72,6 +72,11 @@
         },
         {
           "name": "public_export_scanner",
+          "exit_code": 0,
+          "ok": true
+        },
+        {
+          "name": "review_subject_zero_byte",
           "exit_code": 0,
           "ok": true
         }
@@ -146,16 +151,16 @@
       "id": "l1_projection_verified_current",
       "ok": true,
       "detail": {
-        "core_digest": "1ba10a152bb8fa048e71f99da309c881593a2d62dba9bfc59ac545f96ce60d30",
-        "canonical_ledger_event_count": 63
+        "core_digest": "7015f2ef5555be83bd6dbc069482951be9590a2f7ad29d38426e218a6b48ce11",
+        "canonical_ledger_event_count": 67
       }
     },
     {
       "id": "handoff_closeout_and_residual_docs_present",
       "ok": true,
       "detail": {
-        "HANDOFF.md": "49dcd81dbfa56c177f1b0aacbec9b736a95a21fde01ef1d62b2e8454aa5a0b66",
-        "CLOSEOUT.md": "582b63d881788b373efeac17567e2181e86356fb6f63e65bb2965f51e541a86b",
+        "HANDOFF.md": "486b37b9ed30ea46445c99253b3aea9e70c54e8318152f3d4cd665473deae3c6",
+        "CLOSEOUT.md": "e8ebe24a42062d7e923785f98172ccfd7a1a9f65d2226e1cb2ad5a41cae8af07",
         "RESIDUALS-FOUR-COLUMNS.md": "96d957e2a742ae658e6261bb96f863e5dabf64c7cd403f5d12108647be82b489"
       }
     },
@@ -189,12 +194,12 @@
     "six_receipts_audit": {
       "path": "<AES_WORKSPACE>\\construction\\SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01\\evidence\\T06\\SIX-RECEIPTS-AUDIT.json",
       "bytes": 5069,
-      "sha256": "878d6885a2c124c063260a5c0967df844079da92e5eae16d72bf194b83fca2ed"
+      "sha256": "44ec9aa5b9830fa40df7cc069423106da72ab56e452ad89c300f21fe98fc27c1"
     },
     "regression_tests": {
       "path": "<AES_WORKSPACE>\\construction\\SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01\\evidence\\T06\\REGRESSION-TESTS.json",
-      "bytes": 10808,
-      "sha256": "919aeaa0379598f1bc859b48b34ca95ad0522cf396e848928168324bb384d480"
+      "bytes": 12003,
+      "sha256": "370b6852f9b5514ef57a9bdbd93a45938d555cbfff11bbdba82fa0de24cd9806"
     },
     "p1_delta": {
       "path": "<AES_WORKSPACE>\\construction\\SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01\\evidence\\T06\\P1-DELTA.json",
@@ -224,17 +229,17 @@
     "projection_verify": {
       "path": "<AES_WORKSPACE>\\construction\\SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01\\evidence\\T06\\L1-PROJECTION-VERIFY.json",
       "bytes": 4441,
-      "sha256": "5961b3276d75933e559f2993059db1c6f12658cc46322a33884f641d1b7475c1"
+      "sha256": "4c5a875f7f779bc95070e79d94c95f577936d14946e8609d9e771c0521b3f732"
     },
     "handoff": {
       "path": "<AES_WORKSPACE>\\construction\\SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01\\HANDOFF.md",
-      "bytes": 7667,
-      "sha256": "49dcd81dbfa56c177f1b0aacbec9b736a95a21fde01ef1d62b2e8454aa5a0b66"
+      "bytes": 8181,
+      "sha256": "486b37b9ed30ea46445c99253b3aea9e70c54e8318152f3d4cd665473deae3c6"
     },
     "closeout": {
       "path": "<AES_WORKSPACE>\\construction\\SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01\\CLOSEOUT.md",
-      "bytes": 7697,
-      "sha256": "582b63d881788b373efeac17567e2181e86356fb6f63e65bb2965f51e541a86b"
+      "bytes": 8107,
+      "sha256": "e8ebe24a42062d7e923785f98172ccfd7a1a9f65d2226e1cb2ad5a41cae8af07"
     },
     "ledger_event": {
       "appended": false,
@@ -329,7 +334,7 @@
         "ts_local": "2026-12-29T01:58:38+08:00",
         "ts_utc": "2026-12-28T17:58:38Z"
       },
-      "segment_event_count": 63
+      "segment_event_count": 67
     },
     "residual_append_package": {
       "path": "<AES_WORKSPACE>\\construction\\SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01\\evidence\\T08\\T08-TASK-RECEIPT.json",

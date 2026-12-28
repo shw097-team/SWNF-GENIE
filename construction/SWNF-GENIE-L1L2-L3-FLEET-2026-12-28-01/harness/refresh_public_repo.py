@@ -114,6 +114,7 @@ def main() -> int:
         ("t00_readback", "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/tests/test_t00_readback_consistency.py", 3),
         ("public_scanner", "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/tests/test_public_export_scanner.py", 4),
         ("seal_manifest_binding", "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/tests/test_seal_manifest_binding.py", 2),
+        ("review_subject_zero_byte", "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/tests/test_review_subject_zero_byte.py", 2),
     ]
     runs: list[dict[str, Any]] = []
     env_test = os.environ.copy()

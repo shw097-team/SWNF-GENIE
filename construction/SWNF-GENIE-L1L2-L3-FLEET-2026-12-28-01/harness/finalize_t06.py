@@ -129,6 +129,13 @@ def run_regressions() -> dict[str, Any]:
                 "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/tests/test_public_export_scanner.py",
             ],
         ),
+        (
+            "review_subject_zero_byte",
+            [
+                sys.executable, "-B", "-m", "unittest", "-v",
+                "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/tests/test_review_subject_zero_byte.py",
+            ],
+        ),
     ]
     for name, argv in specs:
         rec = run_cmd(argv, C.AES_ROOT)

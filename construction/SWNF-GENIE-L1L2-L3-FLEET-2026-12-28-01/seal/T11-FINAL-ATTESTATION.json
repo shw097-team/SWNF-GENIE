@@ -1,17 +1,19 @@
 {
   "schema": "SWNF_T11_FINAL_ATTESTATION_V1",
-  "created_at_utc": "2026-12-28T18:15:58Z",
+  "created_at_utc": "2026-12-28T18:35:52Z",
   "claim_ceiling": "TEST_ENV_ONLY",
   "host_authenticity_verified": false,
+  "formal_qualification": false,
+  "production_release": false,
   "owner_acceptance": "PENDING_OWNER",
   "not_pass_or_closed": true,
   "final_seal": {
-    "branch": "research/swnf-genie-l1l2-l3-fleet-2026-12-29-final",
-    "commit": "560ec8b9c2d99f9cf91f812db1dfc88fb572ae61",
-    "tree": "bb3e717be6365ef109b77f53e7d7fd1ae20fa7c1",
-    "manifest_sha256": "435b61db7fff6948a18b2c33c5c53d8c08cbe1d66721a6f406cc9b53b754208d",
-    "manifest_entries": 323,
-    "tree_canonical_sha256": "e79ec12f677cb65e698ba12b8a1a8fdf4d054a6d20fc085cda389af403ee76ab",
+    "branch": "research/swnf-genie-l1l2-l3-fleet-2026-12-29-final-r3",
+    "commit": "692ff5a4d8f6fab80bc042a49ba0b1c8a033dc7f",
+    "tree": "4fd37c532f419e113a9f8acf6469d6a7c43be421",
+    "manifest_sha256": "4e4ce1c558f00924706cd74c000754ea37838719848f5faf3392168a41a56896",
+    "manifest_entries": 357,
+    "tree_canonical_sha256": "c45279dc0ac813104760ad01a0408e4faf590d3a7f027bae52716567171b4755",
     "remote_readback_ok": true,
     "main_unchanged": true,
     "seal_checks_passed": 18,
@@ -19,21 +21,26 @@
   },
   "restore_drill": {
     "ok": true,
+    "manifest_entries": 357,
+    "archive_member_set_matches_manifest": true,
     "tests": [
       {
         "test": "fleet/l1l2-lite/tests/test_l1l2.py",
+        "exit_code": 0,
         "tests_ran": 14,
         "expected_tests": 14,
         "ok": true
       },
       {
         "test": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/tests/test_checker_common.py",
+        "exit_code": 0,
         "tests_ran": 9,
         "expected_tests": 9,
         "ok": true
       },
       {
         "test": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/tests/test_seal_manifest_binding.py",
+        "exit_code": 0,
         "tests_ran": 2,
         "expected_tests": 2,
         "ok": true
@@ -43,43 +50,51 @@
   "closure_conditions": {
     "1_seat2_independent_review": {
       "status": "REVIEWED_BLOCKING_ZERO",
-      "round5": {
-        "round": "round-5",
-        "envelope_path": "<AES_WORKSPACE>\\construction\\SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01\\evidence\\T07\\round-5\\decision-envelope.json",
-        "envelope_sha256": "bd767d5680d752d8d10e03edccbf42b92a3a20a62471ceb249c3958cf7f82d04",
+      "final_round": "round-7",
+      "round7": {
+        "round": "round-7",
+        "envelope_sha256": "bdeccd38b1968f9e48278b1707d15b3c8f9e5bd70844f6448eae15542666976f",
         "status": "VALID",
         "model_gate_pass": true,
         "read_only": true,
         "overall_verdict": "SUPPORTED",
         "blocking_count": 0,
         "major_count": 0,
-        "minor_count": 1,
-        "decision_digest": "sha256:13ab3e3b6d61aa0fcbc95ec537fb5014e03eae1f625e6fac934475a0f4bf1d10"
+        "minor_count": 0,
+        "decision_digest": "sha256:5c5e983b843707705d2e6f4f42857668f8d1091465a87680143d6c922864350a"
       },
-      "receipt": "evidence/T07/T07-TASK-RECEIPT.json"
+      "round7_summary": "seal/T07-ROUND7-FINAL-REVIEW.json",
+      "receipt": "evidence/T07/T07-TASK-RECEIPT.json",
+      "history": "round-1..3 blocking/major findings fixed with negative tests; round-4/5/6 SUPPORTED blocking=0 major=0; round-6 minor F-01 (zero-byte artifacts) fixed in seat2_review.py + tests/test_review_subject_zero_byte.py; round-7 SUPPORTED 0/0/0."
     },
     "2_residual_append_package": {
       "status": "PACKAGE_READY_EXECUTION_GATED_ON_P1_CLEAN_HANDOFF",
       "executed": false,
       "reason": "P1 clean handoff gate not met",
-      "receipt": "evidence/T08/T08-TASK-RECEIPT.json"
+      "receipt": "evidence/T08/T08-TASK-RECEIPT.json",
+      "package": "fleet/l1l2-lite/residual-append/"
     },
     "3_p1_readonly_recheck_loop": {
       "status": "RECHECK_LOOP_EXECUTED_READ_ONLY",
-      "entries": 4,
+      "entries": 5,
+      "latest_checked_at_utc": "2026-12-28T18:29:02Z",
       "latest_p1_clean": false,
+      "latest_observed_subject": "06206a3fb2adc85476ef2ba438b4a667e569777a8409c3948d2f14476596faf0",
       "log": "evidence/T09/P1-RECHECK-LOG.jsonl"
     },
     "4_public_repo": {
       "url": "https://github.com/shw097-team/SWNF-GENIE",
       "initial_commit": "fcd8ed10dfb864d72789961e585bce0f5367dbb0",
+      "final_public_commit": "3473eccf9984f5103438868eb6f221516c5d5966",
+      "final_public_readback_ok": true,
       "status": "PUBLIC_REPO_PUSHED_AND_READBACK_VERIFIED",
-      "receipt": "evidence/T10/T10-TASK-RECEIPT.json"
+      "receipt": "evidence/T10/T10-TASK-RECEIPT.json",
+      "final_readback_receipt": "seal/PUBLIC-REPO-FINAL-READBACK.json"
     },
     "5_final_seal": {
       "status": "EXECUTED_AND_READBACK_VERIFIED",
-      "branch": "research/swnf-genie-l1l2-l3-fleet-2026-12-29-final",
-      "commit": "560ec8b9c2d99f9cf91f812db1dfc88fb572ae61",
+      "branch": "research/swnf-genie-l1l2-l3-fleet-2026-12-29-final-r3",
+      "commit": "692ff5a4d8f6fab80bc042a49ba0b1c8a033dc7f",
       "receipt": "seal/SEAL-BUILD-RESULT.json"
     }
   },
@@ -88,11 +103,86 @@
     "T08": "PACKAGE_READY_EXECUTION_GATED_ON_P1_CLEAN_HANDOFF",
     "T09": "RECHECK_LOOP_EXECUTED_READ_ONLY",
     "T10": "PUBLIC_REPO_PUSHED_AND_READBACK_VERIFIED",
-    "T11": "FINAL_SEAL_READY_AND_EXECUTED"
+    "T11": "FINAL_SEAL_READY_PRE_SEAL_CHECKS_GREEN"
   },
+  "post_seal_checks": [
+    {
+      "id": "seal_build_ok",
+      "ok": true,
+      "detail": {
+        "checks_passed": 18,
+        "checks_total": 18
+      }
+    },
+    {
+      "id": "remote_readback_ok_main_unchanged",
+      "ok": true,
+      "detail": {
+        "commit": "692ff5a4d8f6fab80bc042a49ba0b1c8a033dc7f",
+        "branch": "research/swnf-genie-l1l2-l3-fleet-2026-12-29-final-r3",
+        "manifest_entries": 357
+      }
+    },
+    {
+      "id": "restore_drill_ok",
+      "ok": true,
+      "detail": [
+        {
+          "test": "fleet/l1l2-lite/tests/test_l1l2.py",
+          "tests_ran": 14,
+          "ok": true
+        },
+        {
+          "test": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/tests/test_checker_common.py",
+          "tests_ran": 9,
+          "ok": true
+        },
+        {
+          "test": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/tests/test_seal_manifest_binding.py",
+          "tests_ran": 2,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "manifest_matches_content_seal",
+      "ok": true,
+      "detail": {
+        "manifest_sha256": "4e4ce1c558f00924706cd74c000754ea37838719848f5faf3392168a41a56896",
+        "content_seal_manifest_sha256": "4e4ce1c558f00924706cd74c000754ea37838719848f5faf3392168a41a56896"
+      }
+    },
+    {
+      "id": "secret_scan_clean",
+      "ok": true,
+      "detail": {
+        "files_scanned": 357,
+        "hits": 0
+      }
+    },
+    {
+      "id": "chronology_receipts_before_seal_outputs",
+      "ok": true,
+      "detail": {
+        "t06_created_at_utc": "2026-12-28T18:30:46Z",
+        "t07_created_at_utc": "2026-12-28T18:30:37Z",
+        "t11_created_at_utc": "2026-12-28T18:31:28Z",
+        "seal_created_at_utc": "2026-12-28T18:34:14Z"
+      }
+    },
+    {
+      "id": "public_final_readback_ok",
+      "ok": true,
+      "detail": {
+        "public_commit": "3473eccf9984f5103438868eb6f221516c5d5966",
+        "public_tree": "2d0ee2b532441c1fa5e4e6adc80860339953df6b",
+        "manifest_entries": 327
+      }
+    }
+  ],
   "open_external_condition": {
     "id": "P1_CLEAN_HANDOFF",
-    "current": "HOLD_PARTIAL_CONVERGENCE_DELIVERY; R5 REJECT; Gate A false",
+    "current": "HOLD_PARTIAL_CONVERGENCE_DELIVERY; R5 REJECT; Gate A false; delta_ok=false at last recheck",
     "global_residual_append_executed": false,
     "append_package_ready": true
   },

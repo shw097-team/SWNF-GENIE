@@ -2,11 +2,11 @@
   "schema": "SWNF_T07_TASK_RECEIPT_V1",
   "task_id": "T07",
   "grade": "S",
-  "created_at_utc": "2026-12-28T18:12:24Z",
+  "created_at_utc": "2026-12-28T18:30:37Z",
   "status": "REVIEWED_BLOCKING_ZERO",
   "ok": true,
-  "checks_passed": 9,
-  "checks_total": 9,
+  "checks_passed": 12,
+  "checks_total": 12,
   "checks": [
     {
       "id": "all_four_rounds_valid_and_bound",
@@ -30,6 +30,14 @@
         ],
         [
           "round-5",
+          "VALID"
+        ],
+        [
+          "round-6",
+          "VALID"
+        ],
+        [
+          "round-7",
           "VALID"
         ]
       ]
@@ -60,6 +68,16 @@
         ],
         [
           "round-5",
+          true,
+          true
+        ],
+        [
+          "round-6",
+          true,
+          true
+        ],
+        [
+          "round-7",
           true,
           true
         ]
@@ -121,6 +139,45 @@
         "major_count": 0,
         "minor_count": 1,
         "decision_digest": "sha256:13ab3e3b6d61aa0fcbc95ec537fb5014e03eae1f625e6fac934475a0f4bf1d10"
+      }
+    },
+    {
+      "id": "round6_blocking_zero_major_zero",
+      "ok": true,
+      "detail": {
+        "round": "round-6",
+        "envelope_path": "<AES_WORKSPACE>\\construction\\SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01\\evidence\\T07\\round-6\\decision-envelope.json",
+        "envelope_sha256": "aa3cd63146f00a0b050b2dc2ae7c7dbd10196d8de8894bdd8228e9ad092d11fe",
+        "status": "VALID",
+        "model_gate_pass": true,
+        "read_only": true,
+        "overall_verdict": "SUPPORTED",
+        "blocking_count": 0,
+        "major_count": 0,
+        "minor_count": 1,
+        "decision_digest": "sha256:d66888827af7a8e1b7d230c5642805672ba67da2ab6aab07c2a052dbcf5a5f23"
+      }
+    },
+    {
+      "id": "round6_minor_f01_remediated_with_negative_test",
+      "ok": true,
+      "detail": "F-01 zero-byte sealed artifacts now included in review subject/FILE-HASHES; regression test tests/test_review_subject_zero_byte.py"
+    },
+    {
+      "id": "round7_blocking_zero_major_zero_minor_zero",
+      "ok": true,
+      "detail": {
+        "round": "round-7",
+        "envelope_path": "<AES_WORKSPACE>\\construction\\SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01\\evidence\\T07\\round-7\\decision-envelope.json",
+        "envelope_sha256": "bdeccd38b1968f9e48278b1707d15b3c8f9e5bd70844f6448eae15542666976f",
+        "status": "VALID",
+        "model_gate_pass": true,
+        "read_only": true,
+        "overall_verdict": "SUPPORTED",
+        "blocking_count": 0,
+        "major_count": 0,
+        "minor_count": 0,
+        "decision_digest": "sha256:5c5e983b843707705d2e6f4f42857668f8d1091465a87680143d6c922864350a"
       }
     },
     {
@@ -194,12 +251,38 @@
       "major_count": 0,
       "minor_count": 1,
       "decision_digest": "sha256:13ab3e3b6d61aa0fcbc95ec537fb5014e03eae1f625e6fac934475a0f4bf1d10"
+    },
+    "round-6": {
+      "round": "round-6",
+      "envelope_path": "<AES_WORKSPACE>\\construction\\SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01\\evidence\\T07\\round-6\\decision-envelope.json",
+      "envelope_sha256": "aa3cd63146f00a0b050b2dc2ae7c7dbd10196d8de8894bdd8228e9ad092d11fe",
+      "status": "VALID",
+      "model_gate_pass": true,
+      "read_only": true,
+      "overall_verdict": "SUPPORTED",
+      "blocking_count": 0,
+      "major_count": 0,
+      "minor_count": 1,
+      "decision_digest": "sha256:d66888827af7a8e1b7d230c5642805672ba67da2ab6aab07c2a052dbcf5a5f23"
+    },
+    "round-7": {
+      "round": "round-7",
+      "envelope_path": "<AES_WORKSPACE>\\construction\\SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01\\evidence\\T07\\round-7\\decision-envelope.json",
+      "envelope_sha256": "bdeccd38b1968f9e48278b1707d15b3c8f9e5bd70844f6448eae15542666976f",
+      "status": "VALID",
+      "model_gate_pass": true,
+      "read_only": true,
+      "overall_verdict": "SUPPORTED",
+      "blocking_count": 0,
+      "major_count": 0,
+      "minor_count": 0,
+      "decision_digest": "sha256:5c5e983b843707705d2e6f4f42857668f8d1091465a87680143d6c922864350a"
     }
   },
-  "final_supported_round": "round-5",
-  "final_supported_decision_digest": "sha256:13ab3e3b6d61aa0fcbc95ec537fb5014e03eae1f625e6fac934475a0f4bf1d10",
-  "final_supported_envelope_sha256": "bd767d5680d752d8d10e03edccbf42b92a3a20a62471ceb249c3958cf7f82d04",
-  "post_seal_final_review_ref": "seal/T07-ROUND5-FINAL-REVIEW.json",
+  "final_supported_round": "round-7",
+  "final_supported_decision_digest": "sha256:5c5e983b843707705d2e6f4f42857668f8d1091465a87680143d6c922864350a",
+  "final_supported_envelope_sha256": "bdeccd38b1968f9e48278b1707d15b3c8f9e5bd70844f6448eae15542666976f",
+  "post_seal_final_review_ref": "seal/T07-ROUND7-FINAL-REVIEW.json",
   "negative_tests": [
     "tests/test_t00_readback_consistency.py",
     "tests/test_seal_manifest_binding.py",
