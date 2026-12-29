@@ -1,0 +1,15 @@
+{
+  "approach": "30 clean allows then one false block; n=31 rate>2%",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "digest": "sha256:7028e422b76ac1f779549a34b4271f55f1403d4908498c9ba20e2db0783c00d9",
+  "generated_at_utc": "2026-12-29T13:17:29Z",
+  "guardrail_id": "C5-G03",
+  "kind": "natural",
+  "mode_after": "SHADOW",
+  "observed": [
+    "C5-G01",
+    "C5-G03"
+  ],
+  "ok": true,
+  "schema": "CARD5_ROW_NATURAL/1"
+}

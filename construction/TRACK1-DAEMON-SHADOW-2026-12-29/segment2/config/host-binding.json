@@ -1,0 +1,21 @@
+{
+  "adapter_kind": "native_plan",
+  "claim_ceiling": "TEST_ENV_ONLY_NOT_ATTESTATION",
+  "created_at": "2026-12-29T10:09:23Z",
+  "digest": "1e5a2e4af9432b1e95bf676539a41a68a25bc1a5e6b5cc1eca1296bd043589ee",
+  "evidence_class": "HOST_RAW_VERIFIED_LOCAL",
+  "freshness_seconds": 0.423,
+  "goal_digest": "99d5610c5983a3023e9af4378a13632bdb17afa32eaf4d5de1bc30ff02ec00bf",
+  "goal_ref": "G-TRACK1-DAEMON-S2-2026-12-29",
+  "host_authenticity_verified": false,
+  "host_family": "codex",
+  "host_version": "local-codex-export-1",
+  "kind": "NATIVE_BINDING_RECEIPT",
+  "observed_at": "2026-12-29T10:09:23Z",
+  "plan_digest": "2315a877f5af659755b607f4a372c2c4724b249c58092d864a01395d866128a6",
+  "plan_ref": "track1-daemon-s2-plan-r1",
+  "raw_source_ref": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK1-DAEMON-SHADOW-2026-12-29\\segment2\\config\\host-raw\\codex-native-goal-plan-raw.json",
+  "schema_version": 1,
+  "source_digest": "806c24ef137aea22b4c9f0983436c1f1d1ea75a50ddee4e746ff4cf2043faa75",
+  "source_interface": "codex.native.goal_plan.export.v1"
+}

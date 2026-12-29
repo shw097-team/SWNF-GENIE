@@ -1,0 +1,11 @@
+task_id	depends_on	write_scope	grade	status	expected
+T00		GOAL.md;PLAN.md;TASKS.tsv;TASK-LIST.md;control;config;harness/build_control_plane.py	S	DONE	Goal/Plan/TASKS/TASK-LIST、原生 goal、AES plan validate/import、live 接點＋逐接點回滾清單完成
+T01	T00	policy;scope/CARD5-116-RECONCILIATION.json;harness/build_criterion.py;ledger/criterion	S	DONE	Owner 17:38 判準全文入帳、116/排除件對帳、分段分類凍結、新來源自動建段、誤擋/排除逐件、peeking 防護、共用帳單一入帳點
+T02	T01	scope/SUBJECT-*;harness/reconcile_subject.py;evidence/subject	S	DONE	模型/基線/規則/量測工具/判準版本逐項凍結與 Card28 p2 前後對帳；digest 機械計算；改一項→證據歸零回 SHADOW 實測
+T03	T02	implementation/card5enforce;tests;harness/run_tests.py	S	DONE	六態狀態機、判準即碼、三權分離、五態 decision event、TOCTOU/冪等/三段對帳/到期內建/卡31錯開窗/里程碑競態
+T04	T03	scope/CORE-ROW-FREEZE.json;scope/CARD5-GUARDRAIL-BINDING-29.*;harness/run_binding_matrix.py	S	DONE	核心列開工前凍結；29 列全 BOUND 且逐列四級證據（存在/接 live/弄壞/自然觸發）
+T05	T04	harness/run_fault_matrix.py;evidence/fault-injection;evidence/binding/ALERT-ROLLBACK-DRILL.json	S	DONE	故障注入矩陣全綠：啟用門 fail-closed、運行態 rollback fail-safe、各路徑收據
+T06	T03,T04	harness/watcher_runner.py;harness/register_scheduled_watchers.py;monitoring;evidence/watcher	M	DONE	三 watcher 真實排程首 tick 三件套；心跳工作證據；殺 watcher／dead-man／共用 automation 單點處置；逾期 RCA 修機制
+T07	T04,T05	harness/run_injection_and_synthetic.py;evidence/binding/FALSE-BAD*;evidence/synthetic-300	S	DONE	假壞件分段注入漏放 0（真路徑 deny event）；合成 300 預演成功且出生標記機械排除分母/soak
+T08	T05,T06,T07	harness/verify_ticket.py;harness/second_seat_recompute.py;second-seat;evidence/acceptance	M	DONE	第二席 fresh-context（same-model bounded）原始收據重算 blocking 0；驗收矩陣全綠
+T09	T08	harness/append_shared_ledger.py;harness/seal_and_restore.py;seal;ledger;HANDOFF.md;CLOSEOUT.md;EXIT-GATE.json;LOOP-LOG.md	S	DONE	共用帳併發 lock＋hash chain append；封存讀回還原 ok；HANDOFF/CLOSEOUT/EXIT-GATE；停點

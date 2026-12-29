@@ -1,0 +1,5 @@
+{
+  "exit": 0,
+  "stderr": "",
+  "stdout": "{\n  \"ok\": true,\n  \"product\": \"AES\",\n  \"version\": \"1.1.2\",\n  \"ambp_revision\": \"2026.12.26-r20-ckrs-0.9.0-fullstack-promotion\",\n  \"profile\": \"aes-joint\",\n  \"python\": \"3.12.16\",\n  \"construction_revision\": \"2026.12.27-r23-p0-rca-closure\",\n  \"release_status\": \"PRIVATE_DELIVERABLE_R23_TEST_ENV_ONLY\",\n  \"claim_ceiling\": \"TEST_ENV_ONLY\",\n  \"host_authenticity_verified\": false\n}\n"
+}

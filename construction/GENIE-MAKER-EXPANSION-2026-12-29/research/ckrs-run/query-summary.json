@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "kind": "QuerySummary",
+  "computed_from_ledgers": true,
+  "generated_at": "2026-12-29T14:07:20.940706+00:00",
+  "state_dir_ref": ".",
+  "ledger_count": 6,
+  "total_hits": 2430,
+  "by_operation_status": {
+    "SUCCESS": 6
+  },
+  "by_retrieval_mode": {
+    "exact_lexical_ripgrep": 5,
+    "none": 1
+  },
+  "queries": [
+    {
+      "ledger_ref": "searches/factory-positioning/query-ledger.json",
+      "query": "GENIE MAKER 全自動工廠 領域 GENIE 使用者總管",
+      "scope_id": "GENIE-MAKER-EXPANSION-2026-12-29-READONLY-MINE",
+      "created_at": "2026-12-29T12:44:02.563870+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "none",
+      "findings_total": 0,
+      "findings_truncated": false,
+      "findings_ref": null
+    },
+    {
+      "ledger_ref": "searches/maker/query-ledger.json",
+      "query": "MAKER",
+      "scope_id": "GENIE-MAKER-EXPANSION-2026-12-29-READONLY-MINE",
+      "created_at": "2026-12-29T12:45:06.825562+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "exact_lexical_ripgrep",
+      "findings_total": 2314,
+      "findings_truncated": true,
+      "findings_ref": null
+    },
+    {
+      "ledger_ref": "searches/nine-dimensions/query-ledger.json",
+      "query": "九維",
+      "scope_id": "GENIE-MAKER-EXPANSION-2026-12-29-READONLY-MINE",
+      "created_at": "2026-12-29T12:45:09.063631+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "exact_lexical_ripgrep",
+      "findings_total": 1,
+      "findings_truncated": true,
+      "findings_ref": null
+    },
+    {
+      "ledger_ref": "searches/candidate-only/query-ledger.json",
+      "query": "CANDIDATE_ONLY",
+      "scope_id": "GENIE-MAKER-EXPANSION-2026-12-29-READONLY-MINE",
+      "created_at": "2026-12-29T12:45:51.780856+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "exact_lexical_ripgrep",
+      "findings_total": 49,
+      "findings_truncated": true,
+      "findings_ref": "findings-full.json"
+    },
+    {
+      "ledger_ref": "searches/quota/query-ledger.json",
+      "query": "配額",
+      "scope_id": "GENIE-MAKER-EXPANSION-2026-12-29-READONLY-MINE",
+      "created_at": "2026-12-29T12:45:52.700444+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "exact_lexical_ripgrep",
+      "findings_total": 62,
+      "findings_truncated": true,
+      "findings_ref": "findings-full.json"
+    },
+    {
+      "ledger_ref": "searches/automation/query-ledger.json",
+      "query": "全自動化",
+      "scope_id": "GENIE-MAKER-EXPANSION-2026-12-29-READONLY-MINE",
+      "created_at": "2026-12-29T12:45:53.503834+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "exact_lexical_ripgrep",
+      "findings_total": 4,
+      "findings_truncated": false,
+      "findings_ref": "findings-full.json"
+    }
+  ],
+  "errors": [],
+  "ok": true
+}

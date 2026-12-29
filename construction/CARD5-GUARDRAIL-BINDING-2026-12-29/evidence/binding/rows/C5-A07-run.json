@@ -1,0 +1,37 @@
+{
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "core": false,
+  "evidence_levels": {
+    "EXISTS": true,
+    "LIVE_PATH_TESTED": true,
+    "NATURAL_TRIGGERED": true,
+    "SABOTAGE_TESTED": true
+  },
+  "exists": true,
+  "generated_at_utc": "2026-12-29T13:17:38Z",
+  "id": "C5-A07",
+  "live_path_test": {
+    "criterion_revision": "CARD5-GATE-v2.0-FINAL-2026-12-29T17:38+08",
+    "decision_id": "D-C248B9C974EA1B25",
+    "input_snapshot_hash": "sha256:b9e2af0778edc59c3f8189b1a90fef74c6759b5606c9e6a1482796cd83c57d9c",
+    "status": "fail",
+    "timestamp_utc": "2026-12-29T13:17:38Z"
+  },
+  "natural_trigger": {
+    "approach": "execute live snapshot evaluator with actual source files",
+    "digest": "sha256:1bdbf5e9f72a71b79c1b91d7937c4307e760032c05755e7ac66b998a9cd56328",
+    "observed": "fail",
+    "ok": true,
+    "ref": "evidence/binding/natural/C5-A07-natural.json"
+  },
+  "run_digest": "sha256:ecfb9219d7daad5649f9364a830f4b0530feb506b3408508d8da15489c97c52c",
+  "sabotage_test": {
+    "approach": "mutate a passing synthetic input so the guardrail must reject",
+    "digest": "sha256:bfc9c66b03163c7533de463bb9ef8bb65b29c369a2822f87c8be1a1d17cf90ce",
+    "observed": "fail",
+    "ok": true,
+    "ref": "evidence/binding/sabotage/C5-A07-sabotage.json"
+  },
+  "schema": "CARD5_GUARDRAIL_ROW_RUN/1",
+  "status": "BOUND"
+}

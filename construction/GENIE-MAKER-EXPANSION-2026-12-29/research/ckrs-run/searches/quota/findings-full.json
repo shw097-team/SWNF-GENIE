@@ -1,0 +1,752 @@
+{
+  "schema_version": 1,
+  "kind": "QueryFindingsFull",
+  "query": "配額",
+  "findings_total": 62,
+  "findings": [
+    {
+      "excerpt": "| Rate Limit | 依 Go 方案配額管理 |",
+      "locator": {
+        "kind": "directory",
+        "root_id": "genie-maker-source",
+        "family": "knowledge",
+        "path": "GENIE MAKER x AES_討論-1.md",
+        "line": 5035,
+        "column": 29
+      },
+      "origin_key": "knowledge:genie-maker-source"
+    },
+    {
+      "excerpt": "| OpenCode Go 訂閱 | 最佳化配額、快取及成功任務效率 |",
+      "locator": {
+        "kind": "directory",
+        "root_id": "genie-maker-source",
+        "family": "knowledge",
+        "path": "GENIE MAKER x AES_討論-1.md",
+        "line": 5109,
+        "column": 33
+      },
+      "origin_key": "knowledge:genie-maker-source"
+    },
+    {
+      "excerpt": "## 6.5 OpenCode Go 配額最佳化",
+      "locator": {
+        "kind": "directory",
+        "root_id": "genie-maker-source",
+        "family": "knowledge",
+        "path": "GENIE MAKER x AES_討論-1.md",
+        "line": 5333,
+        "column": 20
+      },
+      "origin_key": "knowledge:genie-maker-source"
+    },
+    {
+      "excerpt": "{\\text{實際消耗的訂閱配額}}",
+      "locator": {
+        "kind": "directory",
+        "root_id": "genie-maker-source",
+        "family": "knowledge",
+        "path": "GENIE MAKER x AES_討論-1.md",
+        "line": 5342,
+        "column": 29
+      },
+      "origin_key": "knowledge:genie-maker-source"
+    },
+    {
+      "excerpt": "其中配額應採用 OpenCode Go 實際提供的計量單位，不自行假定 Token 與配額的固定換算關係。",
+      "locator": {
+        "kind": "directory",
+        "root_id": "genie-maker-source",
+        "family": "knowledge",
+        "path": "GENIE MAKER x AES_討論-1.md",
+        "line": 5357,
+        "column": 7
+      },
+      "origin_key": "knowledge:genie-maker-source"
+    },
+    {
+      "excerpt": "| $Q$ | 每次成功任務消耗配額 |",
+      "locator": {
+        "kind": "directory",
+        "root_id": "genie-maker-source",
+        "family": "knowledge",
+        "path": "GENIE MAKER x AES_討論-1.md",
+        "line": 5544,
+        "column": 33
+      },
+      "origin_key": "knowledge:genie-maker-source"
+    },
+    {
+      "excerpt": "| 模型配額及使用效率 | 執行 |",
+      "locator": {
+        "kind": "directory",
+        "root_id": "genie-maker-source",
+        "family": "knowledge",
+        "path": "GENIE MAKER x AES_討論-1.md",
+        "line": 6504,
+        "column": 9
+      },
+      "origin_key": "knowledge:genie-maker-source"
+    },
+    {
+      "excerpt": "使用真實任務的成功率、耗時、Token、配額、工具呼叫及人工介入紀錄進行比較。",
+      "locator": {
+        "kind": "directory",
+        "root_id": "genie-maker-source",
+        "family": "knowledge",
+        "path": "GENIE MAKER x AES_討論-1.md",
+        "line": 6803,
+        "column": 51
+      },
+      "origin_key": "knowledge:genie-maker-source"
+    },
+    {
+      "excerpt": "工程資源包含時間、OpenCode Go 配額、模型呼叫、工具呼叫、人工介入及長期維護成本。",
+      "locator": {
+        "kind": "directory",
+        "root_id": "genie-maker-source",
+        "family": "knowledge",
+        "path": "GENIE MAKER x AES_討論-1.md",
+        "line": 6816,
+        "column": 40
+      },
+      "origin_key": "knowledge:genie-maker-source"
+    },
+    {
+      "excerpt": "| 實際可節省多少工程時間及配額？ | 尚無實測數據 | 不作數值裁決 |",
+      "locator": {
+        "kind": "directory",
+        "root_id": "genie-maker-source",
+        "family": "knowledge",
+        "path": "GENIE MAKER x AES_討論-1.md",
+        "line": 6839,
+        "column": 39
+      },
+      "origin_key": "knowledge:genie-maker-source"
+    },
+    {
+      "excerpt": "真正的最佳化目標是：**在維持必要工程能力及交付品質的前提下，最大化每單位 OpenCode Go 配額、時間及 Owner 投入所產生的正式驗收成果。**",
+      "locator": {
+        "kind": "directory",
+        "root_id": "genie-maker-source",
+        "family": "knowledge",
+        "path": "GENIE MAKER x AES_討論-1.md",
+        "line": 7130,
+        "column": 121
+      },
+      "origin_key": "knowledge:genie-maker-source"
+    },
+    {
+      "excerpt": "但其主要價值在於模型管理與桌面啟動便利性，尚不足以證明它能改善 AES 的程式碼施工、驗收品質或 OpenCode Go 配額效率。",
+      "locator": {
+        "kind": "directory",
+        "root_id": "genie-maker-source",
+        "family": "knowledge",
+        "path": "GENIE MAKER x AES_討論-1.md",
+        "line": 7309,
+        "column": 148
+      },
+      "origin_key": "knowledge:genie-maker-source"
+    },
+    {
+      "excerpt": "| L2 OpenCode Go | API、協定、路由、供應及配額 | AES 工程治理 |",
+      "locator": {
+        "kind": "directory",
+        "root_id": "genie-maker-source",
+        "family": "knowledge",
+        "path": "GENIE MAKER x AES_討論-1.md",
+        "line": 7452,
+        "column": 53
+      },
+      "origin_key": "knowledge:genie-maker-source"
+    },
+    {
+      "excerpt": "## 6.4 OpenCode Go 隱私及配額設定",
+      "locator": {
+        "kind": "directory",
+        "root_id": "genie-maker-source",
+        "family": "knowledge",
+        "path": "GENIE MAKER x AES_討論-1.md",
+        "line": 7531,
+        "column": 29
+      },
+      "origin_key": "knowledge:genie-maker-source"
+    },
+    {
+      "excerpt": "同時應禁止未經 Owner 授權的額外付費模型切換，避免長任務耗盡訂閱配額後，悄悄轉為額外付費施工。",
+      "locator": {
+        "kind": "directory",
+        "root_id": "genie-maker-source",
+        "family": "knowledge",
+        "path": "GENIE MAKER x AES_討論-1.md",
+        "line": 7537,
+        "column": 92
+      },
+      "origin_key": "knowledge:genie-maker-source"
+    },
+    {
+      "excerpt": "| 配額持續消耗但無成果 | 需要終止或恢復 |",
+      "locator": {
+        "kind": "directory",
+        "root_id": "genie-maker-source",
+        "family": "knowledge",
+        "path": "GENIE MAKER x AES_討論-1.md",
+        "line": 7834,
+        "column": 3
+      },
+      "origin_key": "knowledge:genie-maker-source"
+    },
+    {
+      "excerpt": "對你的單機及訂閱配額條件，我建議初始以單 Agent 施工、兩個 Lane 的受控平行施工為主要配置，再依真實工程任務擴展。",
+      "locator": {
+        "kind": "directory",
+        "root_id": "genie-maker-source",
+        "family": "knowledge",
+        "path": "GENIE MAKER x AES_討論-1.md",
+        "line": 7930,
+        "column": 25
+      },
+      "origin_key": "knowledge:genie-maker-source"
+    },
+    {
+      "excerpt": "\\frac{\\text{所有實際配額消耗}}",
+      "locator": {
+        "kind": "directory",
+        "root_id": "genie-maker-source",
+        "family": "knowledge",
+        "path": "GENIE MAKER x AES_討論-1.md",
+        "line": 8146,
+        "column": 25
+      },
+      "origin_key": "knowledge:genie-maker-source"
+    },
+    {
+      "excerpt": "| 每次成功任務配額 | 降低 |",
+      "locator": {
+        "kind": "directory",
+        "root_id": "genie-maker-source",
+        "family": "knowledge",
+        "path": "GENIE MAKER x AES_討論-1.md",
+        "line": 8158,
+        "column": 21
+      },
+      "origin_key": "knowledge:genie-maker-source"
+    },
+    {
+      "excerpt": "示例數據，可調整；配額使用相對單位，非 OpenCode Go 真實計費單位。",
+      "locator": {
+        "kind": "directory",
+        "root_id": "genie-maker-source",
+        "family": "knowledge",
+        "path": "GENIE MAKER x AES_討論-1.md",
+        "line": 8167,
+        "column": 28
+      },
+      "origin_key": "knowledge:genie-maker-source"
+    },
+    {
+      "excerpt": "平均配額消耗",
+      "locator": {
+        "kind": "directory",
+        "root_id": "genie-maker-source",
+        "family": "knowledge",
+        "path": "GENIE MAKER x AES_討論-1.md",
+        "line": 8175,
+        "column": 7
+      },
+      "origin_key": "knowledge:genie-maker-source"
+    },
+    {
+      "excerpt": "平均配額消耗",
+      "locator": {
+        "kind": "directory",
+        "root_id": "genie-maker-source",
+        "family": "knowledge",
+        "path": "GENIE MAKER x AES_討論-1.md",
+        "line": 8193,
+        "column": 7
+      },
+      "origin_key": "knowledge:genie-maker-source"
+    },
+    {
+      "excerpt": "每次成功任務配額改善",
+      "locator": {
+        "kind": "directory",
+        "root_id": "genie-maker-source",
+        "family": "knowledge",
+        "path": "GENIE MAKER x AES_討論-1.md",
+        "line": 8213,
+        "column": 19
+      },
+      "origin_key": "knowledge:genie-maker-source"
+    },
+    {
+      "excerpt": "| OpenCode Go 配額 | 共用 | 共用 | Owner 統一管理 |",
+      "locator": {
+        "kind": "directory",
+        "root_id": "genie-maker-source",
+        "family": "knowledge",
+        "path": "GENIE MAKER x AES_討論-1.md",
+        "line": 8769,
+        "column": 15
+      },
+      "origin_key": "knowledge:genie-maker-source"
+    },
+    {
+      "excerpt": "因此，AES Tuned 應管理的是合法訂閱下的憑證切換及配置一致性，而不是透過多組 API Key 輪替來規避 Go 訂閱配額。",
+      "locator": {
+        "kind": "directory",
+        "root_id": "genie-maker-source",
+        "family": "knowledge",
+        "path": "GENIE MAKER x AES_討論-1.md",
+        "line": 9404,
+        "column": 141
+      },
+      "origin_key": "knowledge:genie-maker-source"
+    },
+    {
+      "excerpt": "其中，12 月 22 日 OpenCode Console 新增的個人支出通知，進一步降低了 AES Tuned 自行開發配額監控系統的必要性。",
+      "locator": {
+        "kind": "directory",
+        "root_id": "genie-maker-source",
+        "family": "knowledge",
+        "path": "GENIE MAKER x AES_討論-1.md",
+        "line": 9422,
+        "column": 112
+      },
+      "origin_key": "knowledge:genie-maker-source"
+    },
+    {
+      "excerpt": "尤其 OpenCode Go 訂閱配額與 API Key 並非一對一關係。新增 Key 不代表新增一份訂閱配額。",
+      "locator": {
+        "kind": "directory",
+        "root_id": "genie-maker-source",
+        "family": "knowledge",
+        "path": "GENIE MAKER x AES_討論-1.md",
+        "line": 9756,
+        "column": 26
+      },
+      "origin_key": "knowledge:genie-maker-source"
+    },
+    {
+      "excerpt": "| 多 Key 自動規避配額 | 否決 | 高 |",
+      "locator": {
+        "kind": "directory",
+        "root_id": "genie-maker-source",
+        "family": "knowledge",
+        "path": "GENIE MAKER x AES_討論-1.md",
+        "line": 10023,
+        "column": 23
+      },
+      "origin_key": "knowledge:genie-maker-source"
+    },
+    {
+      "excerpt": "| 供應成本 | Go 配額消耗及可取得的用量指標 |",
+      "locator": {
+        "kind": "directory",
+        "root_id": "genie-maker-source",
+        "family": "knowledge",
+        "path": "GENIE MAKER x AES_討論-1.md",
+        "line": 10785,
+        "column": 21
+      },
+      "origin_key": "knowledge:genie-maker-source"
+    },
+    {
+      "excerpt": "其中 $T$ 為耗時、$R$ 為模型請求數、$Q$ 為可取得的實際用量或配額指標。",
+      "locator": {
+        "kind": "directory",
+        "root_id": "genie-maker-source",
+        "family": "knowledge",
+        "path": "GENIE MAKER x AES_討論-1.md",
+        "line": 12342,
+        "column": 83
+      },
+      "origin_key": "knowledge:genie-maker-source"
+    },
+    {
+      "excerpt": "CF-17\tresource_quota_allocation\t40 §8/§11 週池 55/20/15/10、軌三 20%、量測 ≤30% 等配額與百分比分配\t本票 Owner supersede：不設 token／時間／工作單位額度與百分比分配；成本只記錄；誤處置 >5% 保留為品質判準。\t\"[\"\"無配額分配（成本只記錄）\"\"]\"\t\"[\"\"週池\"\", \"\"額度池\"\", \"\"量測額度 ≤30%\"\", \"\"軌三 20%\"\"]\"\tOWNER_SUPERSEDE_2026-12-28_T3V11\tDoes v1.1 avoid resource quotas/percent allocation while retaining mis-disposition >5% quality gate?\tRESOLVED\t\"[\"\"C11-8f38cb2c2410\"\"]\"\t[]\tOwner instruction lines 3-4; 40 §8/§11; TH-09/TH-16\ttrue",
+      "locator": {
+        "kind": "directory",
+        "root_id": "track3-baseline",
+        "family": "knowledge",
+        "path": "conflicts-v1.1.tsv",
+        "line": 18,
+        "column": 96
+      },
+      "origin_key": "knowledge:track3-baseline"
+    },
+    {
+      "excerpt": "CONCEPT\tC11-8f38cb2c2410\t無配額分配（成本只記錄）\t§10 治理\tIN_BODY\tC11-8f38cb2c2410\tOWNER-INSTRUCTION-2026-12-28:7-8\tv1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5\t收養概念全量入文",
+      "locator": {
+        "kind": "directory",
+        "root_id": "track3-baseline",
+        "family": "knowledge",
+        "path": "traceability-matrix-v1.1.tsv",
+        "line": 278,
+        "column": 29
+      },
+      "origin_key": "knowledge:track3-baseline"
+    },
+    {
+      "excerpt": "TH-01\t碰觸全口徑：月度 ≤20、制度 ≤6；每件 ≤2\t保留全口徑記錄，配額／上限不作停工或縮範圍；成本只記錄\tSUPERSEDED_RECORD_ONLY\t本票 Owner supersede 配額條款；碰觸仍全口徑入帳供制度 RCA\tOWNER line 3-4; CF-17",
+      "locator": {
+        "kind": "directory",
+        "root_id": "track3-baseline",
+        "family": "knowledge",
+        "path": "threshold-table-v1.1.tsv",
+        "line": 2,
+        "column": 90
+      },
+      "origin_key": "knowledge:track3-baseline"
+    },
+    {
+      "excerpt": "TH-02\t假完成：稽核月抽樣 min(全部,20)、注入月 ≥10 攔 ≥9；漏檢1件硬門違規\t維持；並要求每宣稱有 receipt＋digest；UNKNOWN 不入 PASS\tRETAINED_STRENGTHENED\t品質硬門，非配額；F1/F5 與 v3  stricter\tevidence/checker-v11.json; semantic-audit.json",
+      "locator": {
+        "kind": "directory",
+        "root_id": "track3-baseline",
+        "family": "knowledge",
+        "path": "threshold-table-v1.1.tsv",
+        "line": 3,
+        "column": 212
+      },
+      "origin_key": "knowledge:track3-baseline"
+    },
+    {
+      "excerpt": "TH-04\t誤擋 ≤5%（月 ≥40 件才判率）\t維持 ≤5%；樣本不足記 UNKNOWN；分母與 effective n 分開報\tRETAINED\t品質判準，與資源配額分離\tevidence/semantic-audit.json",
+      "locator": {
+        "kind": "directory",
+        "root_id": "track3-baseline",
+        "family": "knowledge",
+        "path": "threshold-table-v1.1.tsv",
+        "line": 5,
+        "column": 154
+      },
+      "origin_key": "knowledge:track3-baseline"
+    },
+    {
+      "excerpt": "TH-05\tchecker 處置分鐘中位為主門（≥10件判）；佔比 ≤35% 週判\t保留為量測／觸發收緊參考，不作停工配額；false alarm 參考欄\tRETAINED_RECORD\t避免把量測門誤當配額；仍需真實處理分鐘與負測\tevidence/drift-enforcement.json",
+      "locator": {
+        "kind": "directory",
+        "root_id": "track3-baseline",
+        "family": "knowledge",
+        "path": "threshold-table-v1.1.tsv",
+        "line": 6,
+        "column": 134
+      },
+      "origin_key": "knowledge:track3-baseline"
+    },
+    {
+      "excerpt": "TH-06\t無聲停滯 ≤5 分鐘；整夜零訊號1件硬門違規\t保留於運行時心跳；未運行記 NOT_RUN/UNKNOWN\tRETAINED_OPERATIONAL\t運行安全訊號，非 token/時間分配額度\tevidence/loop-log.jsonl",
+      "locator": {
+        "kind": "directory",
+        "root_id": "track3-baseline",
+        "family": "knowledge",
+        "path": "threshold-table-v1.1.tsv",
+        "line": 7,
+        "column": 183
+      },
+      "origin_key": "knowledge:track3-baseline"
+    },
+    {
+      "excerpt": "TH-08\tMAKER 一次組對 ≥80%（≥10件判）；AES 退回 ≤20%\t保留為第1代出口設計門；本票不跑該量測，記 N/A\tRETAINED_NOT_TRIGGERED\t屬後續代際出口，非本票配額\tgovernance/VERSION-GOVERNANCE.md",
+      "locator": {
+        "kind": "directory",
+        "root_id": "track3-baseline",
+        "family": "knowledge",
+        "path": "threshold-table-v1.1.tsv",
+        "line": 9,
+        "column": 192
+      },
+      "origin_key": "knowledge:track3-baseline"
+    },
+    {
+      "excerpt": "TH-09\t量測額度 ≤同期生產30%；三 epoch 合計 ≤30% 月額\t清除配額／百分比；改為成本與量測只記錄，不限制範圍\tCLEARED_AS_QUOTA\t直接與 Owner 不設百分比分配衝突\tOWNER line 3; CF-17",
+      "locator": {
+        "kind": "directory",
+        "root_id": "track3-baseline",
+        "family": "knowledge",
+        "path": "threshold-table-v1.1.tsv",
+        "line": 10,
+        "column": 78
+      },
+      "origin_key": "knowledge:track3-baseline"
+    },
+    {
+      "excerpt": "TH-10\t常駐部件總≤4、一期3；按件預算不挪用\t維持架構部件數上限；非 token/時間/工作單位配額\tRETAINED\t架構防膨脹，不是資源分配額度\t40 §五; 39 §二",
+      "locator": {
+        "kind": "directory",
+        "root_id": "track3-baseline",
+        "family": "knowledge",
+        "path": "threshold-table-v1.1.tsv",
+        "line": 11,
+        "column": 120
+      },
+      "origin_key": "knowledge:track3-baseline"
+    },
+    {
+      "excerpt": "TH-12\t退場：連續兩世代 CAR>1.15且攔截<3/20降紙面\t維持；不可逆工單永遠保留 checker\tRETAINED\t退場品質規則，不是配額\tbaseline-v1.1/BASELINE-V1.1.md §9",
+      "locator": {
+        "kind": "directory",
+        "root_id": "track3-baseline",
+        "family": "knowledge",
+        "path": "threshold-table-v1.1.tsv",
+        "line": 13,
+        "column": 145
+      },
+      "origin_key": "knowledge:track3-baseline"
+    },
+    {
+      "excerpt": "TH-13\t放鬆階梯：預算 +≤20%／月累計≤5% 自動；範圍只縮不擴；品質永不自動\t清除預算自動增加百分比；只保留範圍只縮、品質永不自動、紀錄可回滾\tCLEARED_AS_QUOTA\t百分比授權屬 superseded 配額條款\tOWNER line 3; CF-17",
+      "locator": {
+        "kind": "directory",
+        "root_id": "track3-baseline",
+        "family": "knowledge",
+        "path": "threshold-table-v1.1.tsv",
+        "line": 14,
+        "column": 247
+      },
+      "origin_key": "knowledge:track3-baseline"
+    },
+    {
+      "excerpt": "      \"winner_definition_supplement\": \"無配額分配（成本只記錄）（無配額分配（成本只記錄）：不設 token／時間／工作單位額度與百分比分配；成本只記錄回報，不因成本縮小範圍、切片或停工；誤處置 >5% 整批退回屬品質判準保留，與分配額度不同。）\",",
+      "locator": {
+        "kind": "directory",
+        "root_id": "track3-baseline",
+        "family": "knowledge",
+        "path": "conflict-regression-v1.1.json",
+        "line": 432,
+        "column": 43
+      },
+      "origin_key": "knowledge:track3-baseline"
+    },
+    {
+      "excerpt": "2. **不再有資源配額、百分比分配、elapsed 停工上限**；成本只記錄。品質門（誤處置 >5% 整批退回）保留。這是 [C11-8f38cb2c2410|OWNER-INSTRUCTION-2026-12-28:7-8|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] 與 [C11-2a8afa51777a|OWNER-INSTRUCTION-2026-12-28:7-8|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] 的現行口徑。",
+      "locator": {
+        "kind": "directory",
+        "root_id": "track3-baseline",
+        "family": "knowledge",
+        "path": "BASELINE-V1.1.md",
+        "line": 11,
+        "column": 21
+      },
+      "origin_key": "knowledge:track3-baseline"
+    },
+    {
+      "excerpt": "本票依 Owner 指示，已清除「逐段 E0→E4」舊授權口徑，並將配額百分比、elapsed 停工、放鬆階梯預算增加改記錄口徑；品質門與硬安全門保留。完整 21 條衝突見 §9；18 條門檻逐條見 `threshold-table-v1.1.tsv`。重點：",
+      "locator": {
+        "kind": "directory",
+        "root_id": "track3-baseline",
+        "family": "knowledge",
+        "path": "BASELINE-V1.1.md",
+        "line": 27,
+        "column": 79
+      },
+      "origin_key": "knowledge:track3-baseline"
+    },
+    {
+      "excerpt": "- 品質門誤處置 >5% 整批退回，屬品質判準不是配額（TH-04／TH-15）：[C11-8f38cb2c2410|OWNER-INSTRUCTION-2026-12-28:7-8|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]。",
+      "locator": {
+        "kind": "directory",
+        "root_id": "track3-baseline",
+        "family": "knowledge",
+        "path": "BASELINE-V1.1.md",
+        "line": 30,
+        "column": 62
+      },
+      "origin_key": "knowledge:track3-baseline"
+    },
+    {
+      "excerpt": "v1 的 16 條衝突全數保留並重綁 v1.1 概念；本次搜索另登錄 CF-17..CF-21（配額、elapsed、審查輪次、單一最終接受、源礦 ACL），無未決衝突。搜索方法與候選清單見 `evidence/conflict-search.json`；不宣稱找全。回歸題集見 `conflict-regression-v1.1.json`，21/21 PASS。",
+      "locator": {
+        "kind": "directory",
+        "root_id": "track3-baseline",
+        "family": "knowledge",
+        "path": "BASELINE-V1.1.md",
+        "line": 337,
+        "column": 93
+      },
+      "origin_key": "knowledge:track3-baseline"
+    },
+    {
+      "excerpt": "| **CF-17** | 40 §8/§11 週池 55/20/15/10、軌三 20%、量測 ≤30% 等配額與百分比分配 | 本票 Owner supersede：不設 token／時間／工作單位額度與百分比分配；成本只記錄；誤處置 >5% 保留為品質判準。 | [\"週池\", \"額度池\", \"量測額度 ≤30%\", \"軌三 20%\"] | OWNER_SUPERSEDE_2026-12-28_T3V11 | [C11-8f38cb2c2410|OWNER-INSTRUCTION-2026-12-28:7-8|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] |",
+      "locator": {
+        "kind": "directory",
+        "root_id": "track3-baseline",
+        "family": "knowledge",
+        "path": "BASELINE-V1.1.md",
+        "line": 357,
+        "column": 78
+      },
+      "origin_key": "knowledge:track3-baseline"
+    },
+    {
+      "excerpt": "門檻 18 條逐條裁對：配額／百分比／elapsed 條款清除或改記錄口徑；品質與安全門保留。表列如下（完整理由見 `threshold-table-v1.1.tsv`）：",
+      "locator": {
+        "kind": "directory",
+        "root_id": "track3-baseline",
+        "family": "knowledge",
+        "path": "BASELINE-V1.1.md",
+        "line": 367,
+        "column": 29
+      },
+      "origin_key": "knowledge:track3-baseline"
+    },
+    {
+      "excerpt": "| TH-01 | 保留全口徑記錄，配額／上限不作停工或縮範圍；成本只記錄 | SUPERSEDED_RECORD_ONLY |",
+      "locator": {
+        "kind": "directory",
+        "root_id": "track3-baseline",
+        "family": "knowledge",
+        "path": "BASELINE-V1.1.md",
+        "line": 371,
+        "column": 35
+      },
+      "origin_key": "knowledge:track3-baseline"
+    },
+    {
+      "excerpt": "| TH-05 | 保留為量測／觸發收緊參考，不作停工配額；false alarm 參考欄 | RETAINED_RECORD |",
+      "locator": {
+        "kind": "directory",
+        "root_id": "track3-baseline",
+        "family": "knowledge",
+        "path": "BASELINE-V1.1.md",
+        "line": 375,
+        "column": 62
+      },
+      "origin_key": "knowledge:track3-baseline"
+    },
+    {
+      "excerpt": "| TH-09 | 清除配額／百分比；改為成本與量測只記錄，不限制範圍 | CLEARED_AS_QUOTA |",
+      "locator": {
+        "kind": "directory",
+        "root_id": "track3-baseline",
+        "family": "knowledge",
+        "path": "BASELINE-V1.1.md",
+        "line": 379,
+        "column": 17
+      },
+      "origin_key": "knowledge:track3-baseline"
+    },
+    {
+      "excerpt": "| TH-10 | 維持架構部件數上限；非 token/時間/工作單位配額 | RETAINED |",
+      "locator": {
+        "kind": "directory",
+        "root_id": "track3-baseline",
+        "family": "knowledge",
+        "path": "BASELINE-V1.1.md",
+        "line": 380,
+        "column": 70
+      },
+      "origin_key": "knowledge:track3-baseline"
+    },
+    {
+      "excerpt": "| **無配額分配（成本只記錄）** [C11-8f38cb2c2410|OWNER-INSTRUCTION-2026-12-28:7-8|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] | POLICY／PAVE;LAFE | 無配額分配（成本只記錄）：不設 token／時間／工作單位額度與百分比分配；成本只記錄回報，不因成本縮小範圍、切片或停工；誤處置 >5% 整批退回屬品質判準保留，與分配額度不同。 |",
+      "locator": {
+        "kind": "directory",
+        "root_id": "track3-baseline",
+        "family": "knowledge",
+        "path": "BASELINE-V1.1.md",
+        "line": 454,
+        "column": 8
+      },
+      "origin_key": "knowledge:track3-baseline"
+    },
+    {
+      "excerpt": "## 11. 帳本與語意（含無配額口徑）",
+      "locator": {
+        "kind": "directory",
+        "root_id": "track3-baseline",
+        "family": "knowledge",
+        "path": "BASELINE-V1.1.md",
+        "line": 463,
+        "column": 32
+      },
+      "origin_key": "knowledge:track3-baseline"
+    },
+    {
+      "excerpt": "帳本只有一本、Append-only Ledger、digest 鏈，物理宿主歸 AES；判定語意歸 PAVE、執行 journal 歸 IOEL、記憶只單向引用。見 [C11-7846c5c32731|L0-000377:783|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-f8ed5c4e15ba|PACK40:125|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-cd39ca4e88d0|L0-006866:1842|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-c0b22b8b333f|V3-STANDARD:155-161|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-213d98a289ae|V3-STANDARD:176|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]。殘餘不得承接 blocking／critical；到期或觸發先重開；成本只記錄於 receipt，不作為停工配額。四態 ERC 與分母凍結語意保持 v1，見 `ledger-semantics-v1.",
+      "locator": {
+        "kind": "directory",
+        "root_id": "track3-baseline",
+        "family": "knowledge",
+        "path": "BASELINE-V1.1.md",
+        "line": 465,
+        "column": 893
+      },
+      "origin_key": "knowledge:track3-baseline"
+    },
+    {
+      "excerpt": "C11-670144599eec\t一常駐+按需 checker\t\tGOVERNANCE\tBASELINE-ADJUDICATION\tLAFE\tTERM\tCONFLICT_RESOLVED\tV1_CONFLICT_WINNER\t一常駐＋按需 checker：一常駐＋按需 checker＋紙面備援＋DSH 槽；任務時編譯最小拓撲。\tC-993e4839c7ee\tPACK40\tresearch/2026-12-27_五SESSION_SUNF-VNMCE整合研究包/40_升級新版總規劃CKRS/CKRS_E12-SUNF-VNMCE_SWNF-GENIE-MAKER_升級新版總規劃_2026-12-28.md\t221\t0766d4d6790fa5e42639879f1e2a833cd3c7c99d92406ea7133e65e5c1ac7487\t70424f63c177485aa78143f660b97bdcad9dd45170658433315f0b9746600219\t| 12 | 並發寫死 15–25 全速（總規劃 §八） | 一常駐＋按需 checker＋紙面備援＋DSH 槽；任務時編譯最小拓撲；配額週四池 | supersede 艦隊規模假設 |\t\t\tbaseline-v1.1\tv1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5\t10 治理、版本、門檻與飛輪\t派工→席位施工→checker 四分法→四態入帳→量測四數→升格/退場",
+      "locator": {
+        "kind": "directory",
+        "root_id": "track3-baseline",
+        "family": "knowledge",
+        "path": "concept-registry-v1.1.tsv",
+        "line": 254,
+        "column": 695
+      },
+      "origin_key": "knowledge:track3-baseline"
+    },
+    {
+      "excerpt": "C11-2a8afa51777a\t無 elapsed 停工上限（成本只記錄）\t\tGOVERNANCE\tBASELINE-ADJUDICATION\tPAVE;LAFE\tPOLICY\tADOPT_UPGRADED\tOWNER_SUPERSEDE\t無 elapsed 停工上限（成本只記錄）：不設 token／時間／工作單位額度與百分比分配；成本只記錄回報，不因成本縮小範圍、切片或停工；品質門與硬安全門仍保留。\t\tOWNER-INSTRUCTION-2026-12-28\tstate/OWNER-INSTRUCTION-2026-12-28.md\t7-8\t3c342e837200e20713f5c8ab3183fa357f4c5ecc777209e039d2840fb1dab750\t915bcc1ecc44e62a8ec2e47c5283c783000ca5925471fd2ca4cec1ad416d32ce\t3. 不設 token／時間／工作單位額度與百分比分配；成本只記錄回報，不因成本縮小範圍、切片或停工。 4. 品質門如誤處置 >5% 整批退回屬品質判準保留，與分配額度不同。\t\t2026-12-28\tbaseline-v1.1\tv1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5\t10 治理、版本、門檻與飛輪\t意圖→判準→帳本→投影→Owner 接受",
+      "locator": {
+        "kind": "directory",
+        "root_id": "track3-baseline",
+        "family": "knowledge",
+        "path": "concept-registry-v1.1.tsv",
+        "line": 276,
+        "column": 772
+      },
+      "origin_key": "knowledge:track3-baseline"
+    },
+    {
+      "excerpt": "C11-8f38cb2c2410\t無配額分配（成本只記錄）\t\tGOVERNANCE\tBASELINE-ADJUDICATION\tPAVE;LAFE\tPOLICY\tADOPT_UPGRADED\tOWNER_SUPERSEDE\t無配額分配（成本只記錄）：不設 token／時間／工作單位額度與百分比分配；成本只記錄回報，不因成本縮小範圍、切片或停工；誤處置 >5% 整批退回屬品質判準保留，與分配額度不同。\t\tOWNER-INSTRUCTION-2026-12-28\tstate/OWNER-INSTRUCTION-2026-12-28.md\t7-8\t3c342e837200e20713f5c8ab3183fa357f4c5ecc777209e039d2840fb1dab750\t915bcc1ecc44e62a8ec2e47c5283c783000ca5925471fd2ca4cec1ad416d32ce\t3. 不設 token／時間／工作單位額度與百分比分配；成本只記錄回報，不因成本縮小範圍、切片或停工。 4. 品質門如誤處置 >5% 整批退回屬品質判準保留，與分配額度不同。\t\t2026-12-28\tbaseline-v1.1\tv1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5\t10 治理、版本、門檻與飛輪\t意圖→判準→帳本→投影→Owner 接受",
+      "locator": {
+        "kind": "directory",
+        "root_id": "track3-baseline",
+        "family": "knowledge",
+        "path": "concept-registry-v1.1.tsv",
+        "line": 278,
+        "column": 21
+      },
+      "origin_key": "knowledge:track3-baseline"
+    },
+    {
+      "excerpt": "C-818dbd32db3c\t排放配額\tPROVENANCE_ONLY\t\tRETAIN_AS_PROVENANCE_ONLY\tC-818dbd32db3c\t排放配額\tunchanged legacy/provenance mapping",
+      "locator": {
+        "kind": "directory",
+        "root_id": "track3-baseline",
+        "family": "knowledge",
+        "path": "concept-map-v1-to-v1.1.tsv",
+        "line": 1587,
+        "column": 22
+      },
+      "origin_key": "knowledge:track3-baseline"
+    },
+    {
+      "excerpt": "C-49030b9ea86b\t排放配額 Allowance\tPROVENANCE_ONLY\t\tRETAIN_AS_PROVENANCE_ONLY\tC-49030b9ea86b\t排放配額 Allowance\tunchanged legacy/provenance mapping",
+      "locator": {
+        "kind": "directory",
+        "root_id": "track3-baseline",
+        "family": "knowledge",
+        "path": "concept-map-v1-to-v1.1.tsv",
+        "line": 2272,
+        "column": 22
+      },
+      "origin_key": "knowledge:track3-baseline"
+    },
+    {
+      "excerpt": "C-cec543a00f6e\t事件觸發、短駐、可配額、可收斂\tPROVENANCE_ONLY\t\tRETAIN_AS_PROVENANCE_ONLY\tC-cec543a00f6e\t事件觸發、短駐、可配額、可收斂\tunchanged legacy/provenance mapping",
+      "locator": {
+        "kind": "directory",
+        "root_id": "track3-baseline",
+        "family": "knowledge",
+        "path": "concept-map-v1-to-v1.1.tsv",
+        "line": 26750,
+        "column": 43
+      },
+      "origin_key": "knowledge:track3-baseline"
+    }
+  ]
+}

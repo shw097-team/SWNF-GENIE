@@ -1,0 +1,52 @@
+from_id	to_id	edge_type	rationale
+C21-MK-001	C21-MK-007	HARD_DEP	C21-MK-001 需 C21-MK-007 的前置能力；queue 原 dependencies 為空，本票補建
+C21-MK-001	C21-MK-057	HARD_DEP	C21-MK-001 需 C21-MK-057 的前置能力；queue 原 dependencies 為空，本票補建
+C21-MK-005	C21-MK-007	HARD_DEP	C21-MK-005 需 C21-MK-007 的前置能力；queue 原 dependencies 為空，本票補建
+C21-MK-005	C21-MK-057	HARD_DEP	C21-MK-005 需 C21-MK-057 的前置能力；queue 原 dependencies 為空，本票補建
+C21-MK-008	C21-MK-002	HARD_DEP	C21-MK-008 需 C21-MK-002 的前置能力；queue 原 dependencies 為空，本票補建
+C21-MK-009	C21-MK-006	HARD_DEP	C21-MK-009 需 C21-MK-006 的前置能力；queue 原 dependencies 為空，本票補建
+C21-MK-010	C21-MK-006	HARD_DEP	C21-MK-010 需 C21-MK-006 的前置能力；queue 原 dependencies 為空，本票補建
+C21-MK-010	C21-MK-009	HARD_DEP	C21-MK-010 需 C21-MK-009 的前置能力；queue 原 dependencies 為空，本票補建
+C21-MK-011	C21-MK-009	HARD_DEP	C21-MK-011 需 C21-MK-009 的前置能力；queue 原 dependencies 為空，本票補建
+C21-MK-012	C21-MK-011	HARD_DEP	C21-MK-012 需 C21-MK-011 的前置能力；queue 原 dependencies 為空，本票補建
+C21-MK-013	C21-MK-012	HARD_DEP	C21-MK-013 需 C21-MK-012 的前置能力；queue 原 dependencies 為空，本票補建
+C21-MK-014	C21-MK-012	HARD_DEP	C21-MK-014 需 C21-MK-012 的前置能力；queue 原 dependencies 為空，本票補建
+C21-MK-014	C21-MK-039	HARD_DEP	C21-MK-014 需 C21-MK-039 的前置能力；queue 原 dependencies 為空，本票補建
+C21-MK-025	C21-MK-017	HARD_DEP	C21-MK-025 需 C21-MK-017 的前置能力；queue 原 dependencies 為空，本票補建
+C21-MK-026	C21-MK-018	HARD_DEP	C21-MK-026 需 C21-MK-018 的前置能力；queue 原 dependencies 為空，本票補建
+C21-MK-030	C21-MK-002	HARD_DEP	C21-MK-030 需 C21-MK-002 的前置能力；queue 原 dependencies 為空，本票補建
+C21-MK-030	C21-MK-029	HARD_DEP	C21-MK-030 需 C21-MK-029 的前置能力；queue 原 dependencies 為空，本票補建
+C21-MK-034	C21-MK-014	HARD_DEP	C21-MK-034 需 C21-MK-014 的前置能力；queue 原 dependencies 為空，本票補建
+C21-MK-034	C21-MK-039	HARD_DEP	C21-MK-034 需 C21-MK-039 的前置能力；queue 原 dependencies 為空，本票補建
+C21-MK-035	C21-MK-014	HARD_DEP	C21-MK-035 需 C21-MK-014 的前置能力；queue 原 dependencies 為空，本票補建
+C21-MK-035	C21-MK-039	HARD_DEP	C21-MK-035 需 C21-MK-039 的前置能力；queue 原 dependencies 為空，本票補建
+C21-MK-036	C21-MK-014	HARD_DEP	C21-MK-036 需 C21-MK-014 的前置能力；queue 原 dependencies 為空，本票補建
+C21-MK-036	C21-MK-039	HARD_DEP	C21-MK-036 需 C21-MK-039 的前置能力；queue 原 dependencies 為空，本票補建
+C21-MK-037	C21-MK-014	HARD_DEP	C21-MK-037 需 C21-MK-014 的前置能力；queue 原 dependencies 為空，本票補建
+C21-MK-037	C21-MK-039	HARD_DEP	C21-MK-037 需 C21-MK-039 的前置能力；queue 原 dependencies 為空，本票補建
+C21-MK-039	C21-MK-012	HARD_DEP	C21-MK-039 需 C21-MK-012 的前置能力；queue 原 dependencies 為空，本票補建
+C21-MK-057	C21-MK-007	HARD_DEP	C21-MK-057 需 C21-MK-007 的前置能力；queue 原 dependencies 為空，本票補建
+C21-MK-058	C21-MK-010	HARD_DEP	C21-MK-058 需 C21-MK-010 的前置能力；queue 原 dependencies 為空，本票補建
+C21-MK-058	C21-MK-014	HARD_DEP	C21-MK-058 需 C21-MK-014 的前置能力；queue 原 dependencies 為空，本票補建
+C21-MK-059	C21-MK-011	HARD_DEP	C21-MK-059 需 C21-MK-011 的前置能力；queue 原 dependencies 為空，本票補建
+C21-MK-060	C21-MK-059	HARD_DEP	C21-MK-060 需 C21-MK-059 的前置能力；queue 原 dependencies 為空，本票補建
+C21-MK-060	C21-MK-058	HARD_DEP	C21-MK-060 需 C21-MK-058 的前置能力；queue 原 dependencies 為空，本票補建
+C21-MK-067	C21-MK-012	HARD_DEP	C21-MK-067 需 C21-MK-012 的前置能力；queue 原 dependencies 為空，本票補建
+C21-MK-067	C21-MK-014	HARD_DEP	C21-MK-067 需 C21-MK-014 的前置能力；queue 原 dependencies 為空，本票補建
+C21-EXTRA-FZ-01	C21-EXTRA-CG-01	HARD_DEP	封閉生成/fuzz 成組
+C21-VT-11	C21-MK-008	HARD_DEP	VT 驗收需前置能力/真收據
+C21-VT-11	C21-MK-010	HARD_DEP	VT 驗收需前置能力/真收據
+C21-VT-11	C21-MK-012	HARD_DEP	VT 驗收需前置能力/真收據
+C21-VT-11	C21-MK-014	HARD_DEP	VT 驗收需前置能力/真收據
+C21-VT-12	C21-MK-006	HARD_DEP	VT 驗收需前置能力/真收據
+C21-VT-12	C21-MK-009	HARD_DEP	VT 驗收需前置能力/真收據
+C21-VT-12	C21-EXTRA-CG-01	HARD_DEP	VT 驗收需前置能力/真收據
+C21-VT-12	C21-EXTRA-FZ-01	HARD_DEP	VT 驗收需前置能力/真收據
+C21-VT-13	C21-MK-010	HARD_DEP	VT 驗收需前置能力/真收據
+C21-VT-13	C21-MK-011	HARD_DEP	VT 驗收需前置能力/真收據
+C21-VT-14	C21-MK-008	HARD_DEP	VT 驗收需前置能力/真收據
+C21-VT-14	C21-MK-009	HARD_DEP	VT 驗收需前置能力/真收據
+C21-VT-14	C21-MK-010	HARD_DEP	VT 驗收需前置能力/真收據
+C21-VT-15	C21-MK-012	HARD_DEP	VT 驗收需前置能力/真收據
+C21-VT-15	C21-MK-014	HARD_DEP	VT 驗收需前置能力/真收據
+C21-VT-15	C21-MK-067	HARD_DEP	VT 驗收需前置能力/真收據

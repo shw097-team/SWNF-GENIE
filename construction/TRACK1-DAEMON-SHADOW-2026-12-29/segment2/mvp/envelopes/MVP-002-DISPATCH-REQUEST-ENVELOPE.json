@@ -1,0 +1,24 @@
+{
+  "category": "MVP_CODEX_RESEARCH_DOC",
+  "envelope_digest": "sha256:107280c71b40fba6be9a54ebb395a62de39bed547f09debdb3365cf2eb7b0c0e",
+  "envelope_id": "env_a2bacbbb482e4d35a54ec2df686b4052",
+  "idempotency_key": "idem_487fbc3267ce03af25c15d9b3b95d211",
+  "identity_source": "DAEMON_GENERATED_ONLY",
+  "issued_at_utc": "2026-12-29T13:48:18.248Z",
+  "issued_by": "courier2-s2-daemon",
+  "partition": "segment2/mvp/work",
+  "request_type": "DISPATCH_REQUEST",
+  "schema": "TRACK1-S2-L1-ENVELOPE/1",
+  "spec_hash": "sha256:4864959c2e8b596644e1c2d078cd984c648f227cf829f73b9e1fe463416cea01",
+  "structured_fields": {
+    "board_card_id": "CARD-MVP-002",
+    "deliverable_path": "segment2/mvp/work/MVP-001-DELIVERABLE.md",
+    "mvp": true,
+    "owner_approval_id": "OWNER-APPROVAL-2026-12-29-MVP-002",
+    "owner_approval_required": true
+  },
+  "target_seat": "seat_mvp_codex_01",
+  "ticket_id": "TRACK1-DAEMON-S2-2026-12-29",
+  "trust": "untrusted",
+  "work_order_id": "WO-MVP-2026-12-29-002"
+}

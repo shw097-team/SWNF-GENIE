@@ -1,0 +1,41 @@
+{
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "core": false,
+  "evidence_levels": {
+    "EXISTS": true,
+    "LIVE_PATH_TESTED": true,
+    "NATURAL_TRIGGERED": true,
+    "SABOTAGE_TESTED": true
+  },
+  "exists": true,
+  "generated_at_utc": "2026-12-29T13:17:38Z",
+  "id": "C5-T02",
+  "live_path_test": {
+    "criterion_revision": "CARD5-GATE-v2.0-FINAL-2026-12-29T17:38+08",
+    "decision_id": "D-902F42ADE164424E",
+    "input_snapshot_hash": "sha256:b9e2af0778edc59c3f8189b1a90fef74c6759b5606c9e6a1482796cd83c57d9c",
+    "status": "pass",
+    "timestamp_utc": "2026-12-29T13:17:38Z"
+  },
+  "natural_trigger": {
+    "approach": "clock at 90-day boundary transitions LAPSED and rejects activation",
+    "digest": "sha256:d6e80c1f400f29187b091a741a53e621826587411ea5297471dbb5cd3c185994",
+    "observed": {
+      "activation_rejected": true,
+      "mode_after": "LAPSED",
+      "t02_status": "fail"
+    },
+    "ok": true,
+    "ref": "evidence/binding/natural/C5-T02-natural.json"
+  },
+  "run_digest": "sha256:a2cef6d3802779eb40013da93a585b9a13c8597530fd566728114f078a3bfd71",
+  "sabotage_test": {
+    "approach": "remove clock input at 90-day lapse boundary",
+    "digest": "sha256:c1713c9fa7382ccd13209d39a9a0a7202506bd1f45a42b9099eb4bf1a274279f",
+    "observed": "error",
+    "ok": true,
+    "ref": "evidence/binding/sabotage/C5-T02-sabotage.json"
+  },
+  "schema": "CARD5_GUARDRAIL_ROW_RUN/1",
+  "status": "BOUND"
+}

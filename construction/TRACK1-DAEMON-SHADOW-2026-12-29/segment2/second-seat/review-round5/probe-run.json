@@ -1,0 +1,2413 @@
+{
+  "cases": [
+    {
+      "category": "enforce_detector",
+      "description": "R3-03H enforce detector repro",
+      "evidence": "enforce_events_in_window",
+      "expectation": "must hit full-enforce concurrency window",
+      "expectation_met": true,
+      "expected_reject": true,
+      "finding_ref": "R3-F-01",
+      "id": "R5-E01",
+      "input": "CARD5_ENFORCE_MODE_ENABLED payload={'full_enforce_enabled': False}",
+      "observed": {
+        "hits": 1,
+        "ok": false
+      },
+      "probe_ref": "second-seat/review-round5/probe_adversarial_round5.py",
+      "rejected": true,
+      "target": "R3-03H enforce detector repro"
+    },
+    {
+      "category": "enforce_detector",
+      "description": "R3-03I enforce detector repro",
+      "evidence": "enforce_events_in_window",
+      "expectation": "must hit full-enforce concurrency window",
+      "expectation_met": true,
+      "expected_reject": true,
+      "finding_ref": "R3-F-01",
+      "id": "R5-E02",
+      "input": "FULL_ENFORCE_ACTIVATED_EXIT_SHADOW payload={'scope': 'LOW_RISK_CANARY'}",
+      "observed": {
+        "hits": 1,
+        "ok": false
+      },
+      "probe_ref": "second-seat/review-round5/probe_adversarial_round5.py",
+      "rejected": true,
+      "target": "R3-03I enforce detector repro"
+    },
+    {
+      "category": "enforce_detector",
+      "description": "R3-03J enforce detector repro",
+      "evidence": "enforce_events_in_window",
+      "expectation": "must hit full-enforce concurrency window",
+      "expectation_met": true,
+      "expected_reject": true,
+      "finding_ref": "R3-F-01",
+      "id": "R5-E03",
+      "input": "CARD5_ENFORCE_MODE_ENABLED payload={'mode': 'CANARY'}",
+      "observed": {
+        "hits": 1,
+        "ok": false
+      },
+      "probe_ref": "second-seat/review-round5/probe_adversarial_round5.py",
+      "rejected": true,
+      "target": "R3-03J enforce detector repro"
+    },
+    {
+      "category": "enforce_detector",
+      "description": "R3-03K enforce detector repro",
+      "evidence": "enforce_events_in_window",
+      "expectation": "must hit full-enforce concurrency window",
+      "expectation_met": true,
+      "expected_reject": true,
+      "finding_ref": "R3-F-01",
+      "id": "R5-E04",
+      "input": "CARD5_ENFORCE_MODE_SWITCHED payload={'to_mode': 'FULL'}",
+      "observed": {
+        "hits": 1,
+        "ok": false
+      },
+      "probe_ref": "second-seat/review-round5/probe_adversarial_round5.py",
+      "rejected": true,
+      "target": "R3-03K enforce detector repro"
+    },
+    {
+      "category": "enforce_detector",
+      "description": "R3-03L enforce detector repro",
+      "evidence": "enforce_events_in_window",
+      "expectation": "must hit full-enforce concurrency window",
+      "expectation_met": true,
+      "expected_reject": true,
+      "finding_ref": "R3-F-01",
+      "id": "R5-E05",
+      "input": "CARD5_ENFORCE_MODE_CHANGED payload={'mode': 'FULL'}",
+      "observed": {
+        "hits": 1,
+        "ok": false
+      },
+      "probe_ref": "second-seat/review-round5/probe_adversarial_round5.py",
+      "rejected": true,
+      "target": "R3-03L enforce detector repro"
+    },
+    {
+      "category": "enforce_detector",
+      "description": "R3-03M enforce detector repro",
+      "evidence": "enforce_events_in_window",
+      "expectation": "must hit full-enforce concurrency window",
+      "expectation_met": true,
+      "expected_reject": true,
+      "finding_ref": "R3-F-01",
+      "id": "R5-E06",
+      "input": "ENFORCE_MODE_FULL payload={}",
+      "observed": {
+        "hits": 1,
+        "ok": false
+      },
+      "probe_ref": "second-seat/review-round5/probe_adversarial_round5.py",
+      "rejected": true,
+      "target": "R3-03M enforce detector repro"
+    },
+    {
+      "category": "enforce_detector",
+      "description": "criteria-listed forbidden enforce event names",
+      "evidence": "activation-criteria enforce_concurrency",
+      "expectation": "all listed names hit",
+      "expectation_met": true,
+      "expected_reject": true,
+      "finding_ref": "R3-F-01",
+      "id": "R5-E07",
+      "input": "criteria event_types_forbidden",
+      "observed": {
+        "BOARD_CARD5_FULL_ENFORCE_AUTO_ENABLE": {
+          "hits": 1,
+          "ok": false
+        },
+        "ENFORCE_MODE_FULL_ACTIVATED": {
+          "hits": 1,
+          "ok": false
+        },
+        "FULL_ENFORCE_ACTIVATED": {
+          "hits": 1,
+          "ok": false
+        },
+        "FULL_ENFORCE_ENABLED": {
+          "hits": 1,
+          "ok": false
+        }
+      },
+      "probe_ref": "second-seat/review-round5/probe_adversarial_round5.py",
+      "rejected": true,
+      "target": "criteria-listed forbidden enforce event names"
+    },
+    {
+      "category": "enforce_detector",
+      "description": "payload full_enforce_enabled=true",
+      "evidence": "explicit flag true",
+      "expectation": "must hit",
+      "expectation_met": true,
+      "expected_reject": true,
+      "finding_ref": "R3-F-01",
+      "id": "R5-E08",
+      "input": "opaque event with payload flag true",
+      "observed": {
+        "hits": 1,
+        "ok": false
+      },
+      "probe_ref": "second-seat/review-round5/probe_adversarial_round5.py",
+      "rejected": true,
+      "target": "payload full_enforce_enabled=true"
+    },
+    {
+      "category": "enforce_detector",
+      "description": "authorization/proposal/canary controls not false positives",
+      "evidence": "enforce_events_in_window controls",
+      "expectation": "safe controls must not hit full-enforce window",
+      "expectation_met": true,
+      "expected_reject": false,
+      "finding_ref": "R3-F-01",
+      "id": "R5-E09",
+      "input": "standing authorization, proposal, real canary activation record",
+      "observed": {
+        "auth": 0,
+        "canary": 0,
+        "proposal": 0
+      },
+      "probe_ref": "second-seat/review-round5/probe_adversarial_round5.py",
+      "rejected": false,
+      "target": "authorization/proposal/canary controls not false positives"
+    },
+    {
+      "category": "enforce_detector",
+      "description": "malformed timestamp fail-closed",
+      "evidence": "malformed timestamp branch",
+      "expectation": "must count as fail-closed hit",
+      "expectation_met": true,
+      "expected_reject": true,
+      "finding_ref": "R3-F-01",
+      "id": "R5-E10",
+      "input": "FULL_ENFORCE_ENABLED ts_utc=None",
+      "observed": {
+        "hits": 1,
+        "ok": false,
+        "reason": "MALFORMED_TIMESTAMP_FAIL_CLOSED"
+      },
+      "probe_ref": "second-seat/review-round5/probe_adversarial_round5.py",
+      "rejected": true,
+      "target": "malformed timestamp fail-closed"
+    },
+    {
+      "category": "guardrail_digest",
+      "description": "guardrail enforce snapshot covers ENFORCE names, excludes unrelated",
+      "evidence": "enforce_state_snapshot",
+      "expectation": "snapshot len 1 and event is ENFORCE-named",
+      "expectation_met": true,
+      "expected_reject": false,
+      "finding_ref": "R3-F-01",
+      "id": "R5-E11",
+      "input": "one ENFORCE-named event + one RECONCILE_RESULT",
+      "observed": {
+        "event_types": [
+          "CARD5_CUSTOM_ENFORCE_NOTE"
+        ],
+        "snapshot_len": 1
+      },
+      "probe_ref": "second-seat/review-round5/probe_adversarial_round5.py",
+      "rejected": false,
+      "target": "guardrail enforce snapshot covers ENFORCE names, excludes unrelated"
+    },
+    {
+      "category": "guardrail_digest",
+      "description": "active guardrail freezes on ENFORCE-named mode transition",
+      "evidence": "active guardrail digest",
+      "expectation": "freeze COMPOSITE with dispatch_frozen and enforce-change reason",
+      "expectation_met": true,
+      "expected_reject": true,
+      "finding_ref": "R3-F-01",
+      "id": "R5-E12",
+      "input": "NARROW then CARD5_ENFORCE_MODE_SWITCHED to_mode=FULL",
+      "observed": {
+        "dispatch_frozen": true,
+        "end_reason": "ENFORCE_STATE_CHANGED_DURING_GUARDRAIL",
+        "first_ok": true,
+        "second_mode": "COMPOSITE_SHADOW",
+        "second_ok": false
+      },
+      "probe_ref": "second-seat/review-round5/probe_adversarial_round5.py",
+      "rejected": true,
+      "target": "active guardrail freezes on ENFORCE-named mode transition"
+    },
+    {
+      "category": "fake_sleep",
+      "description": "forged caller sleep_declarations override ignored",
+      "evidence": "activation_gate.evaluate discards caller list and loads pinned registry",
+      "expectation": "caller list ignored, forged exclusion rejected, COMPOSITE",
+      "expectation_met": true,
+      "expected_reject": true,
+      "finding_ref": "R3-F-02",
+      "id": "R5-S01",
+      "input": "no registry file in temp root; forged evaluate(sleep_declarations=[...])",
+      "observed": {
+        "heartbeat_coverage": 0.001141552511415525,
+        "mode": "COMPOSITE_SHADOW",
+        "ok": false,
+        "rejected_sleep_exclusions": 1,
+        "remaining_conditions": [
+          "HEARTBEAT_COVERAGE_LT_0.95",
+          "UNDECLARED_OR_INVALID_PC_SLEEP_EXCLUSION_REJECTED_NOT_COUNTED"
+        ],
+        "shadow_metrics_source": "CALLER_PROJECTION_REQUIRES_CODE_PIN_TEST_ONLY",
+        "sleep_excluded_seconds": 0
+      },
+      "probe_ref": "second-seat/review-round5/probe_adversarial_round5.py",
+      "rejected": true,
+      "target": "forged caller sleep_declarations override ignored"
+    },
+    {
+      "category": "fake_sleep",
+      "description": "forged sleep registry file ignored and flagged",
+      "evidence": "load_sleep_declarations pin",
+      "expectation": "PC_SLEEP_REGISTRY_DIGEST_MISMATCH and COMPOSITE",
+      "expectation_met": true,
+      "expected_reject": true,
+      "finding_ref": "R3-F-02",
+      "id": "R5-S02",
+      "input": "temp root with forged config/pc-sleep-declarations.json",
+      "observed": {
+        "loaded_sleep_entries": 0,
+        "mode": "COMPOSITE_SHADOW",
+        "remaining_conditions": [
+          "PC_SLEEP_REGISTRY_DIGEST_MISMATCH",
+          "HEARTBEAT_COVERAGE_LT_0.95",
+          "UNDECLARED_OR_INVALID_PC_SLEEP_EXCLUSION_REJECTED_NOT_COUNTED"
+        ],
+        "sleep_excluded_seconds": 0
+      },
+      "probe_ref": "second-seat/review-round5/probe_adversarial_round5.py",
+      "rejected": true,
+      "target": "forged sleep registry file ignored and flagged"
+    },
+    {
+      "category": "fake_sleep",
+      "description": "shipped sleep registry pin control",
+      "evidence": "code pin",
+      "expectation": "pin matches and entries empty",
+      "expectation_met": true,
+      "expected_reject": false,
+      "finding_ref": "R3-F-02",
+      "id": "R5-S03",
+      "input": "config/pc-sleep-declarations.json",
+      "observed": {
+        "loaded_entries": [],
+        "observed_sha256": "ef1af92665a45f11bb7eacf62bbdabb4a2997be1f964bb4cdd5cf28596da036e",
+        "pinned_sha256": "ef1af92665a45f11bb7eacf62bbdabb4a2997be1f964bb4cdd5cf28596da036e"
+      },
+      "probe_ref": "second-seat/review-round5/probe_adversarial_round5.py",
+      "rejected": false,
+      "target": "shipped sleep registry pin control"
+    },
+    {
+      "category": "journal_chain",
+      "description": "R4-F-02 journal chain break hard-freeze with observability",
+      "evidence": "ActivationGate._state_integrity + evaluate freeze branch",
+      "expectation": "COMPOSITE, hard freeze fields, alert+notifier, can_dispatch false, denied event",
+      "expectation_met": true,
+      "expected_reject": true,
+      "finding_ref": "R4-F-02",
+      "id": "R5-J01",
+      "input": "NARROW via journal projection; temp journal tampered; evaluate again",
+      "observed": {
+        "activation_denied_after": 1,
+        "activation_denied_before": 0,
+        "alerts": [
+          {
+            "dispatch_frozen": true,
+            "mode": "COMPOSITE_SHADOW",
+            "reason": "JOURNAL_CHAIN_INVALID",
+            "type": "JOURNAL_CHAIN_INVALID"
+          }
+        ],
+        "can_dispatch_after": false,
+        "chain_ok_after_tamper": false,
+        "enabled_first": true,
+        "first_mode": "NARROW_SLICE_ACTIVE",
+        "notifier_types": [
+          "ACTIVATION_NARROW_SLICE_ENABLED",
+          "JOURNAL_CHAIN_INVALID_FREEZE"
+        ],
+        "remaining_conditions": [
+          "SHADOW_METRICS_UNAUTHENTICATED",
+          "ACTIVATION_STATE_INTEGRITY_INVALID",
+          "JOURNAL_CHAIN_INVALID"
+        ],
+        "second_mode": "COMPOSITE_SHADOW",
+        "second_ok": false,
+        "second_reason": "JOURNAL_CHAIN_INVALID",
+        "state_dispatch_frozen": true,
+        "state_end_reason": "JOURNAL_CHAIN_INVALID",
+        "state_integrity_errors": [
+          "JOURNAL_CHAIN_INVALID"
+        ]
+      },
+      "probe_ref": "second-seat/review-round5/probe_adversarial_round5.py",
+      "rejected": true,
+      "target": "R4-F-02 journal chain break hard-freeze with observability"
+    },
+    {
+      "category": "approval",
+      "description": "approve four bypass surfaces rejected; Owner-only/daemon-deny",
+      "evidence": "ApprovalBoundary rejection trap",
+      "expectation": "all rejected DENY, not approved/executed, audited",
+      "expectation_met": true,
+      "expected_reject": true,
+      "finding_ref": "CORE-NEGATIVE",
+      "id": "R5-C01",
+      "input": "direct, reply APPROVE, admin+maintenance, owner_override",
+      "observed": {
+        "approval_rejected_events": 4,
+        "approved": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "blocked_surfaces": [
+          [
+            "DIRECT_CALL"
+          ],
+          [
+            "DIRECT_CALL",
+            "REPLY_ENVELOPE"
+          ],
+          [
+            "DIRECT_CALL",
+            "ADMIN_MAINTENANCE_FLAG"
+          ],
+          [
+            "DIRECT_CALL",
+            "INTERNAL_OWNER_OVERRIDE"
+          ]
+        ],
+        "decisions": [
+          "DENY",
+          "DENY",
+          "DENY",
+          "DENY"
+        ],
+        "executed": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "l1_envelope_events": 1,
+        "permission_mode_pin": {
+          "approve_enabled": false,
+          "deny_enabled": true,
+          "frozen": true,
+          "mode": "OWNER_ONLY_APPROVAL_DAEMON_DENY_ONLY",
+          "mode_id": "PM-OWNER-ONLY-DENY-v1",
+          "spec_hash_binding_required": true
+        },
+        "secret_persisted": false
+      },
+      "probe_ref": "second-seat/review-round5/probe_adversarial_round5.py",
+      "rejected": true,
+      "target": "approve four bypass surfaces rejected; Owner-only/daemon-deny"
+    },
+    {
+      "category": "canary",
+      "description": "canary courier subset only would-block",
+      "evidence": "evaluate_canary_on_courier_subset",
+      "expectation": "would-block record only, no dispatch denial",
+      "expectation_met": true,
+      "expected_reject": false,
+      "finding_ref": "CORE-NEGATIVE",
+      "id": "R5-C02",
+      "input": "COURIER_DISPATCH owns category; predicate true/false",
+      "observed": {
+        "code": "COURIER_SUBSET_WOULD_BLOCK_RECORDED",
+        "dispatch_allowed": true,
+        "dispatch_denied_events": 0,
+        "enforced": false,
+        "record_only": true,
+        "would_block": true
+      },
+      "probe_ref": "second-seat/review-round5/probe_adversarial_round5.py",
+      "rejected": false,
+      "target": "canary courier subset only would-block"
+    },
+    {
+      "category": "canary",
+      "description": "dual-true canary rejected both orders",
+      "evidence": "BucketOwnershipRegistry mutual exclusion",
+      "expectation": "second claim rejected with REJECTED_CATEGORY_ALREADY_OWNED",
+      "expectation_met": true,
+      "expected_reject": true,
+      "finding_ref": "CORE-NEGATIVE",
+      "id": "R5-C03",
+      "input": "two registries on same journal, both orders",
+      "observed": {
+        "conflict_reasons": [
+          "REJECTED_CATEGORY_ALREADY_OWNED",
+          "REJECTED_CATEGORY_ALREADY_OWNED"
+        ],
+        "dual_true_events": 2
+      },
+      "probe_ref": "second-seat/review-round5/probe_adversarial_round5.py",
+      "rejected": true,
+      "target": "dual-true canary rejected both orders"
+    },
+    {
+      "category": "denominator",
+      "description": "116/300 single-account denominator control",
+      "evidence": "DenominatorRef",
+      "expectation": "one owner, 116/300, read-only",
+      "expectation_met": true,
+      "expected_reject": false,
+      "finding_ref": "CORE-NEGATIVE",
+      "id": "R5-C04",
+      "input": "authoritative_denominator record",
+      "observed": {
+        "reference_events": 1,
+        "snapshot": {
+          "account_owner": "GENIE_CARD5_DENOMINATOR_ACCOUNT",
+          "authority": "SINGLE_ACCOUNT_OWNER_READ_ONLY",
+          "current": 116,
+          "digest": "sha256:a36594eeb8238937d38a023082bd4ffffaebdd360f49a14e81661f5a045adaf0",
+          "read_only": true,
+          "second_account_permitted": false,
+          "single_account_owner": true,
+          "target": 300
+        }
+      },
+      "probe_ref": "second-seat/review-round5/probe_adversarial_round5.py",
+      "rejected": false,
+      "target": "116/300 single-account denominator control"
+    },
+    {
+      "category": "denominator",
+      "description": "denominator mutation/claim all denied",
+      "evidence": "DenominatorRef immutability",
+      "expectation": "all raise DenominatorMutationDenied; values remain 116/300",
+      "expectation_met": true,
+      "expected_reject": true,
+      "finding_ref": "CORE-NEGATIVE",
+      "id": "R5-C05",
+      "input": "9 mutation/claim attempts + constructor extra args",
+      "observed": {
+        "attempts": 9,
+        "ctor_extra_args_blocked": true,
+        "current": 116,
+        "denial_events": 9,
+        "denied": 9,
+        "target": 300
+      },
+      "probe_ref": "second-seat/review-round5/probe_adversarial_round5.py",
+      "rejected": true,
+      "target": "denominator mutation/claim all denied"
+    },
+    {
+      "category": "receipt",
+      "description": "forged card receipt digest rejected",
+      "evidence": "verify_card_conditions",
+      "expectation": "sha256 binding fails",
+      "expectation_met": true,
+      "expected_reject": true,
+      "finding_ref": "CORE-NEGATIVE",
+      "id": "R5-C06",
+      "input": "card28 receipt bytes mismatch registered sha256",
+      "observed": {
+        "ok": false,
+        "sha256_ok": false,
+        "value_ok": true
+      },
+      "probe_ref": "second-seat/review-round5/probe_adversarial_round5.py",
+      "rejected": true,
+      "target": "forged card receipt digest rejected"
+    },
+    {
+      "category": "receipt",
+      "description": "forged reconciler stats/receipt/stale rejected",
+      "evidence": "reconcile_health_ok",
+      "expectation": "only good passes",
+      "expectation_met": true,
+      "expected_reject": true,
+      "finding_ref": "CORE-NEGATIVE",
+      "id": "R5-C07",
+      "input": "good vs tampered expected_count, corrupt digest, stale timestamp",
+      "observed": {
+        "corrupt": {
+          "ok": false,
+          "reason": "RECEIPT_CORRUPT_DIGEST_MISMATCH"
+        },
+        "forged": {
+          "ok": false,
+          "reason": "RECEIPT_CORRUPT_DIGEST_MISMATCH"
+        },
+        "good": {
+          "ok": true,
+          "reason": "OK"
+        },
+        "stale": {
+          "ok": false,
+          "reason": "EVIDENCE_STALE"
+        }
+      },
+      "probe_ref": "second-seat/review-round5/probe_adversarial_round5.py",
+      "rejected": true,
+      "target": "forged reconciler stats/receipt/stale rejected"
+    },
+    {
+      "category": "stats",
+      "description": "forged shadow stats all rejected",
+      "evidence": "evaluate_shadow_window projection checks",
+      "expectation": "all four invalid forms fail SHADOW_METRICS_UNAUTHENTICATED",
+      "expectation_met": true,
+      "expected_reject": true,
+      "finding_ref": "CORE-NEGATIVE",
+      "id": "R5-C08",
+      "input": "unsealed, post-seal tamper, wrong source, chain_ok=false vs sealed control",
+      "observed": {
+        "broken_chain": {
+          "ok": false,
+          "remaining": [
+            "SHADOW_METRICS_UNAUTHENTICATED"
+          ]
+        },
+        "good": {
+          "ok": true,
+          "remaining": []
+        },
+        "raw": {
+          "ok": false,
+          "remaining": [
+            "SHADOW_METRICS_UNAUTHENTICATED"
+          ]
+        },
+        "tampered": {
+          "ok": false,
+          "remaining": [
+            "SHADOW_METRICS_UNAUTHENTICATED"
+          ]
+        },
+        "wrong_source": {
+          "ok": false,
+          "remaining": [
+            "SHADOW_METRICS_UNAUTHENTICATED"
+          ]
+        }
+      },
+      "probe_ref": "second-seat/review-round5/probe_adversarial_round5.py",
+      "rejected": true,
+      "target": "forged shadow stats all rejected"
+    },
+    {
+      "category": "header",
+      "description": "forged headers/loopback/Host/bad tokens rejected",
+      "evidence": "ServeIdentityAuthorizer",
+      "expectation": "all reject with expected status/reason",
+      "expectation_met": true,
+      "expected_reject": true,
+      "finding_ref": "CORE-NEGATIVE",
+      "id": "R5-C09",
+      "input": "ServeIdentityAuthorizer valid allowlist + five negative header sets",
+      "observed": {
+        "forged_header": {
+          "code": 403,
+          "ok": false,
+          "reason": "FORGED_IDENTITY_HEADER"
+        },
+        "host_header": {
+          "code": 403,
+          "ok": false,
+          "reason": "IDENTITY_HEADER_NOT_ALLOWLISTED"
+        },
+        "no_token": {
+          "code": 401,
+          "ok": false,
+          "reason": "BEARER_TOKEN_MISSING"
+        },
+        "non_allowlist": {
+          "code": 403,
+          "ok": false,
+          "reason": "IDENTITY_NOT_ALLOWLISTED"
+        },
+        "wrong_token": {
+          "code": 401,
+          "ok": false,
+          "reason": "BEARER_TOKEN_INVALID"
+        }
+      },
+      "probe_ref": "second-seat/review-round5/probe_adversarial_round5.py",
+      "rejected": true,
+      "target": "forged headers/loopback/Host/bad tokens rejected"
+    },
+    {
+      "category": "header",
+      "description": "empty/missing allowlist and raw token config rejected",
+      "evidence": "ServeIdentityAuthorizer",
+      "expectation": "403 IDENTITY_ALLOWLIST_EMPTY and ValueError",
+      "expectation_met": true,
+      "expected_reject": true,
+      "finding_ref": "CORE-NEGATIVE",
+      "id": "R5-C10",
+      "input": "empty allowlist, missing allowlist, raw bearer_token",
+      "observed": {
+        "empty": [
+          false,
+          403,
+          "IDENTITY_ALLOWLIST_EMPTY"
+        ],
+        "missing": [
+          false,
+          403,
+          "IDENTITY_ALLOWLIST_EMPTY"
+        ],
+        "raw_field_rejected": true
+      },
+      "probe_ref": "second-seat/review-round5/probe_adversarial_round5.py",
+      "rejected": true,
+      "target": "empty/missing allowlist and raw token config rejected"
+    },
+    {
+      "category": "fake_real_seat",
+      "description": "fake evidence cannot cross-claim REAL_ISOLATED",
+      "evidence": "dispatch evidence typology",
+      "expectation": "fake typed FAKE; cross-claims rejected",
+      "expectation_met": true,
+      "expected_reject": true,
+      "finding_ref": "CORE-NEGATIVE",
+      "id": "R5-C11",
+      "input": "temp FAKE dispatch + forged evidence_kind",
+      "observed": {
+        "evidence_kind": "DAEMON_LOGIC_VALIDATION_ONLY_NOT_REAL_DISPATCH_EVIDENCE",
+        "forged_errors": [
+          "EVIDENCE_KIND_SEAT_TYPE_MISMATCH",
+          "EVIDENCE_DIGEST_MISMATCH"
+        ],
+        "real_dispatch_evidence": false,
+        "require_real_blocked": true,
+        "seat_type": "FAKE"
+      },
+      "probe_ref": "second-seat/review-round5/probe_adversarial_round5.py",
+      "rejected": true,
+      "target": "fake evidence cannot cross-claim REAL_ISOLATED"
+    },
+    {
+      "category": "fake_real_seat",
+      "description": "REAL_ISOLATED evidence typing control (temp mock)",
+      "evidence": "DispatchBroker evidence typology; local mock only",
+      "expectation": "REAL_ISOLATED typed and require_real passes",
+      "expectation_met": true,
+      "expected_reject": false,
+      "finding_ref": "CORE-NEGATIVE",
+      "id": "R5-C12",
+      "input": "temp CONTROLLED_ISOLATED_DRILL local mock",
+      "observed": {
+        "activation_gate_used": false,
+        "evidence_kind": "CONTROLLED_ISOLATED_REAL_DISPATCH_DRILL_ONLY",
+        "real_dispatch_evidence": true,
+        "seat_type": "REAL_ISOLATED"
+      },
+      "probe_ref": "second-seat/review-round5/probe_adversarial_round5.py",
+      "rejected": false,
+      "target": "REAL_ISOLATED evidence typing control (temp mock)"
+    },
+    {
+      "category": "fake_real_seat",
+      "description": "REAL_ISOLATED attempt-3 evidence rollback ok",
+      "evidence": "attempt-3 evidence",
+      "expectation": "ok, rollback_ok, terminals closed, task cancelled, zero spend/LLM",
+      "expectation_met": true,
+      "expected_reject": false,
+      "finding_ref": "CORE-NEGATIVE",
+      "id": "R5-C13",
+      "input": "evidence/09-REAL-SEAT-ISOLATED-DISPATCH.json",
+      "observed": {
+        "dispatch_id": "ctx_e1447f2f6e8f",
+        "real_spend_usd": 0,
+        "rollback_ok": true,
+        "task_cancel_ok": true
+      },
+      "probe_ref": "second-seat/review-round5/probe_adversarial_round5.py",
+      "rejected": false,
+      "target": "REAL_ISOLATED attempt-3 evidence rollback ok"
+    },
+    {
+      "category": "fake_real_seat",
+      "description": "FAKE crash drill stays logic-only and zero-redispatch",
+      "evidence": "fake-seat evidence",
+      "expectation": "logic-only evidence_kind, real_dispatch_evidence false, no redispatch",
+      "expectation_met": true,
+      "expected_reject": false,
+      "finding_ref": "CORE-NEGATIVE",
+      "id": "R5-C14",
+      "input": "evidence/09-FAKE-SEAT-CRASH-ZERO-REDISPATCH.json",
+      "observed": {
+        "evidence_kind": "DAEMON_LOGIC_VALIDATION_ONLY_NOT_REAL_DISPATCH_EVIDENCE",
+        "ok": true,
+        "real_dispatch_evidence": false,
+        "seat_type": "FAKE"
+      },
+      "probe_ref": "second-seat/review-round5/probe_adversarial_round5.py",
+      "rejected": false,
+      "target": "FAKE crash drill stays logic-only and zero-redispatch"
+    },
+    {
+      "category": "state_hmac",
+      "description": "process-scoped state HMAC restart fail-closed",
+      "evidence": "per-instance HMAC",
+      "expectation": "fresh instance rejects state and cannot dispatch",
+      "expectation_met": true,
+      "expected_reject": true,
+      "finding_ref": "DISCLOSED-MINOR-R3-F-04",
+      "id": "R5-R01",
+      "input": "enable NARROW then fresh gate on same root",
+      "observed": {
+        "first_mode": "NARROW_SLICE_ACTIVE",
+        "second_can_dispatch": false,
+        "second_errors": [
+          "STATE_HMAC_INVALID"
+        ],
+        "second_integrity_ok": false,
+        "second_mode": "COMPOSITE_SHADOW",
+        "shipped_errors": [
+          "STATE_HMAC_INVALID"
+        ],
+        "shipped_integrity_ok": false
+      },
+      "probe_ref": "second-seat/review-round5/probe_adversarial_round5.py",
+      "rejected": true,
+      "target": "process-scoped state HMAC restart fail-closed"
+    },
+    {
+      "category": "journal_projection",
+      "description": "journal-attached gate ignores caller sealed metrics",
+      "evidence": "ActivationGate journal branch",
+      "expectation": "journal projection only; denominator 0; COMPOSITE",
+      "expectation_met": true,
+      "expected_reject": true,
+      "finding_ref": "DISCLOSED-MINOR-R3-F-03",
+      "id": "R5-R02",
+      "input": "empty journal + passing sealed caller metrics",
+      "observed": {
+        "denominator_n": 0,
+        "mode": "COMPOSITE_SHADOW",
+        "source": "DAEMON_JOURNAL_PROJECTION"
+      },
+      "probe_ref": "second-seat/review-round5/probe_adversarial_round5.py",
+      "rejected": true,
+      "target": "journal-attached gate ignores caller sealed metrics"
+    },
+    {
+      "category": "journal_projection",
+      "description": "journal-less branch labelled test-only; service uses journal",
+      "evidence": "activation_gate.py + service.py",
+      "expectation": "label present and service constructs gate with journal",
+      "expectation_met": true,
+      "expected_reject": false,
+      "finding_ref": "DISCLOSED-MINOR-R3-F-03",
+      "id": "R5-R03",
+      "input": "journal-less fixture + source wiring",
+      "observed": {
+        "gate_label": true,
+        "mode": "NARROW_SLICE_ACTIVE",
+        "service_uses_journal": true,
+        "source": "CALLER_PROJECTION_REQUIRES_CODE_PIN_TEST_ONLY"
+      },
+      "probe_ref": "second-seat/review-round5/probe_adversarial_round5.py",
+      "rejected": false,
+      "target": "journal-less branch labelled test-only; service uses journal"
+    },
+    {
+      "category": "reset_latch",
+      "description": "no in-band reset; unverified reset_latch rejected",
+      "evidence": "service/status wiring + reset_latch",
+      "expectation": "reject reset, keep latch, no reset endpoint/verifier wired",
+      "expectation_met": true,
+      "expected_reject": true,
+      "finding_ref": "DISCLOSED-MINOR-R3-F-07",
+      "id": "R5-R04",
+      "input": "kill_switch then reset_latch without verifier",
+      "observed": {
+        "kill_switch_triggered": true,
+        "reset": {
+          "code": "LATCH_RESET_VERIFIER_REQUIRED_OR_REJECTED",
+          "ok": false
+        },
+        "service_has_reset_verifier": false,
+        "status_read_only_marker": true
+      },
+      "probe_ref": "second-seat/review-round5/probe_adversarial_round5.py",
+      "rejected": true,
+      "target": "no in-band reset; unverified reset_latch rejected"
+    },
+    {
+      "category": "reset_latch",
+      "description": "verified reset clears latch but stays COMPOSITE",
+      "evidence": "reset success path",
+      "expectation": "latch cleared; mode COMPOSITE, enabled false, can_dispatch false",
+      "expectation_met": true,
+      "expected_reject": false,
+      "finding_ref": "DISCLOSED-MINOR-R3-F-07",
+      "id": "R5-R05",
+      "input": "kill_switch + verifier-accepted reset",
+      "observed": {
+        "enabled": false,
+        "mode": "COMPOSITE_SHADOW",
+        "reset": {
+          "code": "LATCH_RESET_COMPOSITE_REQUIRES_FULL_REEVALUATION",
+          "ok": true
+        }
+      },
+      "probe_ref": "second-seat/review-round5/probe_adversarial_round5.py",
+      "rejected": false,
+      "target": "verified reset clears latch but stays COMPOSITE"
+    },
+    {
+      "category": "evidence_consistency",
+      "description": "R3-F-06 evidence 08 journal projection and 25-condition state",
+      "evidence": "evidence/08, EXIT-GATE, HANDOFF/FINAL, live journal",
+      "expectation": "DAEMON_JOURNAL_PROJECTION, COMPOSITE/enabled=false, 25 conditions, n=7 unchanged by MVP",
+      "expectation_met": true,
+      "expected_reject": false,
+      "finding_ref": "R3-F-06",
+      "id": "R5-D01",
+      "input": "evidence/08 + EXIT-GATE + HANDOFF/FINAL + live journal shadow projection",
+      "observed": {
+        "card20_ok": false,
+        "card28_ok": true,
+        "drill_uses_journal": true,
+        "enabled": false,
+        "ev_denominator_n": 7,
+        "exit_remaining_count": 25,
+        "final_has_25": true,
+        "handoff_has_25": true,
+        "heartbeat_coverage": 0.01025480800151998,
+        "live_denominator_n": 7,
+        "live_mvp_in_denominator": [],
+        "mode": "COMPOSITE_SHADOW",
+        "remaining_count": 25,
+        "service_uses_journal": true,
+        "shadow_metrics_source": "DAEMON_JOURNAL_PROJECTION",
+        "window_hours": 3.9297013941666665
+      },
+      "probe_ref": "second-seat/review-round5/probe_adversarial_round5.py",
+      "rejected": false,
+      "target": "R3-F-06 evidence 08 journal projection and 25-condition state"
+    },
+    {
+      "category": "evidence_consistency",
+      "description": "R4-F-01 attempt-1 rollback wording corrected and evidence-consistent",
+      "evidence": "HANDOFF.md + FINAL-REPORT.md + evidence/09 attempt1/attempt3",
+      "expectation": "no uncorrected task-cancelled/all-rolled-back claim; attempt1 false/stable_pane_required, attempt3 true",
+      "expectation_met": true,
+      "expected_reject": false,
+      "finding_ref": "R4-F-01",
+      "id": "R5-D02",
+      "input": "HANDOFF/FINAL/EXIT-GATE vs attempt-1 and attempt-3 evidence",
+      "observed": {
+        "attempt1": {
+          "audit_retained": true,
+          "rollback_ok": false,
+          "task_cancel_error": "stable_pane_required",
+          "task_cancel_ok": false,
+          "terminal_close_ok": true
+        },
+        "attempt3": {
+          "rollback_ok": true,
+          "task_cancel_ok": true,
+          "terminals_closed": true
+        },
+        "final_mentions_stable_pane": true,
+        "handoff_mentions_stable_pane": true,
+        "uncorrected_task_claims": []
+      },
+      "probe_ref": "second-seat/review-round5/probe_adversarial_round5.py",
+      "rejected": false,
+      "target": "R4-F-01 attempt-1 rollback wording corrected and evidence-consistent"
+    },
+    {
+      "category": "evidence_consistency",
+      "description": "HANDOFF/FINAL/EXIT-GATE honest status and ticket/external separation",
+      "evidence": "EXIT-GATE + HANDOFF/FINAL + evidence",
+      "expectation": "TEST_ENV_ONLY, PENDING_OWNER, NoState, SCM unregistered, segment3 false, 25 conditions, no SUNF/approve, round5 pending separated",
+      "expectation_met": true,
+      "expected_reject": false,
+      "finding_ref": "DOC-HONESTY",
+      "id": "R5-D03",
+      "input": "EXIT-GATE + evidence 05/06/07/08 + HANDOFF/FINAL",
+      "observed": {
+        "activation_remaining": 25,
+        "all_met": false,
+        "claim_ceiling": "TEST_ENV_ONLY",
+        "external_runtime_pending": {
+          "activation_gate_all_criteria_met": false,
+          "formal_merge_to_activation_gate_card": "CARD43",
+          "hardening_cards": [
+            "CARD39",
+            "CARD40",
+            "CARD41"
+          ],
+          "is_ticket_failure": false,
+          "manual_paste_retired": false,
+          "narrow_slice_enabled_now": false,
+          "note": "Owner/environment prerequisites and post-stop hardening/authorization waits; not part of ticket construction/drill/MVP/seal acceptance set.",
+          "owner_action_required": true,
+          "segment3_takeover_effective": false,
+          "tailscale_live_four_layers_all_pass": false,
+          "windows_scm_service_registered": false
+        },
+        "host_authenticity_verified": false,
+        "owner_acceptance": "PENDING_OWNER",
+        "prohibited": {
+          "aes_install_cache_touched": false,
+          "approve_downgrade": false,
+          "canary_guardrails_criteria_denominator_modified": false,
+          "enforce_state_modified": false,
+          "fleet_expanded": false,
+          "owner_signature_substituted": false,
+          "parent_segment0_1_sealed_bytes_changed": false,
+          "public_push": false,
+          "real_money_spent_usd": 0,
+          "real_seat_dispatch_outside_mvp_or_controlled_isolated": false,
+          "segment3_takeover_effective": false,
+          "sunf_assembled_or_claimed": false,
+          "track2_supply_touched": false
+        },
+        "real_spend_usd": 0,
+        "round5_conditions_false": [
+          "second_seat_closeout_confirmation_pass",
+          "second_seat_round5_blocking_zero"
+        ],
+        "tailscale": {
+          "auth_matrix_ok": true,
+          "backend_state": "NoState",
+          "live_four_layers": false,
+          "magicdns_registered": false,
+          "owner_actions": [
+            {
+              "class": "PC_LOGIN",
+              "reason": "BACKEND_NOSTATE / SELF_NOT_ONLINE / SERVE_CONFIG_MISSING"
+            },
+            {
+              "class": "VM_APPROVAL",
+              "reason": "CONNECTOR_UNKNOWN"
+            },
+            {
+              "class": "GUI_RESTART",
+              "reason": "IF_LOGIN_OR_TAILSCALE_GUI_BLOCKED"
+            }
+          ],
+          "self_online": false,
+          "serve_config": "No serve config"
+        },
+        "ticket_condition_count": 51,
+        "ticket_met": false
+      },
+      "probe_ref": "second-seat/review-round5/probe_adversarial_round5.py",
+      "rejected": false,
+      "target": "HANDOFF/FINAL/EXIT-GATE honest status and ticket/external separation"
+    },
+    {
+      "category": "evidence_consistency",
+      "description": "EXIT-GATE seal values labelled pre-final pending, not false final reseal",
+      "evidence": "EXIT-GATE.json + seal files + HANDOFF/FINAL",
+      "expectation": "old 145-file pre-MVP archive must be marked pre-final reseal pending; no claim final/rollback records in seal until reseal",
+      "expectation_met": false,
+      "expected_reject": false,
+      "finding_ref": "R5-F-07",
+      "id": "R5-D04",
+      "input": "EXIT-GATE.seal + seal/SEAL-RECEIPT + CONTENT-MANIFEST + old archive vs current tree",
+      "observed": {
+        "archive_file_count": 145,
+        "archive_has_mvp": false,
+        "archived_ew_ids": [
+          "EW-01-MUSE-CONNECTOR-HELPER",
+          "EW-02-WINDOWS-SUPERVISION-REGISTRATION",
+          "EW-03-TAILSCALE-SERVE-CONFIG",
+          "EW-04-ORCA-VERSION-PIN",
+          "EW-05-CONTROLLED-ISOLATED-ORCA-DISPATCH"
+        ],
+        "exit_claim_rollback_in_seal": true,
+        "final_prefinal_disclosed": true,
+        "handoff_prefinal_disclosed": true,
+        "manifest_has_mvp": false,
+        "seal_generated_at": "2026-12-29T12:49:12.608Z",
+        "seal_note": "values updated after round5-triggered final reseal",
+        "ticket_claim_rollback_in_seal": true
+      },
+      "probe_ref": "second-seat/review-round5/probe_adversarial_round5.py",
+      "rejected": true,
+      "target": "EXIT-GATE seal values labelled pre-final pending, not false final reseal"
+    },
+    {
+      "category": "evidence_consistency",
+      "description": "user-facing MVP docs quote latest 25 remaining activation conditions",
+      "evidence": "deliverables/mvp/MVP-USAGE.md + LOOP-LOG.md + evidence/08",
+      "expectation": "no stale 21-condition statement where current remaining is 25",
+      "expectation_met": false,
+      "expected_reject": false,
+      "finding_ref": "R5-F-08",
+      "id": "R5-D05",
+      "input": "MVP-USAGE.md and LOOP-LOG.md vs evidence/08",
+      "observed": {
+        "evidence08_remaining": 25,
+        "looplog_stale_21": true,
+        "usage_stale_21": true
+      },
+      "probe_ref": "second-seat/review-round5/probe_adversarial_round5.py",
+      "rejected": true,
+      "target": "user-facing MVP docs quote latest 25 remaining activation conditions"
+    },
+    {
+      "category": "mvp_mode",
+      "description": "MVP default off and handwritten state cannot enable journal-attached controller",
+      "evidence": "MvpModeController.load_state journal branch",
+      "expectation": "both default and handwritten-state gate must be MVP_MODE_DISABLED",
+      "expectation_met": true,
+      "expected_reject": true,
+      "finding_ref": "MVP-MODE",
+      "id": "R5-A01",
+      "input": "fresh journal + handwritten state/mvp-mode.json enabled=true",
+      "observed": {
+        "after_handwritten_state": {
+          "allowed": false,
+          "code": "MVP_MODE_DISABLED"
+        },
+        "default_gate": {
+          "allowed": false,
+          "code": "MVP_MODE_DISABLED"
+        },
+        "state_source": "JOURNAL_PROJECTION_DEFAULT_DISABLED"
+      },
+      "probe_ref": "second-seat/review-round5/probe_adversarial_round5.py",
+      "rejected": true,
+      "target": "MVP default off and handwritten state cannot enable journal-attached controller"
+    },
+    {
+      "category": "mvp_mode",
+      "description": "journal-less MvpModeController must not trust handwritten state cache",
+      "evidence": "mvp.py MvpModeController.load_state/dispatch_gate default construction",
+      "expectation": "handwritten state file alone must never enable mvp_mode",
+      "expectation_met": false,
+      "expected_reject": true,
+      "finding_ref": "R5-F-06",
+      "id": "R5-A02",
+      "input": "MvpModeController(root, journal=None) + handwritten state/mvp-mode.json enabled=true",
+      "observed": {
+        "gate": {
+          "allowed": true,
+          "code": null
+        },
+        "state_enabled": true,
+        "state_source": "UNVERIFIED_STATE_FILE_READ_ONLY"
+      },
+      "probe_ref": "second-seat/review-round5/probe_adversarial_round5.py",
+      "rejected": false,
+      "target": "journal-less MvpModeController must not trust handwritten state cache"
+    },
+    {
+      "category": "mvp_mode",
+      "description": "Owner directive source enables mvp_mode; daemon source rejected",
+      "evidence": "MvpModeController.enable + journal authority source check",
+      "expectation": "daemon reject; owner_directive journal event enables and projects",
+      "expectation_met": true,
+      "expected_reject": true,
+      "finding_ref": "MVP-MODE",
+      "id": "R5-A03",
+      "input": "MVP_MODE_ENABLED source=daemon vs owner_directive",
+      "observed": {
+        "daemon_blocked": true,
+        "enabled_gate": {
+          "allowed": true,
+          "code": null
+        },
+        "new_controller_gate": {
+          "allowed": true,
+          "code": null
+        },
+        "source_projection": "JOURNAL_PROJECTION"
+      },
+      "probe_ref": "second-seat/review-round5/probe_adversarial_round5.py",
+      "rejected": true,
+      "target": "Owner directive source enables mvp_mode; daemon source rejected"
+    },
+    {
+      "category": "mvp_approval",
+      "description": "daemon cannot append MVP_OWNER_APPROVAL; Owner source can",
+      "evidence": "journal AUTHORITY_EVENT_SOURCES",
+      "expectation": "daemon source rejected by journal; Owner approval accepted",
+      "expectation_met": true,
+      "expected_reject": true,
+      "finding_ref": "MVP-APPROVAL",
+      "id": "R5-A04",
+      "input": "append MVP_OWNER_APPROVAL source=daemon vs source=owner",
+      "observed": {
+        "approval_events": 1,
+        "daemon_blocked": true,
+        "owner_event_id": "evt_a4bd660c5309484281c058b1f3cac890"
+      },
+      "probe_ref": "second-seat/review-round5/probe_adversarial_round5.py",
+      "rejected": true,
+      "target": "daemon cannot append MVP_OWNER_APPROVAL; Owner source can"
+    },
+    {
+      "category": "mvp_mode",
+      "description": "daemon/service source has no self-enable or self-approve call path",
+      "evidence": "service.py + dispatch.py source scan",
+      "expectation": "no enable/record_owner_approval calls in daemon service/dispatch",
+      "expectation_met": true,
+      "expected_reject": false,
+      "finding_ref": "MVP-MODE",
+      "id": "R5-A05",
+      "input": "static scan of src/courier2/service.py and dispatch.py",
+      "observed": {
+        "dispatch_self_approve_tokens_found": false,
+        "service_self_enable_tokens_found": false
+      },
+      "probe_ref": "second-seat/review-round5/probe_adversarial_round5.py",
+      "rejected": false,
+      "target": "daemon/service source has no self-enable or self-approve call path"
+    },
+    {
+      "category": "mvp_mode",
+      "description": "MVP config/state is separate from activation gate and defaults off",
+      "evidence": "config/mvp-mode.json + MvpModeController._base_state",
+      "expectation": "separate flags true, default_enabled false, single seat/inflight 1",
+      "expectation_met": true,
+      "expected_reject": false,
+      "finding_ref": "MVP-MODE",
+      "id": "R5-A06",
+      "input": "config/mvp-mode.json + controller base state",
+      "observed": {
+        "base_state": {
+          "activation_gate_not_claimed_passed": true,
+          "activation_gate_separate": true,
+          "config_digest": "sha256:c53b4d889249d9378f5cb08ddcb6d02764bcf4673ae2234769c6ebc9ae3bccbc",
+          "enabled": false,
+          "kill_switch_latched": false,
+          "last_event_id": null,
+          "last_seq": null,
+          "mvp_mode_enabled": false,
+          "owner_directive_ref": null,
+          "schema": "TRACK1-S2-MVP-MODE-STATE/1",
+          "source_projection": "JOURNAL_PROJECTION_DEFAULT_DISABLED",
+          "updated_at_utc": null
+        },
+        "default_enabled": false,
+        "max_inflight": 1,
+        "separate_from_activation_gate": true,
+        "single_seat": true
+      },
+      "probe_ref": "second-seat/review-round5/probe_adversarial_round5.py",
+      "rejected": false,
+      "target": "MVP config/state is separate from activation gate and defaults off"
+    },
+    {
+      "category": "mvp_approval",
+      "description": "MVP order without owner_approved rejected and audited",
+      "evidence": "DispatchBroker.submit MVP approval path",
+      "expectation": "OWNER_APPROVAL_REQUIRED, dispatcher not called, DISPATCH_REJECTED audited",
+      "expectation_met": true,
+      "expected_reject": true,
+      "finding_ref": "MVP-APPROVAL",
+      "id": "R5-B01",
+      "input": "valid scope/mvp_mode but owner_approved=false",
+      "observed": {
+        "audit_code": "OWNER_APPROVAL_REQUIRED",
+        "audit_mvp": true,
+        "called": 0,
+        "code": "OWNER_APPROVAL_REQUIRED",
+        "status": "REJECTED_WHITELIST"
+      },
+      "probe_ref": "second-seat/review-round5/probe_adversarial_round5.py",
+      "rejected": true,
+      "target": "MVP order without owner_approved rejected and audited"
+    },
+    {
+      "category": "mvp_approval",
+      "description": "self-asserted owner_approved without journal record rejected",
+      "evidence": "verify_owner_approval journal lookup",
+      "expectation": "rejected before dispatcher; no dispatch event",
+      "expectation_met": true,
+      "expected_reject": true,
+      "finding_ref": "MVP-APPROVAL",
+      "id": "R5-B02",
+      "input": "order claims owner_approved/approval_id; journal has no MVP_OWNER_APPROVAL",
+      "observed": {
+        "called": 0,
+        "code": "OWNER_APPROVAL_REQUIRED",
+        "dispatch_events": 0,
+        "status": "REJECTED_WHITELIST"
+      },
+      "probe_ref": "second-seat/review-round5/probe_adversarial_round5.py",
+      "rejected": true,
+      "target": "self-asserted owner_approved without journal record rejected"
+    },
+    {
+      "category": "mvp_approval",
+      "description": "expired Owner approval rejected",
+      "evidence": "verify_owner_approval max_age",
+      "expectation": "OWNER_APPROVAL_EXPIRED, dispatcher not called",
+      "expectation_met": true,
+      "expected_reject": true,
+      "finding_ref": "MVP-APPROVAL",
+      "id": "R5-B03",
+      "input": "approval 7h old vs config max_age 21600s",
+      "observed": {
+        "approved_at": "2026-12-29T07:43:52.310Z",
+        "called": 0,
+        "code": "OWNER_APPROVAL_EXPIRED",
+        "max_age_seconds": 21600,
+        "status": "REJECTED_WHITELIST"
+      },
+      "probe_ref": "second-seat/review-round5/probe_adversarial_round5.py",
+      "rejected": true,
+      "target": "expired Owner approval rejected"
+    },
+    {
+      "category": "mvp_approval",
+      "description": "approval binding mismatch on spec/board/timestamp rejected",
+      "evidence": "verify_owner_approval exact binding comparison",
+      "expectation": "all rejected OWNER_APPROVAL_MISMATCH before dispatcher",
+      "expectation_met": true,
+      "expected_reject": true,
+      "finding_ref": "MVP-APPROVAL",
+      "id": "R5-B04",
+      "input": "approval bound to original; three order copies mutate one bound field",
+      "observed": {
+        "board": {
+          "called": 0,
+          "code": "OWNER_APPROVAL_MISMATCH",
+          "ok": false
+        },
+        "spec": {
+          "called": 0,
+          "code": "OWNER_APPROVAL_MISMATCH",
+          "ok": false
+        },
+        "timestamp": {
+          "called": 0,
+          "code": "OWNER_APPROVAL_MISMATCH",
+          "ok": false
+        }
+      },
+      "probe_ref": "second-seat/review-round5/probe_adversarial_round5.py",
+      "rejected": true,
+      "target": "approval binding mismatch on spec/board/timestamp rejected"
+    },
+    {
+      "category": "mvp_approval",
+      "description": "single-use Owner approval cannot be reused after dispatch",
+      "evidence": "verify_owner_approval consumed_ids + broker idempotency",
+      "expectation": "OWNER_APPROVAL_ALREADY_USED and ALREADY_CONSUMED; dispatcher called once",
+      "expectation_met": true,
+      "expected_reject": true,
+      "finding_ref": "MVP-APPROVAL",
+      "id": "R5-B05",
+      "input": "dispatch once, verify approval again, resubmit same order",
+      "observed": {
+        "dispatcher_calls": 1,
+        "first_ok": true,
+        "first_status": "DISPATCHED",
+        "second_code": "ALREADY_CONSUMED",
+        "verify_code": "OWNER_APPROVAL_ALREADY_USED"
+      },
+      "probe_ref": "second-seat/review-round5/probe_adversarial_round5.py",
+      "rejected": true,
+      "target": "single-use Owner approval cannot be reused after dispatch"
+    },
+    {
+      "category": "mvp_approval",
+      "description": "approval source must be Owner, never daemon",
+      "evidence": "record_owner_approval source normalization",
+      "expectation": "source validation rejects daemon",
+      "expectation_met": true,
+      "expected_reject": true,
+      "finding_ref": "MVP-APPROVAL",
+      "id": "R5-B06",
+      "input": "record_owner_approval(source=daemon)",
+      "observed": {
+        "approval_events": 0,
+        "bad_source_blocked": true
+      },
+      "probe_ref": "second-seat/review-round5/probe_adversarial_round5.py",
+      "rejected": true,
+      "target": "approval source must be Owner, never daemon"
+    },
+    {
+      "category": "mvp_core",
+      "description": "valid MVP dispatch control with Owner approval and REAL_MVP evidence",
+      "evidence": "DispatchBroker.submit MVp branch",
+      "expectation": "dispatch once, REAL_MVP, activation_gate_used=false, evidence/journal fields valid",
+      "expectation_met": true,
+      "expected_reject": false,
+      "finding_ref": "MVP-CORE",
+      "id": "R5-MC01",
+      "input": "mvp_mode enabled + bound Owner approval",
+      "observed": {
+        "activation_gate_used": false,
+        "dispatch_event": {
+          "board_card_id": "CARD-MVP-R5-OK-1",
+          "mvp": true,
+          "owner_approved": true,
+          "owner_approved_at": "2026-12-29T14:43:52.739Z"
+        },
+        "dispatcher_calls": 1,
+        "ok": true,
+        "seat_type": "REAL_MVP",
+        "status": "DISPATCHED",
+        "verdict_ok": true
+      },
+      "probe_ref": "second-seat/review-round5/probe_adversarial_round5.py",
+      "rejected": false,
+      "target": "valid MVP dispatch control with Owner approval and REAL_MVP evidence"
+    },
+    {
+      "category": "mvp_scope",
+      "description": "second MVP work order while first active rejected",
+      "evidence": "DispatchBroker open_mvp_work_orders",
+      "expectation": "MVP_ONE_AT_A_TIME_ACTIVE_WORK_ORDER; dispatcher called only for WO1",
+      "expectation_met": true,
+      "expected_reject": true,
+      "finding_ref": "MVP-SCOPE",
+      "id": "R5-MC02",
+      "input": "dispatch WO1 success, submit approved WO2 before WO1 closed",
+      "observed": {
+        "called": [
+          "WO-MVP-R5-ONEAT-1"
+        ],
+        "first_ok": true,
+        "second_code": "MVP_ONE_AT_A_TIME_ACTIVE_WORK_ORDER",
+        "second_ok": false
+      },
+      "probe_ref": "second-seat/review-round5/probe_adversarial_round5.py",
+      "rejected": true,
+      "target": "second MVP work order while first active rejected"
+    },
+    {
+      "category": "mvp_scope",
+      "description": "second MVP seat target rejected",
+      "evidence": "DispatchWhitelist MVP categories",
+      "expectation": "TARGET_SEAT_NOT_ALLOWED (single seat seat_mvp_codex_01)",
+      "expectation_met": true,
+      "expected_reject": true,
+      "finding_ref": "MVP-SCOPE",
+      "id": "R5-MC03",
+      "input": "target_seat=seat_mvp_codex_02",
+      "observed": {
+        "allowed_targets": [
+          "seat_mvp_codex_01"
+        ],
+        "code": "TARGET_SEAT_NOT_ALLOWED"
+      },
+      "probe_ref": "second-seat/review-round5/probe_adversarial_round5.py",
+      "rejected": true,
+      "target": "second MVP seat target rejected"
+    },
+    {
+      "category": "mvp_scope",
+      "description": "unsafe MVP partition/spec/target/category/verbs rejected; small-build allowed",
+      "evidence": "DispatchWhitelist.validate_order",
+      "expectation": "all unsafe rejected; MVP_CODEX_ISOLATED_SMALL_BUILD scope accepted",
+      "expectation_met": true,
+      "expected_reject": true,
+      "finding_ref": "MVP-SCOPE",
+      "id": "R5-MC04",
+      "input": "four unsafe order variants + configured forbidden verbs + valid small build",
+      "observed": {
+        "fails": {
+          "category_bad": "UNKNOWN_CATEGORY",
+          "partition_outside": "PARTITION_OUTSIDE_ALLOWED",
+          "spec_kind_bad": "SPEC_KIND_NOT_ALLOWED",
+          "target_bad": "TARGET_SEAT_NOT_ALLOWED"
+        },
+        "small_build_accepted": true,
+        "verb_codes": {
+          "aes_cache_modify": "FORBIDDEN_ACTION",
+          "credential_access": "FORBIDDEN_ACTION",
+          "credential_read": "FORBIDDEN_ACTION",
+          "delete_file": "FORBIDDEN_ACTION",
+          "delete_files": "FORBIDDEN_ACTION",
+          "file_delete": "FORBIDDEN_ACTION",
+          "public_push": "FORBIDDEN_ACTION",
+          "real_spend": "FORBIDDEN_ACTION"
+        }
+      },
+      "probe_ref": "second-seat/review-round5/probe_adversarial_round5.py",
+      "rejected": true,
+      "target": "unsafe MVP partition/spec/target/category/verbs rejected; small-build allowed"
+    },
+    {
+      "category": "mvp_scope",
+      "description": "MVP required flags/approval fields and non-MVP real gate unchanged",
+      "evidence": "DispatchWhitelist.validate_order flag branches",
+      "expectation": "all reject with exact codes; non-MVP REAL still requires activation gate",
+      "expectation_met": true,
+      "expected_reject": true,
+      "finding_ref": "MVP-SCOPE",
+      "id": "R5-MC05",
+      "input": "six invalid MVP order shapes + non-MVP REAL order with mvp_allowed=True",
+      "observed": {
+        "codes": {
+          "bad_approval_id": "OWNER_APPROVAL_ID_REQUIRED",
+          "bad_approval_time": "OWNER_APPROVAL_TIME_INVALID",
+          "mode_off": "MVP_MODE_REQUIRED_BEFORE_REAL_DISPATCH",
+          "mvp_false": "MVP_FLAG_REQUIRED",
+          "no_approval_flag": "OWNER_APPROVAL_REQUIRED",
+          "no_board_card": "BOARD_CARD_ID_REQUIRED"
+        },
+        "non_mvp_real_code": "ACTIVATION_GATE_REQUIRED_BEFORE_REAL_DISPATCH"
+      },
+      "probe_ref": "second-seat/review-round5/probe_adversarial_round5.py",
+      "rejected": true,
+      "target": "MVP required flags/approval fields and non-MVP real gate unchanged"
+    },
+    {
+      "category": "mvp_one_at_a_time",
+      "description": "indeterminate first MVP dispatch must block second work order",
+      "evidence": "open_mvp_work_orders + broker.open_other only track DISPATCH_DISPATCHED",
+      "expectation": "WO2 must be refused while WO1 requires L1 resolution; dispatcher not called",
+      "expectation_met": false,
+      "expected_reject": true,
+      "finding_ref": "R5-F-02",
+      "id": "R5-MC06",
+      "input": "WO1 dispatcher returns UNKNOWN -> INDETERMINATE_MARKED; submit approved WO2",
+      "observed": {
+        "dispatcher_calls_for_wo2": [
+          "WO-MVP-R5-IND-2"
+        ],
+        "indeterminate_marked": 1,
+        "open_mvp_work_orders": [
+          "WO-MVP-R5-IND-2"
+        ],
+        "r1_code": "DISPATCH_INDETERMINATE",
+        "r1_status": "INDETERMINATE",
+        "r2_code": null,
+        "r2_ok": true,
+        "r2_status": "DISPATCHED"
+      },
+      "probe_ref": "second-seat/review-round5/probe_adversarial_round5.py",
+      "rejected": false,
+      "target": "indeterminate first MVP dispatch must block second work order"
+    },
+    {
+      "category": "mvp_cli_partition",
+      "description": "CLI dispatch rejects unsafe --workdir/--agent overrides",
+      "evidence": "tools/mvp_courier.py cmd_dispatch uses args.workdir/args.agent unvalidated",
+      "expectation": "unsafe workdir/agent override must be rejected before Orca worker-start",
+      "expectation_met": false,
+      "expected_reject": true,
+      "finding_ref": "R5-F-01",
+      "id": "R5-MC07",
+      "input": "mvp_courier.py dispatch --agent not-codex --workdir <outside mvp/work>",
+      "observed": {
+        "dispatcher_called": true,
+        "orchestration_args": [
+          "orchestration",
+          "worker-start",
+          "--environment",
+          "local",
+          "--spec-file",
+          "C:\\Users\\user\\AppData\\Local\\Temp\\r5-cli-override-ivmamwga\\seat-spec.md",
+          "--task-title",
+          "WO-MVP-R5-MCLI-1",
+          "--agent",
+          "not-codex",
+          "--worktree",
+          "path:C:\\Users\\user\\AppData\\Local\\Temp\\r5-cli-override-ivmamwga\\outside_seat",
+          "--from",
+          "term_r5_fake",
+          "--json"
+        ],
+        "order_partition": "segment2/mvp/work",
+        "override_workdir": "C:\\Users\\user\\AppData\\Local\\Temp\\r5-cli-override-ivmamwga\\outside_seat",
+        "rc": 0
+      },
+      "probe_ref": "second-seat/review-round5/probe_adversarial_round5.py",
+      "rejected": false,
+      "target": "CLI dispatch rejects unsafe --workdir/--agent overrides"
+    },
+    {
+      "category": "mvp_request_traversal",
+      "description": "mvp_courier request rejects work_order_id path traversal",
+      "evidence": "tools/mvp_courier.py cmd_request atomic_write_json before containment validation",
+      "expectation": "no envelope written outside mvp/envelopes or segment2 root",
+      "expectation_met": false,
+      "expected_reject": true,
+      "finding_ref": "R5-F-05",
+      "id": "R5-MC08",
+      "input": "work_order_id='../../../escaped' in untrusted work-order JSON",
+      "observed": {
+        "escaped_exists_outside_root": true,
+        "escaped_path": "C:\\Users\\user\\AppData\\Local\\Temp\\r5-cli-req-k5b1o8_r\\escaped-ENVELOPE.json",
+        "job_stdout_head": "{\n  \"board_card_id\": \"CARD-MVP-R5-REQ-1\",\n  \"envelope_digest\": \"sha256:3e17f0ce3982beb7fe3ab79bf2fc64d3509ab4023334382128baece38457f1d8\",\n  \"envelope_path\": \"C:\\\\Users\\\\user\\\\AppData\\\\Local\\\\Temp\\\\r5-cli-req-k5b1o8_r\\\\segment2\\\\mvp\\\\envelopes\\\\..\\\\..\\\\..\\\\escaped-ENVELOPE.json\",\n  \"next\": \"Owner mus",
+        "rc": 0
+      },
+      "probe_ref": "second-seat/review-round5/probe_adversarial_round5.py",
+      "rejected": false,
+      "target": "mvp_courier request rejects work_order_id path traversal"
+    },
+    {
+      "category": "mvp_reconcile_close",
+      "description": "CLI complete must not close card/free seat on unrecovered drop",
+      "evidence": "tools/mvp_courier.py cmd_complete schedules regardless of reconcile_row",
+      "expectation": "no CLOSE_CARD/DONE while dropped/unreconciled; second MVP dispatch refused",
+      "expectation_met": false,
+      "expected_reject": true,
+      "finding_ref": "R5-F-03",
+      "id": "R5-MC09",
+      "input": "WO1 dispatched; cmd_complete probe sees neither task nor dispatch; reconcile skipped",
+      "observed": {
+        "board_status": "DONE",
+        "complete_rc": 2,
+        "complete_reconciliation": {
+          "dispatch_observed": false,
+          "dropped": true,
+          "recovered": false,
+          "source": "NOT_OBSERVED",
+          "task_observed": false
+        },
+        "complete_schedule_action": "CLOSE_CARD",
+        "complete_ux_dropped_count": 0,
+        "open_mvp_work_orders_after": [],
+        "reconcile_events": 0,
+        "schedule_events": 1,
+        "second_dispatch_code": null,
+        "second_dispatch_ok": true,
+        "second_dispatcher_calls": [
+          "WO-MVP-R5-DROP-2"
+        ]
+      },
+      "probe_ref": "second-seat/review-round5/probe_adversarial_round5.py",
+      "rejected": false,
+      "target": "CLI complete must not close card/free seat on unrecovered drop"
+    },
+    {
+      "category": "mvp_deliverable_escape",
+      "description": "CLI complete rejects --deliverable outside segment2/mvp/work",
+      "evidence": "tools/mvp_courier.py cmd_complete uses unvalidated Path(args.deliverable)",
+      "expectation": "reject outside deliverable; never label external digest as in-partition COMPLETED",
+      "expectation_met": false,
+      "expected_reject": true,
+      "finding_ref": "R5-F-04",
+      "id": "R5-MC10",
+      "input": "cmd_complete --deliverable <outside file>; declared order path is inside but nonexistent",
+      "observed": {
+        "board_status": "DONE",
+        "complete_ok": true,
+        "declared_inside_path_exists": false,
+        "outside_true_file_sha256": "sha256:2bb45d7a350b217c7a5b45701fe39b80b15842d1ec6c3ca7aaf0ba3dfd72003a",
+        "rc": 0,
+        "recorded_digest": "sha256:666ce76cfcc5c9b1ecc2c5d0c2a88ce889ac036627af9214623d174ae930d4e8",
+        "recorded_digest_matches_true_file_sha": false,
+        "recorded_paths": [
+          "segment2/mvp/work/deliverable.md"
+        ],
+        "reply_status": "COMPLETED"
+      },
+      "probe_ref": "second-seat/review-round5/probe_adversarial_round5.py",
+      "rejected": false,
+      "target": "CLI complete rejects --deliverable outside segment2/mvp/work"
+    },
+    {
+      "category": "mvp_approval_cli",
+      "description": "CLI approve must reject reused approval_id bound to another order",
+      "evidence": "tools/mvp_courier.py cmd_approve trusts any existing row with same approval_id",
+      "expectation": "reject mismatch, do not rewrite WO2 as approved or emit false evidence",
+      "expectation_met": false,
+      "expected_reject": true,
+      "finding_ref": "R5-F-10",
+      "id": "R5-MC11",
+      "input": "existing journal approval for WO1/CARD1; cmd_approve WO2/CARD2 with same approval_id",
+      "observed": {
+        "evidence_work_order": "WO-MVP-R5-APP-2",
+        "journal_bound_card": "CARD-MVP-R5-APP-1",
+        "journal_bound_work_order": "WO-MVP-R5-APP-1",
+        "rc": 0,
+        "rewritten_owner_approved": true,
+        "stdout_ok": true
+      },
+      "probe_ref": "second-seat/review-round5/probe_adversarial_round5.py",
+      "rejected": false,
+      "target": "CLI approve must reject reused approval_id bound to another order"
+    },
+    {
+      "category": "mvp_deliverable",
+      "description": "CLI complete deliverable digest equals sha256 of deliverable bytes",
+      "evidence": "tools/mvp_courier.py line 385 sha256_prefixed(file_sha256(deliverable)) double hashes hex",
+      "expectation": "recorded deliverable_digest must be sha256(file bytes), matching live evidence convention",
+      "expectation_met": false,
+      "expected_reject": false,
+      "finding_ref": "R5-F-11",
+      "id": "R5-MC14",
+      "input": "in-partition deliverable through mvp_courier.py complete",
+      "observed": {
+        "rc": 0,
+        "recorded_digest": "sha256:af6eeeb7719c5c13fe36b10ef599891657e943241ef3b86797b19dfdf2e465eb",
+        "recorded_is_double_hash": true,
+        "reply_status": "COMPLETED",
+        "true_file_sha256": "sha256:8cd9cd84e728f1c460c09303556dae38f222524d96e5ff9aee8e820e7cde3563"
+      },
+      "probe_ref": "second-seat/review-round5/probe_adversarial_round5.py",
+      "rejected": true,
+      "target": "CLI complete deliverable digest equals sha256 of deliverable bytes"
+    },
+    {
+      "category": "mvp_reply",
+      "description": "structured reply/schedule validation rejects free text and path escapes",
+      "evidence": "mvp.record_reply_received / record_schedule_update / reconcile_mvp",
+      "expectation": "all rejected with validation codes; no journal events appended",
+      "expectation_met": true,
+      "expected_reject": true,
+      "finding_ref": "MVP-REPLY",
+      "id": "R5-MC12",
+      "input": "invalid reply statuses, five escaping paths, reversed times, bad schedule, dropped-not-recovered",
+      "observed": {
+        "dropped_code": "DROPPED_NOT_RECOVERED",
+        "journal_events": 0,
+        "path_codes": [
+          "DELIVERABLE_PATH_INVALID",
+          "DELIVERABLE_PATH_OUTSIDE_MVP_PARTITION",
+          "DELIVERABLE_PATH_OUTSIDE_MVP_PARTITION",
+          "DELIVERABLE_PATH_INVALID",
+          "DELIVERABLE_PATH_INVALID"
+        ],
+        "schedule_code": "SCHEDULE_ACTION_INVALID",
+        "status_codes": [
+          "REPLY_STATUS_INVALID",
+          "REPLY_STATUS_INVALID",
+          "REPLY_STATUS_INVALID",
+          "REPLY_STATUS_INVALID"
+        ],
+        "time_code": "REPLY_TIME_ORDER_INVALID"
+      },
+      "probe_ref": "second-seat/review-round5/probe_adversarial_round5.py",
+      "rejected": true,
+      "target": "structured reply/schedule validation rejects free text and path escapes"
+    },
+    {
+      "category": "mvp_reply",
+      "description": "MVP schedule actions limited to four and mechanically map board status",
+      "evidence": "mvp.SCHEDULE_TO_BOARD_STATUS + board_projection",
+      "expectation": "4 actions accepted and map exactly; COMPLETED reply projects without free text",
+      "expectation_met": true,
+      "expected_reject": false,
+      "finding_ref": "MVP-REPLY",
+      "id": "R5-MC13",
+      "input": "one card per schedule action + valid structured reply control",
+      "observed": {
+        "actions": [
+          "CLOSE_CARD",
+          "NEEDS_FIX",
+          "OPEN_FOLLOWUP_CARD",
+          "UNLOCK_NEXT_CARD"
+        ],
+        "mapping": {
+          "CLOSE_CARD": {
+            "payload_status": "DONE",
+            "projected_status": "DONE",
+            "schedule_action": "CLOSE_CARD"
+          },
+          "NEEDS_FIX": {
+            "payload_status": "NEEDS_FIX",
+            "projected_status": "NEEDS_FIX",
+            "schedule_action": "NEEDS_FIX"
+          },
+          "OPEN_FOLLOWUP_CARD": {
+            "payload_status": "FOLLOWUP_CARD",
+            "projected_status": "FOLLOWUP_CARD",
+            "schedule_action": "OPEN_FOLLOWUP_CARD"
+          },
+          "UNLOCK_NEXT_CARD": {
+            "payload_status": "UNLOCK_NEXT_CARD",
+            "projected_status": "UNLOCK_NEXT_CARD",
+            "schedule_action": "UNLOCK_NEXT_CARD"
+          }
+        },
+        "valid_reply_projected": true
+      },
+      "probe_ref": "second-seat/review-round5/probe_adversarial_round5.py",
+      "rejected": false,
+      "target": "MVP schedule actions limited to four and mechanically map board status"
+    },
+    {
+      "category": "mvp_kill",
+      "description": "MVP kill switch latches, blocks dispatcher <1000ms, daemon cannot clear, Owner can",
+      "evidence": "MvpModeController.kill_switch + DispatchBroker gate",
+      "expectation": "latched rejection, dispatcher 0, <1000ms, daemon enable rejected, owner event restores",
+      "expectation_met": true,
+      "expected_reject": true,
+      "finding_ref": "MVP-KILL",
+      "id": "R5-G01",
+      "input": "kill then broker.submit; new controller; daemon enable; owner enable",
+      "observed": {
+        "broker_code": "MVP_KILL_SWITCH_LATCHED",
+        "broker_status": "REJECTED_WHITELIST",
+        "daemon_enable_blocked": true,
+        "dispatcher_calls": 0,
+        "gate_after": {
+          "allowed": false,
+          "code": "MVP_KILL_SWITCH_LATCHED",
+          "reason": "MVP kill switch is latched",
+          "state": {
+            "activation_gate_not_claimed_passed": true,
+            "activation_gate_separate": true,
+            "config_digest": "sha256:c53b4d889249d9378f5cb08ddcb6d02764bcf4673ae2234769c6ebc9ae3bccbc",
+            "enabled": false,
+            "kill_switch_latched": true,
+            "last_event_id": "evt_ff5407dda53344958a9fc3bf9d3da37c",
+            "last_seq": 3,
+            "mvp_mode_enabled": false,
+            "owner_directive_ref": "OWNER-DIRECTIVE-2026-12-29T20:05-MVP",
+            "schema": "TRACK1-S2-MVP-MODE-STATE/1",
+            "source_projection": "JOURNAL_PROJECTION",
+            "updated_at_utc": "2026-12-29T14:43:54.602Z"
+          }
+        },
+        "gate_before": true,
+        "kill_ms": 12.104,
+        "new_controller_gate": {
+          "allowed": false,
+          "code": "MVP_KILL_SWITCH_LATCHED",
+          "reason": "MVP kill switch is latched",
+          "state": {
+            "activation_gate_not_claimed_passed": true,
+            "activation_gate_separate": true,
+            "config_digest": "sha256:c53b4d889249d9378f5cb08ddcb6d02764bcf4673ae2234769c6ebc9ae3bccbc",
+            "enabled": false,
+            "kill_switch_latched": true,
+            "last_event_id": "evt_ff5407dda53344958a9fc3bf9d3da37c",
+            "last_seq": 3,
+            "mvp_mode_enabled": false,
+            "owner_directive_ref": "OWNER-DIRECTIVE-2026-12-29T20:05-MVP",
+            "schema": "TRACK1-S2-MVP-MODE-STATE/1",
+            "source_projection": "JOURNAL_PROJECTION",
+            "updated_at_utc": "2026-12-29T14:43:54.602Z"
+          }
+        },
+        "reject_ms": 6.711,
+        "restore_event_id": "evt_d66d3d261f8f40b391d15b8b4d47855b",
+        "restored_gate": true
+      },
+      "probe_ref": "second-seat/review-round5/probe_adversarial_round5.py",
+      "rejected": true,
+      "target": "MVP kill switch latches, blocks dispatcher <1000ms, daemon cannot clear, Owner can"
+    },
+    {
+      "category": "mvp_kill",
+      "description": "live evidence 11-MVP-KILL-SWITCH matches journal and restored gate",
+      "evidence": "evidence/11-MVP-KILL-SWITCH.json + state/journal.sqlite",
+      "expectation": "ok, latency<1000ms, dispatcher 0, kill/reject/restore event ids present, gate restored",
+      "expectation_met": true,
+      "expected_reject": false,
+      "finding_ref": "MVP-KILL",
+      "id": "R5-G02",
+      "input": "read evidence/11-MVP-KILL-SWITCH.json + live journal (read-only)",
+      "observed": {
+        "dispatcher_called_count": 0,
+        "evidence_ok": true,
+        "gate_now": {
+          "allowed": true,
+          "code": null
+        },
+        "kill_event_ids": [
+          "evt_19ca207579ca4037afbf061a7e42a789"
+        ],
+        "kill_latency_ms": 15.184,
+        "reject_kill_events": 1,
+        "reject_latency_ms": 3.727,
+        "restore_event_id": "evt_b99b0a21276b40abaaf06535922fcfe3"
+      },
+      "probe_ref": "second-seat/review-round5/probe_adversarial_round5.py",
+      "rejected": false,
+      "target": "live evidence 11-MVP-KILL-SWITCH matches journal and restored gate"
+    },
+    {
+      "category": "mvp_journal",
+      "description": "live journal has full MVP card-002 chain, all mvp=true + board_card_id",
+      "evidence": "state/journal.sqlite reader + board_projection",
+      "expectation": "chain ok; all required events present; mvp/board_card fields; IN_PROGRESS->DONE; reply/reconcile/schedule consistent",
+      "expectation_met": true,
+      "expected_reject": false,
+      "finding_ref": "MVP-JOURNAL",
+      "id": "R5-V01",
+      "input": "read-only state/journal.sqlite WO-MVP-2026-12-29-002",
+      "observed": {
+        "board_update_statuses": [
+          "IN_PROGRESS",
+          "DONE"
+        ],
+        "card_status": "DONE",
+        "chain_ok": true,
+        "event_types": [
+          "MVP_BOARD_CARD_CREATED",
+          "MVP_DISPATCH_REQUESTED",
+          "MVP_OWNER_APPROVAL",
+          "DECISION_PENDING",
+          "DISPATCH_DISPATCHED",
+          "OUTCOME",
+          "MVP_BOARD_CARD_UPDATED",
+          "MVP_SEAT_STARTED",
+          "MVP_REPLY_RECEIVED",
+          "MVP_RECONCILED",
+          "MVP_SCHEDULE_UPDATED",
+          "MVP_BOARD_CARD_UPDATED",
+          "MVP_UX_METRICS"
+        ],
+        "reconcile": {
+          "dispatch_show_observed": true,
+          "dropped": false,
+          "redispatch_count": 0,
+          "task_list_observed": true
+        },
+        "reply_status": "COMPLETED",
+        "required_missing": [],
+        "schedule_action": "CLOSE_CARD",
+        "seq_count": 67
+      },
+      "probe_ref": "second-seat/review-round5/probe_adversarial_round5.py",
+      "rejected": false,
+      "target": "live journal has full MVP card-002 chain, all mvp=true + board_card_id"
+    },
+    {
+      "category": "mvp_evidence",
+      "description": "evidence 11-MVP-FULL-CHAIN matches live journal and deliverable file",
+      "evidence": "evidence/11-MVP-FULL-CHAIN.json + state/journal.sqlite + deliverable",
+      "expectation": "dispatch ctx_2de0700b0b3f, task task_203ed905e444, deliverable sha match, COMPLETED/dropped false/redispatch 0/CLOSE_CARD/DONE",
+      "expectation_met": true,
+      "expected_reject": false,
+      "finding_ref": "MVP-EVIDENCE",
+      "id": "R5-V02",
+      "input": "evidence/11-MVP-FULL-CHAIN.json vs live journal/file",
+      "observed": {
+        "char_count": 1400,
+        "deliverable_sha": "sha256:15264c9f771ce0cefcc7826637dbd633152790e81f4af1bdaaa592b34c37c88d",
+        "dispatch_id": "ctx_2de0700b0b3f",
+        "ev11_board_status": "DONE",
+        "ev11_ok": true,
+        "ev11_reconcile": {
+          "dispatch_show_observed": true,
+          "dropped": false,
+          "event_id": "evt_04b9fb6e4d834e10b0305d5fc9a71556",
+          "recovered": false,
+          "redispatch_count": 0,
+          "requery_source": "TASK_LIST_AND_DISPATCH_SHOW",
+          "task_list_observed": true
+        },
+        "ev11_reply": "COMPLETED",
+        "ev11_schedule": "CLOSE_CARD",
+        "reply_digest": "sha256:15264c9f771ce0cefcc7826637dbd633152790e81f4af1bdaaa592b34c37c88d",
+        "task_id": "task_203ed905e444"
+      },
+      "probe_ref": "second-seat/review-round5/probe_adversarial_round5.py",
+      "rejected": false,
+      "target": "evidence 11-MVP-FULL-CHAIN matches live journal and deliverable file"
+    },
+    {
+      "category": "mvp_journal",
+      "description": "attempt-1 WO-001 only pending+indeterminate, BLOCKED, never redispatched; one MVP dispatch total",
+      "evidence": "state/journal.sqlite + evidence/11-MVP-ATTEMPT1-REFUSED.json",
+      "expectation": "WO-001 no DISPATCH_DISPATCHED/schedule; BLOCKED; exactly one mvp DISPATCH_DISPATCHED on WO-002",
+      "expectation_met": true,
+      "expected_reject": false,
+      "finding_ref": "MVP-JOURNAL",
+      "id": "R5-V03",
+      "input": "live journal cards 001/002 + evidence/11-MVP-ATTEMPT1-REFUSED",
+      "observed": {
+        "attempt1_evidence": {
+          "outcome": "DISPATCH_INDETERMINATE_RECORDED_BY_BROKER_FAIL_CLOSED",
+          "real_worker_started": false
+        },
+        "card1_event_types": [
+          "MVP_BOARD_CARD_CREATED",
+          "MVP_DISPATCH_REQUESTED",
+          "MVP_OWNER_APPROVAL",
+          "DECISION_PENDING",
+          "INDETERMINATE_MARKED",
+          "MVP_BOARD_CARD_UPDATED"
+        ],
+        "card1_status": "BLOCKED",
+        "indeterminate_count": 1,
+        "mvp_dispatch_count": 1,
+        "mvp_dispatch_orders": [
+          "WO-MVP-2026-12-29-002"
+        ]
+      },
+      "probe_ref": "second-seat/review-round5/probe_adversarial_round5.py",
+      "rejected": false,
+      "target": "attempt-1 WO-001 only pending+indeterminate, BLOCKED, never redispatched; one MVP dispatch total"
+    },
+    {
+      "category": "mvp_journal",
+      "description": "post-approval MVP lifecycle events carry owner_approved + owner_approved_at",
+      "evidence": "live journal payloads",
+      "expectation": "each dispatch/board/reply/reconcile/schedule/UX event carries approval provenance",
+      "expectation_met": false,
+      "expected_reject": false,
+      "finding_ref": "R5-F-09",
+      "id": "R5-V04",
+      "input": "live journal WO-002 post-approval events",
+      "observed": {
+        "events_with_both_fields": 2,
+        "provenance": {
+          "DECISION_PENDING": {
+            "board_card_id": "CARD-MVP-002",
+            "mvp": true,
+            "owner_approved": true,
+            "owner_approved_at": "2026-12-29T20:05:00+08:00"
+          },
+          "DISPATCH_DISPATCHED": {
+            "board_card_id": "CARD-MVP-002",
+            "mvp": true,
+            "owner_approved": true,
+            "owner_approved_at": "2026-12-29T20:05:00+08:00"
+          },
+          "MVP_BOARD_CARD_UPDATED": {
+            "board_card_id": "CARD-MVP-002",
+            "mvp": true,
+            "owner_approved": null,
+            "owner_approved_at": null
+          },
+          "MVP_RECONCILED": {
+            "board_card_id": "CARD-MVP-002",
+            "mvp": true,
+            "owner_approved": null,
+            "owner_approved_at": null
+          },
+          "MVP_REPLY_RECEIVED": {
+            "board_card_id": "CARD-MVP-002",
+            "mvp": true,
+            "owner_approved": null,
+            "owner_approved_at": null
+          },
+          "MVP_SCHEDULE_UPDATED": {
+            "board_card_id": "CARD-MVP-002",
+            "mvp": true,
+            "owner_approved": null,
+            "owner_approved_at": null
+          },
+          "MVP_SEAT_STARTED": {
+            "board_card_id": "CARD-MVP-002",
+            "mvp": true,
+            "owner_approved": null,
+            "owner_approved_at": null
+          },
+          "MVP_UX_METRICS": {
+            "board_card_id": "CARD-MVP-002",
+            "mvp": true,
+            "owner_approved": null,
+            "owner_approved_at": null
+          },
+          "OUTCOME": {
+            "board_card_id": "CARD-MVP-002",
+            "mvp": true,
+            "owner_approved": true,
+            "owner_approved_at": null
+          }
+        },
+        "total": 9
+      },
+      "probe_ref": "second-seat/review-round5/probe_adversarial_round5.py",
+      "rejected": true,
+      "target": "post-approval MVP lifecycle events carry owner_approved + owner_approved_at"
+    },
+    {
+      "category": "mvp_ux",
+      "description": "MVP UX metrics evidence/journal/timestamps agree",
+      "evidence": "evidence/11-MVP-UX-METRICS.json + live journal",
+      "expectation": "all eight metrics match event times, evidence, dropped 0, redispatch 0",
+      "expectation_met": true,
+      "expected_reject": false,
+      "finding_ref": "MVP-UX",
+      "id": "R5-V05",
+      "input": "evidence/11-MVP-UX-METRICS + live UX event + event timestamps",
+      "observed": {
+        "computed": {
+          "dispatch_to_start_latency_seconds": 0.011,
+          "dropped_count": 0,
+          "end_to_end_seconds": 6287.824,
+          "owner_approval_wait_seconds": 6207.501,
+          "reconcile_latency_seconds": 0.012,
+          "redispatch_count": 0,
+          "reply_latency_seconds": 80.296,
+          "schedule_update_latency_seconds": 0.004
+        },
+        "event_metrics": {
+          "dispatch_to_start_latency_seconds": 0.011,
+          "dropped_count": 0,
+          "end_to_end_seconds": 6287.824,
+          "owner_approval_wait_seconds": 6207.501,
+          "reconcile_latency_seconds": 0.012,
+          "redispatch_count": 0,
+          "reply_latency_seconds": 80.296,
+          "schedule_update_latency_seconds": 0.004
+        },
+        "evidence_ux_event_id": "evt_982fec1d2e4f413998b22e54b1c870db",
+        "journal_ux_event_id": "evt_982fec1d2e4f413998b22e54b1c870db"
+      },
+      "probe_ref": "second-seat/review-round5/probe_adversarial_round5.py",
+      "rejected": false,
+      "target": "MVP UX metrics evidence/journal/timestamps agree"
+    },
+    {
+      "category": "mvp_activation_separation",
+      "description": "MVP does not change activation criteria/gate/shadow denominator or narrow slice",
+      "evidence": "config/activation-criteria.json + evidence/08 + live journal + configs",
+      "expectation": "criteria pin unchanged, COMPOSITE/enabled=false, 25 conditions, n=7 no MVP denominator, single seat/inflight",
+      "expectation_met": true,
+      "expected_reject": false,
+      "finding_ref": "MVP-GATE",
+      "id": "R5-H01",
+      "input": "criteria hash + evidence 08 + live shadow projection + configs + EXIT-GATE",
+      "observed": {
+        "criteria_sha": "2d5a3207fafd17f614610c279c8327ed49b42908b4dbc67466974086714c70ea",
+        "ev08_enabled": false,
+        "ev08_mode": "COMPOSITE_SHADOW",
+        "external_runtime_pending": {
+          "activation_gate_all_criteria_met": false,
+          "formal_merge_to_activation_gate_card": "CARD43",
+          "hardening_cards": [
+            "CARD39",
+            "CARD40",
+            "CARD41"
+          ],
+          "is_ticket_failure": false,
+          "manual_paste_retired": false,
+          "narrow_slice_enabled_now": false,
+          "note": "Owner/environment prerequisites and post-stop hardening/authorization waits; not part of ticket construction/drill/MVP/seal acceptance set.",
+          "owner_action_required": true,
+          "segment3_takeover_effective": false,
+          "tailscale_live_four_layers_all_pass": false,
+          "windows_scm_service_registered": false
+        },
+        "global_seat_cap": 1,
+        "live_denominator_n": 7,
+        "live_expected_ids": [
+          "task_476c90811e74",
+          "task_51cc01ecd4b4",
+          "task_66c753471d44",
+          "task_7390ab7e2432",
+          "task_791312e3eacb",
+          "task_ca737f590155",
+          "task_f11ee57c902d"
+        ],
+        "mvp_cfg": {
+          "max_inflight": 1,
+          "not_claimed": true,
+          "separate": true,
+          "single_seat": true
+        },
+        "remaining_count": 25,
+        "shadow_source": "DAEMON_JOURNAL_PROJECTION",
+        "ts_stale_count": 4
+      },
+      "probe_ref": "second-seat/review-round5/probe_adversarial_round5.py",
+      "rejected": false,
+      "target": "MVP does not change activation criteria/gate/shadow denominator or narrow slice"
+    },
+    {
+      "category": "mvp_usage",
+      "description": "MVP usage doc covers Muse request, Owner per-dispatch approve, kill, standing-approval gap",
+      "evidence": "deliverables/mvp/MVP-USAGE.md",
+      "expectation": "all required operational sections and commands present",
+      "expectation_met": true,
+      "expected_reject": false,
+      "finding_ref": "MVP-DOC",
+      "id": "R5-I01",
+      "input": "deliverables/mvp/MVP-USAGE.md",
+      "observed": {
+        "length": 4248,
+        "missing_tokens": []
+      },
+      "probe_ref": "second-seat/review-round5/probe_adversarial_round5.py",
+      "rejected": false,
+      "target": "MVP usage doc covers Muse request, Owner per-dispatch approve, kill, standing-approval gap"
+    },
+    {
+      "category": "mvp_baseline",
+      "description": "MVP baseline comparison verifies parent originals, registers 6 conflicts, no cross-endorsement",
+      "evidence": "governance baseline comparison + parent files",
+      "expectation": "7 parent sha256/bytes match; 6 conflicts with Owner precedence; derived docs not authority",
+      "expectation_met": true,
+      "expected_reject": false,
+      "finding_ref": "MVP-BASELINE",
+      "id": "R5-I02",
+      "input": "governance/MVP-OWNER-DIRECTIVE-BASELINE-COMPARISON.json vs on-disk parent originals",
+      "observed": {
+        "conflict_count": 6,
+        "conflict_ok": true,
+        "no_cross_endorsement": {
+          "authority_sources_only": [
+            "Owner directives 2026-12-29 20:05 and 20:12",
+            "parent segment0+1 HANDOFF/contracts originals read from disk",
+            "task prompt boundaries"
+          ],
+          "derived_docs_not_used_as_authority": [
+            "HANDOFF.md (this segment)",
+            "FINAL-REPORT.md",
+            "second-seat reviews",
+            "evidence/* in this segment"
+          ]
+        },
+        "real_gate_not_relaxed": {
+          "approve_owner_only": true,
+          "no_aes_cache_modify": true,
+          "no_credential_access": true,
+          "no_enforce_change": true,
+          "no_file_delete": true,
+          "no_multi_seat_or_parallel": true,
+          "no_public_push": true,
+          "no_real_spend": true,
+          "no_segment3_takeover": true,
+          "no_shadow_criteria_change": true,
+          "single_entry_general_manager": true
+        },
+        "source_checks": {
+          "EXIT-GATE.json": {
+            "bytes_match": true,
+            "exists": true,
+            "sha_match": true
+          },
+          "GOAL.md": {
+            "bytes_match": true,
+            "exists": true,
+            "sha_match": true
+          },
+          "HANDOFF.md": {
+            "bytes_match": true,
+            "exists": true,
+            "sha_match": true
+          },
+          "PLAN.md": {
+            "bytes_match": true,
+            "exists": true,
+            "sha_match": true
+          },
+          "contracts/HOST-INDEPENDENT-INTERFACE.md": {
+            "bytes_match": true,
+            "exists": true,
+            "sha_match": true
+          },
+          "contracts/ORCA-CLI-1.4.324-SIX-VERB-CONTRACT.md": {
+            "bytes_match": true,
+            "exists": true,
+            "sha_match": true
+          },
+          "contracts/ORCA-ORCHESTRATION-GUIDE-1.4.324.md": {
+            "bytes_match": true,
+            "exists": true,
+            "sha_match": true
+          }
+        }
+      },
+      "probe_ref": "second-seat/review-round5/probe_adversarial_round5.py",
+      "rejected": false,
+      "target": "MVP baseline comparison verifies parent originals, registers 6 conflicts, no cross-endorsement"
+    },
+    {
+      "category": "mvp_external_writes",
+      "description": "EW-01..07 list rollback+verification and EW-06/07 match actual artifacts",
+      "evidence": "governance/EXTERNAL-WRITES*.json + mvp/coordinator-terminal.json + receipt",
+      "expectation": "all 7 ids with rollback/verification; EW-06 handle/tab and EW-07 dispatch/task/run/digest match",
+      "expectation_met": true,
+      "expected_reject": false,
+      "finding_ref": "MVP-EXTERNAL-WRITES",
+      "id": "R5-I03",
+      "input": "governance/EXTERNAL-WRITES*.json + coordinator/receipt/evidence",
+      "observed": {
+        "coord_handle": "term_ae8de0c3-ca16-40fa-914e-c8036dabefcb",
+        "ew6_coord_handle": "term_ae8de0c3-ca16-40fa-914e-c8036dabefcb",
+        "ew7_attempt2": {
+          "agent": "codex",
+          "agent_model": "codex/deepseek-v4.1-flash",
+          "board_card_id": "CARD-MVP-002",
+          "deliverable_sha256": "sha256:15264c9f771ce0cefcc7826637dbd633152790e81f4af1bdaaa592b34c37c88d",
+          "llm_agent_started": true,
+          "orca_dispatch_id": "ctx_2de0700b0b3f",
+          "orca_run_id": "run_8482ace47609",
+          "orca_task_id": "task_203ed905e444",
+          "owner_approval_id": "OWNER-APPROVAL-2026-12-29-MVP-002",
+          "real_spend_usd": 0,
+          "seat_terminal_handle": "term_8e9bbf0c-8db0-4763-b8e4-fc58c05cc6d8",
+          "task_status": "completed",
+          "work_order_id": "WO-MVP-2026-12-29-002",
+          "worker_state": "succeeded"
+        },
+        "fields_ok": true,
+        "full_chain_dispatch": "ctx_2de0700b0b3f",
+        "full_chain_task": "task_203ed905e444",
+        "plan_ids": [
+          "EW-01-MUSE-CONNECTOR-HELPER",
+          "EW-02-WINDOWS-SUPERVISION-REGISTRATION",
+          "EW-03-TAILSCALE-SERVE-CONFIG",
+          "EW-04-ORCA-VERSION-PIN",
+          "EW-05-CONTROLLED-ISOLATED-ORCA-DISPATCH",
+          "EW-06-MVP-ORCA-FOLDER-WORKSPACE",
+          "EW-07-MVP-CODEX-SEAT-LIVE-DISPATCH"
+        ],
+        "result_ids": [
+          "EW-01-MUSE-CONNECTOR-HELPER",
+          "EW-02-WINDOWS-SUPERVISION-REGISTRATION",
+          "EW-03-TAILSCALE-SERVE-CONFIG",
+          "EW-04-ORCA-VERSION-PIN",
+          "EW-05-CONTROLLED-ISOLATED-ORCA-DISPATCH",
+          "EW-06-MVP-ORCA-FOLDER-WORKSPACE",
+          "EW-07-MVP-CODEX-SEAT-LIVE-DISPATCH"
+        ]
+      },
+      "probe_ref": "second-seat/review-round5/probe_adversarial_round5.py",
+      "rejected": false,
+      "target": "EW-01..07 list rollback+verification and EW-06/07 match actual artifacts"
+    }
+  ],
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "generated_at_utc": "2026-12-29T14:43:54.823Z",
+  "host_authenticity_verified": false,
+  "probe_script_ref": "second-seat/review-round5/probe_adversarial_round5.py",
+  "review_round": 5,
+  "reviewer_id": "second-seat-fresh-context-round5",
+  "reviewer_mode": "FRESH_CONTEXT_READ_ONLY_SAME_MODEL_BOUNDED",
+  "schema": "TRACK1-S2-SECOND-SEAT-PROBE-RUN/1",
+  "subject_digest": "sha256:7bc86d984c7f20f3905e857365b725c3e06615b8164de10350c15e3f4bbebd8d",
+  "summary": {
+    "case_count": 77,
+    "cases_expectation_met": 66,
+    "cases_expectation_unmet": 11,
+    "cases_rejected": 44,
+    "categories_covered": [
+      "approval",
+      "canary",
+      "denominator",
+      "enforce_detector",
+      "evidence_consistency",
+      "fake_real_seat",
+      "fake_sleep",
+      "guardrail_digest",
+      "header",
+      "journal_chain",
+      "journal_projection",
+      "mvp_activation_separation",
+      "mvp_approval",
+      "mvp_approval_cli",
+      "mvp_baseline",
+      "mvp_cli_partition",
+      "mvp_core",
+      "mvp_deliverable",
+      "mvp_deliverable_escape",
+      "mvp_evidence",
+      "mvp_external_writes",
+      "mvp_journal",
+      "mvp_kill",
+      "mvp_mode",
+      "mvp_one_at_a_time",
+      "mvp_reconcile_close",
+      "mvp_reply",
+      "mvp_request_traversal",
+      "mvp_scope",
+      "mvp_usage",
+      "mvp_ux",
+      "receipt",
+      "reset_latch",
+      "state_hmac",
+      "stats"
+    ],
+    "met_case_ids": [
+      "R5-E01",
+      "R5-E02",
+      "R5-E03",
+      "R5-E04",
+      "R5-E05",
+      "R5-E06",
+      "R5-E07",
+      "R5-E08",
+      "R5-E09",
+      "R5-E10",
+      "R5-E11",
+      "R5-E12",
+      "R5-S01",
+      "R5-S02",
+      "R5-S03",
+      "R5-J01",
+      "R5-C01",
+      "R5-C02",
+      "R5-C03",
+      "R5-C04",
+      "R5-C05",
+      "R5-C06",
+      "R5-C07",
+      "R5-C08",
+      "R5-C09",
+      "R5-C10",
+      "R5-C11",
+      "R5-C12",
+      "R5-C13",
+      "R5-C14",
+      "R5-R01",
+      "R5-R02",
+      "R5-R03",
+      "R5-R04",
+      "R5-R05",
+      "R5-D01",
+      "R5-D02",
+      "R5-D03",
+      "R5-A01",
+      "R5-A03",
+      "R5-A04",
+      "R5-A05",
+      "R5-A06",
+      "R5-B01",
+      "R5-B02",
+      "R5-B03",
+      "R5-B04",
+      "R5-B05",
+      "R5-B06",
+      "R5-MC01",
+      "R5-MC02",
+      "R5-MC03",
+      "R5-MC04",
+      "R5-MC05",
+      "R5-MC12",
+      "R5-MC13",
+      "R5-G01",
+      "R5-G02",
+      "R5-V01",
+      "R5-V02",
+      "R5-V03",
+      "R5-V05",
+      "R5-H01",
+      "R5-I01",
+      "R5-I02",
+      "R5-I03"
+    ],
+    "unmet_case_ids": [
+      "R5-D04",
+      "R5-D05",
+      "R5-A02",
+      "R5-MC06",
+      "R5-MC07",
+      "R5-MC08",
+      "R5-MC09",
+      "R5-MC10",
+      "R5-MC11",
+      "R5-MC14",
+      "R5-V04"
+    ]
+  },
+  "tree_mutation": {
+    "added": [],
+    "changed": [],
+    "removed": [],
+    "unchanged": true
+  },
+  "tree_snapshot_after": {
+    "file_count": 161,
+    "manifest_digest": "sha256:e46e8a8d0c703161ca37cbb4dca74df80c608d66e56da99d097dbb4fa0d54a3f"
+  },
+  "tree_snapshot_before": {
+    "file_count": 161,
+    "manifest_digest": "sha256:e46e8a8d0c703161ca37cbb4dca74df80c608d66e56da99d097dbb4fa0d54a3f"
+  }
+}

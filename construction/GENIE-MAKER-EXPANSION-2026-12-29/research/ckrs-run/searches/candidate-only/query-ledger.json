@@ -1,0 +1,1103 @@
+{
+  "schema_version": 1,
+  "kind": "QueryLedger",
+  "created_at": "2026-12-29T12:45:51.780856+00:00",
+  "scope_id": "GENIE-MAKER-EXPANSION-2026-12-29-READONLY-MINE",
+  "registry_ref": "registry.json",
+  "registry_basis": "caller_authorized_external_basename_only",
+  "query": "CANDIDATE_ONLY",
+  "engine": "ripgrep",
+  "roots": [
+    {
+      "root_id": "genie-maker-source",
+      "family": "knowledge",
+      "owner": "owner-authorized",
+      "scope": "GENIE MAKER canonical original mine, read-only",
+      "evidence_ref": "Owner-2026-12-29-expansion-ticket",
+      "kind": "directory",
+      "enabled": true,
+      "authorized": true,
+      "query": "CANDIDATE_ONLY",
+      "attempted": true,
+      "outcome": "NO_MATCH",
+      "result_count": 0,
+      "locators": [],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 0,
+      "locators_truncated": false
+    },
+    {
+      "root_id": "genie-maker-research",
+      "family": "knowledge",
+      "owner": "owner-authorized",
+      "scope": "GENIE MAKER 12-12 research index and reconciliation baseline",
+      "evidence_ref": "Owner-2026-12-29-expansion-ticket",
+      "kind": "directory",
+      "enabled": true,
+      "authorized": true,
+      "query": "CANDIDATE_ONLY",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 43,
+      "locators": [
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-research",
+          "family": "knowledge",
+          "path": "01_GENIE_MAKER_意圖原意需求_總表.md",
+          "line": 6,
+          "column": 327
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-research",
+          "family": "knowledge",
+          "path": "01_GENIE_MAKER_意圖原意需求_總表.md",
+          "line": 24,
+          "column": 152
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-research",
+          "family": "knowledge",
+          "path": "01_GENIE_MAKER_意圖原意需求_總表.md",
+          "line": 257,
+          "column": 100
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-research",
+          "family": "knowledge",
+          "path": "GENIE MAKER_全域技術整合_v1.0/02_GENIE_MAKER_全域技術整合_研究報告.md",
+          "line": 33,
+          "column": 153
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-research",
+          "family": "knowledge",
+          "path": "GENIE MAKER_全域技術整合_v1.0/03_三項反向審查與能力覆蓋報告.md",
+          "line": 81,
+          "column": 106
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-research",
+          "family": "knowledge",
+          "path": "GENIE MAKER_原生能力復用與最小自建_v1.0/05_證據索引_復用帳本.md",
+          "line": 30,
+          "column": 262
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-research",
+          "family": "knowledge",
+          "path": "GENIE MAKER 意圖／原意／需求總表 & 全域研究_CODEX鑑定報告/02_GENIE_MAKER_研究報告.md",
+          "line": 31,
+          "column": 173
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-research",
+          "family": "knowledge",
+          "path": "GENIE MAKER 意圖／原意／需求總表 & 全域研究_CODEX鑑定報告/02_GENIE_MAKER_研究報告.md",
+          "line": 38,
+          "column": 144
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-research",
+          "family": "knowledge",
+          "path": "GENIE MAKER 意圖／原意／需求總表 & 全域研究_CODEX鑑定報告/02_GENIE_MAKER_研究報告.md",
+          "line": 116,
+          "column": 95
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-research",
+          "family": "knowledge",
+          "path": "GENIE MAKER 意圖／原意／需求總表 & 全域研究_CODEX鑑定報告/02_GENIE_MAKER_研究報告.md",
+          "line": 128,
+          "column": 79
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-research",
+          "family": "knowledge",
+          "path": "GENIE MAKER 意圖／原意／需求總表 & 全域研究_CODEX鑑定報告/02_GENIE_MAKER_研究報告.md",
+          "line": 213,
+          "column": 48
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-research",
+          "family": "knowledge",
+          "path": "GENIE MAKER 意圖／原意／需求總表 & 全域研究_CODEX鑑定報告/02_GENIE_MAKER_研究報告.md",
+          "line": 222,
+          "column": 11
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-research",
+          "family": "knowledge",
+          "path": "GENIE MAKER 意圖／原意／需求總表 & 全域研究_CODEX鑑定報告/02_GENIE_MAKER_研究報告.md",
+          "line": 436,
+          "column": 47
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-research",
+          "family": "knowledge",
+          "path": "GENIE MAKER 意圖／原意／需求總表 & 全域研究_CODEX鑑定報告/02_GENIE_MAKER_研究報告.md",
+          "line": 853,
+          "column": 66
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-research",
+          "family": "knowledge",
+          "path": "GENIE MAKER 意圖／原意／需求總表 & 全域研究_CODEX鑑定報告/03_四項審查報告.md",
+          "line": 151,
+          "column": 278
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-research",
+          "family": "knowledge",
+          "path": "GENIE MAKER 意圖／原意／需求總表 & 全域研究_CODEX鑑定報告/05_證據索引_全量帳本.md",
+          "line": 114,
+          "column": 159
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-research",
+          "family": "knowledge",
+          "path": "GENIE MAKER 意圖／原意／需求總表 & 全域研究_CODEX鑑定報告/05_證據索引_全量帳本.md",
+          "line": 130,
+          "column": 151
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-research",
+          "family": "knowledge",
+          "path": "GENIE MAKER 意圖／原意／需求總表 & 全域研究_CODEX鑑定報告/05_證據索引_全量帳本.md",
+          "line": 158,
+          "column": 264
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-research",
+          "family": "knowledge",
+          "path": "GENIE MAKER 意圖／原意／需求總表 & 全域研究_CODEX鑑定報告/05_證據索引_全量帳本.md",
+          "line": 165,
+          "column": 43
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-research",
+          "family": "knowledge",
+          "path": "GENIE MAKER 意圖／原意／需求總表 & 全域研究_CODEX鑑定報告/05_證據索引_全量帳本.md",
+          "line": 216,
+          "column": 150
+        }
+      ],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 43,
+      "locators_truncated": true
+    },
+    {
+      "root_id": "genie-maker-ambp",
+      "family": "knowledge",
+      "owner": "owner-authorized",
+      "scope": "AMBP-FULL current errata target, read-only",
+      "evidence_ref": "Owner-2026-12-29-expansion-ticket",
+      "kind": "directory",
+      "enabled": true,
+      "authorized": true,
+      "query": "CANDIDATE_ONLY",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 5,
+      "locators": [
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-ambp",
+          "family": "knowledge",
+          "path": "TRACEABILITY-MATRIX.tsv",
+          "line": 16,
+          "column": 146
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-ambp",
+          "family": "knowledge",
+          "path": "CLAUSES.tsv",
+          "line": 16,
+          "column": 31
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-ambp",
+          "family": "knowledge",
+          "path": "ACCEPTANCE-CASES.tsv",
+          "line": 16,
+          "column": 70
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-ambp",
+          "family": "knowledge",
+          "path": "AMBP-FULL.md",
+          "line": 86,
+          "column": 52
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-ambp",
+          "family": "knowledge",
+          "path": "AMBP-FULL.md",
+          "line": 149,
+          "column": 31
+        }
+      ],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 5,
+      "locators_truncated": false
+    },
+    {
+      "root_id": "track3-baseline",
+      "family": "knowledge",
+      "owner": "owner-authorized",
+      "scope": "baseline-v1.1 design baseline, read-only",
+      "evidence_ref": "Owner-2026-12-29-expansion-ticket",
+      "kind": "directory",
+      "enabled": true,
+      "authorized": true,
+      "query": "CANDIDATE_ONLY",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 1,
+      "locators": [
+        {
+          "kind": "directory",
+          "root_id": "track3-baseline",
+          "family": "knowledge",
+          "path": "concept-registry-v1.1.tsv",
+          "line": 226,
+          "column": 730
+        }
+      ],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 1,
+      "locators_truncated": false
+    },
+    {
+      "root_id": "card21-maker-queue",
+      "family": "knowledge",
+      "owner": "owner-authorized",
+      "scope": "CARD21 MAKER input queue and carrier metadata, read-only",
+      "evidence_ref": "Owner-2026-12-29-expansion-ticket",
+      "kind": "directory",
+      "enabled": true,
+      "authorized": true,
+      "query": "CANDIDATE_ONLY",
+      "attempted": true,
+      "outcome": "NO_MATCH",
+      "result_count": 0,
+      "locators": [],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 0,
+      "locators_truncated": false
+    }
+  ],
+  "coverage": [
+    {
+      "family": "knowledge",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 49,
+      "locators": [
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-research",
+          "family": "knowledge",
+          "path": "01_GENIE_MAKER_意圖原意需求_總表.md",
+          "line": 6,
+          "column": 327
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-research",
+          "family": "knowledge",
+          "path": "01_GENIE_MAKER_意圖原意需求_總表.md",
+          "line": 24,
+          "column": 152
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-research",
+          "family": "knowledge",
+          "path": "01_GENIE_MAKER_意圖原意需求_總表.md",
+          "line": 257,
+          "column": 100
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-research",
+          "family": "knowledge",
+          "path": "GENIE MAKER_全域技術整合_v1.0/02_GENIE_MAKER_全域技術整合_研究報告.md",
+          "line": 33,
+          "column": 153
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-research",
+          "family": "knowledge",
+          "path": "GENIE MAKER_全域技術整合_v1.0/03_三項反向審查與能力覆蓋報告.md",
+          "line": 81,
+          "column": 106
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-research",
+          "family": "knowledge",
+          "path": "GENIE MAKER_原生能力復用與最小自建_v1.0/05_證據索引_復用帳本.md",
+          "line": 30,
+          "column": 262
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-research",
+          "family": "knowledge",
+          "path": "GENIE MAKER 意圖／原意／需求總表 & 全域研究_CODEX鑑定報告/02_GENIE_MAKER_研究報告.md",
+          "line": 31,
+          "column": 173
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-research",
+          "family": "knowledge",
+          "path": "GENIE MAKER 意圖／原意／需求總表 & 全域研究_CODEX鑑定報告/02_GENIE_MAKER_研究報告.md",
+          "line": 38,
+          "column": 144
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-research",
+          "family": "knowledge",
+          "path": "GENIE MAKER 意圖／原意／需求總表 & 全域研究_CODEX鑑定報告/02_GENIE_MAKER_研究報告.md",
+          "line": 116,
+          "column": 95
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-research",
+          "family": "knowledge",
+          "path": "GENIE MAKER 意圖／原意／需求總表 & 全域研究_CODEX鑑定報告/02_GENIE_MAKER_研究報告.md",
+          "line": 128,
+          "column": 79
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-research",
+          "family": "knowledge",
+          "path": "GENIE MAKER 意圖／原意／需求總表 & 全域研究_CODEX鑑定報告/02_GENIE_MAKER_研究報告.md",
+          "line": 213,
+          "column": 48
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-research",
+          "family": "knowledge",
+          "path": "GENIE MAKER 意圖／原意／需求總表 & 全域研究_CODEX鑑定報告/02_GENIE_MAKER_研究報告.md",
+          "line": 222,
+          "column": 11
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-research",
+          "family": "knowledge",
+          "path": "GENIE MAKER 意圖／原意／需求總表 & 全域研究_CODEX鑑定報告/02_GENIE_MAKER_研究報告.md",
+          "line": 436,
+          "column": 47
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-research",
+          "family": "knowledge",
+          "path": "GENIE MAKER 意圖／原意／需求總表 & 全域研究_CODEX鑑定報告/02_GENIE_MAKER_研究報告.md",
+          "line": 853,
+          "column": 66
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-research",
+          "family": "knowledge",
+          "path": "GENIE MAKER 意圖／原意／需求總表 & 全域研究_CODEX鑑定報告/03_四項審查報告.md",
+          "line": 151,
+          "column": 278
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-research",
+          "family": "knowledge",
+          "path": "GENIE MAKER 意圖／原意／需求總表 & 全域研究_CODEX鑑定報告/05_證據索引_全量帳本.md",
+          "line": 114,
+          "column": 159
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-research",
+          "family": "knowledge",
+          "path": "GENIE MAKER 意圖／原意／需求總表 & 全域研究_CODEX鑑定報告/05_證據索引_全量帳本.md",
+          "line": 130,
+          "column": 151
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-research",
+          "family": "knowledge",
+          "path": "GENIE MAKER 意圖／原意／需求總表 & 全域研究_CODEX鑑定報告/05_證據索引_全量帳本.md",
+          "line": 158,
+          "column": 264
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-research",
+          "family": "knowledge",
+          "path": "GENIE MAKER 意圖／原意／需求總表 & 全域研究_CODEX鑑定報告/05_證據索引_全量帳本.md",
+          "line": 165,
+          "column": 43
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-research",
+          "family": "knowledge",
+          "path": "GENIE MAKER 意圖／原意／需求總表 & 全域研究_CODEX鑑定報告/05_證據索引_全量帳本.md",
+          "line": 216,
+          "column": 150
+        }
+      ],
+      "sources": [
+        {
+          "root_id": "genie-maker-source",
+          "family": "knowledge",
+          "owner": "owner-authorized",
+          "scope": "GENIE MAKER canonical original mine, read-only",
+          "evidence_ref": "Owner-2026-12-29-expansion-ticket",
+          "kind": "directory",
+          "enabled": true,
+          "authorized": true,
+          "query": "CANDIDATE_ONLY",
+          "attempted": true,
+          "outcome": "NO_MATCH",
+          "result_count": 0,
+          "locators": [],
+          "reason": null,
+          "blocked_reparse": [],
+          "blocked_reparse_total": 0,
+          "engine_errors": [],
+          "locators_total": 0,
+          "locators_truncated": false
+        },
+        {
+          "root_id": "genie-maker-research",
+          "family": "knowledge",
+          "owner": "owner-authorized",
+          "scope": "GENIE MAKER 12-12 research index and reconciliation baseline",
+          "evidence_ref": "Owner-2026-12-29-expansion-ticket",
+          "kind": "directory",
+          "enabled": true,
+          "authorized": true,
+          "query": "CANDIDATE_ONLY",
+          "attempted": true,
+          "outcome": "HIT",
+          "result_count": 43,
+          "locators": [
+            {
+              "kind": "directory",
+              "root_id": "genie-maker-research",
+              "family": "knowledge",
+              "path": "01_GENIE_MAKER_意圖原意需求_總表.md",
+              "line": 6,
+              "column": 327
+            },
+            {
+              "kind": "directory",
+              "root_id": "genie-maker-research",
+              "family": "knowledge",
+              "path": "01_GENIE_MAKER_意圖原意需求_總表.md",
+              "line": 24,
+              "column": 152
+            },
+            {
+              "kind": "directory",
+              "root_id": "genie-maker-research",
+              "family": "knowledge",
+              "path": "01_GENIE_MAKER_意圖原意需求_總表.md",
+              "line": 257,
+              "column": 100
+            },
+            {
+              "kind": "directory",
+              "root_id": "genie-maker-research",
+              "family": "knowledge",
+              "path": "GENIE MAKER_全域技術整合_v1.0/02_GENIE_MAKER_全域技術整合_研究報告.md",
+              "line": 33,
+              "column": 153
+            },
+            {
+              "kind": "directory",
+              "root_id": "genie-maker-research",
+              "family": "knowledge",
+              "path": "GENIE MAKER_全域技術整合_v1.0/03_三項反向審查與能力覆蓋報告.md",
+              "line": 81,
+              "column": 106
+            },
+            {
+              "kind": "directory",
+              "root_id": "genie-maker-research",
+              "family": "knowledge",
+              "path": "GENIE MAKER_原生能力復用與最小自建_v1.0/05_證據索引_復用帳本.md",
+              "line": 30,
+              "column": 262
+            },
+            {
+              "kind": "directory",
+              "root_id": "genie-maker-research",
+              "family": "knowledge",
+              "path": "GENIE MAKER 意圖／原意／需求總表 & 全域研究_CODEX鑑定報告/02_GENIE_MAKER_研究報告.md",
+              "line": 31,
+              "column": 173
+            },
+            {
+              "kind": "directory",
+              "root_id": "genie-maker-research",
+              "family": "knowledge",
+              "path": "GENIE MAKER 意圖／原意／需求總表 & 全域研究_CODEX鑑定報告/02_GENIE_MAKER_研究報告.md",
+              "line": 38,
+              "column": 144
+            },
+            {
+              "kind": "directory",
+              "root_id": "genie-maker-research",
+              "family": "knowledge",
+              "path": "GENIE MAKER 意圖／原意／需求總表 & 全域研究_CODEX鑑定報告/02_GENIE_MAKER_研究報告.md",
+              "line": 116,
+              "column": 95
+            },
+            {
+              "kind": "directory",
+              "root_id": "genie-maker-research",
+              "family": "knowledge",
+              "path": "GENIE MAKER 意圖／原意／需求總表 & 全域研究_CODEX鑑定報告/02_GENIE_MAKER_研究報告.md",
+              "line": 128,
+              "column": 79
+            },
+            {
+              "kind": "directory",
+              "root_id": "genie-maker-research",
+              "family": "knowledge",
+              "path": "GENIE MAKER 意圖／原意／需求總表 & 全域研究_CODEX鑑定報告/02_GENIE_MAKER_研究報告.md",
+              "line": 213,
+              "column": 48
+            },
+            {
+              "kind": "directory",
+              "root_id": "genie-maker-research",
+              "family": "knowledge",
+              "path": "GENIE MAKER 意圖／原意／需求總表 & 全域研究_CODEX鑑定報告/02_GENIE_MAKER_研究報告.md",
+              "line": 222,
+              "column": 11
+            },
+            {
+              "kind": "directory",
+              "root_id": "genie-maker-research",
+              "family": "knowledge",
+              "path": "GENIE MAKER 意圖／原意／需求總表 & 全域研究_CODEX鑑定報告/02_GENIE_MAKER_研究報告.md",
+              "line": 436,
+              "column": 47
+            },
+            {
+              "kind": "directory",
+              "root_id": "genie-maker-research",
+              "family": "knowledge",
+              "path": "GENIE MAKER 意圖／原意／需求總表 & 全域研究_CODEX鑑定報告/02_GENIE_MAKER_研究報告.md",
+              "line": 853,
+              "column": 66
+            },
+            {
+              "kind": "directory",
+              "root_id": "genie-maker-research",
+              "family": "knowledge",
+              "path": "GENIE MAKER 意圖／原意／需求總表 & 全域研究_CODEX鑑定報告/03_四項審查報告.md",
+              "line": 151,
+              "column": 278
+            },
+            {
+              "kind": "directory",
+              "root_id": "genie-maker-research",
+              "family": "knowledge",
+              "path": "GENIE MAKER 意圖／原意／需求總表 & 全域研究_CODEX鑑定報告/05_證據索引_全量帳本.md",
+              "line": 114,
+              "column": 159
+            },
+            {
+              "kind": "directory",
+              "root_id": "genie-maker-research",
+              "family": "knowledge",
+              "path": "GENIE MAKER 意圖／原意／需求總表 & 全域研究_CODEX鑑定報告/05_證據索引_全量帳本.md",
+              "line": 130,
+              "column": 151
+            },
+            {
+              "kind": "directory",
+              "root_id": "genie-maker-research",
+              "family": "knowledge",
+              "path": "GENIE MAKER 意圖／原意／需求總表 & 全域研究_CODEX鑑定報告/05_證據索引_全量帳本.md",
+              "line": 158,
+              "column": 264
+            },
+            {
+              "kind": "directory",
+              "root_id": "genie-maker-research",
+              "family": "knowledge",
+              "path": "GENIE MAKER 意圖／原意／需求總表 & 全域研究_CODEX鑑定報告/05_證據索引_全量帳本.md",
+              "line": 165,
+              "column": 43
+            },
+            {
+              "kind": "directory",
+              "root_id": "genie-maker-research",
+              "family": "knowledge",
+              "path": "GENIE MAKER 意圖／原意／需求總表 & 全域研究_CODEX鑑定報告/05_證據索引_全量帳本.md",
+              "line": 216,
+              "column": 150
+            }
+          ],
+          "reason": null,
+          "blocked_reparse": [],
+          "blocked_reparse_total": 0,
+          "engine_errors": [],
+          "locators_total": 43,
+          "locators_truncated": true
+        },
+        {
+          "root_id": "genie-maker-ambp",
+          "family": "knowledge",
+          "owner": "owner-authorized",
+          "scope": "AMBP-FULL current errata target, read-only",
+          "evidence_ref": "Owner-2026-12-29-expansion-ticket",
+          "kind": "directory",
+          "enabled": true,
+          "authorized": true,
+          "query": "CANDIDATE_ONLY",
+          "attempted": true,
+          "outcome": "HIT",
+          "result_count": 5,
+          "locators": [
+            {
+              "kind": "directory",
+              "root_id": "genie-maker-ambp",
+              "family": "knowledge",
+              "path": "TRACEABILITY-MATRIX.tsv",
+              "line": 16,
+              "column": 146
+            },
+            {
+              "kind": "directory",
+              "root_id": "genie-maker-ambp",
+              "family": "knowledge",
+              "path": "CLAUSES.tsv",
+              "line": 16,
+              "column": 31
+            },
+            {
+              "kind": "directory",
+              "root_id": "genie-maker-ambp",
+              "family": "knowledge",
+              "path": "ACCEPTANCE-CASES.tsv",
+              "line": 16,
+              "column": 70
+            },
+            {
+              "kind": "directory",
+              "root_id": "genie-maker-ambp",
+              "family": "knowledge",
+              "path": "AMBP-FULL.md",
+              "line": 86,
+              "column": 52
+            },
+            {
+              "kind": "directory",
+              "root_id": "genie-maker-ambp",
+              "family": "knowledge",
+              "path": "AMBP-FULL.md",
+              "line": 149,
+              "column": 31
+            }
+          ],
+          "reason": null,
+          "blocked_reparse": [],
+          "blocked_reparse_total": 0,
+          "engine_errors": [],
+          "locators_total": 5,
+          "locators_truncated": false
+        },
+        {
+          "root_id": "track3-baseline",
+          "family": "knowledge",
+          "owner": "owner-authorized",
+          "scope": "baseline-v1.1 design baseline, read-only",
+          "evidence_ref": "Owner-2026-12-29-expansion-ticket",
+          "kind": "directory",
+          "enabled": true,
+          "authorized": true,
+          "query": "CANDIDATE_ONLY",
+          "attempted": true,
+          "outcome": "HIT",
+          "result_count": 1,
+          "locators": [
+            {
+              "kind": "directory",
+              "root_id": "track3-baseline",
+              "family": "knowledge",
+              "path": "concept-registry-v1.1.tsv",
+              "line": 226,
+              "column": 730
+            }
+          ],
+          "reason": null,
+          "blocked_reparse": [],
+          "blocked_reparse_total": 0,
+          "engine_errors": [],
+          "locators_total": 1,
+          "locators_truncated": false
+        },
+        {
+          "root_id": "card21-maker-queue",
+          "family": "knowledge",
+          "owner": "owner-authorized",
+          "scope": "CARD21 MAKER input queue and carrier metadata, read-only",
+          "evidence_ref": "Owner-2026-12-29-expansion-ticket",
+          "kind": "directory",
+          "enabled": true,
+          "authorized": true,
+          "query": "CANDIDATE_ONLY",
+          "attempted": true,
+          "outcome": "NO_MATCH",
+          "result_count": 0,
+          "locators": [],
+          "reason": null,
+          "blocked_reparse": [],
+          "blocked_reparse_total": 0,
+          "engine_errors": [],
+          "locators_total": 0,
+          "locators_truncated": false
+        }
+      ],
+      "locators_total": 49,
+      "locators_truncated": true
+    },
+    {
+      "family": "memory",
+      "attempted": false,
+      "outcome": "NOT_CONFIGURED",
+      "result_count": 0,
+      "locators": [],
+      "sources": [],
+      "locators_total": 0,
+      "locators_truncated": false
+    },
+    {
+      "family": "web",
+      "attempted": false,
+      "outcome": "NOT_CONFIGURED",
+      "result_count": 0,
+      "locators": [],
+      "sources": [],
+      "locators_total": 0,
+      "locators_truncated": false
+    }
+  ],
+  "session_attachments": [],
+  "findings": [
+    {
+      "excerpt": "> 分期方法：以「文件內容＋可追溯日期」判定，不以資料夾或檔名判定。**V0 最初原始**（2026-05-03 前史～08-27：從飛輪／OROCHI 對外名，到 DOC-FF-05 編譯器、再到 OS 升格提案）→ **V1 中期升級：編譯器化**（2026-09-02～09-18：bounded compiler、ProductGraph、CANDIDATE_ONLY）→ **V2 中期升級：施工化**（2026-09-19～10-30：PD-11 狀態機、MVP 兩條旅程、Windows 單機）→ **V3 目前最新**（2026-12-08～12-09：Maker-first、Hermes-first、DSH-compatible、RealUse Dogfood）。V0 內含 08-18 已相當成熟的契約，故 V0 不是「粗糙原型」，而是「產品野心與工程紀律首次交會」。",
+      "locator": {
+        "kind": "directory",
+        "root_id": "genie-maker-research",
+        "family": "knowledge",
+        "path": "01_GENIE_MAKER_意圖原意需求_總表.md",
+        "line": 6,
+        "column": 327
+      },
+      "origin_key": "knowledge:genie-maker-research"
+    },
+    {
+      "excerpt": "| A-05 | V1 | 定位 | 正式登錄 `LIFE-GENIE-MAKER`，kind＝PRODUCT_COMPILER，canonical owner＝DOC-11，狀態 CURRENT_CANONICAL，但 ceiling＝CANDIDATE_ONLY、runtime＝UNBOUND。 | PI-00 L1778；PD-04 L564；PD-15 L12025 | NORMATIVE | 「身分現行、可宣稱上限僅候選」是全期最精確定位。 |",
+      "locator": {
+        "kind": "directory",
+        "root_id": "genie-maker-research",
+        "family": "knowledge",
+        "path": "01_GENIE_MAKER_意圖原意需求_總表.md",
+        "line": 24,
+        "column": 152
+      },
+      "origin_key": "knowledge:genie-maker-research"
+    },
+    {
+      "excerpt": "| L-01 | 身分斷裂 | V3《討論》全檔沒有 `LIFE-GENIE-MAKER`、`OWN-DOC-11`、`DOC-11`、`CANDIDATE_ONLY`；它引用 PI／PD，但不承擔其 registry 身分。V1／V2 與 V3 之間是「重新命名與重新定位」，不是同一 registry 實體的線性升級。 | E14 審計 C-05 | 致命 | 報告須寫「同名、不同治理身分」，不可寫「同一實體延續」。 |",
+      "locator": {
+        "kind": "directory",
+        "root_id": "genie-maker-research",
+        "family": "knowledge",
+        "path": "01_GENIE_MAKER_意圖原意需求_總表.md",
+        "line": 257,
+        "column": 100
+      },
+      "origin_key": "knowledge:genie-maker-research"
+    },
+    {
+      "excerpt": "1. **GENIE MAKER 不是第 12 個 PRODUCT，也不是第 44 個 CAPABILITY。** 它是 `LIFE-GENIE-MAKER`（LIFECYCLE／PRODUCT_COMPILER、OWN-DOC-11、CANDIDATE_ONLY、UNBOUND）。11 Products、43 Capabilities 是封閉集合，MAKER 是跨它們的編譯 lifecycle。",
+      "locator": {
+        "kind": "directory",
+        "root_id": "genie-maker-research",
+        "family": "knowledge",
+        "path": "GENIE MAKER_全域技術整合_v1.0/02_GENIE_MAKER_全域技術整合_研究報告.md",
+        "line": 33,
+        "column": 153
+      },
+      "origin_key": "knowledge:genie-maker-research"
+    },
+    {
+      "excerpt": "| 16 | V3 與 V1／V2 同一 registry | 討論 | CONTRADICTED | V3 0 次 LIFE-GENIE-MAKER／OWN-DOC-11／CANDIDATE_ONLY |",
+      "locator": {
+        "kind": "directory",
+        "root_id": "genie-maker-research",
+        "family": "knowledge",
+        "path": "GENIE MAKER_全域技術整合_v1.0/03_三項反向審查與能力覆蓋報告.md",
+        "line": 81,
+        "column": 106
+      },
+      "origin_key": "knowledge:genie-maker-research"
+    },
+    {
+      "excerpt": "R01-16\tV3\tCAPABILITY\tCandidate assembly\tHermes Profile Export（僅投影）\t30% EST\tR5\tGENIEArtifact/Manifest/Receipt＋state machine\tlibrary＋SQLite\t藍圖 L321；PD-11 L11577\tcandidate 顯示成 accepted；profile export 冒充 artifact\t回 candidate；標 CANDIDATE_ONLY\tProfile Export 是宿主投影，不是 GENIEArtifact",
+      "locator": {
+        "kind": "directory",
+        "root_id": "genie-maker-research",
+        "family": "knowledge",
+        "path": "GENIE MAKER_原生能力復用與最小自建_v1.0/05_證據索引_復用帳本.md",
+        "line": 30,
+        "column": 262
+      },
+      "origin_key": "knowledge:genie-maker-research"
+    },
+    {
+      "excerpt": "9. **V3 與 V1／V2 是「同名、不同治理身分」，不是同一 registry 實體的線性升級。** V3 全檔沒有 `LIFE-GENIE-MAKER`、`OWN-DOC-11`、`DOC-11`、`CANDIDATE_ONLY`；它引用舊契約，但不承擔其 registry 身分。報告因此把「同名延續」視為研究假設，而非事實。",
+      "locator": {
+        "kind": "directory",
+        "root_id": "genie-maker-research",
+        "family": "knowledge",
+        "path": "GENIE MAKER 意圖／原意／需求總表 & 全域研究_CODEX鑑定報告/02_GENIE_MAKER_研究報告.md",
+        "line": 31,
+        "column": 173
+      },
+      "origin_key": "knowledge:genie-maker-research"
+    },
+    {
+      "excerpt": "- **中期升級（2026-09-02～10-30）：** 「把這股野心收斂成可施工的產品編譯器：ProductGraph、Bundle、GENIEArtifact、CANDIDATE_ONLY、Maker≠Checker。」",
+      "locator": {
+        "kind": "directory",
+        "root_id": "genie-maker-research",
+        "family": "knowledge",
+        "path": "GENIE MAKER 意圖／原意／需求總表 & 全域研究_CODEX鑑定報告/02_GENIE_MAKER_研究報告.md",
+        "line": 38,
+        "column": 144
+      },
+      "origin_key": "knowledge:genie-maker-research"
+    },
+    {
+      "excerpt": "| **V1 中期升級：編譯器化** | 2026-09-02～09-18 | bounded compiler、ProductGraph、CANDIDATE_ONLY、SoD | DOC-11、PI-00～17 |",
+      "locator": {
+        "kind": "directory",
+        "root_id": "genie-maker-research",
+        "family": "knowledge",
+        "path": "GENIE MAKER 意圖／原意／需求總表 & 全域研究_CODEX鑑定報告/02_GENIE_MAKER_研究報告.md",
+        "line": 116,
+        "column": 95
+      },
+      "origin_key": "knowledge:genie-maker-research"
+    },
+    {
+      "excerpt": "- **PI-00～17**：把 MAKER 登錄為 `LIFE-GENIE-MAKER／PRODUCT_COMPILER／CANDIDATE_ONLY`；提供 SoD、evidence、release 邊界。",
+      "locator": {
+        "kind": "directory",
+        "root_id": "genie-maker-research",
+        "family": "knowledge",
+        "path": "GENIE MAKER 意圖／原意／需求總表 & 全域研究_CODEX鑑定報告/02_GENIE_MAKER_研究報告.md",
+        "line": 128,
+        "column": 79
+      },
+      "origin_key": "knowledge:genie-maker-research"
+    },
+    {
+      "excerpt": "### 6.1 正式身分：CURRENT_CANONICAL，但 CANDIDATE_ONLY",
+      "locator": {
+        "kind": "directory",
+        "root_id": "genie-maker-research",
+        "family": "knowledge",
+        "path": "GENIE MAKER 意圖／原意／需求總表 & 全域研究_CODEX鑑定報告/02_GENIE_MAKER_研究報告.md",
+        "line": 213,
+        "column": 48
+      },
+      "origin_key": "knowledge:genie-maker-research"
+    },
+    {
+      "excerpt": "ceiling = CANDIDATE_ONLY",
+      "locator": {
+        "kind": "directory",
+        "root_id": "genie-maker-research",
+        "family": "knowledge",
+        "path": "GENIE MAKER 意圖／原意／需求總表 & 全域研究_CODEX鑑定報告/02_GENIE_MAKER_研究報告.md",
+        "line": 222,
+        "column": 11
+      },
+      "origin_key": "knowledge:genie-maker-research"
+    },
+    {
+      "excerpt": "| V1 | `LIFE-GENIE-MAKER／PRODUCT_COMPILER／CANDIDATE_ONLY` | 被誤讀為已可用產品 |",
+      "locator": {
+        "kind": "directory",
+        "root_id": "genie-maker-research",
+        "family": "knowledge",
+        "path": "GENIE MAKER 意圖／原意／需求總表 & 全域研究_CODEX鑑定報告/02_GENIE_MAKER_研究報告.md",
+        "line": 436,
+        "column": 47
+      },
+      "origin_key": "knowledge:genie-maker-research"
+    },
+    {
+      "excerpt": "- **V1：** 把野心收斂成 bounded compiler、ProductGraph、CANDIDATE_ONLY、SoD。",
+      "locator": {
+        "kind": "directory",
+        "root_id": "genie-maker-research",
+        "family": "knowledge",
+        "path": "GENIE MAKER 意圖／原意／需求總表 & 全域研究_CODEX鑑定報告/02_GENIE_MAKER_研究報告.md",
+        "line": 853,
+        "column": 66
+      },
+      "origin_key": "knowledge:genie-maker-research"
+    },
+    {
+      "excerpt": "**高危 2：MAKER 的 authority。** 從「編譯器」到「OS」再到「第一方 Artifact」，每次擴張都伴隨一個更動人的故事。但 authority 不是靠故事取得，而是靠 owner 與 gate。報告必須每次回到 `LIFE-GENIE-MAKER／PRODUCT_COMPILER／CANDIDATE_ONLY`。",
+      "locator": {
+        "kind": "directory",
+        "root_id": "genie-maker-research",
+        "family": "knowledge",
+        "path": "GENIE MAKER 意圖／原意／需求總表 & 全域研究_CODEX鑑定報告/03_四項審查報告.md",
+        "line": 151,
+        "column": 278
+      },
+      "origin_key": "knowledge:genie-maker-research"
+    },
+    {
+      "excerpt": "E04-001\tV1\tPI-PKG-00\tL1778\t定位\t正式登錄為 LIFE-GENIE-MAKER，種類 PRODUCT_COMPILER，由 DOC-11 擁有；狀態 CURRENT_CANONICAL，但 ceiling 為 CANDIDATE_ONLY。\tGENIE MAKER Compiler | LIFECYCLE | PRODUCT_COMPILER | CURRENT_CANONICAL | OWN-DOC-11 | CANDIDATE_ONLY\tNORMATIVE\t非泛用 maker；同列為 PRODUCT / DURABLE / UNBOUND，代表設計層 canonical、尚未 runtime bind。PI-02、PI-06、PI-07 重複。",
+      "locator": {
+        "kind": "directory",
+        "root_id": "genie-maker-research",
+        "family": "knowledge",
+        "path": "GENIE MAKER 意圖／原意／需求總表 & 全域研究_CODEX鑑定報告/05_證據索引_全量帳本.md",
+        "line": 114,
+        "column": 159
+      },
+      "origin_key": "knowledge:genie-maker-research"
+    },
+    {
+      "excerpt": "E04-017\tV1\tPI-PKG-06\tL2350\t定位\tPI-PKG-06 再次確認 MAKER 由 DOC-11 擁有、CURRENT_CANONICAL、GLOBAL_READ_ONLY_RETAINED，但 ceiling 仍是 CANDIDATE_ONLY。\tOWN-DOC-11 | CURRENT_CANONICAL | GLOBAL_READ_ONLY_RETAINED | CANDIDATE_ONLY\tNORMATIVE\t「current canonical」與「candidate only」並存，代表 registry 身分正式、runtime/生產 claim 未成立。",
+      "locator": {
+        "kind": "directory",
+        "root_id": "genie-maker-research",
+        "family": "knowledge",
+        "path": "GENIE MAKER 意圖／原意／需求總表 & 全域研究_CODEX鑑定報告/05_證據索引_全量帳本.md",
+        "line": 130,
+        "column": 151
+      },
+      "origin_key": "knowledge:genie-maker-research"
+    },
+    {
+      "excerpt": "PD00-009\tV2\tPD-PKG-00\tL29\t邊界\tClaim ceiling 僅到 DESIGNED／MATERIALIZED_LOCAL／FILE_READBACK，未宣稱 runtime。\tclaim_ceiling: DESIGNED + SELECTED_BASELINE + MATERIALIZED_LOCAL + FILE_READBACK\tNORMATIVE\t解讀 MAKER 時必須保留此 claim firewall；CANDIDATE_ONLY 不能被讀成已可用產品。",
+      "locator": {
+        "kind": "directory",
+        "root_id": "genie-maker-research",
+        "family": "knowledge",
+        "path": "GENIE MAKER 意圖／原意／需求總表 & 全域研究_CODEX鑑定報告/05_證據索引_全量帳本.md",
+        "line": 158,
+        "column": 264
+      },
+      "origin_key": "knowledge:genie-maker-research"
+    },
+    {
+      "excerpt": "PD02-002\tV2\tPD-PKG-02\tL441\t邊界\tCeiling CANDIDATE_ONLY；PRODUCT／DURABLE／UNBOUND／DESIGNED。\tCANDIDATE_ONLY | PRODUCT | DURABLE | UNBOUND | DESIGNED\tDESIGN\tCURRENT_CANONICAL 與 CANDIDATE_ONLY 並存：前者是定義地位，後者是產出／釋出上限，兩者不可混讀。",
+      "locator": {
+        "kind": "directory",
+        "root_id": "genie-maker-research",
+        "family": "knowledge",
+        "path": "GENIE MAKER 意圖／原意／需求總表 & 全域研究_CODEX鑑定報告/05_證據索引_全量帳本.md",
+        "line": 165,
+        "column": 43
+      },
+      "origin_key": "knowledge:genie-maker-research"
+    },
+    {
+      "excerpt": "E07-PD-026\tV2\tPD-PKG-15\tL12025\t定位\tPD15 231 實體投影把 GENIE MAKER 記為 NORMATIVE_CURRENT／CURRENT_CANONICAL、owner OWN-DOC-11、ceiling=CANDIDATE_ONLY、scope=PRODUCT。\tGENIE MAKER Compiler\tNORMATIVE\t「身分是現行 canonical，但可宣稱上限只有 candidate」是本輪最精確的一句話。",
+      "locator": {
+        "kind": "directory",
+        "root_id": "genie-maker-research",
+        "family": "knowledge",
+        "path": "GENIE MAKER 意圖／原意／需求總表 & 全域研究_CODEX鑑定報告/05_證據索引_全量帳本.md",
+        "line": 216,
+        "column": 150
+      },
+      "origin_key": "knowledge:genie-maker-research"
+    }
+  ],
+  "findings_total": 49,
+  "findings_returned": 20,
+  "findings_truncated": true,
+  "findings_ref": "findings-full.json",
+  "drilldown": {
+    "required": true,
+    "materialized": true,
+    "mode": "rerun_search_with_--drilldown",
+    "artifact_ref": "findings-full.json"
+  },
+  "conflicts": [],
+  "operation_status": "SUCCESS",
+  "retrieval_mode": "exact_lexical_ripgrep",
+  "scope_limitations": [
+    "C02 source discovery/exact lexical query only; evidence verification and synthesis are C07",
+    "drilldown: materialized 49 findings at findings-full.json; returned 20 in ledger"
+  ],
+  "status": "LIMITED",
+  "limitations": [
+    "C02 source discovery/exact lexical query only; evidence verification and synthesis are C07",
+    "drilldown: materialized 49 findings at findings-full.json; returned 20 in ledger"
+  ]
+}

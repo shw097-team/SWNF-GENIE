@@ -1,0 +1,94 @@
+{
+  "applied_to_baseline": false,
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "digest": "sha256:50a4fbcfea62796ab4366f46524307547a15a697b7e082c26692258b6c135817",
+  "finding": "TEMPLATE_ONLY_FALSE_GREEN",
+  "finding_detail": "218/218 candidates share only 2 generic adjudication_basis strings and the same producer/adjudicator; 155/218 come from Cartesian pairs of citations on a single baseline line; no per-pair context, no independent reviewer, and no substantive conflict test. The stored 'resolved=true' cannot establish substantive adjudication of 218 candidates.",
+  "independent_sample_ids": [
+    "CF2-077",
+    "CF2-189",
+    "CF2-208",
+    "CF2-210",
+    "CF2-188",
+    "CF2-079",
+    "CF2-062",
+    "CF2-209",
+    "CF2-119",
+    "CF2-122",
+    "CF2-191",
+    "CF2-057",
+    "CF2-061",
+    "CF2-138",
+    "CF2-025",
+    "CF2-117",
+    "CF2-148",
+    "CF2-161",
+    "CF2-024",
+    "CF2-045",
+    "CF2-212",
+    "CF2-037",
+    "CF2-085",
+    "CF2-095",
+    "CF2-092",
+    "CF2-182",
+    "CF2-160",
+    "CF2-130",
+    "CF2-013",
+    "CF2-165"
+  ],
+  "independent_sample_review_pending_file": "conflict-round2-independent-sample.json",
+  "saved_claim": {
+    "candidates_total": 218,
+    "dispositions": {
+      "ADJUDICATED_CONTEXT_DIFFERENCE_DEFINITION_SCOPE": 4,
+      "ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE": 214
+    },
+    "unresolved_candidates": 0
+  },
+  "schema": "T3BA-CONFLICT-ROUND2-DEEP-REVIEW/1",
+  "template_reuse_analysis": {
+    "all_resolved_true": true,
+    "basis_counts": {
+      "second-round rule-2 adjudication: concepts co-occur in a baseline sentence with a contrast marker but are not a conflicting pair in the 21-conflict register; both remain normative in their own context; recorded as regression question": 214,
+      "second-round rule-2 adjudication: contrast/negation marker inside a definition co-occurs with another concept name, but the pair has no winner/loser relation in the 21-conflict register and both concepts stay normative in their own scope; recorded as regression question, not auto-merged": 4
+    },
+    "candidates_containing_context_quote": 0,
+    "candidates_with_per_pair_reason": 218,
+    "definition_hit_candidates": [
+      "CF2-077",
+      "CF2-189",
+      "CF2-208",
+      "CF2-210"
+    ],
+    "dominant_line": 244,
+    "dominant_line_candidate_count": 155,
+    "dominant_line_citation_count": 21,
+    "line_group_counts": {
+      "": 4,
+      "10": 1,
+      "11": 1,
+      "17": 21,
+      "244": 155,
+      "244+343": 1,
+      "269": 6,
+      "315": 5,
+      "315+330": 1,
+      "323": 10,
+      "325": 6,
+      "330": 5,
+      "341": 1,
+      "342": 1
+    },
+    "unique_adjudication_basis_strings": 2,
+    "unique_adjudicator_values": [
+      "track1-main/conflict-round2-rule2"
+    ],
+    "unique_baseline_line_groups": 14,
+    "unique_resolved_by_values": [
+      "RULE2_CO_OCCURRENCE_ADJUDICATION",
+      "RULE2_DEFINITION_SCOPE_ADJUDICATION"
+    ]
+  },
+  "verdict": "DOWNGRADED_TO_TEMPLATE_ONLY",
+  "verdict_reason": "Template repetition is false green for process substantiveness. The conclusion 'no new conflict' may still be true for most pairs, but requires independent per-pair review; do not count 218/218 as substantively adjudicated."
+}

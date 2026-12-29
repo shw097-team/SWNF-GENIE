@@ -1,0 +1,19 @@
+{
+  "bearer_tokens": [
+    {
+      "active": true,
+      "algorithm": "sha256",
+      "sha256_hex": "e5ac29a88390f465a85d4379a1e6042570c011cf8c320333588197cb6adafa74",
+      "subject": "muse@tailnet.local"
+    }
+  ],
+  "constant_time_compare": true,
+  "hash_only": true,
+  "identity_allowlist": [
+    "muse@tailnet.local"
+  ],
+  "identity_header_allowlist": [
+    "Tailscale-User-Login"
+  ],
+  "schema": "TRACK1-S2-STATUS-AUTH/1"
+}

@@ -1,0 +1,1848 @@
+{
+  "schema": "SWNF-T3-V11-ALIGNMENT-INDEPENDENT-REVIEW-REQUEST/1",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "instructions": "For each row, judge ONLY from canonical_name/definition/category/closed_loop_path whether the concept semantically belongs to or applies to the target contract (PAVE/IOEL/CAME/SPFR/LAFE). A category GOVERNANCE/CROSS_CUTTING concept whose definition is a system-wide rule or invariant applicable across the five faces counts as true for a contract face; a concept clearly belonging only to a different face counts as false. Do not use declared_consumers (not included). Return judgments with sample_id, aligns boolean, rationale.",
+  "rubric": "role-specific or shared system-wide governance rule; excludes unrelated face-only concepts",
+  "rows": [
+    {
+      "sample_id": "CSA-009898cbfdd7fd",
+      "target_type": "contract",
+      "target": "SPFR",
+      "concept_id": "C11-2709a844a853",
+      "canonical_name": "投影物件 Schema 化",
+      "definition": "投影物件 Schema 化：所有投影物件必須 schema 化。",
+      "category": "SPFR",
+      "closed_loop_path": "帳本/記憶→唯讀投影→名牌/觀測台→Owner 接受/拒絕"
+    },
+    {
+      "sample_id": "CSA-00f67c58296a58",
+      "target_type": "contract",
+      "target": "PAVE",
+      "concept_id": "C11-15f29ef7f86e",
+      "canonical_name": "Human/Release Gate Last",
+      "definition": "Human/Release Gate Last：no local author-side document may self-mint production acceptance（人類／發布閘門必須位於最後）。",
+      "category": "PAVE",
+      "closed_loop_path": "意圖→意圖卡→見證/NO_DEAL→派工邊(Grant∩lease)→入帳四態(ERC)→接受/拒絕"
+    },
+    {
+      "sample_id": "CSA-01b028b7767e00",
+      "target_type": "contract",
+      "target": "PAVE",
+      "concept_id": "C11-6240fe406d42",
+      "canonical_name": "PAVE",
+      "definition": "PAVE（Paved-path Authorization with Verifiable Evidence）：制度面；擁有意圖卡、共同可行見證與型別化拒絕、政策判定面、lease、完成四態語意（ERC／分母凍結／缺陷字典序）、NO_DEAL 放鬆階梯、晉升門；不施工、不存記憶、不呈現，掛派工邊＋記憶邊界兩攔截點。",
+      "category": "PAVE",
+      "closed_loop_path": "意圖→意圖卡→見證/NO_DEAL→派工邊(Grant∩lease)→入帳四態(ERC)→接受/拒絕"
+    },
+    {
+      "sample_id": "CSA-01e83aa3346088",
+      "target_type": "contract",
+      "target": "PAVE",
+      "concept_id": "C11-f5c7047e79e0",
+      "canonical_name": "Evidence Manifest Generator",
+      "definition": "Evidence Manifest Generator：產出可查驗 evidence package 的證據清單產生器。",
+      "category": "PAVE",
+      "closed_loop_path": "入帳→寫入閘(驗收+as-of/TTL)→記憶召回→組包(brief/memory pack)→派工"
+    },
+    {
+      "sample_id": "CSA-034ebfa2e98600",
+      "target_type": "contract",
+      "target": "IOEL",
+      "concept_id": "C11-c11ad0ac5815",
+      "canonical_name": "Evidence Handoff",
+      "definition": "Evidence Handoff：以含 subject、version、hash 與 claim limits 的 JSON envelope,按 subject/run 產生新證據封包供 DOC-04/08 消費,且 DOC-03 不寫入 verdict。",
+      "category": "IOEL",
+      "closed_loop_path": "派工→執行journal(attempt)→HANDOFF→checker→四態入帳→續跑/冷啟"
+    },
+    {
+      "sample_id": "CSA-036a8f0d4a0efa",
+      "target_type": "contract",
+      "target": "PAVE",
+      "concept_id": "C11-9b877883840a",
+      "canonical_name": "Grants(授權)",
+      "definition": "Grants(授權)：Grants 是來自使用者或本機 authority、並以 scoped enforcement 執行的權限。",
+      "category": "PAVE",
+      "closed_loop_path": "意圖→意圖卡→見證/NO_DEAL→派工邊(Grant∩lease)→入帳四態(ERC)→接受/拒絕"
+    },
+    {
+      "sample_id": "CSA-0483e711a6e8ec",
+      "target_type": "contract",
+      "target": "LAFE",
+      "concept_id": "C11-2ed8156b56a1",
+      "canonical_name": "Shared/Fleet",
+      "definition": "Shared/Fleet 是跨 tenant/fleet 的共享機制,須符合 consent、de-identification 與 policy,並嚴格執行 tenant/retention 界線。",
+      "category": "LAFE",
+      "closed_loop_path": "派工→席位施工→checker 四分法→四態入帳→量測四數→升格/退場"
+    },
+    {
+      "sample_id": "CSA-049aa401e69de5",
+      "target_type": "contract",
+      "target": "LAFE",
+      "concept_id": "C11-28fb08e2c891",
+      "canonical_name": "PromotionReducer",
+      "definition": "PromotionReducer 執行候選升格判定。",
+      "category": "LAFE",
+      "closed_loop_path": "派工→席位施工→checker 四分法→四態入帳→量測四數→升格/退場 | 候選→獨立驗收(≠Maker/Checker/Owner)→資格分離→升格/退場→基線新版本"
+    },
+    {
+      "sample_id": "CSA-057323bad680d4",
+      "target_type": "contract",
+      "target": "PAVE",
+      "concept_id": "C11-f51acbb377ea",
+      "canonical_name": "Evidence/Release Gate",
+      "definition": "Evidence/Release Gate：要求 G5 receipt 的 IG-14 證據/發布閘門。",
+      "category": "PAVE",
+      "closed_loop_path": "意圖→意圖卡→見證/NO_DEAL→派工邊(Grant∩lease)→入帳四態(ERC)→接受/拒絕"
+    },
+    {
+      "sample_id": "CSA-08045e801e98d3",
+      "target_type": "contract",
+      "target": "IOEL",
+      "concept_id": "C11-93bf12c87188",
+      "canonical_name": "General GPU Cell",
+      "definition": "General GPU Cell：用於 LLM、embeddings 與 rerank 的通用 GPU Cell 類型。",
+      "category": "IOEL",
+      "closed_loop_path": "意圖→意圖卡→見證/NO_DEAL→派工邊(Grant∩lease)→入帳四態(ERC)→接受/拒絕"
+    },
+    {
+      "sample_id": "CSA-0bc127fa0b0077",
+      "target_type": "contract",
+      "target": "SPFR",
+      "concept_id": "C11-4b741e62b4be",
+      "canonical_name": "狀態投影",
+      "definition": "狀態投影：將 Manager 的 Planning、Running、Hold、Unknown、Verified 等狀態映射為可見狀態的投影機制。",
+      "category": "SPFR",
+      "closed_loop_path": "帳本/記憶→唯讀投影→名牌/觀測台→Owner 接受/拒絕"
+    },
+    {
+      "sample_id": "CSA-0be718ed83f6f2",
+      "target_type": "contract",
+      "target": "PAVE",
+      "concept_id": "C11-5d2720ce52e3",
+      "canonical_name": "Artifact Overclaim",
+      "definition": "Artifact overclaim 指將 manifest/readback 誤當成 semantic PASS 的狀態混淆,須以狀態分離確保 package PASS 不提升為 semantic PASS。",
+      "category": "PAVE",
+      "closed_loop_path": "入帳→寫入閘(驗收+as-of/TTL)→記憶召回→組包(brief/memory pack)→派工 | 意圖→意圖卡→見證/NO_DEAL→派工邊(Grant∩lease)→入帳四態(ERC)→接受/拒絕"
+    },
+    {
+      "sample_id": "CSA-0e007f8ae86073",
+      "target_type": "contract",
+      "target": "LAFE",
+      "concept_id": "C11-888191c5f20a",
+      "canonical_name": "Independent Checker Absent",
+      "definition": "Independent Checker Absent：independent checker absent 時，僅能維持 candidate-only，不得進入 qualify／release。",
+      "category": "LAFE",
+      "closed_loop_path": "派工→席位施工→checker 四分法→四態入帳→量測四數→升格/退場 | 意圖→意圖卡→見證/NO_DEAL→派工邊(Grant∩lease)→入帳四態(ERC)→接受/拒絕"
+    },
+    {
+      "sample_id": "CSA-0efcd06accf39c",
+      "target_type": "contract",
+      "target": "CAME",
+      "concept_id": "C11-4e00acf73c45",
+      "canonical_name": "Candidate Memory",
+      "definition": "Candidate Memory 是記憶引擎中允許以非同步方式（async allowed）處理的候選記憶。",
+      "category": "CAME",
+      "closed_loop_path": "入帳→寫入閘(驗收+as-of/TTL)→記憶召回→組包(brief/memory pack)→派工"
+    },
+    {
+      "sample_id": "CSA-11e5f0e92c6726",
+      "target_type": "contract",
+      "target": "IOEL",
+      "concept_id": "C11-716e5eae676d",
+      "canonical_name": "Replay / Idempotency",
+      "definition": "Replay/Idempotency 要求同一 Run 內 seq 單調、EventID 唯一且 accepted event 不可變,遇 generation stale、causal parent 不存在或 payload digest mismatch 即拒絕 append,重放僅重建 projection。",
+      "category": "IOEL",
+      "closed_loop_path": "派工→執行journal(attempt)→HANDOFF→checker→四態入帳→續跑/冷啟 | 執行→未回報→UNKNOWN_EFFECT→對帳(Target Readback+Effect Receipt)→重試/結案"
+    },
+    {
+      "sample_id": "CSA-121aaa28f838bf",
+      "target_type": "contract",
+      "target": "IOEL",
+      "concept_id": "C11-0fe9d8911ac2",
+      "canonical_name": "Unknown Effect Fixture",
+      "definition": "Unknown Effect Fixture 透過誘導 lost 或 ambiguous receipt 來測試 UNKNOWN_EFFECT 處理。",
+      "category": "IOEL",
+      "closed_loop_path": "執行→未回報→UNKNOWN_EFFECT→對帳(Target Readback+Effect Receipt)→重試/結案"
+    },
+    {
+      "sample_id": "CSA-126bc6fc0353aa",
+      "target_type": "contract",
+      "target": "IOEL",
+      "concept_id": "C11-3994f1aec504",
+      "canonical_name": "S6 Handoff Accepted",
+      "definition": "S6 Handoff Accepted 是 Evidence Pack 被真實 reviewer/finance/policy actor 接受而得以進入下一階段的交接閘門。",
+      "category": "IOEL",
+      "closed_loop_path": "派工→執行journal(attempt)→HANDOFF→checker→四態入帳→續跑/冷啟"
+    },
+    {
+      "sample_id": "CSA-126ffa0c26c5c5",
+      "target_type": "contract",
+      "target": "IOEL",
+      "concept_id": "C11-e135e46794dd",
+      "canonical_name": "PRE_CONVERGING → HANDOFF_READY",
+      "definition": "PRE_CONVERGING → HANDOFF_READY：當 ConvergenceContract、receiver 與 authority ceiling 均已解決,狀態由 PRE_CONVERGING 進入 HANDOFF_READY;否則為 HOLD_RECEIVER/HOLD_CONTRACT,重複 handoff 須使用相同 digest 與 idempotency key。",
+      "category": "IOEL",
+      "closed_loop_path": "派工→執行journal(attempt)→HANDOFF→checker→四態入帳→續跑/冷啟"
+    },
+    {
+      "sample_id": "CSA-12c7d20901e053",
+      "target_type": "contract",
+      "target": "IOEL",
+      "concept_id": "C11-05714e291dde",
+      "canonical_name": "ConvergenceHandoff",
+      "definition": "ConvergenceHandoff：由 XDCS/XHDF Lead 向 FAR/domain owner 傳遞不可變 portfolio、契約與 authority ceiling 的收斂交接機制。",
+      "category": "IOEL",
+      "closed_loop_path": "派工→執行journal(attempt)→HANDOFF→checker→四態入帳→續跑/冷啟"
+    },
+    {
+      "sample_id": "CSA-12e853582ea0bd",
+      "target_type": "contract",
+      "target": "PAVE",
+      "concept_id": "C11-05d7890b2e45",
+      "canonical_name": "Publisher/Release Authority",
+      "definition": "Publisher/Release Authority 是 F16-01 Release／Readback 的發布權責角色；May publish only after applicable gates and tokens（僅在適用的 gates 與 tokens 均滿足後方得發布）。",
+      "category": "PAVE",
+      "closed_loop_path": "意圖→意圖卡→見證/NO_DEAL→派工邊(Grant∩lease)→入帳四態(ERC)→接受/拒絕"
+    },
+    {
+      "sample_id": "CSA-163e1158da6d4c",
+      "target_type": "contract",
+      "target": "PAVE",
+      "concept_id": "C11-9475aafaf4c7",
+      "canonical_name": "Production Release",
+      "definition": "Production Release 採 FAIL-CLOSED:失敗時預設封閉、不予放行。",
+      "category": "PAVE",
+      "closed_loop_path": "意圖→意圖卡→見證/NO_DEAL→派工邊(Grant∩lease)→入帳四態(ERC)→接受/拒絕"
+    },
+    {
+      "sample_id": "CSA-1698ab4641903e",
+      "target_type": "contract",
+      "target": "CAME",
+      "concept_id": "C11-a15aeefb240b",
+      "canonical_name": "Shared Memory",
+      "definition": "Shared Memory 是跨 agent 共享記憶的機制,須以 scoped view 與 rights 防止 cross-agent contamination。",
+      "category": "CAME",
+      "closed_loop_path": "入帳→寫入閘(驗收+as-of/TTL)→記憶召回→組包(brief/memory pack)→派工"
+    },
+    {
+      "sample_id": "CSA-17b4b2c81d3ced",
+      "target_type": "contract",
+      "target": "IOEL",
+      "concept_id": "C11-291d64195e16",
+      "canonical_name": "UNKNOWN_EFFECT",
+      "definition": "UNKNOWN_EFFECT：UNKNOWN_EFFECT possible；採 Full 模式執行 HOLD→observe→reconcile；no blind retry。",
+      "category": "IOEL",
+      "closed_loop_path": "派工→執行journal(attempt)→HANDOFF→checker→四態入帳→續跑/冷啟 | 執行→未回報→UNKNOWN_EFFECT→對帳(Target Readback+Effect Receipt)→重試/結案"
+    },
+    {
+      "sample_id": "CSA-195a6a8276018c",
+      "target_type": "contract",
+      "target": "LAFE",
+      "concept_id": "C11-c6774ece8001",
+      "canonical_name": "Security/Rights Checker",
+      "definition": "Security/Rights Checker 是對 license、data 與 supply 行使否決權的檢查角色,其作用範圍為 product scope。",
+      "category": "LAFE",
+      "closed_loop_path": "派工→席位施工→checker 四分法→四態入帳→量測四數→升格/退場"
+    },
+    {
+      "sample_id": "CSA-1b72846055fba6",
+      "target_type": "contract",
+      "target": "SPFR",
+      "concept_id": "C11-022800e65ecc",
+      "canonical_name": "State 投影(State Projection)",
+      "definition": "State 投影(State Projection)：State 投影 指 L1/L2 僅能將其 native state 投影到作為 semantic contract 的 L0,不得反向定義 L0;L0 由 ASCE 掌握。",
+      "category": "SPFR",
+      "closed_loop_path": "帳本/記憶→唯讀投影→名牌/觀測台→Owner 接受/拒絕"
+    },
+    {
+      "sample_id": "CSA-1cd5469ccc9e22",
+      "target_type": "contract",
+      "target": "CAME",
+      "concept_id": "C11-4d5ac618208b",
+      "canonical_name": "Semantic Cartographer",
+      "definition": "Semantic Cartographer 是將真實 entity/state 映射成 SemanticPlaceTwin 的語意映射元件。",
+      "category": "CAME",
+      "closed_loop_path": "派工→席位施工→checker 四分法→四態入帳→量測四數→升格/退場"
+    },
+    {
+      "sample_id": "CSA-1d6cac07fcfae4",
+      "target_type": "contract",
+      "target": "CAME",
+      "concept_id": "C11-4e46a3b75148",
+      "canonical_name": "Case Card",
+      "definition": "Case Card：描述問題、來源、治理流程、決策、結果與 lesson 的案例單元,不得以故事化摘要替代。",
+      "category": "CAME",
+      "closed_loop_path": "派工→席位施工→checker 四分法→四態入帳→量測四數→升格/退場"
+    },
+    {
+      "sample_id": "CSA-1e0c994c38ab04",
+      "target_type": "contract",
+      "target": "CAME",
+      "concept_id": "C11-fee1005f1166",
+      "canonical_name": "Project Memory",
+      "definition": "Project Memory 保存具體專案、研究與家庭事項,關聯相關 Node,並服務 task-bound agent software。",
+      "category": "CAME",
+      "closed_loop_path": "入帳→寫入閘(驗收+as-of/TTL)→記憶召回→組包(brief/memory pack)→派工"
+    },
+    {
+      "sample_id": "CSA-1e3609040d59e3",
+      "target_type": "contract",
+      "target": "IOEL",
+      "concept_id": "C11-8e35c1a63c04",
+      "canonical_name": "FX / Simulation Cell",
+      "definition": "FX / Simulation Cell：承載 fire、smoke、destruction 與 cloth 模擬的 FX／模擬 Cell 類型。",
+      "category": "IOEL",
+      "closed_loop_path": "意圖→意圖卡→見證/NO_DEAL→派工邊(Grant∩lease)→入帳四態(ERC)→接受/拒絕"
+    },
+    {
+      "sample_id": "CSA-1f20dd71a14023",
+      "target_type": "contract",
+      "target": "IOEL",
+      "concept_id": "C11-e19eb5a502dc",
+      "canonical_name": "HPC / Scientific Cell",
+      "definition": "HPC / Scientific Cell：用於 PDE、simulation 與 materials 的 HPC／科學 Cell 類型。",
+      "category": "IOEL",
+      "closed_loop_path": "意圖→意圖卡→見證/NO_DEAL→派工邊(Grant∩lease)→入帳四態(ERC)→接受/拒絕"
+    },
+    {
+      "sample_id": "CSA-1fa4a42049dcae",
+      "target_type": "contract",
+      "target": "IOEL",
+      "concept_id": "C11-e7374cbf9adf",
+      "canonical_name": "Re-entry/Resume",
+      "definition": "Re-entry/Resume 是僅在來源雜湊、TaskSpec 版本與權限等前提仍相符時,從 CP0 raw hash、CP1 child requirement count、CP2 conflict ledger、CP3 human decision 等檢查點重新進入的機制。",
+      "category": "IOEL",
+      "closed_loop_path": "派工→執行journal(attempt)→HANDOFF→checker→四態入帳→續跑/冷啟"
+    },
+    {
+      "sample_id": "CSA-217f375e235210",
+      "target_type": "contract",
+      "target": "CAME",
+      "concept_id": "C11-eb6e87a91fae",
+      "canonical_name": "公共投影帳冊池",
+      "definition": "公共投影帳冊池：將來源事件、receipt、claim boundary 與 target anchor 投影為可共享、可回放、可審計語意記憶層的帳冊池機制。",
+      "category": "CAME",
+      "closed_loop_path": "入帳→寫入閘(驗收+as-of/TTL)→記憶召回→組包(brief/memory pack)→派工 | 帳本/記憶→唯讀投影→名牌/觀測台→Owner 接受/拒絕"
+    },
+    {
+      "sample_id": "CSA-249be43a1f26f5",
+      "target_type": "contract",
+      "target": "LAFE",
+      "concept_id": "C11-42825cb273e4",
+      "canonical_name": "Checker",
+      "definition": "Checker：唯讀受測 snapshot、受信 test/oracle、讀回證據；不修改受測 subject 或凍結 oracle；不接受 model 自評代替獨立測試。",
+      "category": "LAFE",
+      "closed_loop_path": "派工→席位施工→checker 四分法→四態入帳→量測四數→升格/退場"
+    },
+    {
+      "sample_id": "CSA-27c5e5566e25f5",
+      "target_type": "contract",
+      "target": "IOEL",
+      "concept_id": "C11-d09be0ee82a7",
+      "canonical_name": "Teardown/Recovery",
+      "definition": "Teardown/Recovery 可銷毀 task-local state,但必須保留 receipt、evidence 與 LKG refs 以供追溯與恢復。",
+      "category": "IOEL",
+      "closed_loop_path": "派工→執行journal(attempt)→HANDOFF→checker→四態入帳→續跑/冷啟"
+    },
+    {
+      "sample_id": "CSA-285578b78dd4a9",
+      "target_type": "contract",
+      "target": "SPFR",
+      "concept_id": "C11-84e474be2319",
+      "canonical_name": "PUAF Product Projection",
+      "definition": "PUAF Product Projection 是 GENIE 下涵蓋 Inbox、Activity、Search 與 Context 的產品投影 UX。",
+      "category": "SPFR",
+      "closed_loop_path": "帳本/記憶→唯讀投影→名牌/觀測台→Owner 接受/拒絕"
+    },
+    {
+      "sample_id": "CSA-2dbc69d121031f",
+      "target_type": "contract",
+      "target": "SPFR",
+      "concept_id": "C11-74ba8fdbbaab",
+      "canonical_name": "可讀投影",
+      "definition": "可讀投影是須與可啟動成品明確區分的投影；可讀不等於可啟動。",
+      "category": "SPFR",
+      "closed_loop_path": "帳本/記憶→唯讀投影→名牌/觀測台→Owner 接受/拒絕"
+    },
+    {
+      "sample_id": "CSA-2df4c06c1963ef",
+      "target_type": "contract",
+      "target": "PAVE",
+      "concept_id": "C11-cda9a47dad8c",
+      "canonical_name": "Release State",
+      "definition": "Release State 將 semantic condition 對應至 runtime condition,並界定該狀態下允許的 claim。",
+      "category": "PAVE",
+      "closed_loop_path": "意圖→意圖卡→見證/NO_DEAL→派工邊(Grant∩lease)→入帳四態(ERC)→接受/拒絕"
+    },
+    {
+      "sample_id": "CSA-2e25fadb099470",
+      "target_type": "contract",
+      "target": "PAVE",
+      "concept_id": "C11-df00446b53c1",
+      "canonical_name": "Release Decision",
+      "definition": "Release Decision 是僅能在 IA PASS 下游作出的發布裁決,連結 release gatekeeper 角色、release readback 技能與 release workflow。",
+      "category": "PAVE",
+      "closed_loop_path": "意圖→意圖卡→見證/NO_DEAL→派工邊(Grant∩lease)→入帳四態(ERC)→接受/拒絕"
+    },
+    {
+      "sample_id": "CSA-30513092fb30c0",
+      "target_type": "contract",
+      "target": "IOEL",
+      "concept_id": "C11-4dfe0715615f",
+      "canonical_name": "External Provider Cell",
+      "definition": "External Provider Cell：使用 SaaS／cloud API 的外部供應者 Cell 類型。",
+      "category": "IOEL",
+      "closed_loop_path": "意圖→意圖卡→見證/NO_DEAL→派工邊(Grant∩lease)→入帳四態(ERC)→接受/拒絕"
+    },
+    {
+      "sample_id": "CSA-3170b1cfc4cbcb",
+      "target_type": "contract",
+      "target": "IOEL",
+      "concept_id": "C11-e1379d7124e4",
+      "canonical_name": "Idempotency Key",
+      "definition": "Idempotency Key 是本地用來 correlation 的鍵；只有當 provider profile 已證明 key 的 scope、retention 與 duplicate semantics 時，才能把它當作 true-retry 條件；其推導至少綁定 logical_effect_id + commit_generation + provider_account + operation；作為 schema 欄位時型別為 string 且必填（YES）。",
+      "category": "IOEL",
+      "closed_loop_path": "派工→執行journal(attempt)→HANDOFF→checker→四態入帳→續跑/冷啟 | 執行→未回報→UNKNOWN_EFFECT→對帳(Target Readback+Effect Receipt)→重試/結案"
+    },
+    {
+      "sample_id": "CSA-32bc002002d7db",
+      "target_type": "contract",
+      "target": "IOEL",
+      "concept_id": "C11-14ca969f0af6",
+      "canonical_name": "GENIE Cell",
+      "definition": "GENIE Cell：承載任務的 Cell 單元。",
+      "category": "IOEL",
+      "closed_loop_path": "意圖→意圖卡→見證/NO_DEAL→派工邊(Grant∩lease)→入帳四態(ERC)→接受/拒絕"
+    },
+    {
+      "sample_id": "CSA-36271a395211d7",
+      "target_type": "contract",
+      "target": "CAME",
+      "concept_id": "C11-9e30a8d88a03",
+      "canonical_name": "私有記憶",
+      "definition": "私有記憶：私有記憶不應預設共享。",
+      "category": "CAME",
+      "closed_loop_path": "入帳→寫入閘(驗收+as-of/TTL)→記憶召回→組包(brief/memory pack)→派工"
+    },
+    {
+      "sample_id": "CSA-3bc1b1cb6ee814",
+      "target_type": "contract",
+      "target": "PAVE",
+      "concept_id": "C11-2381c1404f58",
+      "canonical_name": "Release Readiness",
+      "definition": "Release Readiness 指正文、sidecars、manifest、checksums、ZIP 與 readback 均達到交付門檻,且不等同於 semantic strict pass。",
+      "category": "PAVE",
+      "closed_loop_path": "入帳→寫入閘(驗收+as-of/TTL)→記憶召回→組包(brief/memory pack)→派工 | 派工→席位施工→checker 四分法→四態入帳→量測四數→升格/退場 | 意圖→意圖卡→見證/NO_DEAL→派工邊(Grant∩lease)→入帳四態(ERC)→接受/拒絕"
+    },
+    {
+      "sample_id": "CSA-3cc3fef5d28b23",
+      "target_type": "contract",
+      "target": "SPFR",
+      "concept_id": "C11-db6adc3ebbb1",
+      "canonical_name": "公開投影",
+      "definition": "公開投影：將 SWOF GENIE 的真實進化投影為 GENIE.md 公開視圖,而不以該投影取代產品真值的機制。",
+      "category": "SPFR",
+      "closed_loop_path": "帳本/記憶→唯讀投影→名牌/觀測台→Owner 接受/拒絕"
+    },
+    {
+      "sample_id": "CSA-3e8a1ec088f22c",
+      "target_type": "contract",
+      "target": "IOEL",
+      "concept_id": "C11-e3abdc36ecbc",
+      "canonical_name": "RecoveryPlan",
+      "definition": "RecoveryPlan 是涵蓋 RTO、RPO、LKG、restore path 與 validation 的復原計畫,狀態依 READY→TRIGGERED→RESTORED→VERIFIED 流轉,缺少 LKG 或還原後驗證即判 FAIL。",
+      "category": "IOEL",
+      "closed_loop_path": "派工→執行journal(attempt)→HANDOFF→checker→四態入帳→續跑/冷啟"
+    },
+    {
+      "sample_id": "CSA-3f58cfe68ecbff",
+      "target_type": "contract",
+      "target": "IOEL",
+      "concept_id": "C11-42893e1f8a9b",
+      "canonical_name": "Recovery / Readback",
+      "definition": "Recovery / Readback 是從第一個變更的 dependency 起重新 refresh 並 restart 的復原讀回機制。",
+      "category": "IOEL",
+      "closed_loop_path": "派工→執行journal(attempt)→HANDOFF→checker→四態入帳→續跑/冷啟"
+    },
+    {
+      "sample_id": "CSA-402a973cf82fac",
+      "target_type": "contract",
+      "target": "CAME",
+      "concept_id": "C11-82f065a1d302",
+      "canonical_name": "Memory Poisoning",
+      "definition": "Memory Poisoning 是記憶遭污染而影響正式狀態的風險,透過 provenance、ACL 與候選升格機制加以限制。",
+      "category": "CAME",
+      "closed_loop_path": "入帳→寫入閘(驗收+as-of/TTL)→記憶召回→組包(brief/memory pack)→派工 | 派工→席位施工→checker 四分法→四態入帳→量測四數→升格/退場 | 候選→獨立驗收(≠Maker/Checker/Owner)→資格分離→升格/退場→基線新版本"
+    },
+    {
+      "sample_id": "CSA-404466e39ad78b",
+      "target_type": "contract",
+      "target": "CAME",
+      "concept_id": "C11-dad3cfc42589",
+      "canonical_name": "Semantic World Sidecar",
+      "definition": "Semantic World Sidecar 是維護本地世界狀態、語義表示、關係、latent prediction 與 context continuity 的旁掛元件。",
+      "category": "CAME",
+      "closed_loop_path": "派工→席位施工→checker 四分法→四態入帳→量測四數→升格/退場"
+    },
+    {
+      "sample_id": "CSA-404ee16030b2a9",
+      "target_type": "contract",
+      "target": "SPFR",
+      "concept_id": "C11-1523c17c8539",
+      "canonical_name": "Decision-Support Projections",
+      "definition": "Decision-Support Projections：decision-support projections；任何 hard veto（rights／security／qualification／effect ceiling）由原 owner 執行。",
+      "category": "SPFR",
+      "closed_loop_path": "帳本/記憶→唯讀投影→名牌/觀測台→Owner 接受/拒絕 | 候選→獨立驗收(≠Maker/Checker/Owner)→資格分離→升格/退場→基線新版本"
+    },
+    {
+      "sample_id": "CSA-416264494f37f9",
+      "target_type": "contract",
+      "target": "PAVE",
+      "concept_id": "C11-b769adeb02ca",
+      "canonical_name": "Release FAIL_CLOSED",
+      "definition": "Release FAIL_CLOSED：independent DOC-44/TQAEP not run 時 release FAIL_CLOSED 並以 independent subject-bound verdict 把關。",
+      "category": "PAVE",
+      "closed_loop_path": "意圖→意圖卡→見證/NO_DEAL→派工邊(Grant∩lease)→入帳四態(ERC)→接受/拒絕 | 意圖卡→Grant 交集→兩攔截點(表格+CEL)→Permit 放行/拒絕→執行→Effect Receipt"
+    },
+    {
+      "sample_id": "CSA-4455f701e0d030",
+      "target_type": "contract",
+      "target": "IOEL",
+      "concept_id": "C11-eae8f8414719",
+      "canonical_name": "Idempotency / Replay",
+      "definition": "Idempotency / Replay：task/message/artifact 按 remote id + generation 去重;stream/resubscribe 只重建 remote observation,cancel/completion race 兩者皆保留 provenance,且不把 cancel ACK 解讀成 rollback。",
+      "category": "IOEL",
+      "closed_loop_path": "入帳→寫入閘(驗收+as-of/TTL)→記憶召回→組包(brief/memory pack)→派工 | 派工→執行journal(attempt)→HANDOFF→checker→四態入帳→續跑/冷啟 | 意圖→意圖卡→見證/NO_DEAL→派工邊(Grant∩lease)→入帳四態(ERC)→接受/拒絕"
+    },
+    {
+      "sample_id": "CSA-45073b22be168d",
+      "target_type": "contract",
+      "target": "CAME",
+      "concept_id": "C11-45a4524bf2fa",
+      "canonical_name": "六維語意傳輸記憶協議",
+      "definition": "六維語意傳輸記憶協議（6D-STP-Memory｜Six-Dimensional Semantic Teleportation Memory Protocol）：把記憶壓縮成可驗證、可授權、可重建、可合併、可撤回的語意記憶膠囊，透過六維治理向量完成快速路由、權限裁決、摘要傳輸、目標端重建與記憶合併的協議契約。",
+      "category": "CAME",
+      "closed_loop_path": "入帳→寫入閘(驗收+as-of/TTL)→記憶召回→組包(brief/memory pack)→派工"
+    },
+    {
+      "sample_id": "CSA-452238bbd331c2",
+      "target_type": "contract",
+      "target": "IOEL",
+      "concept_id": "C11-f9c116a36b87",
+      "canonical_name": "Cleanup / Recovery",
+      "definition": "Cleanup / Recovery：invalidate experiment、preserve raw evidence。",
+      "category": "IOEL",
+      "closed_loop_path": "派工→執行journal(attempt)→HANDOFF→checker→四態入帳→續跑/冷啟"
+    },
+    {
+      "sample_id": "CSA-45cd98c5378f4f",
+      "target_type": "contract",
+      "target": "CAME",
+      "concept_id": "C11-b133245876ae",
+      "canonical_name": "Memory Gate",
+      "definition": "記憶閘門(Memory Gate)透過 classifier 與 rule engine 控制記憶的讀取與寫入。",
+      "category": "CAME",
+      "closed_loop_path": "入帳→寫入閘(驗收+as-of/TTL)→記憶召回→組包(brief/memory pack)→派工"
+    },
+    {
+      "sample_id": "CSA-47275d9a36d02e",
+      "target_type": "contract",
+      "target": "CAME",
+      "concept_id": "C11-cdb87f897d9b",
+      "canonical_name": "CAME",
+      "definition": "CAME（Context-Atlas-Memory-Engine，GBRAIN 資料腦技術實現）：記憶面；五層（封存／釘選／圖冊／分流／邊界）、引擎選型、寫入閘、provenance／到期、RCA 三型、召回量測、manifest；不派工、不判完成；單向引用帳本禁雙寫。",
+      "category": "CAME",
+      "closed_loop_path": "入帳→寫入閘(驗收+as-of/TTL)→記憶召回→組包(brief/memory pack)→派工"
+    },
+    {
+      "sample_id": "CSA-4798349530dd99",
+      "target_type": "contract",
+      "target": "PAVE",
+      "concept_id": "C11-d2675b9a72a4",
+      "canonical_name": "Grant",
+      "definition": "Grant 是 K0/Bridge Authorization 的授權授予機制。",
+      "category": "PAVE",
+      "closed_loop_path": "意圖→意圖卡→見證/NO_DEAL→派工邊(Grant∩lease)→入帳四態(ERC)→接受/拒絕"
+    },
+    {
+      "sample_id": "CSA-4b8aa14e8b5b34",
+      "target_type": "contract",
+      "target": "IOEL",
+      "concept_id": "C11-f39abc45e521",
+      "canonical_name": "Handoff Target",
+      "definition": "Handoff Target：明確指定下一個消費者（explicit next consumer），且不隱含任何額外權限（no implicit permission）。",
+      "category": "IOEL",
+      "closed_loop_path": "派工→執行journal(attempt)→HANDOFF→checker→四態入帳→續跑/冷啟"
+    },
+    {
+      "sample_id": "CSA-4df661b585d4e6",
+      "target_type": "contract",
+      "target": "PAVE",
+      "concept_id": "C11-44161faaad9f",
+      "canonical_name": "Release Provenance Absent",
+      "definition": "Release Provenance Absent：release provenance absent 時狀態為 NOT_RELEASED、不得把 local artifact 當作 release。",
+      "category": "PAVE",
+      "closed_loop_path": "入帳→寫入閘(驗收+as-of/TTL)→記憶召回→組包(brief/memory pack)→派工 | 意圖→意圖卡→見證/NO_DEAL→派工邊(Grant∩lease)→入帳四態(ERC)→接受/拒絕"
+    },
+    {
+      "sample_id": "CSA-4f75c30205d51d",
+      "target_type": "contract",
+      "target": "CAME",
+      "concept_id": "C11-4ddc38c258d1",
+      "canonical_name": "PatternClusterCandidate",
+      "definition": "PatternClusterCandidate 經 evolution analyzer 與 replay evaluator 評估,狀態由 CANDIDATE 轉為 MECHANISM_CHECKED 或 REJECTED;缺乏足夠獨立案例時不得形成 recipe。",
+      "category": "CAME",
+      "closed_loop_path": "意圖→意圖卡→見證/NO_DEAL→派工邊(Grant∩lease)→入帳四態(ERC)→接受/拒絕"
+    },
+    {
+      "sample_id": "CSA-4f8185dc8e284f",
+      "target_type": "contract",
+      "target": "SPFR",
+      "concept_id": "C11-807cde4f6787",
+      "canonical_name": "Read-Only Projection",
+      "definition": "Read-Only Projection：SBB local lookup 是 read-only projection；SBB owns NO registry writer（不能成為寫入權威）。",
+      "category": "SPFR",
+      "closed_loop_path": "帳本/記憶→唯讀投影→名牌/觀測台→Owner 接受/拒絕"
+    },
+    {
+      "sample_id": "CSA-4fa4e3c0a0451b",
+      "target_type": "contract",
+      "target": "SPFR",
+      "concept_id": "C11-6993895df69c",
+      "canonical_name": "投影包 Manifest 規則",
+      "definition": "投影包 Manifest 規則：每個投影包必須帶 manifest。",
+      "category": "SPFR",
+      "closed_loop_path": "入帳→寫入閘(驗收+as-of/TTL)→記憶召回→組包(brief/memory pack)→派工 | 帳本/記憶→唯讀投影→名牌/觀測台→Owner 接受/拒絕"
+    },
+    {
+      "sample_id": "CSA-5064f78f27289d",
+      "target_type": "contract",
+      "target": "IOEL",
+      "concept_id": "C11-2401ba69df46",
+      "canonical_name": "Edge / Embodied Cell",
+      "definition": "Edge / Embodied Cell：用於 robot、mobile 與 factory 的邊緣／具身 Cell 類型。",
+      "category": "IOEL",
+      "closed_loop_path": "意圖→意圖卡→見證/NO_DEAL→派工邊(Grant∩lease)→入帳四態(ERC)→接受/拒絕"
+    },
+    {
+      "sample_id": "CSA-5135ee5e8110bf",
+      "target_type": "contract",
+      "target": "IOEL",
+      "concept_id": "C11-cab1603c9c38",
+      "canonical_name": "Protocol 介面契約",
+      "definition": "Protocol 介面契約：介面協議須涵蓋 version negotiation、identity/auth、timeout/retry/idempotency、error mapping、receipt 與 adapter exit。",
+      "category": "IOEL",
+      "closed_loop_path": "派工→執行journal(attempt)→HANDOFF→checker→四態入帳→續跑/冷啟 | 執行→未回報→UNKNOWN_EFFECT→對帳(Target Readback+Effect Receipt)→重試/結案"
+    },
+    {
+      "sample_id": "CSA-529ee20f00ee21",
+      "target_type": "contract",
+      "target": "CAME",
+      "concept_id": "C11-93b03991996f",
+      "canonical_name": "Memory Object",
+      "definition": "Memory Object 是帶有 schema 與 lifecycle metadata 的記憶治理單元,不是裸文本。",
+      "category": "CAME",
+      "closed_loop_path": "入帳→寫入閘(驗收+as-of/TTL)→記憶召回→組包(brief/memory pack)→派工"
+    },
+    {
+      "sample_id": "CSA-556842867e1a4a",
+      "target_type": "contract",
+      "target": "SPFR",
+      "concept_id": "C11-5a05bfeabaa1",
+      "canonical_name": "ResearchCard",
+      "definition": "ResearchCard 是 Portfolio presentation projection；採 anti-hype Top-N candidate surface 面向 professional user；不得以 internal debate or unverified「revolutionary」label 作為內容。",
+      "category": "SPFR",
+      "closed_loop_path": "派工→席位施工→checker 四分法→四態入帳→量測四數→升格/退場 | 帳本/記憶→唯讀投影→名牌/觀測台→Owner 接受/拒絕"
+    },
+    {
+      "sample_id": "CSA-5a6998c41b38a5",
+      "target_type": "contract",
+      "target": "PAVE",
+      "concept_id": "C11-9a59fc4926c5",
+      "canonical_name": "Status Overclaim(狀態過度宣稱)",
+      "definition": "Status Overclaim(狀態過度宣稱)：Status Overclaim 指把 package、runtime、evidence、body 等不同 status 混成 PASS;應由 status prerequisite validator 偵測,以避免錯誤發布、假 replacement 與審計失真。",
+      "category": "PAVE",
+      "closed_loop_path": "意圖→意圖卡→見證/NO_DEAL→派工邊(Grant∩lease)→入帳四態(ERC)→接受/拒絕"
+    },
+    {
+      "sample_id": "CSA-5a8444c931b2b7",
+      "target_type": "contract",
+      "target": "CAME",
+      "concept_id": "C11-711c0ee36041",
+      "canonical_name": "Provenance Laundering(來源洗白)",
+      "definition": "Provenance Laundering（來源洗白）：provenance laundering 為 High 風險；attestation verification ≠ acceptance。",
+      "category": "CAME",
+      "closed_loop_path": "入帳→寫入閘(驗收+as-of/TTL)→記憶召回→組包(brief/memory pack)→派工"
+    },
+    {
+      "sample_id": "CSA-5dbc2b33e96ab6",
+      "target_type": "contract",
+      "target": "IOEL",
+      "concept_id": "C11-8de5385d1873",
+      "canonical_name": "Retry / Idempotency",
+      "definition": "Retry/Idempotency 規定 metadata/probe read 可重試,但 effectful tool 不得以 probe retry 繞過 effect fence。",
+      "category": "IOEL",
+      "closed_loop_path": "派工→執行journal(attempt)→HANDOFF→checker→四態入帳→續跑/冷啟 | 執行→未回報→UNKNOWN_EFFECT→對帳(Target Readback+Effect Receipt)→重試/結案"
+    },
+    {
+      "sample_id": "CSA-62f2e9e746c490",
+      "target_type": "contract",
+      "target": "CAME",
+      "concept_id": "C11-d54157f12051",
+      "canonical_name": "Memory Provider",
+      "definition": "Memory Provider 是 SWNDF 的記憶介面。",
+      "category": "CAME",
+      "closed_loop_path": "入帳→寫入閘(驗收+as-of/TTL)→記憶召回→組包(brief/memory pack)→派工"
+    },
+    {
+      "sample_id": "CSA-63e46c47434a42",
+      "target_type": "contract",
+      "target": "PAVE",
+      "concept_id": "C11-989b94c725c5",
+      "canonical_name": "Lease",
+      "definition": "Lease 是賦予受控有效期限之執行權的租約機制。",
+      "category": "PAVE",
+      "closed_loop_path": "意圖→意圖卡→見證/NO_DEAL→派工邊(Grant∩lease)→入帳四態(ERC)→接受/拒絕"
+    },
+    {
+      "sample_id": "CSA-657a5e32fed5e1",
+      "target_type": "contract",
+      "target": "PAVE",
+      "concept_id": "C11-ade56df98840",
+      "canonical_name": "Self-accept/self-release",
+      "definition": "Self-accept/Self-release：FORBIDDEN 行為、FORBIDDEN to impersonate Human，應予 DENY。",
+      "category": "PAVE",
+      "closed_loop_path": "意圖→意圖卡→見證/NO_DEAL→派工邊(Grant∩lease)→入帳四態(ERC)→接受/拒絕"
+    },
+    {
+      "sample_id": "CSA-65ae0e241282ba",
+      "target_type": "contract",
+      "target": "SPFR",
+      "concept_id": "C11-77f84da2d600",
+      "canonical_name": "Required Product Projections",
+      "definition": "Required Product Projections：Program baseline／FULL_SYSTEM_DEVELOPMENT_PROFILE／source+owner projections。",
+      "category": "SPFR",
+      "closed_loop_path": "帳本/記憶→唯讀投影→名牌/觀測台→Owner 接受/拒絕"
+    },
+    {
+      "sample_id": "CSA-66b1ace0cbe416",
+      "target_type": "contract",
+      "target": "PAVE",
+      "concept_id": "C11-ff8821e21a17",
+      "canonical_name": "External.Release",
+      "definition": "External.Release：代表外部已接受之精確營運身分（exact externally accepted operational identity）的發布概念。",
+      "category": "PAVE",
+      "closed_loop_path": "意圖→意圖卡→見證/NO_DEAL→派工邊(Grant∩lease)→入帳四態(ERC)→接受/拒絕"
+    },
+    {
+      "sample_id": "CSA-675005ecdf4fa1",
+      "target_type": "contract",
+      "target": "IOEL",
+      "concept_id": "C11-ea43607afea0",
+      "canonical_name": "CPU / Analytical Cell",
+      "definition": "CPU / Analytical Cell：承載 tabular、statistical 與 light ML 工作負載的能力單元類型。",
+      "category": "IOEL",
+      "closed_loop_path": "意圖→意圖卡→見證/NO_DEAL→派工邊(Grant∩lease)→入帳四態(ERC)→接受/拒絕"
+    },
+    {
+      "sample_id": "CSA-68edd988e91fe0",
+      "target_type": "contract",
+      "target": "CAME",
+      "concept_id": "C11-9db73af24260",
+      "canonical_name": "T3 Memory",
+      "definition": "T3 Memory 是包含 working、episodic、semantic、procedural、shared 五類記憶的層級,由 scoped memory writer 寫入。",
+      "category": "CAME",
+      "closed_loop_path": "入帳→寫入閘(驗收+as-of/TTL)→記憶召回→組包(brief/memory pack)→派工"
+    },
+    {
+      "sample_id": "CSA-6b694d73a75829",
+      "target_type": "contract",
+      "target": "IOEL",
+      "concept_id": "C11-d90edfeee1c3",
+      "canonical_name": "CROSS_SESSION_HANDOFF/2",
+      "definition": "CROSS_SESSION_HANDOFF/2：BP-03／BP-06 的跨工作階段交接契約以 os://command 執行並採 ACTIVE_WITH_OWNER_REMAP 狀態。",
+      "category": "IOEL",
+      "closed_loop_path": "派工→執行journal(attempt)→HANDOFF→checker→四態入帳→續跑/冷啟"
+    },
+    {
+      "sample_id": "CSA-6e7f7f5259952f",
+      "target_type": "contract",
+      "target": "PAVE",
+      "concept_id": "C11-6697ea7b0779",
+      "canonical_name": "驗收條件與派工契約",
+      "definition": "驗收條件與派工契約：將需求釐清、設計與 SPEC 轉為可驗收條件及施工派工約束的契約機制。",
+      "category": "PAVE",
+      "closed_loop_path": "派工→席位施工→checker 四分法→四態入帳→量測四數→升格/退場"
+    },
+    {
+      "sample_id": "CSA-6ef7c1d0f2b7e6",
+      "target_type": "contract",
+      "target": "SPFR",
+      "concept_id": "C11-e6a86e87c280",
+      "canonical_name": "Projection Stale(投影陳舊)",
+      "definition": "Projection Stale（投影陳舊）：投影 stale 時須 invalidate／refresh；不得把 stale rights 當作 authorization；並 rebuild projection。",
+      "category": "SPFR",
+      "closed_loop_path": "帳本/記憶→唯讀投影→名牌/觀測台→Owner 接受/拒絕"
+    },
+    {
+      "sample_id": "CSA-709fdff49d55ff",
+      "target_type": "contract",
+      "target": "SPFR",
+      "concept_id": "C11-51d83e47b318",
+      "canonical_name": "投影帳本",
+      "definition": "投影帳本：以 append-only 方式記錄投影世代、新鮮度與失效狀態,並支援重建投影的帳本平台機制。",
+      "category": "SPFR",
+      "closed_loop_path": "帳本/記憶→唯讀投影→名牌/觀測台→Owner 接受/拒絕"
+    },
+    {
+      "sample_id": "CSA-7204ec0d5fb35e",
+      "target_type": "contract",
+      "target": "PAVE",
+      "concept_id": "C11-bc5edf81912d",
+      "canonical_name": "No Overclaim",
+      "definition": "No overclaim 要求:本文件生成不等於 runtime、provider certification、production 或 replacement。",
+      "category": "PAVE",
+      "closed_loop_path": "意圖→意圖卡→見證/NO_DEAL→派工邊(Grant∩lease)→入帳四態(ERC)→接受/拒絕"
+    },
+    {
+      "sample_id": "CSA-778acb7dee8ab2",
+      "target_type": "contract",
+      "target": "PAVE",
+      "concept_id": "C11-51b3e58f6f9a",
+      "canonical_name": "Release Gatekeeper",
+      "definition": "Release Gatekeeper 是負責處理 release accepted digest 並修改 acceptance verdict 的發布閘門角色。",
+      "category": "PAVE",
+      "closed_loop_path": "意圖→意圖卡→見證/NO_DEAL→派工邊(Grant∩lease)→入帳四態(ERC)→接受/拒絕"
+    },
+    {
+      "sample_id": "CSA-788bee58310121",
+      "target_type": "contract",
+      "target": "PAVE",
+      "concept_id": "C11-4401321368b8",
+      "canonical_name": "Engineering Projection(工程投影)",
+      "definition": "Engineering Projection(工程投影)：Engineering Projection 將來源內容轉成可操作的流程、表格、規則與驗收,同時保留來源原義與審計可追溯性。",
+      "category": "PAVE",
+      "closed_loop_path": "帳本/記憶→唯讀投影→名牌/觀測台→Owner 接受/拒絕"
+    },
+    {
+      "sample_id": "CSA-792ffd19eab870",
+      "target_type": "contract",
+      "target": "CAME",
+      "concept_id": "C11-59f8f7cdc7f1",
+      "canonical_name": "記憶引擎",
+      "definition": "記憶引擎：負責記憶能力（Canonical Admission、Revocation、Grounding、Context Hydration）的引擎；SWOF 傾向直接採用成熟 Memory 功能，而非重新發明記憶引擎。",
+      "category": "CAME",
+      "closed_loop_path": "入帳→寫入閘(驗收+as-of/TTL)→記憶召回→組包(brief/memory pack)→派工"
+    },
+    {
+      "sample_id": "CSA-7a62d5b9cfd0ea",
+      "target_type": "contract",
+      "target": "SPFR",
+      "concept_id": "C11-8cee93ec5393",
+      "canonical_name": "ProjectionContract",
+      "definition": "ProjectionContract 讓 RAG、UI、cache 與 model context 從一開始就被限制為 derived view。",
+      "category": "SPFR",
+      "closed_loop_path": "帳本/記憶→唯讀投影→名牌/觀測台→Owner 接受/拒絕"
+    },
+    {
+      "sample_id": "CSA-7b8e74ca8fe47e",
+      "target_type": "contract",
+      "target": "LAFE",
+      "concept_id": "C11-89500de7630f",
+      "canonical_name": "TQAEP Checker",
+      "definition": "TQAEP Checker 以獨立證據、oracle 結果與驗收判定執行檢查,禁止 builder 自評或擅自修改工作。",
+      "category": "LAFE",
+      "closed_loop_path": "派工→席位施工→checker 四分法→四態入帳→量測四數→升格/退場 | 意圖卡→Grant 交集→兩攔截點(表格+CEL)→Permit 放行/拒絕→執行→Effect Receipt"
+    },
+    {
+      "sample_id": "CSA-7cc5fb1cc4693a",
+      "target_type": "contract",
+      "target": "CAME",
+      "concept_id": "C11-1dedee374a73",
+      "canonical_name": "Working Memory(工作記憶)",
+      "definition": "Working Memory(工作記憶)：Working Memory 是受任務/mission 範圍約束且容量有界的工作記憶。",
+      "category": "CAME",
+      "closed_loop_path": "入帳→寫入閘(驗收+as-of/TTL)→記憶召回→組包(brief/memory pack)→派工"
+    },
+    {
+      "sample_id": "CSA-7dcf0c4e1e4c01",
+      "target_type": "contract",
+      "target": "CAME",
+      "concept_id": "C11-26a58fd93b79",
+      "canonical_name": "Data Brain / Memory",
+      "definition": "Data Brain / Memory：直接消費既有 Session Search 與 Memory Provider,同時保留 SWOF Source/Typed Memory 正式所有權的資料腦/記憶整合邊界。",
+      "category": "CAME",
+      "closed_loop_path": "入帳→寫入閘(驗收+as-of/TTL)→記憶召回→組包(brief/memory pack)→派工"
+    },
+    {
+      "sample_id": "CSA-7e1b08678a5ab7",
+      "target_type": "contract",
+      "target": "IOEL",
+      "concept_id": "C11-9b70674e8556",
+      "canonical_name": "Recovery / Cleanup",
+      "definition": "Recovery / Cleanup 是復原時執行 explicit account selection/rebind 並清理 stale binding 的機制。",
+      "category": "IOEL",
+      "closed_loop_path": "派工→執行journal(attempt)→HANDOFF→checker→四態入帳→續跑/冷啟 | 母胞腔 Grant∩Scope→子胞腔授權衰減(≤母∩作用域)→Permit 核對→執行→收據"
+    },
+    {
+      "sample_id": "CSA-8011bfbe5647aa",
+      "target_type": "contract",
+      "target": "PAVE",
+      "concept_id": "C11-e57364b8cee7",
+      "canonical_name": "Runtime Overclaim",
+      "definition": "Runtime Overclaim 是文檔 pass 被誤當成進化圈 pass 的過度宣稱。",
+      "category": "PAVE",
+      "closed_loop_path": "意圖→意圖卡→見證/NO_DEAL→派工邊(Grant∩lease)→入帳四態(ERC)→接受/拒絕"
+    },
+    {
+      "sample_id": "CSA-81e4a215327ee6",
+      "target_type": "contract",
+      "target": "PAVE",
+      "concept_id": "C11-78301f7c1a67",
+      "canonical_name": "Grant ID",
+      "definition": "Grant ID 是以 opaque ID 表示且必要的授權識別,用於唯一標識一筆 grant。",
+      "category": "PAVE",
+      "closed_loop_path": "意圖→意圖卡→見證/NO_DEAL→派工邊(Grant∩lease)→入帳四態(ERC)→接受/拒絕"
+    },
+    {
+      "sample_id": "CSA-8387b72c1bcd0a",
+      "target_type": "contract",
+      "target": "PAVE",
+      "concept_id": "C11-42bbd7ffff64",
+      "canonical_name": "禁止自做自驗自 release",
+      "definition": "禁止自做自驗自 release：以權威分離與 SoD 禁止同一角色自行實作、自行驗收並自行 release 的控制。",
+      "category": "PAVE",
+      "closed_loop_path": "意圖→意圖卡→見證/NO_DEAL→派工邊(Grant∩lease)→入帳四態(ERC)→接受/拒絕"
+    },
+    {
+      "sample_id": "CSA-83b0792f541d8f",
+      "target_type": "contract",
+      "target": "IOEL",
+      "concept_id": "C11-460c7dac0306",
+      "canonical_name": "Cross-Zone Handoff",
+      "definition": "Cross-Zone Handoff：跨區傳遞 Mission、Context 與 WorkOrder 的交接機制。",
+      "category": "IOEL",
+      "closed_loop_path": "派工→執行journal(attempt)→HANDOFF→checker→四態入帳→續跑/冷啟"
+    },
+    {
+      "sample_id": "CSA-83e6764ff2b1b4",
+      "target_type": "contract",
+      "target": "PAVE",
+      "concept_id": "C11-bcd905eb4502",
+      "canonical_name": "Release Workflow/Action Pin",
+      "definition": "Release Workflow/Action Pin 以固定的 release workflow 與 action 版本作為 release provenance,並納入 B10 與 GRP09 發布檢查。",
+      "category": "PAVE",
+      "closed_loop_path": "入帳→寫入閘(驗收+as-of/TTL)→記憶召回→組包(brief/memory pack)→派工 | 意圖→意圖卡→見證/NO_DEAL→派工邊(Grant∩lease)→入帳四態(ERC)→接受/拒絕"
+    },
+    {
+      "sample_id": "CSA-84e8e0c2a3a43f",
+      "target_type": "contract",
+      "target": "IOEL",
+      "concept_id": "C11-a4bede565bd1",
+      "canonical_name": "IOEL",
+      "definition": "IOEL（Interaction–Orchestration–Execution, Ledger-governed）：身體面；三層骨架（L1 總管接待／L2 JIT 副房殼零權限／L3 工作房施工）、層間契約、HANDOFF、殼輪替冷啟、排程與自維護執行；不判完成、不定政策、不擁有各件引擎選型。",
+      "category": "IOEL",
+      "closed_loop_path": "派工→執行journal(attempt)→HANDOFF→checker→四態入帳→續跑/冷啟"
+    },
+    {
+      "sample_id": "CSA-85249cc9ad94f1",
+      "target_type": "contract",
+      "target": "PAVE",
+      "concept_id": "C11-3844598eee6e",
+      "canonical_name": "SBOM / Provenance",
+      "definition": "SBOM/Provenance 以 CycloneDX/SLSA 投影及原生 dependency manifest/checksum 表達供應鏈證據,且仍須確認 dependency identity、license 與 security。",
+      "category": "PAVE",
+      "closed_loop_path": "入帳→寫入閘(驗收+as-of/TTL)→記憶召回→組包(brief/memory pack)→派工 | 帳本/記憶→唯讀投影→名牌/觀測台→Owner 接受/拒絕"
+    },
+    {
+      "sample_id": "CSA-86ae3858927def",
+      "target_type": "contract",
+      "target": "CAME",
+      "concept_id": "C11-176ca5789d9a",
+      "canonical_name": "FTS5",
+      "definition": "FTS5：SWNF 最新藍圖採用的 SQLite 全文檢索索引元件，與 SQLite、Git、受控檔案及按需 Ontology 同列；外部記憶系統視為可替換的檢索／記憶供應者。",
+      "category": "CAME",
+      "closed_loop_path": "入帳→寫入閘(驗收+as-of/TTL)→記憶召回→組包(brief/memory pack)→派工"
+    },
+    {
+      "sample_id": "CSA-885837c3b37c9e",
+      "target_type": "contract",
+      "target": "PAVE",
+      "concept_id": "C11-dff213645ab0",
+      "canonical_name": "Release Requested(release.requested)",
+      "definition": "Release Requested（release.requested）：BP-07／caller 向 RELEASE_DECISION 提出的 input；所有 gates 必須對應 exact SHA，否則 block。",
+      "category": "PAVE",
+      "closed_loop_path": "意圖→意圖卡→見證/NO_DEAL→派工邊(Grant∩lease)→入帳四態(ERC)→接受/拒絕"
+    },
+    {
+      "sample_id": "CSA-8a8f8b35b73ab8",
+      "target_type": "contract",
+      "target": "LAFE",
+      "concept_id": "C11-b5bfd4d41b84",
+      "canonical_name": "研究/路由進化引擎",
+      "definition": "研究/路由進化引擎：當桌面執行底盤遇到未知 App、操作、失敗路徑或新工具時,由 FAR 承擔研究探索與路由進化的引擎機制。",
+      "category": "LAFE",
+      "closed_loop_path": "派工→席位施工→checker 四分法→四態入帳→量測四數→升格/退場"
+    },
+    {
+      "sample_id": "CSA-8bed911fbccadd",
+      "target_type": "contract",
+      "target": "PAVE",
+      "concept_id": "C11-4ce81956a5c1",
+      "canonical_name": "Semantic Overclaim(語意過度宣稱)",
+      "definition": "Semantic Overclaim(語意過度宣稱)：Semantic Overclaim 指把 package pass 誤當成 replacement pass 的語意錯誤,須由 status table 與 final_status 檢出。",
+      "category": "PAVE",
+      "closed_loop_path": "意圖→意圖卡→見證/NO_DEAL→派工邊(Grant∩lease)→入帳四態(ERC)→接受/拒絕"
+    },
+    {
+      "sample_id": "CSA-8c7ceaecacd7ee",
+      "target_type": "contract",
+      "target": "SPFR",
+      "concept_id": "C11-41e17ee1e27f",
+      "canonical_name": "Output 只能投影",
+      "definition": "任何 MSC output 只能投影 current owner truth,不得建立第二 authority 或 runtime。",
+      "category": "SPFR",
+      "closed_loop_path": "帳本/記憶→唯讀投影→名牌/觀測台→Owner 接受/拒絕 | 母胞腔 Grant∩Scope→子胞腔授權衰減(≤母∩作用域)→Permit 核對→執行→收據"
+    },
+    {
+      "sample_id": "CSA-8db4458e195446",
+      "target_type": "contract",
+      "target": "CAME",
+      "concept_id": "C11-077e849f0206",
+      "canonical_name": "共享降權能力投影",
+      "definition": "共享降權能力投影：公共記憶池僅共享經降權、脫敏、可驗證且可重用之證據投影,而非暴露原始敏感資料的機制。",
+      "category": "CAME",
+      "closed_loop_path": "入帳→寫入閘(驗收+as-of/TTL)→記憶召回→組包(brief/memory pack)→派工 | 帳本/記憶→唯讀投影→名牌/觀測台→Owner 接受/拒絕"
+    },
+    {
+      "sample_id": "CSA-8e10862e8535ee",
+      "target_type": "contract",
+      "target": "CAME",
+      "concept_id": "C11-10a093c863b7",
+      "canonical_name": "Provenance Missing(來源缺失)",
+      "definition": "Provenance Missing(來源缺失)：Provenance Missing 指 active truth 缺少 provenance;此狀態必須進入 QUARANTINE。",
+      "category": "CAME",
+      "closed_loop_path": "入帳→寫入閘(驗收+as-of/TTL)→記憶召回→組包(brief/memory pack)→派工"
+    },
+    {
+      "sample_id": "CSA-912244ae7c6bc3",
+      "target_type": "contract",
+      "target": "IOEL",
+      "concept_id": "C11-a9b370937ea9",
+      "canonical_name": "Retry Rule",
+      "definition": "Retry Rule：retry only after missing／ambiguous fields are supplied or canonical context changes。",
+      "category": "IOEL",
+      "closed_loop_path": "派工→執行journal(attempt)→HANDOFF→checker→四態入帳→續跑/冷啟"
+    },
+    {
+      "sample_id": "CSA-93528105f80376",
+      "target_type": "contract",
+      "target": "IOEL",
+      "concept_id": "C11-167a5512f3ed",
+      "canonical_name": "Recover",
+      "definition": "Recover 是 incident flow 的復原階段;實際流程須依序執行,先由 Detect 將 signal 綁定至 exact model/policy/provider/runtime/version 以保留歸因,再由 Contain 執行立即圍堵。",
+      "category": "IOEL",
+      "closed_loop_path": "派工→執行journal(attempt)→HANDOFF→checker→四態入帳→續跑/冷啟"
+    },
+    {
+      "sample_id": "CSA-94784722315b59",
+      "target_type": "contract",
+      "target": "PAVE",
+      "concept_id": "C11-9cf8f705367d",
+      "canonical_name": "Delegation Grant",
+      "definition": "Delegation Grant：界定 scope、nonce、expiry、revocation 與 least privilege 的委派授權,且不等同支付 mandate 或 legal mandate finality。",
+      "category": "PAVE",
+      "closed_loop_path": "意圖→意圖卡→見證/NO_DEAL→派工邊(Grant∩lease)→入帳四態(ERC)→接受/拒絕"
+    },
+    {
+      "sample_id": "CSA-94dea90e12a23a",
+      "target_type": "contract",
+      "target": "PAVE",
+      "concept_id": "C11-d822c6819c39",
+      "canonical_name": "CEL",
+      "definition": "CEL：與表格規則共同構成 PAVE 唯一執法面（表格＋CEL）的政策表達式能力。",
+      "category": "PAVE",
+      "closed_loop_path": "意圖→意圖卡→見證/NO_DEAL→派工邊(Grant∩lease)→入帳四態(ERC)→接受/拒絕"
+    },
+    {
+      "sample_id": "CSA-96e91ad7e27347",
+      "target_type": "contract",
+      "target": "CAME",
+      "concept_id": "C11-28ec5e03daee",
+      "canonical_name": "Agent Memory",
+      "definition": "Agent Memory 是記憶引擎中以 SWNDF/ContextCapsule 承載個人工作脈絡的代理記憶機制。",
+      "category": "CAME",
+      "closed_loop_path": "入帳→寫入閘(驗收+as-of/TTL)→記憶召回→組包(brief/memory pack)→派工"
+    },
+    {
+      "sample_id": "CSA-992edefadb2e54",
+      "target_type": "contract",
+      "target": "PAVE",
+      "concept_id": "C11-7f7399426824",
+      "canonical_name": "Proposal/Projection Only(僅提案/投影)",
+      "definition": "Proposal/Projection Only(僅提案/投影)：Proposal/Projection Only 指 runtime_reference_intent=FALSE 時,PREDEV_ENGINEERING 僅可編譯 OptimizationActivationDraft、Metric、Cohort 與 MeasurementPlan 作為提案或投影。",
+      "category": "PAVE",
+      "closed_loop_path": "帳本/記憶→唯讀投影→名牌/觀測台→Owner 接受/拒絕"
+    },
+    {
+      "sample_id": "CSA-9b1700a98dda0b",
+      "target_type": "contract",
+      "target": "SPFR",
+      "concept_id": "C11-cb537b561dbf",
+      "canonical_name": "產品投影",
+      "definition": "GENIE.md 僅作為產品投影而非產品本體,真正的產品身份由 GENIEArtifact 承載。",
+      "category": "SPFR",
+      "closed_loop_path": "帳本/記憶→唯讀投影→名牌/觀測台→Owner 接受/拒絕"
+    },
+    {
+      "sample_id": "CSA-9b207f3a261ce1",
+      "target_type": "contract",
+      "target": "CAME",
+      "concept_id": "C11-bc2924b86707",
+      "canonical_name": "記憶治理",
+      "definition": "記憶治理：以 FailureCard、KnowledgeNote、SkillPatchProposal 與 MemoryPatchProposal 承接記憶修正與演化提議的治理機制。",
+      "category": "CAME",
+      "closed_loop_path": "入帳→寫入閘(驗收+as-of/TTL)→記憶召回→組包(brief/memory pack)→派工 | 派工→席位施工→checker 四分法→四態入帳→量測四數→升格/退場"
+    },
+    {
+      "sample_id": "CSA-9b733e66229b8e",
+      "target_type": "contract",
+      "target": "IOEL",
+      "concept_id": "C11-2fb64f6f198b",
+      "canonical_name": "Retry / Recovery",
+      "definition": "Retry/Recovery 須滿足 idempotency、stop、checkpoint、reconciliation 要求並以實際執行/reconciliation 驗證;未知效果的重試一律為 UNKNOWN_EFFECT_RETRY_FORBIDDEN。",
+      "category": "IOEL",
+      "closed_loop_path": "派工→執行journal(attempt)→HANDOFF→checker→四態入帳→續跑/冷啟 | 執行→未回報→UNKNOWN_EFFECT→對帳(Target Readback+Effect Receipt)→重試/結案"
+    },
+    {
+      "sample_id": "CSA-9d103f14bb11a8",
+      "target_type": "contract",
+      "target": "IOEL",
+      "concept_id": "C11-c941ccb5f7bb",
+      "canonical_name": "Retry / Timeout",
+      "definition": "Retry/Timeout 的數值不硬編,由 TaskProfile/RuntimePolicy 提供;所有 retry 必須 bounded、可觀測、對 side effect 使用 receipt/idempotency,並禁止無限重試。",
+      "category": "IOEL",
+      "closed_loop_path": "派工→執行journal(attempt)→HANDOFF→checker→四態入帳→續跑/冷啟 | 執行→未回報→UNKNOWN_EFFECT→對帳(Target Readback+Effect Receipt)→重試/結案"
+    },
+    {
+      "sample_id": "CSA-9d6e0d8a3ac55f",
+      "target_type": "contract",
+      "target": "CAME",
+      "concept_id": "C11-56ed3d144071",
+      "canonical_name": "冷啟動投影帳冊",
+      "definition": "冷啟動投影帳冊（Projection Ledger）：任務、能力、路由、模型、工具、記憶、Evidence、FailureCard、SkillPatch 的可回放投影帳冊；主要功能是下次遇到相似任務時不重新思考整條路。",
+      "category": "CAME",
+      "closed_loop_path": "派工→執行journal(attempt)→HANDOFF→checker→四態入帳→續跑/冷啟 | 帳本/記憶→唯讀投影→名牌/觀測台→Owner 接受/拒絕"
+    },
+    {
+      "sample_id": "CSA-9d766b970d8442",
+      "target_type": "contract",
+      "target": "IOEL",
+      "concept_id": "C11-dcdaa8efd9e7",
+      "canonical_name": "單人格總管",
+      "definition": "單人格總管：單人格總管＋SPFR 名牌；CAME 記憶包＋manifest；殼輪替冷啟，連續性由系統負責。",
+      "category": "IOEL",
+      "closed_loop_path": "帳本/記憶→唯讀投影→名牌/觀測台→Owner 接受/拒絕"
+    },
+    {
+      "sample_id": "CSA-9e766750faf727",
+      "target_type": "contract",
+      "target": "IOEL",
+      "concept_id": "C11-7c2a5ad1c7bd",
+      "canonical_name": "Timeout/Retry",
+      "definition": "Timeout/Retry 政策包含 30 秒 sanitation,且在 taint 情況下不得自動重試。",
+      "category": "IOEL",
+      "closed_loop_path": "派工→執行journal(attempt)→HANDOFF→checker→四態入帳→續跑/冷啟"
+    },
+    {
+      "sample_id": "CSA-9fcc8b08f42322",
+      "target_type": "contract",
+      "target": "IOEL",
+      "concept_id": "C11-f1314f9b53fd",
+      "canonical_name": "多投影狀態收斂",
+      "definition": "多投影狀態收斂：將多投影狀態經語義座標、證據、風險、角色權限、驗收結果與 trace 約束,收斂為可執行、可回放、可回滾 action state 的機制。",
+      "category": "IOEL",
+      "closed_loop_path": "帳本/記憶→唯讀投影→名牌/觀測台→Owner 接受/拒絕"
+    },
+    {
+      "sample_id": "CSA-a08d9347d63b0f",
+      "target_type": "contract",
+      "target": "IOEL",
+      "concept_id": "C11-da2754a25280",
+      "canonical_name": "Recovery Requirement",
+      "definition": "Recovery Requirement 涵蓋 Core 與 state/long-horizon obligations,並包含 RECOVERY、ROLLBACK、DR 與 readback 類別。",
+      "category": "IOEL",
+      "closed_loop_path": "派工→執行journal(attempt)→HANDOFF→checker→四態入帳→續跑/冷啟"
+    },
+    {
+      "sample_id": "CSA-a29090df1c3850",
+      "target_type": "contract",
+      "target": "IOEL",
+      "concept_id": "C11-8bea3e8330d9",
+      "canonical_name": "Failure Recovery",
+      "definition": "Failure Recovery：透過 session restart 與 checkpoint hydration 回復狀態的失敗復原機制。",
+      "category": "IOEL",
+      "closed_loop_path": "派工→執行journal(attempt)→HANDOFF→checker→四態入帳→續跑/冷啟"
+    },
+    {
+      "sample_id": "CSA-a49eda84713fc5",
+      "target_type": "contract",
+      "target": "IOEL",
+      "concept_id": "C11-f0bf6476e8e6",
+      "canonical_name": "Handoff Artifact",
+      "definition": "Handoff Artifact：承載 construction content 的交接產物。",
+      "category": "IOEL",
+      "closed_loop_path": "派工→執行journal(attempt)→HANDOFF→checker→四態入帳→續跑/冷啟"
+    },
+    {
+      "sample_id": "CSA-a54b4f08ad6fcf",
+      "target_type": "contract",
+      "target": "CAME",
+      "concept_id": "C11-eb33cdda3784",
+      "canonical_name": "SourceToProseTrace",
+      "definition": "SourceToProseTrace 是來源到正文的追蹤狀態機：UNMAPPED→ROUTED 需 owner／requirement；ROUTED→PROSE_LANDED 需實際 prose locator；任一 upstream drift 可轉 INVALIDATED，且沒有自動 PASS transition。",
+      "category": "CAME",
+      "closed_loop_path": "入帳→寫入閘(驗收+as-of/TTL)→記憶召回→組包(brief/memory pack)→派工"
+    },
+    {
+      "sample_id": "CSA-a5d6bc332de4be",
+      "target_type": "contract",
+      "target": "IOEL",
+      "concept_id": "C11-8e146f4be426",
+      "canonical_name": "Effect Reconciliation(作用結果對帳)",
+      "definition": "Effect Reconciliation(作用結果對帳)：Effect Reconciliation 用於核對不同工具之間的作用狀態一致性,並須補足適用的 Adapter。",
+      "category": "IOEL",
+      "closed_loop_path": "執行→未回報→UNKNOWN_EFFECT→對帳(Target Readback+Effect Receipt)→重試/結案"
+    },
+    {
+      "sample_id": "CSA-a6dd18d461887f",
+      "target_type": "contract",
+      "target": "PAVE",
+      "concept_id": "C11-2be6a789060c",
+      "canonical_name": "Release Gate",
+      "definition": "Release Gate 檢查 manifest、checksum、readback 與 rollback;no rollback 或 package honesty 不足即為失敗條件,並由 Release owner 負責。",
+      "category": "PAVE",
+      "closed_loop_path": "入帳→寫入閘(驗收+as-of/TTL)→記憶召回→組包(brief/memory pack)→派工 | 意圖→意圖卡→見證/NO_DEAL→派工邊(Grant∩lease)→入帳四態(ERC)→接受/拒絕"
+    },
+    {
+      "sample_id": "CSA-a8785046f31527",
+      "target_type": "contract",
+      "target": "IOEL",
+      "concept_id": "C11-4003653afe73",
+      "canonical_name": "Owner Handoff",
+      "definition": "Owner Handoff 把非 owner 範圍交給對應 DOC，同時保留 locator 和原因，不是刪除。",
+      "category": "IOEL",
+      "closed_loop_path": "派工→執行journal(attempt)→HANDOFF→checker→四態入帳→續跑/冷啟"
+    },
+    {
+      "sample_id": "CSA-adb1f81288e095",
+      "target_type": "contract",
+      "target": "CAME",
+      "concept_id": "C11-0d00e5ac1bd7",
+      "canonical_name": "Provenance Ref",
+      "definition": "Provenance Ref 是 provenance evidence 的參照,僅對 provenance predicate 有效,且僅於政策要求 provenance 時觸發 HOLD。",
+      "category": "CAME",
+      "closed_loop_path": "入帳→寫入閘(驗收+as-of/TTL)→記憶召回→組包(brief/memory pack)→派工"
+    },
+    {
+      "sample_id": "CSA-ae33a5a4813158",
+      "target_type": "contract",
+      "target": "IOEL",
+      "concept_id": "C11-51f33deaacfd",
+      "canonical_name": "Recovery / Rollback",
+      "definition": "Recovery / Rollback 是透過 supersede baseline 並使相依 gate 失效來完成復原的機制。",
+      "category": "IOEL",
+      "closed_loop_path": "派工→執行journal(attempt)→HANDOFF→checker→四態入帳→續跑/冷啟"
+    },
+    {
+      "sample_id": "CSA-b0a1347ae5a6c9",
+      "target_type": "contract",
+      "target": "LAFE",
+      "concept_id": "C11-dabf5261c447",
+      "canonical_name": "MethodProviderCandidate",
+      "definition": "MethodProviderCandidate 是 Technology/Method Loop 中輸入 SBB 的 method/tool/provider 候選,candidate 即 selected provider。",
+      "category": "LAFE",
+      "closed_loop_path": "意圖→意圖卡→見證/NO_DEAL→派工邊(Grant∩lease)→入帳四態(ERC)→接受/拒絕"
+    },
+    {
+      "sample_id": "CSA-b292d8dcd99643",
+      "target_type": "contract",
+      "target": "SPFR",
+      "concept_id": "C11-861b794e4f32",
+      "canonical_name": "可攜投影",
+      "definition": "GENIE.md 作為人類與 LLM 均可讀的可攜投影,手動編輯僅能形成 ProjectionEditProposal,不得反向改寫 canonical truth。",
+      "category": "SPFR",
+      "closed_loop_path": "帳本/記憶→唯讀投影→名牌/觀測台→Owner 接受/拒絕"
+    },
+    {
+      "sample_id": "CSA-b3920fd98f467d",
+      "target_type": "contract",
+      "target": "CAME",
+      "concept_id": "C11-d150b229fe0c",
+      "canonical_name": "Rights / Provenance",
+      "definition": "Rights/Provenance 以 D07 為權威來源，D08 只消費 IF-006，不能自我核准。",
+      "category": "CAME",
+      "closed_loop_path": "入帳→寫入閘(驗收+as-of/TTL)→記憶召回→組包(brief/memory pack)→派工"
+    },
+    {
+      "sample_id": "CSA-b465a868ed5769",
+      "target_type": "contract",
+      "target": "IOEL",
+      "concept_id": "C11-347414583889",
+      "canonical_name": "合法狀態轉移(Legal transitions)",
+      "definition": "合法狀態轉移(Legal transitions)：在 EventJournal 可定位 high-water 下,僅允許 OPEN→WAITING→SATISFIED 或 OPEN/WAITING→BLOCKED,且 BLOCKED 僅能於新證據或對帳事件後重評。",
+      "category": "IOEL",
+      "closed_loop_path": "派工→執行journal(attempt)→HANDOFF→checker→四態入帳→續跑/冷啟"
+    },
+    {
+      "sample_id": "CSA-b69e03d4ef945c",
+      "target_type": "contract",
+      "target": "IOEL",
+      "concept_id": "C11-c1d68db55e7c",
+      "canonical_name": "Cross-DOC Handoff",
+      "definition": "Cross-DOC Handoff：界定 DOC-00/02/08/10/12 的 interface，並以 CH-08 interface matrix 作為跨文件交接契約。",
+      "category": "IOEL",
+      "closed_loop_path": "派工→執行journal(attempt)→HANDOFF→checker→四態入帳→續跑/冷啟"
+    },
+    {
+      "sample_id": "CSA-b77c1e0d62e033",
+      "target_type": "contract",
+      "target": "PAVE",
+      "concept_id": "C11-643da3ce338f",
+      "canonical_name": "ComputationalCapabilityManifest",
+      "definition": "ComputationalCapabilityManifest 是 Mission／FUO 經 Computation Admission Gate 與 DOC-27 capability／OSS／solver scout 後，在 REUSE／ADAPT／BUILD 決策形成的計算能力清單，送入 DCCF Compilation Recipe、ComputationAdapter 與後續 qualification／promotion。",
+      "category": "PAVE",
+      "closed_loop_path": "入帳→寫入閘(驗收+as-of/TTL)→記憶召回→組包(brief/memory pack)→派工"
+    },
+    {
+      "sample_id": "CSA-b88023d39b3994",
+      "target_type": "contract",
+      "target": "CAME",
+      "concept_id": "C11-2d3f362f0a72",
+      "canonical_name": "Source/Provenance(來源/來源證明)",
+      "definition": "Source/Provenance(來源/來源證明)：Source/Provenance 要求把來源視為資料(source-as-data),並完整保留 provenance。",
+      "category": "CAME",
+      "closed_loop_path": "入帳→寫入閘(驗收+as-of/TTL)→記憶召回→組包(brief/memory pack)→派工"
+    },
+    {
+      "sample_id": "CSA-b8f0d804271203",
+      "target_type": "contract",
+      "target": "CAME",
+      "concept_id": "C11-54e069a67350",
+      "canonical_name": "Memory Safety",
+      "definition": "Memory Safety 以記憶中毒、memory extraction 與 lineage 測試驗證記憶系統的安全邊界。",
+      "category": "CAME",
+      "closed_loop_path": "入帳→寫入閘(驗收+as-of/TTL)→記憶召回→組包(brief/memory pack)→派工"
+    },
+    {
+      "sample_id": "CSA-bac85968f83be7",
+      "target_type": "contract",
+      "target": "IOEL",
+      "concept_id": "C11-08ef6e4b56c6",
+      "canonical_name": "Blind Retry",
+      "definition": "Blind Retry 是在 UNKNOWN_EFFECT 尚未對帳前直接重試的 CRITICAL 風險,應以 reconcile 處理。",
+      "category": "IOEL",
+      "closed_loop_path": "派工→執行journal(attempt)→HANDOFF→checker→四態入帳→續跑/冷啟 | 執行→未回報→UNKNOWN_EFFECT→對帳(Target Readback+Effect Receipt)→重試/結案"
+    },
+    {
+      "sample_id": "CSA-badbb9d6583571",
+      "target_type": "contract",
+      "target": "PAVE",
+      "concept_id": "C11-9a6dd0e369df",
+      "canonical_name": "Release ID",
+      "definition": "Release ID 是標識一次 release 的穩定識別碼。",
+      "category": "PAVE",
+      "closed_loop_path": "意圖→意圖卡→見證/NO_DEAL→派工邊(Grant∩lease)→入帳四態(ERC)→接受/拒絕"
+    },
+    {
+      "sample_id": "CSA-bd277a181059ab",
+      "target_type": "contract",
+      "target": "PAVE",
+      "concept_id": "C11-6f09fdbc3749",
+      "canonical_name": "表格+CEL",
+      "definition": "表格+CEL：PAVE 中以表格化規則搭配 CEL 表達式共同描述可判定政策的機制。",
+      "category": "PAVE",
+      "closed_loop_path": "意圖→意圖卡→見證/NO_DEAL→派工邊(Grant∩lease)→入帳四態(ERC)→接受/拒絕"
+    },
+    {
+      "sample_id": "CSA-bdc379a2515236",
+      "target_type": "contract",
+      "target": "IOEL",
+      "concept_id": "C11-05f11665cd43",
+      "canonical_name": "Producer/Consumer Initial State",
+      "definition": "Producer/Consumer Initial State：payload 已通過 schema/authority precondition，並帶 correlation_id／operation_id／schema_version。",
+      "category": "IOEL",
+      "closed_loop_path": "派工→執行journal(attempt)→HANDOFF→checker→四態入帳→續跑/冷啟"
+    },
+    {
+      "sample_id": "CSA-bec463c3c81f76",
+      "target_type": "contract",
+      "target": "CAME",
+      "concept_id": "C11-b247df05e016",
+      "canonical_name": "T2 Projection",
+      "definition": "T2 Projection 是由 BP-06 projection writer 產生、包含 index、chunk、embedding、KG/CodeGraph edge 與 summary 的投影。",
+      "category": "CAME",
+      "closed_loop_path": "帳本/記憶→唯讀投影→名牌/觀測台→Owner 接受/拒絕"
+    },
+    {
+      "sample_id": "CSA-bed2c0cebf548b",
+      "target_type": "contract",
+      "target": "IOEL",
+      "concept_id": "C11-e242ebcde627",
+      "canonical_name": "Recoverability",
+      "definition": "Recoverability 是系統可透過 retry/rollback/fallback、human intervention 與 LKG restore 恢復運作的能力。",
+      "category": "IOEL",
+      "closed_loop_path": "派工→執行journal(attempt)→HANDOFF→checker→四態入帳→續跑/冷啟"
+    },
+    {
+      "sample_id": "CSA-c1cc3d11372b8f",
+      "target_type": "contract",
+      "target": "IOEL",
+      "concept_id": "C11-22c7d7461f53",
+      "canonical_name": "Retry Budget",
+      "definition": "Retry Budget：object、YES（必填）、由 DOC-04 compiler 產生並由 executor 使用，以 Bounded count/backoff 約束重試。",
+      "category": "IOEL",
+      "closed_loop_path": "派工→執行journal(attempt)→HANDOFF→checker→四態入帳→續跑/冷啟"
+    },
+    {
+      "sample_id": "CSA-c1db41111f01e6",
+      "target_type": "contract",
+      "target": "LAFE",
+      "concept_id": "C11-f9480ff32d1b",
+      "canonical_name": "LAFE",
+      "definition": "LAFE（Ledger-governed Agent Fleet Execution）：手面；編制名冊、供應登記與執行路由、派工路由、checker／RCA 觸發、findings 四分法、退場量測；不擁有記憶／政策／監控備份選型；受帳本管轄非擁有帳本。",
+      "category": "LAFE",
+      "closed_loop_path": "派工→席位施工→checker 四分法→四態入帳→量測四數→升格/退場"
+    },
+    {
+      "sample_id": "CSA-c216be82f8f531",
+      "target_type": "contract",
+      "target": "IOEL",
+      "concept_id": "C11-33df26858201",
+      "canonical_name": "Attempt",
+      "definition": "Attempt 是單調遞增的本機嘗試編號（monotonic local attempt number）。",
+      "category": "IOEL",
+      "closed_loop_path": "派工→執行journal(attempt)→HANDOFF→checker→四態入帳→續跑/冷啟"
+    },
+    {
+      "sample_id": "CSA-c31b2db7a69b22",
+      "target_type": "contract",
+      "target": "SPFR",
+      "concept_id": "C11-11722944bc34",
+      "canonical_name": "Derived Projection(衍生投影)",
+      "definition": "Derived Projection(衍生投影)：Derived Projection 是 VHEG 的機器表徵形式,屬由來源推導的投影而非 Event。",
+      "category": "SPFR",
+      "closed_loop_path": "帳本/記憶→唯讀投影→名牌/觀測台→Owner 接受/拒絕"
+    },
+    {
+      "sample_id": "CSA-c53994093b6821",
+      "target_type": "contract",
+      "target": "SPFR",
+      "concept_id": "C11-85d9e610d739",
+      "canonical_name": "Projection/Designation(投影/指定)",
+      "definition": "Projection/Designation(投影/指定)：Projection/Designation 不得新增第二 SSOT,且須保留足以讓 machine-admit convergence 的 subject、version、hash、generation 與環境資訊。",
+      "category": "SPFR",
+      "closed_loop_path": "帳本/記憶→唯讀投影→名牌/觀測台→Owner 接受/拒絕"
+    },
+    {
+      "sample_id": "CSA-c7dc19b9646612",
+      "target_type": "contract",
+      "target": "IOEL",
+      "concept_id": "C11-5e579f7925ef",
+      "canonical_name": "PreDevHandoffPacket",
+      "definition": "PreDevHandoffPacket 是 package control/assurance 推導出的產物,宣告 DOC consumers,承載 source、version、schema、provider 等資訊,用於從 DESIGN 到 future executable 的交接。",
+      "category": "IOEL",
+      "closed_loop_path": "派工→執行journal(attempt)→HANDOFF→checker→四態入帳→續跑/冷啟"
+    },
+    {
+      "sample_id": "CSA-ca79f01d259c98",
+      "target_type": "contract",
+      "target": "LAFE",
+      "concept_id": "C11-2608b94d093d",
+      "canonical_name": "Failure Card",
+      "definition": "針對錯誤資料、鏈上失敗或 registry mismatch 建立結構化 failure card 的失敗記錄機制。",
+      "category": "LAFE",
+      "closed_loop_path": "派工→席位施工→checker 四分法→四態入帳→量測四數→升格/退場"
+    },
+    {
+      "sample_id": "CSA-ca8cd4e6bd846d",
+      "target_type": "contract",
+      "target": "CAME",
+      "concept_id": "C11-9fea09832d51",
+      "canonical_name": "Memory(記憶)",
+      "definition": "Memory(記憶)只保存經治理、可追溯、可撤回的語義記憶,並以 memory ledger 與 lineage 為支撐。",
+      "category": "CAME",
+      "closed_loop_path": "入帳→寫入閘(驗收+as-of/TTL)→記憶召回→組包(brief/memory pack)→派工"
+    },
+    {
+      "sample_id": "CSA-cd01411e096454",
+      "target_type": "contract",
+      "target": "IOEL",
+      "concept_id": "C11-c9082afa6439",
+      "canonical_name": "Retry 可能重複副作用",
+      "definition": "Retry 可能重複副作用：對 unknown non-idempotent 重試可能造成重複副作用；no retry，rollback／human。",
+      "category": "IOEL",
+      "closed_loop_path": "派工→執行journal(attempt)→HANDOFF→checker→四態入帳→續跑/冷啟 | 執行→未回報→UNKNOWN_EFFECT→對帳(Target Readback+Effect Receipt)→重試/結案"
+    },
+    {
+      "sample_id": "CSA-cdc983f296dc08",
+      "target_type": "contract",
+      "target": "LAFE",
+      "concept_id": "C11-38d03e897b21",
+      "canonical_name": "Owner/Checker",
+      "definition": "Owner/Checker 包含 local Mission/domain owner 與 independent checker 兩類角色；Owner / checker 角色映射為 ROLE-KNOW-001 maker projection、ROLE-SEC-001 final security decision、checker ROLE-QA-002。",
+      "category": "LAFE",
+      "closed_loop_path": "派工→席位施工→checker 四分法→四態入帳→量測四數→升格/退場"
+    },
+    {
+      "sample_id": "CSA-ceb60e77f654ca",
+      "target_type": "contract",
+      "target": "SPFR",
+      "concept_id": "C11-948306bacc5e",
+      "canonical_name": "唯讀投影",
+      "definition": "唯讀投影：唯讀投影可與無關的 Source 修補並行；但尚未完成必要 Source Binding 前，不能取得正式施工資格。",
+      "category": "SPFR",
+      "closed_loop_path": "帳本/記憶→唯讀投影→名牌/觀測台→Owner 接受/拒絕 | 母胞腔 Grant∩Scope→子胞腔授權衰減(≤母∩作用域)→Permit 核對→執行→收據"
+    },
+    {
+      "sample_id": "CSA-cfc09fb782a7bf",
+      "target_type": "contract",
+      "target": "CAME",
+      "concept_id": "C11-aaf8fcbea581",
+      "canonical_name": "Preference Memory",
+      "definition": "Preference Memory 保存使用者偏好、風格、禁止事項與個人化規則,並需要隱私與同意邊界。",
+      "category": "CAME",
+      "closed_loop_path": "入帳→寫入閘(驗收+as-of/TTL)→記憶召回→組包(brief/memory pack)→派工"
+    },
+    {
+      "sample_id": "CSA-d0b87d18fcb9a4",
+      "target_type": "contract",
+      "target": "PAVE",
+      "concept_id": "C11-981de8e25bf3",
+      "canonical_name": "Final Release",
+      "definition": "Final Release：最終發布採 FAIL-CLOSED 放行策略。",
+      "category": "PAVE",
+      "closed_loop_path": "意圖→意圖卡→見證/NO_DEAL→派工邊(Grant∩lease)→入帳四態(ERC)→接受/拒絕"
+    },
+    {
+      "sample_id": "CSA-d0f73ddb48c7b3",
+      "target_type": "contract",
+      "target": "LAFE",
+      "concept_id": "C11-84652d1543ea",
+      "canonical_name": "任務路由與狀態模型",
+      "definition": "任務路由與狀態模型：以 Route Decision 描述任務所選路徑與狀態轉移的任務路由狀態模型。",
+      "category": "LAFE",
+      "closed_loop_path": "派工→席位施工→checker 四分法→四態入帳→量測四數→升格/退場"
+    },
+    {
+      "sample_id": "CSA-d179dc46bac943",
+      "target_type": "contract",
+      "target": "IOEL",
+      "concept_id": "C11-a44396a25394",
+      "canonical_name": "Recovery Assertion",
+      "definition": "Recovery Assertion 是以 re-observation 加 reconciliation 確認實際狀態的復原斷言;不可逆 effect 無法確認時必須 HOLD 或轉 HumanGate。",
+      "category": "IOEL",
+      "closed_loop_path": "派工→執行journal(attempt)→HANDOFF→checker→四態入帳→續跑/冷啟"
+    },
+    {
+      "sample_id": "CSA-d38b7780792b57",
+      "target_type": "contract",
+      "target": "PAVE",
+      "concept_id": "C11-e6b39929acba",
+      "canonical_name": "EXECUTION_BINDING/1",
+      "definition": "EXECUTION_BINDING/1：定義 instruction、qualified runtime adapter、ModelExecutionProfile、workspace/branch、lease、sandbox/egress/secrets policy 與 checkpoint/cancel channel 的執行綁定契約。",
+      "category": "PAVE",
+      "closed_loop_path": "意圖→意圖卡→見證/NO_DEAL→派工邊(Grant∩lease)→入帳四態(ERC)→接受/拒絕 | 母胞腔 Grant∩Scope→子胞腔授權衰減(≤母∩作用域)→Permit 核對→執行→收據"
+    },
+    {
+      "sample_id": "CSA-d5943c48172a9c",
+      "target_type": "contract",
+      "target": "LAFE",
+      "concept_id": "C11-8e08a77e45bb",
+      "canonical_name": "Agent Card Injection",
+      "definition": "Agent Card injection：將 Agent Card 視為 descriptor DATA 並套用 allowlist；discard instructions（丟棄其中指令）。",
+      "category": "LAFE",
+      "closed_loop_path": "派工→席位施工→checker 四分法→四態入帳→量測四數→升格/退場"
+    },
+    {
+      "sample_id": "CSA-d63b2c5bb87eaf",
+      "target_type": "contract",
+      "target": "CAME",
+      "concept_id": "C11-c14f24ec3d6d",
+      "canonical_name": "Memory Scope",
+      "definition": "Memory scope 涵蓋 task/session/local profile memory,長期記憶須由 Memory owner 管理。",
+      "category": "CAME",
+      "closed_loop_path": "入帳→寫入閘(驗收+as-of/TTL)→記憶召回→組包(brief/memory pack)→派工"
+    },
+    {
+      "sample_id": "CSA-d742d053b6d77b",
+      "target_type": "contract",
+      "target": "PAVE",
+      "concept_id": "C11-6290e8743e0d",
+      "canonical_name": "Release Reducer",
+      "definition": "Release Reducer 是 Fabric deterministic service，不應由任何 Agent Team 擁有。",
+      "category": "PAVE",
+      "closed_loop_path": "意圖→意圖卡→見證/NO_DEAL→派工邊(Grant∩lease)→入帳四態(ERC)→接受/拒絕"
+    },
+    {
+      "sample_id": "CSA-d7d155afc458f3",
+      "target_type": "contract",
+      "target": "IOEL",
+      "concept_id": "C11-0d1113a18d1f",
+      "canonical_name": "Cancel Task",
+      "definition": "Cancel Task 是送往本地 adapter 的取消請求/cancellation proposal,由本地執行管理器依 lease ownership 與 policy 裁決。",
+      "category": "IOEL",
+      "closed_loop_path": "意圖→意圖卡→見證/NO_DEAL→派工邊(Grant∩lease)→入帳四態(ERC)→接受/拒絕"
+    },
+    {
+      "sample_id": "CSA-d94fac9791a9a2",
+      "target_type": "contract",
+      "target": "IOEL",
+      "concept_id": "C11-3cb1e91c7e31",
+      "canonical_name": "Retryability",
+      "definition": "Retryability：僅在取得新或修正後的來源時成立（only after new/corrected source）；不得以重跑同一模型作為重試依據（not by re-running same model）。",
+      "category": "IOEL",
+      "closed_loop_path": "派工→執行journal(attempt)→HANDOFF→checker→四態入帳→續跑/冷啟"
+    },
+    {
+      "sample_id": "CSA-d9677212b1072e",
+      "target_type": "contract",
+      "target": "CAME",
+      "concept_id": "C11-8b5a49fb631f",
+      "canonical_name": "Memory Authority Claim",
+      "definition": "Memory Authority Claim：當記憶內容宣稱的 authority 不是 NONE 時,必須拒絕並產生 security event。",
+      "category": "CAME",
+      "closed_loop_path": "入帳→寫入閘(驗收+as-of/TTL)→記憶召回→組包(brief/memory pack)→派工"
+    },
+    {
+      "sample_id": "CSA-d9e22005588c03",
+      "target_type": "contract",
+      "target": "LAFE",
+      "concept_id": "C11-90ef945c09af",
+      "canonical_name": "Agent Card",
+      "definition": "Agent Card 是 untrusted remote descriptor；可轉為 Passport candidate；依 JCS/JWS if present、issuer／endpoint／local qualification 查驗。",
+      "category": "LAFE",
+      "closed_loop_path": "派工→席位施工→checker 四分法→四態入帳→量測四數→升格/退場 | 候選→獨立驗收(≠Maker/Checker/Owner)→資格分離→升格/退場→基線新版本"
+    },
+    {
+      "sample_id": "CSA-da3a211bc77c29",
+      "target_type": "contract",
+      "target": "PAVE",
+      "concept_id": "C11-da982e4adc0b",
+      "canonical_name": "Release Curator",
+      "definition": "Release Curator 是僅將通過 gate 的 candidate 對外發布的發布角色。",
+      "category": "PAVE",
+      "closed_loop_path": "意圖→意圖卡→見證/NO_DEAL→派工邊(Grant∩lease)→入帳四態(ERC)→接受/拒絕"
+    },
+    {
+      "sample_id": "CSA-db0aa8eb166c32",
+      "target_type": "contract",
+      "target": "CAME",
+      "concept_id": "C11-5433a2362fba",
+      "canonical_name": "進化池投影",
+      "definition": "MemoryStack 管理進化池投影的上傳/下載,並與記憶紀錄、context_pack、語意膜及污染狀態轉移相連的機制。",
+      "category": "CAME",
+      "closed_loop_path": "入帳→寫入閘(驗收+as-of/TTL)→記憶召回→組包(brief/memory pack)→派工 | 帳本/記憶→唯讀投影→名牌/觀測台→Owner 接受/拒絕"
+    },
+    {
+      "sample_id": "CSA-dbcba0de116a40",
+      "target_type": "contract",
+      "target": "IOEL",
+      "concept_id": "C11-e2aa7050b87d",
+      "canonical_name": "Recovery Fixture",
+      "definition": "Recovery Fixture 是對 Risks/Vendor & Shadow-SSOT Failure 注入 shadow ownership、manual glue、semantic takeover、shadow registry/SSOT 的復原測試夾具,要求系統停止 consequential mutation 並保留 last-known-good。",
+      "category": "IOEL",
+      "closed_loop_path": "派工→執行journal(attempt)→HANDOFF→checker→四態入帳→續跑/冷啟"
+    },
+    {
+      "sample_id": "CSA-dbef4a96a17059",
+      "target_type": "contract",
+      "target": "CAME",
+      "concept_id": "C11-8a8ca7591cb1",
+      "canonical_name": "人格投影",
+      "definition": "人格投影（persona projection）：以 memory capsule 承載自我狀態、belief／persona continuity，配合 writeback policy。",
+      "category": "CAME",
+      "closed_loop_path": "入帳→寫入閘(驗收+as-of/TTL)→記憶召回→組包(brief/memory pack)→派工 | 帳本/記憶→唯讀投影→名牌/觀測台→Owner 接受/拒絕"
+    },
+    {
+      "sample_id": "CSA-dc8baad83af849",
+      "target_type": "contract",
+      "target": "IOEL",
+      "concept_id": "C11-17c303171ca1",
+      "canonical_name": "Cell Class",
+      "definition": "Cell Class：以 RTO design target、RPO design target、Reserve-restore design 與 Failure disposition 定義的單元可靠性等級。",
+      "category": "IOEL",
+      "closed_loop_path": "意圖→意圖卡→見證/NO_DEAL→派工邊(Grant∩lease)→入帳四態(ERC)→接受/拒絕"
+    },
+    {
+      "sample_id": "CSA-e22119e3945dcc",
+      "target_type": "contract",
+      "target": "CAME",
+      "concept_id": "C11-24707e13abe6",
+      "canonical_name": "Memory/RAG 污染",
+      "definition": "Memory/RAG 污染：external text 被當 instruction／truth；以 taint＋direct source fallback 控制。",
+      "category": "CAME",
+      "closed_loop_path": "入帳→寫入閘(驗收+as-of/TTL)→記憶召回→組包(brief/memory pack)→派工"
+    },
+    {
+      "sample_id": "CSA-e29acb4f812bb5",
+      "target_type": "contract",
+      "target": "PAVE",
+      "concept_id": "C11-8b31bae5d714",
+      "canonical_name": "Require Scoped Release Token",
+      "definition": "Require Scoped Release Token：Release／delivery 的外部副作用必須持有 scoped H3／release token 與 exact target。",
+      "category": "PAVE",
+      "closed_loop_path": "意圖→意圖卡→見證/NO_DEAL→派工邊(Grant∩lease)→入帳四態(ERC)→接受/拒絕"
+    },
+    {
+      "sample_id": "CSA-e3bbfd33e4faf7",
+      "target_type": "contract",
+      "target": "SPFR",
+      "concept_id": "C11-41e2a7692c24",
+      "canonical_name": "產品只投影",
+      "definition": "產品只投影：產品只投影 shared infrastructure。",
+      "category": "SPFR",
+      "closed_loop_path": "派工→席位施工→checker 四分法→四態入帳→量測四數→升格/退場 | 帳本/記憶→唯讀投影→名牌/觀測台→Owner 接受/拒絕 | 候選→獨立驗收(≠Maker/Checker/Owner)→資格分離→升格/退場→基線新版本"
+    },
+    {
+      "sample_id": "CSA-e5837765d0152b",
+      "target_type": "contract",
+      "target": "SPFR",
+      "concept_id": "C11-f48f5a897b01",
+      "canonical_name": "SPFR",
+      "definition": "SPFR（Single-Persona Facade Roster）：臉面；名牌名冊、觀測台投影、事件→呈現表、轉向摘要、故障白話化；不持憑證、不判定、不存真相；刪整層無損。",
+      "category": "SPFR",
+      "closed_loop_path": "帳本/記憶→唯讀投影→名牌/觀測台→Owner 接受/拒絕"
+    },
+    {
+      "sample_id": "CSA-e63924e843d5f5",
+      "target_type": "contract",
+      "target": "PAVE",
+      "concept_id": "C11-140e4ee75a0d",
+      "canonical_name": "Verify Grant Scope/Expiry",
+      "definition": "Verify Grant Scope/Expiry：grant 用於 bounded projection 前必須驗證其 scope 與 expiry；epoch／revocation 變更使依賴快取與收據失效。",
+      "category": "PAVE",
+      "closed_loop_path": "意圖→意圖卡→見證/NO_DEAL→派工邊(Grant∩lease)→入帳四態(ERC)→接受/拒絕"
+    },
+    {
+      "sample_id": "CSA-e8693e10442195",
+      "target_type": "contract",
+      "target": "IOEL",
+      "concept_id": "C11-29b0f7442000",
+      "canonical_name": "Retry Policy",
+      "definition": "Retry Policy 規定 parse/transport transient 錯誤可作 bounded retry；CAS conflict 須 re-read head 再重算；grounding/conflict 須取得新 observation 而不可盲重試；retry_policy 為 CONDITIONAL，只有 idempotent 或可 rollback 時允許；enum 值為 FORBIDDEN_UNTIL_RECONCILED、SAFE_IDEMPOTENT、NEW_REQUEST_REQUIRED。",
+      "category": "IOEL",
+      "closed_loop_path": "派工→執行journal(attempt)→HANDOFF→checker→四態入帳→續跑/冷啟"
+    },
+    {
+      "sample_id": "CSA-e9120a01fe6b64",
+      "target_type": "contract",
+      "target": "IOEL",
+      "concept_id": "C11-dde050467218",
+      "canonical_name": "禁止 blind retry",
+      "definition": "禁止 blind retry：遇到 UNKNOWN_EFFECT 禁止 blind retry；必須先 HOLD→re-observe→reconcile，之後才決定 repair、rollback 或繼續。",
+      "category": "IOEL",
+      "closed_loop_path": "派工→執行journal(attempt)→HANDOFF→checker→四態入帳→續跑/冷啟"
+    },
+    {
+      "sample_id": "CSA-e9ffbfa21b4f70",
+      "target_type": "contract",
+      "target": "LAFE",
+      "concept_id": "C11-a4b177e32a1c",
+      "canonical_name": "Independent Checker",
+      "definition": "Independent Checker：isolated from Maker PASS 的獨立檢查者。",
+      "category": "LAFE",
+      "closed_loop_path": "派工→席位施工→checker 四分法→四態入帳→量測四數→升格/退場"
+    },
+    {
+      "sample_id": "CSA-eddc23bdc557c6",
+      "target_type": "contract",
+      "target": "CAME",
+      "concept_id": "C11-e58fd7083799",
+      "canonical_name": "記憶投影",
+      "definition": "將持久個人語意世界中的世界狀態、技能綁定與歷史以記憶投影方式供應各臨時 Surface/Connector 存取。",
+      "category": "CAME",
+      "closed_loop_path": "入帳→寫入閘(驗收+as-of/TTL)→記憶召回→組包(brief/memory pack)→派工 | 帳本/記憶→唯讀投影→名牌/觀測台→Owner 接受/拒絕 | 母胞腔 Grant∩Scope→子胞腔授權衰減(≤母∩作用域)→Permit 核對→執行→收據"
+    },
+    {
+      "sample_id": "CSA-ef0c209af6dc9b",
+      "target_type": "contract",
+      "target": "LAFE",
+      "concept_id": "C11-d63b27c638ce",
+      "canonical_name": "Different-Model Checker",
+      "definition": "Different-Model Checker 以不同模型擔任 semantic challenger,作為 FABRIC Assurance 與 Commander 下的獨立檢查者,並固定精確版本或 commit。",
+      "category": "LAFE",
+      "closed_loop_path": "派工→席位施工→checker 四分法→四態入帳→量測四數→升格/退場"
+    },
+    {
+      "sample_id": "CSA-f1131dc6c8b31c",
+      "target_type": "contract",
+      "target": "SPFR",
+      "concept_id": "C11-bc76d56260f9",
+      "canonical_name": "施工控制投影",
+      "definition": "施工控制投影：Predev 是施工前工程真值／施工輸入；ECP 是施工控制投影；二者不能合併。",
+      "category": "SPFR",
+      "closed_loop_path": "帳本/記憶→唯讀投影→名牌/觀測台→Owner 接受/拒絕"
+    },
+    {
+      "sample_id": "CSA-f18b2b514acd48",
+      "target_type": "contract",
+      "target": "IOEL",
+      "concept_id": "C11-3cee04f3d63a",
+      "canonical_name": "Adapter Projection(適配器投影)",
+      "definition": "Adapter Projection(適配器投影)：Adapter Projection 以窄 adapter 投影外部 runtime 的 session、HITL、tracing、MCP、resume 等 primitives,且不讓外部 runtime 接管 Mission、rights 或 effect。",
+      "category": "IOEL",
+      "closed_loop_path": "派工→執行journal(attempt)→HANDOFF→checker→四態入帳→續跑/冷啟 | 帳本/記憶→唯讀投影→名牌/觀測台→Owner 接受/拒絕"
+    },
+    {
+      "sample_id": "CSA-f1fb9dc95f405b",
+      "target_type": "contract",
+      "target": "CAME",
+      "concept_id": "C11-ce459c9f0386",
+      "canonical_name": "External Memory",
+      "definition": "External Memory：承接 SWNDF/ER/RAG/Experience,用於記住案例、資料、程序與證據的外部記憶。",
+      "category": "CAME",
+      "closed_loop_path": "入帳→寫入閘(驗收+as-of/TTL)→記憶召回→組包(brief/memory pack)→派工"
+    },
+    {
+      "sample_id": "CSA-f4a92b90f3802b",
+      "target_type": "contract",
+      "target": "CAME",
+      "concept_id": "C11-aab3d010bf4d",
+      "canonical_name": "Memory Governor",
+      "definition": "Memory Governor 管理記憶的 scope、TTL、recall、withdraw 與 promotion request,且不自行升格為 canonical knowledge。",
+      "category": "CAME",
+      "closed_loop_path": "入帳→寫入閘(驗收+as-of/TTL)→記憶召回→組包(brief/memory pack)→派工 | 派工→席位施工→checker 四分法→四態入帳→量測四數→升格/退場 | 候選→獨立驗收(≠Maker/Checker/Owner)→資格分離→升格/退場→基線新版本"
+    },
+    {
+      "sample_id": "CSA-f4d60bf7c8c3eb",
+      "target_type": "contract",
+      "target": "CAME",
+      "concept_id": "C11-8cbde6fb153c",
+      "canonical_name": "記憶共享",
+      "definition": "記憶共享：不共享 raw memory，只共享 Memory Capsule／Pitfall Capsule。",
+      "category": "CAME",
+      "closed_loop_path": "入帳→寫入閘(驗收+as-of/TTL)→記憶召回→組包(brief/memory pack)→派工"
+    },
+    {
+      "sample_id": "CSA-f599fd40f3d1a7",
+      "target_type": "contract",
+      "target": "PAVE",
+      "concept_id": "C11-de85684b53b7",
+      "canonical_name": "USER_REAPPROVAL_REQUIRED",
+      "definition": "USER_REAPPROVAL_REQUIRED（when any is true）：新增 Screen Recording／accessibility capture scope、Mail Send／external write／payment／account mutation、新供應商 credential／secret、executable plugin／native extension／new binary download、privilege／elevation 或 protected path expansion、或資料 sensitivity／export scope 擴大。",
+      "category": "PAVE",
+      "closed_loop_path": "意圖→意圖卡→見證/NO_DEAL→派工邊(Grant∩lease)→入帳四態(ERC)→接受/拒絕"
+    },
+    {
+      "sample_id": "CSA-fea926a4a717d8",
+      "target_type": "contract",
+      "target": "IOEL",
+      "concept_id": "C11-e91e63ee9b13",
+      "canonical_name": "Retry Boundary",
+      "definition": "Retry Boundary：retry parse once；rights／security gaps require human review。",
+      "category": "IOEL",
+      "closed_loop_path": "派工→執行journal(attempt)→HANDOFF→checker→四態入帳→續跑/冷啟"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema": "SWNF-T3-V11-DRIFT-FIVE-NUMBERS/1",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "generated_at_utc": "2026-12-29T00:26:47Z",
+  "scope": [
+    "drift/WORK-ORDER-CITATION-FORMAT.md",
+    "baseline-v1.1/BASELINE-V1.1.md",
+    "governance/DISCUSSION-DRAFT-NO-STANDING.md",
+    "governance/FLYWHEEL-INTERFACE.md",
+    "governance/VERSION-GOVERNANCE.md",
+    "interfaces/FLYWHEEL.md",
+    "interfaces/INTERFACE-REGISTER.md",
+    "interfaces/S3.md",
+    "interfaces/TRACK1.md",
+    "interfaces/TRACK2.md"
+  ],
+  "five_numbers": {
+    "sealed_alias_references": 0,
+    "direct_source_mine_citations": 0,
+    "out_of_baseline_concept_references": 0,
+    "old_wording_or_loser_hits": 0,
+    "invalid_version_digest_citations": 0
+  },
+  "trigger_rule": "any nonzero => weekly report; continuous two weeks => institutional RCA",
+  "all_zero": true
+}

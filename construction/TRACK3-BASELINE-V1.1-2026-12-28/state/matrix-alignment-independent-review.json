@@ -1,0 +1,107 @@
+{
+  "schema": "SWNF-T3-V11-MATRIX-ALIGNMENT-INDEPENDENT-REVIEW/1",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "reviewer": "independent subagent (read-only except this output file)",
+  "judgments": [
+    {
+      "cell_id": "K-DELEGATION-DECAY::CAME",
+      "entails": true,
+      "rationale": "Memory Authority Claim expressly mandates rejection when memory claims non-NONE authority; Memory Gate controls memory read/write; Memory Governor governs scope, recall and promotion requests and cannot self-promote to canonical knowledge. The clauses directly track the cited definitions and support the N/A reason."
+    },
+    {
+      "cell_id": "K-DELEGATION-DECAY::IOEL",
+      "entails": true,
+      "rationale": "EXECUTION_BINDING/1 expressly includes instruction, qualified runtime adapter, lease, sandbox/egress/secrets policy and the checkpoint/cancel channel in the execution binding; Attempt is a monotonic local attempt number; Lease grants controlled-validity execution authority and Grant is an authorization-grant mechanism."
+    },
+    {
+      "cell_id": "K-DELEGATION-DECAY::LAFE",
+      "entails": true,
+      "rationale": "Independent Checker is expressly isolated from Maker PASS; Owner/Checker expressly contains local Mission/domain owner and independent checker roles; Delegation Grant expressly defines scope, expiry, revocation and least privilege."
+    },
+    {
+      "cell_id": "K-DELEGATION-DECAY::PAVE",
+      "entails": true,
+      "rationale": "Grant is an authorization-grant mechanism and Delegation Grant defines scope, expiry, revocation and least privilege; Lease grants controlled-validity execution authority; EXECUTION_BINDING/1 expressly includes lease and sandbox/egress/secrets policy."
+    },
+    {
+      "cell_id": "K-DELEGATION-DECAY::SPFR",
+      "entails": true,
+      "rationale": "Read-Only Projection makes SBB local lookup read-only with no registry-writer authority; Output only projection says MSC output only projects current owner truth; SPFR is a facade holding no credentials, judgment or truth."
+    },
+    {
+      "cell_id": "K-EFFECT-RECONCILIATION::CAME",
+      "entails": true,
+      "rationale": "Memory Gate controls memory read/write; Memory Governor manages scope and TTL; Memory Safety verifies the security boundary through poisoning, extraction and lineage tests. Every clause is stated directly in the cited definitions."
+    },
+    {
+      "cell_id": "K-EFFECT-RECONCILIATION::IOEL",
+      "entails": true,
+      "rationale": "UNKNOWN_EFFECT uses HOLD-observe-reconcile and prohibits blind retry; Effect Reconciliation(作用結果對帳) checks cross-tool effect consistency; Idempotency Key is a true-retry condition only after provider scope/retention/duplicate semantics are proven; Retry Policy separately addresses transient, CAS-conflict and grounding/conflict cases."
+    },
+    {
+      "cell_id": "K-EFFECT-RECONCILIATION::LAFE",
+      "entails": true,
+      "rationale": "LAFE definition states ledger governance plus checker/RCA triggering, four-way findings and retirement measurement; Effect Reconciliation(作用結果對帳) checks cross-tool effect consistency; Append-only Ledger expressly states that RunStateProjection derived from the ledger and owner states cannot become another acceptance/release truth."
+    },
+    {
+      "cell_id": "K-EFFECT-RECONCILIATION::PAVE",
+      "entails": true,
+      "rationale": "PAVE expressly defines completion four-state semantics for ERC, denominator freezing and defect lexicographic order and places interception points at dispatch and memory boundaries; UNKNOWN_EFFECT uses HOLD-observe-reconcile with no blind retry; Effect Reconciliation(作用結果對帳) checks effect-state consistency."
+    },
+    {
+      "cell_id": "K-EFFECT-RECONCILIATION::SPFR",
+      "entails": true,
+      "rationale": "State Projection is expressly L1/L2 native-state projection into L0 without reverse-defining L0; Output only projection limits MSC output to current owner truth; Read-Only Projection cannot become write authority; SPFR holds no credentials, judgment or truth."
+    },
+    {
+      "cell_id": "K-EVOLUTION-ELIGIBILITY::CAME",
+      "entails": true,
+      "rationale": "Memory Gate controls read/write; Memory Governor governs scope, TTL, recall, withdraw and promotion requests without self-promoting; Memory Authority Claim rejects non-NONE authority claims; Memory Safety verifies boundaries with poisoning, extraction and lineage tests."
+    },
+    {
+      "cell_id": "K-EVOLUTION-ELIGIBILITY::IOEL",
+      "entails": true,
+      "rationale": "CROSS_SESSION_HANDOFF/2 defines the cross-session handoff contract; Handoff Artifact carries construction content; Producer/Consumer Initial State requires schema/authority preconditions; PromotionDecision is the explicit authority receipt and sole DOC-13 promotion lifecycle act, not a Gate or RuntimeBinding."
+    },
+    {
+      "cell_id": "K-EVOLUTION-ELIGIBILITY::LAFE",
+      "entails": true,
+      "rationale": "LAFE includes checker/RCA triggering, four-way findings and retirement measurement; PromotionReducer performs candidate promotion determination; the Checker concepts establish read-only evidence checking and isolation from Maker PASS; Owner/Checker contains the two stated roles."
+    },
+    {
+      "cell_id": "K-EVOLUTION-ELIGIBILITY::PAVE",
+      "entails": true,
+      "rationale": "PAVE expressly includes ERC/completion four-state semantics, denominator freezing and the promotion gate; Owner acceptance and technical pass are expressly separate decisions/fields; PromotionDecision is expressly the explicit promotion authority receipt."
+    },
+    {
+      "cell_id": "K-EVOLUTION-ELIGIBILITY::SPFR",
+      "entails": true,
+      "rationale": "Output only projection limits MSC output to current owner truth; ProjectionContract restricts RAG, UI, cache and model context to derived views; Read-Only Projection cannot be write authority; SPFR holds no credentials, judgment or truth and therefore cannot judge or promote."
+    },
+    {
+      "cell_id": "K-PERMIT-INTERCEPTION::CAME",
+      "entails": true,
+      "rationale": "Memory Authority Claim mandates rejecting non-NONE memory authority claims; Memory Gate controls read/write; Memory Governor manages recall and cannot self-promote. These definitions directly support the N/A reason that recalled memory cannot be an authorization source."
+    },
+    {
+      "cell_id": "K-PERMIT-INTERCEPTION::IOEL",
+      "entails": true,
+      "rationale": "EXECUTION_BINDING/1 includes instruction, lease, sandbox/egress/secrets policy and the checkpoint/cancel channel; Attempt is a monotonic local number; Idempotency/Replay deduplicates by remote id plus generation; Protocol interface contract expressly covers the listed negotiation, auth, retry, error and receipt concerns."
+    },
+    {
+      "cell_id": "K-PERMIT-INTERCEPTION::LAFE",
+      "entails": true,
+      "rationale": "Grant is an authorization-grant mechanism; Lease grants controlled-validity execution authority; Delegation Grant defines scope, expiry, revocation and least privilege; EXECUTION_BINDING/1 includes lease and sandbox/egress/secrets policy."
+    },
+    {
+      "cell_id": "K-PERMIT-INTERCEPTION::PAVE",
+      "entails": true,
+      "rationale": "Table+CEL and CEL expressly define PAVE policy evaluation and the sole table+CEL enforcement surface; Grant, Lease and Delegation Grant supply authorization, validity limits and least privilege; EXECUTION_BINDING/1 includes lease and policy."
+    },
+    {
+      "cell_id": "K-PERMIT-INTERCEPTION::SPFR",
+      "entails": true,
+      "rationale": "Read-Only Projection denies write authority; Output only projection limits output to current owner truth without a second authority or runtime; SPFR holds no credentials, judgment or truth. This directly supports the N/A conclusion that SPFR cannot decide or grant permission."
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schema": "SWNF-T3-V11-CHAPTER-CONSISTENCY/1",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "headings": {
+    "0": "先讀這段：v1.1 到底改了什麼",
+    "1": "五件家族與單一 control plane",
+    "2": "當前重構後的取捨（Supersede）",
+    "3": "PAVE — 制度面",
+    "4": "IOEL — 身體面",
+    "5": "CAME — 記憶面",
+    "6": "SPFR — 臉面",
+    "7": "LAFE — 手面",
+    "8": "Kernel 四機制對位（4×5＝20 格全覆蓋）",
+    "9": "衝突現行口徑（21 條全表）",
+    "10": "治理、版本、門檻與飛輪",
+    "11": "帳本與語意（含無配額口徑）",
+    "12": "深度補提取、名稱承接與動力學語意",
+    "13": "接口清單（軌一／軌二／S3／飛輪）",
+    "14": "盲答可用性與追溯",
+    "15": "為什麼這版可以讀"
+  },
+  "category_expected_heading": {
+    "PAVE": 3,
+    "IOEL": 4,
+    "CAME": 5,
+    "SPFR": 6,
+    "LAFE": 7,
+    "KERNEL": 8,
+    "GOVERNANCE": 10,
+    "CROSS_CUTTING": 11
+  },
+  "trace_chapter_mismatches": [],
+  "cross_reference_checks": [
+    {
+      "text": "完整 21 條衝突見 §9",
+      "target_chapter": 9,
+      "target_heading": "衝突現行口徑（21 條全表）",
+      "ok": true
+    }
+  ],
+  "cross_reference_mismatches": [],
+  "ok": true
+}

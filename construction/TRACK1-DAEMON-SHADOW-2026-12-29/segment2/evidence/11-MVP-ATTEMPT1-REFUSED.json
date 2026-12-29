@@ -1,0 +1,22 @@
+{
+  "attempt": 1,
+  "board_card_id": "CARD-MVP-001",
+  "board_card_status_after": "BLOCKED",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "generated_at_utc": "2026-12-29T13:47:17.551Z",
+  "host_authenticity_verified": false,
+  "journal_chain_ok": true,
+  "journal_seq_after": 51,
+  "note": "Orca refused worker-start before any worker or task was created because ORCA_TERMINAL_HANDLE / --from active sender terminal was missing. The broker had already written DECISION_PENDING so it fail-closed to INDETERMINATE; this work-order identity is never retried. A new distinct work order (WO-MVP-2026-12-29-002) is used for the Owner-authorized one real MVP dispatch.",
+  "ok": false,
+  "orca_error": {
+    "code": "no_active_sender_terminal",
+    "message": "Codex ran this orchestration command without ORCA_TERMINAL_HANDLE. If Codex was started in an Orca terminal, its shell_environment_policy removed it, and relaunching the same way will not restore it. Start Codex by typing `codex` in an Orca terminal, or set inherit = \"all\" with include_only listing the variables to keep plus \"ORCA_*\". Pass --from only with your own terminal's handle — another pane's handle would act on its mailbox."
+  },
+  "orca_exit_code": 1,
+  "outcome": "DISPATCH_INDETERMINATE_RECORDED_BY_BROKER_FAIL_CLOSED",
+  "real_worker_started": false,
+  "schema": "TRACK1-S2-MVP-ATTEMPT1-REFUSED/1",
+  "ticket_id": "TRACK1-DAEMON-S2-2026-12-29",
+  "work_order_id": "WO-MVP-2026-12-29-001"
+}

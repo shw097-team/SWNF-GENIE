@@ -1,0 +1,31 @@
+{
+  "aes_doctor_exit": 0,
+  "aes_version_exit": 0,
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "goal_binding": {
+    "bound_at": "2026-12-29T10:09:24Z",
+    "claim_ceiling": "UNVERIFIED_LEGACY",
+    "digest": "32b809ced4e3e963c7c496127da8a854394dc5472d1d1fc41677f4f8d0c03061",
+    "goal_digest": "99d5610c5983a3023e9af4378a13632bdb17afa32eaf4d5de1bc30ff02ec00bf",
+    "goal_id": "G-TRACK1-DAEMON-S2-2026-12-29",
+    "goal_key": "99d5610c5983a3023e9af4378a13632bdb17afa32eaf4d5de1bc30ff02ec00bf",
+    "host_authenticity_verified": false,
+    "host_receipt_id": "1e5a2e4af9432b1e95bf676539a41a68a25bc1a5e6b5cc1eca1296bd043589ee",
+    "intent_ledger_digest": null,
+    "intent_projection_id": null,
+    "intent_status": "UNVERIFIED_LEGACY",
+    "kind": "GOAL_BINDING",
+    "mission_id": "track1-daemon-s2-2026-12-29",
+    "native_goal_ref": "G-TRACK1-DAEMON-S2-2026-12-29",
+    "objective_digest": "7e5def1c34a362a6a035adc2c2fba6ad148607c9ff1c0bbe5d066ce0b277eb91",
+    "ok": true,
+    "reused": false,
+    "schema_version": 1,
+    "source": "HOST_NATIVE_GOAL"
+  },
+  "host_authenticity_verified": false,
+  "ok": true,
+  "plan_import_ok": true,
+  "plan_validate_ok": true,
+  "schema": "TRACK1-S2-AES-CONTROL-PLANE/1"
+}

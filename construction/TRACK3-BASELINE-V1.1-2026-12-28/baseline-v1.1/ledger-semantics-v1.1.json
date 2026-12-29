@@ -1,0 +1,60 @@
+{
+  "schema": "SWNF-TRACK3-LEDGER-SEMANTICS/1.1",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "baseline_version": "baseline-v1.1",
+  "erc_four_states": {
+    "facts": [
+      "TASK_DONE",
+      "ERC",
+      "RELEASE",
+      "EVOLUTION_ACCEPTED"
+    ],
+    "state_result_values": [
+      "DONE_TO_ERC",
+      "TASK_DONE_ONLY_NOT_ERC",
+      "NOT_DONE_NO_ERC"
+    ],
+    "invariant": "TASK_DONE 永不單獨等於 ERC；四態不可互推；release 需 release_authorized+scope+receipt+p0_closed；evolution 需 evolution_authorized+three_scale_measurement+independent_acceptance",
+    "source_ref": "Gen1 sealed pave.py PAVE-ERC-FOUR-STATE/1 (sha256 pinned)"
+  },
+  "append_only": true,
+  "single_receipt_account": "AES physical host; shared receipt account is append-only JSONL; no second authority root",
+  "denominator_freeze": "L0 7,190 / L1 6,918 (frozen; recalculated at D-selfcheck)",
+  "residual_ledger_required_fields": [
+    "residual_id",
+    "created_at",
+    "source_event",
+    "scope",
+    "impact_ceiling_quantity",
+    "impact_asset",
+    "reversibility_window",
+    "level",
+    "reason",
+    "evidence_refs",
+    "proposer_principal",
+    "acceptor_principal",
+    "acceptor_role",
+    "acceptor_decision_receipt",
+    "preauth_policy_digest",
+    "accepted_at",
+    "trigger_condition",
+    "deadline_absolute",
+    "owner_ticket",
+    "compensation_ref",
+    "compensation_verified",
+    "valid_until",
+    "status",
+    "reopen_history",
+    "closure_evidence",
+    "last_evaluated_at"
+  ],
+  "legacy_baseline": "baseline-v1@sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5",
+  "current_ticket_supersede": {
+    "no_resource_quota_or_percentage_allocation": true,
+    "no_elapsed_stop_limit": true,
+    "no_loop_round_cap": true,
+    "cost_reporting": "wall_clock + token only if instrumented else UNKNOWN; cost never shrinks scope",
+    "quality_gate_retained": "mis-disposition >5% => whole batch reject"
+  },
+  "interface_ref": "baseline-v1.1/interface-contract-v1.1.json"
+}

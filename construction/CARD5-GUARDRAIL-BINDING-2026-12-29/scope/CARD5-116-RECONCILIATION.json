@@ -1,0 +1,85 @@
+{
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "denominator_reconciliation_ok": true,
+  "exclusions": {
+    "all_rows_accounted_for": true,
+    "class_only_rows": 6,
+    "class_only_rows_accounted_with_class_and_reason": true,
+    "concrete_rows": 191,
+    "concrete_rows_itemized": true,
+    "every_concrete_row_itemized": true,
+    "every_row_itemized": false,
+    "file": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\BOARD-STANDING-AUTH-2026-12-29\\scope\\CARD5-EXCLUSIONS.tsv",
+    "itemization_note": "191 concrete rows are itemized with unique exclusion_id/class/reason/observed_source; 6 remaining rows are explicit class-only exclusions and are accounted for as classes, not falsely labeled concrete item rows.",
+    "overlap_count": 0,
+    "overlap_with_frozen_116": [],
+    "row_count": 197,
+    "sample_columns": [
+      "exclusion_id",
+      "class",
+      "reason",
+      "observed_source",
+      "itemized"
+    ],
+    "sha256_actual": "2d1e6082838e26991064274693f5d3bddc4dd533b5d6c90b2da5f3d141fec705",
+    "sha256_expected": "2d1e6082838e26991064274693f5d3bddc4dd533b5d6c90b2da5f3d141fec705",
+    "sha_ok": true
+  },
+  "frozen_denominator": {
+    "composition": {
+      "AES_READ_ONLY_CHECK": 1,
+      "GEN1_TRUTH_EVENTS_READ_ONLY": 0,
+      "READ_ONLY_CITATION_CHECK": 0,
+      "TRACK2_SUPPLY_V3_REAL": 115
+    },
+    "composition_from_freeze_json": {
+      "AES_READ_ONLY_CHECK": 1,
+      "GEN1_TRUTH_EVENTS_READ_ONLY": 0,
+      "READ_ONLY_CITATION_CHECK": 0,
+      "TRACK2_SUPPLY_V3_REAL": 115
+    },
+    "composition_from_tsv_kind": {
+      "REAL_WORK_ORDER": 1,
+      "TRACK2_SUPPLY_V3_REAL": 115
+    },
+    "current_count": 116,
+    "evidence_map_digest_frozen_tsv": "sha256:b91c420aa3498bb6b7859a08f255fa10263525e3a0065ee5402d8430031c4c21",
+    "evidence_map_digest_live": "sha256:b91c420aa3498bb6b7859a08f255fa10263525e3a0065ee5402d8430031c4c21",
+    "frozen": true,
+    "frozen_items_file": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\BOARD-STANDING-AUTH-2026-12-29\\scope\\CARD5-CLEAN-REAL-116.tsv",
+    "frozen_items_sha256_actual": "01d80410810c0688767168c92da939c3d5080cd5df7ca414cbfe3f8ed48af04c",
+    "frozen_items_sha256_expected": "01d80410810c0688767168c92da939c3d5080cd5df7ca414cbfe3f8ed48af04c",
+    "frozen_items_sha_ok": true,
+    "label_reconciliation": {
+      "count_sum_matches_116": true,
+      "freeze_json_composition": {
+        "AES_READ_ONLY_CHECK": 1,
+        "GEN1_TRUTH_EVENTS_READ_ONLY": 0,
+        "READ_ONLY_CITATION_CHECK": 0,
+        "TRACK2_SUPPLY_V3_REAL": 115
+      },
+      "label_mismatch": {
+        "count": 1,
+        "disposition": "RECORDED_MISMATCH_NOT_SILENTLY_RENAMED",
+        "freeze_json_label": "AES_READ_ONLY_CHECK",
+        "item_id": "WO-AES-L3-CHECK-001",
+        "semantic_mapping": "AES read-only check real work order; same item, different label namespace",
+        "tsv_kind_label": "REAL_WORK_ORDER"
+      },
+      "tsv_kind_composition": {
+        "REAL_WORK_ORDER": 1,
+        "TRACK2_SUPPLY_V3_REAL": 115
+      }
+    },
+    "live_tracker_membership_equal_frozen_tsv": true,
+    "member_set_digest_frozen_tsv": "sha256:ff74611abcb59c0a002ea4c744e2d813cd21e80b7e862db6d1fd7d183ec0ef7e",
+    "member_set_digest_live": "sha256:ff74611abcb59c0a002ea4c744e2d813cd21e80b7e862db6d1fd7d183ec0ef7e",
+    "remaining": 184,
+    "target": 300
+  },
+  "generated_at_utc": "2026-12-29T12:21:56Z",
+  "schema": "CARD5_116_DENOMINATOR_EXCLUSIONS_RECONCILIATION/1",
+  "ticket_id": "CARD5-GUARDRAIL-BINDING-2026-12-29-01",
+  "tracker_pin_matches_live": false,
+  "tracker_pin_note": "denominator freeze pins pre-refresh tracker sha a786...; live tracker differs only by updated_at_utc; 116 membership/evidence identical"
+}

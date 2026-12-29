@@ -1,0 +1,13 @@
+{
+  "checks": [
+    "W-SOAK-C5-3H",
+    "W-CARD18-PROPOSAL-DAILY",
+    "W-EXPIRY-DAILY"
+  ],
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "on_failure": "bell + notification + fail-closed activation block; rollback FULL to SHADOW",
+  "scheduler_task_name": "SWNF-CARD5-W-DEADMAN",
+  "schema": "CARD5_DEADMAN_REGISTRY/1",
+  "ticket_id": "CARD5-GUARDRAIL-BINDING-2026-12-29-01",
+  "watcher_id": "W-DEADMAN"
+}

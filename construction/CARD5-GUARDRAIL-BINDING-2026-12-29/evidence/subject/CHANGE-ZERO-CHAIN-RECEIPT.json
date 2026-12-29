@@ -1,0 +1,107 @@
+{
+  "after_mutant_subject_digest": "sha256:e4f3c785fc7392f03fecaeb5d73a05deb4b37bdfd62f1b48949d03d2e82d3731",
+  "assertions": {
+    "chain_event_present": true,
+    "clean_real_evidence_count_zero": true,
+    "digest_changed": true,
+    "evidence_zeroed": true,
+    "executor_integrated": true,
+    "full_enforce_false": true,
+    "mode_shadow": true,
+    "post_zero_counts_readback": {
+      "alert_missing_count": 0,
+      "allowed_count": 0,
+      "blocked_count": 0,
+      "bypasses": 0,
+      "confirmed_false_blocks_since_enable": 0,
+      "fake_completions": 0,
+      "false_blocks_total": 0,
+      "processed_n": 0,
+      "recovery_attempts_24h": 0,
+      "released_samples_count": 0,
+      "unblocked_count": 0
+    },
+    "rerun_required": true,
+    "subject_change_receipt_persisted": true
+  },
+  "before_subject_digest": "sha256:8ac7523580a7201a72c79c9095ba105ae9e8ca4eeaf1cee2e343c202684c6f0e",
+  "chain_event_present": true,
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "digest_changed": true,
+  "event": {
+    "event": "EVIDENCE_ZEROED_SUBJECT_CHANGED",
+    "evidence_zeroed": true,
+    "executor_integrated": true,
+    "full_enforce_enabled_after": false,
+    "mutation": "SUBJECT_DIGEST_MISMATCH_OR_FORCED_CHANGE",
+    "new_subject_digest": "sha256:e4f3c785fc7392f03fecaeb5d73a05deb4b37bdfd62f1b48949d03d2e82d3731",
+    "old_subject_digest": "sha256:8ac7523580a7201a72c79c9095ba105ae9e8ca4eeaf1cee2e343c202684c6f0e",
+    "post_zero_counts": {
+      "alert_missing_count": 0,
+      "allowed_count": 0,
+      "blocked_count": 0,
+      "bypasses": 0,
+      "confirmed_false_blocks_since_enable": 0,
+      "fake_completions": 0,
+      "false_blocks_total": 0,
+      "processed_n": 0,
+      "recovery_attempts_24h": 0,
+      "released_samples_count": 0,
+      "unblocked_count": 0
+    },
+    "receipt_digest": "sha256:7dd0c4cd1b5203e8163ca8d320afb6b958d7c2631cbea1fc5576c3eb1288e26e",
+    "rerun_required": true,
+    "rollback_receipt_id": "RB-BF9F23D057895F62",
+    "schema": "CARD5_SUBJECT_CHANGE_ZERO_RECEIPT/1",
+    "state_after": "SHADOW",
+    "state_before": {
+      "bypasses": 0,
+      "clean_real_evidence_count": 300,
+      "confirmed_false_blocks": 0,
+      "counts": {
+        "processed": 300
+      },
+      "fake_completions": 0,
+      "full_enforce_enabled": true,
+      "mode": "FULL",
+      "segment_count": 0,
+      "soak_clean_during": 300,
+      "subject_digest": "sha256:8ac7523580a7201a72c79c9095ba105ae9e8ca4eeaf1cee2e343c202684c6f0e"
+    },
+    "timestamp_utc": "2026-12-29T10:00:00Z",
+    "trigger_guardrail_ids": [
+      "C5-A06",
+      "C5-G08"
+    ],
+    "zeroed": true
+  },
+  "executor_integrated": true,
+  "generated_at_utc": "2026-12-29T12:21:57Z",
+  "passed": true,
+  "post_zero_counts_readback": {
+    "alert_missing_count": 0,
+    "allowed_count": 0,
+    "blocked_count": 0,
+    "bypasses": 0,
+    "confirmed_false_blocks_since_enable": 0,
+    "fake_completions": 0,
+    "false_blocks_total": 0,
+    "processed_n": 0,
+    "recovery_attempts_24h": 0,
+    "released_samples_count": 0,
+    "unblocked_count": 0
+  },
+  "rationale": "Owner rule: any member/evidence/tool/model/baseline/rules/criterion change zeroes evidence and returns to SHADOW; this drill invokes the live executor path (evaluate_all -> enforce_subject_change), not a standalone helper.",
+  "schema": "CARD5_SUBJECT_CHANGE_ZERO_CHAIN_RECEIPT/1",
+  "state_after": {
+    "evidence_zeroed": true,
+    "full_enforce_enabled": false,
+    "mode": "SHADOW",
+    "rerun_required": true
+  },
+  "state_before": {
+    "full_enforce_enabled": true,
+    "mode": "FULL"
+  },
+  "subject_change_receipt_persisted": true
+}

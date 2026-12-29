@@ -1,0 +1,391 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/Lw9hU3SvOYjLXlw5JG54/qi/QW0</id>
+  <title>arXiv Query: search_query=all:"agent orchestration" AND submittedDate:"202612010000 TO 202612292359"&amp;id_list=&amp;start=0&amp;max_results=10</title>
+  <updated>2026-12-29T11:29:33Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22agent+orchestration%22+AND+submittedDate:%22202612010000+TO+202612292359%22&amp;start=0&amp;max_results=10&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>27</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2612.44382v1</id>
+    <title>PolySync: LLM-Agent-Driven Polypropylene Scheduling System</title>
+    <updated>2026-12-28T07:14:12Z</updated>
+    <link href="https://arxiv.org/abs/2612.44382v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.44382v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Scheduling in polypropylene production is commonly formulated as a mixed-integer linear programming (MILP) problem and solved with mature solvers. Daily use is still difficult: a rush order, an unplanned outage, or a price move requires an engineer to change the data and rerun the script, so a planner cannot act on the scenario directly, while letting a large language model (LLM) generate or edit the model makes results hard to reproduce and leaves process regulations unprotected. This study presents PolySync, in which a pretrained LLM performs only agent orchestration: it calls a fixed set of predefined tools and an engineer-built MILP solver, regulations are judged by a program independent of the LLM that no natural-language constraint can rewrite, and operating preferences are stored as records and applied as penalty terms in the objective. In a two-plant, five-grade, fourteen-day polypropylene setting, the system re-solves automatically under compound disruption, reducing the planner's manual work of retrieving and editing data and rerunning scripts, and shortening the rescheduling turnaround relative to the manual workflow. On that scenario, on-time fulfillment and cost are no worse than using the solver alone, and a stored Saturday preference is met. Regulatory validation blocks red-line instructions, cites the governing clause for regulation questions, and refuses out-of-domain requests. On the standard order book, transitional material is 26.15\% lower than the manual schedule. The division applies where regulations can be formalized and preferences can be written as linear penalties. Our code is available at https://github.com/achuan101/PolySync.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-28T07:14:12Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Renyu Wang</name>
+    </author>
+    <author>
+      <name>Yinzhou Song</name>
+    </author>
+    <author>
+      <name>Haigang Li</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.43082v1</id>
+    <title>Cost or Coverage: Agent Orchestration under Access Scopes</title>
+    <updated>2026-12-26T23:59:33Z</updated>
+    <link href="https://arxiv.org/abs/2612.43082v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.43082v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>As LLM-based multi-agent systems grow more complex, orchestration increasingly requires coordinating specialized agents while controlling resource use. When agents have overlapping access to information sources and different engagement costs, this becomes a joint inference-and-allocation problem: the orchestrator must infer which sources contain the required evidence and select a low-cost agent set that covers them. Whether current LLMs can coordinate these decisions remains unclear. To quantify the orchestrators' coordination capabilities, we compile a benchmark containing 178 two-source queries, a fixed team of eight access-scoped agents, two retrieval-grounded engagement-cost schemes, and oracle retrieval that isolates orchestration from retriever error. Across eight model configurations, first-attempt behavior separates into narrow commitment, which limits cost but frequently misses required sources, and broad hedging, which achieves higher coverage through substantial over-engagement. Revealing the required sources largely resolves the former but not the latter. In the revision round, outcome feedback facilitates correction, while cost feedback can induce more restrained routing but does not reliably reduce cost without sacrificing task success. Overall, models respond well to individual source or cost signals, but struggle to balance them when both coverage and cost must be optimized jointly.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.MA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-26T23:59:33Z</published>
+    <arxiv:comment>Accepted at ICLR 2027</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Ziruo Zhao</name>
+    </author>
+    <author>
+      <name>Zining Zhu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.40086v1</id>
+    <title>An Information-Theoretic Perspective on Cooperative and Independent Orchestration: A~3GPP Channel-Estimation Case Study</title>
+    <updated>2026-12-23T23:51:04Z</updated>
+    <link href="https://arxiv.org/abs/2612.40086v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.40086v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Receivers and vehicular radio-resource pipelines increasingly orchestrate several specialized estimators---``agents''---that run \emph{independently} or \emph{cooperate} by sharing intermediate data and fusing outputs. We ask when cooperation pays off on \emph{both} accuracy and compute. We derive an information-theoretic criterion from three quantities---the cooperation information gain, the co-information separating redundancy from synergy, and a cost-normalized efficiency. The theory splits cooperation into regimes: fusing functions of a \emph{common} observation cannot beat a sufficient statistic, so the gain is bounded by the sufficiency deficit of the best agent; cooperation is nevertheless worthwhile to resolve nuisance parameters and to share computation; \emph{partitioned} observations make cooperation strictly beneficial; and channel aging leaves these conclusions intact while miscalibrating fixed fusion weights. The theoretical underpinnings based on the proposed information-theoretic measures are mathematically formulated and proved. The multi-agent orchestration of 3GPP channel estimators is used as a case study to exemplify these underpinnings, with independent and cooperating agents evaluated, and the simulation results presented agree with the proposed theoretical foundations.</summary>
+    <category term="cs.IT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-23T23:51:04Z</published>
+    <arxiv:comment>10 pages, 6 figures, submitted to IEEE journal for publication</arxiv:comment>
+    <arxiv:primary_category term="cs.IT"/>
+    <author>
+      <name>I. Zakir Ahmed</name>
+    </author>
+    <author>
+      <name>Hamid Sadjadpour</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.38052v1</id>
+    <title>BG-AGT: Natural Language Driven Agentic Orchestration for End to End Bacterial Comparative Genomics</title>
+    <updated>2026-12-22T23:27:03Z</updated>
+    <link href="https://arxiv.org/abs/2612.38052v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.38052v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Analyzing bacterial genomics data is a challenging task that requires computational expertise, because the analysis tools must be chained and each has its own dependencies and formats. Modern large language model (LLM) systems have the potential to undertake this, but most LLM-based agents generate analysis code dynamically, so identical requests can produce different computations. This motivated us to develop BG-AGT (Bacterial Genomics Agent), a system operated through natural language for the downstream processing of bacterial genomics data. It stems from the design philosophy of fixed computation, but flexible invocation. BG-AGT derives the intent of user messages and selects among preset pipelines for assembly (SPAdes), annotation (Prokka), and comparative genomics, including pan-genome analysis (Roary) and variant calling (Snippy); the current release (v1.0.0) adds quality control, typing, AMR detection, and phylogenetics. Commands and parameters are fixed, and invalid requests are rejected. Results are downloadable, and the pipelines can also be run manually. We tested the four-tool release (v0.1.0) with 15 LLMs over 50 cases, three trials each. In 631 of 750 case-model combinations (84.1%), the request was addressed correctly in all three trials; pipeline selection was reliable across models, with small and mid-tier API models on par with flagship models. No model altered a command, parameter, or dependency, so errors in running analyses remained traceable.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-22T23:27:03Z</published>
+    <arxiv:comment>This manuscript has been submitted to Bioinformatics (Oxford University Press) for consideration for publication</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Amlan Audri</name>
+    </author>
+    <author>
+      <name>Sakib Abrar Hossain</name>
+    </author>
+    <author>
+      <name>Md. Shaheenur Islam Sumon</name>
+    </author>
+    <author>
+      <name>Maqsud Hossain</name>
+    </author>
+    <author>
+      <name>Susu M. Zughaier</name>
+    </author>
+    <author>
+      <name>Muhammad E. H. Chowdhury</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.36225v1</id>
+    <title>ProcEvo: Self-Evolving Multi-Agent Orchestration via Process-Guided Attribution</title>
+    <updated>2026-12-22T03:47:21Z</updated>
+    <link href="https://arxiv.org/abs/2612.36225v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.36225v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>LLM-based multi-agent systems increasingly rely on learnable orchestration to coordinate specialized agents for complex tasks. Self-evolving orchestration further seeks to improve the orchestration policy from accumulated execution experience, making effective credit assignment over past trajectories critical. However, a single task- or trajectory-level outcome cannot distinguish the heterogeneous effects of individual agent transitions: the same execution may contain useful, redundant, and harmful transitions. Inspecting local state changes provides finer-grained information, but a state change alone does not reveal whether a transition constitutes meaningful progress, since repetition or unsupported reasoning may also alter the execution state. Therefore, we propose ProcEvo, a framework for self-evolving multi-agent orchestration that performs transition-level process attribution. ProcEvo first compares the task states before and after each agent invocation to estimate its local effect. It then uses an external LLM to extract evidence for a checklist instantiated with the task, applying relevance, consistency, support, and advancement to assess the evidence. The resulting process evidence is converted into transition-level process credit and combined with terminal supervision to optimize the learnable orchestrator. Across evaluated subsets of MMLU-Pro, GSM-Hard, and GPQA Main, ProcEvo achieves an average accuracy of 72.76%, compared with 67.47% for the highest-averaging competing baseline. Component ablations and process-level analyses further highlight the distinct roles of progress estimation by comparing task states and checklist verification. Our code is available at https://github.com/LI-MAX72/ProcEvo.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-22T03:47:21Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Mingyu Li</name>
+    </author>
+    <author>
+      <name>Zhi Zheng</name>
+    </author>
+    <author>
+      <name>Hongzuo Shi</name>
+    </author>
+    <author>
+      <name>Xiaoguang Wu</name>
+    </author>
+    <author>
+      <name>Hui Xiong</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.35827v1</id>
+    <title>OrcheQ: A Multi-Agent Orchestrated System for Quantum Circuit Code Generation, Optimization, and Verification</title>
+    <updated>2026-12-21T20:39:53Z</updated>
+    <link href="https://arxiv.org/abs/2612.35827v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.35827v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language models (LLMs) can write quantum programs, but existing systems usually handle a single subtask, such as generation or optimization, in a single programming framework, and few of them check their own output. We present OrcheQ, an eight-agent system built on CrewAI that takes a natural-language request through code generation, gate optimization, quantum error correction (QEC) analysis, verification, and simulation. A semantic router classifies the request, retrieval-augmented generation (RAG) draws on three domain-specific vector stores, and a four-layer verifier combines semantic similarity, syntax validation, intent keywords, and a critique from a second LLM. OrcheQ generates code for nine quantum programming frameworks and runs it on ten simulator backends exposed through a Model Context Protocol (MCP) server; runtime errors are returned to the generator for regeneration. On the 151-task Qiskit HumanEval benchmark, OrcheQ solves 64.2% of tasks on its first pass and 71.5% after re-running 11 stochastic failures, compared with 66.2% for zero-shot Claude Opus 4.6 and 56.3% for the best fine-tuned open model. On a new 70-circuit benchmark, the cross-LLM verifier reaches an F1 score of 0.70, the optimizer preserves the output distribution of 39 of 40 circuits, every one of the ten backends runs its framework-coverage circuit, and the QEC agent scores 5/5 on all ten error-correction cases.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-21T20:39:53Z</published>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Sharmin Afrose</name>
+    </author>
+    <author>
+      <name>Nicholas Stapleton</name>
+    </author>
+    <author>
+      <name>Ethan Seefried</name>
+    </author>
+    <author>
+      <name>Vicente Leyton Ortega</name>
+    </author>
+    <author>
+      <name>Travis S. Humble</name>
+    </author>
+    <author>
+      <name>Tirthankar Ghosal</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.33947v1</id>
+    <title>ProgramBench Pro: Can Coding Agents Rebuild Real-World GUI Applications?</title>
+    <updated>2026-12-21T03:51:21Z</updated>
+    <link href="https://arxiv.org/abs/2612.33947v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.33947v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Coding agents have made substantial progress in bug fixing and feature development, yet their ability to independently build complete, real-world software remains insufficiently evaluated. Existing benchmarks either rely on predefined codebases and specifications, restrict black-box reconstruction to CLI tools, or evaluate isolated UI rendering rather than complete end-to-end workflows. To close this gap, we introduce ProgramBench Pro, a benchmark of 37 mature applications spanning 5 categories: full-stack web, browser front-end, desktop document, desktop media, and terminal TUI. Agents explore reference software through a black-box interface and build an independent implementation within eight hours, without access to source code, feature lists, or hidden tests. Evaluation is organized into episodes, each covering one complete usage scenario: an agentic verifier judges frontend behavior, deterministic scripts check backend state, and an episode earns credit only if all of its checkpoints pass. Across 21 model-effort combinations of 11 frontier models, the best score is 69.1, and 7 models score below 35 at their best configurations, indicating that current models still fall well short of independently developing complete software. Further trajectory analysis and ablations show that models overlook complex behavioral variants, struggle to develop desktop applications that rely on visual interaction, and frequently misjudge remaining time and completion. Multi-agent orchestration that combines parallel exploration, distributed implementation, and differential verification improves behavioral coverage. Overall, ProgramBench Pro provides a unified benchmark for studying real-world application development, long-horizon planning, and reliable self-verification.</summary>
+    <category term="cs.SE" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-21T03:51:21Z</published>
+    <arxiv:primary_category term="cs.SE"/>
+    <author>
+      <name>Deyao Hong</name>
+    </author>
+    <author>
+      <name>Yixuan Shi</name>
+    </author>
+    <author>
+      <name>Yuchun Chen</name>
+    </author>
+    <author>
+      <name>Jiayi Jiang</name>
+    </author>
+    <author>
+      <name>Chengxing Xie</name>
+    </author>
+    <author>
+      <name>Wenyi Li</name>
+    </author>
+    <author>
+      <name>Zheng Jiang</name>
+    </author>
+    <author>
+      <name>Erle Zhu</name>
+    </author>
+    <author>
+      <name>Junxiao Yang</name>
+    </author>
+    <author>
+      <name>Bo Zhang</name>
+    </author>
+    <author>
+      <name>Mingyu Su</name>
+    </author>
+    <author>
+      <name>Mingju Gao</name>
+    </author>
+    <author>
+      <name>Yizhe Chi</name>
+    </author>
+    <author>
+      <name>Xiangyang Wang</name>
+    </author>
+    <author>
+      <name>Youjie Zheng</name>
+    </author>
+    <author>
+      <name>Kaicheng Yang</name>
+    </author>
+    <author>
+      <name>Tianwei Luo</name>
+    </author>
+    <author>
+      <name>Xinyu Liu</name>
+    </author>
+    <author>
+      <name>Hengchang Liu</name>
+    </author>
+    <author>
+      <name>Junhao Wang</name>
+    </author>
+    <author>
+      <name>Yuchen Fan</name>
+    </author>
+    <author>
+      <name>Bingxiang He</name>
+    </author>
+    <author>
+      <name>Cheng Qian</name>
+    </author>
+    <author>
+      <name>Shulin Tian</name>
+    </author>
+    <author>
+      <name>Sitian Tu</name>
+    </author>
+    <author>
+      <name>Haonian Ji</name>
+    </author>
+    <author>
+      <name>Huichi Zhou</name>
+    </author>
+    <author>
+      <name>Mengyue Yang</name>
+    </author>
+    <author>
+      <name>Lingrui Mei</name>
+    </author>
+    <author>
+      <name>Huaxiu Yao</name>
+    </author>
+    <author>
+      <name>Kaisen Yang</name>
+    </author>
+    <author>
+      <name>Calvin Xiao</name>
+    </author>
+    <author>
+      <name>Huan-ang Gao</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.30761v1</id>
+    <title>Polyphonic Agents: Scaling Multi-Agent Automated Discovery with Directive Divergence and Selective Convergence</title>
+    <updated>2026-12-18T13:38:44Z</updated>
+    <link href="https://arxiv.org/abs/2612.30761v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.30761v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Many LLM agent frameworks for automated discovery have emerged recently. They usually bundle single-agent search and multi-agent orchestration designs into one system. Which component drives their gains remains underexplored. To study this, we build Agent Stave, an extensible and composable infrastructure that fairly evaluates these methods. It faithfully ingests task environments, single-agent search, and multi-agent orchestration methods from their source code, and then composes these designs and evaluates them under identical settings. We find that existing multi-agent methods do not consistently outperform their single-agent counterparts. Agents sharing progress without maintaining distinct search directions tend to converge early, while pruning agents by score can discard promising solutions that these agents are still developing. We propose Polyphonic Agents, where a hierarchy of orchestrators coordinates parallel agent tracks in separate workspaces. Each track has its own orchestrator and searches in isolation along an assigned direction (directive divergence). At scheduled migrations, each track's orchestrator decides whether to ignore, combine, or adopt promising candidates from other tracks (selective convergence). Polyphonic Agents achieve 906 cycles on Anthropic's kernel task and 99.1% density on polyomino packing, the best reported results to date, and outperform existing methods on eight diverse FrontierCS and FrontierOR tasks. Our analysis shows that agents combine strengths from migrated candidates while following their assigned directions, and a small-budget run can further indicate whether a task benefits from additional agent tracks. These insights provide practical value for real-world automated discovery within constrained budgets.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.MA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-18T13:38:44Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Yihong Tang</name>
+    </author>
+    <author>
+      <name>Guilong Li</name>
+    </author>
+    <author>
+      <name>Chunwei Yang</name>
+    </author>
+    <author>
+      <name>Fengjie Liang</name>
+    </author>
+    <author>
+      <name>Junlin He</name>
+    </author>
+    <author>
+      <name>Ao Qu</name>
+    </author>
+    <author>
+      <name>Weipeng Deng</name>
+    </author>
+    <author>
+      <name>Dingyi Zhuang</name>
+    </author>
+    <author>
+      <name>Zihan Wang</name>
+    </author>
+    <author>
+      <name>Chuanyang Jin</name>
+    </author>
+    <author>
+      <name>Haolun Wu</name>
+    </author>
+    <author>
+      <name>Tong Nie</name>
+    </author>
+    <author>
+      <name>Sicong Jiang</name>
+    </author>
+    <author>
+      <name>Yu Tang</name>
+    </author>
+    <author>
+      <name>Bang Liu</name>
+    </author>
+    <author>
+      <name>Lijun Sun</name>
+    </author>
+    <author>
+      <name>Issam H. Laradji</name>
+    </author>
+    <author>
+      <name>Spandana Gella</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.25975v1</id>
+    <title>LLM-Agent Workflow for Automated Code-Compliant Preliminary Excavation Support Design with Cost-Effective Optimization</title>
+    <updated>2026-12-16T06:20:54Z</updated>
+    <link href="https://arxiv.org/abs/2612.25975v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.25975v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Excavation support system (ESS) design is a technically demanding, time-consuming, multi-stage task. This paper presents PIT (Pit-support Intelligent Team), a knowledge-driven LLM-agent workflow for preliminary ESS design. From a geotechnical investigation report, PIT automates site information extraction, code-compliant scheme generation, Particle Swarm Optimization-based cost optimization, multi-criteria decision-making-based scheme recommendation, design drawing generation, and report compilation. Domain knowledge is delivered progressively through task-specific Agent Skills, and the agents orchestrate deterministic calculation tools for stability and deformation checking and cost optimization. Evaluated on 20 geotechnical investigation reports with two independently developed LLMs, PIT achieved extraction F1 scores above 0.98, design pass rates above 94%, and drawing accuracies above 97%, completing preliminary design in approximately 1 h versus 2-3 working days manually. An ablation study indicates this reliability derives primarily from how knowledge and computation are organized around the model, rather than the model itself.</summary>
+    <category term="cs.CE" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-16T06:20:54Z</published>
+    <arxiv:comment>56 pages, including supplementary material; 1 ancillary file</arxiv:comment>
+    <arxiv:primary_category term="cs.CE"/>
+    <author>
+      <name>Wen-Bo Chen</name>
+    </author>
+    <author>
+      <name>Jian-Da Deng</name>
+    </author>
+    <author>
+      <name>Yeui-Lung Lei</name>
+    </author>
+    <author>
+      <name>Pan Zhang</name>
+    </author>
+    <author>
+      <name>Dong Su</name>
+    </author>
+    <author>
+      <name>Wan-Huan Zhou</name>
+    </author>
+    <author>
+      <name>Xiang-Sheng Chen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.25038v1</id>
+    <title>Multi-Agent Zero Trust Framework for Cyber Attacks Detection and Mitigation</title>
+    <updated>2026-12-15T18:20:46Z</updated>
+    <link href="https://arxiv.org/abs/2612.25038v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.25038v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Zero Trust Architecture (ZTA) requires continuous verification of users, devices, and active sessions to enforce least-privilege access. However, most existing access control approaches evaluate trust only at initial authorization, leaving active sessions vulnerable to post-authentication cyber attacks such as device posture drift, credential cloning, insider command injection, and sensor telemetry fabrication. Extending our prior Agentic-ZTA framework, this paper presents a Retrieval-Augmented Generation (RAG) grounded multi-agent architecture for continuous cyber attack detection and autonomous threat mitigation. A central Policy Engine (PE) agent orchestrates specialized core and supporting LLM agents that continuously monitor live session telemetry, retrieve relevant security policies, system logs, and cyber threat intelligence (CTI), and fuse risk assessments through a confidence-weighted trust algorithm to trigger automated containment actions. We evaluate the framework on a five-zone Internet of Battlefield Things (IoBT) coalition testbed across four MITRE ATT&amp;CK-mapped post-authentication attack scenarios. Across 602 evaluation samples, Agentic-ZTA achieves 95.7% overall detection accuracy, 94.9% precision, 97.7% recall, and a 96.2% F1-score with a 6.9% false positive rate, demonstrating reliable, auditable, and autonomous post-authentication defense.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.MA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.NI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-15T18:20:46Z</published>
+    <arxiv:comment>Accepted at the 2026 IEEE International Conference on Big Data (IEEE BigData 2026). 10 pages, 3 figures, 2 tables. Extends Agentic-ZTA (https://arxiv.org/pdf/2610.05782) to continuous post-authentication threat detection and autonomous mitigation</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Shovan Roy</name>
+    </author>
+    <author>
+      <name>Lopamudra Praharaj</name>
+    </author>
+    <author>
+      <name>Maanak Gupta</name>
+    </author>
+  </entry>
+</feed>
+

@@ -1,0 +1,46 @@
+{
+  "schema": "SWNF-T3-V11-DEEP-EXTRACTION/1",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "generated_at_utc": "2026-12-28T20:22:43Z",
+  "scope": {
+    "depth_policy": "CANONICAL_DEEP / OLD_SEMANTIC_DIFF / DISCUSSION_FINAL_OR_OVERTURNED",
+    "canonical_text_md_txt": 2309,
+    "near_dup_text_md_txt": 76,
+    "exact_dup_policy": "ZERO_SEMANTIC_DIFF_BY_SHA256"
+  },
+  "scan_stats": {
+    "canonical_files_scanned": 2309,
+    "near_dup_files_scanned": 76,
+    "bytes_scanned": 352165025
+  },
+  "extracted_rows": 114599,
+  "by_tier": {
+    "DISCUSSION_FINAL_OR_OVERTURNED": 5657,
+    "CANONICAL_DEEP_FINALIZATION": 28361,
+    "CANONICAL_DEEP_NORMATIVE": 80548,
+    "OLD_SEMANTIC_DIFF": 33
+  },
+  "by_polarity": {
+    "FINALIZED": 19271,
+    "OVERTURNED": 14755,
+    "NORMATIVE": 80548,
+    "OLD_VERSION_DIFF": 25
+  },
+  "dynamics": {
+    "rows": 2661,
+    "counts": {
+      "SEMANTIC_PRESERVED": 2555,
+      "SEMANTIC_CONVERSION_FLAGGED": 78,
+      "CONVERSION_GUARDRAIL": 28
+    },
+    "preserve_rule": "gradient/attractor/field semantics preserved; gate/penalty conversion flagged; philosophical provenance carries zero engineering weight"
+  },
+  "outputs": {
+    "deep_extraction": "state/deep-extraction.tsv",
+    "deep_extraction_sha256": "37c3ed26e7b8e3d08f39fc4b687f63043a44aa8a88cf542e77f15966231d6f24",
+    "dynamics_semantics": "state/dynamics-semantics.tsv",
+    "dynamics_semantics_sha256": "8f8eb4b96934b9f21770e205954b9834c3a16dd171df6931d3864f4f2c51b725",
+    "hash_algorithm": "raw-file-bytes-sha256"
+  },
+  "note": "此檔是補提取與定案/被推翻對映；不是規格本體。工程基線引用仍以 concept_id＋locator＋version digest 為準。"
+}

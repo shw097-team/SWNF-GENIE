@@ -1,0 +1,20 @@
+{
+  "schema": "SWNF-T3-V11-ACCEPTANCE-CARD/1",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "generated_at_local": "2026-12-29T08:30:54+08:00",
+  "status": "TECHNICAL_PASS_AWAITING_OWNER_ACCEPTANCE",
+  "decision_requested": "ACCEPT|REJECT",
+  "private_deliverable_accepted": false,
+  "owner_acceptance": "PENDING_OWNER",
+  "pack_digest": "sha256:80472a081d961ea1f811ca2cc6c3e2aa1e59f8737e355a82b20b812dbc343a89",
+  "manifest_sha256": "dcc90b0d2624438b9245ff48e3c693f6bca6550d0d0e27a016f1ed9fc6eadf1a",
+  "seal_digest": "sha256:977aad7b5afda4abc0f101edbc939d0a64398eced1a02de3fb70d114b16661a2",
+  "shared_receipt_anchor": "sha256:d8b6071e13bdc7f99280877018b71122588085f536f23eef32aab6690c6f9083",
+  "unknowns": [
+    "token cost = UNKNOWN（無 per-module token 儀器；只報牆鐘）",
+    "off-disk second copy 未做（R-T3-05B；無已授權異碟可寫根，明示取捨，不宣稱封存完備）",
+    "PROVENANCE_ONLY 172,411 條未逐條人工語義審查（非規範；R-T3-04 narrowed）",
+    "v1.1 尚未經 Owner 接受；目前只到 technical pass + second-seat pass + seal readback",
+    "無 host attestation / formal qualification / production release；宣稱上限 TEST_ENV_ONLY"
+  ]
+}

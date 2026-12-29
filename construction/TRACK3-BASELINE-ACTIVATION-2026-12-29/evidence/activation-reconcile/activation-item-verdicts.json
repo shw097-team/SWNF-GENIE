@@ -1,0 +1,141 @@
+{
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "details": {
+    "agent_activation_audit": "sha256:9d7104c78cea905a722558cf44ed025ec39fc6f97f339ba3fb6502464bf5215e",
+    "blind_answer": "sha256:f0a9fb7dd86fea58c071c2b1cdf55f88278770f7e45ed8e8dd5ddef3c1c01158",
+    "citation_gate": "sha256:c385d6c14de2ba48ac8307e4f26d289a82b31813e871f76a31795fab445cd3cb",
+    "conflict_round2_deep_review": "sha256:5dbdfb01c447cf23653221c5147353052c90b5a2b45529a60cd3d7ef60d84003",
+    "conflict_second_check": "sha256:41b2608a4da3c5726f0daadffb330d04dd8aa4acc859aedfa8fd01efd672a136",
+    "consumer_pack": "sha256:e8e19cfbcbe6c6b63726839e34adab2970b7f192b2d30c311e3e69a4cb8a48ce",
+    "drift_five": "sha256:4e27764e0d0f08b81a8e602b5ef48bae022fa1bc69e17d5521645783d13c3bb1",
+    "false_negative_deep_review": "sha256:c9be8c2ec1d765e37e7bad4448f678635702a2c08243feec9fe5ab135ccd6d6c"
+  },
+  "digest": "sha256:15b823c6930c4b9e1a4dfc009077e105c560984fb6f9e6deb4ca6f2121b2594d",
+  "generated_at_utc": "2026-12-29T14:38:59Z",
+  "independent_review_sources": {
+    "agent_activation_audit": {
+      "blocking_findings": 3,
+      "file_sha256": "sha256:9d7104c78cea905a722558cf44ed025ec39fc6f97f339ba3fb6502464bf5215e",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK3-BASELINE-ACTIVATION-2026-12-29\\evidence\\activation-reconcile\\agent-activation-audit.json"
+    },
+    "citation_gate_rerun": {
+      "file_sha256": "sha256:c385d6c14de2ba48ac8307e4f26d289a82b31813e871f76a31795fab445cd3cb",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK3-BASELINE-ACTIVATION-2026-12-29\\evidence\\activation-reconcile\\citation-gate-rerun.json"
+    },
+    "conflict_round2_deep_review": {
+      "file_sha256": "sha256:5dbdfb01c447cf23653221c5147353052c90b5a2b45529a60cd3d7ef60d84003",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK3-BASELINE-ACTIVATION-2026-12-29\\evidence\\activation-reconcile\\conflict-round2-deep-review.json"
+    },
+    "conflict_second_check": {
+      "file_sha256": "sha256:41b2608a4da3c5726f0daadffb330d04dd8aa4acc859aedfa8fd01efd672a136",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK3-BASELINE-ACTIVATION-2026-12-29\\evidence\\activation-reconcile\\conflict-round2-second-check.json",
+      "summary": {
+        "blocking_findings": [
+          "BLOCKING: conflict-round2.json used two fixed template sentences and marked all 218 candidates resolved=true; that is not substantively adequate evidence for conflict reconciliation because it lacks pair-specific semantic grounding and cannot distinguish true contradiction from co-occurrence, scope separation, whole-part composition, role specialization, current supersede winners, or existing-conflict coverage.",
+          "BLOCKING: This independent n=30 sample yields 0 CONFLICT_IN_CURRENT_BASELINE and 30 NO_CONFLICT_IN_CURRENT_BASELINE across heterogeneous relations; a universal resolved=true result erases these distinctions and cannot substantiate substantive adjudication of the remaining 188 candidates.",
+          "BLOCKING: Four sample candidates (CF2-077, CF2-189, CF2-208, CF2-210) have empty context/baseline_lines, so a generic context/definition-scope template cannot serve as sentence-level evidence for them.",
+          "BLOCKING: No sample pair is an opposing old-vs-new pair covered by CF-01..CF-21; references to CF-01/CF-02/CF-03/CF-17/CF-18/CF-21 involve same-side current winners or current policies, so no sample candidate warrants an EXISTING_CONFLICT:<id> tag."
+        ],
+        "blocking_findings_count": 4,
+        "conflict_count": 0,
+        "n": 30,
+        "no_conflict_count": 30,
+        "template_only_adequate": false
+      }
+    },
+    "drift_five_recompute": {
+      "file_sha256": "sha256:4e27764e0d0f08b81a8e602b5ef48bae022fa1bc69e17d5521645783d13c3bb1",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK3-BASELINE-ACTIVATION-2026-12-29\\evidence\\activation-reconcile\\drift-five-recompute.json"
+    },
+    "false_negative_deep_review": {
+      "file_sha256": "sha256:c9be8c2ec1d765e37e7bad4448f678635702a2c08243feec9fe5ab135ccd6d6c",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK3-BASELINE-ACTIVATION-2026-12-29\\evidence\\activation-reconcile\\false-negative-deep-review.json"
+    },
+    "truth_audit": {
+      "file_sha256": "sha256:471bc7c5ec8225fe741b5828bffaec203edca1720dd630a31bd473597c47b55e",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK3-BASELINE-ACTIVATION-2026-12-29\\evidence\\truth-layer-audit\\306-source-anchor-audit.json"
+    }
+  },
+  "key_findings": {
+    "citation_gate_raw_replay": {
+      "clean_unfiltered": "reviewer: 4/348 blocked; 0/344 was after filtering the 4 negation normative lines",
+      "good_controls_blocked": "reviewer: 17/18 original GOOD controls blocked",
+      "migrated_copies_fixed_gate": "2/2 allowed under FixedCitationGate",
+      "original_injection_replay": "reviewer: 74/83 bad caught (9 missed: fullwidth/ZWSP 6, alias 3)",
+      "wo_aes_json_field_claim_ceiling": "JSON field claim_ceiling=TEST_ENV_ONLY not recognized by raw-string gate",
+      "wo_gen1_type": "wo-truth-events.json is SWNF-GEN1-WO-TRUTH/1 ledger events, not a standalone work order"
+    },
+    "conflict_round2": {
+      "covered_pairs": 0,
+      "dominant_line_candidate_count": 155,
+      "hardcoded_resolved_true": true,
+      "independent_30_sample_conflicts": 0,
+      "self_pairs": [
+        "CF2-127",
+        "CF2-144",
+        "CF2-179"
+      ],
+      "unique_templates": 2
+    },
+    "false_negative": {
+      "old_probe_flagged": "120/120",
+      "sensitivity_miss_en_no_keyword": 0.9666666666666667,
+      "sensitivity_miss_zh_no_keyword": 0.9666666666666667
+    },
+    "truth_audit": {
+      "card54_live_drift_detected": true,
+      "conflict_failed_ids": [
+        "CF-04"
+      ],
+      "conflicts_strict_verified": "20/21",
+      "non_source_backed_n": 37,
+      "sample_non_source_backed_verified": "10/10",
+      "sample_source_mine_backed_verified": "50/50",
+      "source_mine_backed_n": 269,
+      "stored_snippet_truncated_n": 84
+    }
+  },
+  "overall": "PARTIAL_TWO_VERIFIED_FOUR_DOWNGRADED_ONE_SNAPSHOT_ONLY",
+  "overall_reason": "Consumer support pack and S3 cell snapshot reconcile. Mechanical blind answer is downgraded. Citation gate is REDO_REQUIRED on original injection corpus and unfiltered clean corpus. Drift five numbers are local self-measurement only. False-negative batch2 and conflict round2 are downgraded as tautological/template false green and require redo. Truth-layer strict v2 audit finds 269/306 source-mine-backed, 37/306 declared non-source layers; 20/21 conflicts strict pass, CF-04 metadata gap.",
+  "revisions_from_v1": [
+    {
+      "from": "VERIFIED_WITH_ONE_MISS_FIXED_LATER",
+      "id": "BF-01",
+      "item": "citation_gate",
+      "reason": "Independent reviewer reconstructed the original 101 injections from Track3 09_drift_enforcement.py: raw replay caught only 74/83 bad injections (9 misses: fullwidth/ZWSP 6, alias 3), while 17/18 original GOOD controls were blocked; 0/344 clean came after filtering 4 negation normative lines that the gate would block (4/348 unfiltered). Also WO-AES claim_ceiling exists as JSON field but raw-string gate reports MISSING_CLAIM_CEILING; wo-truth-events.json is a ledger event record, not a standalone work order.",
+      "to": "DOWNGRADED_REDO_REQUIRED_SOURCE_CORPUS"
+    },
+    {
+      "from": "DOWNGRADED_TAUTOLOGICAL_SELF_CONFIRMATION",
+      "id": "BF-02",
+      "item": "false_negative_batch2",
+      "reason": "Independent reviewer confirmed tautology: every probe embeds exact provenance ID, exact name, and normative keywords, so 120/120 flagged and 0.0 rate are guaranteed by construction; our independent sensitivity retest also finds ~96.7% miss when normative phrasing lacks the narrow regex trigger.",
+      "to": "DOWNGRADED_TAUTOLOGICAL_SELF_CONFIRMATION_REDO_REQUIRED"
+    },
+    {
+      "from": "DOWNGRADED_TO_TEMPLATE_ONLY",
+      "id": "BF-03",
+      "item": "conflict_round2",
+      "reason": "Independent reviewer confirmed hardcoded resolved=True, only 2 templates, 3 self-pairs (CF2-127/144/179), covered_pairs=0 because loser IDs were not mapped to C11; our independent 30-sample says 0 conflicts but confirms template-only insufficient.",
+      "to": "DOWNGRADED_TEMPLATE_ONLY_FALSE_GREEN_REDO_REQUIRED"
+    },
+    {
+      "from": "VERIFIED_AS_REPORTED_LIMITED_SCOPE",
+      "id": "DRIFT-01",
+      "item": "drift_five_numbers",
+      "reason": "Independent reviewer found external_consumer_events=0 is hardcoded, many external denominators are 0/0, and unit mismatch exists (sealed_alias counted per line while denominator is citations; invalid digest can double-count per citation). It is only a local self-measurement, not an external zero-drift proof.",
+      "to": "DOWNGRADED_LOCAL_SELF_MEASUREMENT_ONLY"
+    }
+  ],
+  "schema": "T3BA-ACTIVATION-ITEM-VERDICTS/2",
+  "supersedes": "activation-item-verdicts-v1.json (preserved)",
+  "verdicts": {
+    "blind_answer": "DOWNGRADED_TO_MECHANICAL_DRILL_ONLY",
+    "citation_gate": "DOWNGRADED_REDO_REQUIRED_SOURCE_CORPUS",
+    "conflict_round2": "DOWNGRADED_TEMPLATE_ONLY_FALSE_GREEN_REDO_REQUIRED",
+    "consumer_support_pack": "VERIFIED",
+    "drift_five_numbers": "DOWNGRADED_LOCAL_SELF_MEASUREMENT_ONLY",
+    "false_negative_batch2": "DOWNGRADED_TAUTOLOGICAL_SELF_CONFIRMATION_REDO_REQUIRED",
+    "s3_track3_cell": "VERIFIED_AS_SNAPSHOT_ONLY_REFRESHED_IN_T3BA_06"
+  }
+}

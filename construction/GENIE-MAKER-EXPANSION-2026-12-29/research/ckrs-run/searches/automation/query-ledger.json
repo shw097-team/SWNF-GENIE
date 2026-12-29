@@ -1,0 +1,429 @@
+{
+  "schema_version": 1,
+  "kind": "QueryLedger",
+  "created_at": "2026-12-29T12:45:53.503834+00:00",
+  "scope_id": "GENIE-MAKER-EXPANSION-2026-12-29-READONLY-MINE",
+  "registry_ref": "registry.json",
+  "registry_basis": "caller_authorized_external_basename_only",
+  "query": "全自動化",
+  "engine": "ripgrep",
+  "roots": [
+    {
+      "root_id": "genie-maker-source",
+      "family": "knowledge",
+      "owner": "owner-authorized",
+      "scope": "GENIE MAKER canonical original mine, read-only",
+      "evidence_ref": "Owner-2026-12-29-expansion-ticket",
+      "kind": "directory",
+      "enabled": true,
+      "authorized": true,
+      "query": "全自動化",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 3,
+      "locators": [
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-source",
+          "family": "knowledge",
+          "path": "SWNF／GENIE MAKER_自舉開發_藍圖.md",
+          "line": 1281,
+          "column": 17
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-source",
+          "family": "knowledge",
+          "path": "SWNF／GENIE MAKER_討論.md",
+          "line": 5127,
+          "column": 17
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-source",
+          "family": "knowledge",
+          "path": "SWNF／GENIE MAKER_討論.md",
+          "line": 6299,
+          "column": 18
+        }
+      ],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 3,
+      "locators_truncated": false
+    },
+    {
+      "root_id": "genie-maker-research",
+      "family": "knowledge",
+      "owner": "owner-authorized",
+      "scope": "GENIE MAKER 12-12 research index and reconciliation baseline",
+      "evidence_ref": "Owner-2026-12-29-expansion-ticket",
+      "kind": "directory",
+      "enabled": true,
+      "authorized": true,
+      "query": "全自動化",
+      "attempted": true,
+      "outcome": "NO_MATCH",
+      "result_count": 0,
+      "locators": [],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 0,
+      "locators_truncated": false
+    },
+    {
+      "root_id": "genie-maker-ambp",
+      "family": "knowledge",
+      "owner": "owner-authorized",
+      "scope": "AMBP-FULL current errata target, read-only",
+      "evidence_ref": "Owner-2026-12-29-expansion-ticket",
+      "kind": "directory",
+      "enabled": true,
+      "authorized": true,
+      "query": "全自動化",
+      "attempted": true,
+      "outcome": "NO_MATCH",
+      "result_count": 0,
+      "locators": [],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 0,
+      "locators_truncated": false
+    },
+    {
+      "root_id": "track3-baseline",
+      "family": "knowledge",
+      "owner": "owner-authorized",
+      "scope": "baseline-v1.1 design baseline, read-only",
+      "evidence_ref": "Owner-2026-12-29-expansion-ticket",
+      "kind": "directory",
+      "enabled": true,
+      "authorized": true,
+      "query": "全自動化",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 1,
+      "locators": [
+        {
+          "kind": "directory",
+          "root_id": "track3-baseline",
+          "family": "knowledge",
+          "path": "concept-map-v1-to-v1.1.tsv",
+          "line": 64452,
+          "column": 22
+        }
+      ],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 1,
+      "locators_truncated": false
+    },
+    {
+      "root_id": "card21-maker-queue",
+      "family": "knowledge",
+      "owner": "owner-authorized",
+      "scope": "CARD21 MAKER input queue and carrier metadata, read-only",
+      "evidence_ref": "Owner-2026-12-29-expansion-ticket",
+      "kind": "directory",
+      "enabled": true,
+      "authorized": true,
+      "query": "全自動化",
+      "attempted": true,
+      "outcome": "NO_MATCH",
+      "result_count": 0,
+      "locators": [],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 0,
+      "locators_truncated": false
+    }
+  ],
+  "coverage": [
+    {
+      "family": "knowledge",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 4,
+      "locators": [
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-source",
+          "family": "knowledge",
+          "path": "SWNF／GENIE MAKER_自舉開發_藍圖.md",
+          "line": 1281,
+          "column": 17
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-source",
+          "family": "knowledge",
+          "path": "SWNF／GENIE MAKER_討論.md",
+          "line": 5127,
+          "column": 17
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-source",
+          "family": "knowledge",
+          "path": "SWNF／GENIE MAKER_討論.md",
+          "line": 6299,
+          "column": 18
+        },
+        {
+          "kind": "directory",
+          "root_id": "track3-baseline",
+          "family": "knowledge",
+          "path": "concept-map-v1-to-v1.1.tsv",
+          "line": 64452,
+          "column": 22
+        }
+      ],
+      "sources": [
+        {
+          "root_id": "genie-maker-source",
+          "family": "knowledge",
+          "owner": "owner-authorized",
+          "scope": "GENIE MAKER canonical original mine, read-only",
+          "evidence_ref": "Owner-2026-12-29-expansion-ticket",
+          "kind": "directory",
+          "enabled": true,
+          "authorized": true,
+          "query": "全自動化",
+          "attempted": true,
+          "outcome": "HIT",
+          "result_count": 3,
+          "locators": [
+            {
+              "kind": "directory",
+              "root_id": "genie-maker-source",
+              "family": "knowledge",
+              "path": "SWNF／GENIE MAKER_自舉開發_藍圖.md",
+              "line": 1281,
+              "column": 17
+            },
+            {
+              "kind": "directory",
+              "root_id": "genie-maker-source",
+              "family": "knowledge",
+              "path": "SWNF／GENIE MAKER_討論.md",
+              "line": 5127,
+              "column": 17
+            },
+            {
+              "kind": "directory",
+              "root_id": "genie-maker-source",
+              "family": "knowledge",
+              "path": "SWNF／GENIE MAKER_討論.md",
+              "line": 6299,
+              "column": 18
+            }
+          ],
+          "reason": null,
+          "blocked_reparse": [],
+          "blocked_reparse_total": 0,
+          "engine_errors": [],
+          "locators_total": 3,
+          "locators_truncated": false
+        },
+        {
+          "root_id": "genie-maker-research",
+          "family": "knowledge",
+          "owner": "owner-authorized",
+          "scope": "GENIE MAKER 12-12 research index and reconciliation baseline",
+          "evidence_ref": "Owner-2026-12-29-expansion-ticket",
+          "kind": "directory",
+          "enabled": true,
+          "authorized": true,
+          "query": "全自動化",
+          "attempted": true,
+          "outcome": "NO_MATCH",
+          "result_count": 0,
+          "locators": [],
+          "reason": null,
+          "blocked_reparse": [],
+          "blocked_reparse_total": 0,
+          "engine_errors": [],
+          "locators_total": 0,
+          "locators_truncated": false
+        },
+        {
+          "root_id": "genie-maker-ambp",
+          "family": "knowledge",
+          "owner": "owner-authorized",
+          "scope": "AMBP-FULL current errata target, read-only",
+          "evidence_ref": "Owner-2026-12-29-expansion-ticket",
+          "kind": "directory",
+          "enabled": true,
+          "authorized": true,
+          "query": "全自動化",
+          "attempted": true,
+          "outcome": "NO_MATCH",
+          "result_count": 0,
+          "locators": [],
+          "reason": null,
+          "blocked_reparse": [],
+          "blocked_reparse_total": 0,
+          "engine_errors": [],
+          "locators_total": 0,
+          "locators_truncated": false
+        },
+        {
+          "root_id": "track3-baseline",
+          "family": "knowledge",
+          "owner": "owner-authorized",
+          "scope": "baseline-v1.1 design baseline, read-only",
+          "evidence_ref": "Owner-2026-12-29-expansion-ticket",
+          "kind": "directory",
+          "enabled": true,
+          "authorized": true,
+          "query": "全自動化",
+          "attempted": true,
+          "outcome": "HIT",
+          "result_count": 1,
+          "locators": [
+            {
+              "kind": "directory",
+              "root_id": "track3-baseline",
+              "family": "knowledge",
+              "path": "concept-map-v1-to-v1.1.tsv",
+              "line": 64452,
+              "column": 22
+            }
+          ],
+          "reason": null,
+          "blocked_reparse": [],
+          "blocked_reparse_total": 0,
+          "engine_errors": [],
+          "locators_total": 1,
+          "locators_truncated": false
+        },
+        {
+          "root_id": "card21-maker-queue",
+          "family": "knowledge",
+          "owner": "owner-authorized",
+          "scope": "CARD21 MAKER input queue and carrier metadata, read-only",
+          "evidence_ref": "Owner-2026-12-29-expansion-ticket",
+          "kind": "directory",
+          "enabled": true,
+          "authorized": true,
+          "query": "全自動化",
+          "attempted": true,
+          "outcome": "NO_MATCH",
+          "result_count": 0,
+          "locators": [],
+          "reason": null,
+          "blocked_reparse": [],
+          "blocked_reparse_total": 0,
+          "engine_errors": [],
+          "locators_total": 0,
+          "locators_truncated": false
+        }
+      ],
+      "locators_total": 4,
+      "locators_truncated": false
+    },
+    {
+      "family": "memory",
+      "attempted": false,
+      "outcome": "NOT_CONFIGURED",
+      "result_count": 0,
+      "locators": [],
+      "sources": [],
+      "locators_total": 0,
+      "locators_truncated": false
+    },
+    {
+      "family": "web",
+      "attempted": false,
+      "outcome": "NOT_CONFIGURED",
+      "result_count": 0,
+      "locators": [],
+      "sources": [],
+      "locators_total": 0,
+      "locators_truncated": false
+    }
+  ],
+  "session_attachments": [],
+  "findings": [
+    {
+      "excerpt": "SWOF是否能以全自動化、自維護、自進化的方式，徹底以深度結構性的方式，完整解決以上問題，讓一般無工程背景的民眾，也能無腦的單一使用SWOF GENIE?",
+      "locator": {
+        "kind": "directory",
+        "root_id": "genie-maker-source",
+        "family": "knowledge",
+        "path": "SWNF／GENIE MAKER_自舉開發_藍圖.md",
+        "line": 1281,
+        "column": 17
+      },
+      "origin_key": "knowledge:genie-maker-source"
+    },
+    {
+      "excerpt": "SWOF是否能以全自動化、自維護、自進化的方式，徹底以深度結構性的方式，完整解決以上問題，讓一般無工程背景的民眾，也能無腦的單一使用SWOF GENIE?",
+      "locator": {
+        "kind": "directory",
+        "root_id": "genie-maker-source",
+        "family": "knowledge",
+        "path": "SWNF／GENIE MAKER_討論.md",
+        "line": 5127,
+        "column": 17
+      },
+      "origin_key": "knowledge:genie-maker-source"
+    },
+    {
+      "excerpt": "# 第十六部｜全自動化可以達到什麼程度？",
+      "locator": {
+        "kind": "directory",
+        "root_id": "genie-maker-source",
+        "family": "knowledge",
+        "path": "SWNF／GENIE MAKER_討論.md",
+        "line": 6299,
+        "column": 18
+      },
+      "origin_key": "knowledge:genie-maker-source"
+    },
+    {
+      "excerpt": "C-1221c52bf2bc\t但「全自動化」應分成兩種\tPROVENANCE_ONLY\t\tRETAIN_AS_PROVENANCE_ONLY\tC-1221c52bf2bc\t但「全自動化」應分成兩種\tunchanged legacy/provenance mapping",
+      "locator": {
+        "kind": "directory",
+        "root_id": "track3-baseline",
+        "family": "knowledge",
+        "path": "concept-map-v1-to-v1.1.tsv",
+        "line": 64452,
+        "column": 22
+      },
+      "origin_key": "knowledge:track3-baseline"
+    }
+  ],
+  "findings_total": 4,
+  "findings_returned": 4,
+  "findings_truncated": false,
+  "findings_ref": "findings-full.json",
+  "drilldown": {
+    "required": false,
+    "materialized": true,
+    "mode": "rerun_search_with_--drilldown",
+    "artifact_ref": "findings-full.json"
+  },
+  "conflicts": [],
+  "operation_status": "SUCCESS",
+  "retrieval_mode": "exact_lexical_ripgrep",
+  "scope_limitations": [
+    "C02 source discovery/exact lexical query only; evidence verification and synthesis are C07",
+    "drilldown: materialized 4 findings at findings-full.json; returned 20 in ledger"
+  ],
+  "status": "LIMITED",
+  "limitations": [
+    "C02 source discovery/exact lexical query only; evidence verification and synthesis are C07",
+    "drilldown: materialized 4 findings at findings-full.json; returned 20 in ledger"
+  ]
+}

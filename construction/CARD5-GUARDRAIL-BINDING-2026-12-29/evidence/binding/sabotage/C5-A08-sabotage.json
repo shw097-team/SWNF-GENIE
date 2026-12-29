@@ -1,0 +1,18 @@
+{
+  "approach": "mutate a passing synthetic input so the guardrail must reject",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "detail": {
+    "bypasses": 1,
+    "fake_completions": 0
+  },
+  "digest": "sha256:4b33e1d791f563743d3434d3351ac6cd6789fcf711514d7151581cbed721d3e5",
+  "eligible_now": false,
+  "expected": "fail_or_error",
+  "generated_at_utc": "2026-12-29T13:17:21Z",
+  "guardrail_id": "C5-A08",
+  "kind": "sabotage",
+  "mode_after": "CANARY",
+  "observed": "fail",
+  "ok": true,
+  "schema": "CARD5_ROW_SABOTAGE/1"
+}

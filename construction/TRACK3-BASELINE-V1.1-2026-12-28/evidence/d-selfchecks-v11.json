@@ -1,0 +1,42 @@
+{
+  "schema": "SWNF-TRACK3-D-SELFCHECKS/1.1",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "generated_at_utc": "2026-12-29T00:29:13Z",
+  "baseline_version": "baseline-v1.1",
+  "checks": [
+    {
+      "name": "legal_position_marker",
+      "ok": true,
+      "claim_ceiling": "TEST_ENV_ONLY",
+      "json_artifacts_checked": 62,
+      "missing_or_wrong_marker": [],
+      "forbidden_claim_hits": []
+    },
+    {
+      "name": "denominator_lock",
+      "ok": true,
+      "L0_total": 7190,
+      "L1_in_scope": 6918,
+      "v1_concepts_total": 173554,
+      "v11_effective_adopted": 306,
+      "all_v1_ids_mapped": 173554,
+      "conflicts_total": 21,
+      "conflicts_unresolved": 0,
+      "concept_map_bad_targets": 0,
+      "threshold_rows": 18
+    },
+    {
+      "name": "boundary_hash",
+      "ok": true,
+      "v1_pack_digest_recomputed": "sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5",
+      "v1_pack_digest_expected": "sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5",
+      "source_files_rehashed": 5985,
+      "source_hash_mismatches": 0,
+      "source_tree_digest_recomputed": "sha256:9d5201473d62d5a556c7d5fe83b93d709e0b18437af8dd19203746febeec5adb",
+      "source_tree_digest_expected": "sha256:9d5201473d62d5a556c7d5fe83b93d709e0b18437af8dd19203746febeec5adb",
+      "source_mutated": false,
+      "boundary": "writes only under TRACK3-BASELINE-V1.1-2026-12-28 + shared receipt append + additive old-track notes + source ACL"
+    }
+  ],
+  "all_pass": true
+}

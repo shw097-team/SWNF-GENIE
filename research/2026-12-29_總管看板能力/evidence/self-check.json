@@ -1,0 +1,61 @@
+{
+  "card": "CARD38",
+  "generated_at_utc": "2026-12-29T12:20:42.909145+00:00",
+  "claim_ceiling": "RESEARCH_AND_BLUEPRINT_ONLY_TEST_ENV_ONLY",
+  "bundle": {
+    "bundle_digest": "bf005deefac202dd11465494bd6524487bac6c0a4ffea5a2a0435f3f28335067",
+    "content_digest": "c882ba9a5c2aa7f714434cbf5bf0b413ed260adba42e8b9f1f9538679af0b1f2",
+    "file_count": 6,
+    "roles": [
+      "pack01",
+      "pack02",
+      "pack03",
+      "pack04",
+      "dag",
+      "discovery"
+    ],
+    "scope_state": "OPEN",
+    "strict_compiler_ok": true,
+    "compiler_intent_status": "UNVERIFIED_LEGACY"
+  },
+  "traceability": {
+    "requirements": 25,
+    "acceptance_cases": 25,
+    "unreferenced_ac": [],
+    "unknown_ac": []
+  },
+  "policies": {
+    "SHADOW-BOARD-1.json": "9299043802c3637811d462027018b72c33f53d1bbc86b17fd685625cd991fdc6",
+    "OBSERVABILITY-1.json": "3b8ed209784cd10b2291b67cd0a0633f893e99cf15f1418efb27d80cf8d57622"
+  },
+  "local_sources": {
+    "count": 34,
+    "mismatch": []
+  },
+  "ckrs_report_audit": {
+    "ok": true,
+    "missing_dimensions": [],
+    "errors": [],
+    "coverage": 0.3365
+  },
+  "review": {
+    "report": "06_獨立審查報告.md",
+    "class": "SAME_MODEL_BOUNDED",
+    "final_verdict": "ACCEPT",
+    "blocking": 0
+  },
+  "implementation_py_files_in_output": [],
+  "no_runtime_activation": true,
+  "path_conflict": "Source and output actual path is E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\SWNF GENIE_Workspace\\research\\2026-12-29_總管看板能力; original top-level SWNF GENIE_Workspace path absent.",
+  "checks": {
+    "bundle_six_roles": true,
+    "bundle_strict_ok": true,
+    "trace_ac_consistent": true,
+    "policies_pinned_in_ambp": true,
+    "local_manifest_verified": true,
+    "ckrs_audit_ok": true,
+    "no_implementation_py": true,
+    "review_blocking_zero": true
+  },
+  "ok": true
+}

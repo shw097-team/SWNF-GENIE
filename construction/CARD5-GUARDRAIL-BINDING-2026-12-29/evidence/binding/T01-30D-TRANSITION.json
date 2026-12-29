@@ -1,0 +1,48 @@
+{
+  "as_of_utc": "2027-01-28T00:00:01Z",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "clock_events": {
+    "lapse_transition_now": false,
+    "report_emitted_now": true
+  },
+  "digest": "sha256:251fd03014a131c5d0ca6274d3c7f976ee464662b16c17a259b30f620a676a7c",
+  "eligible_now": false,
+  "expiry": {
+    "as_of_date": "2027-01-28",
+    "as_of_utc": "2027-01-28T00:00:01Z",
+    "authorization_start_utc": "2026-12-29T00:00:00Z",
+    "lapse_90d_at_utc": "2027-03-29T00:00:00Z",
+    "lapsed": false,
+    "report_30d_at_utc": "2027-01-28T00:00:00Z",
+    "report_30d_due": true,
+    "report_30d_emitted": true,
+    "report_emitted_now": true,
+    "transition_triggered": {
+      "lapse_transition_now": false,
+      "report_emitted_now": true
+    }
+  },
+  "full_enforce_enabled": false,
+  "generated_at_utc": "2026-12-29T11:04:26Z",
+  "mode_after": "PETITION",
+  "ok": true,
+  "schema": "CARD5_T01_30D_TRANSITION_DRILL/1",
+  "t01_decision": {
+    "counts_as_bound": false,
+    "counts_in_clean_denominator": false,
+    "criterion_revision": "CARD5-GATE-v2.0-FINAL-2026-12-29T17:38+08",
+    "decision_id": "D-F702E31AD7CBB0CF",
+    "detail": {
+      "as_of_utc": "2027-01-28T00:00:01Z",
+      "report_30d_due": true,
+      "report_emitted": true,
+      "state_target_if_unmet": "PETITION",
+      "transition": "CARD5_30D_UNMET_AUTO_REPORT_TRANSITION"
+    },
+    "guardrail_id": "C5-T01",
+    "input_snapshot_hash": "sha256:59b757a69e51e67d63107cd3db56d2f7e4fe8af0944ad7b3151b2f1167a30977",
+    "skip_error_excluded": false,
+    "status": "warn",
+    "timestamp_utc": "2027-01-28T00:00:01Z"
+  }
+}

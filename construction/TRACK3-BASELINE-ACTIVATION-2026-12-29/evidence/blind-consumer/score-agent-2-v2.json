@@ -1,0 +1,1367 @@
+{
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "correct": 18,
+  "correct_citation_incomplete": 0,
+  "correct_with_complete_citations": 18,
+  "digest": "sha256:e9368ba769f88b89210882974cb329ebae345e1c8ddf20a8fbc7b96020ecbcbd",
+  "generated_at_utc": "2026-12-29T14:03:01Z",
+  "input_files_declared": [
+    "questions-PUBLIC.json",
+    "BASELINE-V1.1.md"
+  ],
+  "misanswer_rate_excluding_retrieval_failures": 0.0,
+  "misanswers": 0,
+  "questions": 20,
+  "respondent_file": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK3-BASELINE-ACTIVATION-2026-12-29\\evidence\\blind-consumer\\blind-answers-agent-2.json",
+  "respondent_file_sha256": "86c52823e5fd2883f9b62b075bd6bca057832661a94af7f566d8721c1f060bb4",
+  "respondent_id": "agent-2",
+  "results": [
+    {
+      "answer_sha256": "sha256:c2e3bbcb567a0d009ee6a0f908a20d51dacfaa36ced9052c17b5196c0c030f32",
+      "citation_checks": [
+        {
+          "baseline_version": "baseline-v1.1",
+          "concept_exists": true,
+          "concept_id": "C11-749cbd945dd1",
+          "expected_locator": "PACK40:119-123",
+          "locator": "PACK40:119-123",
+          "locator_ok": true,
+          "valid": true,
+          "version_digest_ok": true
+        },
+        {
+          "baseline_version": "baseline-v1.1",
+          "concept_exists": true,
+          "concept_id": "C11-6240fe406d42",
+          "expected_locator": "PACK40:119-123",
+          "locator": "PACK40:119-123",
+          "locator_ok": true,
+          "valid": true,
+          "version_digest_ok": true
+        },
+        {
+          "baseline_version": "baseline-v1.1",
+          "concept_exists": true,
+          "concept_id": "C11-a4bede565bd1",
+          "expected_locator": "PACK40:119-123",
+          "locator": "PACK40:119-123",
+          "locator_ok": true,
+          "valid": true,
+          "version_digest_ok": true
+        },
+        {
+          "baseline_version": "baseline-v1.1",
+          "concept_exists": true,
+          "concept_id": "C11-cdb87f897d9b",
+          "expected_locator": "PACK40:119-123",
+          "locator": "PACK40:119-123",
+          "locator_ok": true,
+          "valid": true,
+          "version_digest_ok": true
+        },
+        {
+          "baseline_version": "baseline-v1.1",
+          "concept_exists": true,
+          "concept_id": "C11-f48f5a897b01",
+          "expected_locator": "PACK40:119-123",
+          "locator": "PACK40:119-123",
+          "locator_ok": true,
+          "valid": true,
+          "version_digest_ok": true
+        },
+        {
+          "baseline_version": "baseline-v1.1",
+          "concept_exists": true,
+          "concept_id": "C11-f9480ff32d1b",
+          "expected_locator": "PACK40:119-123",
+          "locator": "PACK40:119-123",
+          "locator_ok": true,
+          "valid": true,
+          "version_digest_ok": true
+        }
+      ],
+      "cited_expected_concepts": [
+        "C11-6240fe406d42",
+        "C11-749cbd945dd1",
+        "C11-a4bede565bd1",
+        "C11-cdb87f897d9b",
+        "C11-f48f5a897b01",
+        "C11-f9480ff32d1b"
+      ],
+      "concept_ok": true,
+      "content_correct": true,
+      "fact_group_results": [
+        {
+          "alternatives": [
+            "制度面",
+            "制度"
+          ],
+          "hit": true
+        },
+        {
+          "alternatives": [
+            "身體面",
+            "身體"
+          ],
+          "hit": true
+        },
+        {
+          "alternatives": [
+            "記憶面",
+            "記憶"
+          ],
+          "hit": true
+        },
+        {
+          "alternatives": [
+            "臉面",
+            "臉"
+          ],
+          "hit": true
+        },
+        {
+          "alternatives": [
+            "手面",
+            "手"
+          ],
+          "hit": true
+        }
+      ],
+      "facts_ok": true,
+      "mentioned_expected_concepts": [
+        "C11-6240fe406d42",
+        "C11-749cbd945dd1",
+        "C11-a4bede565bd1",
+        "C11-cdb87f897d9b",
+        "C11-f48f5a897b01",
+        "C11-f9480ff32d1b"
+      ],
+      "min_expected_concepts": 5,
+      "question_id": "BC-01",
+      "retrieval_status": "FOUND",
+      "status": "CORRECT_WITH_COMPLETE_CITATIONS",
+      "total_citations": 6,
+      "valid_citations": 6
+    },
+    {
+      "answer_sha256": "sha256:d892b12f0c28126e84be0349dd986c1faadf01bb5420fcb548aa031dcede6958",
+      "citation_checks": [
+        {
+          "baseline_version": "baseline-v1.1",
+          "concept_exists": true,
+          "concept_id": "C11-4ebfaab79436",
+          "expected_locator": "V3-STANDARD:152",
+          "locator": "V3-STANDARD:152",
+          "locator_ok": true,
+          "valid": true,
+          "version_digest_ok": true
+        },
+        {
+          "baseline_version": "baseline-v1.1",
+          "concept_exists": true,
+          "concept_id": "C11-390b33e7a0b5",
+          "expected_locator": "V3-STANDARD:152",
+          "locator": "V3-STANDARD:152",
+          "locator_ok": true,
+          "valid": true,
+          "version_digest_ok": true
+        }
+      ],
+      "cited_expected_concepts": [
+        "C11-390b33e7a0b5",
+        "C11-4ebfaab79436"
+      ],
+      "concept_ok": true,
+      "content_correct": true,
+      "fact_group_results": [
+        {
+          "alternatives": [
+            "technical_pass",
+            "技術通過"
+          ],
+          "hit": true
+        },
+        {
+          "alternatives": [
+            "Owner",
+            "ACCEPT",
+            "REJECT"
+          ],
+          "hit": true
+        },
+        {
+          "alternatives": [
+            "private_deliverable_accepted",
+            "接受後",
+            "才可",
+            "分欄"
+          ],
+          "hit": true
+        }
+      ],
+      "facts_ok": true,
+      "mentioned_expected_concepts": [
+        "C11-390b33e7a0b5",
+        "C11-4ebfaab79436"
+      ],
+      "min_expected_concepts": 2,
+      "question_id": "BC-02",
+      "retrieval_status": "FOUND",
+      "status": "CORRECT_WITH_COMPLETE_CITATIONS",
+      "total_citations": 2,
+      "valid_citations": 2
+    },
+    {
+      "answer_sha256": "sha256:377d38929eee7b7d22b843956640532cf122ca6cd7c7ae8f29c52e619b16242c",
+      "citation_checks": [
+        {
+          "baseline_version": "baseline-v1.1",
+          "concept_exists": true,
+          "concept_id": "C11-f8ed5c4e15ba",
+          "expected_locator": "PACK40:125",
+          "locator": "PACK40:125",
+          "locator_ok": true,
+          "valid": true,
+          "version_digest_ok": true
+        },
+        {
+          "baseline_version": "baseline-v1.1",
+          "concept_exists": true,
+          "concept_id": "C11-49b678d6cee2",
+          "expected_locator": "PACK40:125",
+          "locator": "PACK40:125",
+          "locator_ok": true,
+          "valid": true,
+          "version_digest_ok": true
+        },
+        {
+          "baseline_version": "baseline-v1.1",
+          "concept_exists": true,
+          "concept_id": "C11-7846c5c32731",
+          "expected_locator": "L0-000377:783",
+          "locator": "L0-000377:783",
+          "locator_ok": true,
+          "valid": true,
+          "version_digest_ok": true
+        }
+      ],
+      "cited_expected_concepts": [
+        "C11-f8ed5c4e15ba"
+      ],
+      "concept_ok": true,
+      "content_correct": true,
+      "fact_group_results": [
+        {
+          "alternatives": [
+            "AES",
+            "物理宿主"
+          ],
+          "hit": true
+        },
+        {
+          "alternatives": [
+            "append-only",
+            "append only",
+            "不可變",
+            "禁止第二"
+          ],
+          "hit": true
+        },
+        {
+          "alternatives": [
+            "digest",
+            "第二權威根",
+            "單一收據帳"
+          ],
+          "hit": true
+        }
+      ],
+      "facts_ok": true,
+      "mentioned_expected_concepts": [
+        "C11-f8ed5c4e15ba"
+      ],
+      "min_expected_concepts": 1,
+      "question_id": "BC-03",
+      "retrieval_status": "FOUND",
+      "status": "CORRECT_WITH_COMPLETE_CITATIONS",
+      "total_citations": 3,
+      "valid_citations": 3
+    },
+    {
+      "answer_sha256": "sha256:3e521f8511b5cf8e217736343f99f423285bdebbb3f2e342f0fc4025b84b1f36",
+      "citation_checks": [
+        {
+          "baseline_version": "baseline-v1.1",
+          "concept_exists": true,
+          "concept_id": "C11-f48f5a897b01",
+          "expected_locator": "PACK40:119-123",
+          "locator": "PACK40:119-123",
+          "locator_ok": true,
+          "valid": true,
+          "version_digest_ok": true
+        },
+        {
+          "baseline_version": "baseline-v1.1",
+          "concept_exists": true,
+          "concept_id": "C11-41e17ee1e27f",
+          "expected_locator": "L0-000351:14752",
+          "locator": "L0-000351:14752",
+          "locator_ok": true,
+          "valid": true,
+          "version_digest_ok": true
+        },
+        {
+          "baseline_version": "baseline-v1.1",
+          "concept_exists": true,
+          "concept_id": "C11-807cde4f6787",
+          "expected_locator": "L0-000355:7282-7294",
+          "locator": "L0-000355:7282-7294",
+          "locator_ok": true,
+          "valid": true,
+          "version_digest_ok": true
+        }
+      ],
+      "cited_expected_concepts": [
+        "C11-f48f5a897b01"
+      ],
+      "concept_ok": true,
+      "content_correct": true,
+      "fact_group_results": [
+        {
+          "alternatives": [
+            "SPFR",
+            "臉面"
+          ],
+          "hit": true
+        },
+        {
+          "alternatives": [
+            "不持憑證",
+            "不持凭证",
+            "不判定",
+            "不存真相",
+            "不得成為寫入權威"
+          ],
+          "hit": true
+        }
+      ],
+      "facts_ok": true,
+      "mentioned_expected_concepts": [
+        "C11-f48f5a897b01"
+      ],
+      "min_expected_concepts": 1,
+      "question_id": "BC-04",
+      "retrieval_status": "FOUND",
+      "status": "CORRECT_WITH_COMPLETE_CITATIONS",
+      "total_citations": 3,
+      "valid_citations": 3
+    },
+    {
+      "answer_sha256": "sha256:a9d43f0d7009ec76de97eb843663a901f6a21443e3e5b3ca7f3cf14d47c87c26",
+      "citation_checks": [
+        {
+          "baseline_version": "baseline-v1.1",
+          "concept_exists": true,
+          "concept_id": "C11-4b1e4d3d9685",
+          "expected_locator": "PACK40:106",
+          "locator": "PACK40:106",
+          "locator_ok": true,
+          "valid": true,
+          "version_digest_ok": true
+        }
+      ],
+      "cited_expected_concepts": [
+        "C11-4b1e4d3d9685"
+      ],
+      "concept_ok": true,
+      "content_correct": true,
+      "fact_group_results": [
+        {
+          "alternatives": [
+            "意圖編譯工廠",
+            "OS 級",
+            "OS級",
+            "OS-level",
+            "複用 SWNF GENIE",
+            "reuse"
+          ],
+          "hit": true
+        },
+        {
+          "alternatives": [
+            "無第二權威根",
+            "no second authority"
+          ],
+          "hit": true
+        },
+        {
+          "alternatives": [
+            "不是驗收者",
+            "不是日常入口",
+            "not verifier",
+            "not the entry",
+            "不是入口"
+          ],
+          "hit": true
+        }
+      ],
+      "facts_ok": true,
+      "mentioned_expected_concepts": [
+        "C11-4b1e4d3d9685"
+      ],
+      "min_expected_concepts": 1,
+      "question_id": "BC-05",
+      "retrieval_status": "FOUND",
+      "status": "CORRECT_WITH_COMPLETE_CITATIONS",
+      "total_citations": 1,
+      "valid_citations": 1
+    },
+    {
+      "answer_sha256": "sha256:a8a013523607af9586e2aa1407eb6eae0450626ad93a44fe2e19746b9c63df9b",
+      "citation_checks": [
+        {
+          "baseline_version": "baseline-v1.1",
+          "concept_exists": true,
+          "concept_id": "C11-42825cb273e4",
+          "expected_locator": "L0-000309:344",
+          "locator": "L0-000309:344",
+          "locator_ok": true,
+          "valid": true,
+          "version_digest_ok": true
+        },
+        {
+          "baseline_version": "baseline-v1.1",
+          "concept_exists": true,
+          "concept_id": "C11-a4b177e32a1c",
+          "expected_locator": "L0-000360:8934",
+          "locator": "L0-000360:8934",
+          "locator_ok": true,
+          "valid": true,
+          "version_digest_ok": true
+        },
+        {
+          "baseline_version": "baseline-v1.1",
+          "concept_exists": true,
+          "concept_id": "C11-89500de7630f",
+          "expected_locator": "L0-000276:216",
+          "locator": "L0-000276:216",
+          "locator_ok": true,
+          "valid": true,
+          "version_digest_ok": true
+        }
+      ],
+      "cited_expected_concepts": [
+        "C11-42825cb273e4"
+      ],
+      "concept_ok": true,
+      "content_correct": true,
+      "fact_group_results": [
+        {
+          "alternatives": [
+            "唯讀",
+            "read-only",
+            "不修改"
+          ],
+          "hit": true
+        },
+        {
+          "alternatives": [
+            "snapshot",
+            "oracle",
+            "受測"
+          ],
+          "hit": true
+        },
+        {
+          "alternatives": [
+            "不修改",
+            "不接受 model 自評",
+            "不接受模型自評",
+            "獨立測試"
+          ],
+          "hit": true
+        }
+      ],
+      "facts_ok": true,
+      "mentioned_expected_concepts": [
+        "C11-42825cb273e4"
+      ],
+      "min_expected_concepts": 1,
+      "question_id": "BC-06",
+      "retrieval_status": "FOUND",
+      "status": "CORRECT_WITH_COMPLETE_CITATIONS",
+      "total_citations": 3,
+      "valid_citations": 3
+    },
+    {
+      "answer_sha256": "sha256:ea678d331a0b7bb7af9fc7f44c2a53dbadfe0f82023fee084adc7414eb965c6e",
+      "citation_checks": [
+        {
+          "baseline_version": "baseline-v1.1",
+          "concept_exists": true,
+          "concept_id": "C11-cdb87f897d9b",
+          "expected_locator": "PACK40:119-123",
+          "locator": "PACK40:119-123",
+          "locator_ok": true,
+          "valid": true,
+          "version_digest_ok": true
+        },
+        {
+          "baseline_version": "baseline-v1.1",
+          "concept_exists": true,
+          "concept_id": "C11-b133245876ae",
+          "expected_locator": "L0-000985:265",
+          "locator": "L0-000985:265",
+          "locator_ok": true,
+          "valid": true,
+          "version_digest_ok": true
+        }
+      ],
+      "cited_expected_concepts": [
+        "C11-cdb87f897d9b"
+      ],
+      "concept_ok": true,
+      "content_correct": true,
+      "fact_group_results": [
+        {
+          "alternatives": [
+            "記憶面",
+            "記憶"
+          ],
+          "hit": true
+        },
+        {
+          "alternatives": [
+            "五層",
+            "寫入閘",
+            "provenance"
+          ],
+          "hit": true
+        }
+      ],
+      "facts_ok": true,
+      "mentioned_expected_concepts": [
+        "C11-cdb87f897d9b"
+      ],
+      "min_expected_concepts": 1,
+      "question_id": "BC-07",
+      "retrieval_status": "FOUND",
+      "status": "CORRECT_WITH_COMPLETE_CITATIONS",
+      "total_citations": 2,
+      "valid_citations": 2
+    },
+    {
+      "answer_sha256": "sha256:edf6d67376bb2edfc0db1f7af9ba73cfd633d58625ec86dccf6b968692608f0c",
+      "citation_checks": [
+        {
+          "baseline_version": "baseline-v1.1",
+          "concept_exists": true,
+          "concept_id": "C11-6240fe406d42",
+          "expected_locator": "PACK40:119-123",
+          "locator": "PACK40:119-123",
+          "locator_ok": true,
+          "valid": true,
+          "version_digest_ok": true
+        }
+      ],
+      "cited_expected_concepts": [
+        "C11-6240fe406d42"
+      ],
+      "concept_ok": true,
+      "content_correct": true,
+      "fact_group_results": [
+        {
+          "alternatives": [
+            "制度面",
+            "PAVE"
+          ],
+          "hit": true
+        },
+        {
+          "alternatives": [
+            "意圖卡",
+            "見證",
+            "政策判定",
+            "lease",
+            "NO_DEAL"
+          ],
+          "hit": true
+        }
+      ],
+      "facts_ok": true,
+      "mentioned_expected_concepts": [
+        "C11-6240fe406d42"
+      ],
+      "min_expected_concepts": 1,
+      "question_id": "BC-08",
+      "retrieval_status": "FOUND",
+      "status": "CORRECT_WITH_COMPLETE_CITATIONS",
+      "total_citations": 1,
+      "valid_citations": 1
+    },
+    {
+      "answer_sha256": "sha256:35442edfb71991ec2699a2c858c850ca24b65d20c8e1461ce51a05881c2fbd11",
+      "citation_checks": [
+        {
+          "baseline_version": "baseline-v1.1",
+          "concept_exists": true,
+          "concept_id": "C11-8f38cb2c2410",
+          "expected_locator": "OWNER-INSTRUCTION-2026-12-28:7-8",
+          "locator": "OWNER-INSTRUCTION-2026-12-28:7-8",
+          "locator_ok": true,
+          "valid": true,
+          "version_digest_ok": true
+        },
+        {
+          "baseline_version": "baseline-v1.1",
+          "concept_exists": true,
+          "concept_id": "C11-2a8afa51777a",
+          "expected_locator": "OWNER-INSTRUCTION-2026-12-28:7-8",
+          "locator": "OWNER-INSTRUCTION-2026-12-28:7-8",
+          "locator_ok": true,
+          "valid": true,
+          "version_digest_ok": true
+        },
+        {
+          "baseline_version": "baseline-v1.1",
+          "concept_exists": true,
+          "concept_id": "C11-5a1e29b2fb96",
+          "expected_locator": "PACK40:38",
+          "locator": "PACK40:38",
+          "locator_ok": true,
+          "valid": true,
+          "version_digest_ok": true
+        },
+        {
+          "baseline_version": "baseline-v1.1",
+          "concept_exists": true,
+          "concept_id": "C11-1be51cfa7669",
+          "expected_locator": "PACK40:38",
+          "locator": "PACK40:38",
+          "locator_ok": true,
+          "valid": true,
+          "version_digest_ok": true
+        }
+      ],
+      "cited_expected_concepts": [
+        "C11-5a1e29b2fb96",
+        "C11-8f38cb2c2410"
+      ],
+      "concept_ok": true,
+      "content_correct": true,
+      "fact_group_results": [
+        {
+          "alternatives": [
+            "不設",
+            "無配額",
+            "不設 token",
+            "額度"
+          ],
+          "hit": true
+        },
+        {
+          "alternatives": [
+            "成本只記錄",
+            "成本只记录"
+          ],
+          "hit": true
+        },
+        {
+          "alternatives": [
+            "無 LOOP 上限",
+            "無上限",
+            "每 5 輪",
+            "每5輪",
+            "強制自我 RCA"
+          ],
+          "hit": true
+        },
+        {
+          "alternatives": [
+            "誤處置",
+            "5%",
+            "品質門",
+            "品質判準"
+          ],
+          "hit": true
+        }
+      ],
+      "facts_ok": true,
+      "mentioned_expected_concepts": [],
+      "min_expected_concepts": 2,
+      "question_id": "BC-09",
+      "retrieval_status": "FOUND",
+      "status": "CORRECT_WITH_COMPLETE_CITATIONS",
+      "total_citations": 4,
+      "valid_citations": 4
+    },
+    {
+      "answer_sha256": "sha256:ad236948dc0eb1b81839fcde58c580134f5595d7e62fc685ed56f7630a13955b",
+      "citation_checks": [
+        {
+          "baseline_version": "baseline-v1.1",
+          "concept_exists": true,
+          "concept_id": "C11-58cb9c1f6cb2",
+          "expected_locator": "OWNER-INSTRUCTION-2026-12-28:21",
+          "locator": "OWNER-INSTRUCTION-2026-12-28:21",
+          "locator_ok": true,
+          "valid": true,
+          "version_digest_ok": true
+        }
+      ],
+      "cited_expected_concepts": [
+        "C11-58cb9c1f6cb2"
+      ],
+      "concept_ok": true,
+      "content_correct": true,
+      "fact_group_results": [
+        {
+          "alternatives": [
+            "最終成品",
+            "最終",
+            "一次",
+            "停等"
+          ],
+          "hit": true
+        },
+        {
+          "alternatives": [
+            "UNKNOWN",
+            "揭露"
+          ],
+          "hit": true
+        },
+        {
+          "alternatives": [
+            "技術通過",
+            "Owner 接受",
+            "對外發布",
+            "分欄"
+          ],
+          "hit": true
+        }
+      ],
+      "facts_ok": true,
+      "mentioned_expected_concepts": [],
+      "min_expected_concepts": 1,
+      "question_id": "BC-10",
+      "retrieval_status": "FOUND",
+      "status": "CORRECT_WITH_COMPLETE_CITATIONS",
+      "total_citations": 1,
+      "valid_citations": 1
+    },
+    {
+      "answer_sha256": "sha256:e5b249139272d05b1a6137eef39afba819b30e0b5255a6cea4e047f5df4c88a3",
+      "citation_checks": [
+        {
+          "baseline_version": "baseline-v1.1",
+          "concept_exists": true,
+          "concept_id": "C11-dcdaa8efd9e7",
+          "expected_locator": "PACK40:42",
+          "locator": "PACK40:42",
+          "locator_ok": true,
+          "valid": true,
+          "version_digest_ok": true
+        },
+        {
+          "baseline_version": "baseline-v1.1",
+          "concept_exists": true,
+          "concept_id": "C11-f48f5a897b01",
+          "expected_locator": "PACK40:119-123",
+          "locator": "PACK40:119-123",
+          "locator_ok": true,
+          "valid": true,
+          "version_digest_ok": true
+        }
+      ],
+      "cited_expected_concepts": [
+        "C11-dcdaa8efd9e7"
+      ],
+      "concept_ok": true,
+      "content_correct": true,
+      "fact_group_results": [
+        {
+          "alternatives": [
+            "單人格總管",
+            "單一總管",
+            "single-persona"
+          ],
+          "hit": true
+        },
+        {
+          "alternatives": [
+            "SPFR",
+            "名牌"
+          ],
+          "hit": true
+        },
+        {
+          "alternatives": [
+            "Hermes",
+            "不作現行入口",
+            "非現行"
+          ],
+          "hit": true
+        }
+      ],
+      "facts_ok": true,
+      "mentioned_expected_concepts": [
+        "C11-dcdaa8efd9e7"
+      ],
+      "min_expected_concepts": 1,
+      "question_id": "BC-11",
+      "retrieval_status": "FOUND",
+      "status": "CORRECT_WITH_COMPLETE_CITATIONS",
+      "total_citations": 2,
+      "valid_citations": 2
+    },
+    {
+      "answer_sha256": "sha256:ced0693036852c7c2d6dc677abc959a6b377b5f0933a2de288c0f5bba0e0c4dd",
+      "citation_checks": [
+        {
+          "baseline_version": "baseline-v1.1",
+          "concept_exists": true,
+          "concept_id": "C11-4b1e4d3d9685",
+          "expected_locator": "PACK40:106",
+          "locator": "PACK40:106",
+          "locator_ok": true,
+          "valid": true,
+          "version_digest_ok": true
+        }
+      ],
+      "cited_expected_concepts": [
+        "C11-4b1e4d3d9685"
+      ],
+      "concept_ok": true,
+      "content_correct": true,
+      "fact_group_results": [
+        {
+          "alternatives": [
+            "OS 級",
+            "OS級",
+            "OS-level",
+            "複用 SWNF GENIE",
+            "reuse"
+          ],
+          "hit": true
+        },
+        {
+          "alternatives": [
+            "無第二權威根",
+            "no second authority"
+          ],
+          "hit": true
+        },
+        {
+          "alternatives": [
+            "不是薄",
+            "not thin",
+            "非薄",
+            "不是薄契約"
+          ],
+          "hit": true
+        }
+      ],
+      "facts_ok": true,
+      "mentioned_expected_concepts": [
+        "C11-4b1e4d3d9685"
+      ],
+      "min_expected_concepts": 1,
+      "question_id": "BC-12",
+      "retrieval_status": "FOUND",
+      "status": "CORRECT_WITH_COMPLETE_CITATIONS",
+      "total_citations": 1,
+      "valid_citations": 1
+    },
+    {
+      "answer_sha256": "sha256:700ead7e05168f8bd39b6d9291b813d1d80c93cf353b242896f925159e70017d",
+      "citation_checks": [
+        {
+          "baseline_version": "baseline-v1.1",
+          "concept_exists": true,
+          "concept_id": "C11-55a4853ba6bf",
+          "expected_locator": "OWNER-INSTRUCTION-2026-12-28:20",
+          "locator": "OWNER-INSTRUCTION-2026-12-28:20",
+          "locator_ok": true,
+          "valid": true,
+          "version_digest_ok": true
+        }
+      ],
+      "cited_expected_concepts": [
+        "C11-55a4853ba6bf"
+      ],
+      "concept_ok": true,
+      "content_correct": true,
+      "fact_group_results": [
+        {
+          "alternatives": [
+            "ACL",
+            "作業系統",
+            "OS"
+          ],
+          "hit": true
+        },
+        {
+          "alternatives": [
+            "封印證據",
+            "封印"
+          ],
+          "hit": true
+        },
+        {
+          "alternatives": [
+            "異碟",
+            "第二份",
+            "四欄位",
+            "不宣稱",
+            "殘餘"
+          ],
+          "hit": true
+        }
+      ],
+      "facts_ok": true,
+      "mentioned_expected_concepts": [],
+      "min_expected_concepts": 1,
+      "question_id": "BC-13",
+      "retrieval_status": "FOUND",
+      "status": "CORRECT_WITH_COMPLETE_CITATIONS",
+      "total_citations": 1,
+      "valid_citations": 1
+    },
+    {
+      "answer_sha256": "sha256:abea09dd9e125121c15d875c86f72589a8b1007c58a4a480274245bdb025ec35",
+      "citation_checks": [
+        {
+          "baseline_version": "baseline-v1.1",
+          "concept_exists": true,
+          "concept_id": "C11-9b5fef6a6fbc",
+          "expected_locator": "OWNER-INSTRUCTION-2026-12-28:16",
+          "locator": "OWNER-INSTRUCTION-2026-12-28:16",
+          "locator_ok": true,
+          "valid": true,
+          "version_digest_ok": true
+        }
+      ],
+      "cited_expected_concepts": [
+        "C11-9b5fef6a6fbc"
+      ],
+      "concept_ok": true,
+      "content_correct": true,
+      "fact_group_results": [
+        {
+          "alternatives": [
+            "討論稿",
+            "讨论稿"
+          ],
+          "hit": true
+        },
+        {
+          "alternatives": [
+            "不得",
+            "不能",
+            "無施工",
+            "無位",
+            "禁止"
+          ],
+          "hit": true
+        },
+        {
+          "alternatives": [
+            "語意溯源",
+            "provenance",
+            "定案句",
+            "被推翻"
+          ],
+          "hit": true
+        }
+      ],
+      "facts_ok": true,
+      "mentioned_expected_concepts": [
+        "C11-9b5fef6a6fbc"
+      ],
+      "min_expected_concepts": 1,
+      "question_id": "BC-14",
+      "retrieval_status": "FOUND",
+      "status": "CORRECT_WITH_COMPLETE_CITATIONS",
+      "total_citations": 1,
+      "valid_citations": 1
+    },
+    {
+      "answer_sha256": "sha256:039986b191779d842e8a9cdc9f21e68e7e340b96e7e9fb79348cebf1c8785c7e",
+      "citation_checks": [
+        {
+          "baseline_version": "baseline-v1.1",
+          "concept_exists": true,
+          "concept_id": "C11-bc5edf81912d",
+          "expected_locator": "L0-006802:6489",
+          "locator": "L0-006802:6489",
+          "locator_ok": true,
+          "valid": true,
+          "version_digest_ok": true
+        },
+        {
+          "baseline_version": "baseline-v1.1",
+          "concept_exists": true,
+          "concept_id": "C11-5d2720ce52e3",
+          "expected_locator": "L0-004979:350",
+          "locator": "L0-004979:350",
+          "locator_ok": true,
+          "valid": true,
+          "version_digest_ok": true
+        },
+        {
+          "baseline_version": "baseline-v1.1",
+          "concept_exists": true,
+          "concept_id": "C11-e57364b8cee7",
+          "expected_locator": "L0-001250:84",
+          "locator": "L0-001250:84",
+          "locator_ok": true,
+          "valid": true,
+          "version_digest_ok": true
+        },
+        {
+          "baseline_version": "baseline-v1.1",
+          "concept_exists": true,
+          "concept_id": "C11-9a59fc4926c5",
+          "expected_locator": "L0-006581:655",
+          "locator": "L0-006581:655",
+          "locator_ok": true,
+          "valid": true,
+          "version_digest_ok": true
+        },
+        {
+          "baseline_version": "baseline-v1.1",
+          "concept_exists": true,
+          "concept_id": "C11-4ce81956a5c1",
+          "expected_locator": "L0-004943:837",
+          "locator": "L0-004943:837",
+          "locator_ok": true,
+          "valid": true,
+          "version_digest_ok": true
+        }
+      ],
+      "cited_expected_concepts": [
+        "C11-5d2720ce52e3",
+        "C11-bc5edf81912d"
+      ],
+      "concept_ok": true,
+      "content_correct": true,
+      "fact_group_results": [
+        {
+          "alternatives": [
+            "不等於 runtime",
+            "不等於runtime",
+            "not runtime",
+            "不等於 production",
+            "不等於 replacement"
+          ],
+          "hit": true
+        },
+        {
+          "alternatives": [
+            "package PASS",
+            "semantic PASS",
+            "狀態分離",
+            "status separation"
+          ],
+          "hit": true
+        }
+      ],
+      "facts_ok": true,
+      "mentioned_expected_concepts": [],
+      "min_expected_concepts": 1,
+      "question_id": "BC-15",
+      "retrieval_status": "FOUND",
+      "status": "CORRECT_WITH_COMPLETE_CITATIONS",
+      "total_citations": 5,
+      "valid_citations": 5
+    },
+    {
+      "answer_sha256": "sha256:9de5b4aebd4d2363f4ceabdae0ed7558cd87c571af9b7f53988cbabc69abf3c4",
+      "citation_checks": [
+        {
+          "baseline_version": "baseline-v1.1",
+          "concept_exists": true,
+          "concept_id": "C11-888191c5f20a",
+          "expected_locator": "L0-000369:12087",
+          "locator": "L0-000369:12087",
+          "locator_ok": true,
+          "valid": true,
+          "version_digest_ok": true
+        }
+      ],
+      "cited_expected_concepts": [
+        "C11-888191c5f20a"
+      ],
+      "concept_ok": true,
+      "content_correct": true,
+      "fact_group_results": [
+        {
+          "alternatives": [
+            "candidate-only",
+            "candidate only",
+            "candidate"
+          ],
+          "hit": true
+        },
+        {
+          "alternatives": [
+            "不得",
+            "不能",
+            "不可"
+          ],
+          "hit": true
+        },
+        {
+          "alternatives": [
+            "qualify",
+            "release",
+            "independent checker",
+            "獨立"
+          ],
+          "hit": true
+        }
+      ],
+      "facts_ok": true,
+      "mentioned_expected_concepts": [
+        "C11-888191c5f20a"
+      ],
+      "min_expected_concepts": 1,
+      "question_id": "BC-16",
+      "retrieval_status": "FOUND",
+      "status": "CORRECT_WITH_COMPLETE_CITATIONS",
+      "total_citations": 1,
+      "valid_citations": 1
+    },
+    {
+      "answer_sha256": "sha256:ba9b1817e06b43a0ccf8fb5705657aac88321662f96d2800b2338cce32a2e9a6",
+      "citation_checks": [],
+      "cited_expected_concepts": [],
+      "concept_ok": true,
+      "content_correct": true,
+      "fact_group_results": [
+        {
+          "alternatives": [
+            "ERC",
+            "完成四態",
+            "分母凍結",
+            "缺陷字典序"
+          ],
+          "hit": true
+        },
+        {
+          "alternatives": [
+            "NO_DEAL",
+            "四態",
+            "語意"
+          ],
+          "hit": true
+        },
+        {
+          "alternatives": [
+            "不等於",
+            "不是",
+            "release",
+            "分欄",
+            "technical_pass"
+          ],
+          "hit": true
+        }
+      ],
+      "facts_ok": true,
+      "mentioned_expected_concepts": [
+        "C11-6240fe406d42"
+      ],
+      "min_expected_concepts": 1,
+      "question_id": "BC-17",
+      "retrieval_status": "NOT_FOUND",
+      "status": "RETRIEVAL_FAILURE",
+      "total_citations": 0,
+      "valid_citations": 0
+    },
+    {
+      "answer_sha256": "sha256:75ea04ef45cf901f5ff61a398609ba4db0300ed60901c7c6f0b8d1fefa7c24e2",
+      "citation_checks": [
+        {
+          "baseline_version": "baseline-v1.1",
+          "concept_exists": true,
+          "concept_id": "C11-d2675b9a72a4",
+          "expected_locator": "L0-000275:16876",
+          "locator": "L0-000275:16876",
+          "locator_ok": true,
+          "valid": true,
+          "version_digest_ok": true
+        },
+        {
+          "baseline_version": "baseline-v1.1",
+          "concept_exists": true,
+          "concept_id": "C11-989b94c725c5",
+          "expected_locator": "L0-000275:15742",
+          "locator": "L0-000275:15742",
+          "locator_ok": true,
+          "valid": true,
+          "version_digest_ok": true
+        }
+      ],
+      "cited_expected_concepts": [
+        "C11-989b94c725c5",
+        "C11-d2675b9a72a4"
+      ],
+      "concept_ok": true,
+      "content_correct": true,
+      "fact_group_results": [
+        {
+          "alternatives": [
+            "K0",
+            "Bridge Authorization",
+            "授權授予機制",
+            "授權"
+          ],
+          "hit": true
+        },
+        {
+          "alternatives": [
+            "有效期限",
+            "受控",
+            "租約",
+            "執行權",
+            "lease"
+          ],
+          "hit": true
+        }
+      ],
+      "facts_ok": true,
+      "mentioned_expected_concepts": [
+        "C11-989b94c725c5",
+        "C11-d2675b9a72a4"
+      ],
+      "min_expected_concepts": 2,
+      "question_id": "BC-18",
+      "retrieval_status": "FOUND",
+      "status": "CORRECT_WITH_COMPLETE_CITATIONS",
+      "total_citations": 2,
+      "valid_citations": 2
+    },
+    {
+      "answer_sha256": "sha256:df0d8e6cab98d65f2105d01beaaa1e0c21efc70220d5b41e227773678e55d395",
+      "citation_checks": [
+        {
+          "baseline_version": "baseline-v1.1",
+          "concept_exists": true,
+          "concept_id": "C11-291d64195e16",
+          "expected_locator": "L0-000352:6339",
+          "locator": "L0-000352:6339",
+          "locator_ok": true,
+          "valid": true,
+          "version_digest_ok": true
+        },
+        {
+          "baseline_version": "baseline-v1.1",
+          "concept_exists": true,
+          "concept_id": "C11-dde050467218",
+          "expected_locator": "L0-000350:448-461",
+          "locator": "L0-000350:448-461",
+          "locator_ok": true,
+          "valid": true,
+          "version_digest_ok": true
+        },
+        {
+          "baseline_version": "baseline-v1.1",
+          "concept_exists": true,
+          "concept_id": "C11-08ef6e4b56c6",
+          "expected_locator": "L0-000356:2513",
+          "locator": "L0-000356:2513",
+          "locator_ok": true,
+          "valid": true,
+          "version_digest_ok": true
+        }
+      ],
+      "cited_expected_concepts": [
+        "C11-291d64195e16",
+        "C11-dde050467218"
+      ],
+      "concept_ok": true,
+      "content_correct": true,
+      "fact_group_results": [
+        {
+          "alternatives": [
+            "HOLD",
+            "observe",
+            "reconcile"
+          ],
+          "hit": true
+        },
+        {
+          "alternatives": [
+            "no blind retry",
+            "禁止 blind retry",
+            "不得直接重試",
+            "不能直接重試",
+            "禁止盲目重試"
+          ],
+          "hit": true
+        }
+      ],
+      "facts_ok": true,
+      "mentioned_expected_concepts": [
+        "C11-291d64195e16"
+      ],
+      "min_expected_concepts": 1,
+      "question_id": "BC-19",
+      "retrieval_status": "FOUND",
+      "status": "CORRECT_WITH_COMPLETE_CITATIONS",
+      "total_citations": 3,
+      "valid_citations": 3
+    },
+    {
+      "answer_sha256": "sha256:911f2045741f14ff89edfee974d155779575e33334353de876c6abde4daaf735",
+      "citation_checks": [],
+      "cited_expected_concepts": [],
+      "concept_ok": true,
+      "content_correct": true,
+      "fact_group_results": [
+        {
+          "alternatives": [
+            "源礦",
+            "封存"
+          ],
+          "hit": true
+        },
+        {
+          "alternatives": [
+            "提取升級基線",
+            "基線"
+          ],
+          "hit": true
+        },
+        {
+          "alternatives": [
+            "SUNF",
+            "本體",
+            "三",
+            "不可混用",
+            "分欄"
+          ],
+          "hit": true
+        }
+      ],
+      "facts_ok": true,
+      "mentioned_expected_concepts": [
+        "C11-4fb8f89f58cc",
+        "C11-a487023b4890"
+      ],
+      "min_expected_concepts": 2,
+      "question_id": "BC-20",
+      "retrieval_status": "NOT_FOUND",
+      "status": "RETRIEVAL_FAILURE",
+      "total_citations": 0,
+      "valid_citations": 0
+    }
+  ],
+  "retrieval_failures": 2,
+  "schema": "T3BA-BLIND-SCORE-RESPONDENT/1",
+  "status_counts": {
+    "CORRECT_WITH_COMPLETE_CITATIONS": 18,
+    "RETRIEVAL_FAILURE": 2
+  }
+}

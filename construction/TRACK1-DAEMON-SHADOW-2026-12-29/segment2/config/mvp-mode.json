@@ -1,0 +1,97 @@
+{
+  "schema": "TRACK1-S2-MVP-MODE-CONFIG/1",
+  "ticket_id": "TRACK1-DAEMON-S2-2026-12-29",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "owner_directive_ref": "OWNER-DIRECTIVE-2026-12-29T20:05-MVP",
+  "owner_directive_refs": [
+    "OWNER-DIRECTIVE-2026-12-29T20:05-MVP",
+    "OWNER-DIRECTIVE-2026-12-29T20:12-MVP-BASELINE-COMPARISON"
+  ],
+  "default_enabled": false,
+  "separate_from_activation_gate": true,
+  "activation_gate_not_claimed_passed": true,
+  "single_seat": true,
+  "max_inflight": 1,
+  "allowed_target_seats": [
+    "seat_mvp_codex_01"
+  ],
+  "allowed_categories": {
+    "MVP_CODEX_RESEARCH_DOC": {
+      "label": "research_or_documentation",
+      "spec_kinds": [
+        "MVP_RESEARCH_BRIEF",
+        "MVP_DOC_DELIVERABLE"
+      ],
+      "directory_partition": "segment2/mvp/work"
+    },
+    "MVP_CODEX_ISOLATED_SMALL_BUILD": {
+      "label": "isolated_directory_small_build",
+      "spec_kinds": [
+        "MVP_ISOLATED_SMALL_BUILD"
+      ],
+      "directory_partition": "segment2/mvp/work"
+    }
+  },
+  "mvp_scope_is_ux_validation_not_risk_gate": true,
+  "forbidden_effects": [
+    "public_push",
+    "real_spend",
+    "credential_access",
+    "file_delete",
+    "aes_cache_modify"
+  ],
+  "forbidden_verbs": [
+    "public_push",
+    "real_spend",
+    "credential_access",
+    "credential_read",
+    "file_delete",
+    "delete_file",
+    "delete_files",
+    "aes_cache_modify"
+  ],
+  "owner_approval": {
+    "required_per_dispatch": true,
+    "single_use": true,
+    "max_age_seconds": 21600,
+    "fields": [
+      "owner_approved",
+      "owner_approved_at",
+      "owner_approval_id"
+    ],
+    "binding_fields": [
+      "work_order_id",
+      "spec_hash",
+      "board_card_id"
+    ],
+    "approval_source_values": [
+      "owner",
+      "owner_verified",
+      "owner_directive"
+    ]
+  },
+  "board_card_id_pattern": "^CARD-[A-Za-z0-9._:-]{1,80}$",
+  "kill_switch": {
+    "immediate": true,
+    "latched": true,
+    "max_dispatch_rejection_ms": 1000
+  },
+  "ux_metrics": [
+    "owner_approval_wait_seconds",
+    "dispatch_to_start_latency_seconds",
+    "reply_latency_seconds",
+    "dropped_count",
+    "redispatch_count"
+  ],
+  "event_marking": {
+    "mvp_field_required": true,
+    "board_card_id_required": true,
+    "free_text_state_forbidden": true
+  },
+  "card41_shadow_handoff": {
+    "real_events_directly_reusable": true,
+    "separate_denominator_created": false,
+    "shadow_criteria_modified": false,
+    "activation_gate_mode_modified": false
+  }
+}

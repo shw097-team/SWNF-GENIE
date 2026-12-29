@@ -1,0 +1,321 @@
+{
+  "declared_pc_sleep": [],
+  "expected_events": [
+    {
+      "misclassified": false,
+      "observed": true,
+      "source": "ORCA_RECONCILIATION",
+      "synthetic": false,
+      "ts_utc": "2026-12-29T12:45:11.440Z",
+      "work_order_id": "task_476c90811e74"
+    },
+    {
+      "misclassified": false,
+      "observed": true,
+      "source": "ORCA_RECONCILIATION",
+      "synthetic": false,
+      "ts_utc": "2026-12-29T12:45:11.440Z",
+      "work_order_id": "task_51cc01ecd4b4"
+    },
+    {
+      "misclassified": false,
+      "observed": true,
+      "source": "ORCA_RECONCILIATION",
+      "synthetic": false,
+      "ts_utc": "2026-12-29T12:45:11.440Z",
+      "work_order_id": "task_66c753471d44"
+    },
+    {
+      "misclassified": false,
+      "observed": true,
+      "source": "ORCA_RECONCILIATION",
+      "synthetic": false,
+      "ts_utc": "2026-12-29T12:45:11.440Z",
+      "work_order_id": "task_7390ab7e2432"
+    },
+    {
+      "misclassified": false,
+      "observed": true,
+      "source": "ORCA_RECONCILIATION",
+      "synthetic": false,
+      "ts_utc": "2026-12-29T12:45:11.440Z",
+      "work_order_id": "task_791312e3eacb"
+    },
+    {
+      "misclassified": false,
+      "observed": true,
+      "source": "ORCA_RECONCILIATION",
+      "synthetic": false,
+      "ts_utc": "2026-12-29T12:45:11.440Z",
+      "work_order_id": "task_ca737f590155"
+    },
+    {
+      "misclassified": false,
+      "observed": true,
+      "source": "ORCA_RECONCILIATION",
+      "synthetic": false,
+      "ts_utc": "2026-12-29T12:45:11.440Z",
+      "work_order_id": "task_f11ee57c902d"
+    }
+  ],
+  "heartbeat_samples": [
+    {
+      "interval_seconds": 60,
+      "state": "OBSERVED",
+      "ts_utc": "2026-12-29T11:00:04.130Z"
+    },
+    {
+      "interval_seconds": 60,
+      "state": "RUNNING",
+      "ts_utc": "2026-12-29T11:00:05.864Z"
+    },
+    {
+      "interval_seconds": 60,
+      "state": "RUNNING",
+      "ts_utc": "2026-12-29T11:00:07.756Z"
+    },
+    {
+      "interval_seconds": 60,
+      "state": "RUNNING",
+      "ts_utc": "2026-12-29T11:00:09.656Z"
+    },
+    {
+      "interval_seconds": 60,
+      "state": "RUNNING",
+      "ts_utc": "2026-12-29T11:00:11.507Z"
+    },
+    {
+      "interval_seconds": 60,
+      "state": "RUNNING",
+      "ts_utc": "2026-12-29T11:00:13.208Z"
+    },
+    {
+      "interval_seconds": 60,
+      "state": "RUNNING",
+      "ts_utc": "2026-12-29T11:00:14.883Z"
+    },
+    {
+      "interval_seconds": 60,
+      "state": "RUNNING",
+      "ts_utc": "2026-12-29T11:00:16.601Z"
+    },
+    {
+      "interval_seconds": 60,
+      "state": "RUNNING",
+      "ts_utc": "2026-12-29T11:00:18.451Z"
+    },
+    {
+      "interval_seconds": 60,
+      "state": "RUNNING",
+      "ts_utc": "2026-12-29T11:00:20.538Z"
+    },
+    {
+      "interval_seconds": 60,
+      "state": "RUNNING",
+      "ts_utc": "2026-12-29T11:00:22.364Z"
+    },
+    {
+      "interval_seconds": 60,
+      "state": "RUNNING",
+      "ts_utc": "2026-12-29T11:00:24.127Z"
+    },
+    {
+      "interval_seconds": 60,
+      "state": "RUNNING",
+      "ts_utc": "2026-12-29T11:00:26.072Z"
+    },
+    {
+      "interval_seconds": 60,
+      "state": "RUNNING",
+      "ts_utc": "2026-12-29T11:00:28.431Z"
+    },
+    {
+      "interval_seconds": 60,
+      "state": "RUNNING",
+      "ts_utc": "2026-12-29T11:00:31.024Z"
+    },
+    {
+      "interval_seconds": 60,
+      "state": "RUNNING",
+      "ts_utc": "2026-12-29T11:00:33.088Z"
+    },
+    {
+      "interval_seconds": 60,
+      "state": "OBSERVED",
+      "ts_utc": "2026-12-29T11:01:15.284Z"
+    },
+    {
+      "interval_seconds": 60,
+      "state": "RUNNING",
+      "ts_utc": "2026-12-29T11:01:17.571Z"
+    },
+    {
+      "interval_seconds": 60,
+      "state": "RUNNING",
+      "ts_utc": "2026-12-29T11:01:19.485Z"
+    },
+    {
+      "interval_seconds": 60,
+      "state": "RUNNING",
+      "ts_utc": "2026-12-29T11:01:21.488Z"
+    },
+    {
+      "interval_seconds": 60,
+      "state": "RUNNING",
+      "ts_utc": "2026-12-29T11:01:23.707Z"
+    },
+    {
+      "interval_seconds": 60,
+      "state": "RUNNING",
+      "ts_utc": "2026-12-29T11:01:25.551Z"
+    },
+    {
+      "interval_seconds": 60,
+      "state": "RUNNING",
+      "ts_utc": "2026-12-29T11:01:27.500Z"
+    },
+    {
+      "interval_seconds": 60,
+      "state": "OBSERVED",
+      "ts_utc": "2026-12-29T11:43:29.862Z"
+    },
+    {
+      "interval_seconds": 60,
+      "state": "RUNNING",
+      "ts_utc": "2026-12-29T11:43:32.420Z"
+    },
+    {
+      "interval_seconds": 60,
+      "state": "RUNNING",
+      "ts_utc": "2026-12-29T11:43:34.478Z"
+    },
+    {
+      "interval_seconds": 60,
+      "state": "RUNNING",
+      "ts_utc": "2026-12-29T11:43:36.158Z"
+    },
+    {
+      "interval_seconds": 60,
+      "state": "RUNNING",
+      "ts_utc": "2026-12-29T11:43:37.921Z"
+    },
+    {
+      "interval_seconds": 60,
+      "state": "RUNNING",
+      "ts_utc": "2026-12-29T11:43:40.487Z"
+    },
+    {
+      "interval_seconds": 60,
+      "state": "RUNNING",
+      "ts_utc": "2026-12-29T11:43:43.637Z"
+    },
+    {
+      "interval_seconds": 60,
+      "state": "OBSERVED",
+      "ts_utc": "2026-12-29T11:47:49.410Z"
+    },
+    {
+      "interval_seconds": 60,
+      "state": "RUNNING",
+      "ts_utc": "2026-12-29T11:47:51.253Z"
+    },
+    {
+      "interval_seconds": 60,
+      "state": "RUNNING",
+      "ts_utc": "2026-12-29T11:47:53.088Z"
+    },
+    {
+      "interval_seconds": 60,
+      "state": "RUNNING",
+      "ts_utc": "2026-12-29T11:47:54.803Z"
+    },
+    {
+      "interval_seconds": 60,
+      "state": "RUNNING",
+      "ts_utc": "2026-12-29T11:47:56.715Z"
+    },
+    {
+      "interval_seconds": 60,
+      "state": "RUNNING",
+      "ts_utc": "2026-12-29T11:47:58.805Z"
+    },
+    {
+      "interval_seconds": 60,
+      "state": "RUNNING",
+      "ts_utc": "2026-12-29T11:48:00.671Z"
+    },
+    {
+      "interval_seconds": 60,
+      "state": "OBSERVED",
+      "ts_utc": "2026-12-29T12:21:57.027Z"
+    },
+    {
+      "interval_seconds": 60,
+      "state": "RUNNING",
+      "ts_utc": "2026-12-29T12:21:58.884Z"
+    },
+    {
+      "interval_seconds": 60,
+      "state": "RUNNING",
+      "ts_utc": "2026-12-29T12:22:01.476Z"
+    },
+    {
+      "interval_seconds": 60,
+      "state": "RUNNING",
+      "ts_utc": "2026-12-29T12:22:03.684Z"
+    },
+    {
+      "interval_seconds": 60,
+      "state": "RUNNING",
+      "ts_utc": "2026-12-29T12:22:05.839Z"
+    },
+    {
+      "interval_seconds": 60,
+      "state": "RUNNING",
+      "ts_utc": "2026-12-29T12:22:08.461Z"
+    },
+    {
+      "interval_seconds": 60,
+      "state": "RUNNING",
+      "ts_utc": "2026-12-29T12:22:11.932Z"
+    },
+    {
+      "interval_seconds": 60,
+      "state": "OBSERVED",
+      "ts_utc": "2026-12-29T12:45:01.244Z"
+    },
+    {
+      "interval_seconds": 60,
+      "state": "RUNNING",
+      "ts_utc": "2026-12-29T12:45:02.654Z"
+    },
+    {
+      "interval_seconds": 60,
+      "state": "RUNNING",
+      "ts_utc": "2026-12-29T12:45:04.407Z"
+    },
+    {
+      "interval_seconds": 60,
+      "state": "RUNNING",
+      "ts_utc": "2026-12-29T12:45:06.227Z"
+    },
+    {
+      "interval_seconds": 60,
+      "state": "RUNNING",
+      "ts_utc": "2026-12-29T12:45:08.003Z"
+    },
+    {
+      "interval_seconds": 60,
+      "state": "RUNNING",
+      "ts_utc": "2026-12-29T12:45:09.765Z"
+    },
+    {
+      "interval_seconds": 60,
+      "state": "RUNNING",
+      "ts_utc": "2026-12-29T12:45:11.440Z"
+    }
+  ],
+  "schema": "TRACK1-S2-SHADOW-WINDOW-METRICS/1",
+  "unresolved_escalations": [],
+  "window_start_utc": "2026-12-29T10:04:42Z"
+}

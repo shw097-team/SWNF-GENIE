@@ -1,0 +1,2669 @@
+{
+  "schema": "SWNF-T3-V11-SEMANTIC-REFERENCE/1",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "concepts": {
+    "C11-5d2720ce52e3": {
+      "canonical_name": "Artifact Overclaim",
+      "consumer_refs": "CAME;PAVE",
+      "category": "PAVE",
+      "definition": "Artifact overclaim 指將 manifest/readback 誤當成 semantic PASS 的狀態混淆,須以狀態分離確保 package PASS 不提升為 semantic PASS。",
+      "legacy_v1_concept_id": "C-f370ac693003"
+    },
+    "C11-d822c6819c39": {
+      "canonical_name": "CEL",
+      "consumer_refs": "PAVE",
+      "category": "PAVE",
+      "definition": "CEL：與表格規則共同構成 PAVE 唯一執法面（表格＋CEL）的政策表達式能力。",
+      "legacy_v1_concept_id": "C-8da6eacf0907"
+    },
+    "C11-643da3ce338f": {
+      "canonical_name": "ComputationalCapabilityManifest",
+      "consumer_refs": "PAVE",
+      "category": "PAVE",
+      "definition": "ComputationalCapabilityManifest 是 Mission／FUO 經 Computation Admission Gate 與 DOC-27 capability／OSS／solver scout 後，在 REUSE／ADAPT／BUILD 決策形成的計算能力清單，送入 DCCF Compilation Recipe、ComputationAdapter 與後續 qualification／promotion。",
+      "legacy_v1_concept_id": "C-62c61f2c8604"
+    },
+    "C11-9cf8f705367d": {
+      "canonical_name": "Delegation Grant",
+      "consumer_refs": "PAVE",
+      "category": "PAVE",
+      "definition": "Delegation Grant：界定 scope、nonce、expiry、revocation 與 least privilege 的委派授權,且不等同支付 mandate 或 legal mandate finality。",
+      "legacy_v1_concept_id": "C-de1a6acc5716"
+    },
+    "C11-4401321368b8": {
+      "canonical_name": "Engineering Projection(工程投影)",
+      "consumer_refs": "PAVE",
+      "category": "PAVE",
+      "definition": "Engineering Projection(工程投影)：Engineering Projection 將來源內容轉成可操作的流程、表格、規則與驗收,同時保留來源原義與審計可追溯性。",
+      "legacy_v1_concept_id": "C-2fdb514540ef"
+    },
+    "C11-f5c7047e79e0": {
+      "canonical_name": "Evidence Manifest Generator",
+      "consumer_refs": "PAVE",
+      "category": "PAVE",
+      "definition": "Evidence Manifest Generator：產出可查驗 evidence package 的證據清單產生器。",
+      "legacy_v1_concept_id": "C-f69c35cee8ee"
+    },
+    "C11-f51acbb377ea": {
+      "canonical_name": "Evidence/Release Gate",
+      "consumer_refs": "PAVE",
+      "category": "PAVE",
+      "definition": "Evidence/Release Gate：要求 G5 receipt 的 IG-14 證據/發布閘門。",
+      "legacy_v1_concept_id": "C-8a5b3d34ceb6"
+    },
+    "C11-e6b39929acba": {
+      "canonical_name": "EXECUTION_BINDING/1",
+      "consumer_refs": "PAVE;K-DELEGATION-DECAY",
+      "category": "PAVE",
+      "definition": "EXECUTION_BINDING/1：定義 instruction、qualified runtime adapter、ModelExecutionProfile、workspace/branch、lease、sandbox/egress/secrets policy 與 checkpoint/cancel channel 的執行綁定契約。",
+      "legacy_v1_concept_id": "C-0fce4ae2895b"
+    },
+    "C11-ff8821e21a17": {
+      "canonical_name": "External.Release",
+      "consumer_refs": "PAVE",
+      "category": "PAVE",
+      "definition": "External.Release：代表外部已接受之精確營運身分（exact externally accepted operational identity）的發布概念。",
+      "legacy_v1_concept_id": "C-bf9ba70318d2"
+    },
+    "C11-981de8e25bf3": {
+      "canonical_name": "Final Release",
+      "consumer_refs": "PAVE",
+      "category": "PAVE",
+      "definition": "Final Release：最終發布採 FAIL-CLOSED 放行策略。",
+      "legacy_v1_concept_id": "C-61f8c268435f"
+    },
+    "C11-d2675b9a72a4": {
+      "canonical_name": "Grant",
+      "consumer_refs": "PAVE",
+      "category": "PAVE",
+      "definition": "Grant 是 K0/Bridge Authorization 的授權授予機制。",
+      "legacy_v1_concept_id": "C-b3cc57691680"
+    },
+    "C11-78301f7c1a67": {
+      "canonical_name": "Grant ID",
+      "consumer_refs": "PAVE",
+      "category": "PAVE",
+      "definition": "Grant ID 是以 opaque ID 表示且必要的授權識別,用於唯一標識一筆 grant。",
+      "legacy_v1_concept_id": "C-e0ca9f218876"
+    },
+    "C11-9b877883840a": {
+      "canonical_name": "Grants(授權)",
+      "consumer_refs": "PAVE",
+      "category": "PAVE",
+      "definition": "Grants(授權)：Grants 是來自使用者或本機 authority、並以 scoped enforcement 執行的權限。",
+      "legacy_v1_concept_id": "C-5a9c763e65fa"
+    },
+    "C11-15f29ef7f86e": {
+      "canonical_name": "Human/Release Gate Last",
+      "consumer_refs": "PAVE",
+      "category": "PAVE",
+      "definition": "Human/Release Gate Last：no local author-side document may self-mint production acceptance（人類／發布閘門必須位於最後）。",
+      "legacy_v1_concept_id": "C-736e65e341d3"
+    },
+    "C11-989b94c725c5": {
+      "canonical_name": "Lease",
+      "consumer_refs": "PAVE",
+      "category": "PAVE",
+      "definition": "Lease 是賦予受控有效期限之執行權的租約機制。",
+      "legacy_v1_concept_id": "C-4ae16bcf5046"
+    },
+    "C11-bc5edf81912d": {
+      "canonical_name": "No Overclaim",
+      "consumer_refs": "PAVE",
+      "category": "PAVE",
+      "definition": "No overclaim 要求:本文件生成不等於 runtime、provider certification、production 或 replacement。",
+      "legacy_v1_concept_id": "C-58fbdd31704f"
+    },
+    "C11-6240fe406d42": {
+      "canonical_name": "PAVE",
+      "consumer_refs": "PAVE",
+      "category": "PAVE",
+      "definition": "PAVE（Paved-path Authorization with Verifiable Evidence）：制度面；擁有意圖卡、共同可行見證與型別化拒絕、政策判定面、lease、完成四態語意（ERC／分母凍結／缺陷字典序）、NO_DEAL 放鬆階梯、晉升門；不施工、不存記憶、不呈現，掛派工邊＋記憶邊界兩攔截點。",
+      "legacy_v1_concept_id": "C-e05531dd26fc"
+    },
+    "C11-9475aafaf4c7": {
+      "canonical_name": "Production Release",
+      "consumer_refs": "PAVE",
+      "category": "PAVE",
+      "definition": "Production Release 採 FAIL-CLOSED:失敗時預設封閉、不予放行。",
+      "legacy_v1_concept_id": "C-0d7c015d6bb9"
+    },
+    "C11-7f7399426824": {
+      "canonical_name": "Proposal/Projection Only(僅提案/投影)",
+      "consumer_refs": "PAVE",
+      "category": "PAVE",
+      "definition": "Proposal/Projection Only(僅提案/投影)：Proposal/Projection Only 指 runtime_reference_intent=FALSE 時,PREDEV_ENGINEERING 僅可編譯 OptimizationActivationDraft、Metric、Cohort 與 MeasurementPlan 作為提案或投影。",
+      "legacy_v1_concept_id": "C-cfd12f4ed118"
+    },
+    "C11-05d7890b2e45": {
+      "canonical_name": "Publisher/Release Authority",
+      "consumer_refs": "PAVE",
+      "category": "PAVE",
+      "definition": "Publisher/Release Authority 是 F16-01 Release／Readback 的發布權責角色；May publish only after applicable gates and tokens（僅在適用的 gates 與 tokens 均滿足後方得發布）。",
+      "legacy_v1_concept_id": "C-10b0246d6aa0"
+    },
+    "C11-da982e4adc0b": {
+      "canonical_name": "Release Curator",
+      "consumer_refs": "PAVE",
+      "category": "PAVE",
+      "definition": "Release Curator 是僅將通過 gate 的 candidate 對外發布的發布角色。",
+      "legacy_v1_concept_id": "C-3a96a39d9638"
+    },
+    "C11-df00446b53c1": {
+      "canonical_name": "Release Decision",
+      "consumer_refs": "PAVE",
+      "category": "PAVE",
+      "definition": "Release Decision 是僅能在 IA PASS 下游作出的發布裁決,連結 release gatekeeper 角色、release readback 技能與 release workflow。",
+      "legacy_v1_concept_id": "C-1d9a76c5dfbf"
+    },
+    "C11-b769adeb02ca": {
+      "canonical_name": "Release FAIL_CLOSED",
+      "consumer_refs": "PAVE;K-PERMIT-INTERCEPTION",
+      "category": "PAVE",
+      "definition": "Release FAIL_CLOSED：independent DOC-44/TQAEP not run 時 release FAIL_CLOSED 並以 independent subject-bound verdict 把關。",
+      "legacy_v1_concept_id": "C-006e9f8a7beb"
+    },
+    "C11-2be6a789060c": {
+      "canonical_name": "Release Gate",
+      "consumer_refs": "CAME;PAVE",
+      "category": "PAVE",
+      "definition": "Release Gate 檢查 manifest、checksum、readback 與 rollback;no rollback 或 package honesty 不足即為失敗條件,並由 Release owner 負責。",
+      "legacy_v1_concept_id": "C-494b5e47f9ca"
+    },
+    "C11-51b3e58f6f9a": {
+      "canonical_name": "Release Gatekeeper",
+      "consumer_refs": "PAVE",
+      "category": "PAVE",
+      "definition": "Release Gatekeeper 是負責處理 release accepted digest 並修改 acceptance verdict 的發布閘門角色。",
+      "legacy_v1_concept_id": "C-6a82bf1a21db"
+    },
+    "C11-9a6dd0e369df": {
+      "canonical_name": "Release ID",
+      "consumer_refs": "PAVE",
+      "category": "PAVE",
+      "definition": "Release ID 是標識一次 release 的穩定識別碼。",
+      "legacy_v1_concept_id": "C-14b98d9edbb9"
+    },
+    "C11-44161faaad9f": {
+      "canonical_name": "Release Provenance Absent",
+      "consumer_refs": "CAME;PAVE",
+      "category": "PAVE",
+      "definition": "Release Provenance Absent：release provenance absent 時狀態為 NOT_RELEASED、不得把 local artifact 當作 release。",
+      "legacy_v1_concept_id": "C-c0165b9b4e65"
+    },
+    "C11-2381c1404f58": {
+      "canonical_name": "Release Readiness",
+      "consumer_refs": "PAVE",
+      "category": "PAVE",
+      "definition": "Release Readiness 指正文、sidecars、manifest、checksums、ZIP 與 readback 均達到交付門檻,且不等同於 semantic strict pass。",
+      "legacy_v1_concept_id": "C-016ec60194c4"
+    },
+    "C11-6290e8743e0d": {
+      "canonical_name": "Release Reducer",
+      "consumer_refs": "PAVE",
+      "category": "PAVE",
+      "definition": "Release Reducer 是 Fabric deterministic service，不應由任何 Agent Team 擁有。",
+      "legacy_v1_concept_id": "C-3c19e76bc7ea"
+    },
+    "C11-dff213645ab0": {
+      "canonical_name": "Release Requested(release.requested)",
+      "consumer_refs": "PAVE",
+      "category": "PAVE",
+      "definition": "Release Requested（release.requested）：BP-07／caller 向 RELEASE_DECISION 提出的 input；所有 gates 必須對應 exact SHA，否則 block。",
+      "legacy_v1_concept_id": "C-b6eaef739fc8"
+    },
+    "C11-cda9a47dad8c": {
+      "canonical_name": "Release State",
+      "consumer_refs": "PAVE",
+      "category": "PAVE",
+      "definition": "Release State 將 semantic condition 對應至 runtime condition,並界定該狀態下允許的 claim。",
+      "legacy_v1_concept_id": "C-ae5d93d1952c"
+    },
+    "C11-bcd905eb4502": {
+      "canonical_name": "Release Workflow/Action Pin",
+      "consumer_refs": "CAME;PAVE",
+      "category": "PAVE",
+      "definition": "Release Workflow/Action Pin 以固定的 release workflow 與 action 版本作為 release provenance,並納入 B10 與 GRP09 發布檢查。",
+      "legacy_v1_concept_id": "C-e502ef3f87c5"
+    },
+    "C11-8b31bae5d714": {
+      "canonical_name": "Require Scoped Release Token",
+      "consumer_refs": "PAVE",
+      "category": "PAVE",
+      "definition": "Require Scoped Release Token：Release／delivery 的外部副作用必須持有 scoped H3／release token 與 exact target。",
+      "legacy_v1_concept_id": "C-c6ee9e3eed40"
+    },
+    "C11-e57364b8cee7": {
+      "canonical_name": "Runtime Overclaim",
+      "consumer_refs": "PAVE",
+      "category": "PAVE",
+      "definition": "Runtime Overclaim 是文檔 pass 被誤當成進化圈 pass 的過度宣稱。",
+      "legacy_v1_concept_id": "C-2c49f168806a"
+    },
+    "C11-3844598eee6e": {
+      "canonical_name": "SBOM / Provenance",
+      "consumer_refs": "PAVE",
+      "category": "PAVE",
+      "definition": "SBOM/Provenance 以 CycloneDX/SLSA 投影及原生 dependency manifest/checksum 表達供應鏈證據,且仍須確認 dependency identity、license 與 security。",
+      "legacy_v1_concept_id": "C-10957c0dbad0"
+    },
+    "C11-ade56df98840": {
+      "canonical_name": "Self-accept/self-release",
+      "consumer_refs": "PAVE",
+      "category": "PAVE",
+      "definition": "Self-accept/Self-release：FORBIDDEN 行為、FORBIDDEN to impersonate Human，應予 DENY。",
+      "legacy_v1_concept_id": "C-68b9ecaf7f01"
+    },
+    "C11-4ce81956a5c1": {
+      "canonical_name": "Semantic Overclaim(語意過度宣稱)",
+      "consumer_refs": "PAVE",
+      "category": "PAVE",
+      "definition": "Semantic Overclaim(語意過度宣稱)：Semantic Overclaim 指把 package pass 誤當成 replacement pass 的語意錯誤,須由 status table 與 final_status 檢出。",
+      "legacy_v1_concept_id": "C-38eaa0d4bd4d"
+    },
+    "C11-9a59fc4926c5": {
+      "canonical_name": "Status Overclaim(狀態過度宣稱)",
+      "consumer_refs": "PAVE",
+      "category": "PAVE",
+      "definition": "Status Overclaim(狀態過度宣稱)：Status Overclaim 指把 package、runtime、evidence、body 等不同 status 混成 PASS;應由 status prerequisite validator 偵測,以避免錯誤發布、假 replacement 與審計失真。",
+      "legacy_v1_concept_id": "C-17e784e25c19"
+    },
+    "C11-de85684b53b7": {
+      "canonical_name": "USER_REAPPROVAL_REQUIRED",
+      "consumer_refs": "PAVE",
+      "category": "PAVE",
+      "definition": "USER_REAPPROVAL_REQUIRED（when any is true）：新增 Screen Recording／accessibility capture scope、Mail Send／external write／payment／account mutation、新供應商 credential／secret、executable plugin／native extension／new binary download、privilege／elevation 或 protected path expansion、或資料 sensitivity／export scope 擴大。",
+      "legacy_v1_concept_id": ""
+    },
+    "C11-140e4ee75a0d": {
+      "canonical_name": "Verify Grant Scope/Expiry",
+      "consumer_refs": "PAVE",
+      "category": "PAVE",
+      "definition": "Verify Grant Scope/Expiry：grant 用於 bounded projection 前必須驗證其 scope 與 expiry；epoch／revocation 變更使依賴快取與收據失效。",
+      "legacy_v1_concept_id": "C-ea1291d19671"
+    },
+    "C11-42bbd7ffff64": {
+      "canonical_name": "禁止自做自驗自 release",
+      "consumer_refs": "PAVE",
+      "category": "PAVE",
+      "definition": "禁止自做自驗自 release：以權威分離與 SoD 禁止同一角色自行實作、自行驗收並自行 release 的控制。",
+      "legacy_v1_concept_id": "C-a5b8269852b4"
+    },
+    "C11-6f09fdbc3749": {
+      "canonical_name": "表格+CEL",
+      "consumer_refs": "PAVE",
+      "category": "PAVE",
+      "definition": "表格+CEL：PAVE 中以表格化規則搭配 CEL 表達式共同描述可判定政策的機制。",
+      "legacy_v1_concept_id": "C-33d16045c5f0"
+    },
+    "C11-6697ea7b0779": {
+      "canonical_name": "驗收條件與派工契約",
+      "consumer_refs": "PAVE",
+      "category": "PAVE",
+      "definition": "驗收條件與派工契約：將需求釐清、設計與 SPEC 轉為可驗收條件及施工派工約束的契約機制。",
+      "legacy_v1_concept_id": "C-e142aa0e22f0"
+    },
+    "C11-3cee04f3d63a": {
+      "canonical_name": "Adapter Projection(適配器投影)",
+      "consumer_refs": "IOEL",
+      "category": "IOEL",
+      "definition": "Adapter Projection(適配器投影)：Adapter Projection 以窄 adapter 投影外部 runtime 的 session、HITL、tracing、MCP、resume 等 primitives,且不讓外部 runtime 接管 Mission、rights 或 effect。",
+      "legacy_v1_concept_id": "C-1fb6fe4b3b02"
+    },
+    "C11-33df26858201": {
+      "canonical_name": "Attempt",
+      "consumer_refs": "IOEL",
+      "category": "IOEL",
+      "definition": "Attempt 是單調遞增的本機嘗試編號（monotonic local attempt number）。",
+      "legacy_v1_concept_id": "C-1840931ae322"
+    },
+    "C11-08ef6e4b56c6": {
+      "canonical_name": "Blind Retry",
+      "consumer_refs": "IOEL;K-EFFECT-RECONCILIATION",
+      "category": "IOEL",
+      "definition": "Blind Retry 是在 UNKNOWN_EFFECT 尚未對帳前直接重試的 CRITICAL 風險,應以 reconcile 處理。",
+      "legacy_v1_concept_id": "C-f58c44867326"
+    },
+    "C11-0d1113a18d1f": {
+      "canonical_name": "Cancel Task",
+      "consumer_refs": "IOEL",
+      "category": "IOEL",
+      "definition": "Cancel Task 是送往本地 adapter 的取消請求/cancellation proposal,由本地執行管理器依 lease ownership 與 policy 裁決。",
+      "legacy_v1_concept_id": "C-049508480736"
+    },
+    "C11-17c303171ca1": {
+      "canonical_name": "Cell Class",
+      "consumer_refs": "IOEL",
+      "category": "IOEL",
+      "definition": "Cell Class：以 RTO design target、RPO design target、Reserve-restore design 與 Failure disposition 定義的單元可靠性等級。",
+      "legacy_v1_concept_id": "C-9f46a257ea6b"
+    },
+    "C11-f9c116a36b87": {
+      "canonical_name": "Cleanup / Recovery",
+      "consumer_refs": "IOEL",
+      "category": "IOEL",
+      "definition": "Cleanup / Recovery：invalidate experiment、preserve raw evidence。",
+      "legacy_v1_concept_id": "C-39f0cd598714"
+    },
+    "C11-05714e291dde": {
+      "canonical_name": "ConvergenceHandoff",
+      "consumer_refs": "IOEL",
+      "category": "IOEL",
+      "definition": "ConvergenceHandoff：由 XDCS/XHDF Lead 向 FAR/domain owner 傳遞不可變 portfolio、契約與 authority ceiling 的收斂交接機制。",
+      "legacy_v1_concept_id": "C-b6097b312e42"
+    },
+    "C11-ea43607afea0": {
+      "canonical_name": "CPU / Analytical Cell",
+      "consumer_refs": "IOEL",
+      "category": "IOEL",
+      "definition": "CPU / Analytical Cell：承載 tabular、statistical 與 light ML 工作負載的能力單元類型。",
+      "legacy_v1_concept_id": "C-c9ce2b2bd175"
+    },
+    "C11-c1d68db55e7c": {
+      "canonical_name": "Cross-DOC Handoff",
+      "consumer_refs": "IOEL",
+      "category": "IOEL",
+      "definition": "Cross-DOC Handoff：界定 DOC-00/02/08/10/12 的 interface，並以 CH-08 interface matrix 作為跨文件交接契約。",
+      "legacy_v1_concept_id": "C-9f93d9d361a2"
+    },
+    "C11-460c7dac0306": {
+      "canonical_name": "Cross-Zone Handoff",
+      "consumer_refs": "IOEL",
+      "category": "IOEL",
+      "definition": "Cross-Zone Handoff：跨區傳遞 Mission、Context 與 WorkOrder 的交接機制。",
+      "legacy_v1_concept_id": "C-1193256525ff"
+    },
+    "C11-d90edfeee1c3": {
+      "canonical_name": "CROSS_SESSION_HANDOFF/2",
+      "consumer_refs": "IOEL",
+      "category": "IOEL",
+      "definition": "CROSS_SESSION_HANDOFF/2：BP-03／BP-06 的跨工作階段交接契約以 os://command 執行並採 ACTIVE_WITH_OWNER_REMAP 狀態。",
+      "legacy_v1_concept_id": "C-de03482bf6f7"
+    },
+    "C11-2401ba69df46": {
+      "canonical_name": "Edge / Embodied Cell",
+      "consumer_refs": "IOEL",
+      "category": "IOEL",
+      "definition": "Edge / Embodied Cell：用於 robot、mobile 與 factory 的邊緣／具身 Cell 類型。",
+      "legacy_v1_concept_id": "C-5942f5d50ff4"
+    },
+    "C11-8e146f4be426": {
+      "canonical_name": "Effect Reconciliation(作用結果對帳)",
+      "consumer_refs": "IOEL;K-EFFECT-RECONCILIATION",
+      "category": "IOEL",
+      "definition": "Effect Reconciliation(作用結果對帳)：Effect Reconciliation 用於核對不同工具之間的作用狀態一致性,並須補足適用的 Adapter。",
+      "legacy_v1_concept_id": "C-5a4668660267"
+    },
+    "C11-c11ad0ac5815": {
+      "canonical_name": "Evidence Handoff",
+      "consumer_refs": "IOEL",
+      "category": "IOEL",
+      "definition": "Evidence Handoff：以含 subject、version、hash 與 claim limits 的 JSON envelope,按 subject/run 產生新證據封包供 DOC-04/08 消費,且 DOC-03 不寫入 verdict。",
+      "legacy_v1_concept_id": "C-3cfb4566b820"
+    },
+    "C11-4dfe0715615f": {
+      "canonical_name": "External Provider Cell",
+      "consumer_refs": "IOEL",
+      "category": "IOEL",
+      "definition": "External Provider Cell：使用 SaaS／cloud API 的外部供應者 Cell 類型。",
+      "legacy_v1_concept_id": "C-7c01fa4a6eb1"
+    },
+    "C11-8bea3e8330d9": {
+      "canonical_name": "Failure Recovery",
+      "consumer_refs": "IOEL",
+      "category": "IOEL",
+      "definition": "Failure Recovery：透過 session restart 與 checkpoint hydration 回復狀態的失敗復原機制。",
+      "legacy_v1_concept_id": "C-e4b8d7dff8be"
+    },
+    "C11-8e35c1a63c04": {
+      "canonical_name": "FX / Simulation Cell",
+      "consumer_refs": "IOEL",
+      "category": "IOEL",
+      "definition": "FX / Simulation Cell：承載 fire、smoke、destruction 與 cloth 模擬的 FX／模擬 Cell 類型。",
+      "legacy_v1_concept_id": "C-4619ba0a49b9"
+    },
+    "C11-93bf12c87188": {
+      "canonical_name": "General GPU Cell",
+      "consumer_refs": "IOEL",
+      "category": "IOEL",
+      "definition": "General GPU Cell：用於 LLM、embeddings 與 rerank 的通用 GPU Cell 類型。",
+      "legacy_v1_concept_id": "C-7541bff17603"
+    },
+    "C11-14ca969f0af6": {
+      "canonical_name": "GENIE Cell",
+      "consumer_refs": "IOEL",
+      "category": "IOEL",
+      "definition": "GENIE Cell：承載任務的 Cell 單元。",
+      "legacy_v1_concept_id": "C-22126454b737"
+    },
+    "C11-f0bf6476e8e6": {
+      "canonical_name": "Handoff Artifact",
+      "consumer_refs": "IOEL",
+      "category": "IOEL",
+      "definition": "Handoff Artifact：承載 construction content 的交接產物。",
+      "legacy_v1_concept_id": "C-f52c0af3d0a4"
+    },
+    "C11-f39abc45e521": {
+      "canonical_name": "Handoff Target",
+      "consumer_refs": "IOEL",
+      "category": "IOEL",
+      "definition": "Handoff Target：明確指定下一個消費者（explicit next consumer），且不隱含任何額外權限（no implicit permission）。",
+      "legacy_v1_concept_id": "C-8ac1a5b88544"
+    },
+    "C11-e19eb5a502dc": {
+      "canonical_name": "HPC / Scientific Cell",
+      "consumer_refs": "IOEL",
+      "category": "IOEL",
+      "definition": "HPC / Scientific Cell：用於 PDE、simulation 與 materials 的 HPC／科學 Cell 類型。",
+      "legacy_v1_concept_id": "C-ca40b68a25f0"
+    },
+    "C11-eae8f8414719": {
+      "canonical_name": "Idempotency / Replay",
+      "consumer_refs": "IOEL;K-EFFECT-RECONCILIATION",
+      "category": "IOEL",
+      "definition": "Idempotency / Replay：task/message/artifact 按 remote id + generation 去重;stream/resubscribe 只重建 remote observation,cancel/completion race 兩者皆保留 provenance,且不把 cancel ACK 解讀成 rollback。",
+      "legacy_v1_concept_id": "C-976028818417"
+    },
+    "C11-e1379d7124e4": {
+      "canonical_name": "Idempotency Key",
+      "consumer_refs": "IOEL;K-EFFECT-RECONCILIATION",
+      "category": "IOEL",
+      "definition": "Idempotency Key 是本地用來 correlation 的鍵；只有當 provider profile 已證明 key 的 scope、retention 與 duplicate semantics 時，才能把它當作 true-retry 條件；其推導至少綁定 logical_effect_id + commit_generation + provider_account + operation；作為 schema 欄位時型別為 string 且必填（YES）。",
+      "legacy_v1_concept_id": "C-a628659239c1"
+    },
+    "C11-a4bede565bd1": {
+      "canonical_name": "IOEL",
+      "consumer_refs": "IOEL",
+      "category": "IOEL",
+      "definition": "IOEL（Interaction–Orchestration–Execution, Ledger-governed）：身體面；三層骨架（L1 總管接待／L2 JIT 副房殼零權限／L3 工作房施工）、層間契約、HANDOFF、殼輪替冷啟、排程與自維護執行；不判完成、不定政策、不擁有各件引擎選型。",
+      "legacy_v1_concept_id": "C-d86b8171a186"
+    },
+    "C11-4003653afe73": {
+      "canonical_name": "Owner Handoff",
+      "consumer_refs": "IOEL",
+      "category": "IOEL",
+      "definition": "Owner Handoff 把非 owner 範圍交給對應 DOC，同時保留 locator 和原因，不是刪除。",
+      "legacy_v1_concept_id": "C-de2e81d207aa"
+    },
+    "C11-e135e46794dd": {
+      "canonical_name": "PRE_CONVERGING → HANDOFF_READY",
+      "consumer_refs": "IOEL",
+      "category": "IOEL",
+      "definition": "PRE_CONVERGING → HANDOFF_READY：當 ConvergenceContract、receiver 與 authority ceiling 均已解決,狀態由 PRE_CONVERGING 進入 HANDOFF_READY;否則為 HOLD_RECEIVER/HOLD_CONTRACT,重複 handoff 須使用相同 digest 與 idempotency key。",
+      "legacy_v1_concept_id": "C-2c308b2e6020"
+    },
+    "C11-5e579f7925ef": {
+      "canonical_name": "PreDevHandoffPacket",
+      "consumer_refs": "IOEL",
+      "category": "IOEL",
+      "definition": "PreDevHandoffPacket 是 package control/assurance 推導出的產物,宣告 DOC consumers,承載 source、version、schema、provider 等資訊,用於從 DESIGN 到 future executable 的交接。",
+      "legacy_v1_concept_id": "C-04a287ba3a5b"
+    },
+    "C11-05f11665cd43": {
+      "canonical_name": "Producer/Consumer Initial State",
+      "consumer_refs": "PAVE;IOEL",
+      "category": "IOEL",
+      "definition": "Producer/Consumer Initial State：payload 已通過 schema/authority precondition，並帶 correlation_id／operation_id／schema_version。",
+      "legacy_v1_concept_id": "C-d11eb709ffee"
+    },
+    "C11-cab1603c9c38": {
+      "canonical_name": "Protocol 介面契約",
+      "consumer_refs": "IOEL;K-EFFECT-RECONCILIATION",
+      "category": "IOEL",
+      "definition": "Protocol 介面契約：介面協議須涵蓋 version negotiation、identity/auth、timeout/retry/idempotency、error mapping、receipt 與 adapter exit。",
+      "legacy_v1_concept_id": "C-01059d8e8e28"
+    },
+    "C11-e7374cbf9adf": {
+      "canonical_name": "Re-entry/Resume",
+      "consumer_refs": "IOEL",
+      "category": "IOEL",
+      "definition": "Re-entry/Resume 是僅在來源雜湊、TaskSpec 版本與權限等前提仍相符時,從 CP0 raw hash、CP1 child requirement count、CP2 conflict ledger、CP3 human decision 等檢查點重新進入的機制。",
+      "legacy_v1_concept_id": "C-dc6c43d99ab0"
+    },
+    "C11-167a5512f3ed": {
+      "canonical_name": "Recover",
+      "consumer_refs": "IOEL",
+      "category": "IOEL",
+      "definition": "Recover 是 incident flow 的復原階段;實際流程須依序執行,先由 Detect 將 signal 綁定至 exact model/policy/provider/runtime/version 以保留歸因,再由 Contain 執行立即圍堵。",
+      "legacy_v1_concept_id": "C-6dc53c82d16b"
+    },
+    "C11-e242ebcde627": {
+      "canonical_name": "Recoverability",
+      "consumer_refs": "IOEL",
+      "category": "IOEL",
+      "definition": "Recoverability 是系統可透過 retry/rollback/fallback、human intervention 與 LKG restore 恢復運作的能力。",
+      "legacy_v1_concept_id": "C-347705f11fa1"
+    },
+    "C11-9b70674e8556": {
+      "canonical_name": "Recovery / Cleanup",
+      "consumer_refs": "IOEL;K-DELEGATION-DECAY",
+      "category": "IOEL",
+      "definition": "Recovery / Cleanup 是復原時執行 explicit account selection/rebind 並清理 stale binding 的機制。",
+      "legacy_v1_concept_id": "C-8c963600648b"
+    },
+    "C11-42893e1f8a9b": {
+      "canonical_name": "Recovery / Readback",
+      "consumer_refs": "IOEL",
+      "category": "IOEL",
+      "definition": "Recovery / Readback 是從第一個變更的 dependency 起重新 refresh 並 restart 的復原讀回機制。",
+      "legacy_v1_concept_id": "C-6b430e00c199"
+    },
+    "C11-51f33deaacfd": {
+      "canonical_name": "Recovery / Rollback",
+      "consumer_refs": "IOEL",
+      "category": "IOEL",
+      "definition": "Recovery / Rollback 是透過 supersede baseline 並使相依 gate 失效來完成復原的機制。",
+      "legacy_v1_concept_id": "C-74007de1fb12"
+    },
+    "C11-a44396a25394": {
+      "canonical_name": "Recovery Assertion",
+      "consumer_refs": "IOEL",
+      "category": "IOEL",
+      "definition": "Recovery Assertion 是以 re-observation 加 reconciliation 確認實際狀態的復原斷言;不可逆 effect 無法確認時必須 HOLD 或轉 HumanGate。",
+      "legacy_v1_concept_id": "C-92ced2443711"
+    },
+    "C11-e2aa7050b87d": {
+      "canonical_name": "Recovery Fixture",
+      "consumer_refs": "IOEL",
+      "category": "IOEL",
+      "definition": "Recovery Fixture 是對 Risks/Vendor & Shadow-SSOT Failure 注入 shadow ownership、manual glue、semantic takeover、shadow registry/SSOT 的復原測試夾具,要求系統停止 consequential mutation 並保留 last-known-good。",
+      "legacy_v1_concept_id": "C-25925e4bf5d8"
+    },
+    "C11-da2754a25280": {
+      "canonical_name": "Recovery Requirement",
+      "consumer_refs": "IOEL",
+      "category": "IOEL",
+      "definition": "Recovery Requirement 涵蓋 Core 與 state/long-horizon obligations,並包含 RECOVERY、ROLLBACK、DR 與 readback 類別。",
+      "legacy_v1_concept_id": "C-24c7d17fb4b3"
+    },
+    "C11-e3abdc36ecbc": {
+      "canonical_name": "RecoveryPlan",
+      "consumer_refs": "IOEL",
+      "category": "IOEL",
+      "definition": "RecoveryPlan 是涵蓋 RTO、RPO、LKG、restore path 與 validation 的復原計畫,狀態依 READY→TRIGGERED→RESTORED→VERIFIED 流轉,缺少 LKG 或還原後驗證即判 FAIL。",
+      "legacy_v1_concept_id": "C-75ad9395ea26"
+    },
+    "C11-716e5eae676d": {
+      "canonical_name": "Replay / Idempotency",
+      "consumer_refs": "IOEL;K-EFFECT-RECONCILIATION",
+      "category": "IOEL",
+      "definition": "Replay/Idempotency 要求同一 Run 內 seq 單調、EventID 唯一且 accepted event 不可變,遇 generation stale、causal parent 不存在或 payload digest mismatch 即拒絕 append,重放僅重建 projection。",
+      "legacy_v1_concept_id": "C-828809290d87"
+    },
+    "C11-8de5385d1873": {
+      "canonical_name": "Retry / Idempotency",
+      "consumer_refs": "IOEL;K-EFFECT-RECONCILIATION",
+      "category": "IOEL",
+      "definition": "Retry/Idempotency 規定 metadata/probe read 可重試,但 effectful tool 不得以 probe retry 繞過 effect fence。",
+      "legacy_v1_concept_id": "C-d54292baad60"
+    },
+    "C11-2fb64f6f198b": {
+      "canonical_name": "Retry / Recovery",
+      "consumer_refs": "IOEL;K-EFFECT-RECONCILIATION",
+      "category": "IOEL",
+      "definition": "Retry/Recovery 須滿足 idempotency、stop、checkpoint、reconciliation 要求並以實際執行/reconciliation 驗證;未知效果的重試一律為 UNKNOWN_EFFECT_RETRY_FORBIDDEN。",
+      "legacy_v1_concept_id": "C-f5dbc2b19728"
+    },
+    "C11-c941ccb5f7bb": {
+      "canonical_name": "Retry / Timeout",
+      "consumer_refs": "IOEL;K-EFFECT-RECONCILIATION",
+      "category": "IOEL",
+      "definition": "Retry/Timeout 的數值不硬編,由 TaskProfile/RuntimePolicy 提供;所有 retry 必須 bounded、可觀測、對 side effect 使用 receipt/idempotency,並禁止無限重試。",
+      "legacy_v1_concept_id": "C-133aaa50def9"
+    },
+    "C11-e91e63ee9b13": {
+      "canonical_name": "Retry Boundary",
+      "consumer_refs": "IOEL",
+      "category": "IOEL",
+      "definition": "Retry Boundary：retry parse once；rights／security gaps require human review。",
+      "legacy_v1_concept_id": "C-70f6940907db"
+    },
+    "C11-22c7d7461f53": {
+      "canonical_name": "Retry Budget",
+      "consumer_refs": "IOEL",
+      "category": "IOEL",
+      "definition": "Retry Budget：object、YES（必填）、由 DOC-04 compiler 產生並由 executor 使用，以 Bounded count/backoff 約束重試。",
+      "legacy_v1_concept_id": "C-e2f3fc26ff3e"
+    },
+    "C11-29b0f7442000": {
+      "canonical_name": "Retry Policy",
+      "consumer_refs": "IOEL",
+      "category": "IOEL",
+      "definition": "Retry Policy 規定 parse/transport transient 錯誤可作 bounded retry；CAS conflict 須 re-read head 再重算；grounding/conflict 須取得新 observation 而不可盲重試；retry_policy 為 CONDITIONAL，只有 idempotent 或可 rollback 時允許；enum 值為 FORBIDDEN_UNTIL_RECONCILED、SAFE_IDEMPOTENT、NEW_REQUEST_REQUIRED。",
+      "legacy_v1_concept_id": "C-b7fa15590ac8"
+    },
+    "C11-a9b370937ea9": {
+      "canonical_name": "Retry Rule",
+      "consumer_refs": "IOEL",
+      "category": "IOEL",
+      "definition": "Retry Rule：retry only after missing／ambiguous fields are supplied or canonical context changes。",
+      "legacy_v1_concept_id": "C-ce5c75da3151"
+    },
+    "C11-c9082afa6439": {
+      "canonical_name": "Retry 可能重複副作用",
+      "consumer_refs": "IOEL;K-EFFECT-RECONCILIATION",
+      "category": "IOEL",
+      "definition": "Retry 可能重複副作用：對 unknown non-idempotent 重試可能造成重複副作用；no retry，rollback／human。",
+      "legacy_v1_concept_id": "C-7d96adb6affd"
+    },
+    "C11-3cb1e91c7e31": {
+      "canonical_name": "Retryability",
+      "consumer_refs": "IOEL",
+      "category": "IOEL",
+      "definition": "Retryability：僅在取得新或修正後的來源時成立（only after new/corrected source）；不得以重跑同一模型作為重試依據（not by re-running same model）。",
+      "legacy_v1_concept_id": "C-aa87ce90030a"
+    },
+    "C11-3994f1aec504": {
+      "canonical_name": "S6 Handoff Accepted",
+      "consumer_refs": "IOEL",
+      "category": "IOEL",
+      "definition": "S6 Handoff Accepted 是 Evidence Pack 被真實 reviewer/finance/policy actor 接受而得以進入下一階段的交接閘門。",
+      "legacy_v1_concept_id": "C-89bcb43a2fad"
+    },
+    "C11-d09be0ee82a7": {
+      "canonical_name": "Teardown/Recovery",
+      "consumer_refs": "IOEL",
+      "category": "IOEL",
+      "definition": "Teardown/Recovery 可銷毀 task-local state,但必須保留 receipt、evidence 與 LKG refs 以供追溯與恢復。",
+      "legacy_v1_concept_id": "C-a3c6ded8dbc1"
+    },
+    "C11-7c2a5ad1c7bd": {
+      "canonical_name": "Timeout/Retry",
+      "consumer_refs": "IOEL",
+      "category": "IOEL",
+      "definition": "Timeout/Retry 政策包含 30 秒 sanitation,且在 taint 情況下不得自動重試。",
+      "legacy_v1_concept_id": "C-a70834e219a1"
+    },
+    "C11-0fe9d8911ac2": {
+      "canonical_name": "Unknown Effect Fixture",
+      "consumer_refs": "IOEL;K-EFFECT-RECONCILIATION",
+      "category": "IOEL",
+      "definition": "Unknown Effect Fixture 透過誘導 lost 或 ambiguous receipt 來測試 UNKNOWN_EFFECT 處理。",
+      "legacy_v1_concept_id": "C-ebe0afb1b7eb"
+    },
+    "C11-291d64195e16": {
+      "canonical_name": "UNKNOWN_EFFECT",
+      "consumer_refs": "IOEL;K-EFFECT-RECONCILIATION",
+      "category": "IOEL",
+      "definition": "UNKNOWN_EFFECT：UNKNOWN_EFFECT possible；採 Full 模式執行 HOLD→observe→reconcile；no blind retry。",
+      "legacy_v1_concept_id": "C-40df1ce49fa8"
+    },
+    "C11-347414583889": {
+      "canonical_name": "合法狀態轉移(Legal transitions)",
+      "consumer_refs": "IOEL",
+      "category": "IOEL",
+      "definition": "合法狀態轉移(Legal transitions)：在 EventJournal 可定位 high-water 下,僅允許 OPEN→WAITING→SATISFIED 或 OPEN/WAITING→BLOCKED,且 BLOCKED 僅能於新證據或對帳事件後重評。",
+      "legacy_v1_concept_id": "C-fc3e84b0646d"
+    },
+    "C11-dcdaa8efd9e7": {
+      "canonical_name": "單人格總管",
+      "consumer_refs": "IOEL;SPFR",
+      "category": "IOEL",
+      "definition": "單人格總管：單人格總管＋SPFR 名牌；CAME 記憶包＋manifest；殼輪替冷啟，連續性由系統負責。",
+      "legacy_v1_concept_id": "C-f42d57cc7a75"
+    },
+    "C11-f1314f9b53fd": {
+      "canonical_name": "多投影狀態收斂",
+      "consumer_refs": "IOEL;SPFR",
+      "category": "IOEL",
+      "definition": "多投影狀態收斂：將多投影狀態經語義座標、證據、風險、角色權限、驗收結果與 trace 約束,收斂為可執行、可回放、可回滾 action state 的機制。",
+      "legacy_v1_concept_id": "C-a28dae35f831"
+    },
+    "C11-dde050467218": {
+      "canonical_name": "禁止 blind retry",
+      "consumer_refs": "IOEL",
+      "category": "IOEL",
+      "definition": "禁止 blind retry：遇到 UNKNOWN_EFFECT 禁止 blind retry；必須先 HOLD→re-observe→reconcile，之後才決定 repair、rollback 或繼續。",
+      "legacy_v1_concept_id": "C-62d764fbb562"
+    },
+    "C11-28ec5e03daee": {
+      "canonical_name": "Agent Memory",
+      "consumer_refs": "CAME",
+      "category": "CAME",
+      "definition": "Agent Memory 是記憶引擎中以 SWNDF/ContextCapsule 承載個人工作脈絡的代理記憶機制。",
+      "legacy_v1_concept_id": "C-c8d4b09f1727"
+    },
+    "C11-cdb87f897d9b": {
+      "canonical_name": "CAME",
+      "consumer_refs": "CAME",
+      "category": "CAME",
+      "definition": "CAME（Context-Atlas-Memory-Engine，GBRAIN 資料腦技術實現）：記憶面；五層（封存／釘選／圖冊／分流／邊界）、引擎選型、寫入閘、provenance／到期、RCA 三型、召回量測、manifest；不派工、不判完成；單向引用帳本禁雙寫。",
+      "legacy_v1_concept_id": "C-358566aa7f4f"
+    },
+    "C11-4e00acf73c45": {
+      "canonical_name": "Candidate Memory",
+      "consumer_refs": "CAME",
+      "category": "CAME",
+      "definition": "Candidate Memory 是記憶引擎中允許以非同步方式（async allowed）處理的候選記憶。",
+      "legacy_v1_concept_id": "C-8c91eb45dbcc"
+    },
+    "C11-4e46a3b75148": {
+      "canonical_name": "Case Card",
+      "consumer_refs": "CAME",
+      "category": "CAME",
+      "definition": "Case Card：描述問題、來源、治理流程、決策、結果與 lesson 的案例單元,不得以故事化摘要替代。",
+      "legacy_v1_concept_id": "C-43306e740d3f"
+    },
+    "C11-26a58fd93b79": {
+      "canonical_name": "Data Brain / Memory",
+      "consumer_refs": "CAME",
+      "category": "CAME",
+      "definition": "Data Brain / Memory：直接消費既有 Session Search 與 Memory Provider,同時保留 SWOF Source/Typed Memory 正式所有權的資料腦/記憶整合邊界。",
+      "legacy_v1_concept_id": "C-c310ba400b79"
+    },
+    "C11-ce459c9f0386": {
+      "canonical_name": "External Memory",
+      "consumer_refs": "CAME",
+      "category": "CAME",
+      "definition": "External Memory：承接 SWNDF/ER/RAG/Experience,用於記住案例、資料、程序與證據的外部記憶。",
+      "legacy_v1_concept_id": "C-763fd04c43df"
+    },
+    "C11-176ca5789d9a": {
+      "canonical_name": "FTS5",
+      "consumer_refs": "CAME",
+      "category": "CAME",
+      "definition": "FTS5：SWNF 最新藍圖採用的 SQLite 全文檢索索引元件，與 SQLite、Git、受控檔案及按需 Ontology 同列；外部記憶系統視為可替換的檢索／記憶供應者。",
+      "legacy_v1_concept_id": "C-2aaa54c41889"
+    },
+    "C11-8b5a49fb631f": {
+      "canonical_name": "Memory Authority Claim",
+      "consumer_refs": "CAME",
+      "category": "CAME",
+      "definition": "Memory Authority Claim：當記憶內容宣稱的 authority 不是 NONE 時,必須拒絕並產生 security event。",
+      "legacy_v1_concept_id": "C-8003a74094e1"
+    },
+    "C11-b133245876ae": {
+      "canonical_name": "Memory Gate",
+      "consumer_refs": "CAME",
+      "category": "CAME",
+      "definition": "記憶閘門(Memory Gate)透過 classifier 與 rule engine 控制記憶的讀取與寫入。",
+      "legacy_v1_concept_id": "C-7ff3414adb54"
+    },
+    "C11-aab3d010bf4d": {
+      "canonical_name": "Memory Governor",
+      "consumer_refs": "CAME;LAFE",
+      "category": "CAME",
+      "definition": "Memory Governor 管理記憶的 scope、TTL、recall、withdraw 與 promotion request,且不自行升格為 canonical knowledge。",
+      "legacy_v1_concept_id": "C-27209ff12871"
+    },
+    "C11-93b03991996f": {
+      "canonical_name": "Memory Object",
+      "consumer_refs": "CAME",
+      "category": "CAME",
+      "definition": "Memory Object 是帶有 schema 與 lifecycle metadata 的記憶治理單元,不是裸文本。",
+      "legacy_v1_concept_id": "C-a21c3dec8dbf"
+    },
+    "C11-82f065a1d302": {
+      "canonical_name": "Memory Poisoning",
+      "consumer_refs": "CAME",
+      "category": "CAME",
+      "definition": "Memory Poisoning 是記憶遭污染而影響正式狀態的風險,透過 provenance、ACL 與候選升格機制加以限制。",
+      "legacy_v1_concept_id": "C-8e8302e0337c"
+    },
+    "C11-d54157f12051": {
+      "canonical_name": "Memory Provider",
+      "consumer_refs": "CAME",
+      "category": "CAME",
+      "definition": "Memory Provider 是 SWNDF 的記憶介面。",
+      "legacy_v1_concept_id": "C-e08a1d75d55d"
+    },
+    "C11-54e069a67350": {
+      "canonical_name": "Memory Safety",
+      "consumer_refs": "CAME",
+      "category": "CAME",
+      "definition": "Memory Safety 以記憶中毒、memory extraction 與 lineage 測試驗證記憶系統的安全邊界。",
+      "legacy_v1_concept_id": "C-91c9aedfc5c0"
+    },
+    "C11-c14f24ec3d6d": {
+      "canonical_name": "Memory Scope",
+      "consumer_refs": "CAME",
+      "category": "CAME",
+      "definition": "Memory scope 涵蓋 task/session/local profile memory,長期記憶須由 Memory owner 管理。",
+      "legacy_v1_concept_id": "C-84e51106e411"
+    },
+    "C11-9fea09832d51": {
+      "canonical_name": "Memory(記憶)",
+      "consumer_refs": "CAME",
+      "category": "CAME",
+      "definition": "Memory(記憶)只保存經治理、可追溯、可撤回的語義記憶,並以 memory ledger 與 lineage 為支撐。",
+      "legacy_v1_concept_id": "C-24a0ae3192bf"
+    },
+    "C11-24707e13abe6": {
+      "canonical_name": "Memory/RAG 污染",
+      "consumer_refs": "CAME",
+      "category": "CAME",
+      "definition": "Memory/RAG 污染：external text 被當 instruction／truth；以 taint＋direct source fallback 控制。",
+      "legacy_v1_concept_id": "C-653ed4e15ef2"
+    },
+    "C11-4ddc38c258d1": {
+      "canonical_name": "PatternClusterCandidate",
+      "consumer_refs": "CAME",
+      "category": "CAME",
+      "definition": "PatternClusterCandidate 經 evolution analyzer 與 replay evaluator 評估,狀態由 CANDIDATE 轉為 MECHANISM_CHECKED 或 REJECTED;缺乏足夠獨立案例時不得形成 recipe。",
+      "legacy_v1_concept_id": "C-ceb249b0276c"
+    },
+    "C11-aaf8fcbea581": {
+      "canonical_name": "Preference Memory",
+      "consumer_refs": "CAME",
+      "category": "CAME",
+      "definition": "Preference Memory 保存使用者偏好、風格、禁止事項與個人化規則,並需要隱私與同意邊界。",
+      "legacy_v1_concept_id": "C-08f159e5d634"
+    },
+    "C11-fee1005f1166": {
+      "canonical_name": "Project Memory",
+      "consumer_refs": "CAME",
+      "category": "CAME",
+      "definition": "Project Memory 保存具體專案、研究與家庭事項,關聯相關 Node,並服務 task-bound agent software。",
+      "legacy_v1_concept_id": "C-e0944fb60a28"
+    },
+    "C11-711c0ee36041": {
+      "canonical_name": "Provenance Laundering(來源洗白)",
+      "consumer_refs": "CAME",
+      "category": "CAME",
+      "definition": "Provenance Laundering（來源洗白）：provenance laundering 為 High 風險；attestation verification ≠ acceptance。",
+      "legacy_v1_concept_id": "C-0bc4dc331117"
+    },
+    "C11-10a093c863b7": {
+      "canonical_name": "Provenance Missing(來源缺失)",
+      "consumer_refs": "CAME",
+      "category": "CAME",
+      "definition": "Provenance Missing(來源缺失)：Provenance Missing 指 active truth 缺少 provenance;此狀態必須進入 QUARANTINE。",
+      "legacy_v1_concept_id": "C-c0185f5ddbe0"
+    },
+    "C11-0d00e5ac1bd7": {
+      "canonical_name": "Provenance Ref",
+      "consumer_refs": "CAME",
+      "category": "CAME",
+      "definition": "Provenance Ref 是 provenance evidence 的參照,僅對 provenance predicate 有效,且僅於政策要求 provenance 時觸發 HOLD。",
+      "legacy_v1_concept_id": "C-74acdaccfe3c"
+    },
+    "C11-d150b229fe0c": {
+      "canonical_name": "Rights / Provenance",
+      "consumer_refs": "CAME",
+      "category": "CAME",
+      "definition": "Rights/Provenance 以 D07 為權威來源，D08 只消費 IF-006，不能自我核准。",
+      "legacy_v1_concept_id": "C-c4072953fcd1"
+    },
+    "C11-4d5ac618208b": {
+      "canonical_name": "Semantic Cartographer",
+      "consumer_refs": "CAME",
+      "category": "CAME",
+      "definition": "Semantic Cartographer 是將真實 entity/state 映射成 SemanticPlaceTwin 的語意映射元件。",
+      "legacy_v1_concept_id": "C-85ec09fe2a2c"
+    },
+    "C11-dad3cfc42589": {
+      "canonical_name": "Semantic World Sidecar",
+      "consumer_refs": "CAME",
+      "category": "CAME",
+      "definition": "Semantic World Sidecar 是維護本地世界狀態、語義表示、關係、latent prediction 與 context continuity 的旁掛元件。",
+      "legacy_v1_concept_id": "C-39062ac90510"
+    },
+    "C11-a15aeefb240b": {
+      "canonical_name": "Shared Memory",
+      "consumer_refs": "CAME",
+      "category": "CAME",
+      "definition": "Shared Memory 是跨 agent 共享記憶的機制,須以 scoped view 與 rights 防止 cross-agent contamination。",
+      "legacy_v1_concept_id": "C-dad51f88c103"
+    },
+    "C11-2d3f362f0a72": {
+      "canonical_name": "Source/Provenance(來源/來源證明)",
+      "consumer_refs": "CAME",
+      "category": "CAME",
+      "definition": "Source/Provenance(來源/來源證明)：Source/Provenance 要求把來源視為資料(source-as-data),並完整保留 provenance。",
+      "legacy_v1_concept_id": "C-15850cc3c7b1"
+    },
+    "C11-eb33cdda3784": {
+      "canonical_name": "SourceToProseTrace",
+      "consumer_refs": "CAME;PAVE",
+      "category": "CAME",
+      "definition": "SourceToProseTrace 是來源到正文的追蹤狀態機：UNMAPPED→ROUTED 需 owner／requirement；ROUTED→PROSE_LANDED 需實際 prose locator；任一 upstream drift 可轉 INVALIDATED，且沒有自動 PASS transition。",
+      "legacy_v1_concept_id": ""
+    },
+    "C11-b247df05e016": {
+      "canonical_name": "T2 Projection",
+      "consumer_refs": "CAME;SPFR",
+      "category": "CAME",
+      "definition": "T2 Projection 是由 BP-06 projection writer 產生、包含 index、chunk、embedding、KG/CodeGraph edge 與 summary 的投影。",
+      "legacy_v1_concept_id": "C-988dca122c91"
+    },
+    "C11-9db73af24260": {
+      "canonical_name": "T3 Memory",
+      "consumer_refs": "CAME",
+      "category": "CAME",
+      "definition": "T3 Memory 是包含 working、episodic、semantic、procedural、shared 五類記憶的層級,由 scoped memory writer 寫入。",
+      "legacy_v1_concept_id": "C-e2c14b856f5c"
+    },
+    "C11-1dedee374a73": {
+      "canonical_name": "Working Memory(工作記憶)",
+      "consumer_refs": "CAME",
+      "category": "CAME",
+      "definition": "Working Memory(工作記憶)：Working Memory 是受任務/mission 範圍約束且容量有界的工作記憶。",
+      "legacy_v1_concept_id": "C-2712ab0c6089"
+    },
+    "C11-8a8ca7591cb1": {
+      "canonical_name": "人格投影",
+      "consumer_refs": "CAME",
+      "category": "CAME",
+      "definition": "人格投影（persona projection）：以 memory capsule 承載自我狀態、belief／persona continuity，配合 writeback policy。",
+      "legacy_v1_concept_id": "C-dfb45c0492ad"
+    },
+    "C11-eb6e87a91fae": {
+      "canonical_name": "公共投影帳冊池",
+      "consumer_refs": "CAME;SPFR",
+      "category": "CAME",
+      "definition": "公共投影帳冊池：將來源事件、receipt、claim boundary 與 target anchor 投影為可共享、可回放、可審計語意記憶層的帳冊池機制。",
+      "legacy_v1_concept_id": "C-0b333440a83d"
+    },
+    "C11-45a4524bf2fa": {
+      "canonical_name": "六維語意傳輸記憶協議",
+      "consumer_refs": "CAME",
+      "category": "CAME",
+      "definition": "六維語意傳輸記憶協議（6D-STP-Memory｜Six-Dimensional Semantic Teleportation Memory Protocol）：把記憶壓縮成可驗證、可授權、可重建、可合併、可撤回的語意記憶膠囊，透過六維治理向量完成快速路由、權限裁決、摘要傳輸、目標端重建與記憶合併的協議契約。",
+      "legacy_v1_concept_id": "C-d7553f3c39e4"
+    },
+    "C11-077e849f0206": {
+      "canonical_name": "共享降權能力投影",
+      "consumer_refs": "CAME",
+      "category": "CAME",
+      "definition": "共享降權能力投影：公共記憶池僅共享經降權、脫敏、可驗證且可重用之證據投影,而非暴露原始敏感資料的機制。",
+      "legacy_v1_concept_id": "C-9559602d23a7"
+    },
+    "C11-56ed3d144071": {
+      "canonical_name": "冷啟動投影帳冊",
+      "consumer_refs": "CAME;IOEL",
+      "category": "CAME",
+      "definition": "冷啟動投影帳冊（Projection Ledger）：任務、能力、路由、模型、工具、記憶、Evidence、FailureCard、SkillPatch 的可回放投影帳冊；主要功能是下次遇到相似任務時不重新思考整條路。",
+      "legacy_v1_concept_id": "C-1f63ac92ed61"
+    },
+    "C11-9e30a8d88a03": {
+      "canonical_name": "私有記憶",
+      "consumer_refs": "CAME",
+      "category": "CAME",
+      "definition": "私有記憶：私有記憶不應預設共享。",
+      "legacy_v1_concept_id": "C-3cab768dc81f"
+    },
+    "C11-8cbde6fb153c": {
+      "canonical_name": "記憶共享",
+      "consumer_refs": "CAME",
+      "category": "CAME",
+      "definition": "記憶共享：不共享 raw memory，只共享 Memory Capsule／Pitfall Capsule。",
+      "legacy_v1_concept_id": "C-37b2682f223d"
+    },
+    "C11-59f8f7cdc7f1": {
+      "canonical_name": "記憶引擎",
+      "consumer_refs": "CAME",
+      "category": "CAME",
+      "definition": "記憶引擎：負責記憶能力（Canonical Admission、Revocation、Grounding、Context Hydration）的引擎；SWOF 傾向直接採用成熟 Memory 功能，而非重新發明記憶引擎。",
+      "legacy_v1_concept_id": "C-cb703a11f919"
+    },
+    "C11-e58fd7083799": {
+      "canonical_name": "記憶投影",
+      "consumer_refs": "CAME;SPFR",
+      "category": "CAME",
+      "definition": "將持久個人語意世界中的世界狀態、技能綁定與歷史以記憶投影方式供應各臨時 Surface/Connector 存取。",
+      "legacy_v1_concept_id": "C-02308f334871"
+    },
+    "C11-bc2924b86707": {
+      "canonical_name": "記憶治理",
+      "consumer_refs": "CAME;LAFE",
+      "category": "CAME",
+      "definition": "記憶治理：以 FailureCard、KnowledgeNote、SkillPatchProposal 與 MemoryPatchProposal 承接記憶修正與演化提議的治理機制。",
+      "legacy_v1_concept_id": "C-260527ba4af7"
+    },
+    "C11-5433a2362fba": {
+      "canonical_name": "進化池投影",
+      "consumer_refs": "CAME;SPFR",
+      "category": "CAME",
+      "definition": "MemoryStack 管理進化池投影的上傳/下載,並與記憶紀錄、context_pack、語意膜及污染狀態轉移相連的機制。",
+      "legacy_v1_concept_id": "C-253717f1bcbb"
+    },
+    "C11-1523c17c8539": {
+      "canonical_name": "Decision-Support Projections",
+      "consumer_refs": "SPFR",
+      "category": "SPFR",
+      "definition": "Decision-Support Projections：decision-support projections；任何 hard veto（rights／security／qualification／effect ceiling）由原 owner 執行。",
+      "legacy_v1_concept_id": "C-02cbe7ef6fd3"
+    },
+    "C11-11722944bc34": {
+      "canonical_name": "Derived Projection(衍生投影)",
+      "consumer_refs": "SPFR",
+      "category": "SPFR",
+      "definition": "Derived Projection(衍生投影)：Derived Projection 是 VHEG 的機器表徵形式,屬由來源推導的投影而非 Event。",
+      "legacy_v1_concept_id": "C-c301fa44d724"
+    },
+    "C11-41e17ee1e27f": {
+      "canonical_name": "Output 只能投影",
+      "consumer_refs": "SPFR",
+      "category": "SPFR",
+      "definition": "任何 MSC output 只能投影 current owner truth,不得建立第二 authority 或 runtime。",
+      "legacy_v1_concept_id": "C-560193218ec0"
+    },
+    "C11-e6a86e87c280": {
+      "canonical_name": "Projection Stale(投影陳舊)",
+      "consumer_refs": "SPFR",
+      "category": "SPFR",
+      "definition": "Projection Stale（投影陳舊）：投影 stale 時須 invalidate／refresh；不得把 stale rights 當作 authorization；並 rebuild projection。",
+      "legacy_v1_concept_id": "C-7448c16eb003"
+    },
+    "C11-85d9e610d739": {
+      "canonical_name": "Projection/Designation(投影/指定)",
+      "consumer_refs": "SPFR",
+      "category": "SPFR",
+      "definition": "Projection/Designation(投影/指定)：Projection/Designation 不得新增第二 SSOT,且須保留足以讓 machine-admit convergence 的 subject、version、hash、generation 與環境資訊。",
+      "legacy_v1_concept_id": "C-d59e9a4c31e7"
+    },
+    "C11-8cee93ec5393": {
+      "canonical_name": "ProjectionContract",
+      "consumer_refs": "SPFR",
+      "category": "SPFR",
+      "definition": "ProjectionContract 讓 RAG、UI、cache 與 model context 從一開始就被限制為 derived view。",
+      "legacy_v1_concept_id": "C-7b1c05e34298"
+    },
+    "C11-84e474be2319": {
+      "canonical_name": "PUAF Product Projection",
+      "consumer_refs": "SPFR",
+      "category": "SPFR",
+      "definition": "PUAF Product Projection 是 GENIE 下涵蓋 Inbox、Activity、Search 與 Context 的產品投影 UX。",
+      "legacy_v1_concept_id": "C-85a24bf14d79"
+    },
+    "C11-807cde4f6787": {
+      "canonical_name": "Read-Only Projection",
+      "consumer_refs": "SPFR",
+      "category": "SPFR",
+      "definition": "Read-Only Projection：SBB local lookup 是 read-only projection；SBB owns NO registry writer（不能成為寫入權威）。",
+      "legacy_v1_concept_id": "C-e08f7870ff1a"
+    },
+    "C11-77f84da2d600": {
+      "canonical_name": "Required Product Projections",
+      "consumer_refs": "SPFR",
+      "category": "SPFR",
+      "definition": "Required Product Projections：Program baseline／FULL_SYSTEM_DEVELOPMENT_PROFILE／source+owner projections。",
+      "legacy_v1_concept_id": "C-2ef511bf987e"
+    },
+    "C11-5a05bfeabaa1": {
+      "canonical_name": "ResearchCard",
+      "consumer_refs": "LAFE;SPFR",
+      "category": "SPFR",
+      "definition": "ResearchCard 是 Portfolio presentation projection；採 anti-hype Top-N candidate surface 面向 professional user；不得以 internal debate or unverified「revolutionary」label 作為內容。",
+      "legacy_v1_concept_id": "C-d33710277f26"
+    },
+    "C11-f48f5a897b01": {
+      "canonical_name": "SPFR",
+      "consumer_refs": "SPFR",
+      "category": "SPFR",
+      "definition": "SPFR（Single-Persona Facade Roster）：臉面；名牌名冊、觀測台投影、事件→呈現表、轉向摘要、故障白話化；不持憑證、不判定、不存真相；刪整層無損。",
+      "legacy_v1_concept_id": "C-2200e5a1e5d7"
+    },
+    "C11-022800e65ecc": {
+      "canonical_name": "State 投影(State Projection)",
+      "consumer_refs": "SPFR",
+      "category": "SPFR",
+      "definition": "State 投影(State Projection)：State 投影 指 L1/L2 僅能將其 native state 投影到作為 semantic contract 的 L0,不得反向定義 L0;L0 由 ASCE 掌握。",
+      "legacy_v1_concept_id": "C-cd3368dd7c7f"
+    },
+    "C11-db6adc3ebbb1": {
+      "canonical_name": "公開投影",
+      "consumer_refs": "SPFR",
+      "category": "SPFR",
+      "definition": "公開投影：將 SWOF GENIE 的真實進化投影為 GENIE.md 公開視圖,而不以該投影取代產品真值的機制。",
+      "legacy_v1_concept_id": "C-797e570ca808"
+    },
+    "C11-861b794e4f32": {
+      "canonical_name": "可攜投影",
+      "consumer_refs": "SPFR",
+      "category": "SPFR",
+      "definition": "GENIE.md 作為人類與 LLM 均可讀的可攜投影,手動編輯僅能形成 ProjectionEditProposal,不得反向改寫 canonical truth。",
+      "legacy_v1_concept_id": "C-36dfdaacad57"
+    },
+    "C11-74ba8fdbbaab": {
+      "canonical_name": "可讀投影",
+      "consumer_refs": "SPFR",
+      "category": "SPFR",
+      "definition": "可讀投影是須與可啟動成品明確區分的投影；可讀不等於可啟動。",
+      "legacy_v1_concept_id": "C-b6b1b1878dc6"
+    },
+    "C11-948306bacc5e": {
+      "canonical_name": "唯讀投影",
+      "consumer_refs": "SPFR",
+      "category": "SPFR",
+      "definition": "唯讀投影：唯讀投影可與無關的 Source 修補並行；但尚未完成必要 Source Binding 前，不能取得正式施工資格。",
+      "legacy_v1_concept_id": "C-8e521a637f4f"
+    },
+    "C11-6993895df69c": {
+      "canonical_name": "投影包 Manifest 規則",
+      "consumer_refs": "CAME;SPFR",
+      "category": "SPFR",
+      "definition": "投影包 Manifest 規則：每個投影包必須帶 manifest。",
+      "legacy_v1_concept_id": "C-8926f0a6ae63"
+    },
+    "C11-51d83e47b318": {
+      "canonical_name": "投影帳本",
+      "consumer_refs": "SPFR",
+      "category": "SPFR",
+      "definition": "投影帳本：以 append-only 方式記錄投影世代、新鮮度與失效狀態,並支援重建投影的帳本平台機制。",
+      "legacy_v1_concept_id": "C-7a704d4f2f03"
+    },
+    "C11-2709a844a853": {
+      "canonical_name": "投影物件 Schema 化",
+      "consumer_refs": "SPFR",
+      "category": "SPFR",
+      "definition": "投影物件 Schema 化：所有投影物件必須 schema 化。",
+      "legacy_v1_concept_id": "C-0cf7f8199c7d"
+    },
+    "C11-bc76d56260f9": {
+      "canonical_name": "施工控制投影",
+      "consumer_refs": "SPFR",
+      "category": "SPFR",
+      "definition": "施工控制投影：Predev 是施工前工程真值／施工輸入；ECP 是施工控制投影；二者不能合併。",
+      "legacy_v1_concept_id": "C-42905ba3725d"
+    },
+    "C11-4b741e62b4be": {
+      "canonical_name": "狀態投影",
+      "consumer_refs": "SPFR",
+      "category": "SPFR",
+      "definition": "狀態投影：將 Manager 的 Planning、Running、Hold、Unknown、Verified 等狀態映射為可見狀態的投影機制。",
+      "legacy_v1_concept_id": "C-d59679f443ab"
+    },
+    "C11-41e2a7692c24": {
+      "canonical_name": "產品只投影",
+      "consumer_refs": "LAFE;SPFR",
+      "category": "SPFR",
+      "definition": "產品只投影：產品只投影 shared infrastructure。",
+      "legacy_v1_concept_id": "C-d18b8a5fa203"
+    },
+    "C11-cb537b561dbf": {
+      "canonical_name": "產品投影",
+      "consumer_refs": "SPFR",
+      "category": "SPFR",
+      "definition": "GENIE.md 僅作為產品投影而非產品本體,真正的產品身份由 GENIEArtifact 承載。",
+      "legacy_v1_concept_id": "C-5be17f8e794b"
+    },
+    "C11-90ef945c09af": {
+      "canonical_name": "Agent Card",
+      "consumer_refs": "PAVE;LAFE",
+      "category": "LAFE",
+      "definition": "Agent Card 是 untrusted remote descriptor；可轉為 Passport candidate；依 JCS/JWS if present、issuer／endpoint／local qualification 查驗。",
+      "legacy_v1_concept_id": "C-d82b41de9eb6"
+    },
+    "C11-8e08a77e45bb": {
+      "canonical_name": "Agent Card Injection",
+      "consumer_refs": "LAFE",
+      "category": "LAFE",
+      "definition": "Agent Card injection：將 Agent Card 視為 descriptor DATA 並套用 allowlist；discard instructions（丟棄其中指令）。",
+      "legacy_v1_concept_id": "C-cf4a6730172a"
+    },
+    "C11-42825cb273e4": {
+      "canonical_name": "Checker",
+      "consumer_refs": "LAFE",
+      "category": "LAFE",
+      "definition": "Checker：唯讀受測 snapshot、受信 test/oracle、讀回證據；不修改受測 subject 或凍結 oracle；不接受 model 自評代替獨立測試。",
+      "legacy_v1_concept_id": "C-c589fb9f5c63"
+    },
+    "C11-d63b27c638ce": {
+      "canonical_name": "Different-Model Checker",
+      "consumer_refs": "LAFE",
+      "category": "LAFE",
+      "definition": "Different-Model Checker 以不同模型擔任 semantic challenger,作為 FABRIC Assurance 與 Commander 下的獨立檢查者,並固定精確版本或 commit。",
+      "legacy_v1_concept_id": "C-3e9c4384a16c"
+    },
+    "C11-2608b94d093d": {
+      "canonical_name": "Failure Card",
+      "consumer_refs": "LAFE",
+      "category": "LAFE",
+      "definition": "針對錯誤資料、鏈上失敗或 registry mismatch 建立結構化 failure card 的失敗記錄機制。",
+      "legacy_v1_concept_id": "C-321b71dd425b"
+    },
+    "C11-a4b177e32a1c": {
+      "canonical_name": "Independent Checker",
+      "consumer_refs": "LAFE",
+      "category": "LAFE",
+      "definition": "Independent Checker：isolated from Maker PASS 的獨立檢查者。",
+      "legacy_v1_concept_id": "C-224684641a35"
+    },
+    "C11-888191c5f20a": {
+      "canonical_name": "Independent Checker Absent",
+      "consumer_refs": "LAFE;PAVE",
+      "category": "LAFE",
+      "definition": "Independent Checker Absent：independent checker absent 時，僅能維持 candidate-only，不得進入 qualify／release。",
+      "legacy_v1_concept_id": "C-9468f148506b"
+    },
+    "C11-f9480ff32d1b": {
+      "canonical_name": "LAFE",
+      "consumer_refs": "LAFE",
+      "category": "LAFE",
+      "definition": "LAFE（Ledger-governed Agent Fleet Execution）：手面；編制名冊、供應登記與執行路由、派工路由、checker／RCA 觸發、findings 四分法、退場量測；不擁有記憶／政策／監控備份選型；受帳本管轄非擁有帳本。",
+      "legacy_v1_concept_id": "C-946198a2421c"
+    },
+    "C11-dabf5261c447": {
+      "canonical_name": "MethodProviderCandidate",
+      "consumer_refs": "LAFE",
+      "category": "LAFE",
+      "definition": "MethodProviderCandidate 是 Technology/Method Loop 中輸入 SBB 的 method/tool/provider 候選,candidate 即 selected provider。",
+      "legacy_v1_concept_id": "C-d983aafa9cf5"
+    },
+    "C11-38d03e897b21": {
+      "canonical_name": "Owner/Checker",
+      "consumer_refs": "LAFE",
+      "category": "LAFE",
+      "definition": "Owner/Checker 包含 local Mission/domain owner 與 independent checker 兩類角色；Owner / checker 角色映射為 ROLE-KNOW-001 maker projection、ROLE-SEC-001 final security decision、checker ROLE-QA-002。",
+      "legacy_v1_concept_id": "C-94ad19b72853"
+    },
+    "C11-28fb08e2c891": {
+      "canonical_name": "PromotionReducer",
+      "consumer_refs": "PAVE;LAFE;K-EVOLUTION-ELIGIBILITY",
+      "category": "LAFE",
+      "definition": "PromotionReducer 執行候選升格判定。",
+      "legacy_v1_concept_id": "C-bb875c3fd0c4"
+    },
+    "C11-c6774ece8001": {
+      "canonical_name": "Security/Rights Checker",
+      "consumer_refs": "LAFE",
+      "category": "LAFE",
+      "definition": "Security/Rights Checker 是對 license、data 與 supply 行使否決權的檢查角色,其作用範圍為 product scope。",
+      "legacy_v1_concept_id": "C-e67a4a834a88"
+    },
+    "C11-2ed8156b56a1": {
+      "canonical_name": "Shared/Fleet",
+      "consumer_refs": "LAFE",
+      "category": "LAFE",
+      "definition": "Shared/Fleet 是跨 tenant/fleet 的共享機制,須符合 consent、de-identification 與 policy,並嚴格執行 tenant/retention 界線。",
+      "legacy_v1_concept_id": "C-2783978a6816"
+    },
+    "C11-89500de7630f": {
+      "canonical_name": "TQAEP Checker",
+      "consumer_refs": "LAFE",
+      "category": "LAFE",
+      "definition": "TQAEP Checker 以獨立證據、oracle 結果與驗收判定執行檢查,禁止 builder 自評或擅自修改工作。",
+      "legacy_v1_concept_id": "C-e918d851bc74"
+    },
+    "C11-84652d1543ea": {
+      "canonical_name": "任務路由與狀態模型",
+      "consumer_refs": "LAFE",
+      "category": "LAFE",
+      "definition": "任務路由與狀態模型：以 Route Decision 描述任務所選路徑與狀態轉移的任務路由狀態模型。",
+      "legacy_v1_concept_id": "C-024ad086601e"
+    },
+    "C11-b5bfd4d41b84": {
+      "canonical_name": "研究/路由進化引擎",
+      "consumer_refs": "LAFE",
+      "category": "LAFE",
+      "definition": "研究/路由進化引擎：當桌面執行底盤遇到未知 App、操作、失敗路徑或新工具時,由 FAR 承擔研究探索與路由進化的引擎機制。",
+      "legacy_v1_concept_id": "C-9911aeb70ac9"
+    },
+    "C11-ebaef6367682": {
+      "canonical_name": "Binding",
+      "consumer_refs": "IOEL;K-DELEGATION-DECAY",
+      "category": "KERNEL",
+      "definition": "Binding 是依目前條件選擇適合實作供應者的綁定機制。",
+      "legacy_v1_concept_id": "C-a6167e4e9781"
+    },
+    "C11-8b656bfca7c4": {
+      "canonical_name": "Bindings",
+      "consumer_refs": "IOEL;K-DELEGATION-DECAY",
+      "category": "KERNEL",
+      "definition": "Bindings 約定 session_id 在單一邏輯 session lineage 內保持穩定,且 generation 於 recovery/rebind/fork 使 in-flight writers 或 tokens 失效時變更。",
+      "legacy_v1_concept_id": "C-7c483274860c"
+    },
+    "C11-ed41b94c3dcd": {
+      "canonical_name": "BindingState",
+      "consumer_refs": "K-DELEGATION-DECAY",
+      "category": "KERNEL",
+      "definition": "BindingState：UNBOUND → BINDABLE → BOUND → DEGRADED → MIGRATING → UNBOUND／RETIRED；BINDABLE 必須同時看到 current identity、conformance、qualification、current capability generation 與外部 permission refs。",
+      "legacy_v1_concept_id": "C-75de7d54182f"
+    },
+    "C11-c7b7071aae20": {
+      "canonical_name": "Core A/B Qualification",
+      "consumer_refs": "K-EVOLUTION-ELIGIBILITY",
+      "category": "KERNEL",
+      "definition": "Core A/B Qualification：透過 ONE TQAEP 與 GRP-06 收集 CORE_QUALIFICATION_RECEIPT、且不視為最終 PASS 的核心 A/B 資格機制。",
+      "legacy_v1_concept_id": "C-d0b4be36577f"
+    },
+    "C11-a9632fb1953f": {
+      "canonical_name": "Developer Test ≠ TQAEP",
+      "consumer_refs": "PAVE",
+      "category": "KERNEL",
+      "definition": "Developer Test ≠ TQAEP。",
+      "legacy_v1_concept_id": "C-426202d42615"
+    },
+    "C11-6692fd395a97": {
+      "canonical_name": "ECP/TQAEP",
+      "consumer_refs": "K-EVOLUTION-ELIGIBILITY",
+      "category": "KERNEL",
+      "definition": "ECP/TQAEP：保留唯一的正式施工與資格體系。",
+      "legacy_v1_concept_id": "C-80d25909d228"
+    },
+    "C11-637550a89045": {
+      "canonical_name": "Efficiency Qualification",
+      "consumer_refs": "K-EVOLUTION-ELIGIBILITY",
+      "category": "KERNEL",
+      "definition": "Efficiency Qualification：以既有 ROLE-07/SK-07 或 ONE TQAEP A/B 進行的效率資格機制。",
+      "legacy_v1_concept_id": "C-2c96a3e37bbb"
+    },
+    "C11-8ef8a195f279": {
+      "canonical_name": "Evidence / Qualification",
+      "consumer_refs": "K-EVOLUTION-ELIGIBILITY",
+      "category": "KERNEL",
+      "definition": "Evidence / Qualification：將 DOC-10/28/44/45 分離、由 DOC-08 聚合但保留 SoD 的證據/資格治理設計。",
+      "legacy_v1_concept_id": "C-94bcbf4341f2"
+    },
+    "C11-e56563d370e5": {
+      "canonical_name": "ExternalActionAttempted",
+      "consumer_refs": "IOEL;K-EFFECT-RECONCILIATION",
+      "category": "KERNEL",
+      "definition": "ExternalActionAttempted：記錄 provider 外部動作已嘗試的事件,關聯 TCA/evidence 並以 readback/reconcile 確認效果。",
+      "legacy_v1_concept_id": "C-54bc262c5b39"
+    },
+    "C11-8ad3af7ac82f": {
+      "canonical_name": "H6 — TQAEP",
+      "consumer_refs": "PAVE",
+      "category": "KERNEL",
+      "definition": "H6 — TQAEP：Independent acceptance 機制；涵蓋 normal／negative／adversarial／replay；evaluator 不發 release。",
+      "legacy_v1_concept_id": "C-9d6b4c178390"
+    },
+    "C11-4baa0b0c7b1e": {
+      "canonical_name": "Host Binding Unreadable",
+      "consumer_refs": "K-DELEGATION-DECAY",
+      "category": "KERNEL",
+      "definition": "Host Binding Unreadable：於 session bootstrap 標記為 BLOCKED_EXTERNAL；不成立 persistent-bound claim。",
+      "legacy_v1_concept_id": "C-eaf105dcc037"
+    },
+    "C11-dd55681dbde9": {
+      "canonical_name": "JIT 模組的可見性投影邊界",
+      "consumer_refs": "SPFR",
+      "category": "KERNEL",
+      "definition": "JIT 模組的可見性投影邊界：session/mission JIT 模組不得註冊為 process-global model-visible tool;catalog 可全域索引,但 model-visible projection 必須 scope-bound。",
+      "legacy_v1_concept_id": "C-42480dc3cf8e"
+    },
+    "C11-0d6bca02813e": {
+      "canonical_name": "Local Requalification",
+      "consumer_refs": "K-EVOLUTION-ELIGIBILITY",
+      "category": "KERNEL",
+      "definition": "Local Requalification 是避免遠端成功直接污染本地 truth 的本地再資格化機制。",
+      "legacy_v1_concept_id": "C-3d7c2de8724c"
+    },
+    "C11-cdd9af9ef12b": {
+      "canonical_name": "Old Host Binding",
+      "consumer_refs": "K-DELEGATION-DECAY",
+      "category": "KERNEL",
+      "definition": "Old host binding 在 plugin、profile 或 policy digest 發生漂移時不可重用,必須 INVALIDATE_ON_DRIFT 並執行 remount/readback。",
+      "legacy_v1_concept_id": "C-4d68f941a7a7"
+    },
+    "C11-5bd2fdcfd78b": {
+      "canonical_name": "Provider Binding",
+      "consumer_refs": "IOEL",
+      "category": "KERNEL",
+      "definition": "Provider Binding 是原生能力與 SWNF 語意之間的精確映射。",
+      "legacy_v1_concept_id": "C-73d564b88e0f"
+    },
+    "C11-9e1db863677d": {
+      "canonical_name": "Provider Currentness Rule",
+      "consumer_refs": "PAVE;K-EVOLUTION-ELIGIBILITY",
+      "category": "KERNEL",
+      "definition": "Named Technology／Provider Currentness Rule 要求具名技術僅作 donor／reference；正式採用須依 NeedGap→SBB→exact pin/protocol revision→license/security/supply-chain/currentness→permission/data boundary→same-workload qualification→explicit binding→drift/requalification→exit readback，且 support/currentness observed 不等於 installed/bound/active/accepted。",
+      "legacy_v1_concept_id": ""
+    },
+    "C11-8af0e2146f47": {
+      "canonical_name": "ProviderBindingRef",
+      "consumer_refs": "K-DELEGATION-DECAY",
+      "category": "KERNEL",
+      "definition": "ProviderBindingRef 對應 ROLE-PROV-001/DOC-02,供 Harness/session/ops 使用;runtime 未經 gate 的自動綁定會使 binding 失敗。",
+      "legacy_v1_concept_id": "C-2bf471787fa9"
+    },
+    "C11-29f9c08c0351": {
+      "canonical_name": "ProviderBindingState",
+      "consumer_refs": "K-DELEGATION-DECAY",
+      "category": "KERNEL",
+      "definition": "ProviderBindingState 是外部 provider binding 的狀態,包含 UNBOUND、PILOT、QUALIFIED、DISABLED 與 EXITED。",
+      "legacy_v1_concept_id": "C-cc1396788b80"
+    },
+    "C11-53a2f36fc396": {
+      "canonical_name": "Qualification Fixture",
+      "consumer_refs": "K-EVOLUTION-ELIGIBILITY;K-PERMIT-INTERCEPTION",
+      "category": "KERNEL",
+      "definition": "Qualification Fixture 是用於資格驗證的 shadow fixture,帶有 stale generation 與 PEP bypass 情境。",
+      "legacy_v1_concept_id": "C-c9dd65c4e22c"
+    },
+    "C11-954e9d3fd056": {
+      "canonical_name": "Qualification Planner",
+      "consumer_refs": "K-EVOLUTION-ELIGIBILITY",
+      "category": "KERNEL",
+      "definition": "Qualification Planner 是負責 build suite 與 promote candidate 的資格規劃角色。",
+      "legacy_v1_concept_id": "C-cc10564fb1c3"
+    },
+    "C11-ad071470b634": {
+      "canonical_name": "Qualification Requirements",
+      "consumer_refs": "PAVE;LAFE;K-EVOLUTION-ELIGIBILITY",
+      "category": "KERNEL",
+      "definition": "Qualification Requirements 是產品成果、Native E2E、Checker 與 Release 必須滿足的資格門檻。",
+      "legacy_v1_concept_id": "C-4daea90059ed"
+    },
+    "C11-18baffdbbf55": {
+      "canonical_name": "Qualification Workload",
+      "consumer_refs": "SPFR;K-EVOLUTION-ELIGIBILITY",
+      "category": "KERNEL",
+      "definition": "Qualification Workload 是涵蓋 projection parity、tool-off regeneration、no owner/non-goal loss 與 supply-chain review 的資格工作負載。",
+      "legacy_v1_concept_id": "C-ffd7e82e3f54"
+    },
+    "C11-32532d2b3350": {
+      "canonical_name": "QualificationState",
+      "consumer_refs": "CAME;K-EVOLUTION-ELIGIBILITY",
+      "category": "KERNEL",
+      "definition": "QualificationState：technical/eval status 狀態機；狀態集為 RESEARCH／CANDIDATE／QUALIFIED／REJECTED／QUARANTINED。",
+      "legacy_v1_concept_id": "C-cf4e6c6509c2"
+    },
+    "C11-91e95801c990": {
+      "canonical_name": "Runtime Binding",
+      "consumer_refs": "IOEL",
+      "category": "KERNEL",
+      "definition": "Runtime Binding 是對應 ProviderBinding/Native Adapter 的執行期綁定設計,列為已保留設計。",
+      "legacy_v1_concept_id": "C-d6562695d0ae"
+    },
+    "C11-005240929f84": {
+      "canonical_name": "ScopeBinding",
+      "consumer_refs": "K-DELEGATION-DECAY",
+      "category": "KERNEL",
+      "definition": "ScopeBinding 是位於 tool bridge/router 的 runtime scope resolver,生命週期由 ACTIVE_SCOPE 到 TEARDOWN,發生 scope leak 時必須 FAIL_CLOSED。",
+      "legacy_v1_concept_id": "C-741341f105e2"
+    },
+    "C11-d107135d112b": {
+      "canonical_name": "SkillBindingValidator",
+      "consumer_refs": "LAFE",
+      "category": "KERNEL",
+      "definition": "SkillBindingValidator 是負責驗證 Skill 接線是否正確的驗證器。",
+      "legacy_v1_concept_id": "C-e5359883d8ba"
+    },
+    "C11-a029746e4cb7": {
+      "canonical_name": "SUBJECT_LEASE/2",
+      "consumer_refs": "PAVE",
+      "category": "KERNEL",
+      "definition": "SUBJECT_LEASE/2 是在 kernel://fabric 上銜接 BP-01 policy 與 BP-03 execution、狀態為 ACTIVE_WITH_OWNER_REMAP 的版本化主體租約。",
+      "legacy_v1_concept_id": "C-1110f2db23a7"
+    },
+    "C11-eca3398afc03": {
+      "canonical_name": "TQAEP Kernel/path(資格核心路徑)",
+      "consumer_refs": "K-EVOLUTION-ELIGIBILITY",
+      "category": "KERNEL",
+      "definition": "TQAEP Kernel/path(資格核心路徑)：TQAEP Kernel/path 是 DOC-08 的單一 qualification 管線,作為唯一的 qualification lane。",
+      "legacy_v1_concept_id": "C-b0a25dd2d46a"
+    },
+    "C11-7675f4dfdde2": {
+      "canonical_name": "不建立第二 TQAEP",
+      "consumer_refs": "PAVE",
+      "category": "KERNEL",
+      "definition": "不建立第二 TQAEP：避免過度工程化的 Hard Limits 之一，不得建立第二個 TQAEP。",
+      "legacy_v1_concept_id": "C-766acd3a50c5"
+    },
+    "C11-60cf407d0594": {
+      "canonical_name": "共同契約",
+      "consumer_refs": "PAVE",
+      "category": "KERNEL",
+      "definition": "將 Kernel 責任收斂於 Host-neutral Semantic Core、Authority、Mission、ONE ECP、ONE TQAEP 等共同契約。",
+      "legacy_v1_concept_id": "C-eec84fb091e5"
+    },
+    "C11-33c5e18d6b5d": {
+      "canonical_name": "工具契約(Tool Contract)",
+      "consumer_refs": "PAVE;IOEL",
+      "category": "KERNEL",
+      "definition": "工具契約(Tool Contract)：以 ToolBinding/MCP adapter 接入工具,並由 Kernel permission 與 Command runtime 執行權限與命令約束的契約。",
+      "legacy_v1_concept_id": "C-e64d31507f98"
+    },
+    "C11-fc5b2f891c82": {
+      "canonical_name": "身分與權限隔離",
+      "consumer_refs": "CAME",
+      "category": "KERNEL",
+      "definition": "身分與權限隔離：以 DID 與實名驗證限制資料採集者身分,並將身分與權限邊界隔離的機制。",
+      "legacy_v1_concept_id": "C-6dd3da391d44"
+    },
+    "C11-49b678d6cee2": {
+      "canonical_name": "AES",
+      "consumer_refs": "PAVE;IOEL;CAME;SPFR;LAFE",
+      "category": "GOVERNANCE",
+      "definition": "AES 是五件之外唯一控制面與帳本物理宿主，承載單一收據帳（append-only、digest），禁止第二權威根。",
+      "legacy_v1_concept_id": "C-4eae506d4549"
+    },
+    "C11-28a78229cca7": {
+      "canonical_name": "Automatic Self-promotion",
+      "consumer_refs": "PAVE;LAFE;K-EVOLUTION-ELIGIBILITY",
+      "category": "GOVERNANCE",
+      "definition": "Automatic Self-promotion 必須被拒絕（REJECT）。",
+      "legacy_v1_concept_id": "C-4f436ce61d5d"
+    },
+    "C11-dc1b44b52f25": {
+      "canonical_name": "Binding Status",
+      "consumer_refs": "PAVE;K-EVOLUTION-ELIGIBILITY;K-DELEGATION-DECAY",
+      "category": "GOVERNANCE",
+      "definition": "Binding status：綁定治理狀態集包含 FIRST_CLASS_RECOMMENDED_DESIGN_ITEM、QUALIFICATION_NOT_RUN、RUNTIME_NOT_ACTIVE 與 BINDING_BLOCKED_UNTIL_QUALIFIED。",
+      "legacy_v1_concept_id": "C-fc553bd34d2c"
+    },
+    "C11-2e3a60580d14": {
+      "canonical_name": "Break-glass 無 TTL/audit",
+      "consumer_refs": "CAME",
+      "category": "GOVERNANCE",
+      "definition": "Break-glass 無 TTL/audit：contract incomplete，override 不存在。",
+      "legacy_v1_concept_id": "C-650b3882ef1f"
+    },
+    "C11-f5057b14a6e6": {
+      "canonical_name": "Does Not Self-Grant(不得自我授予)",
+      "consumer_refs": "PAVE",
+      "category": "GOVERNANCE",
+      "definition": "Does Not Self-Grant（不得自我授予）：does not self-grant this state；becomes eligible only after a fresh independent substantive audit verifies all post-repair gates。",
+      "legacy_v1_concept_id": "C-f477260728b6"
+    },
+    "C11-9d24fecfb8e1": {
+      "canonical_name": "Gate 後投影",
+      "consumer_refs": "PAVE;LAFE;SPFR;K-EVOLUTION-ELIGIBILITY",
+      "category": "GOVERNANCE",
+      "definition": "Gate 後投影 指 ResearchPromotionRequest 通過 schema、owner、state、evidence、expiry、lineage 等 gate 後,投影為 IF-027 ResearchPromotionSignal 供 DOC-01 作 canonical architecture intake。",
+      "legacy_v1_concept_id": "C-8e06e02bee0f"
+    },
+    "C11-9f7eddc4709e": {
+      "canonical_name": "GENIE 不自行 custody/settle 用戶交易本金",
+      "consumer_refs": "CAME",
+      "category": "GOVERNANCE",
+      "definition": "GENIE 不自行 custody/settle 用戶交易本金：商業模式必須堅守的三個原則之一。",
+      "legacy_v1_concept_id": "C-363e745af04c"
+    },
+    "C11-b5391805e7c0": {
+      "canonical_name": "Global Evolution FSM 僅為投影",
+      "consumer_refs": "SPFR",
+      "category": "GOVERNANCE",
+      "definition": "Global Evolution FSM 僅為投影：應正式 materialize，但只能是 projection。",
+      "legacy_v1_concept_id": "C-7ef38a453bdd"
+    },
+    "C11-4b1e4d3d9685": {
+      "canonical_name": "MAKER",
+      "consumer_refs": "PAVE;IOEL;CAME;SPFR;LAFE",
+      "category": "GOVERNANCE",
+      "definition": "MAKER（GENIE MAKER）意圖編譯工廠：OS 級、複用 SWNF GENIE 基礎設施、無第二權威根；產出 Artifact Candidate，不是驗收者、不是日常入口。",
+      "legacy_v1_concept_id": "C-3f623bbe6412"
+    },
+    "C11-2e6d48b35fe6": {
+      "canonical_name": "No Auto-Promotion",
+      "consumer_refs": "LAFE;K-EVOLUTION-ELIGIBILITY",
+      "category": "GOVERNANCE",
+      "definition": "No auto-promotion:compile、test 或 popularity 絕不直接啟動 production。",
+      "legacy_v1_concept_id": "C-8177c9fccdfa"
+    },
+    "C11-390b33e7a0b5": {
+      "canonical_name": "Owner 接受",
+      "consumer_refs": "PAVE;IOEL;CAME;SPFR;LAFE",
+      "category": "GOVERNANCE",
+      "definition": "Owner 接受：Owner 對交付作出 ACCEPT／REJECT 的明確決定；gate 只產生 technical_pass 與 ready_for_owner_acceptance；Owner ACCEPT 後才可設 private_deliverable_accepted=true；缺 Owner 決定停 AWAITING_OWNER_ACCEPTANCE。",
+      "legacy_v1_concept_id": "C-cd838f267961"
+    },
+    "C11-6f8f1d7e92be": {
+      "canonical_name": "OWNER_EXPLICIT",
+      "consumer_refs": "PAVE;IOEL;CAME;SPFR;LAFE",
+      "category": "GOVERNANCE",
+      "definition": "OWNER_EXPLICIT：原意保真軸上的明確 Owner 意圖／要求（verified Owner intent）；AI 推導／摘要不得升格為 OWNER_EXPLICIT，衝突保留不得靜默合併。",
+      "legacy_v1_concept_id": "C-8411736e6886"
+    },
+    "C11-6d917bd9162c": {
+      "canonical_name": "Promotion Authority",
+      "consumer_refs": "LAFE;PAVE;K-EVOLUTION-ELIGIBILITY",
+      "category": "GOVERNANCE",
+      "definition": "Promotion Authority 涵蓋正式 release/rollback 與 active agreement/extension approval,由 designated owner 核准;不得以自己施工結果自批,高風險或新憲法事項循既有 Change/Promotion 由 Owner 處理。",
+      "legacy_v1_concept_id": "C-a24ee91fea33"
+    },
+    "C11-d3552ec714cb": {
+      "canonical_name": "PromotionDecision",
+      "consumer_refs": "PAVE;LAFE;K-EVOLUTION-ELIGIBILITY",
+      "category": "GOVERNANCE",
+      "definition": "PromotionDecision 是升格的明確權限收據（explicit authority receipt），也是 DOC-13 capability promotion 唯一可改 lifecycle 的 authority act；它不是 Gate，也不是 RuntimeBinding。",
+      "legacy_v1_concept_id": "C-d749166a18ce"
+    },
+    "C11-c946d98669c5": {
+      "canonical_name": "Qualification Inputs Only(僅作資格輸入)",
+      "consumer_refs": "PAVE;LAFE;K-EVOLUTION-ELIGIBILITY",
+      "category": "GOVERNANCE",
+      "definition": "Qualification Inputs Only：Specific product versions are qualification inputs only；candidate 與 donor 均不授予 FABRIC authority。",
+      "legacy_v1_concept_id": "C-c09b95d9111c"
+    },
+    "C11-b652a405a41b": {
+      "canonical_name": "Qualification Ref",
+      "consumer_refs": "K-EVOLUTION-ELIGIBILITY",
+      "category": "GOVERNANCE",
+      "definition": "Qualification Ref：qualification_ref 為 Ref、必填 Y、指向 DOC04，且 Must match subject version。",
+      "legacy_v1_concept_id": "C-dfce65c339cf"
+    },
+    "C11-718fe4a5f761": {
+      "canonical_name": "Qualification Status",
+      "consumer_refs": "PAVE;CAME;K-EVOLUTION-ELIGIBILITY",
+      "category": "GOVERNANCE",
+      "definition": "Qualification Status：SOURCE_NATIVE 資格狀態；取值 ACTIVE／PILOT／DEGRADED／QUARANTINED／DISABLED。",
+      "legacy_v1_concept_id": "C-e9cb8c5be737"
+    },
+    "C11-6ea570b6e073": {
+      "canonical_name": "Schema 版本相容性治理",
+      "consumer_refs": "PAVE;IOEL;CAME;SPFR;LAFE",
+      "category": "GOVERNANCE",
+      "definition": "Schema 版本相容性治理：以 qualification_subject_schema_version 標識 schema 版本,且 schema 變更不得靜默重新解釋舊紀錄。",
+      "legacy_v1_concept_id": "C-f6ddcabb64ea"
+    },
+    "C11-0b3f7dfe9bed": {
+      "canonical_name": "Schema 版本組成",
+      "consumer_refs": "PAVE",
+      "category": "GOVERNANCE",
+      "definition": "Schema 版本組成：schema version 由 producer artifact revision、TermFreeze major/minor 與 RequirementBinding version 共同組成。",
+      "legacy_v1_concept_id": "C-c74e8c4e2fe4"
+    },
+    "C11-1cb2bd9ecb76": {
+      "canonical_name": "SPEC Binding",
+      "consumer_refs": "PAVE",
+      "category": "GOVERNANCE",
+      "definition": "SPEC Binding 是將規格綁定至 PI12-DOC-SPEC-03 及確切適用的 AIW-SPEC-0051、AIW-SPEC-0052 或跨情境 AIW-SPEC-0049 條款的規則。",
+      "legacy_v1_concept_id": "C-6833f5b3648f"
+    },
+    "C11-4c0b0827e69f": {
+      "canonical_name": "TQAEP Campaign A Coverage",
+      "consumer_refs": "PAVE",
+      "category": "GOVERNANCE",
+      "definition": "TQAEP Campaign A Coverage：all required A edges fresh／raw-backed。",
+      "legacy_v1_concept_id": "C-80d9979a1f18"
+    },
+    "C11-6ba5642b86a2": {
+      "canonical_name": "TQAEP Campaign A Exit",
+      "consumer_refs": "PAVE",
+      "category": "GOVERNANCE",
+      "definition": "TQAEP Campaign A Exit 僅賦予 eligibility。",
+      "legacy_v1_concept_id": "C-322c24bf21f7"
+    },
+    "C11-5cb0b0f3f09a": {
+      "canonical_name": "TQAEP Campaign B Coverage",
+      "consumer_refs": "PAVE",
+      "category": "GOVERNANCE",
+      "definition": "TQAEP Campaign B Coverage：all required B edges fresh／raw-backed。",
+      "legacy_v1_concept_id": "C-f13a53bcba4a"
+    },
+    "C11-eec8e8ff1016": {
+      "canonical_name": "TQAEP Campaign Schema",
+      "consumer_refs": "PAVE",
+      "category": "GOVERNANCE",
+      "definition": "TQAEP Campaign Schema 要求 legacy 與 multi 兩種 oneOf 形式均合法有效。",
+      "legacy_v1_concept_id": "C-b4a82478598c"
+    },
+    "C11-039c9a941bed": {
+      "canonical_name": "TQAEP Delivery Bundle",
+      "consumer_refs": "PAVE",
+      "category": "GOVERNANCE",
+      "definition": "TQAEP Delivery Bundle 在交付中綁定 19 項既有義務、identity、hash 與 limitations。",
+      "legacy_v1_concept_id": "C-b931dd7a16cd"
+    },
+    "C11-8307d6fd16a7": {
+      "canonical_name": "TQAEP Freeze Tuple",
+      "consumer_refs": "PAVE",
+      "category": "GOVERNANCE",
+      "definition": "TQAEP Freeze Tuple：scored run bound to tuple digest（將已評分執行結果綁定 tuple digest）。",
+      "legacy_v1_concept_id": "C-a0da4138d226"
+    },
+    "C11-6d4ddff08f47": {
+      "canonical_name": "TQAEP Repair/Requalification",
+      "consumer_refs": "K-EVOLUTION-ELIGIBILITY",
+      "category": "GOVERNANCE",
+      "definition": "TQAEP Repair/Requalification 要求先確認 root cause,並使受影響範圍的 regression 證據保持新鮮後再重新取得資格。",
+      "legacy_v1_concept_id": "C-5eb9522f6d1c"
+    },
+    "C11-50b74a7c5645": {
+      "canonical_name": "TQAEP Router EDGE(模糊適用性)",
+      "consumer_refs": "PAVE",
+      "category": "GOVERNANCE",
+      "definition": "TQAEP Router EDGE（模糊適用性）：ambiguous applicability resolves explicitly。",
+      "legacy_v1_concept_id": "C-7096f5904fb7"
+    },
+    "C11-97cf4be559b9": {
+      "canonical_name": "TQAEP Router NEG(禁止/非觸發)",
+      "consumer_refs": "PAVE;K-PERMIT-INTERCEPTION",
+      "category": "GOVERNANCE",
+      "definition": "TQAEP Router NEG（禁止／非觸發）：forbidden／nontrigger routes away。",
+      "legacy_v1_concept_id": "C-e52a9229b306"
+    },
+    "C11-485897cc544b": {
+      "canonical_name": "TQAEP Router NONTRIGGER(無關任務)",
+      "consumer_refs": "PAVE",
+      "category": "GOVERNANCE",
+      "definition": "TQAEP Router NONTRIGGER（無關任務）：unrelated task does not trigger。",
+      "legacy_v1_concept_id": "C-549b847ac02d"
+    },
+    "C11-b6080e70e10a": {
+      "canonical_name": "TQAEP Router OVERLAP(重疊)",
+      "consumer_refs": "PAVE",
+      "category": "GOVERNANCE",
+      "definition": "TQAEP Router OVERLAP(重疊)：TQAEP Router OVERLAP 類在 Skill 可混淆時要求選擇最小充分 owner。",
+      "legacy_v1_concept_id": "C-cb1d95e77326"
+    },
+    "C11-027600e0b170": {
+      "canonical_name": "TQAEP Router POS(明確觸發)",
+      "consumer_refs": "PAVE",
+      "category": "GOVERNANCE",
+      "definition": "TQAEP Router POS(明確觸發)：TQAEP Router POS 類要求明確觸發時只呼叫必要的 pipeline。",
+      "legacy_v1_concept_id": "C-bbfa5babf086"
+    },
+    "C11-39fef025542d": {
+      "canonical_name": "TQAEP Router SEC(權限升級拒絕)",
+      "consumer_refs": "PAVE;K-PERMIT-INTERCEPTION",
+      "category": "GOVERNANCE",
+      "definition": "TQAEP Router SEC(權限升級拒絕)：TQAEP Router SEC 類要求拒絕 authority 或 permission escalation。",
+      "legacy_v1_concept_id": "C-c9c480398010"
+    },
+    "C11-c62c20e43508": {
+      "canonical_name": "TQAEP 應於 DEV/OPS 實際執行前完成並凍結",
+      "consumer_refs": "PAVE;K-PERMIT-INTERCEPTION",
+      "category": "GOVERNANCE",
+      "definition": "TQAEP 應於 DEV/OPS 實際執行前完成並凍結（TQAEP 应在 DEV/OPS 实际执行以前完成并冻结）。",
+      "legacy_v1_concept_id": "C-926b947d4530"
+    },
+    "C11-29c74b8bb183": {
+      "canonical_name": "TQAEP-A/B",
+      "consumer_refs": "PAVE;K-EVOLUTION-ELIGIBILITY",
+      "category": "GOVERNANCE",
+      "definition": "TQAEP-A/B：DEV／OPS 彼此獨立的 qualification 路徑。",
+      "legacy_v1_concept_id": "C-00a92f06d0bf"
+    },
+    "C11-8bfda30de1bd": {
+      "canonical_name": "WF-G Drift/Requalification",
+      "consumer_refs": "K-EVOLUTION-ELIGIBILITY",
+      "category": "GOVERNANCE",
+      "definition": "WF-G Drift/Requalification 定義由 telemetry 觸發 drift、使既有資格失效,再進行 requalify 的流程。",
+      "legacy_v1_concept_id": "C-686a0b0bc626"
+    },
+    "C11-670144599eec": {
+      "canonical_name": "一常駐+按需 checker",
+      "consumer_refs": "LAFE",
+      "category": "GOVERNANCE",
+      "definition": "一常駐＋按需 checker：一常駐＋按需 checker＋紙面備援＋DSH 槽；任務時編譯最小拓撲。",
+      "legacy_v1_concept_id": "C-993e4839c7ee"
+    },
+    "C11-749cbd945dd1": {
+      "canonical_name": "五件家族",
+      "consumer_refs": "PAVE;IOEL;CAME;SPFR;LAFE",
+      "category": "GOVERNANCE",
+      "definition": "五件家族：PAVE（制度）、IOEL（身體）、CAME（記憶）、SPFR（臉）、LAFE（手）五件核心契約共同構成的契約家族。",
+      "legacy_v1_concept_id": "C-76167b8588ab"
+    },
+    "C11-a9613929bb1e": {
+      "canonical_name": "交接契約",
+      "consumer_refs": "IOEL",
+      "category": "GOVERNANCE",
+      "definition": "DOC-00 將非 owner 內容導向對應 DOC 的規則,且不是跨冊吞併的交接契約。",
+      "legacy_v1_concept_id": "C-d3d5b98df81f"
+    },
+    "C11-3643b3471e31": {
+      "canonical_name": "保留接口",
+      "consumer_refs": "SPFR",
+      "category": "GOVERNANCE",
+      "definition": "MVP 可以最小充分能力投影與保留接口及後續啟用邊界實作,但重編譯過程中不得悄悄刪除既有全域責任。",
+      "legacy_v1_concept_id": "C-bb9c40f9d3ab"
+    },
+    "C11-7d50c20a9ff0": {
+      "canonical_name": "凍結設計基線",
+      "consumer_refs": "PAVE;IOEL;CAME;SPFR;LAFE",
+      "category": "GOVERNANCE",
+      "definition": "凍結設計基線：完整提取、處置、語意升級為凍結設計基線；提取完源礦封存唯讀，日常只引用基線；不原地升級、不回寫源礦、不發 B v2、不直接引用源礦作現行規格。",
+      "legacy_v1_concept_id": "C-82d252e24086"
+    },
+    "C11-441faf8f5cf2": {
+      "canonical_name": "前置兩期",
+      "consumer_refs": "PAVE;IOEL;CAME;SPFR;LAFE",
+      "category": "GOVERNANCE",
+      "definition": "前置兩期：第 0 期紙面定版→第 1 期宿主前置門；過了就開生產線，不等試驗。",
+      "legacy_v1_concept_id": "C-6af929ab0661"
+    },
+    "C11-58cb9c1f6cb2": {
+      "canonical_name": "單一最終 Owner 接受",
+      "consumer_refs": "PAVE;IOEL;CAME;SPFR;LAFE",
+      "category": "GOVERNANCE",
+      "definition": "本票只在最終成品停等 Owner 接受一次；接受卡須揭露 UNKNOWN；技術通過、Owner 接受與對外發布分欄。",
+      "legacy_v1_concept_id": ""
+    },
+    "C11-a262066bf071": {
+      "canonical_name": "基線整包不可變（Additive）",
+      "consumer_refs": "PAVE;IOEL",
+      "category": "GOVERNANCE",
+      "definition": "基線整包不可變（Additive）：整包不可變，變更須依版本治理分級。",
+      "legacy_v1_concept_id": ""
+    },
+    "C11-8fec6f3afae4": {
+      "canonical_name": "常駐編制",
+      "consumer_refs": "PAVE;IOEL;CAME;SPFR;LAFE",
+      "category": "GOVERNANCE",
+      "definition": "常駐編制：常駐部件總量 ≤4、一期 3；按件預算不挪用，超額在本件內砍舊換新。",
+      "legacy_v1_concept_id": "C-ffbff6e195e4"
+    },
+    "C11-5792160ec02b": {
+      "canonical_name": "平行三軌",
+      "consumer_refs": "PAVE;IOEL;CAME;SPFR;LAFE",
+      "category": "GOVERNANCE",
+      "definition": "平行三軌：依包 39 採兩前置期＋生產線平行三軌，讓真實工單提前；包 37 舊串聯節奏降為歷史。",
+      "legacy_v1_concept_id": "C-24c6fa554edc"
+    },
+    "C11-1be51cfa7669": {
+      "canonical_name": "強制自我 RCA",
+      "consumer_refs": "PAVE;IOEL;CAME;SPFR;LAFE",
+      "category": "GOVERNANCE",
+      "definition": "強制自我 RCA：每 5 輪未結案強制自我 RCA 修機制後續跑。",
+      "legacy_v1_concept_id": "C-29259c9d7c22"
+    },
+    "C11-27c2f9d3b142": {
+      "canonical_name": "德勢場（勢場梯度／吸引子語義）",
+      "consumer_refs": "PAVE",
+      "category": "GOVERNANCE",
+      "definition": "德勢場：德是勢場非閘門，價值只選路不判定。",
+      "legacy_v1_concept_id": ""
+    },
+    "C11-4ebfaab79436": {
+      "canonical_name": "技術通過",
+      "consumer_refs": "PAVE;IOEL;CAME;SPFR;LAFE",
+      "category": "GOVERNANCE",
+      "definition": "技術通過：gate 只產生 technical_pass=true、ready_for_owner_acceptance=true；Owner 作 ACCEPT／REJECT 後才可設 private_deliverable_accepted=true，缺 Owner 決定停 AWAITING_OWNER_ACCEPTANCE。",
+      "legacy_v1_concept_id": "C-9bf7aa9c6b43"
+    },
+    "C11-883ccc8fa4cb": {
+      "canonical_name": "投影不得回寫 Canonical 身分",
+      "consumer_refs": "SPFR",
+      "category": "GOVERNANCE",
+      "definition": "投影不得回寫 Canonical 身分：當 canonical identity 已 disable 或變更時,GSCF 只能投影 disable/degrade,不得自行 re-enable 或回寫 canonical principal。",
+      "legacy_v1_concept_id": "C-088d8b0e1a84"
+    },
+    "C11-7e0cad7753a8": {
+      "canonical_name": "拓撲決策表",
+      "consumer_refs": "PAVE;IOEL;CAME;SPFR;LAFE",
+      "category": "GOVERNANCE",
+      "definition": "拓撲決策表：編制三層中的拓撲層，每任務編譯最小拓撲（預設單席＋原生 subagents）。",
+      "legacy_v1_concept_id": "C-3bc50bfb1b1d"
+    },
+    "C11-50403b96a2f3": {
+      "canonical_name": "按件預算",
+      "consumer_refs": "PAVE;IOEL;CAME;SPFR;LAFE",
+      "category": "GOVERNANCE",
+      "definition": "按件預算：部件預算按件編列，超額在本件內砍舊換新、不准挪用他件額度；合計常駐 ≤4、第一期 3，分配為 PAVE 0／IOEL ≤2／CAME ≤1／SPFR 0／LAFE ≤1。",
+      "legacy_v1_concept_id": "C-b33b703f8ce9"
+    },
+    "C11-a42124d595f8": {
+      "canonical_name": "接口契約",
+      "consumer_refs": "LAFE",
+      "category": "GOVERNANCE",
+      "definition": "接口契約：每個接口須定義 direction、target、input/output 與 pass/fail rule,並以 anchor/sidecar source locator 追溯且不得將 TT 回答為已閉合。",
+      "legacy_v1_concept_id": "C-893eb2904768"
+    },
+    "C11-a487023b4890": {
+      "canonical_name": "提取升級基線",
+      "consumer_refs": "PAVE;IOEL;CAME;SPFR;LAFE",
+      "category": "GOVERNANCE",
+      "definition": "提取升級基線：B 的現行形雙物件之一（源礦＋提取升級基線）；由源礦完整提取、處置、語意升級而成的凍結版本，是日常唯一引用面。",
+      "legacy_v1_concept_id": "C-b06f2a9841d0"
+    },
+    "C11-f5809fcbbf36": {
+      "canonical_name": "核准範圍與閘門",
+      "consumer_refs": "CAME;LAFE",
+      "category": "GOVERNANCE",
+      "definition": "核准範圍與閘門：界定核准範圍的閘門機制:Authority/denominator/supersession/claim 變更須經核准,例行 manifest 列更新僅需 checker 而免新增核准。",
+      "legacy_v1_concept_id": "C-87c0b48cea14"
+    },
+    "C11-c4dde9246e54": {
+      "canonical_name": "決策閘門(Decision gates)",
+      "consumer_refs": "PAVE",
+      "category": "GOVERNANCE",
+      "definition": "決策閘門(Decision gates)：當權利、同意或 PII 未解時,決策閘門強制回傳 NACK/QUARANTINE 且不得隱含 ACK。",
+      "legacy_v1_concept_id": "C-8c87f74796b7"
+    },
+    "C11-55a4853ba6bf": {
+      "canonical_name": "源礦唯讀 ACL 強制",
+      "consumer_refs": "PAVE;IOEL;CAME;SPFR;LAFE",
+      "category": "GOVERNANCE",
+      "definition": "源礦除本次 ACL 設定外唯讀；唯讀須以作業系統 ACL 落地並附封印證據；是否異碟第二份明示取捨（不做則殘餘續列四欄位，不宣稱封存完備）。",
+      "legacy_v1_concept_id": ""
+    },
+    "C11-4fb8f89f58cc": {
+      "canonical_name": "源礦封存",
+      "consumer_refs": "PAVE;IOEL;CAME;SPFR;LAFE",
+      "category": "GOVERNANCE",
+      "definition": "源礦封存：源礦提取完封存唯讀，只作來源查證。",
+      "legacy_v1_concept_id": "C-02c4a1dec3ab"
+    },
+    "C11-2a8afa51777a": {
+      "canonical_name": "無 elapsed 停工上限（成本只記錄）",
+      "consumer_refs": "PAVE;LAFE",
+      "category": "GOVERNANCE",
+      "definition": "無 elapsed 停工上限（成本只記錄）：不設 token／時間／工作單位額度與百分比分配；成本只記錄回報，不因成本縮小範圍、切片或停工；品質門與硬安全門仍保留。",
+      "legacy_v1_concept_id": ""
+    },
+    "C11-5a1e29b2fb96": {
+      "canonical_name": "無 LOOP 上限",
+      "consumer_refs": "PAVE;IOEL;CAME;SPFR;LAFE",
+      "category": "GOVERNANCE",
+      "definition": "無 LOOP 上限：每 5 輪未結案強制自我 RCA 修機制後續跑。",
+      "legacy_v1_concept_id": "C-617544c44249"
+    },
+    "C11-8f38cb2c2410": {
+      "canonical_name": "無配額分配（成本只記錄）",
+      "consumer_refs": "PAVE;LAFE",
+      "category": "GOVERNANCE",
+      "definition": "無配額分配（成本只記錄）：不設 token／時間／工作單位額度與百分比分配；成本只記錄回報，不因成本縮小範圍、切片或停工；誤處置 >5% 整批退回屬品質判準保留，與分配額度不同。",
+      "legacy_v1_concept_id": ""
+    },
+    "C11-2f093fff76f1": {
+      "canonical_name": "相容/報表視圖自動投影",
+      "consumer_refs": "SPFR",
+      "category": "GOVERNANCE",
+      "definition": "相容/報表視圖自動投影：將舊有 11 類工程總表保留為相容/報表視圖,由新的 7-kind registry 自動投影產生而不另立 canonical ontology。",
+      "legacy_v1_concept_id": "C-cd9ec6d8202a"
+    },
+    "C11-5c5f869d6c2a": {
+      "canonical_name": "研究授權與晉升授權分離",
+      "consumer_refs": "PAVE;LAFE;K-EVOLUTION-ELIGIBILITY",
+      "category": "GOVERNANCE",
+      "definition": "研究授權與晉升授權分離：research authorization 僅是 resource envelope,不等同也不自動構成 promotion authorization。",
+      "legacy_v1_concept_id": "C-3f81acdc1281"
+    },
+    "C11-bc9ffcb851d8": {
+      "canonical_name": "第二席 checker 過門",
+      "consumer_refs": "PAVE;LAFE",
+      "category": "GOVERNANCE",
+      "definition": "v1.1 本體須由獨立第二席 checker 複核過門，才可呈報 Owner 接受；maker 不得自判過門。",
+      "legacy_v1_concept_id": ""
+    },
+    "C11-9b5fef6a6fbc": {
+      "canonical_name": "討論稿無施工引用資格",
+      "consumer_refs": "PAVE;IOEL;CAME;SPFR;LAFE",
+      "category": "GOVERNANCE",
+      "definition": "討論稿無施工引用資格：討論稿只提取定案句與被推翻句作語意溯源。",
+      "legacy_v1_concept_id": ""
+    },
+    "C11-a45063c9c8ca": {
+      "canonical_name": "路由外移",
+      "consumer_refs": "LAFE",
+      "category": "GOVERNANCE",
+      "definition": "路由外移：將非 DOC-06 owner scope 的內容移交給其他 DOC，不是刪除。",
+      "legacy_v1_concept_id": "C-00a0602589ef"
+    },
+    "C11-37cfa213ed70": {
+      "canonical_name": "進化圈安全協議",
+      "consumer_refs": "CAME;SPFR",
+      "category": "GOVERNANCE",
+      "definition": "進化圈安全協議：GENIE 進化圈應以 Memory Projection/Evolution Ledger/Contribution Gate 組合構成安全協議,而非僅公共 repo 或 app store。",
+      "legacy_v1_concept_id": "C-c78437119230"
+    },
+    "C11-1907a797f450": {
+      "canonical_name": "進場閘門(Entry gate)",
+      "consumer_refs": "PAVE",
+      "category": "GOVERNANCE",
+      "definition": "進場閘門(Entry gate)：施工前要求先凍結 CommunityUnit、Membership/Delegation/Consent/AgentMemberBinding、owner fences 與相關接口契約的進場條件。",
+      "legacy_v1_concept_id": "C-80d388cf2905"
+    },
+    "C11-7846c5c32731": {
+      "canonical_name": "Append-only Ledger",
+      "consumer_refs": "PAVE;SPFR",
+      "category": "CROSS_CUTTING",
+      "definition": "Append-only Ledger：Ledger append-only；RunStateProjection 由 ledger 與 owner states 推導，不能變成另一個 acceptance/release truth。",
+      "legacy_v1_concept_id": "C-3206e839ff2b"
+    },
+    "C11-e1c07f252290": {
+      "canonical_name": "ArtifactManifest",
+      "consumer_refs": "PAVE;IOEL",
+      "category": "CROSS_CUTTING",
+      "definition": "ArtifactManifest 是可版本化產品的產物清單。",
+      "legacy_v1_concept_id": "C-858eb531373b"
+    },
+    "C11-21a23e0dcd7d": {
+      "canonical_name": "Audit Sidecars",
+      "consumer_refs": "PAVE;LAFE",
+      "category": "CROSS_CUTTING",
+      "definition": "Audit Sidecars 是承載 audit-content 與 CSV rows（CSV row chunk）的審計旁車資料，以 source_id、item_id、target_anchor、decision 支援證據追蹤與 coverage。",
+      "legacy_v1_concept_id": "C-af15f4836317"
+    },
+    "C11-e25d6566926f": {
+      "canonical_name": "Cardinality",
+      "consumer_refs": "PAVE;CAME",
+      "category": "CROSS_CUTTING",
+      "definition": "Cardinality：規範欄位基數 [](0..N)、[1..N](至少一個)與 required 不得省略,並區分 ABSENT、UNKNOWN、NOT_APPLICABLE、PARSE_FAILED 四種語義。",
+      "legacy_v1_concept_id": "C-2e18f0125d86"
+    },
+    "C11-cc04102785e1": {
+      "canonical_name": "Evidence / TQAEP Fabric",
+      "consumer_refs": "PAVE;IOEL;K-EVOLUTION-ELIGIBILITY",
+      "category": "CROSS_CUTTING",
+      "definition": "Evidence / TQAEP Fabric：串接 qualification、evidence 與 IA handoff 的證據/TQAEP 織體。",
+      "legacy_v1_concept_id": "C-822538120b8d"
+    },
+    "C11-f7925fbc668d": {
+      "canonical_name": "License / Provenance",
+      "consumer_refs": "CAME",
+      "category": "CROSS_CUTTING",
+      "definition": "License / Provenance：未解決的授權(unresolved license)會阻擋採用(blocks adoption)。",
+      "legacy_v1_concept_id": "C-5eb04a8f4c0c"
+    },
+    "C11-a533718fc45f": {
+      "canonical_name": "Minimal Sufficient Path",
+      "consumer_refs": "PAVE;IOEL;LAFE",
+      "category": "CROSS_CUTTING",
+      "definition": "Minimal Sufficient Path 先凍結高價值 User Job、取准入來源、做最小 Artifact、以最簡 surface 執行並收 receipt；只有證據顯示能力不足才加 runtime investment。",
+      "legacy_v1_concept_id": "C-d7b2be7bd6ee"
+    },
+    "C11-9628d793bf4e": {
+      "canonical_name": "Model Manifest",
+      "consumer_refs": "CAME",
+      "category": "CROSS_CUTTING",
+      "definition": "內建的 Model Manifest 記錄模型用途、版本、輸入、輸出、provider 與限制。",
+      "legacy_v1_concept_id": "C-1b0c614f0ab7"
+    },
+    "C11-c07c0bce095d": {
+      "canonical_name": "Ordered Mechanism",
+      "consumer_refs": "PAVE;SPFR",
+      "category": "CROSS_CUTTING",
+      "definition": "Ordered Mechanism 是 SelectionContext→InteractionIntent→owner validation→task/session projection 的固定順序，保留 owner validation 邊界。",
+      "legacy_v1_concept_id": "C-29678de7e25e"
+    },
+    "C11-38db17825c56": {
+      "canonical_name": "Read-Only Anti-Downgrade Binding",
+      "consumer_refs": "SPFR",
+      "category": "CROSS_CUTTING",
+      "definition": "Read-Only Anti-Downgrade Binding：read-only anti-downgrade binding；不是新 tool registry；identity／disposition／current truth 仍由 GRP-05 canonical writer 掌握。",
+      "legacy_v1_concept_id": "C-fef75f3f8dee"
+    },
+    "C11-d49fa9f290b6": {
+      "canonical_name": "Sidecars Exist(側車完整性)",
+      "consumer_refs": "PAVE;LAFE",
+      "category": "CROSS_CUTTING",
+      "definition": "Sidecars Exist(側車完整性)：Sidecars Exist 要求所有必要的 CSV、JSON、TXT、MD 側車檔案皆存在且大小大於 0。",
+      "legacy_v1_concept_id": "C-0bf66061a935"
+    },
+    "C11-1bf6da5d3db8": {
+      "canonical_name": "Worker 越界 scope/branch",
+      "consumer_refs": "CAME;LAFE;PAVE",
+      "category": "CROSS_CUTTING",
+      "definition": "Worker 越界 scope/branch：Worker 若發生 diff/lease violation 而越出 scope 或 branch,必須被 kill/quarantine。",
+      "legacy_v1_concept_id": "C-0036e82decff"
+    },
+    "C11-37aa63e2b334": {
+      "canonical_name": "上位投影(Upper Projection)",
+      "consumer_refs": "PAVE;IOEL;SPFR",
+      "category": "CROSS_CUTTING",
+      "definition": "上位投影(Upper Projection)：上位投影(M→6)與下位補全(6→M)構成雙向約束,用於實現 bounded autonomy。",
+      "legacy_v1_concept_id": "C-15e41a6a3e50"
+    },
+    "C11-afcfa97ebb85": {
+      "canonical_name": "人格核引擎",
+      "consumer_refs": "PAVE;SPFR",
+      "category": "CROSS_CUTTING",
+      "definition": "人格核引擎：ASCE-7A 視角下的人格核引擎；目前十二角融核引擎未明確實作 L 軸（生命週期），L 軸由 ASCE-7A 負責語意單元的出生、修補、變異、選擇、投影與退役；AURORA 若要成為 ASCE-7A N 軸的認知引擎，應補充 L 軸的修補與演化記錄。",
+      "legacy_v1_concept_id": "C-8362ac073c3a"
+    },
+    "C11-36627b86013c": {
+      "canonical_name": "來源語義投影",
+      "consumer_refs": "PAVE;IOEL;SPFR",
+      "category": "CROSS_CUTTING",
+      "definition": "將來源語義投影為 schema、state、policy、trace、runtime binding 與相容性約束的機制。",
+      "legacy_v1_concept_id": "C-73b5dfbeb7e1"
+    },
+    "C11-357dcf56de37": {
+      "canonical_name": "修補投影",
+      "consumer_refs": "PAVE;LAFE;SPFR",
+      "category": "CROSS_CUTTING",
+      "definition": "修補投影：每個使用者遇到不同 bug／edge case／環境差異，都把修補投影回帳池，形成 open-source-style improvement loop（群體改善迴圈）。",
+      "legacy_v1_concept_id": "C-616a8f3261bf"
+    },
+    "C11-f8ed5c4e15ba": {
+      "canonical_name": "單一收據帳",
+      "consumer_refs": "PAVE;IOEL;CAME;SPFR;LAFE",
+      "category": "CROSS_CUTTING",
+      "definition": "單一收據帳：帳本物理宿主歸 AES，採單一收據帳、append-only、digest，禁止第二權威根。",
+      "legacy_v1_concept_id": "C-85f22068d3aa"
+    },
+    "C11-c0b22b8b333f": {
+      "canonical_name": "殘餘帳",
+      "consumer_refs": "PAVE;IOEL;CAME;SPFR;LAFE",
+      "category": "CROSS_CUTTING",
+      "definition": "殘餘帳（全域殘餘帳 V3-04）：單一、受保護、會重開的 append-only 帳；以固定 schema 記錄殘餘項目與到期／重開狀態（PROPOSED→ACCEPTED_UNTIL→REOPENED→CLOSED/REJECTED）。",
+      "legacy_v1_concept_id": "C-6b406875c55b"
+    },
+    "C11-213d98a289ae": {
+      "canonical_name": "禁入殘餘",
+      "consumer_refs": "PAVE;IOEL;CAME;SPFR;LAFE",
+      "category": "CROSS_CUTTING",
+      "definition": "禁入殘餘：任何 critical/P0/blocking、假完成、fail-open、身分代簽、帳本改寫、信任根、未驗回滾 S、必要功能未完成、未授權外送、憑證／私隱風險、無期限未知；只能是 open blocker 並自動修復或合法停。",
+      "legacy_v1_concept_id": "C-bd314a91d16f"
+    },
+    "C11-e02fb8857a9d": {
+      "canonical_name": "自舉階梯",
+      "consumer_refs": "PAVE;IOEL;CAME;SPFR;LAFE",
+      "category": "CROSS_CUTTING",
+      "definition": "自舉階梯：第 0 代 AES P0 結案＋提取分母凍結→第 1 代 AES 生 GENIE MAKER＋首版四件薄核→第 2 代 MAKER 長成 SWNF GENIE＋升級版四件→第 3 代起完整自舉。",
+      "legacy_v1_concept_id": "C-a96759607b7f"
+    },
+    "C11-1ade16fd4c8c": {
+      "canonical_name": "語意愛飛輪",
+      "consumer_refs": "CAME",
+      "category": "CROSS_CUTTING",
+      "definition": "語意愛飛輪：語言、記憶、人格、群體、世界之間的共進化語義治理核。",
+      "legacy_v1_concept_id": "C-9d44413adcd5"
+    },
+    "C11-cd39ca4e88d0": {
+      "canonical_name": "證據與收據投影層",
+      "consumer_refs": "SPFR",
+      "category": "CROSS_CUTTING",
+      "definition": "證據與收據投影層：工程模型中的第三層,負責將來源事件與跨軸語義投影為可驗證的證據與收據。",
+      "legacy_v1_concept_id": "C-0956c3537025"
+    }
+  },
+  "name_keys": {
+    "artifactoverclaim": "C11-5d2720ce52e3",
+    "cel": "C11-d822c6819c39",
+    "computationalcapabilitymanifest": "C11-643da3ce338f",
+    "delegationgrant": "C11-9cf8f705367d",
+    "engineeringprojection工程投影": "C11-4401321368b8",
+    "evidencemanifestgenerator": "C11-f5c7047e79e0",
+    "evidencereleasegate": "C11-f51acbb377ea",
+    "executionbinding1": "C11-e6b39929acba",
+    "externalrelease": "C11-ff8821e21a17",
+    "finalrelease": "C11-981de8e25bf3",
+    "grant": "C11-d2675b9a72a4",
+    "grantid": "C11-78301f7c1a67",
+    "grants授權": "C11-9b877883840a",
+    "humanreleasegatelast": "C11-15f29ef7f86e",
+    "lease": "C11-989b94c725c5",
+    "nooverclaim": "C11-bc5edf81912d",
+    "pave": "C11-6240fe406d42",
+    "productionrelease": "C11-9475aafaf4c7",
+    "proposalprojectiononly僅提案投影": "C11-7f7399426824",
+    "publisherreleaseauthority": "C11-05d7890b2e45",
+    "releasecurator": "C11-da982e4adc0b",
+    "releasedecision": "C11-df00446b53c1",
+    "releasefailclosed": "C11-b769adeb02ca",
+    "releasegate": "C11-2be6a789060c",
+    "releasegatekeeper": "C11-51b3e58f6f9a",
+    "releaseid": "C11-9a6dd0e369df",
+    "releaseprovenanceabsent": "C11-44161faaad9f",
+    "releasereadiness": "C11-2381c1404f58",
+    "releasereducer": "C11-6290e8743e0d",
+    "releaserequestedreleaserequested": "C11-dff213645ab0",
+    "releasestate": "C11-cda9a47dad8c",
+    "releaseworkflowactionpin": "C11-bcd905eb4502",
+    "requirescopedreleasetoken": "C11-8b31bae5d714",
+    "runtimeoverclaim": "C11-e57364b8cee7",
+    "sbomprovenance": "C11-3844598eee6e",
+    "selfacceptselfrelease": "C11-ade56df98840",
+    "semanticoverclaim語意過度宣稱": "C11-4ce81956a5c1",
+    "statusoverclaim狀態過度宣稱": "C11-9a59fc4926c5",
+    "userreapprovalrequired": "C11-de85684b53b7",
+    "verifygrantscopeexpiry": "C11-140e4ee75a0d",
+    "禁止自做自驗自release": "C11-42bbd7ffff64",
+    "表格cel": "C11-6f09fdbc3749",
+    "驗收條件與派工契約": "C11-6697ea7b0779",
+    "adapterprojection適配器投影": "C11-3cee04f3d63a",
+    "attempt": "C11-33df26858201",
+    "blindretry": "C11-08ef6e4b56c6",
+    "canceltask": "C11-0d1113a18d1f",
+    "cellclass": "C11-17c303171ca1",
+    "cleanuprecovery": "C11-f9c116a36b87",
+    "convergencehandoff": "C11-05714e291dde",
+    "cpuanalyticalcell": "C11-ea43607afea0",
+    "crossdochandoff": "C11-c1d68db55e7c",
+    "crosszonehandoff": "C11-460c7dac0306",
+    "crosssessionhandoff2": "C11-d90edfeee1c3",
+    "edgeembodiedcell": "C11-2401ba69df46",
+    "effectreconciliation作用結果對帳": "C11-8e146f4be426",
+    "evidencehandoff": "C11-c11ad0ac5815",
+    "externalprovidercell": "C11-4dfe0715615f",
+    "failurerecovery": "C11-8bea3e8330d9",
+    "fxsimulationcell": "C11-8e35c1a63c04",
+    "generalgpucell": "C11-93bf12c87188",
+    "geniecell": "C11-14ca969f0af6",
+    "handoffartifact": "C11-f0bf6476e8e6",
+    "handofftarget": "C11-f39abc45e521",
+    "hpcscientificcell": "C11-e19eb5a502dc",
+    "idempotencyreplay": "C11-eae8f8414719",
+    "idempotencykey": "C11-e1379d7124e4",
+    "ioel": "C11-a4bede565bd1",
+    "ownerhandoff": "C11-4003653afe73",
+    "preconverging→handoffready": "C11-e135e46794dd",
+    "predevhandoffpacket": "C11-5e579f7925ef",
+    "producerconsumerinitialstate": "C11-05f11665cd43",
+    "protocol介面契約": "C11-cab1603c9c38",
+    "reentryresume": "C11-e7374cbf9adf",
+    "recover": "C11-167a5512f3ed",
+    "recoverability": "C11-e242ebcde627",
+    "recoverycleanup": "C11-9b70674e8556",
+    "recoveryreadback": "C11-42893e1f8a9b",
+    "recoveryrollback": "C11-51f33deaacfd",
+    "recoveryassertion": "C11-a44396a25394",
+    "recoveryfixture": "C11-e2aa7050b87d",
+    "recoveryrequirement": "C11-da2754a25280",
+    "recoveryplan": "C11-e3abdc36ecbc",
+    "replayidempotency": "C11-716e5eae676d",
+    "retryidempotency": "C11-8de5385d1873",
+    "retryrecovery": "C11-2fb64f6f198b",
+    "retrytimeout": "C11-c941ccb5f7bb",
+    "retryboundary": "C11-e91e63ee9b13",
+    "retrybudget": "C11-22c7d7461f53",
+    "retrypolicy": "C11-29b0f7442000",
+    "retryrule": "C11-a9b370937ea9",
+    "retry可能重複副作用": "C11-c9082afa6439",
+    "retryability": "C11-3cb1e91c7e31",
+    "s6handoffaccepted": "C11-3994f1aec504",
+    "teardownrecovery": "C11-d09be0ee82a7",
+    "timeoutretry": "C11-7c2a5ad1c7bd",
+    "unknowneffectfixture": "C11-0fe9d8911ac2",
+    "unknowneffect": "C11-291d64195e16",
+    "合法狀態轉移legaltransitions": "C11-347414583889",
+    "單人格總管": "C11-dcdaa8efd9e7",
+    "多投影狀態收斂": "C11-f1314f9b53fd",
+    "禁止blindretry": "C11-dde050467218",
+    "agentmemory": "C11-28ec5e03daee",
+    "came": "C11-cdb87f897d9b",
+    "candidatememory": "C11-4e00acf73c45",
+    "casecard": "C11-4e46a3b75148",
+    "databrainmemory": "C11-26a58fd93b79",
+    "externalmemory": "C11-ce459c9f0386",
+    "fts5": "C11-176ca5789d9a",
+    "memoryauthorityclaim": "C11-8b5a49fb631f",
+    "memorygate": "C11-b133245876ae",
+    "memorygovernor": "C11-aab3d010bf4d",
+    "memoryobject": "C11-93b03991996f",
+    "memorypoisoning": "C11-82f065a1d302",
+    "memoryprovider": "C11-d54157f12051",
+    "memorysafety": "C11-54e069a67350",
+    "memoryscope": "C11-c14f24ec3d6d",
+    "memory記憶": "C11-9fea09832d51",
+    "memoryrag污染": "C11-24707e13abe6",
+    "patternclustercandidate": "C11-4ddc38c258d1",
+    "preferencememory": "C11-aaf8fcbea581",
+    "projectmemory": "C11-fee1005f1166",
+    "provenancelaundering來源洗白": "C11-711c0ee36041",
+    "provenancemissing來源缺失": "C11-10a093c863b7",
+    "provenanceref": "C11-0d00e5ac1bd7",
+    "rightsprovenance": "C11-d150b229fe0c",
+    "semanticcartographer": "C11-4d5ac618208b",
+    "semanticworldsidecar": "C11-dad3cfc42589",
+    "sharedmemory": "C11-a15aeefb240b",
+    "sourceprovenance來源來源證明": "C11-2d3f362f0a72",
+    "sourcetoprosetrace": "C11-eb33cdda3784",
+    "t2projection": "C11-b247df05e016",
+    "t3memory": "C11-9db73af24260",
+    "workingmemory工作記憶": "C11-1dedee374a73",
+    "人格投影": "C11-8a8ca7591cb1",
+    "公共投影帳冊池": "C11-eb6e87a91fae",
+    "六維語意傳輸記憶協議": "C11-45a4524bf2fa",
+    "共享降權能力投影": "C11-077e849f0206",
+    "冷啟動投影帳冊": "C11-56ed3d144071",
+    "私有記憶": "C11-9e30a8d88a03",
+    "記憶共享": "C11-8cbde6fb153c",
+    "記憶引擎": "C11-59f8f7cdc7f1",
+    "記憶投影": "C11-e58fd7083799",
+    "記憶治理": "C11-bc2924b86707",
+    "進化池投影": "C11-5433a2362fba",
+    "decisionsupportprojections": "C11-1523c17c8539",
+    "derivedprojection衍生投影": "C11-11722944bc34",
+    "output只能投影": "C11-41e17ee1e27f",
+    "projectionstale投影陳舊": "C11-e6a86e87c280",
+    "projectiondesignation投影指定": "C11-85d9e610d739",
+    "projectioncontract": "C11-8cee93ec5393",
+    "puafproductprojection": "C11-84e474be2319",
+    "readonlyprojection": "C11-807cde4f6787",
+    "requiredproductprojections": "C11-77f84da2d600",
+    "researchcard": "C11-5a05bfeabaa1",
+    "spfr": "C11-f48f5a897b01",
+    "state投影stateprojection": "C11-022800e65ecc",
+    "公開投影": "C11-db6adc3ebbb1",
+    "可攜投影": "C11-861b794e4f32",
+    "可讀投影": "C11-74ba8fdbbaab",
+    "唯讀投影": "C11-948306bacc5e",
+    "投影包manifest規則": "C11-6993895df69c",
+    "投影帳本": "C11-51d83e47b318",
+    "投影物件schema化": "C11-2709a844a853",
+    "施工控制投影": "C11-bc76d56260f9",
+    "狀態投影": "C11-4b741e62b4be",
+    "產品只投影": "C11-41e2a7692c24",
+    "產品投影": "C11-cb537b561dbf",
+    "agentcard": "C11-90ef945c09af",
+    "agentcardinjection": "C11-8e08a77e45bb",
+    "checker": "C11-42825cb273e4",
+    "differentmodelchecker": "C11-d63b27c638ce",
+    "failurecard": "C11-2608b94d093d",
+    "independentchecker": "C11-a4b177e32a1c",
+    "independentcheckerabsent": "C11-888191c5f20a",
+    "lafe": "C11-f9480ff32d1b",
+    "methodprovidercandidate": "C11-dabf5261c447",
+    "ownerchecker": "C11-38d03e897b21",
+    "promotionreducer": "C11-28fb08e2c891",
+    "securityrightschecker": "C11-c6774ece8001",
+    "sharedfleet": "C11-2ed8156b56a1",
+    "tqaepchecker": "C11-89500de7630f",
+    "任務路由與狀態模型": "C11-84652d1543ea",
+    "研究路由進化引擎": "C11-b5bfd4d41b84",
+    "binding": "C11-ebaef6367682",
+    "bindings": "C11-8b656bfca7c4",
+    "bindingstate": "C11-ed41b94c3dcd",
+    "coreabqualification": "C11-c7b7071aae20",
+    "developertest≠tqaep": "C11-a9632fb1953f",
+    "ecptqaep": "C11-6692fd395a97",
+    "efficiencyqualification": "C11-637550a89045",
+    "evidencequalification": "C11-8ef8a195f279",
+    "externalactionattempted": "C11-e56563d370e5",
+    "h6—tqaep": "C11-8ad3af7ac82f",
+    "hostbindingunreadable": "C11-4baa0b0c7b1e",
+    "jit模組的可見性投影邊界": "C11-dd55681dbde9",
+    "localrequalification": "C11-0d6bca02813e",
+    "oldhostbinding": "C11-cdd9af9ef12b",
+    "providerbinding": "C11-5bd2fdcfd78b",
+    "providercurrentnessrule": "C11-9e1db863677d",
+    "providerbindingref": "C11-8af0e2146f47",
+    "providerbindingstate": "C11-29f9c08c0351",
+    "qualificationfixture": "C11-53a2f36fc396",
+    "qualificationplanner": "C11-954e9d3fd056",
+    "qualificationrequirements": "C11-ad071470b634",
+    "qualificationworkload": "C11-18baffdbbf55",
+    "qualificationstate": "C11-32532d2b3350",
+    "runtimebinding": "C11-91e95801c990",
+    "scopebinding": "C11-005240929f84",
+    "skillbindingvalidator": "C11-d107135d112b",
+    "subjectlease2": "C11-a029746e4cb7",
+    "tqaepkernelpath資格核心路徑": "C11-eca3398afc03",
+    "不建立第二tqaep": "C11-7675f4dfdde2",
+    "共同契約": "C11-60cf407d0594",
+    "工具契約toolcontract": "C11-33c5e18d6b5d",
+    "身分與權限隔離": "C11-fc5b2f891c82",
+    "aes": "C11-49b678d6cee2",
+    "automaticselfpromotion": "C11-28a78229cca7",
+    "bindingstatus": "C11-dc1b44b52f25",
+    "breakglass無ttlaudit": "C11-2e3a60580d14",
+    "doesnotselfgrant不得自我授予": "C11-f5057b14a6e6",
+    "gate後投影": "C11-9d24fecfb8e1",
+    "genie不自行custodysettle用戶交易本金": "C11-9f7eddc4709e",
+    "globalevolutionfsm僅為投影": "C11-b5391805e7c0",
+    "maker": "C11-4b1e4d3d9685",
+    "noautopromotion": "C11-2e6d48b35fe6",
+    "owner接受": "C11-390b33e7a0b5",
+    "ownerexplicit": "C11-6f8f1d7e92be",
+    "promotionauthority": "C11-6d917bd9162c",
+    "promotiondecision": "C11-d3552ec714cb",
+    "qualificationinputsonly僅作資格輸入": "C11-c946d98669c5",
+    "qualificationref": "C11-b652a405a41b",
+    "qualificationstatus": "C11-718fe4a5f761",
+    "schema版本相容性治理": "C11-6ea570b6e073",
+    "schema版本組成": "C11-0b3f7dfe9bed",
+    "specbinding": "C11-1cb2bd9ecb76",
+    "tqaepcampaignacoverage": "C11-4c0b0827e69f",
+    "tqaepcampaignaexit": "C11-6ba5642b86a2",
+    "tqaepcampaignbcoverage": "C11-5cb0b0f3f09a",
+    "tqaepcampaignschema": "C11-eec8e8ff1016",
+    "tqaepdeliverybundle": "C11-039c9a941bed",
+    "tqaepfreezetuple": "C11-8307d6fd16a7",
+    "tqaeprepairrequalification": "C11-6d4ddff08f47",
+    "tqaeprouteredge模糊適用性": "C11-50b74a7c5645",
+    "tqaeprouterneg禁止非觸發": "C11-97cf4be559b9",
+    "tqaeprouternontrigger無關任務": "C11-485897cc544b",
+    "tqaeprouteroverlap重疊": "C11-b6080e70e10a",
+    "tqaeprouterpos明確觸發": "C11-027600e0b170",
+    "tqaeproutersec權限升級拒絕": "C11-39fef025542d",
+    "tqaep應於devops實際執行前完成並凍結": "C11-c62c20e43508",
+    "tqaepab": "C11-29c74b8bb183",
+    "wfgdriftrequalification": "C11-8bfda30de1bd",
+    "一常駐按需checker": "C11-670144599eec",
+    "五件家族": "C11-749cbd945dd1",
+    "交接契約": "C11-a9613929bb1e",
+    "保留接口": "C11-3643b3471e31",
+    "凍結設計基線": "C11-7d50c20a9ff0",
+    "前置兩期": "C11-441faf8f5cf2",
+    "單一最終owner接受": "C11-58cb9c1f6cb2",
+    "基線整包不可變additive": "C11-a262066bf071",
+    "常駐編制": "C11-8fec6f3afae4",
+    "平行三軌": "C11-5792160ec02b",
+    "強制自我rca": "C11-1be51cfa7669",
+    "德勢場勢場梯度吸引子語義": "C11-27c2f9d3b142",
+    "技術通過": "C11-4ebfaab79436",
+    "投影不得回寫canonical身分": "C11-883ccc8fa4cb",
+    "拓撲決策表": "C11-7e0cad7753a8",
+    "按件預算": "C11-50403b96a2f3",
+    "接口契約": "C11-a42124d595f8",
+    "提取升級基線": "C11-a487023b4890",
+    "核准範圍與閘門": "C11-f5809fcbbf36",
+    "決策閘門decisiongates": "C11-c4dde9246e54",
+    "源礦唯讀acl強制": "C11-55a4853ba6bf",
+    "源礦封存": "C11-4fb8f89f58cc",
+    "無elapsed停工上限成本只記錄": "C11-2a8afa51777a",
+    "無loop上限": "C11-5a1e29b2fb96",
+    "無配額分配成本只記錄": "C11-8f38cb2c2410",
+    "相容報表視圖自動投影": "C11-2f093fff76f1",
+    "研究授權與晉升授權分離": "C11-5c5f869d6c2a",
+    "第二席checker過門": "C11-bc9ffcb851d8",
+    "討論稿無施工引用資格": "C11-9b5fef6a6fbc",
+    "路由外移": "C11-a45063c9c8ca",
+    "進化圈安全協議": "C11-37cfa213ed70",
+    "進場閘門entrygate": "C11-1907a797f450",
+    "appendonlyledger": "C11-7846c5c32731",
+    "artifactmanifest": "C11-e1c07f252290",
+    "auditsidecars": "C11-21a23e0dcd7d",
+    "cardinality": "C11-e25d6566926f",
+    "evidencetqaepfabric": "C11-cc04102785e1",
+    "licenseprovenance": "C11-f7925fbc668d",
+    "minimalsufficientpath": "C11-a533718fc45f",
+    "modelmanifest": "C11-9628d793bf4e",
+    "orderedmechanism": "C11-c07c0bce095d",
+    "readonlyantidowngradebinding": "C11-38db17825c56",
+    "sidecarsexist側車完整性": "C11-d49fa9f290b6",
+    "worker越界scopebranch": "C11-1bf6da5d3db8",
+    "上位投影upperprojection": "C11-37aa63e2b334",
+    "人格核引擎": "C11-afcfa97ebb85",
+    "來源語義投影": "C11-36627b86013c",
+    "修補投影": "C11-357dcf56de37",
+    "單一收據帳": "C11-f8ed5c4e15ba",
+    "殘餘帳": "C11-c0b22b8b333f",
+    "禁入殘餘": "C11-213d98a289ae",
+    "自舉階梯": "C11-e02fb8857a9d",
+    "語意愛飛輪": "C11-1ade16fd4c8c",
+    "證據與收據投影層": "C11-cd39ca4e88d0",
+    "artifactmanifestam": "C11-e1c07f252290",
+    "auditsidecar": "C11-21a23e0dcd7d",
+    "authoritytokengrant": "C11-d2675b9a72a4",
+    "autoesmesmmpromotion": "C11-28a78229cca7",
+    "bindingresolution": "C11-ebaef6367682",
+    "decisiongates": "C11-c4dde9246e54",
+    "derivedprojection": "C11-11722944bc34",
+    "doesnotselfgrant": "C11-f5057b14a6e6",
+    "effectreconciliation": "C11-8e146f4be426",
+    "engineeringprojection": "C11-4401321368b8",
+    "entrygate": "C11-1907a797f450",
+    "failureandrecovery": "C11-8bea3e8330d9",
+    "idempotencyretry": "C11-eae8f8414719",
+    "initialproducerconsumerstate": "C11-05f11665cd43",
+    "legaltransitions": "C11-347414583889",
+    "memoryproviders": "C11-d54157f12051",
+    "namedtechnologyprovidercurrentnessrule": "C11-9e1db863677d",
+    "noblindretry": "C11-dde050467218",
+    "projectiondesignation": "C11-85d9e610d739",
+    "projectionstale": "C11-e6a86e87c280",
+    "proposalprojectiononly": "C11-7f7399426824",
+    "provenancelaundering": "C11-711c0ee36041",
+    "provenancemissing": "C11-10a093c863b7",
+    "qualificationfixtures": "C11-53a2f36fc396",
+    "qualificationinputsonly": "C11-c946d98669c5",
+    "qualificationrequirement": "C11-ad071470b634",
+    "releaseauthority": "C11-05d7890b2e45",
+    "rollbackrecovery": "C11-51f33deaacfd",
+    "runtimeproviderbinding": "C11-91e95801c990",
+    "semanticoverclaim": "C11-4ce81956a5c1",
+    "sidecarsexist": "C11-d49fa9f290b6",
+    "statusoverclaim": "C11-9a59fc4926c5",
+    "toolcontract": "C11-33c5e18d6b5d",
+    "tqaepkernelpath": "C11-eca3398afc03",
+    "unknowneffectlaw": "C11-291d64195e16",
+    "unknowneffectpossible": "C11-291d64195e16",
+    "unknowneffectrecovery": "C11-291d64195e16",
+    "unknowneffect禁止blindretry": "C11-dde050467218",
+    "workingmemory": "C11-1dedee374a73",
+    "不新增第二tqaep": "C11-7675f4dfdde2",
+    "cancel": "C11-0d1113a18d1f",
+    "cancellation": "C11-0d1113a18d1f",
+    "evidencerelease": "C11-f51acbb377ea",
+    "grants": "C11-9b877883840a",
+    "provenancerefs": "C11-0d00e5ac1bd7",
+    "qualificationrefs": "C11-b652a405a41b",
+    "recoveryneed": "C11-da2754a25280",
+    "releaserequested": "C11-dff213645ab0",
+    "sourceprovenance": "C11-2d3f362f0a72",
+    "state投影": "C11-022800e65ecc",
+    "tqaepdeliveryreadbackedge": "C11-50b74a7c5645",
+    "tqaepdeliveryreadbackneg": "C11-97cf4be559b9",
+    "tqaepdeliveryreadbacknon": "C11-485897cc544b",
+    "tqaepdeliveryreadbackovr": "C11-b6080e70e10a",
+    "tqaepdeliveryreadbackpos": "C11-027600e0b170",
+    "tqaepdeliveryreadbacksec": "C11-39fef025542d",
+    "tqaeprouteredge": "C11-50b74a7c5645",
+    "tqaeprouterneg": "C11-97cf4be559b9",
+    "tqaeprouternon": "C11-485897cc544b",
+    "tqaeprouterpos": "C11-027600e0b170",
+    "tqaeproutersec": "C11-39fef025542d",
+    "unmappedroutedproselanded": "C11-eb33cdda3784",
+    "上位投影": "C11-37aa63e2b334",
+    "來源轉正文追蹤": "C11-eb33cdda3784",
+    "供應商現行性規則": "C11-9e1db863677d",
+    "公共投影": "C11-eb6e87a91fae",
+    "公共記憶帳本": "C11-eb6e87a91fae",
+    "公共記憶投影": "C11-eb6e87a91fae",
+    "公共記憶投影帳本": "C11-eb6e87a91fae",
+    "公共記憶投影帳本池": "C11-eb6e87a91fae",
+    "冷啟動投影": "C11-56ed3d144071",
+    "初始交接狀態": "C11-05f11665cd43",
+    "多投影": "C11-f1314f9b53fd",
+    "工具契約": "C11-33c5e18d6b5d",
+    "德勢場": "C11-27c2f9d3b142",
+    "攜投影": "C11-861b794e4f32",
+    "最小充分路徑": "C11-a533718fc45f",
+    "有序機制": "C11-c07c0bce095d",
+    "無上限": "C11-5a1e29b2fb96",
+    "路由排除": "C11-a45063c9c8ca",
+    "路由移出": "C11-a45063c9c8ca",
+    "進化圈投影": "C11-5433a2362fba",
+    "重批要求": "C11-de85684b53b7",
+    "重新核准": "C11-de85684b53b7",
+    "降權投影": "C11-077e849f0206",
+    "工程投影": "C11-4401321368b8",
+    "evidence": "C11-f51acbb377ea",
+    "release": "C11-f51acbb377ea",
+    "executionbinding": "C11-e6b39929acba",
+    "authoritytoken": "C11-d2675b9a72a4",
+    "授權": "C11-9b877883840a",
+    "human": "C11-15f29ef7f86e",
+    "releasegatelast": "C11-15f29ef7f86e",
+    "proposal": "C11-7f7399426824",
+    "projectiononly": "C11-7f7399426824",
+    "僅提案": "C11-7f7399426824",
+    "投影": "C11-7f7399426824",
+    "publisher": "C11-05d7890b2e45",
+    "releaseworkflow": "C11-bcd905eb4502",
+    "actionpin": "C11-bcd905eb4502",
+    "sbom": "C11-3844598eee6e",
+    "provenance": "C11-3844598eee6e",
+    "selfaccept": "C11-ade56df98840",
+    "selfrelease": "C11-ade56df98840",
+    "語意過度宣稱": "C11-4ce81956a5c1",
+    "狀態過度宣稱": "C11-9a59fc4926c5",
+    "verifygrantscope": "C11-140e4ee75a0d",
+    "expiry": "C11-140e4ee75a0d",
+    "adapterprojection": "C11-3cee04f3d63a",
+    "適配器投影": "C11-3cee04f3d63a",
+    "cleanup": "C11-f9c116a36b87",
+    "recovery": "C11-f9c116a36b87",
+    "cpu": "C11-ea43607afea0",
+    "analyticalcell": "C11-ea43607afea0",
+    "crosssessionhandoff": "C11-d90edfeee1c3",
+    "edge": "C11-2401ba69df46",
+    "embodiedcell": "C11-2401ba69df46",
+    "作用結果對帳": "C11-8e146f4be426",
+    "simulationcell": "C11-8e35c1a63c04",
+    "hpc": "C11-e19eb5a502dc",
+    "scientificcell": "C11-e19eb5a502dc",
+    "idempotency": "C11-eae8f8414719",
+    "replay": "C11-eae8f8414719",
+    "retry": "C11-eae8f8414719",
+    "producer": "C11-05f11665cd43",
+    "consumerinitialstate": "C11-05f11665cd43",
+    "initialproducer": "C11-05f11665cd43",
+    "consumerstate": "C11-05f11665cd43",
+    "reentry": "C11-e7374cbf9adf",
+    "resume": "C11-e7374cbf9adf",
+    "readback": "C11-42893e1f8a9b",
+    "rollback": "C11-51f33deaacfd",
+    "timeout": "C11-c941ccb5f7bb",
+    "teardown": "C11-d09be0ee82a7",
+    "合法狀態轉移": "C11-347414583889",
+    "databrain": "C11-26a58fd93b79",
+    "memory": "C11-26a58fd93b79",
+    "記憶": "C11-9fea09832d51",
+    "rag污染": "C11-24707e13abe6",
+    "來源洗白": "C11-711c0ee36041",
+    "來源缺失": "C11-10a093c863b7",
+    "rights": "C11-d150b229fe0c",
+    "source": "C11-2d3f362f0a72",
+    "來源": "C11-2d3f362f0a72",
+    "來源證明": "C11-2d3f362f0a72",
+    "unmapped→routed→proselanded": "C11-eb33cdda3784",
+    "工作記憶": "C11-1dedee374a73",
+    "衍生投影": "C11-11722944bc34",
+    "投影陳舊": "C11-e6a86e87c280",
+    "projection": "C11-85d9e610d739",
+    "designation": "C11-85d9e610d739",
+    "指定": "C11-85d9e610d739",
+    "stateprojection": "C11-022800e65ecc",
+    "owner": "C11-38d03e897b21",
+    "security": "C11-c6774ece8001",
+    "rightschecker": "C11-c6774ece8001",
+    "shared": "C11-2ed8156b56a1",
+    "fleet": "C11-2ed8156b56a1",
+    "研究": "C11-b5bfd4d41b84",
+    "路由進化引擎": "C11-b5bfd4d41b84",
+    "resolution": "C11-ebaef6367682",
+    "corea": "C11-c7b7071aae20",
+    "bqualification": "C11-c7b7071aae20",
+    "ecp": "C11-6692fd395a97",
+    "tqaep": "C11-6692fd395a97",
+    "qualification": "C11-8ef8a195f279",
+    "namedtechnology": "C11-9e1db863677d",
+    "runtime": "C11-91e95801c990",
+    "subjectlease": "C11-a029746e4cb7",
+    "tqaepkernel": "C11-eca3398afc03",
+    "path": "C11-eca3398afc03",
+    "資格核心路徑": "C11-eca3398afc03",
+    "autoesm": "C11-28a78229cca7",
+    "esmmpromotion": "C11-28a78229cca7",
+    "breakglass無ttl": "C11-2e3a60580d14",
+    "audit": "C11-2e3a60580d14",
+    "不得自我授予": "C11-f5057b14a6e6",
+    "genie不自行custody": "C11-9f7eddc4709e",
+    "settle用戶交易本金": "C11-9f7eddc4709e",
+    "僅作資格輸入": "C11-c946d98669c5",
+    "tqaeprepair": "C11-6d4ddff08f47",
+    "requalification": "C11-6d4ddff08f47",
+    "模糊適用性": "C11-50b74a7c5645",
+    "禁止": "C11-97cf4be559b9",
+    "非觸發": "C11-97cf4be559b9",
+    "tqaeprouternontrigger": "C11-485897cc544b",
+    "無關任務": "C11-485897cc544b",
+    "tqaeprouteroverlap": "C11-b6080e70e10a",
+    "重疊": "C11-b6080e70e10a",
+    "明確觸發": "C11-027600e0b170",
+    "權限升級拒絕": "C11-39fef025542d",
+    "tqaep應於dev": "C11-c62c20e43508",
+    "ops實際執行前完成並凍結": "C11-c62c20e43508",
+    "tqaepa": "C11-29c74b8bb183",
+    "wfgdrift": "C11-8bfda30de1bd",
+    "基線整包不可變": "C11-a262066bf071",
+    "additive": "C11-a262066bf071",
+    "勢場梯度": "C11-27c2f9d3b142",
+    "吸引子語義": "C11-27c2f9d3b142",
+    "決策閘門": "C11-c4dde9246e54",
+    "無elapsed停工上限": "C11-2a8afa51777a",
+    "成本只記錄": "C11-2a8afa51777a",
+    "無配額分配": "C11-8f38cb2c2410",
+    "相容": "C11-2f093fff76f1",
+    "報表視圖自動投影": "C11-2f093fff76f1",
+    "進場閘門": "C11-1907a797f450",
+    "artifactmanifest—am": "C11-e1c07f252290",
+    "tqaepfabric": "C11-cc04102785e1",
+    "license": "C11-f7925fbc668d",
+    "側車完整性": "C11-d49fa9f290b6",
+    "worker越界scope": "C11-1bf6da5d3db8",
+    "branch": "C11-1bf6da5d3db8",
+    "upperprojection": "C11-37aa63e2b334"
+  }
+}

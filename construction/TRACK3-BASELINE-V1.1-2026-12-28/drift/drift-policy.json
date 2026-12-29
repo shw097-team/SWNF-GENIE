@@ -1,0 +1,52 @@
+{
+  "schema": "SWNF-T3-V11-DRIFT-POLICY/1",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "baseline_version": "baseline-v1.1",
+  "accepted_version_digests": [
+    "sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5",
+    "v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5"
+  ],
+  "citation_format": "[C11-xxxxxxxxxxxx|locator|baseline-v1.1|v1:sha256:<64hex>]",
+  "work_order_required": [
+    "baseline_version",
+    "version_digest",
+    "concept_id",
+    "locator",
+    "claim_ceiling=TEST_ENV_ONLY"
+  ],
+  "rules": [
+    {
+      "code": "DIRECT_SOURCE_MINE_BLOCKED",
+      "action": "DENY"
+    },
+    {
+      "code": "SEALED_ALIAS_OR_LOSER_BLOCKED",
+      "action": "DENY"
+    },
+    {
+      "code": "SEALED_ALIAS_NOT_CANONICAL",
+      "action": "DENY"
+    },
+    {
+      "code": "OUT_OF_BASELINE_CONCEPT",
+      "action": "DENY"
+    },
+    {
+      "code": "VERSION_DIGEST_MISMATCH",
+      "action": "DENY"
+    },
+    {
+      "code": "DISCUSSION_DRAFT_NOT_NORMATIVE",
+      "action": "DENY"
+    },
+    {
+      "code": "EMPTY_CITATION_SLOT",
+      "action": "DENY"
+    },
+    {
+      "code": "PROVENANCE_TRACE_REQUIRED",
+      "action": "DENY_IF_NO_TRACE"
+    }
+  ],
+  "loser_terms_source": "baseline-v1.1/conflicts-v1.1.tsv loser_terms + ticket superseded phrases"
+}

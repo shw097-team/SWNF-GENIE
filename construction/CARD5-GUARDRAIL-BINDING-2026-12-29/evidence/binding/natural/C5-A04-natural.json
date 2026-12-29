@@ -1,0 +1,35 @@
+{
+  "approach": "process unseen source through live workorder path -> auto-register SHADOW -> evaluate",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "decision_id": "D-01270BC28CC11336",
+  "digest": "sha256:daf7baa2c6cbd36b3a722aa8b16d44d89eb360bc604a596b067f9236fb4a82e0",
+  "generated_at_utc": "2026-12-29T13:17:17Z",
+  "guardrail_id": "C5-A04",
+  "kind": "natural",
+  "observed": {
+    "a04_status": "fail",
+    "below_count": 4,
+    "evaluated_segment": {
+      "false_blocks": 0,
+      "n": 0,
+      "rule": "RULE_NEW",
+      "segment_key": "TRACK2_SUPPLY_V3_REAL|NATURAL_NEW_SOURCE|RULE_NEW",
+      "source": "NATURAL_NEW_SOURCE",
+      "status": "SHADOW",
+      "workorder_type": "TRACK2_SUPPLY_V3_REAL"
+    },
+    "new_segment": {
+      "false_blocks": 0,
+      "n": 0,
+      "origin": "AUTO_CREATED_NEW_SOURCE",
+      "registered_at_utc": "2026-12-29T13:17:16Z",
+      "rule": "RULE_NEW",
+      "segment_key": "TRACK2_SUPPLY_V3_REAL|NATURAL_NEW_SOURCE|RULE_NEW",
+      "source": "NATURAL_NEW_SOURCE",
+      "status": "SHADOW",
+      "workorder_type": "TRACK2_SUPPLY_V3_REAL"
+    }
+  },
+  "ok": true,
+  "schema": "CARD5_ROW_NATURAL/1"
+}

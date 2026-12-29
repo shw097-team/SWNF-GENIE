@@ -1,0 +1,51 @@
+{
+  "additional_negatives": {
+    "host_header_without_identity": {
+      "rejected": true,
+      "status_code": 403
+    },
+    "loopback_without_identity": {
+      "rejected": true,
+      "status_code": 403
+    }
+  },
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "generated_at_utc": "2026-12-29T12:45:12.523Z",
+  "host_header_rejected": true,
+  "loopback_alone_rejected": true,
+  "negatives": {
+    "empty_allowlist": {
+      "reason": "IDENTITY_ALLOWLIST_EMPTY",
+      "rejected": true,
+      "status_code": 403
+    },
+    "forged_header": {
+      "reason": "FORGED_IDENTITY_HEADER",
+      "rejected": true,
+      "status_code": 403
+    },
+    "no_token": {
+      "rejected": true,
+      "status_code": 401
+    },
+    "non_allowlist": {
+      "rejected": true,
+      "status_code": 403
+    },
+    "wrong_token": {
+      "rejected": true,
+      "status_code": 401
+    }
+  },
+  "ok": true,
+  "positives": {
+    "allowlisted_identity_and_valid_token": {
+      "accepted": true,
+      "status_code": 200
+    }
+  },
+  "raw_token_persisted": false,
+  "schema": "TRACK1-S2-AUTH-MATRIX-LIVE/1",
+  "serve_injected_header_used_only": true,
+  "token_storage": "sha256_hash_only"
+}

@@ -1,0 +1,775 @@
+{
+  "schema": "SWNF-T3-V11-KERNEL-ALIGNMENT-REVIEW-REQUEST/1",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "instructions": "Judge for each row whether the current concept definition/category semantically belongs to the target kernel mechanism. Return JSON with request_sha256 and judgments:[{sample_id, aligns:boolean, rationale:string}].",
+  "rows": [
+    {
+      "sample_id": "KR-04f9570765e2",
+      "target_kernel": "K-EVOLUTION-ELIGIBILITY",
+      "concept_id": "C11-9e1db863677d",
+      "canonical_name": "Provider Currentness Rule",
+      "definition": "Named Technology／Provider Currentness Rule 要求具名技術僅作 donor／reference；正式採用須依 NeedGap→SBB→exact pin/protocol revision→license/security/supply-chain/currentness→permission/data boundary→same-workload qualification→explicit binding→drift/requalification→exit readback，且 support/currentness observed 不等於 installed/bound/active/accepted。",
+      "category": "KERNEL"
+    },
+    {
+      "sample_id": "KR-070ab0b893c6",
+      "target_kernel": "K-EVOLUTION-ELIGIBILITY",
+      "concept_id": "C11-aab3d010bf4d",
+      "canonical_name": "Memory Governor",
+      "definition": "Memory Governor 管理記憶的 scope、TTL、recall、withdraw 與 promotion request,且不自行升格為 canonical knowledge。",
+      "category": "CAME"
+    },
+    {
+      "sample_id": "KR-08dceb9a7329",
+      "target_kernel": "K-PERMIT-INTERCEPTION",
+      "concept_id": "C11-eec8e8ff1016",
+      "canonical_name": "TQAEP Campaign Schema",
+      "definition": "TQAEP Campaign Schema 要求 legacy 與 multi 兩種 oneOf 形式均合法有效。",
+      "category": "GOVERNANCE"
+    },
+    {
+      "sample_id": "KR-09ceff455c59",
+      "target_kernel": "K-EVOLUTION-ELIGIBILITY",
+      "concept_id": "C11-29c74b8bb183",
+      "canonical_name": "TQAEP-A/B",
+      "definition": "TQAEP-A/B：DEV／OPS 彼此獨立的 qualification 路徑。",
+      "category": "GOVERNANCE"
+    },
+    {
+      "sample_id": "KR-0a3e3cb478c7",
+      "target_kernel": "K-EVOLUTION-ELIGIBILITY",
+      "concept_id": "C11-8bfda30de1bd",
+      "canonical_name": "WF-G Drift/Requalification",
+      "definition": "WF-G Drift/Requalification 定義由 telemetry 觸發 drift、使既有資格失效,再進行 requalify 的流程。",
+      "category": "GOVERNANCE"
+    },
+    {
+      "sample_id": "KR-0d0a0abf7d5b",
+      "target_kernel": "K-EVOLUTION-ELIGIBILITY",
+      "concept_id": "C11-9d24fecfb8e1",
+      "canonical_name": "Gate 後投影",
+      "definition": "Gate 後投影 指 ResearchPromotionRequest 通過 schema、owner、state、evidence、expiry、lineage 等 gate 後,投影為 IF-027 ResearchPromotionSignal 供 DOC-01 作 canonical architecture intake。",
+      "category": "GOVERNANCE"
+    },
+    {
+      "sample_id": "KR-0f35d27bd7cb",
+      "target_kernel": "K-EVOLUTION-ELIGIBILITY",
+      "concept_id": "C11-28a78229cca7",
+      "canonical_name": "Automatic Self-promotion",
+      "definition": "Automatic Self-promotion 必須被拒絕（REJECT）。",
+      "category": "GOVERNANCE"
+    },
+    {
+      "sample_id": "KR-0ff4d0038e64",
+      "target_kernel": "K-EVOLUTION-ELIGIBILITY",
+      "concept_id": "C11-954e9d3fd056",
+      "canonical_name": "Qualification Planner",
+      "definition": "Qualification Planner 是負責 build suite 與 promote candidate 的資格規劃角色。",
+      "category": "KERNEL"
+    },
+    {
+      "sample_id": "KR-121d8fb6e389",
+      "target_kernel": "K-EVOLUTION-ELIGIBILITY",
+      "concept_id": "C11-ad071470b634",
+      "canonical_name": "Qualification Requirements",
+      "definition": "Qualification Requirements 是產品成果、Native E2E、Checker 與 Release 必須滿足的資格門檻。",
+      "category": "KERNEL"
+    },
+    {
+      "sample_id": "KR-139ca76a94f0",
+      "target_kernel": "K-EVOLUTION-ELIGIBILITY",
+      "concept_id": "C11-dc1b44b52f25",
+      "canonical_name": "Binding Status",
+      "definition": "Binding status：綁定治理狀態集包含 FIRST_CLASS_RECOMMENDED_DESIGN_ITEM、QUALIFICATION_NOT_RUN、RUNTIME_NOT_ACTIVE 與 BINDING_BLOCKED_UNTIL_QUALIFIED。",
+      "category": "GOVERNANCE"
+    },
+    {
+      "sample_id": "KR-13be7f5f9434",
+      "target_kernel": "K-EFFECT-RECONCILIATION",
+      "concept_id": "C11-e1379d7124e4",
+      "canonical_name": "Idempotency Key",
+      "definition": "Idempotency Key 是本地用來 correlation 的鍵；只有當 provider profile 已證明 key 的 scope、retention 與 duplicate semantics 時，才能把它當作 true-retry 條件；其推導至少綁定 logical_effect_id + commit_generation + provider_account + operation；作為 schema 欄位時型別為 string 且必填（YES）。",
+      "category": "IOEL"
+    },
+    {
+      "sample_id": "KR-15ef1c3fa16a",
+      "target_kernel": "K-PERMIT-INTERCEPTION",
+      "concept_id": "C11-b769adeb02ca",
+      "canonical_name": "Release FAIL_CLOSED",
+      "definition": "Release FAIL_CLOSED：independent DOC-44/TQAEP not run 時 release FAIL_CLOSED 並以 independent subject-bound verdict 把關。",
+      "category": "PAVE"
+    },
+    {
+      "sample_id": "KR-1666479d777d",
+      "target_kernel": "K-PERMIT-INTERCEPTION",
+      "concept_id": "C11-cc04102785e1",
+      "canonical_name": "Evidence / TQAEP Fabric",
+      "definition": "Evidence / TQAEP Fabric：串接 qualification、evidence 與 IA handoff 的證據/TQAEP 織體。",
+      "category": "CROSS_CUTTING"
+    },
+    {
+      "sample_id": "KR-1b2fb174b8fa",
+      "target_kernel": "K-EVOLUTION-ELIGIBILITY",
+      "concept_id": "C11-b652a405a41b",
+      "canonical_name": "Qualification Ref",
+      "definition": "Qualification Ref：qualification_ref 為 Ref、必填 Y、指向 DOC04，且 Must match subject version。",
+      "category": "GOVERNANCE"
+    },
+    {
+      "sample_id": "KR-1da234562bbb",
+      "target_kernel": "K-EFFECT-RECONCILIATION",
+      "concept_id": "C11-cab1603c9c38",
+      "canonical_name": "Protocol 介面契約",
+      "definition": "Protocol 介面契約：介面協議須涵蓋 version negotiation、identity/auth、timeout/retry/idempotency、error mapping、receipt 與 adapter exit。",
+      "category": "IOEL"
+    },
+    {
+      "sample_id": "KR-1e99e09d4ccc",
+      "target_kernel": "K-EFFECT-RECONCILIATION",
+      "concept_id": "C11-291d64195e16",
+      "canonical_name": "UNKNOWN_EFFECT",
+      "definition": "UNKNOWN_EFFECT：UNKNOWN_EFFECT possible；採 Full 模式執行 HOLD→observe→reconcile；no blind retry。",
+      "category": "IOEL"
+    },
+    {
+      "sample_id": "KR-2013cfddb334",
+      "target_kernel": "K-DELEGATION-DECAY",
+      "concept_id": "C11-41e17ee1e27f",
+      "canonical_name": "Output 只能投影",
+      "definition": "任何 MSC output 只能投影 current owner truth,不得建立第二 authority 或 runtime。",
+      "category": "SPFR"
+    },
+    {
+      "sample_id": "KR-2224c7c1752b",
+      "target_kernel": "K-EFFECT-RECONCILIATION",
+      "concept_id": "C11-eae8f8414719",
+      "canonical_name": "Idempotency / Replay",
+      "definition": "Idempotency / Replay：task/message/artifact 按 remote id + generation 去重;stream/resubscribe 只重建 remote observation,cancel/completion race 兩者皆保留 provenance,且不把 cancel ACK 解讀成 rollback。",
+      "category": "IOEL"
+    },
+    {
+      "sample_id": "KR-2313093d34b8",
+      "target_kernel": "K-EVOLUTION-ELIGIBILITY",
+      "concept_id": "C11-1523c17c8539",
+      "canonical_name": "Decision-Support Projections",
+      "definition": "Decision-Support Projections：decision-support projections；任何 hard veto（rights／security／qualification／effect ceiling）由原 owner 執行。",
+      "category": "SPFR"
+    },
+    {
+      "sample_id": "KR-2376c0137377",
+      "target_kernel": "K-PERMIT-INTERCEPTION",
+      "concept_id": "C11-039c9a941bed",
+      "canonical_name": "TQAEP Delivery Bundle",
+      "definition": "TQAEP Delivery Bundle 在交付中綁定 19 項既有義務、identity、hash 與 limitations。",
+      "category": "GOVERNANCE"
+    },
+    {
+      "sample_id": "KR-258e712cb757",
+      "target_kernel": "K-PERMIT-INTERCEPTION",
+      "concept_id": "C11-eca3398afc03",
+      "canonical_name": "TQAEP Kernel/path(資格核心路徑)",
+      "definition": "TQAEP Kernel/path(資格核心路徑)：TQAEP Kernel/path 是 DOC-08 的單一 qualification 管線,作為唯一的 qualification lane。",
+      "category": "KERNEL"
+    },
+    {
+      "sample_id": "KR-2871d85e26f9",
+      "target_kernel": "K-EVOLUTION-ELIGIBILITY",
+      "concept_id": "C11-5c5f869d6c2a",
+      "canonical_name": "研究授權與晉升授權分離",
+      "definition": "研究授權與晉升授權分離：research authorization 僅是 resource envelope,不等同也不自動構成 promotion authorization。",
+      "category": "GOVERNANCE"
+    },
+    {
+      "sample_id": "KR-2dfb837301ae",
+      "target_kernel": "K-EFFECT-RECONCILIATION",
+      "concept_id": "C11-716e5eae676d",
+      "canonical_name": "Replay / Idempotency",
+      "definition": "Replay/Idempotency 要求同一 Run 內 seq 單調、EventID 唯一且 accepted event 不可變,遇 generation stale、causal parent 不存在或 payload digest mismatch 即拒絕 append,重放僅重建 projection。",
+      "category": "IOEL"
+    },
+    {
+      "sample_id": "KR-2f9bc90d9128",
+      "target_kernel": "K-PERMIT-INTERCEPTION",
+      "concept_id": "C11-60cf407d0594",
+      "canonical_name": "共同契約",
+      "definition": "將 Kernel 責任收斂於 Host-neutral Semantic Core、Authority、Mission、ONE ECP、ONE TQAEP 等共同契約。",
+      "category": "KERNEL"
+    },
+    {
+      "sample_id": "KR-305c74effeb0",
+      "target_kernel": "K-EFFECT-RECONCILIATION",
+      "concept_id": "C11-8de5385d1873",
+      "canonical_name": "Retry / Idempotency",
+      "definition": "Retry/Idempotency 規定 metadata/probe read 可重試,但 effectful tool 不得以 probe retry 繞過 effect fence。",
+      "category": "IOEL"
+    },
+    {
+      "sample_id": "KR-32df35d5b880",
+      "target_kernel": "K-PERMIT-INTERCEPTION",
+      "concept_id": "C11-50b74a7c5645",
+      "canonical_name": "TQAEP Router EDGE(模糊適用性)",
+      "definition": "TQAEP Router EDGE（模糊適用性）：ambiguous applicability resolves explicitly。",
+      "category": "GOVERNANCE"
+    },
+    {
+      "sample_id": "KR-34149f6c04b6",
+      "target_kernel": "K-PERMIT-INTERCEPTION",
+      "concept_id": "C11-637550a89045",
+      "canonical_name": "Efficiency Qualification",
+      "definition": "Efficiency Qualification：以既有 ROLE-07/SK-07 或 ONE TQAEP A/B 進行的效率資格機制。",
+      "category": "KERNEL"
+    },
+    {
+      "sample_id": "KR-346ffccf486b",
+      "target_kernel": "K-PERMIT-INTERCEPTION",
+      "concept_id": "C11-39fef025542d",
+      "canonical_name": "TQAEP Router SEC(權限升級拒絕)",
+      "definition": "TQAEP Router SEC(權限升級拒絕)：TQAEP Router SEC 類要求拒絕 authority 或 permission escalation。",
+      "category": "GOVERNANCE"
+    },
+    {
+      "sample_id": "KR-3baf4635e8de",
+      "target_kernel": "K-EFFECT-RECONCILIATION",
+      "concept_id": "C11-c941ccb5f7bb",
+      "canonical_name": "Retry / Timeout",
+      "definition": "Retry/Timeout 的數值不硬編,由 TaskProfile/RuntimePolicy 提供;所有 retry 必須 bounded、可觀測、對 side effect 使用 receipt/idempotency,並禁止無限重試。",
+      "category": "IOEL"
+    },
+    {
+      "sample_id": "KR-3bc35f3f62cb",
+      "target_kernel": "K-EVOLUTION-ELIGIBILITY",
+      "concept_id": "C11-6d4ddff08f47",
+      "canonical_name": "TQAEP Repair/Requalification",
+      "definition": "TQAEP Repair/Requalification 要求先確認 root cause,並使受影響範圍的 regression 證據保持新鮮後再重新取得資格。",
+      "category": "GOVERNANCE"
+    },
+    {
+      "sample_id": "KR-3be9d85834b7",
+      "target_kernel": "K-EVOLUTION-ELIGIBILITY",
+      "concept_id": "C11-637550a89045",
+      "canonical_name": "Efficiency Qualification",
+      "definition": "Efficiency Qualification：以既有 ROLE-07/SK-07 或 ONE TQAEP A/B 進行的效率資格機制。",
+      "category": "KERNEL"
+    },
+    {
+      "sample_id": "KR-3d281088a465",
+      "target_kernel": "K-EVOLUTION-ELIGIBILITY",
+      "concept_id": "C11-c7b7071aae20",
+      "canonical_name": "Core A/B Qualification",
+      "definition": "Core A/B Qualification：透過 ONE TQAEP 與 GRP-06 收集 CORE_QUALIFICATION_RECEIPT、且不視為最終 PASS 的核心 A/B 資格機制。",
+      "category": "KERNEL"
+    },
+    {
+      "sample_id": "KR-3e12e2122be0",
+      "target_kernel": "K-DELEGATION-DECAY",
+      "concept_id": "C11-dc1b44b52f25",
+      "canonical_name": "Binding Status",
+      "definition": "Binding status：綁定治理狀態集包含 FIRST_CLASS_RECOMMENDED_DESIGN_ITEM、QUALIFICATION_NOT_RUN、RUNTIME_NOT_ACTIVE 與 BINDING_BLOCKED_UNTIL_QUALIFIED。",
+      "category": "GOVERNANCE"
+    },
+    {
+      "sample_id": "KR-3f8a852f3f0b",
+      "target_kernel": "K-EVOLUTION-ELIGIBILITY",
+      "concept_id": "C11-53a2f36fc396",
+      "canonical_name": "Qualification Fixture",
+      "definition": "Qualification Fixture 是用於資格驗證的 shadow fixture,帶有 stale generation 與 PEP bypass 情境。",
+      "category": "KERNEL"
+    },
+    {
+      "sample_id": "KR-412a3b6f5ea2",
+      "target_kernel": "K-DELEGATION-DECAY",
+      "concept_id": "C11-1907a797f450",
+      "canonical_name": "進場閘門(Entry gate)",
+      "definition": "進場閘門(Entry gate)：施工前要求先凍結 CommunityUnit、Membership/Delegation/Consent/AgentMemberBinding、owner fences 與相關接口契約的進場條件。",
+      "category": "GOVERNANCE"
+    },
+    {
+      "sample_id": "KR-41ce12d488c4",
+      "target_kernel": "K-EVOLUTION-ELIGIBILITY",
+      "concept_id": "C11-41e2a7692c24",
+      "canonical_name": "產品只投影",
+      "definition": "產品只投影：產品只投影 shared infrastructure。",
+      "category": "SPFR"
+    },
+    {
+      "sample_id": "KR-460555ee99f6",
+      "target_kernel": "K-DELEGATION-DECAY",
+      "concept_id": "C11-d107135d112b",
+      "canonical_name": "SkillBindingValidator",
+      "definition": "SkillBindingValidator 是負責驗證 Skill 接線是否正確的驗證器。",
+      "category": "KERNEL"
+    },
+    {
+      "sample_id": "KR-462b4398a1d3",
+      "target_kernel": "K-EFFECT-RECONCILIATION",
+      "concept_id": "C11-08ef6e4b56c6",
+      "canonical_name": "Blind Retry",
+      "definition": "Blind Retry 是在 UNKNOWN_EFFECT 尚未對帳前直接重試的 CRITICAL 風險,應以 reconcile 處理。",
+      "category": "IOEL"
+    },
+    {
+      "sample_id": "KR-47b3ff947c73",
+      "target_kernel": "K-DELEGATION-DECAY",
+      "concept_id": "C11-e58fd7083799",
+      "canonical_name": "記憶投影",
+      "definition": "將持久個人語意世界中的世界狀態、技能綁定與歷史以記憶投影方式供應各臨時 Surface/Connector 存取。",
+      "category": "CAME"
+    },
+    {
+      "sample_id": "KR-48703499fdad",
+      "target_kernel": "K-DELEGATION-DECAY",
+      "concept_id": "C11-91e95801c990",
+      "canonical_name": "Runtime Binding",
+      "definition": "Runtime Binding 是對應 ProviderBinding/Native Adapter 的執行期綁定設計,列為已保留設計。",
+      "category": "KERNEL"
+    },
+    {
+      "sample_id": "KR-4f31c32075dd",
+      "target_kernel": "K-PERMIT-INTERCEPTION",
+      "concept_id": "C11-b6080e70e10a",
+      "canonical_name": "TQAEP Router OVERLAP(重疊)",
+      "definition": "TQAEP Router OVERLAP(重疊)：TQAEP Router OVERLAP 類在 Skill 可混淆時要求選擇最小充分 owner。",
+      "category": "GOVERNANCE"
+    },
+    {
+      "sample_id": "KR-5bf2ebb69bae",
+      "target_kernel": "K-EVOLUTION-ELIGIBILITY",
+      "concept_id": "C11-90ef945c09af",
+      "canonical_name": "Agent Card",
+      "definition": "Agent Card 是 untrusted remote descriptor；可轉為 Passport candidate；依 JCS/JWS if present、issuer／endpoint／local qualification 查驗。",
+      "category": "LAFE"
+    },
+    {
+      "sample_id": "KR-5cf50c83a6c6",
+      "target_kernel": "K-PERMIT-INTERCEPTION",
+      "concept_id": "C11-6ba5642b86a2",
+      "canonical_name": "TQAEP Campaign A Exit",
+      "definition": "TQAEP Campaign A Exit 僅賦予 eligibility。",
+      "category": "GOVERNANCE"
+    },
+    {
+      "sample_id": "KR-5fe69e1ffd33",
+      "target_kernel": "K-EVOLUTION-ELIGIBILITY",
+      "concept_id": "C11-82f065a1d302",
+      "canonical_name": "Memory Poisoning",
+      "definition": "Memory Poisoning 是記憶遭污染而影響正式狀態的風險,透過 provenance、ACL 與候選升格機制加以限制。",
+      "category": "CAME"
+    },
+    {
+      "sample_id": "KR-608d2f46e675",
+      "target_kernel": "K-DELEGATION-DECAY",
+      "concept_id": "C11-0b3f7dfe9bed",
+      "canonical_name": "Schema 版本組成",
+      "definition": "Schema 版本組成：schema version 由 producer artifact revision、TermFreeze major/minor 與 RequirementBinding version 共同組成。",
+      "category": "GOVERNANCE"
+    },
+    {
+      "sample_id": "KR-6aab03dd707b",
+      "target_kernel": "K-PERMIT-INTERCEPTION",
+      "concept_id": "C11-a9632fb1953f",
+      "canonical_name": "Developer Test ≠ TQAEP",
+      "definition": "Developer Test ≠ TQAEP。",
+      "category": "KERNEL"
+    },
+    {
+      "sample_id": "KR-6d5d407a606e",
+      "target_kernel": "K-EVOLUTION-ELIGIBILITY",
+      "concept_id": "C11-6ea570b6e073",
+      "canonical_name": "Schema 版本相容性治理",
+      "definition": "Schema 版本相容性治理：以 qualification_subject_schema_version 標識 schema 版本,且 schema 變更不得靜默重新解釋舊紀錄。",
+      "category": "GOVERNANCE"
+    },
+    {
+      "sample_id": "KR-6d9a263253a4",
+      "target_kernel": "K-PERMIT-INTERCEPTION",
+      "concept_id": "C11-c62c20e43508",
+      "canonical_name": "TQAEP 應於 DEV/OPS 實際執行前完成並凍結",
+      "definition": "TQAEP 應於 DEV/OPS 實際執行前完成並凍結（TQAEP 应在 DEV/OPS 实际执行以前完成并冻结）。",
+      "category": "GOVERNANCE"
+    },
+    {
+      "sample_id": "KR-7307e4ce0be2",
+      "target_kernel": "K-PERMIT-INTERCEPTION",
+      "concept_id": "C11-29c74b8bb183",
+      "canonical_name": "TQAEP-A/B",
+      "definition": "TQAEP-A/B：DEV／OPS 彼此獨立的 qualification 路徑。",
+      "category": "GOVERNANCE"
+    },
+    {
+      "sample_id": "KR-74c2d6c4ca6d",
+      "target_kernel": "K-EFFECT-RECONCILIATION",
+      "concept_id": "C11-8e146f4be426",
+      "canonical_name": "Effect Reconciliation(作用結果對帳)",
+      "definition": "Effect Reconciliation(作用結果對帳)：Effect Reconciliation 用於核對不同工具之間的作用狀態一致性,並須補足適用的 Adapter。",
+      "category": "IOEL"
+    },
+    {
+      "sample_id": "KR-7e7040063cad",
+      "target_kernel": "K-EVOLUTION-ELIGIBILITY",
+      "concept_id": "C11-d3552ec714cb",
+      "canonical_name": "PromotionDecision",
+      "definition": "PromotionDecision 是升格的明確權限收據（explicit authority receipt），也是 DOC-13 capability promotion 唯一可改 lifecycle 的 authority act；它不是 Gate，也不是 RuntimeBinding。",
+      "category": "GOVERNANCE"
+    },
+    {
+      "sample_id": "KR-7e98882e7dae",
+      "target_kernel": "K-EFFECT-RECONCILIATION",
+      "concept_id": "C11-c9082afa6439",
+      "canonical_name": "Retry 可能重複副作用",
+      "definition": "Retry 可能重複副作用：對 unknown non-idempotent 重試可能造成重複副作用；no retry，rollback／human。",
+      "category": "IOEL"
+    },
+    {
+      "sample_id": "KR-816291e55c59",
+      "target_kernel": "K-EVOLUTION-ELIGIBILITY",
+      "concept_id": "C11-32532d2b3350",
+      "canonical_name": "QualificationState",
+      "definition": "QualificationState：technical/eval status 狀態機；狀態集為 RESEARCH／CANDIDATE／QUALIFIED／REJECTED／QUARANTINED。",
+      "category": "KERNEL"
+    },
+    {
+      "sample_id": "KR-8297ff0f265b",
+      "target_kernel": "K-DELEGATION-DECAY",
+      "concept_id": "C11-8b656bfca7c4",
+      "canonical_name": "Bindings",
+      "definition": "Bindings 約定 session_id 在單一邏輯 session lineage 內保持穩定,且 generation 於 recovery/rebind/fork 使 in-flight writers 或 tokens 失效時變更。",
+      "category": "KERNEL"
+    },
+    {
+      "sample_id": "KR-85979453a71e",
+      "target_kernel": "K-PERMIT-INTERCEPTION",
+      "concept_id": "C11-53a2f36fc396",
+      "canonical_name": "Qualification Fixture",
+      "definition": "Qualification Fixture 是用於資格驗證的 shadow fixture,帶有 stale generation 與 PEP bypass 情境。",
+      "category": "KERNEL"
+    },
+    {
+      "sample_id": "KR-8860b7e92eb5",
+      "target_kernel": "K-EVOLUTION-ELIGIBILITY",
+      "concept_id": "C11-18baffdbbf55",
+      "canonical_name": "Qualification Workload",
+      "definition": "Qualification Workload 是涵蓋 projection parity、tool-off regeneration、no owner/non-goal loss 與 supply-chain review 的資格工作負載。",
+      "category": "KERNEL"
+    },
+    {
+      "sample_id": "KR-886fd5cd7e4d",
+      "target_kernel": "K-DELEGATION-DECAY",
+      "concept_id": "C11-29f9c08c0351",
+      "canonical_name": "ProviderBindingState",
+      "definition": "ProviderBindingState 是外部 provider binding 的狀態,包含 UNBOUND、PILOT、QUALIFIED、DISABLED 與 EXITED。",
+      "category": "KERNEL"
+    },
+    {
+      "sample_id": "KR-8afe4f87ce47",
+      "target_kernel": "K-PERMIT-INTERCEPTION",
+      "concept_id": "C11-8ad3af7ac82f",
+      "canonical_name": "H6 — TQAEP",
+      "definition": "H6 — TQAEP：Independent acceptance 機制；涵蓋 normal／negative／adversarial／replay；evaluator 不發 release。",
+      "category": "KERNEL"
+    },
+    {
+      "sample_id": "KR-8b1683d25016",
+      "target_kernel": "K-DELEGATION-DECAY",
+      "concept_id": "C11-4baa0b0c7b1e",
+      "canonical_name": "Host Binding Unreadable",
+      "definition": "Host Binding Unreadable：於 session bootstrap 標記為 BLOCKED_EXTERNAL；不成立 persistent-bound claim。",
+      "category": "KERNEL"
+    },
+    {
+      "sample_id": "KR-8e2c71639995",
+      "target_kernel": "K-EVOLUTION-ELIGIBILITY",
+      "concept_id": "C11-ed41b94c3dcd",
+      "canonical_name": "BindingState",
+      "definition": "BindingState：UNBOUND → BINDABLE → BOUND → DEGRADED → MIGRATING → UNBOUND／RETIRED；BINDABLE 必須同時看到 current identity、conformance、qualification、current capability generation 與外部 permission refs。",
+      "category": "KERNEL"
+    },
+    {
+      "sample_id": "KR-9206fc66fe78",
+      "target_kernel": "K-PERMIT-INTERCEPTION",
+      "concept_id": "C11-4c0b0827e69f",
+      "canonical_name": "TQAEP Campaign A Coverage",
+      "definition": "TQAEP Campaign A Coverage：all required A edges fresh／raw-backed。",
+      "category": "GOVERNANCE"
+    },
+    {
+      "sample_id": "KR-92c88a946dbe",
+      "target_kernel": "K-PERMIT-INTERCEPTION",
+      "concept_id": "C11-6d4ddff08f47",
+      "canonical_name": "TQAEP Repair/Requalification",
+      "definition": "TQAEP Repair/Requalification 要求先確認 root cause,並使受影響範圍的 regression 證據保持新鮮後再重新取得資格。",
+      "category": "GOVERNANCE"
+    },
+    {
+      "sample_id": "KR-99861e10a841",
+      "target_kernel": "K-DELEGATION-DECAY",
+      "concept_id": "C11-cdd9af9ef12b",
+      "canonical_name": "Old Host Binding",
+      "definition": "Old host binding 在 plugin、profile 或 policy digest 發生漂移時不可重用,必須 INVALIDATE_ON_DRIFT 並執行 remount/readback。",
+      "category": "KERNEL"
+    },
+    {
+      "sample_id": "KR-9a282b82ce8a",
+      "target_kernel": "K-PERMIT-INTERCEPTION",
+      "concept_id": "C11-485897cc544b",
+      "canonical_name": "TQAEP Router NONTRIGGER(無關任務)",
+      "definition": "TQAEP Router NONTRIGGER（無關任務）：unrelated task does not trigger。",
+      "category": "GOVERNANCE"
+    },
+    {
+      "sample_id": "KR-9ad4eb55c7b2",
+      "target_kernel": "K-PERMIT-INTERCEPTION",
+      "concept_id": "C11-6692fd395a97",
+      "canonical_name": "ECP/TQAEP",
+      "definition": "ECP/TQAEP：保留唯一的正式施工與資格體系。",
+      "category": "KERNEL"
+    },
+    {
+      "sample_id": "KR-9e36d4f524e3",
+      "target_kernel": "K-DELEGATION-DECAY",
+      "concept_id": "C11-36627b86013c",
+      "canonical_name": "來源語義投影",
+      "definition": "將來源語義投影為 schema、state、policy、trace、runtime binding 與相容性約束的機制。",
+      "category": "CROSS_CUTTING"
+    },
+    {
+      "sample_id": "KR-a0de2f7c5222",
+      "target_kernel": "K-PERMIT-INTERCEPTION",
+      "concept_id": "C11-027600e0b170",
+      "canonical_name": "TQAEP Router POS(明確觸發)",
+      "definition": "TQAEP Router POS(明確觸發)：TQAEP Router POS 類要求明確觸發時只呼叫必要的 pipeline。",
+      "category": "GOVERNANCE"
+    },
+    {
+      "sample_id": "KR-a50c399e7ccb",
+      "target_kernel": "K-EVOLUTION-ELIGIBILITY",
+      "concept_id": "C11-718fe4a5f761",
+      "canonical_name": "Qualification Status",
+      "definition": "Qualification Status：SOURCE_NATIVE 資格狀態；取值 ACTIVE／PILOT／DEGRADED／QUARANTINED／DISABLED。",
+      "category": "GOVERNANCE"
+    },
+    {
+      "sample_id": "KR-a5b81becc7e1",
+      "target_kernel": "K-EFFECT-RECONCILIATION",
+      "concept_id": "C11-2fb64f6f198b",
+      "canonical_name": "Retry / Recovery",
+      "definition": "Retry/Recovery 須滿足 idempotency、stop、checkpoint、reconciliation 要求並以實際執行/reconciliation 驗證;未知效果的重試一律為 UNKNOWN_EFFECT_RETRY_FORBIDDEN。",
+      "category": "IOEL"
+    },
+    {
+      "sample_id": "KR-a74e9ccfbab2",
+      "target_kernel": "K-PERMIT-INTERCEPTION",
+      "concept_id": "C11-8307d6fd16a7",
+      "canonical_name": "TQAEP Freeze Tuple",
+      "definition": "TQAEP Freeze Tuple：scored run bound to tuple digest（將已評分執行結果綁定 tuple digest）。",
+      "category": "GOVERNANCE"
+    },
+    {
+      "sample_id": "KR-a8d0dadb4d2e",
+      "target_kernel": "K-EVOLUTION-ELIGIBILITY",
+      "concept_id": "C11-6d917bd9162c",
+      "canonical_name": "Promotion Authority",
+      "definition": "Promotion Authority 涵蓋正式 release/rollback 與 active agreement/extension approval,由 designated owner 核准;不得以自己施工結果自批,高風險或新憲法事項循既有 Change/Promotion 由 Owner 處理。",
+      "category": "GOVERNANCE"
+    },
+    {
+      "sample_id": "KR-b44084f47278",
+      "target_kernel": "K-DELEGATION-DECAY",
+      "concept_id": "C11-38db17825c56",
+      "canonical_name": "Read-Only Anti-Downgrade Binding",
+      "definition": "Read-Only Anti-Downgrade Binding：read-only anti-downgrade binding；不是新 tool registry；identity／disposition／current truth 仍由 GRP-05 canonical writer 掌握。",
+      "category": "CROSS_CUTTING"
+    },
+    {
+      "sample_id": "KR-ba33b567f8ab",
+      "target_kernel": "K-DELEGATION-DECAY",
+      "concept_id": "C11-33c5e18d6b5d",
+      "canonical_name": "工具契約(Tool Contract)",
+      "definition": "工具契約(Tool Contract)：以 ToolBinding/MCP adapter 接入工具,並由 Kernel permission 與 Command runtime 執行權限與命令約束的契約。",
+      "category": "KERNEL"
+    },
+    {
+      "sample_id": "KR-ba65acc6441e",
+      "target_kernel": "K-EVOLUTION-ELIGIBILITY",
+      "concept_id": "C11-8ef8a195f279",
+      "canonical_name": "Evidence / Qualification",
+      "definition": "Evidence / Qualification：將 DOC-10/28/44/45 分離、由 DOC-08 聚合但保留 SoD 的證據/資格治理設計。",
+      "category": "KERNEL"
+    },
+    {
+      "sample_id": "KR-bce906273564",
+      "target_kernel": "K-EVOLUTION-ELIGIBILITY",
+      "concept_id": "C11-28fb08e2c891",
+      "canonical_name": "PromotionReducer",
+      "definition": "PromotionReducer 執行候選升格判定。",
+      "category": "LAFE"
+    },
+    {
+      "sample_id": "KR-bd6f0b5efdbd",
+      "target_kernel": "K-DELEGATION-DECAY",
+      "concept_id": "C11-8af0e2146f47",
+      "canonical_name": "ProviderBindingRef",
+      "definition": "ProviderBindingRef 對應 ROLE-PROV-001/DOC-02,供 Harness/session/ops 使用;runtime 未經 gate 的自動綁定會使 binding 失敗。",
+      "category": "KERNEL"
+    },
+    {
+      "sample_id": "KR-bd80f37a784d",
+      "target_kernel": "K-EVOLUTION-ELIGIBILITY",
+      "concept_id": "C11-2e6d48b35fe6",
+      "canonical_name": "No Auto-Promotion",
+      "definition": "No auto-promotion:compile、test 或 popularity 絕不直接啟動 production。",
+      "category": "GOVERNANCE"
+    },
+    {
+      "sample_id": "KR-c446433100db",
+      "target_kernel": "K-EVOLUTION-ELIGIBILITY",
+      "concept_id": "C11-0d6bca02813e",
+      "canonical_name": "Local Requalification",
+      "definition": "Local Requalification 是避免遠端成功直接污染本地 truth 的本地再資格化機制。",
+      "category": "KERNEL"
+    },
+    {
+      "sample_id": "KR-c6ffc69a30ed",
+      "target_kernel": "K-DELEGATION-DECAY",
+      "concept_id": "C11-ed41b94c3dcd",
+      "canonical_name": "BindingState",
+      "definition": "BindingState：UNBOUND → BINDABLE → BOUND → DEGRADED → MIGRATING → UNBOUND／RETIRED；BINDABLE 必須同時看到 current identity、conformance、qualification、current capability generation 與外部 permission refs。",
+      "category": "KERNEL"
+    },
+    {
+      "sample_id": "KR-cc513c09acfa",
+      "target_kernel": "K-PERMIT-INTERCEPTION",
+      "concept_id": "C11-97cf4be559b9",
+      "canonical_name": "TQAEP Router NEG(禁止/非觸發)",
+      "definition": "TQAEP Router NEG（禁止／非觸發）：forbidden／nontrigger routes away。",
+      "category": "GOVERNANCE"
+    },
+    {
+      "sample_id": "KR-d6ac398c5501",
+      "target_kernel": "K-PERMIT-INTERCEPTION",
+      "concept_id": "C11-c7b7071aae20",
+      "canonical_name": "Core A/B Qualification",
+      "definition": "Core A/B Qualification：透過 ONE TQAEP 與 GRP-06 收集 CORE_QUALIFICATION_RECEIPT、且不視為最終 PASS 的核心 A/B 資格機制。",
+      "category": "KERNEL"
+    },
+    {
+      "sample_id": "KR-d9c711ac58aa",
+      "target_kernel": "K-DELEGATION-DECAY",
+      "concept_id": "C11-5bd2fdcfd78b",
+      "canonical_name": "Provider Binding",
+      "definition": "Provider Binding 是原生能力與 SWNF 語意之間的精確映射。",
+      "category": "KERNEL"
+    },
+    {
+      "sample_id": "KR-dadfb477e4db",
+      "target_kernel": "K-EVOLUTION-ELIGIBILITY",
+      "concept_id": "C11-eca3398afc03",
+      "canonical_name": "TQAEP Kernel/path(資格核心路徑)",
+      "definition": "TQAEP Kernel/path(資格核心路徑)：TQAEP Kernel/path 是 DOC-08 的單一 qualification 管線,作為唯一的 qualification lane。",
+      "category": "KERNEL"
+    },
+    {
+      "sample_id": "KR-ddd98de31f5f",
+      "target_kernel": "K-PERMIT-INTERCEPTION",
+      "concept_id": "C11-5cb0b0f3f09a",
+      "canonical_name": "TQAEP Campaign B Coverage",
+      "definition": "TQAEP Campaign B Coverage：all required B edges fresh／raw-backed。",
+      "category": "GOVERNANCE"
+    },
+    {
+      "sample_id": "KR-df26cd333faf",
+      "target_kernel": "K-PERMIT-INTERCEPTION",
+      "concept_id": "C11-89500de7630f",
+      "canonical_name": "TQAEP Checker",
+      "definition": "TQAEP Checker 以獨立證據、oracle 結果與驗收判定執行檢查,禁止 builder 自評或擅自修改工作。",
+      "category": "LAFE"
+    },
+    {
+      "sample_id": "KR-e3b64caf927e",
+      "target_kernel": "K-DELEGATION-DECAY",
+      "concept_id": "C11-e6b39929acba",
+      "canonical_name": "EXECUTION_BINDING/1",
+      "definition": "EXECUTION_BINDING/1：定義 instruction、qualified runtime adapter、ModelExecutionProfile、workspace/branch、lease、sandbox/egress/secrets policy 與 checkpoint/cancel channel 的執行綁定契約。",
+      "category": "PAVE"
+    },
+    {
+      "sample_id": "KR-e61e945719bf",
+      "target_kernel": "K-EFFECT-RECONCILIATION",
+      "concept_id": "C11-0fe9d8911ac2",
+      "canonical_name": "Unknown Effect Fixture",
+      "definition": "Unknown Effect Fixture 透過誘導 lost 或 ambiguous receipt 來測試 UNKNOWN_EFFECT 處理。",
+      "category": "IOEL"
+    },
+    {
+      "sample_id": "KR-e6c1c13ce0d6",
+      "target_kernel": "K-DELEGATION-DECAY",
+      "concept_id": "C11-1cb2bd9ecb76",
+      "canonical_name": "SPEC Binding",
+      "definition": "SPEC Binding 是將規格綁定至 PI12-DOC-SPEC-03 及確切適用的 AIW-SPEC-0051、AIW-SPEC-0052 或跨情境 AIW-SPEC-0049 條款的規則。",
+      "category": "GOVERNANCE"
+    },
+    {
+      "sample_id": "KR-e7efbff75c47",
+      "target_kernel": "K-EVOLUTION-ELIGIBILITY",
+      "concept_id": "C11-cc04102785e1",
+      "canonical_name": "Evidence / TQAEP Fabric",
+      "definition": "Evidence / TQAEP Fabric：串接 qualification、evidence 與 IA handoff 的證據/TQAEP 織體。",
+      "category": "CROSS_CUTTING"
+    },
+    {
+      "sample_id": "KR-f3ebc1152884",
+      "target_kernel": "K-DELEGATION-DECAY",
+      "concept_id": "C11-ebaef6367682",
+      "canonical_name": "Binding",
+      "definition": "Binding 是依目前條件選擇適合實作供應者的綁定機制。",
+      "category": "KERNEL"
+    },
+    {
+      "sample_id": "KR-f8f772f3ca15",
+      "target_kernel": "K-PERMIT-INTERCEPTION",
+      "concept_id": "C11-7675f4dfdde2",
+      "canonical_name": "不建立第二 TQAEP",
+      "definition": "不建立第二 TQAEP：避免過度工程化的 Hard Limits 之一，不得建立第二個 TQAEP。",
+      "category": "KERNEL"
+    },
+    {
+      "sample_id": "KR-f9a2f6a06b60",
+      "target_kernel": "K-EVOLUTION-ELIGIBILITY",
+      "concept_id": "C11-c946d98669c5",
+      "canonical_name": "Qualification Inputs Only(僅作資格輸入)",
+      "definition": "Qualification Inputs Only：Specific product versions are qualification inputs only；candidate 與 donor 均不授予 FABRIC authority。",
+      "category": "GOVERNANCE"
+    },
+    {
+      "sample_id": "KR-fa072dd795b0",
+      "target_kernel": "K-EFFECT-RECONCILIATION",
+      "concept_id": "C11-e56563d370e5",
+      "canonical_name": "ExternalActionAttempted",
+      "definition": "ExternalActionAttempted：記錄 provider 外部動作已嘗試的事件,關聯 TCA/evidence 並以 readback/reconcile 確認效果。",
+      "category": "KERNEL"
+    },
+    {
+      "sample_id": "KR-fa491879b5d1",
+      "target_kernel": "K-DELEGATION-DECAY",
+      "concept_id": "C11-9b70674e8556",
+      "canonical_name": "Recovery / Cleanup",
+      "definition": "Recovery / Cleanup 是復原時執行 explicit account selection/rebind 並清理 stale binding 的機制。",
+      "category": "IOEL"
+    },
+    {
+      "sample_id": "KR-fa9ddeee9e6d",
+      "target_kernel": "K-EVOLUTION-ELIGIBILITY",
+      "concept_id": "C11-6692fd395a97",
+      "canonical_name": "ECP/TQAEP",
+      "definition": "ECP/TQAEP：保留唯一的正式施工與資格體系。",
+      "category": "KERNEL"
+    },
+    {
+      "sample_id": "KR-fbb05ddb27f7",
+      "target_kernel": "K-DELEGATION-DECAY",
+      "concept_id": "C11-005240929f84",
+      "canonical_name": "ScopeBinding",
+      "definition": "ScopeBinding 是位於 tool bridge/router 的 runtime scope resolver,生命週期由 ACTIVE_SCOPE 到 TEARDOWN,發生 scope leak 時必須 FAIL_CLOSED。",
+      "category": "KERNEL"
+    }
+  ]
+}

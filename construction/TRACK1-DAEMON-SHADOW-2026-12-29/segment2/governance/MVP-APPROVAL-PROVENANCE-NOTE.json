@@ -1,0 +1,52 @@
+{
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "code_after_round5_fix": "record_board_update, record_seat_started, record_reply_received, reconcile_mvp, record_schedule_update, compute_and_record_ux_metrics accept and emit owner_approved, owner_approved_at, owner_approval_id when provided; dispatch OUTCOME payloads include owner_approved_at and owner_approval_id. CLI dispatch/complete read the latest MVP_OWNER_APPROVAL for the work order and pass provenance.",
+  "disclosure": "The one live MVP work order already recorded before the round5 fix keeps its append-only events unchanged; its dispatch envelope carries owner_approved and owner_approved_at and every later event links by work_order_id and board_card_id to the single MVP_OWNER_APPROVAL event. No retroactive rewrite or backfill event is claimed.",
+  "evidence_refs": [
+    "evidence/11-MVP-FULL-CHAIN.json",
+    "state/journal.sqlite",
+    "src/courier2/mvp.py",
+    "src/courier2/dispatch.py",
+    "tools/mvp_courier.py"
+  ],
+  "historical_frozen_work_order_input_digest": {
+    "code_fixed": "tools/run_mvp_full_chain.py build_spec now uses \"sha256:\" + file_sha256(INPUT_BRIEF) (single hash) for future work orders.",
+    "disclosure": "The frozen work order specs WO-MVP-2026-12-29-001.json and WO-MVP-2026-12-29-002.json embed inputs[0].sha256 = sha256:c6549f80b256774ebc0355e578ea5d23dd0c903e5947d8d5ba2c0170f41896a2 which was produced by the pre-fix double-hash helper (sha256 of the hex digest string). The true file-bytes digest of mvp/work/inputs/MVP-001-BRIEF.md is sha256:638575c1a8fd9100899ad0c32c01bd9117abb139c0c61d560bc6766590c9c7ff.",
+    "frozen_artifacts_not_edited": true,
+    "why_not_edited": "spec_hash and Owner approval are bound to the frozen spec; editing would invalidate the live journal evidence. Disclosed as a historical minor; no effect on the deliverable digest, which was always sha256 of file bytes."
+  },
+  "host_authenticity_verified": false,
+  "live_chain_fact": {
+    "approval_event_fields": [
+      "owner_approved",
+      "owner_approved_at",
+      "owner_approval_id",
+      "owner_directive_ref",
+      "work_order_id",
+      "spec_hash",
+      "board_card_id"
+    ],
+    "approval_event_type": "MVP_OWNER_APPROVAL",
+    "board_card_id": "CARD-MVP-002",
+    "dispatch_envelope_fields_present_on": [
+      "DECISION_PENDING",
+      "DISPATCH_DISPATCHED"
+    ],
+    "historical_events_not_rewritten": true,
+    "journal_append_only": true,
+    "later_events_join_by": [
+      "work_order_id",
+      "board_card_id"
+    ],
+    "outcome_fields": [
+      "mvp",
+      "board_card_id",
+      "owner_approved",
+      "owner_approval_id"
+    ],
+    "work_order_id": "WO-MVP-2026-12-29-002"
+  },
+  "requirement": "Owner approval provenance must be present on the MVP dispatch envelope (owner_approved, owner_approved_at, owner_approval_id) and auditable across the MVP lifecycle.",
+  "schema": "TRACK1-S2-MVP-APPROVAL-PROVENANCE-NOTE/1",
+  "ticket_id": "TRACK1-DAEMON-S2-2026-12-29"
+}

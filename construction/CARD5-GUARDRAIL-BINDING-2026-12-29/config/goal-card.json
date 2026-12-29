@@ -1,0 +1,31 @@
+{
+  "acceptance_ref": "EXIT-GATE.json",
+  "constraints": [
+    "claim ceiling TEST_ENV_ONLY; host_authenticity_verified=false; formal_qualification=false; production_release=false; public_release=false",
+    "write only inside CARD5-GUARDRAIL-BINDING-2026-12-29 plus append-only shared receipt account summaries",
+    "do not modify canary criteria/state semantics, BOARD-STANDING bytes, TRACK1/Track2/Track3 bytes, Card27 sealed bytes, or AES install cache",
+    "do not enable full enforce (116/300 not met), assemble/claim SUNF, open ACC-2/Gen2, publish externally, sign for Owner, spend real money, or merge with Card31",
+    "every live contact must be pre-listed with rollback; subagents read-only, Main canonical writer",
+    "skip/error decisions never count as BOUND or clean denominator; missing inputs block activation"
+  ],
+  "goal_id": "G-CARD5-GUARDRAIL-BINDING-2026-12-29",
+  "mission_id": "card5-guardrail-binding-2026-12-29",
+  "objective": "Execute Card 30 Card5 guardrail binding maximum scope in TEST_ENV_ONLY: finalize Owner-adopted 2026-12-29 17:38 criterion into governance; freeze and reconcile subject identity across Card28 p2 refresh; build six-state full-enforce executor with criteria-as-code, three-power separation, five-state decision events, TOCTOU/idempotency/expiry/Card31 interlock; bind all 29 rows with four-level evidence; run fault-injection matrix; prove three watcher first scheduled ticks and dead-man; run fake-bad injection and synthetic 300 rehearsal; second-seat fresh-context blocking 0; seal/readback/restore; concurrent-safe shared ledger append; handoff.",
+  "owner_criterion_adopted_at_local": "2026-12-29T17:38:00+08:00",
+  "owner_criterion_adopted_at_utc": "2026-12-29T09:38:00Z",
+  "scope_ref": "scope:CARD5-GUARDRAIL-BINDING-2026-12-29-01",
+  "source": "HOST_NATIVE_GOAL",
+  "stop_conditions": [
+    "29/29 BOUND with core negative tests; fault matrix green; second-seat blocking 0; seal readback restore ok",
+    "full_enforce_enabled=false and auto_enable=false; next phase awaits Owner; no out-of-scope effects"
+  ],
+  "verification": [
+    "criterion final adopted verbatim and single-entry governance event appended",
+    "116 denominator/exclusions reconciled; subject before/after Card28 p2 reconciled; change-zero chain actual",
+    "all 29 rows BOUND with EXISTS/LIVE_PATH_TESTED/SABOTAGE_TESTED/NATURAL_TRIGGERED evidence; core rows frozen pre-construction",
+    "fault injection matrix all green; enable gate fail-closed and runtime rollback fail-safe",
+    "three watchers first-tick three-piece: scheduler registration + consecutive trigger_source=scheduled + restart persistence",
+    "false-bad per-segment leaks=0; synthetic 300 rehearsal isolated and excluded by origin",
+    "second-seat fresh-context same-model-bounded blocking=0; seal readback restore ok"
+  ]
+}

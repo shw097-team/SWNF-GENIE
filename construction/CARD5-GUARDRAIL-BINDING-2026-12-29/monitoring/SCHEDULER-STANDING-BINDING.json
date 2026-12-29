@@ -1,0 +1,35 @@
+{
+  "ok": true,
+  "returncode": 0,
+  "schema": "CARD5_SCHEDULER_STANDING_BINDING/1",
+  "standing_xml_dir": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\CARD5-GUARDRAIL-BINDING-2026-12-29\\monitoring\\scheduler-evidence",
+  "stderr": "",
+  "stdout": "STANDING_SET\n",
+  "task_triggers": [
+    {
+      "cadence": "every 3 hours",
+      "standing_kind": "repeat_hours",
+      "task_name": "SWNF-CARD5-W-SOAK-C5-3H",
+      "watcher_id": "W-SOAK-C5-3H"
+    },
+    {
+      "cadence": "daily at 03:05",
+      "standing_kind": "daily",
+      "task_name": "SWNF-CARD5-W-CARD18-PROPOSAL-DAILY",
+      "watcher_id": "W-CARD18-PROPOSAL-DAILY"
+    },
+    {
+      "cadence": "daily at 03:35",
+      "standing_kind": "daily",
+      "task_name": "SWNF-CARD5-W-EXPIRY-DAILY",
+      "watcher_id": "W-EXPIRY-DAILY"
+    },
+    {
+      "cadence": "every 1 hours",
+      "standing_kind": "repeat_hours",
+      "task_name": "SWNF-CARD5-W-DEADMAN",
+      "watcher_id": "W-DEADMAN"
+    }
+  ],
+  "timestamp_utc": "2026-12-29T10:44:02Z"
+}

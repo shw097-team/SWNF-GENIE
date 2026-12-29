@@ -1,0 +1,184 @@
+concept_id	verdict	merge_into	category	reason	clean_name	clean_definition
+C-83c02f3d47e2	DROP		DROP	OFF_TOPIC_CARBON：碳權垂直題材，僅指向外部 registry asset/ref，非 GENIE 設計概念。		
+C-a1fd19908c72	DROP		DROP	OFF_TOPIC_CARBON：碳權證據流程標題，屬垂直領域材料。		
+C-26b051c83b34	DROP		DROP	OFF_TOPIC_CARBON：碳權切面標題，屬垂直領域材料。		
+C-ede60b94abe9	DROP		DROP	OFF_TOPIC_CARBON：碳權代幣化與外部平台列舉，非設計概念。		
+C-982e54e3b118	DROP		DROP	OFF_TOPIC_CARBON：碳權與代幣應用題材，非 GENIE 機制。		
+C-2eb5ced9034e	DROP		DROP	OFF_TOPIC_CARBON：碳權與區塊鏈章節標題。		
+C-5ab12afb8e51	DROP		DROP	OFF_TOPIC_CARBON：碳權與 NFT 章節標題。		
+C-4ed24dcf5548	DROP		DROP	OFF_TOPIC_MEDIA：碳議題真人秀敘述，非設計概念。		
+C-0b2d2ba05072	DROP		DROP	OFF_TOPIC_CARBON：碳權證據術語且原定義僅標題。		
+C-52add79000f8	DROP		DROP	OFF_TOPIC_CARBON：VVB／registry 碳權證據狀態，非通用設計概念。		
+C-82b8703dd47a	DROP		DROP	OFF_TOPIC_CARBON：碳權設定表項，原定義僅編號。		
+C-977becc765f5	DROP		DROP	OFF_TOPIC_CARBON：碳權協調角色暱稱，非契約設計概念。		
+C-e8210778bc1d	DROP		DROP	GENERIC_PHRASE：Card 為泛用詞且原定義僅列欄位詞，無具體機制。		
+C-2e18f0125d86	KEEP		LAFE	IN_SCOPE：直接屬於 LAFE 的欄位基數與缺值語義概念。	Cardinality	規範欄位基數 []（0..N）、[1..N]（至少一個）與 required 不得省略，並區分 ABSENT、UNKNOWN、NOT_APPLICABLE、PARSE_FAILED 四種語義。
+C-1692e29b8408	DROP		DROP	HEADING_ONLY：原定義僅標題，無 Carrier 機制定義。		
+C-43306e740d3f	KEEP		LAFE	IN_SCOPE：直接屬於 LAFE 的可重用案例單元概念。	Case Card	描述問題、來源、治理流程、決策、結果與 lesson 的案例單元，不得以故事化摘要替代。
+C-d46fd339eefb	DROP		DROP	EXTERNAL_TOOL：Celery 為外部任務佇列工具，非 GENIE 設計概念。		
+C-6336c69d4331	MERGE_INTO	C-22126454b737	PAVE	duplicate of GENIE Cell	GENIE Cell	
+C-141172fb7394	DROP		DROP	HEADING_ONLY：原定義為 Phase 3 章節標題，無契約內容可定義。		
+C-9f46a257ea6b	KEEP		PAVE	IN_SCOPE：直接屬於 PAVE 的 Cell 可靠性分級概念。	Cell Class	PAVE 中定義單元可靠性等級的概念，涵蓋 RTO／RPO 設計目標、保留／復原設計與失效處置。
+C-5dbb431ed64d	DROP		DROP	PROVENANCE_ONLY：僅指向 DOC-45 與 ROUTE_OUT，無變更／發布機制。		
+C-fca84d02fdaf	DROP		DROP	PROVENANCE_ONLY：僅註記已有 DOC-45 可由 DCMF 接入，無機制定義。		
+C-4e87b51a5847	DROP		DROP	OFF_TOPIC_MEDIA：影視評測套件名稱，僅為清單標題。		
+C-39f0cd598714	KEEP		IOEL	IN_SCOPE：直接屬於 IOEL 的失敗清理與證據保留機制。	Cleanup / Recovery	在清理失敗或中止實驗時將實驗標記為失效，同時保留原始證據。
+C-1a82f22d8c2d	DROP		DROP	VENDOR_NAME：Cloudflare Workers 為外部平台產品名稱。		
+C-56468f099b79	DROP		DROP	EXTERNAL_TOOL：外部 MCP 工具名稱，僅有標題。		
+C-7d1922a1fda3	DROP		DROP	OFF_TOPIC_COMMERCE：商務垂直章節標題。		
+C-013b4ec182c3	DROP		DROP	OFF_TOPIC_COMMERCE：商務決策模型包標題，無可定義機制。		
+C-bd0d73e9ad34	DROP		DROP	OFF_TOPIC_COMMERCE：商務飛輪章節標題。		
+C-7f6944ad8903	DROP		DROP	OFF_TOPIC_MEDIA：商務真人秀節目標題。		
+C-c9ef4eafe28f	DROP		DROP	OFF_TOPIC_COMMERCE：商務章節泛用標題。		
+C-79ebef64061a	DROP		DROP	OFF_TOPIC_COMMERCE：商務文件路由列，無設計語義。		
+C-704d4eb3033e	DROP		DROP	OFF_TOPIC_COMMERCE：商業產品家族分類，非契約設計概念。		
+C-163d2af914a6	DROP		DROP	OFF_TOPIC_COMMERCE：商務邊界章節標題。		
+C-6df906089cd5	DROP		DROP	OFF_TOPIC_COMMERCE：商業模式表項且僅標 OPEN。		
+C-9cbb1f9b09cd	DROP		DROP	OFF_TOPIC_COMMERCE：商業營運執行敘述，非可重用設計概念。		
+C-6ad4b2bc9db6	DROP		DROP	OFF_TOPIC_COMMERCE：商務策略章節標題與文件綁定。		
+C-795217dd0742	DROP		DROP	OFF_TOPIC_COMMERCE：商務章節標題。		
+C-92e8247d1e8e	DROP		DROP	OFF_TOPIC_COMMERCE：商務驗證章節標題。		
+C-378d8e8cab1f	DROP		DROP	OFF_TOPIC_COMMERCE：商務後果章節標題。		
+C-be6bb3cb3ba4	DROP		DROP	OFF_TOPIC_COMMERCE：商務決策章節標題。		
+C-87b4118980f0	DROP		DROP	OFF_TOPIC_COMMERCE：商務學習章節標題。		
+C-7483530dd11e	DROP		DROP	OFF_TOPIC_COMMERCE：商務角色分類列，無定義。		
+C-3d2e20becc43	DROP		DROP	HEADING_ONLY：原定義僅標題，無記憶機制可定義。		
+C-7ced9ad7dff7	DROP		DROP	HEADING_ONLY：原定義僅物件標題，無 Manifest 機制。		
+C-116a814e17e5	DROP		DROP	HEADING_ONLY：原定義僅規格標題，無投影機制。		
+C-6e39643a0251	DROP		DROP	EXTERNAL_TOOL：外部評測基準／檢查器捐贈項，非 GENIE 機制。		
+C-58fe95ca7cfa	DROP		DROP	HEADING_ONLY：原定義僅 R2 標題，無 provenance 機制。		
+C-5c5117fdb826	DROP		DROP	HEADING_ONLY：原定義僅 P0-2 標題，無稽核機制。		
+C-0c37ce168ae4	DROP		DROP	HEADING_ONLY：原定義僅章節標題，無交接封包機制。		
+C-e33b01bb4467	DROP		DROP	HEADING_ONLY：原定義僅章節標題，無路由機制。		
+C-8c1d70230f50	DROP		DROP	HEADING_ONLY：原定義僅章節標題，無 manifest／capsule 定義。		
+C-9a36210b63fb	DROP		DROP	HEADING_ONLY：原定義僅標題，無 ContextManifest 定義。		
+C-f9b3c3714140	DROP		DROP	HEADING_ONLY：原定義僅規格標題，無投影定義。		
+C-b6097b312e42	KEEP		IOEL	IN_SCOPE：直接屬於 IOEL 的不可變收斂交接契約。	ConvergenceHandoff	由 XDCS／XHDF Lead 向 FAR／domain owner 傳遞不可變 portfolio、契約與 authority ceiling 的收斂交接機制。
+C-d0b4be36577f	KEEP		KERNEL	IN_SCOPE：直接屬於 kernel 的核心 A/B 資格機制。	Core A/B Qualification	透過 ONE TQAEP 與 GRP-06 收集 CORE_QUALIFICATION_RECEIPT、且不視為最終 PASS 的核心 A/B 資格機制。
+C-d4e9bb075599	DROP		DROP	HEADING_ONLY：原定義僅封面卡標題，無卡片機制。		
+C-aece1b7e369c	DROP		DROP	PROVENANCE_ONLY：僅列 COV 編號，無 binding 定義。		
+C-693ce048c056	DROP		DROP	HEADING_ONLY：原定義僅章節標題，無 provenance 機制。		
+C-9f93d9d361a2	KEEP		IOEL	IN_SCOPE：直接屬於 IOEL 的跨文件雙軸交接機制。	Cross-DOC Handoff	以 DOC-ID 與 canonical system name 雙軸對齊的跨文件交接機制。
+C-cef741f6b473	DROP		DROP	PROVENANCE_ONLY：僅列文件與章節索引，無交接機制。		
+C-5351d97a6052	DROP		DROP	HEADING_ONLY：原定義僅條目標題，無恢復機制。		
+C-1193256525ff	KEEP		IOEL	IN_SCOPE：直接屬於 IOEL 的跨區交接機制。	Cross-Zone Handoff	跨區傳遞 Mission、Context 與 WorkOrder 的交接機制。
+C-b078aa9757da	DROP		DROP	PROVENANCE_ONLY：僅有版本、os 路徑與狀態標記，無投影契約定義。		
+C-e2342b54b874	DROP		DROP	HEADING_ONLY：原定義僅套件章節標題，無資格機制。		
+C-c310ba400b79	KEEP		CAME	IN_SCOPE：直接屬於 CAME 的記憶整合與所有權邊界。	Data Brain / Memory	直接消費既有 Session Search 與 Memory Provider，同時保留 SWOF Source／Typed Memory 正式所有權的資料腦／記憶整合邊界。
+C-6f623bf0ad20	DROP		DROP	DUPLICATE_NO_MECHANISM：僅有比例數字，無記憶概念定義。		
+C-de1a6acc5716	KEEP		PAVE	IN_SCOPE：直接屬於 PAVE 的委派授權機制。	Delegation Grant	界定 scope、nonce、expiry、revocation 與 least privilege 的委派授權，且不等同支付 mandate 或 legal mandate finality。
+C-998b80945e71	MERGE_INTO	C-de1a6acc5716	PAVE	duplicate of Delegation Grant	Delegation Grant	
+C-6d45ca38097f	DROP		DROP	HEADING_ONLY：原定義僅標題，無交接機制。		
+C-59d9bc7fe9da	DROP		DROP	PROVENANCE_ONLY：僅有 F15-02 代號，無檢查器機制。		
+C-b4a33c172e2d	DROP		DROP	OFF_TOPIC_COMMERCE：商務商戶邏輯章節標題。		
+C-426202d42615	KEEP		KERNEL	IN_SCOPE：直接屬於 kernel 的 qualification 邊界原則。	Developer Test ≠ TQAEP	開發者測試不等同 TQAEP，不得以 developer test 取代 TQAEP 資格。
+C-09c83b4ae8d1	DROP		DROP	HEADING_ONLY：原定義僅章節標題，無 manifest 機制。		
+C-667814b926b0	DROP		DROP	HEADING_ONLY：原定義僅標題，無文件識別卡機制。		
+C-5539d09361af	DROP		DROP	HEADING_ONLY：原定義僅標題，無回滾／復原機制。		
+C-62c61f2c8604	MERGE_INTO		CAME	duplicate of ComputationalCapabilityManifest	ComputationalCapabilityManifest	
+C-ad80e95659f4	DROP		DROP	HEADING_ONLY：原定義僅條目標題，無 binding 機制。		
+C-82166fd9b941	DROP		DROP	HEADING_ONLY：原定義僅章節標題，無下游交接機制。		
+C-829ba524eb6e	DROP		DROP	HEADING_ONLY：原定義僅流程標題，無 drift／requalification 機制。		
+C-1868e7f11d02	DROP		DROP	DUPLICATE_NO_MECHANISM：僅為清單詞項，未定義持久記憶機制。		
+C-a9bdb7ac7b92	DROP		DROP	OFF_TOPIC_ECOMMERCE：電商評測新聞敘述，非設計概念。		
+C-0e5e7f24df3e	DROP		DROP	HEADING_ONLY：原定義僅章節標題，無元件資格機制。		
+C-2f6158eb0837	MERGE_INTO	C-80d25909d228	KERNEL	duplicate of ECP/TQAEP	ECP/TQAEP	
+C-81787c9f6b65	DROP		DROP	HEADING_ONLY：原定義僅清單標題，無投影機制。		
+C-7c269fa49697	DROP		DROP	HEADING_ONLY：原定義僅標題，無 ECP 至 TQAEP 機制。		
+C-bff63ba9150b	DROP		DROP	HEADING_ONLY：原定義僅契約標題，無契約條款可定義。		
+C-e937ede3770f	DROP		DROP	DOC_FILENAME：原定義為 Markdown 討論檔名。		
+C-80d25909d228	KEEP		KERNEL	IN_SCOPE：直接屬於 kernel 的 execution／qualification 區分。	ECP/TQAEP	界定 ECP 為 execution、TQAEP 為 qualification 的角色區分。
+C-0dff647e313e	DROP		DROP	HEADING_ONLY：原定義僅章節標題，無 execution binding 定義。		
+C-cac66e39a2c9	DROP		DROP	DOC_FILENAME：原定義為 Markdown 藍圖檔名與雜湊中繼資料。		
+C-73836ac5f0a7	DROP		DROP	HEADING_ONLY：原定義僅清單標題，無 input/output 契約內容。		
+C-7a09b7837b4e	DROP		DROP	HEADING_ONLY：原定義僅清單詞項，無 manifest 定義。		
+C-22c8eff58701	DROP		DROP	HEADING_ONLY：原定義僅清單詞項，無 registry binding 定義。		
+C-0fce4ae2895b	KEEP		PAVE	IN_SCOPE：直接屬於 PAVE 的執行綁定契約。	EXECUTION_BINDING/1	定義 instruction、qualified runtime adapter、ModelExecutionProfile、workspace/branch、lease、sandbox/egress/secrets policy 與 checkpoint/cancel channel 的執行綁定契約。
+C-5942f5d50ff4	KEEP		PAVE	IN_SCOPE：直接屬於 PAVE 的邊緣／具身 Cell 類型。	Edge / Embodied Cell	PAVE 中用於 robot、mobile 與 factory 的邊緣／具身 Cell 類型。
+C-e270ed2e1608	DROP		DROP	HEADING_ONLY：原定義僅標題，無編輯交換機制。		
+C-fd1965cde115	DROP		DROP	HEADING_ONLY：原定義僅標題，無 EffectAttempt 機制。		
+C-f5b0cfd1b318	DROP		DROP	HEADING_ONLY：原定義僅規格標題，無 manifest 定義。		
+C-2c96a3e37bbb	KEEP		KERNEL	IN_SCOPE：直接屬於 kernel 的效率資格機制。	Efficiency Qualification	以既有 ROLE-07/SK-07 或 ONE TQAEP A/B 進行的效率資格機制。
+C-22d689013a4e	DROP		DROP	HEADING_ONLY：原定義僅清單詞項，無 session memory 定義。		
+C-e30df345b567	DROP		DROP	HEADING_ONLY：原定義僅清單詞項，無情節記憶機制。		
+C-94bcbf4341f2	KEEP		KERNEL	IN_SCOPE：直接屬於 kernel 的證據／資格分離與 SoD 設計。	Evidence / Qualification	將 DOC-10/28/44/45 分離、由 DOC-08 聚合但保留 SoD 的證據／資格治理設計。
+C-822538120b8d	KEEP		CROSS_CUTTING	IN_SCOPE：跨 IOEL 與 kernel 的證據／TQAEP 織體。	Evidence / TQAEP Fabric	串接 qualification、evidence 與 IA handoff 的證據／TQAEP 織體。
+C-d0862752e298	DROP		DROP	PROVENANCE_ONLY：僅標 DOC-10 與 REF_ONLY，無機制定義。		
+C-ea5cfc121563	DROP		DROP	GENERIC_PHRASE：僅列 literature／graph／evidence map 關鍵詞，無可重用機制。		
+C-3cfb4566b820	KEEP		IOEL	IN_SCOPE：直接屬於 IOEL 的證據交接封包機制。	Evidence Handoff	以含 subject、version、hash 與 claim limits 的 JSON envelope，按 subject/run 產生新證據封包供 DOC-04/08 消費，且 DOC-03 不寫入 verdict。
+C-f69c35cee8ee	KEEP		CAME	IN_SCOPE：直接屬於 CAME 的證據清單產生器。	Evidence Manifest Generator	產出可查驗 evidence package 的證據清單產生器。
+C-83d4f7d58ca9	DROP		DROP	HEADING_ONLY：原定義僅標題，無 provenance graph 定義。		
+C-7b977d6ee28c	DROP		DROP	HEADING_ONLY：原定義僅條目標題，無 binding 機制。		
+C-8a5b3d34ceb6	KEEP		PAVE	IN_SCOPE：直接屬於 PAVE 的證據／發布閘門。	Evidence/Release Gate	要求 G5 receipt 的 IG-14 證據／發布閘門。
+C-7023845ff81d	DROP		DROP	HEADING_ONLY：原定義僅清單詞項，無 manifest 定義。		
+C-02395e7b84ed	DROP		DROP	PROVENANCE_ONLY：僅指向 DOC-10，無機制定義。		
+C-682d3bea7e79	DROP		DROP	PROVENANCE_ONLY：僅指向 DOC-29，無 promotion 機制。		
+C-f29798c43d2a	DROP		DROP	VENDOR_NAME：Excel／CSV 為外部格式與工具名，非設計概念。		
+C-cc650fb947f3	DROP		DROP	HEADING_ONLY：原定義僅標題，無 manifest 機制。		
+C-60f3dcc6549e	DROP		DROP	HEADING_ONLY：原定義僅標題，無執行記憶機制。		
+C-26d1118f5846	DROP		DROP	GENERIC_PHRASE：泛用英文詞且原定義僅重複名稱。		
+C-b89a0856a5fd	DROP		DROP	PROVENANCE_ONLY：既有 9 項技能的遷移註記，非可重用概念。		
+C-4a6a6c24044f	DROP		DROP	HEADING_ONLY：原定義僅標題，無經驗記憶機制。		
+C-b689b4c69f54	DROP		DROP	HEADING_ONLY：原定義僅清單標題，無 interception 機制。		
+C-0e90fd9157ed	DROP		DROP	HEADING_ONLY：原定義僅案例標題，無交接機制。		
+C-763fd04c43df	KEEP		CAME	IN_SCOPE：直接屬於 CAME 的外部記憶概念。	External Memory	承接 SWNDF／ER／RAG／Experience，用於記住案例、資料、程序與證據的外部記憶。
+C-7c01fa4a6eb1	KEEP		PAVE	IN_SCOPE：直接屬於 PAVE 的外部供應者 Cell 類型。	External Provider Cell	PAVE 中使用 SaaS／cloud API 的外部供應者 Cell 類型。
+C-3ef6cce2a4f2	DROP		DROP	HEADING_ONLY：原定義僅章節標題，無 fleet 機制。		
+C-bf9ba70318d2	KEEP		PAVE	IN_SCOPE：直接屬於 PAVE 的外部發布身分概念。	External.Release	代表外部已接受之精確營運身分的發布概念。
+C-54bc262c5b39	KEEP		KERNEL	IN_SCOPE：直接屬於 kernel 的外部動作效果對帳狀態。	ExternalActionAttempted	記錄 provider 外部動作已嘗試的事件，關聯 TCA／evidence 並以 readback/reconcile 確認效果。
+C-c2e082aaa433	DROP		DROP	HEADING_ONLY：原定義僅規格標題，無交接機制。		
+C-203032c40ece	DROP		DROP	HEADING_ONLY：原定義僅標題，無投影機制。		
+C-9c607cd90fcc	DROP		DROP	HEADING_ONLY：原定義僅版本標題，無投影機制。		
+C-1487eb878845	DROP		DROP	OFF_TOPIC_CARBON：碳權／ESG 證據章節標題。		
+C-5e5152e998fe	DROP		DROP	HEADING_ONLY：原定義僅標題，無 binding 機制。		
+C-9ef6324d4878	DROP		DROP	HEADING_ONLY：僅為失敗模式標籤，無判準或處置機制。		
+C-d86b4d950f92	DROP		DROP	HEADING_ONLY：原定義僅標題，無 binding 機制。		
+C-4619ba0a49b9	KEEP		PAVE	IN_SCOPE：直接屬於 PAVE 的 FX／模擬 Cell 類型。	FX / Simulation Cell	PAVE 中承載 fire、smoke、destruction 與 cloth 模擬的 FX／模擬 Cell 類型。
+C-757d4df97e14	DROP		DROP	HEADING_ONLY：原定義僅標題，無 composition 機制。		
+C-8efd9cd3da46	DROP		DROP	HEADING_ONLY：原定義僅條目標題，無 descriptor 定義。		
+C-fdc5ef9b1443	DROP		DROP	HEADING_ONLY：原定義僅章節標題，無決策機制。		
+C-4b2062eed020	DROP		DROP	HEADING_ONLY：原定義僅標題，無 failure handoff 機制。		
+C-5b2e8ae95b94	DROP		DROP	HEADING_ONLY：原定義僅規格標題，無 envelope 機制。		
+C-79ebcd5f12c8	DROP		DROP	HEADING_ONLY：原定義僅條目標題，無矩陣內容。		
+C-c2a6ebe19571	MERGE_INTO	C-e4b8d7dff8be	IOEL	duplicate of Failure Recovery	Failure Recovery	
+C-321b71dd425b	KEEP		LAFE	IN_SCOPE：直接屬於 LAFE 的結構化失敗記錄卡。	Failure Card	針對錯誤資料、鏈上失敗或 registry mismatch 建立結構化 failure card 的失敗記錄機制。
+C-eb79c11f539d	MERGE_INTO	C-e4b8d7dff8be	IOEL	duplicate of Failure Recovery	Failure Recovery	
+C-e4b8d7dff8be	KEEP		IOEL	IN_SCOPE：直接屬於 IOEL 的失敗復原機制。	Failure Recovery	透過 session restart 與 checkpoint hydration 回復狀態的失敗復原機制。
+C-eb1f27635bd8	MERGE_INTO	C-e4b8d7dff8be	IOEL	duplicate of Failure Recovery	Failure Recovery	
+C-cef63971aa97	MERGE_INTO	C-e4b8d7dff8be	IOEL	duplicate of Failure Recovery	Failure Recovery	
+C-77e2f337d483	MERGE_INTO	C-321b71dd425b	LAFE	duplicate of Failure Card	Failure Card	
+C-436738e7dfa3	DROP		DROP	HEADING_ONLY：原定義僅章節標題，無 fallback 機制。		
+C-61f8c268435f	KEEP		PAVE	IN_SCOPE：直接屬於 PAVE 的最終發布 fail-closed 策略。	Final Release	最終發布採 FAIL-CLOSED 放行策略。
+C-ed131067743a	DROP		DROP	HEADING_ONLY：原定義僅章節標題，無 verdict 定義。		
+C-d89e63ca1066	DROP		DROP	HEADING_ONLY：原定義僅章節標題，無狀態卡機制。		
+C-b3cb28a8b36d	DROP		DROP	HEADING_ONLY：原定義僅標題，無狀態機定義。		
+C-ebae32535c1a	DROP		DROP	OFF_TOPIC_COMMERCE：碳權披薩示例流程，非可重用設計概念。		
+C-6d9809ad5938	DROP		DROP	OFF_TOPIC_CARBON：碳權形式規則，非 GENIE 設計概念。		
+C-20eeaa42e445	DROP		DROP	HEADING_ONLY：原定義僅章節標題，無 manifest 機制。		
+C-437f4a4d8255	DROP		DROP	HEADING_ONLY：原定義僅清單標題，無 capability cell 機制。		
+C-22126454b737	KEEP		PAVE	IN_SCOPE：直接屬於 PAVE 的 GENIE 任務 Cell 概念。	GENIE Cell	GENIE 中承載任務的 Cell 單元。
+C-fcbb42632459	DROP		DROP	HEADING_ONLY：原定義僅 Phase 4 標題，無 forge 機制。		
+C-363e745af04c	KEEP		GOVERNANCE	IN_SCOPE：直接屬於 GENIE 的非託管／非結算邊界原則。	GENIE 不自行 custody/settle 用戶交易本金	GENIE 不自行託管或結算用戶交易本金的邊界原則。
+C-c6763ad5f7d5	DROP		DROP	HEADING_ONLY：原定義僅章節標題，無 memory stack 機制。		
+C-6aac53acf17a	DROP		DROP	DOC_FILENAME：GENIE.md 為投影檔名，非設計概念。		
+C-013579e998b7	DROP		DROP	DOC_FILENAME：GENIE.md 投影檔案詞項，無機制定義。		
+C-15034d607bbf	DROP		DROP	PROVENANCE_ONLY：來源語句與路由中繼資料，非可定義機制。		
+C-7541bff17603	KEEP		PAVE	IN_SCOPE：直接屬於 PAVE 的通用 GPU Cell 類型。	General GPU Cell	PAVE 中用於 LLM、embeddings 與 rerank 的通用 GPU Cell 類型。
+C-247a9a439bbf	DROP		DROP	PROVENANCE_ONLY：GitHub MVP 的範圍縮減註記，非通用機制。		
+C-985512d9d92b	DROP		DROP	VENDOR_NAME：依賴 GitHub 與 GitHub Artifact Attestations 的供應商能力註記。		
+C-bc3fdc6b0d08	DROP		DROP	HEADING_ONLY：原定義僅清單詞項，無治理記憶機制。		
+C-f2083733f5ae	DROP		DROP	HEADING_ONLY：原定義僅清單詞項，無演進記憶機制。		
+C-ed82b9c7c3f8	DROP		DROP	HEADING_ONLY：原定義僅標題，無投影機制。		
+C-f78bd1cc325c	DROP		DROP	HEADING_ONLY：原定義僅清單詞項，無圖記憶機制。		
+C-de9f886e82cd	DROP		DROP	PROVENANCE_ONLY：僅列 HyperSkill R&D donor 與關鍵詞，未定義採用機制。		
+C-9d6b4c178390	KEEP		KERNEL	IN_SCOPE：直接屬於 kernel 的 TQAEP 獨立驗收機制。	H6 — TQAEP	TQAEP 的 H6 獨立驗收機制，涵蓋 normal、negative、adversarial、replay 測試，且 evaluator 不發 release。
+C-ca40b68a25f0	KEEP		PAVE	IN_SCOPE：直接屬於 PAVE 的 HPC／科學 Cell 類型。	HPC / Scientific Cell	PAVE 中用於 PDE、simulation 與 materials 的 HPC／科學 Cell 類型。
+C-f52c0af3d0a4	KEEP		IOEL	IN_SCOPE：直接屬於 IOEL 的交接產物概念。	Handoff Artifact	承載 construction content 的交接產物。
+C-c6abf37eb281	DROP		DROP	HEADING_ONLY：原定義僅標題，無契約條款。		
+C-c422ebb12264	DROP		DROP	HEADING_ONLY：原定義僅標題，無矩陣內容。		
+C-1b7b6b7ce765	DROP		DROP	HEADING_ONLY：原定義僅章節標題，無封包結構。		
+C-e4ef68f0fcc3	DROP		DROP	HEADING_ONLY：原定義僅文件標題，無 envelope 定義。		
+C-1a1799f093ce	DROP		DROP	HEADING_ONLY：原定義僅章節標題，無封包結構。		
+C-f10a8530c4fc	DROP		DROP	HEADING_ONLY：原定義僅規格標題，無 profile 定義。		
+C-374ba6b8ff34	DROP		DROP	VENDOR_NAME：Hermes 為外部工具且原定義僅文件標題。		
+C-9f22fcf92219	DROP		DROP	VENDOR_NAME：Hermes 外部產品發布連結，非設計概念。		

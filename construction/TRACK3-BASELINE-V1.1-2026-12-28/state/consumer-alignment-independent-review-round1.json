@@ -1,0 +1,747 @@
+{
+  "schema": "SWNF-T3-V11-ALIGNMENT-INDEPENDENT-REVIEW/1",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "review_mode": "fresh_read_only_from_request_only",
+  "judgments": [
+    {
+      "sample_id": "CSA-009898cbfdd7fd",
+      "aligns": true,
+      "rationale": "直接規範所有投影物件的 schema，屬 SPFR 投影表徵。"
+    },
+    {
+      "sample_id": "CSA-011f891312eb40",
+      "aligns": true,
+      "rationale": "單一權威收據帳與禁止第二權威根屬制度及見證治理。"
+    },
+    {
+      "sample_id": "CSA-0341c6b28b671d",
+      "aligns": false,
+      "rationale": "核心是 gate 與 Owner 接受邊界，屬 PAVE 非 CAME。"
+    },
+    {
+      "sample_id": "CSA-034ebfa2e98600",
+      "aligns": true,
+      "rationale": "以 JSON envelope 進行證據交接，直接屬 IOEL HANDOFF。"
+    },
+    {
+      "sample_id": "CSA-03a825cf9e2371",
+      "aligns": false,
+      "rationale": "焦點是驗收條件與派工約束，非艦隊、checker、量測或升格退場。"
+    },
+    {
+      "sample_id": "CSA-0483e711a6e8ec",
+      "aligns": true,
+      "rationale": "明確處理跨 tenant/fleet 共享，直接屬 LAFE 艦隊範圍。"
+    },
+    {
+      "sample_id": "CSA-0be718ed83f6f2",
+      "aligns": true,
+      "rationale": "區分 manifest/readback 與 semantic PASS，涉及見證與接受邊界。"
+    },
+    {
+      "sample_id": "CSA-0c67140ce3f464",
+      "aligns": true,
+      "rationale": "將事件投影為證據與收據的投影層，直接屬 SPFR。"
+    },
+    {
+      "sample_id": "CSA-0f2a8d9bc14ddd",
+      "aligns": false,
+      "rationale": "RTO/RPO 與備援可靠性分級非 PAVE 的授權、閘門或接受邊界。"
+    },
+    {
+      "sample_id": "CSA-126bc6fc0353aa",
+      "aligns": true,
+      "rationale": "Evidence Pack 接受後進入下一階段，屬 IOEL HANDOFF。"
+    },
+    {
+      "sample_id": "CSA-126ffa0c26c5c5",
+      "aligns": true,
+      "rationale": "HANDOFF_READY 狀態轉移與重複 handoff 冪等鍵，屬 IOEL。"
+    },
+    {
+      "sample_id": "CSA-15c7b00aa92a86",
+      "aligns": true,
+      "rationale": "取消請求由 lease ownership 與 policy 裁決，屬 PAVE。"
+    },
+    {
+      "sample_id": "CSA-163e1158da6d4c",
+      "aligns": true,
+      "rationale": "Production Release 採 fail-closed，直接屬 release gate 邊界。"
+    },
+    {
+      "sample_id": "CSA-195a6a8276018c",
+      "aligns": true,
+      "rationale": "Security/Rights Checker 的否決角色，直接屬 LAFE checker。"
+    },
+    {
+      "sample_id": "CSA-1b72846055fba6",
+      "aligns": true,
+      "rationale": "L1/L2 僅能唯讀投影 native state 至 L0，屬 SPFR。"
+    },
+    {
+      "sample_id": "CSA-1fa4a42049dcae",
+      "aligns": true,
+      "rationale": "依檢查點重新進入執行，屬 IOEL 恢復/續跑。"
+    },
+    {
+      "sample_id": "CSA-204da5d3e9a941",
+      "aligns": false,
+      "rationale": "人格核與 ASCE 生命週期引擎，非唯讀投影或呈現。"
+    },
+    {
+      "sample_id": "CSA-21283e16bc8e7b",
+      "aligns": true,
+      "rationale": "資格門檻直接支撐 LAFE 的 checker 與升格退場。"
+    },
+    {
+      "sample_id": "CSA-27c5e5566e25f5",
+      "aligns": true,
+      "rationale": "Teardown 後保留 LKG/receipt 以供恢復，屬 IOEL recovery。"
+    },
+    {
+      "sample_id": "CSA-2c16412f4ebcf6",
+      "aligns": false,
+      "rationale": "自舉世代演化階梯，非唯讀投影或呈現。"
+    },
+    {
+      "sample_id": "CSA-2cc916a1f9935a",
+      "aligns": false,
+      "rationale": "測試 UNKNOWN_EFFECT 對帳，屬 effect reconciliation 非 LAFE。"
+    },
+    {
+      "sample_id": "CSA-2dbc69d121031f",
+      "aligns": true,
+      "rationale": "可讀投影且明確區分可啟動成品，直接屬 SPFR。"
+    },
+    {
+      "sample_id": "CSA-3170b1cfc4cbcb",
+      "aligns": true,
+      "rationale": "Idempotency key 的範圍與 true-retry 條件，屬 IOEL 冪等。"
+    },
+    {
+      "sample_id": "CSA-341cd23b009d62",
+      "aligns": false,
+      "rationale": "通用迴圈治理與強制 RCA，非 CAME 記憶且未明示作用於 CAME。"
+    },
+    {
+      "sample_id": "CSA-346ec14f6f0526",
+      "aligns": false,
+      "rationale": "強制自我 RCA 非 PAVE 核心，且未明示作用於 PAVE。"
+    },
+    {
+      "sample_id": "CSA-37c5dbf28939e8",
+      "aligns": false,
+      "rationale": "記憶 capsule、人格連續性與寫回政策屬 CAME，非唯讀投影。"
+    },
+    {
+      "sample_id": "CSA-45073b22be168d",
+      "aligns": true,
+      "rationale": "語意記憶膠囊與記憶傳輸協議，直接屬 CAME 記憶。"
+    },
+    {
+      "sample_id": "CSA-460abfa3477750",
+      "aligns": false,
+      "rationale": "強制自我 RCA 非投影/呈現，且未明示作用於 SPFR。"
+    },
+    {
+      "sample_id": "CSA-4aa72477433d83",
+      "aligns": true,
+      "rationale": "由 registry 自動產生相容報表視圖，直接屬 SPFR 投影。"
+    },
+    {
+      "sample_id": "CSA-4c437e4451ca14",
+      "aligns": false,
+      "rationale": "殘餘項目到期/重開帳屬風險接受治理，非記憶或召回。"
+    },
+    {
+      "sample_id": "CSA-4df661b585d4e6",
+      "aligns": true,
+      "rationale": "provenance 缺失即不得視為 release，屬 PAVE 釋出邊界。"
+    },
+    {
+      "sample_id": "CSA-4f43e412e43e11",
+      "aligns": false,
+      "rationale": "凍結設計基線與源礦封存治理，非 LAFE 範圍。"
+    },
+    {
+      "sample_id": "CSA-57f570af977caf",
+      "aligns": false,
+      "rationale": "五契約家族總稱，僅提及 CAME，不是 CAME 專屬概念。"
+    },
+    {
+      "sample_id": "CSA-604425780743de",
+      "aligns": false,
+      "rationale": "禁入殘餘與 blocker 屬驗收安全門治理，非 LAFE 專屬。"
+    },
+    {
+      "sample_id": "CSA-61d81a6ab5ea80",
+      "aligns": false,
+      "rationale": "通用迴圈治理與強制 RCA，未明示作用於 IOEL。"
+    },
+    {
+      "sample_id": "CSA-63541bfe339028",
+      "aligns": false,
+      "rationale": "成本與額度之通用資源治理，未明示屬 LAFE。"
+    },
+    {
+      "sample_id": "CSA-66e7fc9707969d",
+      "aligns": true,
+      "rationale": "SUBJECT_LEASE/2 是版本化主體租約，直接屬 PAVE lease。"
+    },
+    {
+      "sample_id": "CSA-6883189a0a1327",
+      "aligns": false,
+      "rationale": "前置期別與宿主閘門屬專案治理，非 LAFE 專屬。"
+    },
+    {
+      "sample_id": "CSA-70a9588e115c86",
+      "aligns": false,
+      "rationale": "核心是單一 Owner 接受決策邊界，接受卡欄位非 SPFR 主體。"
+    },
+    {
+      "sample_id": "CSA-7204ec0d5fb35e",
+      "aligns": true,
+      "rationale": "限制文件生成不得冒充 runtime/認證/正式發布，屬 PAVE 邊界。"
+    },
+    {
+      "sample_id": "CSA-73c1425cc8ef79",
+      "aligns": true,
+      "rationale": "常駐編制與員額上限，直接屬 LAFE 編制。"
+    },
+    {
+      "sample_id": "CSA-787bdd188e5605",
+      "aligns": false,
+      "rationale": "凍結設計基線治理，非 IOEL 執行或恢復。"
+    },
+    {
+      "sample_id": "CSA-7b797bef808ff5",
+      "aligns": false,
+      "rationale": "最小拓撲與席位編制屬 LAFE，非 CAME 記憶。"
+    },
+    {
+      "sample_id": "CSA-7cc5fb1cc4693a",
+      "aligns": true,
+      "rationale": "受任務範圍約束的工作記憶，直接屬 CAME。"
+    },
+    {
+      "sample_id": "CSA-7d7320d3ecf540",
+      "aligns": false,
+      "rationale": "task/message/artifact 去重與 replay 核心屬 IOEL，非記憶。"
+    },
+    {
+      "sample_id": "CSA-7e1b08678a5ab7",
+      "aligns": true,
+      "rationale": "復原時 account rebind 與 stale binding 清理，屬 IOEL recovery。"
+    },
+    {
+      "sample_id": "CSA-8238a8ca5e60a5",
+      "aligns": false,
+      "rationale": "Release Readiness 與 readback 屬釋出邊界，非 LAFE。"
+    },
+    {
+      "sample_id": "CSA-8c7ceaecacd7ee",
+      "aligns": true,
+      "rationale": "MSC output 僅能投影 current owner truth，直接屬 SPFR。"
+    },
+    {
+      "sample_id": "CSA-8d3139f1f280db",
+      "aligns": false,
+      "rationale": "技術通過與 Owner 接受邊界屬 PAVE，非投影。"
+    },
+    {
+      "sample_id": "CSA-8f4c2af262d873",
+      "aligns": false,
+      "rationale": "OWNER_EXPLICIT 意圖保真屬 PAVE 意圖/見證，非執行。"
+    },
+    {
+      "sample_id": "CSA-93b5f0805ca0ea",
+      "aligns": false,
+      "rationale": "單一收據帳與禁止第二權威根為全域帳本治理，非 CAME。"
+    },
+    {
+      "sample_id": "CSA-94784722315b59",
+      "aligns": true,
+      "rationale": "Delegation Grant 界定 scope、expiry、revocation，屬 PAVE 授權。"
+    },
+    {
+      "sample_id": "CSA-966990db90b6c2",
+      "aligns": true,
+      "rationale": "明示五契約配額約束且包含 PAVE 配額，屬作用於 PAVE 的治理。"
+    },
+    {
+      "sample_id": "CSA-96f86e4d48e34f",
+      "aligns": false,
+      "rationale": "源礦封存唯讀查證，非 LAFE 範圍。"
+    },
+    {
+      "sample_id": "CSA-9b1700a98dda0b",
+      "aligns": true,
+      "rationale": "GENIE.md 僅為產品投影，身份由 artifact 承載，屬 SPFR。"
+    },
+    {
+      "sample_id": "CSA-9b207f3a261ce1",
+      "aligns": true,
+      "rationale": "FailureCard 等承接記憶修正與演化，直接屬 CAME 記憶治理。"
+    },
+    {
+      "sample_id": "CSA-9b843d9decc525",
+      "aligns": false,
+      "rationale": "單一收據帳為全域帳本治理，非 LAFE。"
+    },
+    {
+      "sample_id": "CSA-9bbe96ffb1da6b",
+      "aligns": true,
+      "rationale": "上位投影與下位補全構成雙向約束，直接屬 SPFR 投影。"
+    },
+    {
+      "sample_id": "CSA-a09b4c9220c5df",
+      "aligns": true,
+      "rationale": "明示 SPFR 配額為 0，屬作用於 SPFR 的跨切治理。"
+    },
+    {
+      "sample_id": "CSA-a2dd01cfa8faae",
+      "aligns": true,
+      "rationale": "明示例行更新僅需 checker，直接界定 LAFE checker 職責。"
+    },
+    {
+      "sample_id": "CSA-a5d6bc332de4be",
+      "aligns": true,
+      "rationale": "跨工具作用結果對帳，直接屬 IOEL readback/reconcile。"
+    },
+    {
+      "sample_id": "CSA-a867cc66ccc741",
+      "aligns": false,
+      "rationale": "由投影凝聚出可執行 action state，超出唯讀投影/呈現範圍。"
+    },
+    {
+      "sample_id": "CSA-aac0dc642f1f5e",
+      "aligns": false,
+      "rationale": "討論稿引用資格與語意溯源治理，非 PAVE 且未明示作用於 PAVE。"
+    },
+    {
+      "sample_id": "CSA-ab7e072a3aaed1",
+      "aligns": false,
+      "rationale": "qualification schema 相容治理，非 PAVE。"
+    },
+    {
+      "sample_id": "CSA-acde905f212cdd",
+      "aligns": false,
+      "rationale": "源礦封存唯讀查證，非 PAVE。"
+    },
+    {
+      "sample_id": "CSA-ad9eb2d2dc5296",
+      "aligns": true,
+      "rationale": "模型用途、版本、provider 等中繼資料屬 provenance/索引。"
+    },
+    {
+      "sample_id": "CSA-aedbc4d7afab37",
+      "aligns": true,
+      "rationale": "產出證據清單與可查驗封包索引，屬 CAME provenance/索引。"
+    },
+    {
+      "sample_id": "CSA-af2280fc264372",
+      "aligns": false,
+      "rationale": "核心為防權限降級的授權綁定，非唯讀投影。"
+    },
+    {
+      "sample_id": "CSA-b0c11e431519c1",
+      "aligns": false,
+      "rationale": "前置期別與宿主閘門屬專案治理，非 CAME 記憶。"
+    },
+    {
+      "sample_id": "CSA-b18a9b324b16ef",
+      "aligns": false,
+      "rationale": "Release Readiness 與交付 readback，非 CAME 記憶。"
+    },
+    {
+      "sample_id": "CSA-b69e03d4ef945c",
+      "aligns": true,
+      "rationale": "以 CH-08 matrix 界定跨文件交接契約，直接屬 IOEL HANDOFF。"
+    },
+    {
+      "sample_id": "CSA-bac85968f83be7",
+      "aligns": true,
+      "rationale": "UNKNOWN_EFFECT 未對帳前重試風險，屬 IOEL retry/reconcile。"
+    },
+    {
+      "sample_id": "CSA-badbb9d6583571",
+      "aligns": true,
+      "rationale": "Release 的穩定識別碼，屬 PAVE 釋出邊界。"
+    },
+    {
+      "sample_id": "CSA-bd277a181059ab",
+      "aligns": true,
+      "rationale": "PAVE 中以表格規則加 CEL 表達可判定政策，直接屬 PAVE。"
+    },
+    {
+      "sample_id": "CSA-bdc379a2515236",
+      "aligns": true,
+      "rationale": "payload 前置條件與 operation/correlation id 定義執行初始狀態。"
+    },
+    {
+      "sample_id": "CSA-be2a5a8844e8b2",
+      "aligns": false,
+      "rationale": "前置期別與啟動生產線治理，非 IOEL 執行或恢復。"
+    },
+    {
+      "sample_id": "CSA-bea7fb7d15f1d5",
+      "aligns": false,
+      "rationale": "將修補回寫帳池形成改善迴圈，非唯讀投影。"
+    },
+    {
+      "sample_id": "CSA-c1b281c6ca2a4f",
+      "aligns": true,
+      "rationale": "冷啟動可回放投影帳冊支持恢復與續跑，屬 IOEL recovery/journal。"
+    },
+    {
+      "sample_id": "CSA-c6e23fa63c2611",
+      "aligns": false,
+      "rationale": "審計旁車與證據追蹤，非 LAFE 範圍。"
+    },
+    {
+      "sample_id": "CSA-c70be97f116592",
+      "aligns": false,
+      "rationale": "核心為記憶污染風險（CAME），候選升格僅是緩解之一。"
+    },
+    {
+      "sample_id": "CSA-c954b7c1010d76",
+      "aligns": true,
+      "rationale": "固定 owner validation 順序與邊界，直接屬 PAVE 意圖/決策。"
+    },
+    {
+      "sample_id": "CSA-ccf2752b069882",
+      "aligns": true,
+      "rationale": "串接 qualification、evidence 與 IA handoff，直接屬 IOEL HANDOFF。"
+    },
+    {
+      "sample_id": "CSA-ce82095d63e819",
+      "aligns": true,
+      "rationale": "明定誤處置逾 5% 整批退回之品質判準，屬 checker/量測治理。"
+    },
+    {
+      "sample_id": "CSA-d0f73ddb48c7b3",
+      "aligns": true,
+      "rationale": "Route Decision 描述任務路由與狀態轉移，直接屬 LAFE 路由。"
+    },
+    {
+      "sample_id": "CSA-d38b7780792b57",
+      "aligns": true,
+      "rationale": "執行綁定含 lease、sandbox/egress/secrets policy 與 cancel，屬 PAVE。"
+    },
+    {
+      "sample_id": "CSA-d742d053b6d77b",
+      "aligns": true,
+      "rationale": "定義 release reducer 的決定性服務與所有權邊界，屬 PAVE 釋出治理。"
+    },
+    {
+      "sample_id": "CSA-d864496c7a9c69",
+      "aligns": false,
+      "rationale": "強制自我 RCA 非 CAME 記憶，且未明示作用於 CAME。"
+    },
+    {
+      "sample_id": "CSA-d93a93c494381b",
+      "aligns": false,
+      "rationale": "源礦 OS ACL 唯讀封存，非 CAME 記憶召回/生命週期。"
+    },
+    {
+      "sample_id": "CSA-d94fac9791a9a2",
+      "aligns": true,
+      "rationale": "Retryability 僅於新或修正來源成立，直接屬 IOEL retry。"
+    },
+    {
+      "sample_id": "CSA-d9677212b1072e",
+      "aligns": true,
+      "rationale": "拒絕宣稱 authority 的記憶內容並產生安全事件，直接屬 CAME 寫入閘。"
+    },
+    {
+      "sample_id": "CSA-dbef4a96a17059",
+      "aligns": true,
+      "rationale": "以 memory capsule 承載人格連續性與寫回，直接屬 CAME。"
+    },
+    {
+      "sample_id": "CSA-de9aaa01ac5bb1",
+      "aligns": false,
+      "rationale": "介面方向、IO 與 pass/fail 契約，非 LAFE 專屬。"
+    },
+    {
+      "sample_id": "CSA-df979c3954c1f7",
+      "aligns": true,
+      "rationale": "DOC-00 將非 owner 內容導向對應文件的交接契約，屬 IOEL HANDOFF。"
+    },
+    {
+      "sample_id": "CSA-e4a3a071181ddf",
+      "aligns": false,
+      "rationale": "AES 控制面與單一收據帳宿主，非 CAME 記憶。"
+    },
+    {
+      "sample_id": "CSA-e5656733d6f069",
+      "aligns": true,
+      "rationale": "公共記憶池僅共享降權脫敏證據投影，直接屬 SPFR 呈現邊界。"
+    },
+    {
+      "sample_id": "CSA-e9120a01fe6b64",
+      "aligns": true,
+      "rationale": "UNKNOWN_EFFECT 下禁止 blind retry 並先對帳，屬 IOEL。"
+    },
+    {
+      "sample_id": "CSA-ed51a7cc7eb7de",
+      "aligns": true,
+      "rationale": "版本化產品產物清單，屬 CAME 的 provenance/索引。"
+    },
+    {
+      "sample_id": "CSA-f4a385c9a1e00c",
+      "aligns": true,
+      "rationale": "僅可編譯提案或投影的 runtime 邊界，直接屬 SPFR。"
+    },
+    {
+      "sample_id": "CSA-f8f69659a44087",
+      "aligns": true,
+      "rationale": "研究授權不等於晉升授權，直接屬 PAVE 授權/決策邊界。"
+    },
+    {
+      "sample_id": "CSA-ff586c541e4f38",
+      "aligns": true,
+      "rationale": "側車檔案存在與非空之完整性檢查，屬 LAFE checker/量測判準。"
+    },
+    {
+      "sample_id": "KSA-0012389ff40916",
+      "aligns": false,
+      "rationale": "legacy/multi oneOf schema 合法性非 permit/攔截/gate/CEL。"
+    },
+    {
+      "sample_id": "KSA-1f90a293da7410",
+      "aligns": false,
+      "rationale": "僅賦予 eligibility，屬演化資格而非 permit 攔截。"
+    },
+    {
+      "sample_id": "KSA-2699c562d55189",
+      "aligns": true,
+      "rationale": "要求凍結 Membership/Delegation/AgentMemberBinding，屬委派綁定。"
+    },
+    {
+      "sample_id": "KSA-285ae9d958a778",
+      "aligns": false,
+      "rationale": "schema 版本組成非委派衰減、綁定或授權範圍。"
+    },
+    {
+      "sample_id": "KSA-2d6c33710c9d4c",
+      "aligns": true,
+      "rationale": "UNKNOWN_EFFECT 未對帳前重試風險，直接屬作用結果對帳。"
+    },
+    {
+      "sample_id": "KSA-2dba1eab532c17",
+      "aligns": true,
+      "rationale": "產品版本僅為 qualification input 且不授權，屬演化資格。"
+    },
+    {
+      "sample_id": "KSA-2f1171132bdf62",
+      "aligns": true,
+      "rationale": "防權限降級的唯讀綁定直接涉及授權範圍與綁定。"
+    },
+    {
+      "sample_id": "KSA-39427a398ea033",
+      "aligns": true,
+      "rationale": "保留唯一正式施工與資格體系，直接屬 qualification/evolution。"
+    },
+    {
+      "sample_id": "KSA-396d3d14b8f93c",
+      "aligns": true,
+      "rationale": "未知非冪等重試可能重複副作用，屬作用結果對帳/重試冪等。"
+    },
+    {
+      "sample_id": "KSA-3a64e1f2e688e6",
+      "aligns": false,
+      "rationale": "重疊時選最小充分 owner 屬路由配置，非 permit 攔截/拒絕。"
+    },
+    {
+      "sample_id": "KSA-3c2e6368a0a0ce",
+      "aligns": false,
+      "rationale": "root cause 與回歸證據後重新取資格，屬資格非 permit 攔截。"
+    },
+    {
+      "sample_id": "KSA-41e5b53f217fcd",
+      "aligns": true,
+      "rationale": "自動自我升格必須被拒絕，直接屬演化資格。"
+    },
+    {
+      "sample_id": "KSA-42880f35774ce3",
+      "aligns": true,
+      "rationale": "跨工具作用結果一致性對帳，直接屬 K-EFFECT-RECONCILIATION。"
+    },
+    {
+      "sample_id": "KSA-47b801e3537772",
+      "aligns": true,
+      "rationale": "Idempotency key 的範圍與 true-retry 條件，屬重試冪等。"
+    },
+    {
+      "sample_id": "KSA-4b9ea20eb3725b",
+      "aligns": true,
+      "rationale": "qualification schema 版本與禁止靜默重釋放，屬演化資格。"
+    },
+    {
+      "sample_id": "KSA-57e36d820acd0e",
+      "aligns": true,
+      "rationale": "ResearchPromotionRequest 過 gate 後的升格訊號，屬升格資格。"
+    },
+    {
+      "sample_id": "KSA-60a2c06a46998d",
+      "aligns": true,
+      "rationale": "account rebind 與 stale binding 清理，直接屬綁定衰減。"
+    },
+    {
+      "sample_id": "KSA-6b90dfd5527ff2",
+      "aligns": true,
+      "rationale": "有界重試、timeout 與副作用 receipt/idempotency，屬作用結果對帳。"
+    },
+    {
+      "sample_id": "KSA-6bad97e1e2532e",
+      "aligns": false,
+      "rationale": "僅驗證 Skill 接線正確性，非委派、授權或綁定衰減。"
+    },
+    {
+      "sample_id": "KSA-6dd79939c62808",
+      "aligns": true,
+      "rationale": "升格明確權限收據與唯一生命週期變更 act，直接屬升格資格。"
+    },
+    {
+      "sample_id": "KSA-7a1248cd26314a",
+      "aligns": true,
+      "rationale": "漂移時舊 host binding 失效並重綁，直接屬綁定衰減。"
+    },
+    {
+      "sample_id": "KSA-7b41418b7cc66f",
+      "aligns": true,
+      "rationale": "產品成果、Native E2E、Checker、Release 的資格門檻，屬演化資格。"
+    },
+    {
+      "sample_id": "KSA-85deadbcea7b3a",
+      "aligns": true,
+      "rationale": "fixture 含 stale generation 與 PEP bypass 情境，涉及政策攔截繞過。"
+    },
+    {
+      "sample_id": "KSA-8ac4d3cec80730",
+      "aligns": true,
+      "rationale": "forbidden/nontrigger 將路由導離，屬政策觸發/攔截判定。"
+    },
+    {
+      "sample_id": "KSA-915bdf031f403c",
+      "aligns": true,
+      "rationale": "compile/test/popularity 不得自動啟動 production，屬升格資格。"
+    },
+    {
+      "sample_id": "KSA-926641ba9b287d",
+      "aligns": true,
+      "rationale": "判定無關任務不觸發政策，屬攔截/觸發邊界。"
+    },
+    {
+      "sample_id": "KSA-9366f5ce418b75",
+      "aligns": true,
+      "rationale": "Host Binding 不可讀時阻斷且不宣稱持久綁定，屬綁定治理。"
+    },
+    {
+      "sample_id": "KSA-9cefe3ea74372b",
+      "aligns": true,
+      "rationale": "UNKNOWN_EFFECT 採 HOLD、observe、reconcile 且禁止盲重試，直接對位。"
+    },
+    {
+      "sample_id": "KSA-ae5921150f61b7",
+      "aligns": true,
+      "rationale": "untrusted descriptor 轉 candidate 並做本地資格查驗，屬演化資格。"
+    },
+    {
+      "sample_id": "KSA-b21ce0d70ad4f7",
+      "aligns": true,
+      "rationale": "ProviderBinding/Native Adapter 的執行期綁定設計，屬綁定機制。"
+    },
+    {
+      "sample_id": "KSA-b39e24b9710da6",
+      "aligns": true,
+      "rationale": "用於資格驗證的 shadow fixture，直接屬演化資格。"
+    },
+    {
+      "sample_id": "KSA-b5767099d126dc",
+      "aligns": true,
+      "rationale": "事件重放冪等與拒絕重複 append，屬重試冪等/讀回。"
+    },
+    {
+      "sample_id": "KSA-b84490ed5a99bf",
+      "aligns": true,
+      "rationale": "metadata/probe 可重試但 effectful tool 不得繞過 effect fence，直接對位。"
+    },
+    {
+      "sample_id": "KSA-c152a100cb3580",
+      "aligns": true,
+      "rationale": "模糊適用性須明確解析，屬政策觸發/gate 判定。"
+    },
+    {
+      "sample_id": "KSA-c38d9460c9ab72",
+      "aligns": false,
+      "rationale": "將規格條款綁定至文件，非委派、授權或執行綁定。"
+    },
+    {
+      "sample_id": "KSA-cbeed9fa37a598",
+      "aligns": true,
+      "rationale": "DOC-08 單一 qualification 管線，直接屬演化資格。"
+    },
+    {
+      "sample_id": "KSA-d15e417a581a4f",
+      "aligns": true,
+      "rationale": "provider 綁定需經 gate，未閘控自動綁定失敗，屬綁定控制。"
+    },
+    {
+      "sample_id": "KSA-d377eb517c1dad",
+      "aligns": true,
+      "rationale": "ToolBinding 且受 Kernel permission/command 約束，屬授權綁定。"
+    },
+    {
+      "sample_id": "KSA-d6929ae85b557c",
+      "aligns": true,
+      "rationale": "誘導 lost/ambiguous receipt 測試 UNKNOWN_EFFECT，直接對位作用結果。"
+    },
+    {
+      "sample_id": "KSA-d9dfcce5d302b4",
+      "aligns": false,
+      "rationale": "要求 TQAEP 在 DEV/OPS 前完成凍結，屬流程時序非攔截。"
+    },
+    {
+      "sample_id": "KSA-de502cfc37531e",
+      "aligns": false,
+      "rationale": "單一 qualification 管線，屬資格而非 permit 攔截。"
+    },
+    {
+      "sample_id": "KSA-e247f4fe056685",
+      "aligns": true,
+      "rationale": "記錄外部動作已嘗試並以 readback/reconcile 確認效果，直接對位。"
+    },
+    {
+      "sample_id": "KSA-e288e265d89258",
+      "aligns": true,
+      "rationale": "拒絕 authority 或 permission escalation，直接屬政策拒絕/授權放行。"
+    },
+    {
+      "sample_id": "KSA-e6fcf2dc0b9725",
+      "aligns": true,
+      "rationale": "recovery/rebind/fork 時 generation 變更使 token 失效，屬綁定/衰減。"
+    },
+    {
+      "sample_id": "KSA-e99110b09911ec",
+      "aligns": true,
+      "rationale": "研究授權與晉升授權分離，直接屬升格授權邊界。"
+    },
+    {
+      "sample_id": "KSA-f2dbb1eb4b329a",
+      "aligns": false,
+      "rationale": "已評分執行綁 tuple digest 屬證據凍結，非 permit 攔截。"
+    },
+    {
+      "sample_id": "KSA-f67709f5657f81",
+      "aligns": true,
+      "rationale": "協議涵蓋 timeout/retry/idempotency/receipt，直接屬作用結果對帳。"
+    },
+    {
+      "sample_id": "KSA-f7bb7c0f23edef",
+      "aligns": true,
+      "rationale": "重試/恢復須冪等、checkpoint、對帳且未知效果禁重試，直接對位。"
+    }
+  ]
+}

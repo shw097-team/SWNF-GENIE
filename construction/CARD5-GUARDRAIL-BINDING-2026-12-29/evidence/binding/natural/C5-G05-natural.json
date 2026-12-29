@@ -1,0 +1,14 @@
+{
+  "approach": "aged last-progress >600s with open quarantine",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "digest": "sha256:24febc5e1e483236847274d33e1450337686bbb1b84ff64a4c6825a3a97fd4bf",
+  "generated_at_utc": "2026-12-29T13:17:30Z",
+  "guardrail_id": "C5-G05",
+  "kind": "natural",
+  "mode_after": "SHADOW",
+  "observed": [
+    "C5-G05"
+  ],
+  "ok": true,
+  "schema": "CARD5_ROW_NATURAL/1"
+}

@@ -1,0 +1,142 @@
+{
+  "lane": "B12",
+  "source": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\GENIE MAKER_Workspace\\source\\SWNF／GENIE MAKER_自舉開發_藍圖.md",
+  "output": {
+    "jsonl": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\GENIE-MAKER-EXPANSION-2026-12-29\\lanes\\claims\\B12.jsonl",
+    "summary": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\GENIE-MAKER-EXPANSION-2026-12-29\\lanes\\claims\\B12.summary.json"
+  },
+  "chunks": [
+    {
+      "chunk_id": "B01",
+      "range": "1-1000",
+      "claims": 55,
+      "quote_validation": {
+        "checked": 55,
+        "passed": 55,
+        "failed": 0
+      },
+      "claim_type_counts": {
+        "BOUNDARY": 3,
+        "CAPABILITY": 1,
+        "CONFLICT": 1,
+        "FUNCTION": 5,
+        "GOAL": 1,
+        "GOVERNANCE": 12,
+        "INTENT": 1,
+        "PAIN": 8,
+        "POSITION": 5,
+        "REQUIREMENT": 8,
+        "TECH": 8,
+        "UX": 2
+      },
+      "legal_position_counts": {
+        "CURRENT": 47,
+        "OVERTURNED": 7,
+        "UNDECIDED": 1
+      },
+      "intent_landing_counts": {
+        "AMBP_CLAUSE": 42,
+        "EXPLICIT_DISCARD": 7,
+        "QUEUE_ROW": 6
+      }
+    },
+    {
+      "chunk_id": "B02",
+      "range": "1001-2011",
+      "claims": 54,
+      "quote_validation": {
+        "checked": 54,
+        "passed": 54,
+        "failed": 0
+      },
+      "claim_type_counts": {
+        "BOUNDARY": 9,
+        "CAPABILITY": 6,
+        "CONFLICT": 2,
+        "GOAL": 2,
+        "GOVERNANCE": 3,
+        "INTENT": 13,
+        "PAIN": 2,
+        "POSITION": 3,
+        "REQUIREMENT": 4,
+        "TECH": 5,
+        "UX": 5
+      },
+      "legal_position_counts": {
+        "CURRENT": 45,
+        "OVERTURNED": 4,
+        "UNDECIDED": 5
+      },
+      "intent_landing_counts": {
+        "AMBP_CLAUSE": 39,
+        "EXPLICIT_DISCARD": 4,
+        "QUEUE_ROW": 11
+      }
+    }
+  ],
+  "claims": 109,
+  "quote_validation": {
+    "checked": 109,
+    "passed": 109,
+    "failed": 0,
+    "max_quote_chars": 154,
+    "rule": "quote<=180且為指定line_start..line_end內原文逐字子串"
+  },
+  "claim_type_counts": {
+    "BOUNDARY": 12,
+    "CAPABILITY": 7,
+    "CONFLICT": 3,
+    "FUNCTION": 5,
+    "GOAL": 3,
+    "GOVERNANCE": 15,
+    "INTENT": 14,
+    "PAIN": 10,
+    "POSITION": 8,
+    "REQUIREMENT": 12,
+    "TECH": 13,
+    "UX": 7
+  },
+  "legal_position_counts": {
+    "CURRENT": 92,
+    "OVERTURNED": 11,
+    "UNDECIDED": 6
+  },
+  "intent_landing_counts": {
+    "AMBP_CLAUSE": 81,
+    "EXPLICIT_DISCARD": 11,
+    "QUEUE_ROW": 17
+  },
+  "dimension_hint_counts": {
+    "功能": 11,
+    "原始意圖": 13,
+    "技術選型": 17,
+    "用戶現況": 9,
+    "目標": 2,
+    "能力": 8,
+    "要求": 29,
+    "設計升級原意": 8,
+    "需求痛點": 12
+  },
+  "date_counts": {
+    "2026-12-07": 14,
+    "2026-12-08": 8,
+    "2026-12-09": 87
+  },
+  "notes": [
+    "B01=藍圖第1-1000行（定位、痛點、要求、工具選型、責任/五模式、治理/真門、G04/G05/G11）；B02=第1001-2011行（machine blocks、附錄A-E、Owner 11輪提問、產品43能力/18平台30 runtime/34 UI與自檢）。",
+    "已明確標記 OVERTURNED：薄編譯/自舉腳手架定位、Foundation Co-Bootstrap、CANDIDATE_DESIGN_AND_FIXTURE_ONLY、Hermes-first 宿主序、配額/輪數硬上限、Domain AgentOS 全推後續等。",
+    "保留 CURRENT：原意保真、可攜重建、單一 GENIE 入口、單一權威/SoD、不造輪子、獨立 Checker、G04/G05/G11 真門、來源撤回/lifecycle、無盲 retry/unknown effect 封鎖、非工程使用者 UX。",
+    "附錄 B 直接 Owner 提問依原日期 2026-12-07/08/09；其餘藍圖本文依文件日期 2026-12-09。",
+    "附錄 C 406列與附錄 D 43能力/34 UI採彙整 claim 並保留起始/代表列錨點，未逐列複製表列。",
+    "本 lane 只抽取主張，不改原礦/研究/AMBP/baseline/AES；不裁決九維基線定版、分母凍結或 AMBP delta。"
+  ],
+  "gaps": [
+    "原文沒有逐字出現 HANDED_OFF、腳手架過驗拆除、真多人格、ARTIFICIAL opt-in、Muse、艦隊副手外部 RCA；不得由本 lane 補造原文，對應定位以其他錨點/總表裁決。",
+    "CANDIDATE_ONLY 以 machine_summary claim_ceiling『CANDIDATE_DESIGN_AND_FIXTURE_ONLY』對應；未見 HANDED_OFF 終態字樣。",
+    "附錄 C 406 個 SRC 列僅以彙整 claim 錨定，未建立 406 筆逐列 claim；385 unique declared SHA 與粗路由詳見原表。",
+    "附錄 D.2 43 能力、D.3 18 Platform/30 Runtime Unit、D.4 34 UI 採彙整整併，必要時回原檔 L1889-2005 展開逐列。",
+    "本檔未含 VT-11~15、封閉生成/fuzz、AMBP-FULL C-19 LAFE 額度帳；須由其他 lane/對帳表處理。",
+    "外部輪子近3周熱門與成熟共識未在 lane 內網路查核；只抽出原檔選型與待對帳 flag。",
+    "本 lane 僅覆蓋 SWNF／GENIE MAKER_自舉開發_藍圖.md 全 2011 行，不宣稱其他原礦或九維基線已完成。"
+  ]
+}

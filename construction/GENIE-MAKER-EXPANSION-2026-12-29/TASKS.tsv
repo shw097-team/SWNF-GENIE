@@ -1,0 +1,18 @@
+task_id	phase	task	depends_on	status	evidence
+T00	P00	設置 Goal/Plan/TASKS/TASK-LIST 與寫入邊界		DONE	GOAL.md;PLAN.md;TASKS.tsv;TASK-LIST.md
+T01	P00	CKRS brief 與 JIT 動態 DAG 初始化	T00	DONE	research/ckrs-run/brief.json;research/ckrs-run/jit-state.json
+T02	P01	原礦三檔 100% 切塊派工與主張抽取	T01	DONE	lanes/claims/*;baseline/EXTRACTION-COVERAGE.tsv
+T03	P01	研究三包索引對帳（不逐字重抽）與 Muse 附錄核對	T01	DONE	lanes/research-index/*;baseline/MUSE-APPENDIX-RECONCILIATION.md
+T04	P02	四方對帳、衝突裁決、未裁決殘餘	T02,T03	DONE	baseline/CLAIM-LEDGER.tsv;baseline/CONFLICT-ADJUDICATION.tsv
+T05	P03	九維基線 v1 與意圖落點三選一	T04	DONE	baseline/NINE-DIM-BASELINE-v1.md;baseline/NINE-DIM-BASELINE-v1.json
+T06	P03	封存舊礦三態清單與 AMBP-FULL 勘誤	T04	DONE	baseline/OLD-MINE-DISPOSITION.tsv;baseline/AMBP-FULL-ERRATA.md
+T07	P04	分母對帳凍結：66+VT5+2、withdrawn 外計	T05	DONE	ledger/DENOMINATOR-FREEZE.tsv;ledger/QUEUE-ROW-ADJUDICATION.tsv
+T08	P04	逐列現行 subject 重判、38/29 重判與孤兒清零	T07	DONE	ledger/SUBJECT-RECLASSIFICATION.md;ledger/ORPHAN-ROWS.tsv
+T09	P04	相依圖、fix_shape 補實、分批序、時程重估	T07,T08	DONE	ledger/DEPENDENCY-GRAPH.*;ledger/FIX-SHAPE-AMENDMENTS.tsv;ledger/BATCH-SEQUENCE.tsv
+T10	P05	反向缺口登記與 1/15 預登記	T07,T08	DONE	ledger/REVERSE-GAP-REGISTER.tsv;ledger/EXPIRY-PREREGISTRATION.tsv
+T11	P05	delta AMBP 與外部輪子選型	T05,T09	DONE	delta/AMBP-DELTA-v0.1.md;delta/EXTERNAL-WHEEL-SELECTION.md
+T12	P06	飽和檢查、5% 錨點抽核、第二席審查至 blocking=0	T05,T11	DONE	baseline/SATURATION-LOG.md;evidence/SPOTCHECK-5PCT.*;review/SECOND-SEAT-REVIEW.*
+T13	P06	CKRS report-audit、ledger-summary、manifest 驗證	T11,T12	DONE	research/ckrs-run/report-audit.json;research/ckrs-run/delivery-manifest.json
+T14	P07	最終打包、殘餘照帳與 Owner 接受呈請	T13	DONE	FINAL-REPORT.md;OWNER-ACCEPTANCE-REQUEST.md;MANIFEST.json
+T15	P08	併入 Owner Supplemental：查核門 D-17、卡44介面 D-18、基線 2 條、殘餘	T11	DONE	baseline/NINE-DIM-BASELINE-v1.json;delta/AMBP-DELTA-v0.1.md;RESIDUAL-REGISTER.tsv
+T16	P08	全量主張重核銷基線 50 條/74 列/AMBP 對照、更新 digest、5% 抽核	T12,T15	DONE	baseline/BASELINE-CLAIM-RECONCILIATION.tsv;evidence/FULL-RECHECK.json

@@ -1,0 +1,11 @@
+{
+  "bound_at_utc": "2026-12-29T13:35:26Z",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "digest": "sha256:b827359e8d9ab43881a9fcfb5f814aa31097bc884b56353844f40257587bd591",
+  "goal_id": "G-T3-BASELINE-ACTIVATION-2026-12-29",
+  "mission": "t3-baseline-v11-consumption-closure-full",
+  "native_goal_no_token_budget": true,
+  "orchestration": "JIT x HARNESS x LOOP x dynamic DAG; native subagents; no loop cap; RCA every unsettled cycle",
+  "plan_id": "P-T3-BASELINE-ACTIVATION-R1",
+  "schema": "T3BA-GOAL-PLAN-SETUP/1"
+}

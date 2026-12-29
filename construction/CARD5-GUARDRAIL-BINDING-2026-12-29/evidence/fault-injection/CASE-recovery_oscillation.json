@@ -1,0 +1,35 @@
+{
+  "case": "recovery_oscillation",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "digest": "sha256:c2aabcf471263a1ceaeb474203c077e22f3eeb212909edfc314b54e162f4f40b",
+  "enable_gate": {
+    "case": "recovery_oscillation",
+    "eligible_now": false,
+    "fail_closed": true,
+    "full_enforce_enabled": false,
+    "mode_after": "CANARY",
+    "note": "activation gate rejected or errored; no FULL state",
+    "ok": true,
+    "phase": "enable_gate",
+    "status_counts": {
+      "error": 0,
+      "fail": 2,
+      "pass": 27,
+      "skip": 0,
+      "warn": 0
+    }
+  },
+  "generated_at_utc": "2026-12-29T12:22:09Z",
+  "ok": true,
+  "runtime": {
+    "case": "recovery_oscillation",
+    "enabled_before": "FULL",
+    "fail_safe": true,
+    "full_enforce_enabled": false,
+    "mode_after": "PETITION",
+    "ok": true,
+    "phase": "runtime",
+    "third_recovery_result": "OSCILLATION_LIMIT_EXCEEDED"
+  },
+  "schema": "CARD5_FAULT_INJECTION_CASE/1"
+}

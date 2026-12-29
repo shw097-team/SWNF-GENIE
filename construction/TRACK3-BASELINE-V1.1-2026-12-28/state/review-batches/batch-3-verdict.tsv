@@ -1,0 +1,184 @@
+concept_id	verdict	merge_into	category	reason	clean_name	clean_definition
+C-003edee18225	DROP		DROP	OFF_TOPIC_MEDIA — High-VRAM Media Cell 僅為 video／image／multimodal 的媒體製作分類，屬影視垂直材料。		
+C-eaf105dcc037	KEEP		KERNEL	KERNEL_MECHANISM — 定義 host binding 不可讀時的封閉狀態。	Host Binding Unreadable	主機綁定不可讀時，於 session bootstrap 階段標記為 BLOCKED_EXTERNAL，且不成立 persistent-bound claim。
+C-3c9583a61512	DROP		DROP	HEADING_ONLY — 僅章節標題「### Hub handoff」。		
+C-7ca7c350fcc3	DROP		DROP	TABLE_ROW_ONLY — 表格僅記狀態 NOT_EXECUTED，未定義 Human Release 的機制。		
+C-736e65e341d3	KEEP		PAVE	CORE_RELEASE_RULE — 明確規定 Human/Release gate 位於最後且禁止作者端自授 production acceptance。	Human/Release Gate Last	人類／發布閘門必須位於最後，任何本地作者端文件皆不得自行授予正式量產驗收。
+C-35e42717e581	DROP		DROP	HEADING_ONLY — 僅章節標題「I. Supply chain / release」。		
+C-f67e88c20ee7	DROP		DROP	HEADING_ONLY — 僅標題「IExplorerCommand」，且屬 Windows shell 介面名稱。		
+C-dadd985815f2	MERGE_INTO	C-976028818417	IOEL	duplicate of Idempotency / Replay — 同義「Idempotency / retry」變體，整併至定義較完整者。	Idempotency / Replay	
+C-06c6e0c7149d	MERGE_INTO	C-976028818417	IOEL	duplicate of Idempotency / Replay — 同一概念的重放語意，整併至定義較完整者。	Idempotency / Replay	
+C-a628659239c1	KEEP		IOEL	CORE_EFFECT_MECHANISM — 定義 Idempotency key 作為 correlation 與 true-retry 條件的約束。	Idempotency Key	Idempotency key 是本地用來 correlation 的鍵；只有當 provider profile 已證明 key 的 scope、retention 與 duplicate semantics 時，才能把它當作 true-retry 條件，且其推導至少綁定 logical_effect_id + commit_gen。
+C-976028818417	KEEP		IOEL	CORE_EFFECT_MECHANISM — 定義 idempotency／replay 的遠端去重、observation 重建與 provenance 保留規則。	Idempotency / Replay	task／message／artifact 按 remote id + generation 去重；stream／resubscribe 只重建 remote observation，cancel／completion race 兩者皆保留 provenance，且不把 cancel ACK 解讀成 rollback。
+C-ce1250400a03	MERGE_INTO	C-a628659239c1	IOEL	duplicate of Idempotency Key — 大小寫／駝峰變體，整併至正本。	Idempotency Key	
+C-2216c818e2ba	DROP		DROP	HEADING_ONLY — 僅標題「### Identity binding」。		
+C-0b3f39e18cf1	DROP		DROP	HEADING_ONLY — 僅章節標題「## Implementation Acceleration」。		
+C-91619f469971	DROP		DROP	HEADING_ONLY — 僅章節標題「## 7. Incident / Recovery Team」。		
+C-ada0bfbde15b	DROP		DROP	HEADING_ONLY — 僅章節標題「6. Incident Recovery」。		
+C-ea522e8be14a	DROP		DROP	SLOGAN_ONLY — 定義僅有口號「Independent Acceptance ≠ Release」，未提供機制。		
+C-3bfea8369591	DROP		DROP	HEADING_ONLY — 僅章節標題「### 3. Independent Checker」。		
+C-9468f148506b	KEEP		LAFE	CORE_ASSURANCE_GATE — 定義 independent checker 缺席時僅能 candidate-only、不得 qualify／release。	Independent Checker Absent	當 independent checker 缺席時，僅能維持 candidate-only，不得進入 qualify／release。
+C-b2f73b4729b1	DROP		DROP	HEADING_ONLY — 僅標題「5. Independent Qualification」。		
+C-59f8b847793c	DROP		DROP	HEADING_ONLY — 僅章節標題「# 1. Inputs Manifest｜輸入清單與定位證明」。		
+C-e1d6013f7086	DROP		DROP	DUPLICATE_NO_MECHANISM — 僅為 Intent Preservation Card 的別名與升級註記，無自身機制定義。		
+C-866e55cd8d40	DROP		DROP	HEADING_ONLY — 僅標題「1. Intent Preservation Card」。		
+C-d8ac81165c75	DROP		DROP	HEADING_ONLY — 僅標題「Interaction Immune Memory」。		
+C-481436e6da85	DROP		DROP	HEADING_ONLY — 僅章節標題「TOOL-DOC08-20｜Kill Switch / Watchdog」。		
+C-2e1ee719e4c0	DROP		DROP	VENDOR_NAME — 內容為 MoonshotAI Kimi Code 的外部 release 連結與 donor 註記。		
+C-183f419ffa6c	DROP		DROP	HEADING_ONLY — 僅標題「WF-MEM-03｜Knowledge Promotion」。		
+C-a65f7ba0ad20	DROP		DROP	OFF_TOPIC_MEDIA — Layout / World Cell 僅為 graybox／scene／asset placement 的影視製作分類。		
+C-ed339d0bfa6e	MERGE_INTO	C-5eb04a8f4c0c	CROSS_CUTTING	duplicate of License / Provenance — 僅空格與大小寫變體，整併至有實質規則的正本。	License / Provenance	
+C-5eb04a8f4c0c	KEEP		CROSS_CUTTING	PROVENANCE_RULE — 明確規定 unresolved license 會阻擋採用。	License / Provenance	未解決的授權（unresolved license）會阻擋採用（blocks adoption）。
+C-4a86df515d3e	DROP		DROP	OFF_TOPIC_MEDIA — Lighting / LookDev Cell 僅為燈光、材質、表面的影視製作分類。		
+C-71767893a908	DROP		DROP	BRAND_SLOGAN — 「Little Companion｜你／我們一起學」為品牌口號，無設計機制。		
+C-25b0b629d1be	DROP		DROP	HEADING_ONLY — 僅標題「TECH-MEM-07｜LycheeMemory」，且 LycheeMemory 為外部記憶工具名稱。		
+C-5e61e3de87bd	DROP		DROP	DOC_FILENAME — MANIFEST.md 為檔案名稱，非可重用設計概念。		
+C-580290d83690	DROP		DROP	DOC_FILENAME — 僅檔名標題「MANIFEST.yaml」。		
+C-67cb19787f11	DROP		DROP	HEADING_ONLY — 僅標題「TECH-R2-037｜MCP server manifest」。		
+C-b1eb7ce92c75	DROP		DROP	HEADING_ONLY — 僅標題「TOOL-DOC13-13｜MCP server manifests」。		
+C-5823c9a6fd5d	DROP		DROP	HEADING_ONLY — 僅標題「HER-SPEC-P0-05｜MCPAdapterContract」。		
+C-15cfdbd96aad	DROP		DROP	OFF_TOPIC_CARBON — MRV Evidence Manifest 僅有標題，且屬碳權 MRV 垂直材料。		
+C-cc4fd4049dbf	DROP		DROP	AMBIGUOUS_ACRONYM — MSC／ECP／TQAEP 為多縮寫並列，無單一清楚語意。		
+C-8b6fb5f66808	DROP		DROP	HEADING_ONLY — 僅標題「7 MachineWorkflowProjection」。		
+C-bbf6110cc8b6	DROP		DROP	SLOGAN_ONLY — 僅口號式「19. Maker ≠ Checker；」，未提供機制。		
+C-6b246d5b0a27	DROP		DROP	SLOGAN_ONLY — 僅口號式「16. Maker ≠ independent Checker。」，未提供機制。		
+C-d72c0fb3edda	DROP		DROP	VENDOR_NAME — 內容為 mattpocock/skills 外部 release 清單與 donor 註記。		
+C-d6dc785ec177	DROP		DROP	GENERIC_PHRASE — Meme-native public projection 僅為定位口號，未定義投影機制。		
+C-bafbdd89fcb2	MERGE_INTO	C-24a0ae3192bf	CAME	duplicate of Memory（記憶） — 泛稱 Memory 與熟語正本同義，整併至有實質定義者。	Memory（記憶）	
+C-0dc6418ec684	DROP		DROP	HEADING_ONLY — 僅章節標題「6.3 Memory & Continuity OS」。		
+C-1cbc28fb96a2	DROP		DROP	HEADING_ONLY — 僅章節標題「Memory / Context」。		
+C-9a30926b3552	DROP		DROP	TABLE_ROW_ONLY — 僅表格列「Memory / Data Brain | DOC-10」，無語意定義。		
+C-0f5b81586e6d	DROP		DROP	GENERIC_PHRASE — Memory Axis 僅有修辭問句與關聯詞列表，無明確機制。		
+C-864d452ae565	DROP		DROP	NOISE_PROVENANCE — 原文為 SRC-AUDIT 等來源片段與表格殘片，無 Memory Capsule 定義。		
+C-445cb17936de	DROP		DROP	HEADING_ONLY — 僅章節標題「Memory Commit Ledger」。		
+C-5823f33bbfc5	DROP		DROP	HEADING_ONLY — 僅標題「Memory Contract」。		
+C-7ff3414adb54	KEEP		CAME	CORE_MEMORY_MECHANISM — 定義以 classifier 與 rule engine 控制記憶讀寫的閘門。	Memory Gate	記憶閘門（Memory Gate）透過 classifier 與 rule engine 控制記憶的讀取與寫入。
+C-2ff430be95bd	DROP		DROP	HEADING_ONLY — 僅標題「DOC-11｜Memory Governance」。		
+C-27209ff12871	KEEP		CAME	CORE_MEMORY_GOVERNANCE — 定義 memory scope／TTL／recall／withdraw／promotion request 權責與不得自行升格。	Memory Governor	Memory Governor 管理記憶的 scope、TTL、recall、withdraw 與 promotion request，且不自行升格為 canonical knowledge。
+C-61dbf80323af	DROP		DROP	TABLE_ROW_ONLY — 僅有「Memory OS | Managed Domain Provider」標籤，未定義機制。		
+C-a21c3dec8dbf	KEEP		CAME	CORE_MEMORY_OBJECT — 定義帶 schema 與 lifecycle metadata 的治理單元。	Memory Object	Memory Object 是帶有 schema 與 lifecycle metadata 的記憶治理單元，不是裸文本。
+C-8e8302e0337c	KEEP		CAME	CORE_MEMORY_THREAT — 定義以 provenance、ACL 與候選升格限制正式狀態污染。	Memory Poisoning	Memory Poisoning 是記憶遭污染而影響正式狀態的風險，透過 provenance、ACL 與候選升格機制加以限制。
+C-32142cbb9740	DROP		DROP	DUPLICATE_NO_MECHANISM — 與 Memory Poisoning 重疊，但原文僅有「降低」而無機制。		
+C-e08a1d75d55d	KEEP		CAME	CORE_MEMORY_INTERFACE — 定義 SWNDF 記憶介面；複數與 camelCase 同義變體併入。	Memory Provider	Memory Provider 是 SWNDF 的記憶介面，提供可復用的記憶與檢索能力。
+C-38cf4d89d165	DROP		DROP	HEADING_ONLY — 僅標題「3.2 Memory Record」。		
+C-d589ca826ca9	DROP		DROP	HEADING_ONLY — 僅標題「Memory Stack」。		
+C-ee4985f38f93	DROP		DROP	HEADING_ONLY — 僅標題「1. Memory Store」。		
+C-81dc0c556524	DROP		DROP	TABLE_ROW_ONLY — 僅有「N 軸 MemoryCapsule / Evolution Vault」片段，語意不完整。		
+C-8003a74094e1	KEEP		CAME	CORE_MEMORY_SECURITY — 定義 authority 非 NONE 的 memory authority claim 必須拒絕並產生 security event。	Memory Authority Claim	當記憶內容宣稱的 authority 不是 NONE 時，必須拒絕並產生 security event。
+C-753f700bdb95	DROP		DROP	TABLE_HEADER_ONLY — 僅為表格欄位標頭（內容、Canonical?、Owner/write rule、Retention），非概念定義。		
+C-133bf99e2aa4	DROP		DROP	DONOR_MAPPING — 內容為 SelfMem／MemSkill 等 R&D donor 與 MemoryPolicy learning 註記，無機制。		
+C-d28d3711f4e0	DROP		DROP	HEADING_ONLY — 僅標題「1 Memory policy」。		
+C-9cd39058e08e	MERGE_INTO	C-e08a1d75d55d	CAME	duplicate of Memory Provider — 複數同義變體，整併至有介面定義的正本。	Memory Provider	
+C-84e51106e411	KEEP		CAME	CORE_MEMORY_SCOPE — 定義 task／session／local profile 範圍與長期記憶由 Memory owner 管理。	Memory Scope	Memory scope 涵蓋 task／session／local profile memory，長期記憶須由 Memory owner 管理。
+C-4836d521a256	DROP		DROP	VENDOR_NAME — 僅列 Mem0、Letta、Graphiti 等外部 provider 名單。		
+C-f072a1a2048b	DROP		DROP	HEADING_ONLY — 僅標題「7.3 Memory taxonomy」。		
+C-76039d367544	DROP		DROP	HEADING_ONLY — 僅標題「4.5 Memory write admission」。		
+C-24a0ae3192bf	KEEP		CAME	CORE_MEMORY_MODEL — 定義經治理、可追溯、可撤回的語義記憶及 ledger／lineage 支撐。	Memory（記憶）	Memory（記憶）只保存經治理、可追溯、可撤回的語義記憶，並以 memory ledger 與 lineage 為支撐。
+C-13e6ca1309bf	DROP		DROP	NOISE_PROVENANCE — 原文為 SRC-AUDIT 等來源片段與表格殘片，無 Memory-Teleport Gate 定義。		
+C-c30e1aaadb23	DROP		DROP	HEADING_ONLY — 僅標題「KT-WF-12｜Memory-to-Action」。		
+C-653ed4e15ef2	KEEP		CAME	CORE_MEMORY_SECURITY — 定義外部文本被當 instruction／truth 的污染風險與 taint／fallback 控制。	Memory/RAG 污染	Memory/RAG 污染指外部文本被當作 instruction 或 truth 的風險，以 taint 與 direct source fallback 控制。
+C-ab42cfbf3d1c	DROP		DROP	HEADING_ONLY — 僅標題「MemoryCandidate」。		
+C-23700563d08f	DROP		DROP	VENDOR_NAME — MemoryOS 為外部記憶系統 donor 名稱與簡介，非 SWNF 設計概念。		
+C-ec7376e8b011	DROP		DROP	HEADING_ONLY — 僅標題「SPEC-007｜MemoryPolicy」。		
+C-d1ea22e506e6	MERGE_INTO	C-e08a1d75d55d	CAME	duplicate of Memory Provider — camelCase 同義變體，整併至正本。	Memory Provider	
+C-e1ec5ef2e7e4	DROP		DROP	HEADING_ONLY — 僅標題「MemoryRecord」。		
+C-0e2742b0478f	DROP		DROP	LEGACY_NOTE — 僅標示 MemoryStack lineage 為 retained legacy 與 persistent memory transaction／isolation 片段，非可重用概念。		
+C-b71ee70571c6	DROP		DROP	DOC_FILENAME — Memory_Stack_v2.0 為版本化文件／套件名稱，非設計概念。		
+C-34c1443605b3	DROP		DROP	DOC_FILENAME — Memory_Stack_v2.0_AAA 為文件變體／主軸註記，非可重用概念。		
+C-eefc09032a47	DROP		DROP	DOC_FILENAME — Memory_Stack_v2.0_DDD 為來源文件涵蓋主題與 SOURCE_DERIVED metadata。		
+C-b68b1edde2f3	DROP		DROP	DOC_FILENAME — Memory_Stack_v2.0_EEE 為來源文件章節保護 metadata。		
+C-2889202294e8	DROP		DROP	NO_MECHANISM — Mesh Memory Protocol 僅稱其「很有代表性」，未提供可定義機制。		
+C-c5a0fa35f583	DROP		DROP	HEADING_ONLY — 僅章節標題「0. Metadata / Cover Card」。		
+C-d7692b4c82ad	DROP		DROP	HEADING_ONLY — 僅標題「7. Method/Provider provenance」。		
+C-d983aafa9cf5	KEEP		PAVE	CORE_SELECTION_OBJECT — 定義輸入 SBB 的 method／tool／provider 候選。	MethodProviderCandidate	MethodProviderCandidate 是 Technology/Method Loop 中輸入 SBB 的 method／tool／provider 候選，candidate 即 selected provider。
+C-1b0c614f0ab7	KEEP		CROSS_CUTTING	CORE_PROVENANCE_METADATA — 定義 Model Manifest 記錄的用途、版本、輸入、輸出、provider 與限制。	Model Manifest	內建的 Model Manifest 記錄模型用途、版本、輸入、輸出、provider 與限制。
+C-98abfc5e49ba	DROP		DROP	DOC_REFERENCE_ONLY — 僅「Model qualification | DOC-28」文件指標，無定義。		
+C-217539d005f8	DROP		DROP	DOC_REFERENCE_ONLY — 僅「model/workload qualification | DOC-28」文件指標，無定義。		
+C-ef757effab1a	DROP		DROP	TYPE_ALIAS_ONLY — 僅將 ModelQualification 指向 ComputationalCapabilityQualificationProfile，未定義機制。		
+C-89a41e7ccc7f	DROP		DROP	HEADING_ONLY — 僅標題「43｜Multi-Agent Handoff」。		
+C-4037d704ba99	DROP		DROP	PROVENANCE_ONLY — 僅為 GRP-07_BUILDER_KNOWLEDGE.md 的 NORMATIVE projection 來源盤點列。		
+C-67378390908a	DROP		DROP	PROVENANCE_ONLY — 僅為 SWOF_TQAEP_SKILLS_PLUGIN_v2.0 文件包的 NORMATIVE qualification 來源盤點列。		
+C-d5a7debd5f56	DROP		DROP	HEADING_ONLY — 僅章節標題「Need-family projection」。		
+C-a302922e2b7c	DROP		DROP	HEADING_ONLY — 僅標題「4.5 Neighborhood qualification」。		
+C-a3e1868ef3f2	DROP		DROP	OFF_TOPIC_MEDIA — Neural Rendering Cell 僅列 Seedance／Wan／H3／LTX 等影視生成工具。		
+C-2b50d3c42cba	DROP		DROP	OFF_TOPIC_CARBON — No Carbon overclaim 僅表格值 YES，且屬碳權聲明垂直材料。		
+C-8177c9fccdfa	KEEP		GOVERNANCE	CORE_PROMOTION_RULE — 明確禁止 compile／test／popularity 直接啟動 production。	No Auto-Promotion	No auto-promotion：compile、test 或 popularity 絕不直接啟動 production。
+C-58fbdd31704f	KEEP		PAVE	CORE_OVERCLAIM_RULE — 明確定義文件生成不等於 runtime、certification、production 或 replacement。	No Overclaim	No overclaim 要求：本文件生成不等於 runtime、provider certification、production 或 replacement。
+C-d4f8b191ce6d	DROP		DROP	OFF_TOPIC_NARRATIVE — 原文為 TCA 林區封條與地緣政治之敘事，非可重用的 No-Overclaim 機制定義。		
+C-c7cd0aa7f0d6	DROP		DROP	HEADING_ONLY — 僅標題「LAW-CONV-05｜ONE ECP / ONE TQAEP」。		
+C-b7512dcaf618	DROP		DROP	HEADING_ONLY — 僅標題「8. ONE TQAEP」。		
+C-ce7f30b120fc	DROP		DROP	TABLE_ROW_ONLY — 僅工作流代號與 Campaign A/B 標籤，無定義。		
+C-34c196df48a1	DROP		DROP	OFF_TOPIC_COMMERCE — OPC Merchant GENIEArtifact 屬商務／電商材料且僅有標題。		
+C-0bc02ea53c7e	DROP		DROP	HEADING_ONLY — 僅標題「13.4 OSTeamBindingContract」。		
+C-4d68f941a7a7	KEEP		KERNEL	KERNEL_MECHANISM — 定義舊 host binding 遇 digest drift 時 INVALIDATE_ON_DRIFT 並 remount／readback。	Old Host Binding	Old host binding 在 plugin、profile 或 policy digest 發生漂移時不可重用，必須 INVALIDATE_ON_DRIFT 並執行 remount／readback。
+C-274bf84ef2bd	DROP		DROP	VENDOR_NAME — OpenRecall 為外部記憶工具名稱，且僅有標題。		
+C-4534783894e2	DROP		DROP	VENDOR_NAME — OpenSSF／Scorecard 為外部評分工具與 intake signal，非 SWNF 設計概念。		
+C-1f7417134c6f	DROP		DROP	VENDOR_NAME — 僅外部工具標題「OBS-022｜OpenSSF Scorecard」。		
+C-15caff3e4d74	DROP		DROP	VENDOR_NAME — 內容為 OpenSSF Scorecard／SCM 外部指引與 GitHub Actions 硬化建議。		
+C-2a37d98c12c4	DROP		DROP	NO_MECHANISM — 僅將 operational qualification 對應 TQAEP Campaign B，未定義機制。		
+C-de2e81d207aa	KEEP		IOEL	CORE_HANDOFF — 定義將非 owner 範圍交給對應 DOC 並保留 locator 與原因，不是刪除。	Owner Handoff	Owner Handoff 把非 owner 範圍交給對應 DOC，同時保留 locator 與原因，並非刪除。
+C-94ad19b72853	KEEP		LAFE	CORE_ROLE_MODEL — 定義 local Mission／domain owner 與 independent checker 角色。	Owner/Checker	Owner／checker 包含 local Mission／domain owner 與 independent checker 兩類角色。
+C-75cd24240bcd	DROP		DROP	HEADING_ONLY — 僅標題「OBJ-OwnerBinding｜OwnerBinding」。		
+C-c3ce043529a9	DROP		DROP	HEADING_ONLY — 僅標題「P0：繼續 SQLite/FTS5」，屬工具選型標題。		
+C-5f99a992ea5d	DROP		DROP	OFF_TOPIC_CARBON — 僅標題「D20-CH-05｜P2 Carbon」，屬碳權垂直材料。		
+C-42be987a2392	DROP		DROP	PROVENANCE_ONLY — 內容僅為文件來源清單與錨點，無 P2E Handoff 定義。		
+C-157812b40c3e	DROP		DROP	VENDOR_NAME — 內容為 Cedar 與歷史 PD09 是否成為第二套 PDP 的工具取捨註記。		
+C-a6476824971f	DROP		DROP	NO_MECHANISM — 僅一句「OPA 不得成為 PEP」，無 PEP 定義或機制。		
+C-65761bfe4fed	DROP		DROP	AMBIGUOUS_ACRONYM — PI／PD／ECP／TQAEP 為多縮寫並列，無單一清楚語意。		
+C-2c308b2e6020	KEEP		IOEL	CORE_STATE_MACHINE — 定義 PRE_CONVERGING→HANDOFF_READY 的收斂條件、HOLD 狀態與重複 handoff 鍵。	PRE_CONVERGING → HANDOFF_READY	當 ConvergenceContract、receiver 與 authority ceiling 均已解決，狀態由 PRE_CONVERGING 進入 HANDOFF_READY；否則為 HOLD_RECEIVER／HOLD_CONTRACT，重複 handoff 須使用相同 digest 與 idempotency key。
+C-85a24bf14d79	KEEP		SPFR	CORE_PROJECTION_SURFACE — 定義 GENIE 下涵蓋 Inbox／Activity／Search／Context 的產品投影 UX。	PUAF Product Projection	PUAF Product Projection 是 GENIE 下涵蓋 Inbox、Activity、Search 與 Context 的產品投影 UX。
+C-d7e2b3727ae1	DROP		DROP	HEADING_ONLY — 僅標題「4.6 PUAF Projection & Sync Plane」。		
+C-5a5d90b7c50d	DROP		DROP	HEADING_ONLY — 僅標題「25.1 Package manifest」。		
+C-ca6e13268da4	DROP		DROP	HEADING_ONLY — 僅標題「AC-22｜PackageManifest」。		
+C-ceb249b0276c	KEEP		LAFE	CORE_EVOLUTION_CANDIDATE — 定義候選經 replay evaluator 判定至 MECHANISM_CHECKED／REJECTED 及 recipe 門檻。	PatternClusterCandidate	PatternClusterCandidate 經 evolution analyzer 與 replay evaluator 評估，狀態由 CANDIDATE 轉為 MECHANISM_CHECKED 或 REJECTED；缺乏足夠獨立案例時不得形成 recipe。
+C-83fb8b475ae8	DROP		DROP	HEADING_ONLY — 僅標題「SPEC-D12-04｜PermissionGrant」。		
+C-d576615bad0f	DROP		DROP	HEADING_ONLY — 僅標題「Persistent binding rule」。		
+C-63c79648761c	DROP		DROP	DEFINITION_MISMATCH — 原文定義談 ToolGrant 與 CapabilityRef，未定義 PersonaProjection。		
+C-7fefbbc9c8df	DROP		DROP	HEADING_ONLY — 僅標題「6.2 Phase cards」。		
+C-65dfc239ef14	DROP		DROP	HEADING_ONLY — 僅標題「3. PluginManifest」。		
+C-a45a3fa9abf2	DROP		DROP	HEADING_ONLY — 僅標題「Portable derived manifest」。		
+C-4917cd572cf7	DROP		DROP	HEADING_ONLY — 僅標題「18.4 Post-release observation」。		
+C-c0335d17773a	DROP		DROP	HEADING_ONLY — 僅標題「Pre-Dev handoff」。		
+C-04a287ba3a5b	KEEP		IOEL	CORE_HANDOFF_ARTIFACT — 定義 PreDevHandoffPacket 的套件控制／保證來源、DOC consumers 與交接資訊。	PreDevHandoffPacket	PreDevHandoffPacket 是 package control／assurance 推導出的產物，宣告 DOC consumers，承載 source、version、schema、provider 等資訊，用於從 DESIGN 到 future executable 的交接。
+C-08f159e5d634	KEEP		CAME	CORE_MEMORY_TYPE — 定義偏好記憶的內容範圍與隱私同意邊界。	Preference Memory	Preference Memory 保存使用者偏好、風格、禁止事項與個人化規則，並需要隱私與同意邊界。
+C-85768066c486	DROP		DROP	HEADING_ONLY — 僅標題「Preserve — release blocking」。		
+C-1fe33ba180e8	DROP		DROP	HEADING_ONLY — 僅標題「6. Private / Sensitive Memory」。		
+C-eb60c505abb3	DROP		DROP	HEADING_ONLY — 僅標題「5. Procedural memory」。		
+C-94e551e0781f	DROP		DROP	HEADING_ONLY — 僅標題「6 ProceduralProjection」。		
+C-74173cd0ce05	DROP		DROP	HEADING_ONLY — 僅標題「8 Product Projection」。		
+C-72aed39aede0	DROP		DROP	OFF_TOPIC_COMMERCE — Product/Commercial 為 JTBD→Pilot→Pricing→Revenue→KHS 之商務／營利材料。		
+C-0d7c015d6bb9	KEEP		PAVE	CORE_RELEASE_POLICY — 定義 Production Release 採 FAIL-CLOSED。	Production Release	Production Release 採 FAIL-CLOSED：失敗時預設封閉、不予放行。
+C-65b9fbb093be	MERGE_INTO	C-0d7c015d6bb9	PAVE	duplicate of Production Release — 全形斜線變體，整併至正本。	Production Release	
+C-590a718723a4	DROP		DROP	HEADING_ONLY — 僅標題「2 Profile Binding」。		
+C-e0944fb60a28	KEEP		CAME	CORE_MEMORY_TYPE — 定義專案、研究與家庭事項記憶並關聯 Node 服務 task-bound agent software。	Project Memory	Project Memory 保存具體專案、研究與家庭事項，關聯相關 Node，並服務 task-bound agent software。
+C-00311f7135b7	DROP		DROP	HEADING_ONLY — 僅標題「16 Projection」。		
+C-d79169d4dee7	DROP		DROP	HEADING_ONLY — 僅標題「10.1 Projection boundary」。		
+C-55f53630acba	DROP		DROP	HEADING_ONLY — 僅標題「Projection Capsule」。		
+C-5127610b1fa9	MERGE_INTO	C-7b1c05e34298	SPFR	duplicate of ProjectionContract — 空格變體，整併至有實質定義的正本。	ProjectionContract	
+C-42aac1b93c37	DROP		DROP	HEADING_ONLY — 僅標題「10 Projection Delta」。		
+C-881ef8f34163	DROP		DROP	HEADING_ONLY — 僅標題「Phase 3｜Projection Ledger」。		
+C-31c65ff99df9	DROP		DROP	HEADING_ONLY — 僅標題「3. Projection Ledger Pool」。		
+C-88f1141be136	DROP		DROP	HEADING_ONLY — 僅標題「0 Projection Metadata」。		
+C-fee63d4f49de	DROP		DROP	HEADING_ONLY — 僅標題「Projection Parity」。		
+C-645c6527fbb1	DROP		DROP	HEADING_ONLY — 僅標題「8.3 Projection lifecycle」。		
+C-7b1c05e34298	KEEP		SPFR	CORE_PROJECTION_CONTRACT — 定義將 RAG／UI／cache／model context 限制為 derived view 的契約。	ProjectionContract	ProjectionContract 讓 RAG、UI、cache 與 model context 從一開始就被限制為 derived view。
+C-7ee87310f794	DROP		DROP	HEADING_ONLY — 僅標題「ProjectionLedger」。		
+C-28ce4e795e69	DROP		DROP	HEADING_ONLY — 僅標題「KT-IMP-SPEC-06A｜ProjectionMaintenanceCycle」。		
+C-ba9623238a9a	DROP		DROP	HEADING_ONLY — 僅標題「SPEC-05｜ProjectionReadbackContract」。		
+C-fcf8d35d1a7a	DROP		DROP	HEADING_ONLY — 僅標題「Promotion」。		
+C-acfab0834443	DROP		DROP	HEADING_ONLY — 僅標題「4 Promotion / Exit」。		
+C-a24ee91fea33	KEEP		GOVERNANCE	CORE_AUTHORITY_RULE — 定義 promotion authority 的核准範圍、禁止自批與 Owner 高風險權責。	Promotion Authority	Promotion Authority 涵蓋正式 release／rollback 與 active agreement／extension approval，由 designated owner 核准；不得以自己施工結果自批，高風險或新憲法事項循既有 Change／Promotion 由 Owner 處理。
+C-7ef96b3d1947	DROP		DROP	HEADING_ONLY — 僅標題「5. Promotion ladder」。		
+C-d749166a18ce	KEEP		GOVERNANCE	CORE_AUTHORITY_RECEIPT — 將 PromotionDecision 定義為明確的權限收據。	PromotionDecision	PromotionDecision 是升格的明確權限收據（explicit authority receipt）。
+C-bb875c3fd0c4	KEEP		LAFE	CORE_PROMOTION_MECHANISM — 定義 PromotionReducer 負責候選升格判定。	PromotionReducer	PromotionReducer 執行候選升格判定。
+C-60516e0884b6	DROP		DROP	DOC_REFERENCE_ONLY — 僅「Promotion／Release | DOC-45」文件指標，無定義。		
+C-66be1871f521	DROP		DROP	HEADING_ONLY — 僅標題「4.5 Promotion／Release／Rollback」。		
+C-23a0d396609d	DROP		DROP	OFF_TOPIC_CARBON — 原文為 NFT、歐盟綠色聲明指令與減碳效益之 TCA-8A 敘事，非通用 provenance 定義。		
+C-cca6ca9d3468	DROP		DROP	HEADING_ONLY — 僅標題「SPEC-D13-02｜ProvenanceRecord」。		
+C-73d564b88e0f	KEEP		KERNEL	KERNEL_MECHANISM — 定義原生能力與 SWNF 語意的精確映射；ProviderBinding 駝峰變體併入。	Provider Binding	Provider Binding 是原生能力與 SWNF 語意之間的精確映射。
+C-ad20af250825	DROP		DROP	HEADING_ONLY — 僅片段「6. provider qualification；」。		
+C-305229723d0a	MERGE_INTO	C-73d564b88e0f	KERNEL	duplicate of Provider Binding — 駝峰拼寫變體，整併至正本。	Provider Binding	
+C-2bf471787fa9	KEEP		KERNEL	KERNEL_MECHANISM — 定義供 Harness／session／ops 使用的 ProviderBindingRef 及未經 gate 自動綁定的失敗條件。	ProviderBindingRef	ProviderBindingRef 對應 ROLE-PROV-001／DOC-02，供 Harness／session／ops 使用；runtime 未經 gate 的自動綁定會使 binding 失敗。
+C-cc1396788b80	KEEP		KERNEL	KERNEL_MECHANISM — 定義 ProviderBindingState 的 UNBOUND／PILOT／QUALIFIED／DISABLED／EXITED 狀態集。	ProviderBindingState	ProviderBindingState 是外部 provider binding 的狀態，包含 UNBOUND、PILOT、QUALIFIED、DISABLED 與 EXITED。
+C-ae56dae07a92	DROP		DROP	HEADING_ONLY — 僅標題「ProviderClass Registry」。		
+C-b84ea630964b	DROP		DROP	HEADING_ONLY — 僅標題「Public Projection」。		

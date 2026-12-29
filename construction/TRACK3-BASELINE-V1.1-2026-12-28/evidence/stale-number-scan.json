@@ -1,0 +1,29 @@
+{
+  "schema": "SWNF-T3-V11-STALE-NUMBER-SCAN/1",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "files_scanned": [
+    "governance/CHANGE-CLASSIFICATION.tsv",
+    "governance/DISCUSSION-DRAFT-NO-STANDING.md",
+    "governance/FLYWHEEL-INTERFACE.md",
+    "governance/PROOF-STRENGTH-MATRIX.tsv",
+    "governance/VERSION-GOVERNANCE.md",
+    "governance/namespace-carryover.tsv",
+    "interfaces/FLYWHEEL.md",
+    "interfaces/INTERFACE-REGISTER.md",
+    "interfaces/S3.md",
+    "interfaces/TRACK1.md",
+    "interfaces/TRACK2.md"
+  ],
+  "patterns": [
+    "195有效收養",
+    "stale_effective_304",
+    "stale_effective_300",
+    "追溯195/195",
+    "注入11/11",
+    "alias91",
+    "stale_alias_88",
+    "stale_alias_86"
+  ],
+  "hits": [],
+  "ok": true
+}

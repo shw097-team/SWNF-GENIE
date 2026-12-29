@@ -1,0 +1,12 @@
+{
+  "chain_ok": true,
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "interval_seconds": 60,
+  "mode": "COMPOSITE_SHADOW",
+  "observation_digest": "sha256:2f229f3b2e0b3354fc76216cdb474727d0287d104a717064cf38c7f2ecbded3a",
+  "observed_tasks": 7,
+  "pid": 31236,
+  "schema": "TRACK1-S2-HEARTBEAT/1",
+  "sequence": 6,
+  "ts_utc": "2026-12-29T12:45:11.462Z"
+}

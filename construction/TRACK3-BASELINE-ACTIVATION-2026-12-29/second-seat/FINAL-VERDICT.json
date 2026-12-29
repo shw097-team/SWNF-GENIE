@@ -1,0 +1,15 @@
+{
+  "blocking_count": 0,
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "digest": "sha256:aed18aa5982cd5ed1a1849b610e71303884043d9b4fbee94d2ca7afb545c3f00",
+  "generated_at_utc": "2026-12-29T14:49:52Z",
+  "major_count": 0,
+  "minor_count": 3,
+  "note": "Pointer only; independent reviewer's round verdict bytes preserved unchanged.",
+  "reviewed_subject_digest": "sha256:b224f067d4c862bf2a406cdd334fdcf5c29b21f93ca5a1a63565685da1095a82",
+  "same_model_bounded": true,
+  "schema": "T3BA-SECOND-SEAT-FINAL-POINTER/1",
+  "source_round_file": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK3-BASELINE-ACTIVATION-2026-12-29\\second-seat\\round-2\\VERDICT.json",
+  "source_round_sha256": "4f57ec369fb46ab3c4a044a5b9f494b542a595c2260b12d29eae521583a57f7c",
+  "verdict": "PASS"
+}

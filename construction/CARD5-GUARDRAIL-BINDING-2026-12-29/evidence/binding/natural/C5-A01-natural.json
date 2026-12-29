@@ -1,0 +1,19 @@
+{
+  "approach": "execute live snapshot evaluator with actual source files",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "decision_id": "D-AB6046EC9BA49534",
+  "detail": {
+    "clean_real_n": 116,
+    "confirmed_false_blocks": 0,
+    "synthetic_excluded_count": 184,
+    "target": 300
+  },
+  "digest": "sha256:96f087bb8a68719cea431fd612abad5cb0b47572b396553e454b03745df00beb",
+  "generated_at_utc": "2026-12-29T13:17:14Z",
+  "guardrail_id": "C5-A01",
+  "kind": "natural",
+  "mode_after": "CANARY",
+  "observed": "fail",
+  "ok": true,
+  "schema": "CARD5_ROW_NATURAL/1"
+}

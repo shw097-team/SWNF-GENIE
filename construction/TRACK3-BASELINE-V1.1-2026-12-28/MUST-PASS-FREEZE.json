@@ -1,0 +1,64 @@
+{
+  "schema": "SWNF-T3-V11-MUST-PASS-FREEZE/1",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "goal_id": "G-SWNF-T3-BASELINE-V1.1-2026-12-28",
+  "plan_id": "P-T3-BASELINE-V1.1-R1",
+  "frozen_at_local": "2026-12-28T23:44:15+08:00",
+  "change_policy": "ADD_ONLY_STRENGTHEN_NEVER_DELETE_AFTER_FREEZE",
+  "sample_shortfall_rule": "RECORD_UNKNOWN_NOT_PASS",
+  "quality_gate": {
+    "misdisposition_threshold": 0.05,
+    "action": "WHOLE_BATCH_REJECT_RCA_FIX_REDRAW",
+    "not_a_quota": true
+  },
+  "must_pass": [
+    {
+      "id": "a",
+      "criterion": "checker 變異鑑別力證明",
+      "minimum": "消費者對調、敗者變體收養、定義張冠李戴、同義變體重複收養、舊口徑混入 5 類注入須全抓；未證前抽查 UNKNOWN",
+      "task": "T3V11-02"
+    },
+    {
+      "id": "b",
+      "criterion": "分層誤處置率",
+      "minimum": "收養／假陰性／檔案／敗者負測分開報，各層 n 與 effective n 分列，不混母體；>5% 整批退回",
+      "task": "T3V11-03"
+    },
+    {
+      "id": "c",
+      "criterion": "變體殘留抽查過門",
+      "minimum": "同義/大小寫/符號/中英變體聚簇後殘留抽查；alias 回正；有效收養數重報",
+      "task": "T3V11-05"
+    },
+    {
+      "id": "d",
+      "criterion": "基線追溯覆蓋",
+      "minimum": "每條收養概念入文或明示排除理由；16 衝突與 20 格全覆蓋；每主張有 concept_id＋定位＋版本 digest",
+      "task": "T3V11-07"
+    },
+    {
+      "id": "e",
+      "criterion": "矛盾掃描＋盲答可用性測試",
+      "minimum": "新讀者只靠 v1.1 可答設計題；矛盾掃描須有真實題集與判定；不足記 UNKNOWN",
+      "task": "T3V11-07"
+    },
+    {
+      "id": "f",
+      "criterion": "漂移執法面注入測試",
+      "minimum": "直引源礦、封存別名、舊口徑、基線外概念等注入全擋；provenance 通道留痕",
+      "task": "T3V11-08"
+    },
+    {
+      "id": "g",
+      "criterion": "D 三查＋全表規則掃描＋定位驗證回歸",
+      "minimum": "法位標記、分母鎖定、邊界雜湊重跑；全表規則掃描 0 違規；抽查定位逐筆對 raw 0 失配",
+      "task": "T3V11-12"
+    },
+    {
+      "id": "h",
+      "criterion": "第二席複核 v1.1",
+      "minimum": "獨立 fresh 第二席唯讀複核 v1.1 本體與證據；未過不得呈報 Owner 接受",
+      "task": "T3V11-13"
+    }
+  ]
+}

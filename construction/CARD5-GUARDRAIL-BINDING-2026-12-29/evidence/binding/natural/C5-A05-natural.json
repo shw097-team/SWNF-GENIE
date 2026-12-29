@@ -1,0 +1,18 @@
+{
+  "approach": "execute live snapshot evaluator with actual source files",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "decision_id": "D-83A7849A25C26B4C",
+  "detail": {
+    "digest_match": true,
+    "pinned": "sha256:8ac7523580a7201a72c79c9095ba105ae9e8ca4eeaf1cee2e343c202684c6f0e",
+    "recomputed": "sha256:8ac7523580a7201a72c79c9095ba105ae9e8ca4eeaf1cee2e343c202684c6f0e"
+  },
+  "digest": "sha256:79d851b943330ad62a6b51781c1786842b6853b8f3ffd454c67b8b182b7f0ec3",
+  "generated_at_utc": "2026-12-29T13:17:18Z",
+  "guardrail_id": "C5-A05",
+  "kind": "natural",
+  "mode_after": "CANARY",
+  "observed": "pass",
+  "ok": true,
+  "schema": "CARD5_ROW_NATURAL/1"
+}

@@ -1,0 +1,591 @@
+{
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "digest": "sha256:d3ce846282208527c07dcca0b6a21ac8f41f1d569897e3e2f93d4ccc18fe6031",
+  "instructions": "Independent reviewer must judge each pair: CONFLICT or NO_CONFLICT_IN_CURRENT_BASELINE, with one-sentence substantive reason grounded in cited text/definitions; do not inherit ranked_template_verdict.",
+  "n": 30,
+  "sample": [
+    {
+      "baseline_lines": [],
+      "candidate_id": "CF2-077",
+      "concept_a": "C11-38db17825c56",
+      "concept_b": "C11-ebaef6367682",
+      "context": [],
+      "definition_a": "Read-Only Anti-Downgrade Binding：read-only anti-downgrade binding；不是新 tool registry；identity／disposition／current truth 仍由 GRP-05 canonical writer 掌握。",
+      "definition_b": "Binding 是依目前條件選擇適合實作供應者的綁定機制。",
+      "definition_hits": 1,
+      "name_a": "Read-Only Anti-Downgrade Binding",
+      "name_b": "Binding",
+      "ranked_template_verdict": "ADJUDICATED_CONTEXT_DIFFERENCE_DEFINITION_SCOPE"
+    },
+    {
+      "baseline_lines": [],
+      "candidate_id": "CF2-189",
+      "concept_a": "C11-93b03991996f",
+      "concept_b": "C11-bc2924b86707",
+      "context": [],
+      "definition_a": "Memory Object 是帶有 schema 與 lifecycle metadata 的記憶治理單元,不是裸文本。",
+      "definition_b": "記憶治理：以 FailureCard、KnowledgeNote、SkillPatchProposal 與 MemoryPatchProposal 承接記憶修正與演化提議的治理機制。",
+      "definition_hits": 1,
+      "name_a": "Memory Object",
+      "name_b": "記憶治理",
+      "ranked_template_verdict": "ADJUDICATED_CONTEXT_DIFFERENCE_DEFINITION_SCOPE"
+    },
+    {
+      "baseline_lines": [],
+      "candidate_id": "CF2-208",
+      "concept_a": "C11-d2675b9a72a4",
+      "concept_b": "C11-f5057b14a6e6",
+      "context": [],
+      "definition_a": "Grant 是 K0/Bridge Authorization 的授權授予機制。",
+      "definition_b": "Does Not Self-Grant（不得自我授予）：does not self-grant this state；becomes eligible only after a fresh independent substantive audit verifies all post-repair gates。",
+      "definition_hits": 1,
+      "name_a": "Grant",
+      "name_b": "Does Not Self-Grant(不得自我授予)",
+      "ranked_template_verdict": "ADJUDICATED_CONTEXT_DIFFERENCE_DEFINITION_SCOPE"
+    },
+    {
+      "baseline_lines": [],
+      "candidate_id": "CF2-210",
+      "concept_a": "C11-d3552ec714cb",
+      "concept_b": "C11-ebaef6367682",
+      "context": [],
+      "definition_a": "PromotionDecision 是升格的明確權限收據（explicit authority receipt），也是 DOC-13 capability promotion 唯一可改 lifecycle 的 authority act；它不是 Gate，也不是 RuntimeBinding。",
+      "definition_b": "Binding 是依目前條件選擇適合實作供應者的綁定機制。",
+      "definition_hits": 1,
+      "name_a": "PromotionDecision",
+      "name_b": "Binding",
+      "ranked_template_verdict": "ADJUDICATED_CONTEXT_DIFFERENCE_DEFINITION_SCOPE"
+    },
+    {
+      "baseline_lines": [
+        244
+      ],
+      "candidate_id": "CF2-188",
+      "concept_a": "C11-90ef945c09af",
+      "concept_b": "C11-f9480ff32d1b",
+      "context": [
+        {
+          "line": 244,
+          "text": "LAFE 擁有編制名冊、供應登記與執行路由、派工路由、checker／RCA 觸發、findings 四分法、退場量測；不擁有記憶／政策／監控備份選型。邊界見 [C11-f9480ff32d1b|PACK40:119-123|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-8fec6f3afae4|PACK40:251|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-670144599eec|PACK40:221|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-7e0cad7753a8|PACK40:139|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]。**常駐部件口徑**：總量 ≤4、一期 3；按件預算不挪用，超額在本件內砍舊換新；「一常駐+按需 checker＋紙面備援＋DSH 槽」是編制口徑而非 15–25 並發。見 [C11-8fec6f3afae4|PACK40:251|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-50403b96a2f3|PACK40:129-137|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-670144599eec|PACK40:221|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-7e0cad7753a8|PACK40:139|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]。Checker 獨立性與勞動：[C11-42825cb273e4|L0-000309:344|baseline-v1.1|v1:sha256:73"
+        }
+      ],
+      "definition_a": "Agent Card 是 untrusted remote descriptor；可轉為 Passport candidate；依 JCS/JWS if present、issuer／endpoint／local qualification 查驗。",
+      "definition_b": "LAFE（Ledger-governed Agent Fleet Execution）：手面；編制名冊、供應登記與執行路由、派工路由、checker／RCA 觸發、findings 四分法、退場量測；不擁有記憶／政策／監控備份選型；受帳本管轄非擁有帳本。",
+      "definition_hits": 0,
+      "name_a": "Agent Card",
+      "name_b": "LAFE",
+      "ranked_template_verdict": "ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE"
+    },
+    {
+      "baseline_lines": [
+        323
+      ],
+      "candidate_id": "CF2-079",
+      "concept_a": "C11-41e17ee1e27f",
+      "concept_b": "C11-e6a86e87c280",
+      "context": [
+        {
+          "line": 323,
+          "text": "| 效應對帳（K-EFFECT-RECONCILIATION） | SPFR | **PARTIAL** | SPFR 僅作投影：State 投影只把 L1/L2 native state 投影到 L0，不反向定義 L0；任何 MSC output 只能投影 current owner truth；Read-Only Projection 不得成為寫入權威；SPFR 不持憑證、不判定、不存真相。；來源：research 39 §三 接口契約 / 40 §五 / Gen1 MODULE-CONTRACT.md | [C11-807cde4f6787|L0-000355:7282-7294|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] [C11-022800e65ecc|L0-006685:116|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] [C11-41e17ee1e27f|L0-000351:14752|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] [C11-e6a86e87c280|L0-000389:24831|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] [C11-f48f5a897b01|PACK40:119-123|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] |"
+        }
+      ],
+      "definition_a": "任何 MSC output 只能投影 current owner truth,不得建立第二 authority 或 runtime。",
+      "definition_b": "Projection Stale（投影陳舊）：投影 stale 時須 invalidate／refresh；不得把 stale rights 當作 authorization；並 rebuild projection。",
+      "definition_hits": 0,
+      "name_a": "Output 只能投影",
+      "name_b": "Projection Stale(投影陳舊)",
+      "ranked_template_verdict": "ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE"
+    },
+    {
+      "baseline_lines": [
+        330
+      ],
+      "candidate_id": "CF2-062",
+      "concept_a": "C11-33df26858201",
+      "concept_b": "C11-eae8f8414719",
+      "context": [
+        {
+          "line": 330,
+          "text": "| Permit 攔截（K-PERMIT-INTERCEPTION） | IOEL | **PARTIAL** | IOEL 的執行受 EXECUTION_BINDING/1 約束（instruction、lease、sandbox/egress/secrets policy、checkpoint／取消通道）；Attempt 是單調遞增的本機嘗試編號；Idempotency/Replay 依 remote id + generation 去重；Protocol 介面契約涵蓋 version negotiation、identity/auth、timeout/retry/idempotency、error mapping 與 receipt。；來源：research 39 §三 接口契約 / 40 §五 / Gen1 MODULE-CONTRACT.md | [C11-e6b39929acba|L0-000359:15085|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] [C11-33df26858201|L0-003094:8365|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] [C11-eae8f8414719|L0-006220:890|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] [C11-cab1603c9c38|L0-006869:1540|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] |"
+        }
+      ],
+      "definition_a": "Attempt 是單調遞增的本機嘗試編號（monotonic local attempt number）。",
+      "definition_b": "Idempotency / Replay：task/message/artifact 按 remote id + generation 去重;stream/resubscribe 只重建 remote observation,cancel/completion race 兩者皆保留 provenance,且不把 cancel ACK 解讀成 rollback。",
+      "definition_hits": 0,
+      "name_a": "Attempt",
+      "name_b": "Idempotency / Replay",
+      "ranked_template_verdict": "ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE"
+    },
+    {
+      "baseline_lines": [
+        325
+      ],
+      "candidate_id": "CF2-209",
+      "concept_a": "C11-d3552ec714cb",
+      "concept_b": "C11-d90edfeee1c3",
+      "context": [
+        {
+          "line": 325,
+          "text": "| 演化資格（K-EVOLUTION-ELIGIBILITY） | IOEL | **PARTIAL** | CROSS_SESSION_HANDOFF/2 定義跨工作階段交接契約；Handoff Artifact 承載 construction content；Producer/Consumer Initial State 具 schema/authority precondition；PromotionDecision 是唯一可改 lifecycle 的 authority receipt，不是 Gate 或 RuntimeBinding。；來源：research 39 §三 接口契約 / 40 §五 / Gen1 MODULE-CONTRACT.md | [C11-d90edfeee1c3|L0-000359:158|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] [C11-f0bf6476e8e6|L0-003068:7175|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] [C11-05f11665cd43|L0-007149:3121|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] [C11-d3552ec714cb|L0-007150:1086|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] |"
+        }
+      ],
+      "definition_a": "PromotionDecision 是升格的明確權限收據（explicit authority receipt），也是 DOC-13 capability promotion 唯一可改 lifecycle 的 authority act；它不是 Gate，也不是 RuntimeBinding。",
+      "definition_b": "CROSS_SESSION_HANDOFF/2：BP-03／BP-06 的跨工作階段交接契約以 os://command 執行並採 ACTIVE_WITH_OWNER_REMAP 狀態。",
+      "definition_hits": 0,
+      "name_a": "PromotionDecision",
+      "name_b": "CROSS_SESSION_HANDOFF/2",
+      "ranked_template_verdict": "ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE"
+    },
+    {
+      "baseline_lines": [
+        269
+      ],
+      "candidate_id": "CF2-119",
+      "concept_a": "C11-60cf407d0594",
+      "concept_b": "C11-ad071470b634",
+      "context": [
+        {
+          "line": 269,
+          "text": "Kernel 四機制不是第五套系統，而是跨五件的治理語意：[C11-ebaef6367682|L0-000275:1800|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-8e146f4be426|L0-000310:4631|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-ad071470b634|L0-000385:14058|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-60cf407d0594|L0-000275:133|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]。四機制與五契約的 20 格完整對位見下表，狀態保持 v1 的 DIRECT 9／PARTIAL 8／N/A 3；每格理由回溯 39/40 與 Gen1 MODULE-CONTRACT，並以 v1.1 概念引用作證。"
+        }
+      ],
+      "definition_a": "將 Kernel 責任收斂於 Host-neutral Semantic Core、Authority、Mission、ONE ECP、ONE TQAEP 等共同契約。",
+      "definition_b": "Qualification Requirements 是產品成果、Native E2E、Checker 與 Release 必須滿足的資格門檻。",
+      "definition_hits": 0,
+      "name_a": "共同契約",
+      "name_b": "Qualification Requirements",
+      "ranked_template_verdict": "ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE"
+    },
+    {
+      "baseline_lines": [
+        17
+      ],
+      "candidate_id": "CF2-122",
+      "concept_a": "C11-6240fe406d42",
+      "concept_b": "C11-a4bede565bd1",
+      "context": [
+        {
+          "line": 17,
+          "text": "SWNF GENIE 是單一 control plane 的五個面，不是五套系統；共用一本收據帳、一份意圖卡格式、一條派工邊、一個政策判定面。禁止第二權威根與第二 scheduler。五件家族口徑見 [C11-749cbd945dd1|PACK40:119-123|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]，實體邊界見 [C11-6240fe406d42|PACK40:119-123|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-a4bede565bd1|PACK40:119-123|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-cdb87f897d9b|PACK40:119-123|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-f48f5a897b01|PACK40:119-123|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-f9480ff32d1b|PACK40:119-123|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]；帳本宿主見 [C11-f8ed5c4e15ba|PACK40:125|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]。"
+        }
+      ],
+      "definition_a": "PAVE（Paved-path Authorization with Verifiable Evidence）：制度面；擁有意圖卡、共同可行見證與型別化拒絕、政策判定面、lease、完成四態語意（ERC／分母凍結／缺陷字典序）、NO_DEAL 放鬆階梯、晉升門；不施工、不存記憶、不呈現，掛派工邊＋記憶邊界兩攔截點。",
+      "definition_b": "IOEL（Interaction–Orchestration–Execution, Ledger-governed）：身體面；三層骨架（L1 總管接待／L2 JIT 副房殼零權限／L3 工作房施工）、層間契約、HANDOFF、殼輪替冷啟、排程與自維護執行；不判完成、不定政策、不擁有各件引擎選型。",
+      "definition_hits": 0,
+      "name_a": "PAVE",
+      "name_b": "IOEL",
+      "ranked_template_verdict": "ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE"
+    },
+    {
+      "baseline_lines": [
+        315
+      ],
+      "candidate_id": "CF2-191",
+      "concept_a": "C11-989b94c725c5",
+      "concept_b": "C11-e6b39929acba",
+      "context": [
+        {
+          "line": 315,
+          "text": "| 委派衰減（K-DELEGATION-DECAY） | IOEL | **PARTIAL** | EXECUTION_BINDING/1 定義 instruction、runtime adapter、lease、sandbox/egress/secrets policy 與 checkpoint／取消通道的執行綁定；Attempt 是單調遞增的本機嘗試編號；執行受 Lease 與 Grant 授權機制約束。；來源：research 39 §三 接口契約 / 40 §五 / Gen1 MODULE-CONTRACT.md | [C11-e6b39929acba|L0-000359:15085|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] [C11-33df26858201|L0-003094:8365|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] [C11-989b94c725c5|L0-000275:15742|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] [C11-d2675b9a72a4|L0-000275:16876|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] |"
+        }
+      ],
+      "definition_a": "Lease 是賦予受控有效期限之執行權的租約機制。",
+      "definition_b": "EXECUTION_BINDING/1：定義 instruction、qualified runtime adapter、ModelExecutionProfile、workspace/branch、lease、sandbox/egress/secrets policy 與 checkpoint/cancel channel 的執行綁定契約。",
+      "definition_hits": 0,
+      "name_a": "Lease",
+      "name_b": "EXECUTION_BINDING/1",
+      "ranked_template_verdict": "ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE"
+    },
+    {
+      "baseline_lines": [
+        11
+      ],
+      "candidate_id": "CF2-057",
+      "concept_a": "C11-2a8afa51777a",
+      "concept_b": "C11-8f38cb2c2410",
+      "context": [
+        {
+          "line": 11,
+          "text": "2. **不再有資源配額、百分比分配、elapsed 停工上限**；成本只記錄。品質門（誤處置 >5% 整批退回）保留。這是 [C11-8f38cb2c2410|OWNER-INSTRUCTION-2026-12-28:7-8|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] 與 [C11-2a8afa51777a|OWNER-INSTRUCTION-2026-12-28:7-8|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] 的現行口徑。"
+        }
+      ],
+      "definition_a": "無 elapsed 停工上限（成本只記錄）：不設 token／時間／工作單位額度與百分比分配；成本只記錄回報，不因成本縮小範圍、切片或停工；品質門與硬安全門仍保留。",
+      "definition_b": "無配額分配（成本只記錄）：不設 token／時間／工作單位額度與百分比分配；成本只記錄回報，不因成本縮小範圍、切片或停工；誤處置 >5% 整批退回屬品質判準保留，與分配額度不同。",
+      "definition_hits": 0,
+      "name_a": "無 elapsed 停工上限（成本只記錄）",
+      "name_b": "無配額分配（成本只記錄）",
+      "ranked_template_verdict": "ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE"
+    },
+    {
+      "baseline_lines": [
+        315,
+        330
+      ],
+      "candidate_id": "CF2-061",
+      "concept_a": "C11-33df26858201",
+      "concept_b": "C11-e6b39929acba",
+      "context": [
+        {
+          "line": 315,
+          "text": "| 委派衰減（K-DELEGATION-DECAY） | IOEL | **PARTIAL** | EXECUTION_BINDING/1 定義 instruction、runtime adapter、lease、sandbox/egress/secrets policy 與 checkpoint／取消通道的執行綁定；Attempt 是單調遞增的本機嘗試編號；執行受 Lease 與 Grant 授權機制約束。；來源：research 39 §三 接口契約 / 40 §五 / Gen1 MODULE-CONTRACT.md | [C11-e6b39929acba|L0-000359:15085|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] [C11-33df26858201|L0-003094:8365|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] [C11-989b94c725c5|L0-000275:15742|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] [C11-d2675b9a72a4|L0-000275:16876|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] |"
+        },
+        {
+          "line": 330,
+          "text": "| Permit 攔截（K-PERMIT-INTERCEPTION） | IOEL | **PARTIAL** | IOEL 的執行受 EXECUTION_BINDING/1 約束（instruction、lease、sandbox/egress/secrets policy、checkpoint／取消通道）；Attempt 是單調遞增的本機嘗試編號；Idempotency/Replay 依 remote id + generation 去重；Protocol 介面契約涵蓋 version negotiation、identity/auth、timeout/retry/idempotency、error mapping 與 receipt。；來源：research 39 §三 接口契約 / 40 §五 / Gen1 MODULE-CONTRACT.md | [C11-e6b39929acba|L0-000359:15085|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] [C11-33df26858201|L0-003094:8365|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] [C11-eae8f8414719|L0-006220:890|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] [C11-cab1603c9c38|L0-006869:1540|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] |"
+        }
+      ],
+      "definition_a": "Attempt 是單調遞增的本機嘗試編號（monotonic local attempt number）。",
+      "definition_b": "EXECUTION_BINDING/1：定義 instruction、qualified runtime adapter、ModelExecutionProfile、workspace/branch、lease、sandbox/egress/secrets policy 與 checkpoint/cancel channel 的執行綁定契約。",
+      "definition_hits": 0,
+      "name_a": "Attempt",
+      "name_b": "EXECUTION_BINDING/1",
+      "ranked_template_verdict": "ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE"
+    },
+    {
+      "baseline_lines": [
+        341
+      ],
+      "candidate_id": "CF2-138",
+      "concept_a": "C11-6f09fdbc3749",
+      "concept_b": "C11-d822c6819c39",
+      "context": [
+        {
+          "line": 341,
+          "text": "| **CF-01** | Cedar 主 + OPA shadow（總規劃 §六） | 表格＋CEL 唯一執法面；OPA 延後觸發；Cedar 砍出 runtime。 | [\"Cedar\", \"OPA\"] | LATER_OWNER_DECISION_39_40 | [C11-6f09fdbc3749|PACK40:127|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] [C11-d822c6819c39|PACK40:133|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] |"
+        }
+      ],
+      "definition_a": "表格+CEL：PAVE 中以表格化規則搭配 CEL 表達式共同描述可判定政策的機制。",
+      "definition_b": "CEL：與表格規則共同構成 PAVE 唯一執法面（表格＋CEL）的政策表達式能力。",
+      "definition_hits": 0,
+      "name_a": "表格+CEL",
+      "name_b": "CEL",
+      "ranked_template_verdict": "ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE"
+    },
+    {
+      "baseline_lines": [
+        342
+      ],
+      "candidate_id": "CF2-025",
+      "concept_a": "C11-176ca5789d9a",
+      "concept_b": "C11-cdb87f897d9b",
+      "context": [
+        {
+          "line": 342,
+          "text": "| **CF-02** | Hindsight-first（總規劃 §八） | CAME 五層＋FTS5 一期引擎；Hindsight 延後替換非疊加。 | [\"Hindsight\"] | REVIEW_SCORE_WINS_39_40 | [C11-176ca5789d9a|L0-000275:542|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] [C11-cdb87f897d9b|PACK40:119-123|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] |"
+        }
+      ],
+      "definition_a": "FTS5：SWNF 最新藍圖採用的 SQLite 全文檢索索引元件，與 SQLite、Git、受控檔案及按需 Ontology 同列；外部記憶系統視為可替換的檢索／記憶供應者。",
+      "definition_b": "CAME（Context-Atlas-Memory-Engine，GBRAIN 資料腦技術實現）：記憶面；五層（封存／釘選／圖冊／分流／邊界）、引擎選型、寫入閘、provenance／到期、RCA 三型、召回量測、manifest；不派工、不判完成；單向引用帳本禁雙寫。",
+      "definition_hits": 0,
+      "name_a": "FTS5",
+      "name_b": "CAME",
+      "ranked_template_verdict": "ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE"
+    },
+    {
+      "baseline_lines": [
+        10
+      ],
+      "candidate_id": "CF2-117",
+      "concept_a": "C11-55a4853ba6bf",
+      "concept_b": "C11-a262066bf071",
+      "context": [
+        {
+          "line": 10,
+          "text": "1. **v1 不是直接升格，而是被獨立 checker 整批退回後重建**。盲抽結果顯示 v1 收養集誤處置超標（詳見 `evidence/semantic-audit.json`）；本次保留 v1 bytes 不動，另建可讀基線 v1.1。此 additive 邊界見 [C11-a262066bf071|OWNER-INSTRUCTION-2026-12-28:22|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] 與 [C11-55a4853ba6bf|OWNER-INSTRUCTION-2026-12-28:20|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]。"
+        }
+      ],
+      "definition_a": "源礦除本次 ACL 設定外唯讀；唯讀須以作業系統 ACL 落地並附封印證據；是否異碟第二份明示取捨（不做則殘餘續列四欄位，不宣稱封存完備）。",
+      "definition_b": "基線整包不可變（Additive）：整包不可變，變更須依版本治理分級。",
+      "definition_hits": 0,
+      "name_a": "源礦唯讀 ACL 強制",
+      "name_b": "基線整包不可變（Additive）",
+      "ranked_template_verdict": "ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE"
+    },
+    {
+      "baseline_lines": [
+        244,
+        343
+      ],
+      "candidate_id": "CF2-148",
+      "concept_a": "C11-7e0cad7753a8",
+      "concept_b": "C11-8fec6f3afae4",
+      "context": [
+        {
+          "line": 244,
+          "text": "LAFE 擁有編制名冊、供應登記與執行路由、派工路由、checker／RCA 觸發、findings 四分法、退場量測；不擁有記憶／政策／監控備份選型。邊界見 [C11-f9480ff32d1b|PACK40:119-123|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-8fec6f3afae4|PACK40:251|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-670144599eec|PACK40:221|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-7e0cad7753a8|PACK40:139|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]。**常駐部件口徑**：總量 ≤4、一期 3；按件預算不挪用，超額在本件內砍舊換新；「一常駐+按需 checker＋紙面備援＋DSH 槽」是編制口徑而非 15–25 並發。見 [C11-8fec6f3afae4|PACK40:251|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-50403b96a2f3|PACK40:129-137|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-670144599eec|PACK40:221|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-7e0cad7753a8|PACK40:139|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]。Checker 獨立性與勞動：[C11-42825cb273e4|L0-000309:344|baseline-v1.1|v1:sha256:73"
+        },
+        {
+          "line": 343,
+          "text": "| **CF-03** | 拓撲編譯／常駐件無總量預算 | 常駐編制（≤4／一期3）＋拓撲決策表；拓撲編譯器延後。 | [\"拓撲編譯\", \"拓撲編譯器\"] | REVIEW_SCORE_WINS_39 | [C11-7e0cad7753a8|PACK40:139|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] [C11-8fec6f3afae4|PACK40:251|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] |"
+        }
+      ],
+      "definition_a": "拓撲決策表：編制三層中的拓撲層，每任務編譯最小拓撲（預設單席＋原生 subagents）。",
+      "definition_b": "常駐編制：常駐部件總量 ≤4、一期 3；按件預算不挪用，超額在本件內砍舊換新。",
+      "definition_hits": 0,
+      "name_a": "拓撲決策表",
+      "name_b": "常駐編制",
+      "ranked_template_verdict": "ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE"
+    },
+    {
+      "baseline_lines": [
+        244
+      ],
+      "candidate_id": "CF2-161",
+      "concept_a": "C11-84652d1543ea",
+      "concept_b": "C11-c6774ece8001",
+      "context": [
+        {
+          "line": 244,
+          "text": "LAFE 擁有編制名冊、供應登記與執行路由、派工路由、checker／RCA 觸發、findings 四分法、退場量測；不擁有記憶／政策／監控備份選型。邊界見 [C11-f9480ff32d1b|PACK40:119-123|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-8fec6f3afae4|PACK40:251|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-670144599eec|PACK40:221|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-7e0cad7753a8|PACK40:139|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]。**常駐部件口徑**：總量 ≤4、一期 3；按件預算不挪用，超額在本件內砍舊換新；「一常駐+按需 checker＋紙面備援＋DSH 槽」是編制口徑而非 15–25 並發。見 [C11-8fec6f3afae4|PACK40:251|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-50403b96a2f3|PACK40:129-137|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-670144599eec|PACK40:221|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-7e0cad7753a8|PACK40:139|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]。Checker 獨立性與勞動：[C11-42825cb273e4|L0-000309:344|baseline-v1.1|v1:sha256:73"
+        }
+      ],
+      "definition_a": "任務路由與狀態模型：以 Route Decision 描述任務所選路徑與狀態轉移的任務路由狀態模型。",
+      "definition_b": "Security/Rights Checker 是對 license、data 與 supply 行使否決權的檢查角色,其作用範圍為 product scope。",
+      "definition_hits": 0,
+      "name_a": "任務路由與狀態模型",
+      "name_b": "Security/Rights Checker",
+      "ranked_template_verdict": "ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE"
+    },
+    {
+      "baseline_lines": [
+        244
+      ],
+      "candidate_id": "CF2-024",
+      "concept_a": "C11-0fe9d8911ac2",
+      "concept_b": "C11-f9480ff32d1b",
+      "context": [
+        {
+          "line": 244,
+          "text": "LAFE 擁有編制名冊、供應登記與執行路由、派工路由、checker／RCA 觸發、findings 四分法、退場量測；不擁有記憶／政策／監控備份選型。邊界見 [C11-f9480ff32d1b|PACK40:119-123|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-8fec6f3afae4|PACK40:251|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-670144599eec|PACK40:221|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-7e0cad7753a8|PACK40:139|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]。**常駐部件口徑**：總量 ≤4、一期 3；按件預算不挪用，超額在本件內砍舊換新；「一常駐+按需 checker＋紙面備援＋DSH 槽」是編制口徑而非 15–25 並發。見 [C11-8fec6f3afae4|PACK40:251|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-50403b96a2f3|PACK40:129-137|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-670144599eec|PACK40:221|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-7e0cad7753a8|PACK40:139|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]。Checker 獨立性與勞動：[C11-42825cb273e4|L0-000309:344|baseline-v1.1|v1:sha256:73"
+        }
+      ],
+      "definition_a": "Unknown Effect Fixture 透過誘導 lost 或 ambiguous receipt 來測試 UNKNOWN_EFFECT 處理。",
+      "definition_b": "LAFE（Ledger-governed Agent Fleet Execution）：手面；編制名冊、供應登記與執行路由、派工路由、checker／RCA 觸發、findings 四分法、退場量測；不擁有記憶／政策／監控備份選型；受帳本管轄非擁有帳本。",
+      "definition_hits": 0,
+      "name_a": "Unknown Effect Fixture",
+      "name_b": "LAFE",
+      "ranked_template_verdict": "ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE"
+    },
+    {
+      "baseline_lines": [
+        244
+      ],
+      "candidate_id": "CF2-045",
+      "concept_a": "C11-2608b94d093d",
+      "concept_b": "C11-50403b96a2f3",
+      "context": [
+        {
+          "line": 244,
+          "text": "LAFE 擁有編制名冊、供應登記與執行路由、派工路由、checker／RCA 觸發、findings 四分法、退場量測；不擁有記憶／政策／監控備份選型。邊界見 [C11-f9480ff32d1b|PACK40:119-123|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-8fec6f3afae4|PACK40:251|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-670144599eec|PACK40:221|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-7e0cad7753a8|PACK40:139|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]。**常駐部件口徑**：總量 ≤4、一期 3；按件預算不挪用，超額在本件內砍舊換新；「一常駐+按需 checker＋紙面備援＋DSH 槽」是編制口徑而非 15–25 並發。見 [C11-8fec6f3afae4|PACK40:251|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-50403b96a2f3|PACK40:129-137|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-670144599eec|PACK40:221|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-7e0cad7753a8|PACK40:139|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]。Checker 獨立性與勞動：[C11-42825cb273e4|L0-000309:344|baseline-v1.1|v1:sha256:73"
+        }
+      ],
+      "definition_a": "針對錯誤資料、鏈上失敗或 registry mismatch 建立結構化 failure card 的失敗記錄機制。",
+      "definition_b": "按件預算：部件預算按件編列，超額在本件內砍舊換新、不准挪用他件額度；合計常駐 ≤4、第一期 3，分配為 PAVE 0／IOEL ≤2／CAME ≤1／SPFR 0／LAFE ≤1。",
+      "definition_hits": 0,
+      "name_a": "Failure Card",
+      "name_b": "按件預算",
+      "ranked_template_verdict": "ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE"
+    },
+    {
+      "baseline_lines": [
+        244
+      ],
+      "candidate_id": "CF2-212",
+      "concept_a": "C11-d63b27c638ce",
+      "concept_b": "C11-f9480ff32d1b",
+      "context": [
+        {
+          "line": 244,
+          "text": "LAFE 擁有編制名冊、供應登記與執行路由、派工路由、checker／RCA 觸發、findings 四分法、退場量測；不擁有記憶／政策／監控備份選型。邊界見 [C11-f9480ff32d1b|PACK40:119-123|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-8fec6f3afae4|PACK40:251|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-670144599eec|PACK40:221|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-7e0cad7753a8|PACK40:139|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]。**常駐部件口徑**：總量 ≤4、一期 3；按件預算不挪用，超額在本件內砍舊換新；「一常駐+按需 checker＋紙面備援＋DSH 槽」是編制口徑而非 15–25 並發。見 [C11-8fec6f3afae4|PACK40:251|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-50403b96a2f3|PACK40:129-137|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-670144599eec|PACK40:221|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-7e0cad7753a8|PACK40:139|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]。Checker 獨立性與勞動：[C11-42825cb273e4|L0-000309:344|baseline-v1.1|v1:sha256:73"
+        }
+      ],
+      "definition_a": "Different-Model Checker 以不同模型擔任 semantic challenger,作為 FABRIC Assurance 與 Commander 下的獨立檢查者,並固定精確版本或 commit。",
+      "definition_b": "LAFE（Ledger-governed Agent Fleet Execution）：手面；編制名冊、供應登記與執行路由、派工路由、checker／RCA 觸發、findings 四分法、退場量測；不擁有記憶／政策／監控備份選型；受帳本管轄非擁有帳本。",
+      "definition_hits": 0,
+      "name_a": "Different-Model Checker",
+      "name_b": "LAFE",
+      "ranked_template_verdict": "ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE"
+    },
+    {
+      "baseline_lines": [
+        244
+      ],
+      "candidate_id": "CF2-037",
+      "concept_a": "C11-21a23e0dcd7d",
+      "concept_b": "C11-90ef945c09af",
+      "context": [
+        {
+          "line": 244,
+          "text": "LAFE 擁有編制名冊、供應登記與執行路由、派工路由、checker／RCA 觸發、findings 四分法、退場量測；不擁有記憶／政策／監控備份選型。邊界見 [C11-f9480ff32d1b|PACK40:119-123|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-8fec6f3afae4|PACK40:251|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-670144599eec|PACK40:221|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-7e0cad7753a8|PACK40:139|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]。**常駐部件口徑**：總量 ≤4、一期 3；按件預算不挪用，超額在本件內砍舊換新；「一常駐+按需 checker＋紙面備援＋DSH 槽」是編制口徑而非 15–25 並發。見 [C11-8fec6f3afae4|PACK40:251|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-50403b96a2f3|PACK40:129-137|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-670144599eec|PACK40:221|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-7e0cad7753a8|PACK40:139|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]。Checker 獨立性與勞動：[C11-42825cb273e4|L0-000309:344|baseline-v1.1|v1:sha256:73"
+        }
+      ],
+      "definition_a": "Audit Sidecars 是承載 audit-content 與 CSV rows（CSV row chunk）的審計旁車資料，以 source_id、item_id、target_anchor、decision 支援證據追蹤與 coverage。",
+      "definition_b": "Agent Card 是 untrusted remote descriptor；可轉為 Passport candidate；依 JCS/JWS if present、issuer／endpoint／local qualification 查驗。",
+      "definition_hits": 0,
+      "name_a": "Audit Sidecars",
+      "name_b": "Agent Card",
+      "ranked_template_verdict": "ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE"
+    },
+    {
+      "baseline_lines": [
+        244
+      ],
+      "candidate_id": "CF2-085",
+      "concept_a": "C11-42825cb273e4",
+      "concept_b": "C11-84652d1543ea",
+      "context": [
+        {
+          "line": 244,
+          "text": "LAFE 擁有編制名冊、供應登記與執行路由、派工路由、checker／RCA 觸發、findings 四分法、退場量測；不擁有記憶／政策／監控備份選型。邊界見 [C11-f9480ff32d1b|PACK40:119-123|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-8fec6f3afae4|PACK40:251|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-670144599eec|PACK40:221|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-7e0cad7753a8|PACK40:139|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]。**常駐部件口徑**：總量 ≤4、一期 3；按件預算不挪用，超額在本件內砍舊換新；「一常駐+按需 checker＋紙面備援＋DSH 槽」是編制口徑而非 15–25 並發。見 [C11-8fec6f3afae4|PACK40:251|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-50403b96a2f3|PACK40:129-137|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-670144599eec|PACK40:221|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-7e0cad7753a8|PACK40:139|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]。Checker 獨立性與勞動：[C11-42825cb273e4|L0-000309:344|baseline-v1.1|v1:sha256:73"
+        }
+      ],
+      "definition_a": "Checker：唯讀受測 snapshot、受信 test/oracle、讀回證據；不修改受測 subject 或凍結 oracle；不接受 model 自評代替獨立測試。",
+      "definition_b": "任務路由與狀態模型：以 Route Decision 描述任務所選路徑與狀態轉移的任務路由狀態模型。",
+      "definition_hits": 0,
+      "name_a": "Checker",
+      "name_b": "任務路由與狀態模型",
+      "ranked_template_verdict": "ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE"
+    },
+    {
+      "baseline_lines": [
+        244
+      ],
+      "candidate_id": "CF2-095",
+      "concept_a": "C11-4e46a3b75148",
+      "concept_b": "C11-670144599eec",
+      "context": [
+        {
+          "line": 244,
+          "text": "LAFE 擁有編制名冊、供應登記與執行路由、派工路由、checker／RCA 觸發、findings 四分法、退場量測；不擁有記憶／政策／監控備份選型。邊界見 [C11-f9480ff32d1b|PACK40:119-123|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-8fec6f3afae4|PACK40:251|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-670144599eec|PACK40:221|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-7e0cad7753a8|PACK40:139|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]。**常駐部件口徑**：總量 ≤4、一期 3；按件預算不挪用，超額在本件內砍舊換新；「一常駐+按需 checker＋紙面備援＋DSH 槽」是編制口徑而非 15–25 並發。見 [C11-8fec6f3afae4|PACK40:251|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-50403b96a2f3|PACK40:129-137|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-670144599eec|PACK40:221|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-7e0cad7753a8|PACK40:139|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]。Checker 獨立性與勞動：[C11-42825cb273e4|L0-000309:344|baseline-v1.1|v1:sha256:73"
+        }
+      ],
+      "definition_a": "Case Card：描述問題、來源、治理流程、決策、結果與 lesson 的案例單元,不得以故事化摘要替代。",
+      "definition_b": "一常駐＋按需 checker：一常駐＋按需 checker＋紙面備援＋DSH 槽；任務時編譯最小拓撲。",
+      "definition_hits": 0,
+      "name_a": "Case Card",
+      "name_b": "一常駐+按需 checker",
+      "ranked_template_verdict": "ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE"
+    },
+    {
+      "baseline_lines": [
+        244
+      ],
+      "candidate_id": "CF2-092",
+      "concept_a": "C11-42825cb273e4",
+      "concept_b": "C11-d63b27c638ce",
+      "context": [
+        {
+          "line": 244,
+          "text": "LAFE 擁有編制名冊、供應登記與執行路由、派工路由、checker／RCA 觸發、findings 四分法、退場量測；不擁有記憶／政策／監控備份選型。邊界見 [C11-f9480ff32d1b|PACK40:119-123|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-8fec6f3afae4|PACK40:251|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-670144599eec|PACK40:221|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-7e0cad7753a8|PACK40:139|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]。**常駐部件口徑**：總量 ≤4、一期 3；按件預算不挪用，超額在本件內砍舊換新；「一常駐+按需 checker＋紙面備援＋DSH 槽」是編制口徑而非 15–25 並發。見 [C11-8fec6f3afae4|PACK40:251|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-50403b96a2f3|PACK40:129-137|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-670144599eec|PACK40:221|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-7e0cad7753a8|PACK40:139|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]。Checker 獨立性與勞動：[C11-42825cb273e4|L0-000309:344|baseline-v1.1|v1:sha256:73"
+        }
+      ],
+      "definition_a": "Checker：唯讀受測 snapshot、受信 test/oracle、讀回證據；不修改受測 subject 或凍結 oracle；不接受 model 自評代替獨立測試。",
+      "definition_b": "Different-Model Checker 以不同模型擔任 semantic challenger,作為 FABRIC Assurance 與 Commander 下的獨立檢查者,並固定精確版本或 commit。",
+      "definition_hits": 0,
+      "name_a": "Checker",
+      "name_b": "Different-Model Checker",
+      "ranked_template_verdict": "ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE"
+    },
+    {
+      "baseline_lines": [
+        244
+      ],
+      "candidate_id": "CF2-182",
+      "concept_a": "C11-8fec6f3afae4",
+      "concept_b": "C11-c6774ece8001",
+      "context": [
+        {
+          "line": 244,
+          "text": "LAFE 擁有編制名冊、供應登記與執行路由、派工路由、checker／RCA 觸發、findings 四分法、退場量測；不擁有記憶／政策／監控備份選型。邊界見 [C11-f9480ff32d1b|PACK40:119-123|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-8fec6f3afae4|PACK40:251|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-670144599eec|PACK40:221|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-7e0cad7753a8|PACK40:139|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]。**常駐部件口徑**：總量 ≤4、一期 3；按件預算不挪用，超額在本件內砍舊換新；「一常駐+按需 checker＋紙面備援＋DSH 槽」是編制口徑而非 15–25 並發。見 [C11-8fec6f3afae4|PACK40:251|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-50403b96a2f3|PACK40:129-137|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-670144599eec|PACK40:221|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-7e0cad7753a8|PACK40:139|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]。Checker 獨立性與勞動：[C11-42825cb273e4|L0-000309:344|baseline-v1.1|v1:sha256:73"
+        }
+      ],
+      "definition_a": "常駐編制：常駐部件總量 ≤4、一期 3；按件預算不挪用，超額在本件內砍舊換新。",
+      "definition_b": "Security/Rights Checker 是對 license、data 與 supply 行使否決權的檢查角色,其作用範圍為 product scope。",
+      "definition_hits": 0,
+      "name_a": "常駐編制",
+      "name_b": "Security/Rights Checker",
+      "ranked_template_verdict": "ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE"
+    },
+    {
+      "baseline_lines": [
+        244
+      ],
+      "candidate_id": "CF2-160",
+      "concept_a": "C11-84652d1543ea",
+      "concept_b": "C11-a4b177e32a1c",
+      "context": [
+        {
+          "line": 244,
+          "text": "LAFE 擁有編制名冊、供應登記與執行路由、派工路由、checker／RCA 觸發、findings 四分法、退場量測；不擁有記憶／政策／監控備份選型。邊界見 [C11-f9480ff32d1b|PACK40:119-123|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-8fec6f3afae4|PACK40:251|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-670144599eec|PACK40:221|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-7e0cad7753a8|PACK40:139|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]。**常駐部件口徑**：總量 ≤4、一期 3；按件預算不挪用，超額在本件內砍舊換新；「一常駐+按需 checker＋紙面備援＋DSH 槽」是編制口徑而非 15–25 並發。見 [C11-8fec6f3afae4|PACK40:251|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-50403b96a2f3|PACK40:129-137|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-670144599eec|PACK40:221|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-7e0cad7753a8|PACK40:139|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]。Checker 獨立性與勞動：[C11-42825cb273e4|L0-000309:344|baseline-v1.1|v1:sha256:73"
+        }
+      ],
+      "definition_a": "任務路由與狀態模型：以 Route Decision 描述任務所選路徑與狀態轉移的任務路由狀態模型。",
+      "definition_b": "Independent Checker：isolated from Maker PASS 的獨立檢查者。",
+      "definition_hits": 0,
+      "name_a": "任務路由與狀態模型",
+      "name_b": "Independent Checker",
+      "ranked_template_verdict": "ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE"
+    },
+    {
+      "baseline_lines": [
+        244
+      ],
+      "candidate_id": "CF2-130",
+      "concept_a": "C11-670144599eec",
+      "concept_b": "C11-888191c5f20a",
+      "context": [
+        {
+          "line": 244,
+          "text": "LAFE 擁有編制名冊、供應登記與執行路由、派工路由、checker／RCA 觸發、findings 四分法、退場量測；不擁有記憶／政策／監控備份選型。邊界見 [C11-f9480ff32d1b|PACK40:119-123|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-8fec6f3afae4|PACK40:251|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-670144599eec|PACK40:221|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-7e0cad7753a8|PACK40:139|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]。**常駐部件口徑**：總量 ≤4、一期 3；按件預算不挪用，超額在本件內砍舊換新；「一常駐+按需 checker＋紙面備援＋DSH 槽」是編制口徑而非 15–25 並發。見 [C11-8fec6f3afae4|PACK40:251|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-50403b96a2f3|PACK40:129-137|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-670144599eec|PACK40:221|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-7e0cad7753a8|PACK40:139|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]。Checker 獨立性與勞動：[C11-42825cb273e4|L0-000309:344|baseline-v1.1|v1:sha256:73"
+        }
+      ],
+      "definition_a": "一常駐＋按需 checker：一常駐＋按需 checker＋紙面備援＋DSH 槽；任務時編譯最小拓撲。",
+      "definition_b": "Independent Checker Absent：independent checker absent 時，僅能維持 candidate-only，不得進入 qualify／release。",
+      "definition_hits": 0,
+      "name_a": "一常駐+按需 checker",
+      "name_b": "Independent Checker Absent",
+      "ranked_template_verdict": "ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE"
+    },
+    {
+      "baseline_lines": [
+        244
+      ],
+      "candidate_id": "CF2-013",
+      "concept_a": "C11-0fe9d8911ac2",
+      "concept_b": "C11-50403b96a2f3",
+      "context": [
+        {
+          "line": 244,
+          "text": "LAFE 擁有編制名冊、供應登記與執行路由、派工路由、checker／RCA 觸發、findings 四分法、退場量測；不擁有記憶／政策／監控備份選型。邊界見 [C11-f9480ff32d1b|PACK40:119-123|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-8fec6f3afae4|PACK40:251|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-670144599eec|PACK40:221|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-7e0cad7753a8|PACK40:139|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]。**常駐部件口徑**：總量 ≤4、一期 3；按件預算不挪用，超額在本件內砍舊換新；「一常駐+按需 checker＋紙面備援＋DSH 槽」是編制口徑而非 15–25 並發。見 [C11-8fec6f3afae4|PACK40:251|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-50403b96a2f3|PACK40:129-137|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-670144599eec|PACK40:221|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-7e0cad7753a8|PACK40:139|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]。Checker 獨立性與勞動：[C11-42825cb273e4|L0-000309:344|baseline-v1.1|v1:sha256:73"
+        }
+      ],
+      "definition_a": "Unknown Effect Fixture 透過誘導 lost 或 ambiguous receipt 來測試 UNKNOWN_EFFECT 處理。",
+      "definition_b": "按件預算：部件預算按件編列，超額在本件內砍舊換新、不准挪用他件額度；合計常駐 ≤4、第一期 3，分配為 PAVE 0／IOEL ≤2／CAME ≤1／SPFR 0／LAFE ≤1。",
+      "definition_hits": 0,
+      "name_a": "Unknown Effect Fixture",
+      "name_b": "按件預算",
+      "ranked_template_verdict": "ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE"
+    },
+    {
+      "baseline_lines": [
+        244
+      ],
+      "candidate_id": "CF2-165",
+      "concept_a": "C11-888191c5f20a",
+      "concept_b": "C11-8fec6f3afae4",
+      "context": [
+        {
+          "line": 244,
+          "text": "LAFE 擁有編制名冊、供應登記與執行路由、派工路由、checker／RCA 觸發、findings 四分法、退場量測；不擁有記憶／政策／監控備份選型。邊界見 [C11-f9480ff32d1b|PACK40:119-123|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-8fec6f3afae4|PACK40:251|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-670144599eec|PACK40:221|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-7e0cad7753a8|PACK40:139|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]。**常駐部件口徑**：總量 ≤4、一期 3；按件預算不挪用，超額在本件內砍舊換新；「一常駐+按需 checker＋紙面備援＋DSH 槽」是編制口徑而非 15–25 並發。見 [C11-8fec6f3afae4|PACK40:251|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-50403b96a2f3|PACK40:129-137|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-670144599eec|PACK40:221|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-7e0cad7753a8|PACK40:139|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]。Checker 獨立性與勞動：[C11-42825cb273e4|L0-000309:344|baseline-v1.1|v1:sha256:73"
+        }
+      ],
+      "definition_a": "Independent Checker Absent：independent checker absent 時，僅能維持 candidate-only，不得進入 qualify／release。",
+      "definition_b": "常駐編制：常駐部件總量 ≤4、一期 3；按件預算不挪用，超額在本件內砍舊換新。",
+      "definition_hits": 0,
+      "name_a": "Independent Checker Absent",
+      "name_b": "常駐編制",
+      "ranked_template_verdict": "ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE"
+    }
+  ],
+  "schema": "T3BA-CONFLICT-ROUND2-INDEPENDENT-SAMPLE/1"
+}

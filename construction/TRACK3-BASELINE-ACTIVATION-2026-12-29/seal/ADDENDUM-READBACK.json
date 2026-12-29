@@ -1,0 +1,14 @@
+{
+  "archive": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK3-BASELINE-ACTIVATION-2026-12-29\\seal\\FINAL-ADDENDUM.zip",
+  "archive_sha256": "cb99dac95dafbbc930c538620ed07708ebbe32e81b5af186ee7b17316e38fdbc",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "digest": "sha256:de8a473acc431db4a86f715d4d509748b418ab6a004e5fe0c0377cfa769fdcc1",
+  "files_checked": 17,
+  "generated_at_utc": "2026-12-29T14:49:55Z",
+  "manifest_sha256": "922bb7fdf8beb00b5ba7b06e3b2abacc635fb71f2c8a283765c15ef5435e4470",
+  "mismatch_count": 0,
+  "mismatches": [],
+  "ok": true,
+  "readback_dir": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK3-BASELINE-ACTIVATION-2026-12-29\\seal\\ADDENDUM-readback",
+  "schema": "T3BA-SEAL-READBACK/ADDENDUM/1"
+}

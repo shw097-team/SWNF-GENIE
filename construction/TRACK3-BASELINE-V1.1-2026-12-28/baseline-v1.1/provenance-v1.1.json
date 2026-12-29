@@ -1,0 +1,127 @@
+{
+  "schema": "SWNF-TRACK3-PROVENANCE/1.1",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "baseline_version": "baseline-v1.1",
+  "generated_at_utc": "2026-12-29T00:29:10Z",
+  "v1_pack_digest": "sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5",
+  "source_tree_digest": "sha256:9d5201473d62d5a556c7d5fe83b93d709e0b18437af8dd19203746febeec5adb",
+  "scripts": {
+    "01_v1_integrity.py": {
+      "sha256": "8181811d90b8ecb7261c4ac95cde74ef7d1dab0a1e49736bb4323da79e70ed4a",
+      "bytes": 6883
+    },
+    "02_build_samples.py": {
+      "sha256": "8018cee495d546a6f54d52219f6e9be7cee887f350614d0f1713e0dd688bfc87",
+      "bytes": 6337
+    },
+    "03_deep_extract.py": {
+      "sha256": "7bbd5887989ea17480e2d9de62a53a9338836f9124b441858fd82e81e21ceebd",
+      "bytes": 8806
+    },
+    "04_curate_v11.py": {
+      "sha256": "c9a3983d8f6e38173d4ae18cfb9fa9dacbb02ffd72c4a64577429d5acfe8adfe",
+      "bytes": 87621
+    },
+    "05_v1_semantic_audit.py": {
+      "sha256": "318fae274c103bc1f1313aac43317ab2b2ec7a49fb5c922ae405ef4fce5de564",
+      "bytes": 9529
+    },
+    "06_conflict_search.py": {
+      "sha256": "db88849f657cf790144d6f832751c212d0969a4e465f72f31e524e46a1b252a3",
+      "bytes": 23654
+    },
+    "07_contract_alignment.py": {
+      "sha256": "b6a66f1e74b6b8734a61ef69e9454d09160e5ae8edd0a5e61ea7ec783668ec33",
+      "bytes": 28320
+    },
+    "08_name_dynamics.py": {
+      "sha256": "0b01ffe908048b80da218dfce78427dc28e6bbc9172e072daceac6b975ae1d36",
+      "bytes": 17036
+    },
+    "09_drift_enforcement.py": {
+      "sha256": "f385b16572db11fbb21dc2cfbbd03465569ba340dd98edf3434e3fb29386e71f",
+      "bytes": 39249
+    },
+    "10_governance_tables.py": {
+      "sha256": "546fc3164fae57253375705c03fe3456b14fccdac0d9f3739bf49872bcde36ea",
+      "bytes": 14656
+    },
+    "11_build_baseline_doc.py": {
+      "sha256": "3c44a65db293b4292747353c7a1714c23926ade3b25dbbc95edc6283a5e80253",
+      "bytes": 22134
+    },
+    "12_baseline_metadata.py": {
+      "sha256": "118fc7ab5cfbc754dd60cfc62b498d96c2b33cb0f850abfa40ba6452e5fa85d0",
+      "bytes": 20194
+    },
+    "13_source_acl.py": {
+      "sha256": "354a8b2b163303f68fc019b5ab2170e2ccbf1e3c798b5a92af10e67ecbf3dde2",
+      "bytes": 5035
+    },
+    "14_finalize_baseline.py": {
+      "sha256": "f32322868c99820fc2968ddfa391abed0ffedca24d21b4e99842c6bc43d5290c",
+      "bytes": 3781
+    },
+    "14b_grade_blind_answer.py": {
+      "sha256": "bb6a2692f1a5d5877946c80d63f86d0804197847d39e6691a8f58b6580d218c8",
+      "bytes": 4506
+    },
+    "15_residual_sync.py": {
+      "sha256": "4e752fb07820c2a24f37261fbff89b6b4bd724665b2711e27ae10dbbf5768f44",
+      "bytes": 10916
+    },
+    "16_cost_loop.py": {
+      "sha256": "4f8f042f55e8230279043e48d96c9c5e2719f2dc31f41ee476116ed6252f7e9d",
+      "bytes": 3425
+    },
+    "18_seal.py": {
+      "sha256": "dab20564ef96d6165dcd9f67b092cf2d647a7f7b927a1f067b8dd2e603b9ed21",
+      "bytes": 8477
+    },
+    "19_reports.py": {
+      "sha256": "82a243390bd9ec08e3d00b08b4476d75d0023e3118f5221fa3a0adbe13621dcc",
+      "bytes": 22275
+    },
+    "20_shared_receipt.py": {
+      "sha256": "a52da2c5ef55e1e57240b9891ad4eaea99ef90a4b36d16c33f39ba97dbf8f4af",
+      "bytes": 6020
+    },
+    "checker_v11.py": {
+      "sha256": "c13be1764930136a80c88c0299fce04437b0565f8988f22bdb106b484b3c13ce",
+      "bytes": 25549
+    },
+    "dump_adopted.py": {
+      "sha256": "b8e23f9e8d1e02c368307b3167d15a0188225da641673bbc7fe946f095f90f38",
+      "bytes": 945
+    },
+    "explore.py": {
+      "sha256": "5b6579260f9ee9bcef15497247fc18b60a61f3538d72f2ee254ba2b88eccba18",
+      "bytes": 2424
+    },
+    "explore_source.py": {
+      "sha256": "2c96788ecca2f27a7257bb789cc796ac68166785bd3a8a1d314660afc286968c",
+      "bytes": 1778
+    },
+    "run_all.py": {
+      "sha256": "11fcb5099f38e7da034d45788ad00213eaa7ecc2eb1304c8a8eed85fb9ddeac3",
+      "bytes": 1237
+    },
+    "split_batches.py": {
+      "sha256": "dbfc8fa6021e9966101f02586cf421f22fc28317a2d937345ce787d3327e3b0a",
+      "bytes": 890
+    }
+  },
+  "layers": {
+    "L1_file_sha256_plus_normalized_hash": "baseline-v1/registry-v1.tsv + concept-map-v1-to-v1.1.tsv",
+    "L2_concept_locator": "concept-registry-v1.1.tsv primary_item_id/path/line/sha256",
+    "L3_run_tool_io_digest": "evidence/v1-integrity.json; evidence/deep-extraction.json; scripts/",
+    "L4_baseline_pack_digest": "baseline-v1.1/BASELINE-MANIFEST.json pack_digest"
+  },
+  "role": "THIS_SESSION_V1_CHECKER_V11_MAKER; second-seat checker separate",
+  "boundary_writes": [
+    "TRACK3-BASELINE-V1.1-2026-12-28",
+    "SWNF_Workspace/SHARED-RECEIPT-ACCOUNT.jsonl append",
+    "old track3 residual-ledger/HANDOFF additive sync",
+    "source mine ACL only"
+  ]
+}

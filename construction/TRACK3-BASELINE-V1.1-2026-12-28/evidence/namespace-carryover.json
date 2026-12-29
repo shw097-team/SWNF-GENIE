@@ -1,0 +1,18 @@
+{
+  "schema": "SWNF-T3-V11-NAMESPACE-CARRYOVER/1",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "namespace_count": 8,
+  "namespaces": [
+    "SWNF",
+    "SWOF-GENIE",
+    "SWOF-TECH",
+    "SWOF-PLAN",
+    "SWOF-TCA",
+    "SWOF-ASCE",
+    "SWOF-SWNMF",
+    "BASELINE-ADJUDICATION"
+  ],
+  "unchanged_labels": true,
+  "new_namespace_added": false,
+  "note": "八個沿用：七個源礦/專案 namespace（SWNF, SWOF-GENIE, SWOF-TECH, SWOF-PLAN, SWOF-TCA, SWOF-ASCE, SWOF-SWNMF）＋v1 合成裁決 namespace BASELINE-ADJUDICATION；不新增第九個。"
+}

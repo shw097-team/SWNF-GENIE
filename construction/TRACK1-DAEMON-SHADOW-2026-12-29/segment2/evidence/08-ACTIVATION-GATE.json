@@ -1,0 +1,418 @@
+{
+  "auto_enable_condition_all_met": false,
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "claim_not_made": "No real-seat dispatch is enabled while any pre-registered condition remains.",
+  "criteria_id": "CARD31-ACT-GATE-v1",
+  "criteria_matches_opening_pin": true,
+  "criteria_pinned_sha256": "2d5a3207fafd17f614610c279c8327ed49b42908b4dbc67466974086714c70ea",
+  "criteria_sha256": "2d5a3207fafd17f614610c279c8327ed49b42908b4dbc67466974086714c70ea",
+  "enabled": false,
+  "enforce_window_events_scanned": 152,
+  "generated_at_utc": "2026-12-29T14:00:32.267Z",
+  "host_authenticity_verified": false,
+  "mode": "COMPOSITE_SHADOW",
+  "no_real_dispatch_enabled": true,
+  "remaining_conditions": [
+    "SHADOW_N_LT_60",
+    "SHADOW_WINDOW_LT_72H",
+    "HEARTBEAT_COVERAGE_LT_0.95",
+    "CARD20_C20-VERIFY-FINAL-OK",
+    "CARD20_C20-LABEL-ACTIVE",
+    "CARD20_C20-PROMOTION-APPLIED",
+    "CARD20_C20-NON-RUNTIME",
+    "CARD20_C20-OWNER-AMENDED",
+    "CARD20_C20-PROMOTION-RECEIPT",
+    "TS-L1_BACKEND_NOT_RUNNING",
+    "TS-L1_SELF_NOT_ONLINE",
+    "TS-L1_EVIDENCE_STALE_OR_INVALID",
+    "TS-L2_SERVE_CONFIG_MISSING",
+    "TS-L2_SERVE_TARGET_MISMATCH",
+    "TS-L2_CERT_NOT_READY",
+    "TS-L2_FUNNEL_NOT_EXPLICITLY_DISABLED",
+    "TS-L2_EVIDENCE_STALE_OR_INVALID",
+    "TS-L3_CHECKED_FROM_NOT_MUSE",
+    "TS-L3_URL_NOT_EXACT_MAGICDNS_STATUS",
+    "TS-L3_TLS_NOT_VERIFIED",
+    "TS-L3_HTTPS_NOT_OK",
+    "TS-L3_STATUS_CODE_NOT_200",
+    "TS-L3_EVIDENCE_STALE_OR_INVALID",
+    "TS-L4_EVIDENCE_STALE_OR_INVALID",
+    "OWNER_ACTION_REQUIRED"
+  ],
+  "result": {
+    "alerts": [],
+    "details": {
+      "card20": {
+        "conditions": [
+          {
+            "age_seconds": 6810.440647,
+            "exists": true,
+            "expected": true,
+            "expected_sha256": "a0a45d6407402dfed5e54025b0b4f035063f5e765aa007fe8aa3aecf456e2fbc",
+            "fresh": true,
+            "id": "C20-VERIFY-FINAL-OK",
+            "observed_sha256": "4818906a98f733bc15aa258d247e21496586f3fe76edff658c00933b2d2b6554",
+            "observed_value": true,
+            "ok": false,
+            "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\AES_CKRS_LOOP_E12_CRE_KAF_BLUEPRINT_2026-12-25\\track2-dual-promotion-amendment-2026-12-29\\guardrails\\VERIFICATION-RESULT-FINAL.json",
+            "sha256_ok": false,
+            "timestamp": "2026-12-29T12:06:58.484372+00:00",
+            "value_ok": true
+          },
+          {
+            "age_seconds": 6831.554355,
+            "exists": true,
+            "expected": "REFERENCE_QUALIFIED_ACTIVE",
+            "expected_sha256": "16fd38230ac798163f547dfe6d76160340aea090de03a4cb1b7662f009932b8d",
+            "fresh": true,
+            "id": "C20-LABEL-ACTIVE",
+            "observed_sha256": "d7a1fb3ee47df4d8754407533047c83341b3bcdc8d8fa72d4522328a0a6be3a3",
+            "observed_value": "REFERENCE_QUALIFIED_ACTIVE",
+            "ok": false,
+            "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\AES_CKRS_LOOP_E12_CRE_KAF_BLUEPRINT_2026-12-25\\track2-dual-promotion-amendment-2026-12-29\\labels\\LABEL-STATE.json",
+            "sha256_ok": false,
+            "timestamp": "2026-12-29T12:06:37.370664+00:00",
+            "value_ok": true
+          },
+          {
+            "age_seconds": 6831.554355,
+            "exists": true,
+            "expected": true,
+            "expected_sha256": "16fd38230ac798163f547dfe6d76160340aea090de03a4cb1b7662f009932b8d",
+            "fresh": true,
+            "id": "C20-PROMOTION-APPLIED",
+            "observed_sha256": "d7a1fb3ee47df4d8754407533047c83341b3bcdc8d8fa72d4522328a0a6be3a3",
+            "observed_value": true,
+            "ok": false,
+            "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\AES_CKRS_LOOP_E12_CRE_KAF_BLUEPRINT_2026-12-25\\track2-dual-promotion-amendment-2026-12-29\\labels\\LABEL-STATE.json",
+            "sha256_ok": false,
+            "timestamp": "2026-12-29T12:06:37.370664+00:00",
+            "value_ok": true
+          },
+          {
+            "age_seconds": 6831.554355,
+            "exists": true,
+            "expected": false,
+            "expected_sha256": "16fd38230ac798163f547dfe6d76160340aea090de03a4cb1b7662f009932b8d",
+            "fresh": true,
+            "id": "C20-NON-RUNTIME",
+            "observed_sha256": "d7a1fb3ee47df4d8754407533047c83341b3bcdc8d8fa72d4522328a0a6be3a3",
+            "observed_value": false,
+            "ok": false,
+            "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\AES_CKRS_LOOP_E12_CRE_KAF_BLUEPRINT_2026-12-25\\track2-dual-promotion-amendment-2026-12-29\\labels\\LABEL-STATE.json",
+            "sha256_ok": false,
+            "timestamp": "2026-12-29T12:06:37.370664+00:00",
+            "value_ok": true
+          },
+          {
+            "age_seconds": 6831.554355,
+            "exists": true,
+            "expected": true,
+            "expected_sha256": "618135d5aa0479a098be9a73dcee3adf0d552e989222e5369f064fb454988354",
+            "fresh": true,
+            "id": "C20-OWNER-AMENDED",
+            "observed_sha256": "bad9fb3e7f2c0d1205b121a9b809867d1d72c274c3f693d7ac2ae56c706c04b2",
+            "observed_value": true,
+            "ok": false,
+            "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\AES_CKRS_LOOP_E12_CRE_KAF_BLUEPRINT_2026-12-25\\track2-dual-promotion-amendment-2026-12-29\\acceptance\\OWNER-ACCEPTANCE-AMENDMENT.json",
+            "sha256_ok": false,
+            "timestamp": "2026-12-29T12:06:37.370664+00:00",
+            "value_ok": true
+          },
+          {
+            "age_seconds": 6831.554355,
+            "exists": true,
+            "expected": 3,
+            "expected_sha256": "dd7107f41f7872891d9eef189629be7962ca633097827a06fe63e9ce073904dc",
+            "fresh": true,
+            "id": "C20-PROMOTION-RECEIPT",
+            "observed_sha256": "fb82fb488d73a18d34ee3e7bf3488da779e182f3270a3deb7f95a2780b1f6d64",
+            "observed_value": 3,
+            "ok": false,
+            "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\AES_CKRS_LOOP_E12_CRE_KAF_BLUEPRINT_2026-12-25\\track2-dual-promotion-amendment-2026-12-29\\ledger\\PROMOTION-ACCOUNT-RECEIPT.json",
+            "sha256_ok": false,
+            "timestamp": "2026-12-29T12:06:37.370664+00:00",
+            "value_ok": true
+          }
+        ],
+        "ok": false,
+        "remaining_conditions": [
+          "C20-VERIFY-FINAL-OK",
+          "C20-LABEL-ACTIVE",
+          "C20-PROMOTION-APPLIED",
+          "C20-NON-RUNTIME",
+          "C20-OWNER-AMENDED",
+          "C20-PROMOTION-RECEIPT"
+        ]
+      },
+      "card28": {
+        "conditions": [
+          {
+            "age_seconds": 14644.925019,
+            "exists": true,
+            "expected": true,
+            "expected_sha256": "3897a660873f735220fc9531e11fcde8045eb8fa4088e2bcc68d9e7119804a9e",
+            "fresh": true,
+            "id": "C28-OK",
+            "observed_sha256": "3897a660873f735220fc9531e11fcde8045eb8fa4088e2bcc68d9e7119804a9e",
+            "observed_value": true,
+            "ok": true,
+            "path": "C:\\Projects\\Agent_Workspace\\AES_Workspace\\evidence\\install-refresh-2026-12-29\\INSTALL-REFRESH-RECEIPT.json",
+            "sha256_ok": true,
+            "timestamp": "2026-12-29T09:56:24+00:00",
+            "value_ok": true
+          },
+          {
+            "age_seconds": 14644.925019,
+            "exists": true,
+            "expected": "34feeb09f03c9338ed221baa619ba7d44f4f0b9c9847892450fb4b195ee4afb1",
+            "expected_sha256": "3897a660873f735220fc9531e11fcde8045eb8fa4088e2bcc68d9e7119804a9e",
+            "fresh": true,
+            "id": "C28-P2-SUBJECT",
+            "observed_sha256": "3897a660873f735220fc9531e11fcde8045eb8fa4088e2bcc68d9e7119804a9e",
+            "observed_value": "34feeb09f03c9338ed221baa619ba7d44f4f0b9c9847892450fb4b195ee4afb1",
+            "ok": true,
+            "path": "C:\\Projects\\Agent_Workspace\\AES_Workspace\\evidence\\install-refresh-2026-12-29\\INSTALL-REFRESH-RECEIPT.json",
+            "sha256_ok": true,
+            "timestamp": "2026-12-29T09:56:24+00:00",
+            "value_ok": true
+          },
+          {
+            "age_seconds": 15679.925019,
+            "exists": true,
+            "expected": true,
+            "expected_sha256": "eac6b87c36cdf47eda7b71cea04d95729bdaa7099fc2d7e367c4dff298984297",
+            "fresh": true,
+            "id": "C28-CACHE-FP",
+            "observed_sha256": "eac6b87c36cdf47eda7b71cea04d95729bdaa7099fc2d7e367c4dff298984297",
+            "observed_value": true,
+            "ok": true,
+            "path": "C:\\Projects\\Agent_Workspace\\AES_Workspace\\evidence\\install-refresh-2026-12-29\\CACHE-FINGERPRINT-VERIFY.json",
+            "sha256_ok": true,
+            "timestamp": "2026-12-29T09:39:09+00:00",
+            "value_ok": true
+          },
+          {
+            "age_seconds": 14644.925019,
+            "exists": true,
+            "expected": true,
+            "expected_sha256": "3897a660873f735220fc9531e11fcde8045eb8fa4088e2bcc68d9e7119804a9e",
+            "fresh": true,
+            "id": "C28-FRESH-SMOKE",
+            "observed_sha256": "3897a660873f735220fc9531e11fcde8045eb8fa4088e2bcc68d9e7119804a9e",
+            "observed_value": true,
+            "ok": true,
+            "path": "C:\\Projects\\Agent_Workspace\\AES_Workspace\\evidence\\install-refresh-2026-12-29\\INSTALL-REFRESH-RECEIPT.json",
+            "sha256_ok": true,
+            "timestamp": "2026-12-29T09:56:24+00:00",
+            "value_ok": true
+          },
+          {
+            "age_seconds": 14644.925019,
+            "exists": true,
+            "expected": true,
+            "expected_sha256": "18b9233805ea6d781fe46f8d43c1aa17cc1951ba92d5702754b7b01350224009",
+            "fresh": true,
+            "id": "C28-SEAT2-MOUNT",
+            "observed_sha256": "18b9233805ea6d781fe46f8d43c1aa17cc1951ba92d5702754b7b01350224009",
+            "observed_value": true,
+            "ok": true,
+            "path": "C:\\Projects\\Agent_Workspace\\AES_Workspace\\evidence\\install-refresh-2026-12-29\\SEAT2-MOUNT-REFRESH.json",
+            "sha256_ok": true,
+            "timestamp": "2026-12-29T09:56:24+00:00",
+            "value_ok": true
+          },
+          {
+            "age_seconds": 14644.925019,
+            "exists": true,
+            "expected": true,
+            "expected_sha256": "3897a660873f735220fc9531e11fcde8045eb8fa4088e2bcc68d9e7119804a9e",
+            "fresh": true,
+            "id": "C28-ROLLBACK",
+            "observed_sha256": "3897a660873f735220fc9531e11fcde8045eb8fa4088e2bcc68d9e7119804a9e",
+            "observed_value": true,
+            "ok": true,
+            "path": "C:\\Projects\\Agent_Workspace\\AES_Workspace\\evidence\\install-refresh-2026-12-29\\INSTALL-REFRESH-RECEIPT.json",
+            "sha256_ok": true,
+            "timestamp": "2026-12-29T09:56:24+00:00",
+            "value_ok": true
+          }
+        ],
+        "ok": true,
+        "remaining_conditions": []
+      },
+      "criteria_immutability": {
+        "expected_sha256": "2d5a3207fafd17f614610c279c8327ed49b42908b4dbc67466974086714c70ea",
+        "expected_source": "EXPLICIT_OR_CODE_PIN",
+        "observed_sha256": "2d5a3207fafd17f614610c279c8327ed49b42908b4dbc67466974086714c70ea",
+        "ok": true,
+        "opening_pin_matches": true,
+        "opening_pin_sha256": "2d5a3207fafd17f614610c279c8327ed49b42908b4dbc67466974086714c70ea",
+        "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK1-DAEMON-SHADOW-2026-12-29\\segment2\\config\\activation-criteria.json"
+      },
+      "criteria_in_memory_binding": {
+        "immutability": {
+          "expected_sha256": "2d5a3207fafd17f614610c279c8327ed49b42908b4dbc67466974086714c70ea",
+          "expected_source": "EXPLICIT_OR_CODE_PIN",
+          "observed_sha256": "2d5a3207fafd17f614610c279c8327ed49b42908b4dbc67466974086714c70ea",
+          "ok": true,
+          "opening_pin_matches": true,
+          "opening_pin_sha256": "2d5a3207fafd17f614610c279c8327ed49b42908b4dbc67466974086714c70ea",
+          "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK1-DAEMON-SHADOW-2026-12-29\\segment2\\config\\activation-criteria.json"
+        },
+        "in_memory_matches_pinned_file": true,
+        "ok": true
+      },
+      "denominator_n": 7,
+      "enforce_concurrency": {
+        "hits": [],
+        "ok": true,
+        "remaining_conditions": [],
+        "window_after_hours": 72.0,
+        "window_before_hours": 72.0
+      },
+      "reconciler": {
+        "age_seconds": 1.9e-05,
+        "ok": true,
+        "reason": "OK"
+      },
+      "remaining_count": 25,
+      "shadow_metrics_source": "DAEMON_JOURNAL_PROJECTION",
+      "shadow_window": {
+        "active_seconds": 14146.925019,
+        "denominator_n": 7,
+        "dropped": [],
+        "dropped_count": 0,
+        "future_event_count": 0,
+        "heartbeat_coverage": 0.01025480800151998,
+        "invalid_heartbeat_intervals": 0,
+        "max_unresolved_escalation_age_hours": 0.0,
+        "misclassification_count": 0,
+        "ok": false,
+        "rejected_sleep_exclusions": 0,
+        "remaining_conditions": [
+          "SHADOW_N_LT_60",
+          "SHADOW_WINDOW_LT_72H",
+          "HEARTBEAT_COVERAGE_LT_0.95"
+        ],
+        "sleep_excluded_seconds": 0,
+        "synthetic_excluded_count": 0,
+        "window_hours": 3.9297013941666665
+      },
+      "state_integrity": {
+        "errors": [],
+        "ok": true
+      },
+      "tailscale": {
+        "layer_results": {
+          "TS-L1": {},
+          "TS-L2": {},
+          "TS-L3": {},
+          "TS-L4": {}
+        },
+        "ok": false,
+        "owner_actions": [
+          {
+            "class": "PC_LOGIN",
+            "reason": "BACKEND_NOSTATE",
+            "reasons": [
+              "BACKEND_NOSTATE",
+              "SELF_NOT_ONLINE",
+              "SERVE_CONFIG_MISSING"
+            ]
+          },
+          {
+            "class": "VM_APPROVAL",
+            "reason": "CONNECTOR_UNKNOWN"
+          }
+        ],
+        "remaining_conditions": [
+          "TS-L1_BACKEND_NOT_RUNNING",
+          "TS-L1_SELF_NOT_ONLINE",
+          "TS-L1_EVIDENCE_STALE_OR_INVALID",
+          "TS-L2_SERVE_CONFIG_MISSING",
+          "TS-L2_SERVE_TARGET_MISMATCH",
+          "TS-L2_CERT_NOT_READY",
+          "TS-L2_FUNNEL_NOT_EXPLICITLY_DISABLED",
+          "TS-L2_EVIDENCE_STALE_OR_INVALID",
+          "TS-L3_CHECKED_FROM_NOT_MUSE",
+          "TS-L3_URL_NOT_EXACT_MAGICDNS_STATUS",
+          "TS-L3_TLS_NOT_VERIFIED",
+          "TS-L3_HTTPS_NOT_OK",
+          "TS-L3_STATUS_CODE_NOT_200",
+          "TS-L3_EVIDENCE_STALE_OR_INVALID",
+          "TS-L4_EVIDENCE_STALE_OR_INVALID",
+          "OWNER_ACTION_REQUIRED"
+        ]
+      }
+    },
+    "mode": "COMPOSITE_SHADOW",
+    "ok": false,
+    "reason": "ACTIVATION_CRITERIA_NOT_ALL_MET",
+    "remaining_conditions": [
+      "SHADOW_N_LT_60",
+      "SHADOW_WINDOW_LT_72H",
+      "HEARTBEAT_COVERAGE_LT_0.95",
+      "CARD20_C20-VERIFY-FINAL-OK",
+      "CARD20_C20-LABEL-ACTIVE",
+      "CARD20_C20-PROMOTION-APPLIED",
+      "CARD20_C20-NON-RUNTIME",
+      "CARD20_C20-OWNER-AMENDED",
+      "CARD20_C20-PROMOTION-RECEIPT",
+      "TS-L1_BACKEND_NOT_RUNNING",
+      "TS-L1_SELF_NOT_ONLINE",
+      "TS-L1_EVIDENCE_STALE_OR_INVALID",
+      "TS-L2_SERVE_CONFIG_MISSING",
+      "TS-L2_SERVE_TARGET_MISMATCH",
+      "TS-L2_CERT_NOT_READY",
+      "TS-L2_FUNNEL_NOT_EXPLICITLY_DISABLED",
+      "TS-L2_EVIDENCE_STALE_OR_INVALID",
+      "TS-L3_CHECKED_FROM_NOT_MUSE",
+      "TS-L3_URL_NOT_EXACT_MAGICDNS_STATUS",
+      "TS-L3_TLS_NOT_VERIFIED",
+      "TS-L3_HTTPS_NOT_OK",
+      "TS-L3_STATUS_CODE_NOT_200",
+      "TS-L3_EVIDENCE_STALE_OR_INVALID",
+      "TS-L4_EVIDENCE_STALE_OR_INVALID",
+      "OWNER_ACTION_REQUIRED"
+    ]
+  },
+  "schema": "TRACK1-S2-ACTIVATION-GATE/1",
+  "shadow_window_progress": {
+    "active_seconds": 14146.925019,
+    "denominator_n": 7,
+    "dropped": [],
+    "dropped_count": 0,
+    "future_event_count": 0,
+    "heartbeat_coverage": 0.01025480800151998,
+    "invalid_heartbeat_intervals": 0,
+    "max_unresolved_escalation_age_hours": 0.0,
+    "misclassification_count": 0,
+    "ok": false,
+    "rejected_sleep_exclusions": 0,
+    "remaining_conditions": [
+      "SHADOW_N_LT_60",
+      "SHADOW_WINDOW_LT_72H",
+      "HEARTBEAT_COVERAGE_LT_0.95"
+    ],
+    "sleep_excluded_seconds": 0,
+    "synthetic_excluded_count": 0,
+    "window_hours": 3.9297013941666665
+  },
+  "tailscale_owner_actions": [
+    {
+      "class": "PC_LOGIN",
+      "reason": "BACKEND_NOSTATE",
+      "reasons": [
+        "BACKEND_NOSTATE",
+        "SELF_NOT_ONLINE",
+        "SERVE_CONFIG_MISSING"
+      ]
+    },
+    {
+      "class": "VM_APPROVAL",
+      "reason": "CONNECTOR_UNKNOWN"
+    }
+  ],
+  "ticket_id": "TRACK1-DAEMON-S2-2026-12-29"
+}

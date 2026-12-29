@@ -1,0 +1,14 @@
+{
+  "archive": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK3-BASELINE-ACTIVATION-2026-12-29\\seal\\TRACK3-BASELINE-ACTIVATION-2026-12-29.zip",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "digest": "sha256:b0e24b2d0f70a1b6d70de5f993742b53fddd331d3aaae050aab116d1aa3a2adc",
+  "files_checked": 124,
+  "generated_at_utc": "2026-12-29T14:49:54Z",
+  "isolation": "extracted to a separate restore directory; original archive and readback preserved",
+  "mismatch_count": 0,
+  "mismatches": [],
+  "ok": true,
+  "restored_dir": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK3-BASELINE-ACTIVATION-2026-12-29\\seal\\restore-drill\\restored",
+  "rto_seconds": 0.6107,
+  "schema": "T3BA-SEAL-RESTORE-DRILL/MAIN/1"
+}

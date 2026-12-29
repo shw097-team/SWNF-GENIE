@@ -1,0 +1,16 @@
+{
+  "board_card_id": "CARD-MVP-001",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "evidence_kind": "OWNER_DIRECTIVE_BOUND_TO_SINGLE_MVP_TEST_WORK_ORDER",
+  "host_authenticity_verified": false,
+  "note": "This single-use approval is bound to the one MVP test work order the Owner directed at 2026-12-29 20:05. Future dispatches each need a new Owner approval record.",
+  "owner_approval_id": "OWNER-APPROVAL-2026-12-29-MVP-001",
+  "owner_approved": true,
+  "owner_approved_at": "2026-12-29T20:05:00+08:00",
+  "owner_directive_quote": "Owner 2026-12-29 20:05 定案：新增 MVP 模式；mvp_mode 與原 enabled/啟用閘分開，預設關，Owner 本指令即授權開啟；每一件派工必須有 Owner 當次核准紀錄；全鏈最小閉環實測一件真工單。",
+  "owner_directive_ref": "OWNER-DIRECTIVE-2026-12-29T20:05-MVP",
+  "schema": "TRACK1-S2-MVP-OWNER-APPROVAL-EVIDENCE/1",
+  "single_use": true,
+  "ticket_id": "TRACK1-DAEMON-S2-2026-12-29",
+  "work_order_id": "WO-MVP-2026-12-29-001"
+}

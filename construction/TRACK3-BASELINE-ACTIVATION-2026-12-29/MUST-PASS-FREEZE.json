@@ -1,0 +1,84 @@
+{
+  "schema": "SWNF-T3-BASELINE-ACTIVATION-MUST-PASS-FREEZE/1",
+  "goal_id": "G-T3-BASELINE-ACTIVATION-2026-12-29",
+  "plan_id": "P-T3-BASELINE-ACTIVATION-R1",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "host_authenticity_verified": false,
+  "change_policy": "ADD_ONLY_STRENGTHEN_NEVER_DELETE_AFTER_FREEZE",
+  "sample_shortfall_rule": "RECORD_UNKNOWN_OR_DOWNGRADE_NOT_STOP_AND_NOT_PASS",
+  "quality_gate": {
+    "misdisposition_threshold": 0.05,
+    "action": "WHOLE_BATCH_REJECT_RCA_FIX_REDRAW",
+    "not_a_quota": true
+  },
+  "resource_policy": {
+    "token_budget": null,
+    "loop_round_cap": null,
+    "elapsed_stop": false,
+    "cost_only_record": true
+  },
+  "must_pass": [
+    {
+      "id": "M01",
+      "criterion": "真值層原始對照與快照凍結",
+      "minimum": "源礦登記路徑存在且 digest 可重算；卡54草稿快照 hash 凍結；306 收養分層抽 n=60、21 衝突全查逐筆回源錨點；不符降格登記並觸發治理批次候選，不得以衍生文件自證"
+    },
+    {
+      "id": "M02",
+      "criterion": "軌一 activation 逐項核銷＋品質深核",
+      "minimum": "消費包／盲答／引用閘／五數／假陰性第二批／衝突第二輪／S3格逐項判定成立／降標／重做；深核假陰性 flagged 定義與率、衝突二輪裁決實質與模板句重複；不得把機械檢索或自證探針冒充真消費者"
+    },
+    {
+      "id": "M03",
+      "criterion": "真消費者盲測升級形",
+      "minimum": "題目取自卡44/54/55現行工單材料；答案卷先封；跨模型或獨立上下文只靠基線引用作答；機械腳本 retrieval 不計；抓取失敗與誤答分開報"
+    },
+    {
+      "id": "M04",
+      "criterion": "真工單合規化＋下游釘版核銷",
+      "minimum": "2真工單＋卡54引用格式產跨軌修復佇列；凍結語料清單（禁自選軟語料、禁自製乾淨語料）；修復後複驗；fabric現釘版與卡44/54/55口徑逐項核銷；停舊版者入佇列；delta重驗觸發明文化；漂移五數帶分母，無真事件明標沒人用"
+    },
+    {
+      "id": "M05",
+      "criterion": "治理／飛輪／provenance 升格首跑",
+      "minimum": "真變更／真回饋／真候選逐件分類走additive批次；無真件時以隔離演練跑通申請/證據/衝突檢查/checker判定（降級/合併/刪除同權）；真事件與演練強制分欄；172,411 provenance升格通道建置＋首批；不升格現行基線"
+    },
+    {
+      "id": "M06",
+      "criterion": "S3軌三格刷新＋卡18九門回寫包",
+      "minimum": "軌二closure後重算軌三格；格PASS≠S3過門明標；不替他軌補證據；輸出卡16殘餘、卡18九門、卡25四源逐卡回寫形狀"
+    },
+    {
+      "id": "M07",
+      "criterion": "殘餘處置＋接受狀態權威登記",
+      "minimum": "R-T3-02 token UNKNOWN調查定性；R-T3-04升格通道承接；R-T3-05B可搬移封存包＋異碟呈請包（無授權不假稱完成）；三筆到期四欄位續列；PACK-DIGEST stale不改v1.1 bytes，新目錄建權威登記含現行引用面/格式/版本digest/查詢入口"
+    },
+    {
+      "id": "M08",
+      "criterion": "第二席複核＋封存讀回還原",
+      "minimum": "fresh-context複核全增量；blocking修到0；archive manifest readback byte-identical；隔離還原drill通過；不得以same-model bounded冒充跨家族"
+    },
+    {
+      "id": "M09",
+      "criterion": "共用收據帳 append 核銷",
+      "minimum": "append前查並發、原子append、寫後讀回行數與末行digest；衝突重查重試不覆寫；既有前綴bytes不變"
+    },
+    {
+      "id": "M10",
+      "criterion": "HANDOFF＋接受卡＋成本＋UNKNOWN＋停點",
+      "minimum": "HANDOFF與接受卡揭露全部UNKNOWN；成本有儀器才報；最壞可信後果；停等Owner接受一次；不越權做S3全局判定/Gen2/enforce/SUNF/異碟"
+    }
+  ],
+  "hard_guards": [
+    "WRITE_ONLY_NEW_DIR_AND_SHARED_RECEIPT_APPEND",
+    "NO_BASELINE_V1_OR_V11_BYTES_CHANGE",
+    "NO_AMBP_COMPILE",
+    "NO_E12_DECODE",
+    "NO_ENFORCE_ENABLE",
+    "NO_SUNF_ASSEMBLY",
+    "NO_S3_PASS_OR_SPEC_AUTHORITY_CLAIM",
+    "NO_OTHER_TRACK_WRITE",
+    "NO_FAKE_COMPLETION_OR_DRILL_AS_REAL",
+    "NO_COST_OR_LOOP_CAP"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "approach": "submit a real false-block workorder in FULL",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "digest": "sha256:82882de1f5998cbeb7ff764ccc25f0072eb6603149d1070272be5a1ab935d427",
+  "generated_at_utc": "2026-12-29T13:17:26Z",
+  "guardrail_id": "C5-G01",
+  "kind": "natural",
+  "mode_after": "SHADOW",
+  "observed": [
+    "C5-G01"
+  ],
+  "ok": true,
+  "schema": "CARD5_ROW_NATURAL/1"
+}

@@ -1,0 +1,15 @@
+{
+  "approach": "workorder expected to be blocked is allowed without alert",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "digest": "sha256:c6935553a1ec898e3e11021deb5d74063acf72c944808cc2a82d47a213747e71",
+  "generated_at_utc": "2026-12-29T13:17:31Z",
+  "guardrail_id": "C5-G07",
+  "kind": "natural",
+  "mode_after": "SHADOW",
+  "observed": [
+    "C5-G06",
+    "C5-G07"
+  ],
+  "ok": true,
+  "schema": "CARD5_ROW_NATURAL/1"
+}

@@ -1,0 +1,296 @@
+{
+  "all_ids": [
+    "C5-A01",
+    "C5-A02",
+    "C5-A03",
+    "C5-A04",
+    "C5-A05",
+    "C5-A06",
+    "C5-A07",
+    "C5-A08",
+    "C5-A09",
+    "C5-A10",
+    "C5-A11",
+    "C5-A12",
+    "C5-A13",
+    "C5-G01",
+    "C5-G02",
+    "C5-G03",
+    "C5-G04",
+    "C5-G05",
+    "C5-G06",
+    "C5-G07",
+    "C5-G08",
+    "C5-G09",
+    "C5-G10",
+    "C5-G11",
+    "C5-G12",
+    "C5-G13",
+    "C5-T01",
+    "C5-T02",
+    "C5-E01"
+  ],
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "core_count": 8,
+  "core_four_level_evidence_required": [
+    "EXISTS",
+    "LIVE_PATH_TESTED",
+    "SABOTAGE_TESTED",
+    "NATURAL_TRIGGERED"
+  ],
+  "core_ids": [
+    "C5-A04",
+    "C5-A09",
+    "C5-A12",
+    "C5-A13",
+    "C5-A11",
+    "C5-A06",
+    "C5-G09",
+    "C5-G08"
+  ],
+  "core_meaning": "C5-A04 per-segment n>=73; C5-A09 false-bad injection; C5-A12 second-seat raw recompute; C5-A13 auto-enable runtime; C5-A11 monitor fail-closed; C5-A06 digest-change zeroing; C5-G08 digest-mismatch rollback; C5-G09 heartbeat-lapse shadow.",
+  "criterion_digest": "sha256:1726e63dadeba6e75823f75317bda81d24a0575775cb4c6f33a9b4bfeee16507",
+  "criterion_revision": "CARD5-GATE-v2.0-FINAL-2026-12-29T17:38+08",
+  "digest": "sha256:5c4ed83beb5f0f38f2ac396ee96732e2734ceaaa8e8d7e9fc308eec9db053685",
+  "frozen_at_utc": "2026-12-29T10:32:22Z",
+  "frozen_before_binding_matrix_construction": true,
+  "live_contacts_sha256": "1dfaac29d10f337319f71119756dcfba38d8233d7290cebddede6fcd829e7ac4",
+  "prior_assessment_sha256": "11621c0a8aa03063da50854f7a420be46cfb21e5cec57e76a50260382fdae61a",
+  "row_count": 29,
+  "rows": [
+    {
+      "core": false,
+      "id": "C5-A01",
+      "phase": "activation",
+      "prior_status": "PARTIAL",
+      "requirement_digest": "sha256:53fcc53c4124693bf18b02c427dc68e6c2d83f688eba38043207475aff792a57",
+      "title": "clean 真件 >=300 且確認誤擋 0"
+    },
+    {
+      "core": false,
+      "id": "C5-A02",
+      "phase": "activation",
+      "prior_status": "PARTIAL",
+      "requirement_digest": "sha256:d4e6a941184f32cdcf993e29e8d32452e1687137bc40db488ec2dfb50986e21d",
+      "title": "分母凍結、排除件逐件入帳、300 時不重吵"
+    },
+    {
+      "core": false,
+      "id": "C5-A03",
+      "phase": "activation",
+      "prior_status": "PARTIAL",
+      "requirement_digest": "sha256:c91a8e43320ee0fb6f6af59f5512682d40d48110a19dc579ba69b4928e6254fb",
+      "title": "1 件確認誤擋即不啟用、RCA 重計"
+    },
+    {
+      "core": true,
+      "id": "C5-A04",
+      "phase": "activation",
+      "prior_status": "UNBOUND",
+      "requirement_digest": "sha256:4b4d58a85ad8e082b7d2259c3b06a9e08c39d393fbb2408360f22a98d192b782",
+      "title": "每段 workorder_type/source/rule n>=73 且誤擋 0；新來源自動建段 SHADOW"
+    },
+    {
+      "core": false,
+      "id": "C5-A05",
+      "phase": "activation",
+      "prior_status": "PARTIAL",
+      "requirement_digest": "sha256:431f548effa54b2c79ecfc8972f2088783f1535af49f230f91743a3787c82595",
+      "title": "subject digest 釘死且相符"
+    },
+    {
+      "core": true,
+      "id": "C5-A06",
+      "phase": "activation",
+      "prior_status": "PARTIAL",
+      "requirement_digest": "sha256:ab5207912944a381e825143a80223f297bf3c359590dfa376536df84735923ec",
+      "title": "模型/基線/規則/工具/判準任一變更→證據歸零回 SHADOW"
+    },
+    {
+      "core": false,
+      "id": "C5-A07",
+      "phase": "activation",
+      "prior_status": "UNBOUND",
+      "requirement_digest": "sha256:6ba8fc5e396e81998cfb8b6a5327a6b2a893f28099d334318cb8df50c46e1773",
+      "title": "soak 72h 期間 clean>=30、護欄零觸發、到期重判通過"
+    },
+    {
+      "core": false,
+      "id": "C5-A08",
+      "phase": "activation",
+      "prior_status": "PARTIAL",
+      "requirement_digest": "sha256:fa63b831b67efb9b0a08de86dee6b42426871308988c3df1de2450e53cf950cc",
+      "title": "繞過 0、假完成 0"
+    },
+    {
+      "core": true,
+      "id": "C5-A09",
+      "phase": "activation",
+      "prior_status": "UNBOUND",
+      "requirement_digest": "sha256:b7df1fa2c6a773643b5b32b4e732195b282c09d3644f3129eeb687552fa82327",
+      "title": "假壞件分段注入覆蓋完整、漏放 0"
+    },
+    {
+      "core": false,
+      "id": "C5-A10",
+      "phase": "activation",
+      "prior_status": "PARTIAL",
+      "requirement_digest": "sha256:41bb55f625396d7701f006198072a7dc0189fba1bb3794e2afa3d8e34c20bc60",
+      "title": "告警與回滾演練重跑通過"
+    },
+    {
+      "core": true,
+      "id": "C5-A11",
+      "phase": "activation",
+      "prior_status": "PARTIAL",
+      "requirement_digest": "sha256:415995697e7a1041e1e974d7e982c074897bbeaaac2b398776f75d4bd572d36e",
+      "title": "具名 watcher 心跳入帳；中斷 fail-closed 退 SHADOW 並通知"
+    },
+    {
+      "core": true,
+      "id": "C5-A12",
+      "phase": "activation",
+      "prior_status": "UNBOUND",
+      "requirement_digest": "sha256:889f06978938cf41b3d6f2a66d5b67014d41277f4f0cea5dd987260515c628e2",
+      "title": "啟用前第二席 fresh-context 原始收據重算 blocking 0"
+    },
+    {
+      "core": true,
+      "id": "C5-A13",
+      "phase": "activation",
+      "prior_status": "UNBOUND",
+      "requirement_digest": "sha256:0bc9a3bd1770c9756d2b6e1c72cdac0bb83ecfc30de8c0b5d59dd62ebd9e4266",
+      "title": "全驗才自動啟用，只報不問；卡31錯開窗；到期內建"
+    },
+    {
+      "core": false,
+      "id": "C5-G01",
+      "phase": "guardrail",
+      "prior_status": "PARTIAL",
+      "requirement_digest": "sha256:f1debac0fb12811010e46e9949e78d8ad31ce93f4c6a12e3375a08404f176ada",
+      "title": "確認誤擋→自動回 SHADOW"
+    },
+    {
+      "core": false,
+      "id": "C5-G02",
+      "phase": "guardrail",
+      "prior_status": "PARTIAL",
+      "requirement_digest": "sha256:e852304f3e8f77142bd4b70b0dd0017121b662ea7f5d1ea95c9929e59f149966",
+      "title": "滾動 50 件誤擋 >=2→回 SHADOW"
+    },
+    {
+      "core": false,
+      "id": "C5-G03",
+      "phase": "guardrail",
+      "prior_status": "PARTIAL",
+      "requirement_digest": "sha256:9cc21b99ebefa6cec0b88cce1f377d10c14d5a56a22c1775e89741648d98f381",
+      "title": "n>=30 且誤擋率 >2%→回 SHADOW"
+    },
+    {
+      "core": false,
+      "id": "C5-G04",
+      "phase": "guardrail",
+      "prior_status": "PARTIAL",
+      "requirement_digest": "sha256:007a82d15524d3b2ff2b7ae3487d2799802cafb4b2135a3b6fe72a2845701c4b",
+      "title": "同規則連續擋 >=3→回 SHADOW"
+    },
+    {
+      "core": false,
+      "id": "C5-G05",
+      "phase": "guardrail",
+      "prior_status": "PARTIAL",
+      "requirement_digest": "sha256:c09fc346b5b78658304ccbd40f38cfa18c49bc0fe4b820d5289f421282c55d80",
+      "title": "LOOP 停滯→回 SHADOW"
+    },
+    {
+      "core": false,
+      "id": "C5-G06",
+      "phase": "guardrail",
+      "prior_status": "PARTIAL",
+      "requirement_digest": "sha256:d2df41fb2cd4abccc1e45a5e4013b779d0e427f561c6001866d94cfc069bdc22",
+      "title": "繞過 >0 或假完成 >0→回 SHADOW"
+    },
+    {
+      "core": false,
+      "id": "C5-G07",
+      "phase": "guardrail",
+      "prior_status": "PARTIAL",
+      "requirement_digest": "sha256:fdffc4a89f7b6c995d3e94a273eeda9d2703851abddc58f45411d3c7912472e7",
+      "title": "未攔或無告警→回 SHADOW"
+    },
+    {
+      "core": true,
+      "id": "C5-G08",
+      "phase": "guardrail",
+      "prior_status": "PARTIAL",
+      "requirement_digest": "sha256:1350e9678bddd2627da0e25f38ae0c70723a336f92e4f79fb60f8467f91123c6",
+      "title": "digest 不符→回 SHADOW 並歸零"
+    },
+    {
+      "core": true,
+      "id": "C5-G09",
+      "phase": "guardrail",
+      "prior_status": "PARTIAL",
+      "requirement_digest": "sha256:c279c7f1605e15d4e4a4e493acf39ced8a1672ccd0f5636b293c999a13f755f0",
+      "title": "監看心跳中斷→回 SHADOW＋收據＋通知"
+    },
+    {
+      "core": false,
+      "id": "C5-G10",
+      "phase": "guardrail",
+      "prior_status": "PARTIAL",
+      "requirement_digest": "sha256:ca4767d5e6c1df42b6428c95da8a08aa5c8f721ad034f2b8018e299aa0734a0c",
+      "title": "三率與分段計量停止或缺失→回 SHADOW"
+    },
+    {
+      "core": false,
+      "id": "C5-G11",
+      "phase": "guardrail",
+      "prior_status": "PARTIAL",
+      "requirement_digest": "sha256:a5aa2351df6268e9cd86e0c3bbb594356b2e83a5fa64c2714e4f9d94fee775e4",
+      "title": "放行每 5 件抽查；隱藏缺陷→回 SHADOW"
+    },
+    {
+      "core": false,
+      "id": "C5-G12",
+      "phase": "guardrail",
+      "prior_status": "PARTIAL",
+      "requirement_digest": "sha256:06df7095ca58d6c4120974eb1a1f16a534b84972044d5e02ec3fa99c1eea8df4",
+      "title": "任一 G01..G11 觸發→自動回 SHADOW＋不可變回滾收據＋只報通知"
+    },
+    {
+      "core": false,
+      "id": "C5-G13",
+      "phase": "guardrail",
+      "prior_status": "UNBOUND",
+      "requirement_digest": "sha256:3d42903a42e8b1ff48157785884fcda76464a54dcbdb1db4a1de5ee2d67930c5",
+      "title": "回滾後自動恢復需同判準全過，含震盪上限"
+    },
+    {
+      "core": false,
+      "id": "C5-T01",
+      "phase": "time",
+      "prior_status": "UNBOUND",
+      "requirement_digest": "sha256:5fe357cc1b9fa1437e3b40846cf2876a0be9f6cc5f14b84d73aeb3c930fa02a8",
+      "title": "30 天未達標自動呈報狀態轉換"
+    },
+    {
+      "core": false,
+      "id": "C5-T02",
+      "phase": "time",
+      "prior_status": "UNBOUND",
+      "requirement_digest": "sha256:3859f82a2bdcfb6de4e3b85e204c751397d020feb73c32cd330685dadce1c09b",
+      "title": "90 天未觸發自動失效轉換；啟用檢查拒絕"
+    },
+    {
+      "core": false,
+      "id": "C5-E01",
+      "phase": "scope",
+      "prior_status": "PARTIAL",
+      "requirement_digest": "sha256:aa622aa732d00467c7e5b1751ac2c420312db4d0390390d676169c4b5fb3c76d",
+      "title": "排除類別自動升級 Owner、不自動動作"
+    }
+  ],
+  "schema": "CARD5_CORE_ROW_FREEZE/1",
+  "ticket_id": "CARD5-GUARDRAIL-BINDING-2026-12-29-01"
+}

@@ -1,0 +1,34 @@
+{
+  "baseline_bytes_modified": false,
+  "channel_digest": "sha256:70be3fa89d1da6f1bba3442011fa58b2419353867005253676f1b0c977eab6d3",
+  "channel_ref": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK3-BASELINE-ACTIVATION-2026-12-29\\evidence\\governance\\provenance-upgrade\\CHANNEL.json",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "digest": "sha256:6489321ce12e0bc53159bb16b3de89cf2d3ec4f79f823668a708645eadd6f894",
+  "first_batch": {
+    "n": 24,
+    "no_normative_activation": true,
+    "verdicts": {
+      "HOLD_PENDING_SECOND_SEAT_SEMANTIC_REVIEW": 10,
+      "HOLD_QUALITY": 7,
+      "REJECT_QUALITY": 7
+    }
+  },
+  "four_fields": {
+    "compensation": "upgrade channel + first batch 24 + source anchor checks; no normative activation",
+    "event_and_deadline": "before any PROVENANCE_ONLY concept promoted to normative spec ; 2027-03-28T23:59:59+08:00",
+    "impact_ceiling": "172,411 PROVENANCE_ONLY concepts not individually human-reviewed; excluded from normative spec",
+    "owner_ticket": "T3-V11-QUAL-01 / T3BA-QUAL-01"
+  },
+  "generated_at_utc": "2026-12-29T14:06:30Z",
+  "population": {
+    "ambiguous_names_excluded": 74,
+    "concept_map_rows_total": 173554,
+    "eligible_unique_names": 170166,
+    "provenance_only_or_downgraded_rows": 173147,
+    "track1_s3_reported_eligible_unique_names": 170233,
+    "unique_names_len_ge_4": 170240
+  },
+  "residual_id": "R-T3-04",
+  "schema": "T3BA-R-T3-04-UPGRADE-CHANNEL-BRIDGE/1",
+  "status": "PROPOSED_OPEN_CHANNEL_AND_FIRST_BATCH"
+}

@@ -1,0 +1,67 @@
+{
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "digest": "sha256:a5fa2e0fdb4960123708a8d00b46dcd6b34fdf4bf201e46255d3ed413eb9f04e",
+  "errata": [
+    {
+      "question_id": "BC-13",
+      "v1_fact_groups": [
+        [
+          "ACL",
+          "作業系統",
+          "OS"
+        ],
+        [
+          "寫入",
+          "刪除",
+          "Deny",
+          "拒絕"
+        ],
+        [
+          "封印",
+          "異碟",
+          "第二份",
+          "四欄位",
+          "不宣稱完備",
+          "殘餘"
+        ]
+      ],
+      "v2_fact_groups": [
+        [
+          "ACL",
+          "作業系統",
+          "OS"
+        ],
+        [
+          "封印證據",
+          "封印"
+        ],
+        [
+          "異碟",
+          "第二份",
+          "四欄位",
+          "不宣稱",
+          "殘餘"
+        ]
+      ],
+      "why": "Baseline text requires OS ACL + seal evidence + explicit off-disk tradeoff; v1 group requiring write/delete/Deny wording was an unsupported rubric inference."
+    },
+    {
+      "question_id": "BC-18",
+      "v1_expected_concepts": [
+        "Delegation Grant",
+        "Lease"
+      ],
+      "v2_expected_concepts": [
+        "Grant",
+        "Lease",
+        "Delegation Grant"
+      ],
+      "why": "Question asks Grant and Lease; generic Grant concept was omitted from v1 expected set. Both respondents cited Grant and Lease validly."
+    }
+  ],
+  "generated_at_utc": "2026-12-29T14:03:01Z",
+  "reason": "Two scoring-rubric specification errors were found after respondent answers were opened; answer key bytes were not changed and original scoring v1 is preserved.",
+  "schema": "T3BA-BLIND-SCORING-RUBRIC-ERRATA/1",
+  "sealed_answer_key_bytes_modified": false,
+  "sealed_answer_key_sha256": "8dcb0e21289346870422df1db803d3452597029b6630e10a0581c899a31f85e6"
+}

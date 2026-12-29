@@ -1,0 +1,8 @@
+{
+  "criterion_digest": "sha256:1726e63dadeba6e75823f75317bda81d24a0575775cb4c6f33a9b4bfeee16507",
+  "criterion_id": "CARD5-FULL-ENFORCE-GATE-FINAL-2026-12-29",
+  "criterion_revision": "CARD5-GATE-v2.0-FINAL-2026-12-29T17:38+08",
+  "note": "Thresholds frozen at Owner adoption; any change triggers CRITERION_DIGEST_MISMATCH.",
+  "pinned_at_utc": "2026-12-29T10:32:22Z",
+  "thresholds_sha256": "sha256:2ae3c5817b831084ab32794b376fc5fe5acf1ff9322185c98390cc61c639b8bd"
+}

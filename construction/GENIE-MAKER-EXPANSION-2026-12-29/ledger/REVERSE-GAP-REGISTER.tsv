@@ -1,0 +1,19 @@
+gap_id	gap	baseline_ids	destination	prerequisite	batch_policy
+RGP-01	全自動工廠主編排：意圖→領域 GENIE 產線、階段狀態與 recovery	ND-R3-001;ND-R8-001	OWNER_ACCEPTANCE_THEN_NEXT_QUEUE	先定版 delta 與 factory acceptance	NOT_IN_THIS_BATCH
+RGP-02	領域 GENIE 模型／模板／裝配器（不限電商）	ND-R2-005;ND-R8-002	OWNER_ACCEPTANCE_THEN_NEXT_QUEUE	RGP-01	NOT_IN_THIS_BATCH
+RGP-03	一人公司自動營運 runtime：選品/建站/上架/行銷/客服/分析	ND-R2-002;ND-R4-003;ND-R8-002	OWNER_ACCEPTANCE_THEN_NEXT_QUEUE	RGP-02 connector/gate 設計	NOT_IN_THIS_BATCH
+RGP-04	60 歲長者語音優先入口：ASR、意圖讀回、確認、可撤回	ND-R1-001;ND-R2-002	OWNER_ACCEPTANCE_THEN_NEXT_QUEUE	privacy/credential gate	NOT_IN_THIS_BATCH
+RGP-05	GENIE 總管＋領域 GENIE 接縫與 ARTIFICIAL opt-in 人格規格	ND-R1-003;ND-R3-002;ND-R3-005	OWNER_ACCEPTANCE_THEN_NEXT_QUEUE	D-13 接受	NOT_IN_THIS_BATCH
+RGP-06	領域 GENIE 端到端真任務驗收：從語音意圖到可運營成果	ND-R4-003;ND-R6-001;ND-R9-004	OWNER_ACCEPTANCE_THEN_NEXT_QUEUE	RGP-01/03; VT design	NOT_IN_THIS_BATCH
+RGP-07	真 connector 類別：商店平台、客服、廣告、付款（付款／憑證走真門）	ND-R5-005;ND-R8-002	OWNER_ACCEPTANCE_THEN_NEXT_QUEUE	credential/true gate authorization	NOT_IN_THIS_BATCH
+RGP-08	領域資料／商品／客服知識裝配與 CAME 寫入閘	ND-R8-003;ND-R8-004	OWNER_ACCEPTANCE_THEN_NEXT_QUEUE	CAME API contract	NOT_IN_THIS_BATCH
+RGP-09	營運自動化排程／事件監控（不得新增第二 scheduler；需接 AES/宿主）	ND-R5-001;ND-R8-001	OWNER_ACCEPTANCE_THEN_NEXT_QUEUE	architecture decision	NOT_IN_THIS_BATCH
+RGP-10	領域 GENIE activation／交付／回滾真門規格	ND-R5-005;ND-R6-004	OWNER_ACCEPTANCE_THEN_NEXT_QUEUE	Owner true-gate authorization	NOT_IN_THIS_BATCH
+RGP-11	能力標籤接縫：領域能力→factory 能力→host adapter 標籤	ND-R8-003;ND-R9-005	OWNER_ACCEPTANCE_THEN_NEXT_QUEUE	capability registry design	NOT_IN_THIS_BATCH
+RGP-12	promotion 避窗與主體重綁：卡42 ±72h、卡46/48 hotfix	ND-R7-005;ND-R9-004	OWNER_ACCEPTANCE_THEN_NEXT_QUEUE	schedule/subject binding spec	NOT_IN_THIS_BATCH
+RGP-13	真多人格移除後的 SPFR/ARTIFICIAL 差異測試	ND-R3-005;ND-R8-004	OWNER_ACCEPTANCE_THEN_NEXT_QUEUE	D-13 接受	NOT_IN_THIS_BATCH
+RGP-14	Muse L1 宿主 adapter 與 Hermes 後續軌 adapter	ND-R5-002;ND-R9-005	OWNER_ACCEPTANCE_THEN_NEXT_QUEUE	host receipt & remote channel	NOT_IN_THIS_BATCH
+RGP-15	外部輪子近三周熱門資料補查與 current-consensus 更新	ND-R5-003;ND-R5-006	OWNER_ACCEPTANCE_THEN_NEXT_QUEUE	U1 allowlist authorization	NOT_IN_THIS_BATCH
+RGP-16	成本只記錄的帳本欄位／報表與無配額語意回寫	ND-R5-004;ND-R8-005	OWNER_ACCEPTANCE_THEN_NEXT_QUEUE	D-03 接受	NOT_IN_THIS_BATCH
+RGP-17	full factory 真任務 oracle、故障注入負測與封閉 schema	ND-R7-004;ND-R8-006	OWNER_ACCEPTANCE_THEN_NEXT_QUEUE	RGP-01/06	NOT_IN_THIS_BATCH
+RGP-18	完整形 AMBP 新條款/追溯/測試擴編（不重編舊 42 條）	ND-R6-002;ND-R7-006	OWNER_ACCEPTANCE_THEN_NEXT_QUEUE	Owner accepts delta and authorizes construction	NOT_IN_THIS_BATCH

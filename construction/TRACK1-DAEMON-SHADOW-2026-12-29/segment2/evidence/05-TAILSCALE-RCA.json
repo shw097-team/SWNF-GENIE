@@ -1,0 +1,91 @@
+{
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "generated_at_utc": "2026-12-29T12:45:11.971Z",
+  "host_authenticity_verified": false,
+  "live_errors": [],
+  "live_snapshot_ok": true,
+  "local_status_summary": {
+    "AuthURL": "",
+    "BackendState": "NoState",
+    "HaveNodeKey": true,
+    "Health": [
+      "Tailscale is starting. Please wait."
+    ],
+    "Self.DNSName": "",
+    "Self.Online": false
+  },
+  "owner_action_required": true,
+  "planes": {
+    "backend": {
+      "AuthURL": "",
+      "BackendState": "NoState",
+      "HaveNodeKey": true,
+      "auth_url": "",
+      "auth_url_present": false,
+      "backend_state": "NoState",
+      "have_node_key": true,
+      "logged_in": null,
+      "login_state": "UNKNOWN",
+      "magicdns_name": null,
+      "magicdns_registered": false,
+      "self_online": false
+    },
+    "connector": {
+      "connector_pending": null,
+      "source": "VM_SIDE_INDEPENDENT",
+      "state": "unknown"
+    },
+    "rca": [
+      "backend_not_running",
+      "self_not_online",
+      "no_state_does_not_imply_not_logged_in",
+      "serve_config_missing",
+      "cert_unknown",
+      "funnel_unknown",
+      "connector_unknown"
+    ],
+    "rca_codes": [
+      "backend_not_running",
+      "self_not_online",
+      "no_state_does_not_imply_not_logged_in",
+      "serve_config_missing",
+      "cert_unknown",
+      "funnel_unknown",
+      "connector_unknown"
+    ],
+    "serve": {
+      "cert_ready": null,
+      "config_present": false,
+      "exact_target": false,
+      "funnel_enabled": null,
+      "magicdns_name": null,
+      "serve_config_present": false,
+      "target": null,
+      "targets": []
+    }
+  },
+  "rca": [
+    "backend_not_running",
+    "self_not_online",
+    "no_state_does_not_imply_not_logged_in",
+    "serve_config_missing",
+    "cert_unknown",
+    "funnel_unknown",
+    "connector_unknown"
+  ],
+  "rca_explanations": {
+    "connector_unknown": "VM 側 connector pending/connected 不從本機 tailscale status 推論；需 VM/connector 端獨立證據。",
+    "magicdns_registered_neq_online": "MagicDNS 名稱註冊或存在，不等於 Self.Online / 可達。",
+    "no_state_does_not_imply_not_logged_in": "BackendState=NoState 只代表 backend 尚無狀態；HaveNodeKey/AuthURL/health 需分開判讀，不能直接斷言未登入。",
+    "serve_config_missing": "本機 tailscale serve 尚無設定，不能宣稱 live serve 上線。"
+  },
+  "schema": "TRACK1-S2-TAILSCALE-RCA/1",
+  "serve_mutations_performed": 0,
+  "serve_status_parsed": {
+    "cert_ready": null,
+    "config_present": false,
+    "funnel_enabled": null,
+    "magicdns_name": null,
+    "target": null
+  }
+}

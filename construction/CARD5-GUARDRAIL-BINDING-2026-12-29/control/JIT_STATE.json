@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "tasks": {
+    "T00": {
+      "depends_on": "",
+      "status": "DONE"
+    },
+    "T01": {
+      "depends_on": "T00",
+      "status": "DONE"
+    },
+    "T02": {
+      "depends_on": "T01",
+      "status": "DONE"
+    },
+    "T03": {
+      "depends_on": "T02",
+      "status": "DONE"
+    },
+    "T04": {
+      "depends_on": "T03",
+      "status": "DONE"
+    },
+    "T05": {
+      "depends_on": "T04",
+      "status": "DONE"
+    },
+    "T06": {
+      "depends_on": "T03,T04",
+      "status": "DONE"
+    },
+    "T07": {
+      "depends_on": "T04,T05",
+      "status": "DONE"
+    },
+    "T08": {
+      "depends_on": "T05,T06,T07",
+      "status": "DONE"
+    },
+    "T09": {
+      "depends_on": "T08",
+      "status": "DONE"
+    }
+  },
+  "ticket_id": "CARD5-GUARDRAIL-BINDING-2026-12-29-01",
+  "updated_at_utc": "2026-12-29T12:51:02Z"
+}

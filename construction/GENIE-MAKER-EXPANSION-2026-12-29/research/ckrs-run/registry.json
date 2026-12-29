@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "scope_id": "GENIE-MAKER-EXPANSION-2026-12-29-READONLY-MINE",
+  "allowed_base": "C:\\Projects\\Agent_Workspace",
+  "roots": [
+    {
+      "root_id": "genie-maker-source",
+      "family": "knowledge",
+      "owner": "owner-authorized",
+      "scope": "GENIE MAKER canonical original mine, read-only",
+      "enabled": true,
+      "authorized": true,
+      "evidence_ref": "Owner-2026-12-29-expansion-ticket",
+      "path": "E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\GENIE MAKER_Workspace\\source",
+      "kind": "directory"
+    },
+    {
+      "root_id": "genie-maker-research",
+      "family": "knowledge",
+      "owner": "owner-authorized",
+      "scope": "GENIE MAKER 12-12 research index and reconciliation baseline",
+      "enabled": true,
+      "authorized": true,
+      "evidence_ref": "Owner-2026-12-29-expansion-ticket",
+      "path": "E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\GENIE MAKER_Workspace\\research",
+      "kind": "directory"
+    },
+    {
+      "root_id": "genie-maker-ambp",
+      "family": "knowledge",
+      "owner": "owner-authorized",
+      "scope": "AMBP-FULL current errata target, read-only",
+      "enabled": true,
+      "authorized": true,
+      "evidence_ref": "Owner-2026-12-29-expansion-ticket",
+      "path": "E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK1-GENIE-MAKER-BUILD-2026-12-29\\AMBP",
+      "kind": "directory"
+    },
+    {
+      "root_id": "track3-baseline",
+      "family": "knowledge",
+      "owner": "owner-authorized",
+      "scope": "baseline-v1.1 design baseline, read-only",
+      "enabled": true,
+      "authorized": true,
+      "evidence_ref": "Owner-2026-12-29-expansion-ticket",
+      "path": "E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK3-BASELINE-V1.1-2026-12-28\\baseline-v1.1",
+      "kind": "directory"
+    },
+    {
+      "root_id": "card21-maker-queue",
+      "family": "knowledge",
+      "owner": "owner-authorized",
+      "scope": "CARD21 MAKER input queue and carrier metadata, read-only",
+      "enabled": true,
+      "authorized": true,
+      "evidence_ref": "Owner-2026-12-29-expansion-ticket",
+      "path": "AES_Workspace\\CARD21-B-LEDGER-2026-12-29\\queues",
+      "kind": "directory"
+    }
+  ]
+}

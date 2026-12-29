@@ -1,0 +1,86 @@
+alias	alias_norm	canonical_id	canonical_name	source_v1_id	status	reason
+ArtifactManifest — AM	artifactmanifestam	C11-e1c07f252290	ArtifactManifest	C-858eb531373b	TRUE_ALIAS_SEALED	same concept variant merged in v1.1
+audit sidecar	auditsidecar	C11-21a23e0dcd7d	Audit Sidecars	C-af15f4836317	TRUE_ALIAS_SEALED	same concept variant merged in v1.1
+Authority Token / Grant	authoritytokengrant	C11-d2675b9a72a4	Grant	C-b3cc57691680	TRUE_ALIAS_SEALED	same concept variant merged in v1.1
+Auto ESM/ESMM promotion	autoesmesmmpromotion	C11-28a78229cca7	Automatic Self-promotion	C-4f436ce61d5d	TRUE_ALIAS_SEALED	same concept variant merged in v1.1
+Binding / Resolution	bindingresolution	C11-ebaef6367682	Binding	C-a6167e4e9781	TRUE_ALIAS_SEALED	same concept variant merged in v1.1
+Decision gates	decisiongates	C11-c4dde9246e54	決策閘門(Decision gates)	C-8c87f74796b7	TRUE_ALIAS_SEALED	same concept variant merged in v1.1
+derived projection	derivedprojection	C11-11722944bc34	Derived Projection(衍生投影)	C-c301fa44d724	TRUE_ALIAS_SEALED	same concept variant merged in v1.1
+does not self-grant	doesnotselfgrant	C11-f5057b14a6e6	Does Not Self-Grant(不得自我授予)	C-f477260728b6	TRUE_ALIAS_SEALED	same concept variant merged in v1.1
+effect reconciliation	effectreconciliation	C11-8e146f4be426	Effect Reconciliation(作用結果對帳)	C-5a4668660267	TRUE_ALIAS_SEALED	same concept variant merged in v1.1
+engineering projection	engineeringprojection	C11-4401321368b8	Engineering Projection(工程投影)	C-2fdb514540ef	TRUE_ALIAS_SEALED	same concept variant merged in v1.1
+entry gate	entrygate	C11-1907a797f450	進場閘門(Entry gate)	C-80d388cf2905	TRUE_ALIAS_SEALED	same concept variant merged in v1.1
+Failure and recovery	failureandrecovery	C11-8bea3e8330d9	Failure Recovery	C-e4b8d7dff8be	TRUE_ALIAS_SEALED	same concept variant merged in v1.1
+Idempotency / Retry	idempotencyretry	C11-eae8f8414719	Idempotency / Replay	C-976028818417	TRUE_ALIAS_SEALED	same concept variant merged in v1.1
+Initial producer/consumer state	initialproducerconsumerstate	C11-05f11665cd43	Producer/Consumer Initial State	C-d11eb709ffee	TRUE_ALIAS_SEALED	same concept variant merged in v1.1
+Legal transitions	legaltransitions	C11-347414583889	合法狀態轉移(Legal transitions)	C-fc3e84b0646d	TRUE_ALIAS_SEALED	same concept variant merged in v1.1
+Memory providers	memoryproviders	C11-d54157f12051	Memory Provider	C-e08a1d75d55d	TRUE_ALIAS_SEALED	same concept variant merged in v1.1
+Named Technology / Provider Currentness Rule	namedtechnologyprovidercurrentnessrule	C11-9e1db863677d	Provider Currentness Rule		TRUE_ALIAS_SEALED	same concept variant merged in v1.1
+no blind retry	noblindretry	C11-dde050467218	禁止 blind retry	C-62d764fbb562	TRUE_ALIAS_SEALED	same concept variant merged in v1.1
+projection / designation	projectiondesignation	C11-85d9e610d739	Projection/Designation(投影/指定)	C-d59e9a4c31e7	TRUE_ALIAS_SEALED	same concept variant merged in v1.1
+projection stale	projectionstale	C11-e6a86e87c280	Projection Stale(投影陳舊)	C-7448c16eb003	TRUE_ALIAS_SEALED	same concept variant merged in v1.1
+proposal/projection only	proposalprojectiononly	C11-7f7399426824	Proposal/Projection Only(僅提案/投影)	C-cfd12f4ed118	TRUE_ALIAS_SEALED	same concept variant merged in v1.1
+provenance laundering	provenancelaundering	C11-711c0ee36041	Provenance Laundering(來源洗白)	C-0bc4dc331117	TRUE_ALIAS_SEALED	same concept variant merged in v1.1
+provenance missing	provenancemissing	C11-10a093c863b7	Provenance Missing(來源缺失)	C-c0185f5ddbe0	TRUE_ALIAS_SEALED	same concept variant merged in v1.1
+Qualification fixtures	qualificationfixtures	C11-53a2f36fc396	Qualification Fixture	C-c9dd65c4e22c	TRUE_ALIAS_SEALED	same concept variant merged in v1.1
+qualification inputs only	qualificationinputsonly	C11-c946d98669c5	Qualification Inputs Only(僅作資格輸入)	C-c09b95d9111c	TRUE_ALIAS_SEALED	same concept variant merged in v1.1
+Qualification requirement	qualificationrequirement	C11-ad071470b634	Qualification Requirements	C-4daea90059ed	TRUE_ALIAS_SEALED	same concept variant merged in v1.1
+Release Authority	releaseauthority	C11-05d7890b2e45	Publisher/Release Authority	C-10b0246d6aa0	TRUE_ALIAS_SEALED	same concept variant merged in v1.1
+Rollback / recovery	rollbackrecovery	C11-51f33deaacfd	Recovery / Rollback	C-74007de1fb12	TRUE_ALIAS_SEALED	same concept variant merged in v1.1
+Runtime/provider binding	runtimeproviderbinding	C11-91e95801c990	Runtime Binding	C-d6562695d0ae	TRUE_ALIAS_SEALED	same concept variant merged in v1.1
+semantic overclaim	semanticoverclaim	C11-4ce81956a5c1	Semantic Overclaim(語意過度宣稱)	C-38eaa0d4bd4d	TRUE_ALIAS_SEALED	same concept variant merged in v1.1
+sidecars exist	sidecarsexist	C11-d49fa9f290b6	Sidecars Exist(側車完整性)	C-0bf66061a935	TRUE_ALIAS_SEALED	same concept variant merged in v1.1
+status overclaim	statusoverclaim	C11-9a59fc4926c5	Status Overclaim(狀態過度宣稱)	C-17e784e25c19	TRUE_ALIAS_SEALED	same concept variant merged in v1.1
+Tool Contract	toolcontract	C11-33c5e18d6b5d	工具契約(Tool Contract)	C-e64d31507f98	TRUE_ALIAS_SEALED	same concept variant merged in v1.1
+TQAEP Kernel/path	tqaepkernelpath	C11-eca3398afc03	TQAEP Kernel/path(資格核心路徑)	C-b0a25dd2d46a	TRUE_ALIAS_SEALED	same concept variant merged in v1.1
+UNKNOWN_EFFECT law	unknowneffectlaw	C11-291d64195e16	UNKNOWN_EFFECT	C-40df1ce49fa8	TRUE_ALIAS_SEALED	same concept variant merged in v1.1
+UNKNOWN_EFFECT possible	unknowneffectpossible	C11-291d64195e16	UNKNOWN_EFFECT	C-40df1ce49fa8	TRUE_ALIAS_SEALED	same concept variant merged in v1.1
+UNKNOWN_EFFECT recovery	unknowneffectrecovery	C11-291d64195e16	UNKNOWN_EFFECT	C-40df1ce49fa8	TRUE_ALIAS_SEALED	same concept variant merged in v1.1
+UNKNOWN_EFFECT 禁止 blind retry	unknowneffect禁止blindretry	C11-dde050467218	禁止 blind retry	C-62d764fbb562	TRUE_ALIAS_SEALED	same concept variant merged in v1.1
+Working Memory	workingmemory	C11-1dedee374a73	Working Memory(工作記憶)	C-2712ab0c6089	TRUE_ALIAS_SEALED	same concept variant merged in v1.1
+不新增第二 TQAEP	不新增第二tqaep	C11-7675f4dfdde2	不建立第二 TQAEP	C-766acd3a50c5	TRUE_ALIAS_SEALED	same concept variant merged in v1.1
+Cancel	cancel	C11-0d1113a18d1f	Cancel Task	C-049508480736	TRUE_ALIAS_SEALED	same concept variant merged in v1.1
+Cancellation	cancellation	C11-0d1113a18d1f	Cancel Task	C-049508480736	TRUE_ALIAS_SEALED	same concept variant merged in v1.1
+Evidence/release	evidencerelease	C11-f51acbb377ea	Evidence/Release Gate	C-8a5b3d34ceb6	TRUE_ALIAS_SEALED	same concept variant merged in v1.1
+grants	grants	C11-9b877883840a	Grants(授權)	C-5a9c763e65fa	TRUE_ALIAS_SEALED	same concept variant merged in v1.1
+provenance_refs	provenancerefs	C11-0d00e5ac1bd7	Provenance Ref	C-74acdaccfe3c	TRUE_ALIAS_SEALED	same concept variant merged in v1.1
+qualification_refs	qualificationrefs	C11-b652a405a41b	Qualification Ref	C-dfce65c339cf	TRUE_ALIAS_SEALED	same concept variant merged in v1.1
+recovery_need	recoveryneed	C11-da2754a25280	Recovery Requirement	C-24c7d17fb4b3	TRUE_ALIAS_SEALED	same concept variant merged in v1.1
+release.requested	releaserequested	C11-dff213645ab0	Release Requested(release.requested)	C-b6eaef739fc8	TRUE_ALIAS_SEALED	same concept variant merged in v1.1
+source/provenance	sourceprovenance	C11-2d3f362f0a72	Source/Provenance(來源/來源證明)	C-15850cc3c7b1	TRUE_ALIAS_SEALED	same concept variant merged in v1.1
+state投影	state投影	C11-022800e65ecc	State 投影(State Projection)	C-cd3368dd7c7f	TRUE_ALIAS_SEALED	same concept variant merged in v1.1
+tqaep-delivery-readback-EDGE	tqaepdeliveryreadbackedge	C11-50b74a7c5645	TQAEP Router EDGE(模糊適用性)	C-7096f5904fb7	TRUE_ALIAS_SEALED	same concept variant merged in v1.1
+tqaep-delivery-readback-NEG	tqaepdeliveryreadbackneg	C11-97cf4be559b9	TQAEP Router NEG(禁止/非觸發)	C-e52a9229b306	TRUE_ALIAS_SEALED	same concept variant merged in v1.1
+tqaep-delivery-readback-NON	tqaepdeliveryreadbacknon	C11-485897cc544b	TQAEP Router NONTRIGGER(無關任務)	C-549b847ac02d	TRUE_ALIAS_SEALED	same concept variant merged in v1.1
+tqaep-delivery-readback-OVR	tqaepdeliveryreadbackovr	C11-b6080e70e10a	TQAEP Router OVERLAP(重疊)	C-cb1d95e77326	TRUE_ALIAS_SEALED	same concept variant merged in v1.1
+tqaep-delivery-readback-POS	tqaepdeliveryreadbackpos	C11-027600e0b170	TQAEP Router POS(明確觸發)	C-bbfa5babf086	TRUE_ALIAS_SEALED	same concept variant merged in v1.1
+tqaep-delivery-readback-SEC	tqaepdeliveryreadbacksec	C11-39fef025542d	TQAEP Router SEC(權限升級拒絕)	C-c9c480398010	TRUE_ALIAS_SEALED	same concept variant merged in v1.1
+tqaep-router-EDGE	tqaeprouteredge	C11-50b74a7c5645	TQAEP Router EDGE(模糊適用性)	C-7096f5904fb7	TRUE_ALIAS_SEALED	same concept variant merged in v1.1
+tqaep-router-NEG	tqaeprouterneg	C11-97cf4be559b9	TQAEP Router NEG(禁止/非觸發)	C-e52a9229b306	TRUE_ALIAS_SEALED	same concept variant merged in v1.1
+tqaep-router-NON	tqaeprouternon	C11-485897cc544b	TQAEP Router NONTRIGGER(無關任務)	C-549b847ac02d	TRUE_ALIAS_SEALED	same concept variant merged in v1.1
+tqaep-router-POS	tqaeprouterpos	C11-027600e0b170	TQAEP Router POS(明確觸發)	C-bbfa5babf086	TRUE_ALIAS_SEALED	same concept variant merged in v1.1
+tqaep-router-SEC	tqaeproutersec	C11-39fef025542d	TQAEP Router SEC(權限升級拒絕)	C-c9c480398010	TRUE_ALIAS_SEALED	same concept variant merged in v1.1
+UNMAPPED→ROUTED→PROSE_LANDED	unmappedroutedproselanded	C11-eb33cdda3784	SourceToProseTrace		TRUE_ALIAS_SEALED	same concept variant merged in v1.1
+上位投影	上位投影	C11-37aa63e2b334	上位投影(Upper Projection)	C-15e41a6a3e50	TRUE_ALIAS_SEALED	same concept variant merged in v1.1
+來源轉正文追蹤	來源轉正文追蹤	C11-eb33cdda3784	SourceToProseTrace		TRUE_ALIAS_SEALED	same concept variant merged in v1.1
+供應商現行性規則	供應商現行性規則	C11-9e1db863677d	Provider Currentness Rule		TRUE_ALIAS_SEALED	same concept variant merged in v1.1
+公共投影	公共投影	C11-eb6e87a91fae	公共投影帳冊池	C-0b333440a83d	TRUE_ALIAS_SEALED	same concept variant merged in v1.1
+公共記憶帳本	公共記憶帳本	C11-eb6e87a91fae	公共投影帳冊池	C-0b333440a83d	TRUE_ALIAS_SEALED	same concept variant merged in v1.1
+公共記憶投影	公共記憶投影	C11-eb6e87a91fae	公共投影帳冊池	C-0b333440a83d	TRUE_ALIAS_SEALED	same concept variant merged in v1.1
+公共記憶投影帳本	公共記憶投影帳本	C11-eb6e87a91fae	公共投影帳冊池	C-0b333440a83d	TRUE_ALIAS_SEALED	same concept variant merged in v1.1
+公共記憶投影帳本池	公共記憶投影帳本池	C11-eb6e87a91fae	公共投影帳冊池	C-0b333440a83d	TRUE_ALIAS_SEALED	same concept variant merged in v1.1
+冷啟動投影	冷啟動投影	C11-56ed3d144071	冷啟動投影帳冊	C-1f63ac92ed61	TRUE_ALIAS_SEALED	same concept variant merged in v1.1
+初始交接狀態	初始交接狀態	C11-05f11665cd43	Producer/Consumer Initial State	C-d11eb709ffee	TRUE_ALIAS_SEALED	same concept variant merged in v1.1
+多投影	多投影	C11-f1314f9b53fd	多投影狀態收斂	C-a28dae35f831	TRUE_ALIAS_SEALED	same concept variant merged in v1.1
+工具契約	工具契約	C11-33c5e18d6b5d	工具契約(Tool Contract)	C-e64d31507f98	TRUE_ALIAS_SEALED	same concept variant merged in v1.1
+德勢場	德勢場	C11-27c2f9d3b142	德勢場（勢場梯度／吸引子語義）		TRUE_ALIAS_SEALED	same concept variant merged in v1.1
+攜投影	攜投影	C11-861b794e4f32	可攜投影	C-36dfdaacad57	TRUE_ALIAS_SEALED	same concept variant merged in v1.1
+最小充分路徑	最小充分路徑	C11-a533718fc45f	Minimal Sufficient Path	C-d7b2be7bd6ee	TRUE_ALIAS_SEALED	same concept variant merged in v1.1
+有序機制	有序機制	C11-c07c0bce095d	Ordered Mechanism	C-29678de7e25e	TRUE_ALIAS_SEALED	same concept variant merged in v1.1
+無上限	無上限	C11-5a1e29b2fb96	無 LOOP 上限	C-617544c44249	TRUE_ALIAS_SEALED	same concept variant merged in v1.1
+路由排除	路由排除	C11-a45063c9c8ca	路由外移	C-00a0602589ef	TRUE_ALIAS_SEALED	same concept variant merged in v1.1
+路由移出	路由移出	C11-a45063c9c8ca	路由外移	C-00a0602589ef	TRUE_ALIAS_SEALED	same concept variant merged in v1.1
+進化圈投影	進化圈投影	C11-5433a2362fba	進化池投影	C-253717f1bcbb	TRUE_ALIAS_SEALED	same concept variant merged in v1.1
+重批要求	重批要求	C11-de85684b53b7	USER_REAPPROVAL_REQUIRED		TRUE_ALIAS_SEALED	same concept variant merged in v1.1
+重新核准	重新核准	C11-de85684b53b7	USER_REAPPROVAL_REQUIRED		TRUE_ALIAS_SEALED	same concept variant merged in v1.1
+降權投影	降權投影	C11-077e849f0206	共享降權能力投影	C-9559602d23a7	TRUE_ALIAS_SEALED	same concept variant merged in v1.1

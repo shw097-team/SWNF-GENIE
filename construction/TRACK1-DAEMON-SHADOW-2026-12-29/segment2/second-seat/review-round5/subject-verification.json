@@ -1,0 +1,35 @@
+{
+  "changed": [],
+  "digests_match": true,
+  "entry_count_matches": true,
+  "excluded_list": [
+    "tmp/**",
+    "seal/**",
+    "second-seat/**",
+    "__pycache__/**",
+    "state/*.sqlite*",
+    "state/*.lock",
+    "state/heartbeat.json",
+    "state/shadow-window-metrics.json",
+    "state/*snapshot*",
+    "state/daemon.pid",
+    "state/daemon.lock",
+    "*.writer.lock",
+    "HANDOFF.md",
+    "FINAL-REPORT.md",
+    "EXIT-GATE.json",
+    "evidence/10-*"
+  ],
+  "extra": [],
+  "missing": [],
+  "protected_wrongly_excluded": [
+    "src/courier2/__pycache__/approval.cpython-312.pyc",
+    "src/courier2/__pycache__/dispatch.cpython-312.pyc"
+  ],
+  "recomputed_file_count": 141,
+  "recomputed_subject_digest": "sha256:7bc86d984c7f20f3905e857365b725c3e06615b8164de10350c15e3f4bbebd8d",
+  "recorded_entries_canonical_digest": "sha256:7bc86d984c7f20f3905e857365b725c3e06615b8164de10350c15e3f4bbebd8d",
+  "recorded_file_count": 141,
+  "recorded_subject_digest": "sha256:7bc86d984c7f20f3905e857365b725c3e06615b8164de10350c15e3f4bbebd8d",
+  "subject_path": "C:/Projects/Agent_Workspace/E12 & SUNF-VNMCE_Workspace/SWNF_Workspace/TRACK1-DAEMON-SHADOW-2026-12-29/segment2/second-seat/REVIEW-SUBJECT.json"
+}

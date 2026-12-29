@@ -1,0 +1,41 @@
+{
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "core": true,
+  "evidence_levels": {
+    "EXISTS": true,
+    "LIVE_PATH_TESTED": true,
+    "NATURAL_TRIGGERED": true,
+    "SABOTAGE_TESTED": true
+  },
+  "exists": true,
+  "generated_at_utc": "2026-12-29T13:17:38Z",
+  "id": "C5-A13",
+  "live_path_test": {
+    "criterion_revision": "CARD5-GATE-v2.0-FINAL-2026-12-29T17:38+08",
+    "decision_id": "D-6A91002EAA9FA1CE",
+    "input_snapshot_hash": "sha256:b9e2af0778edc59c3f8189b1a90fef74c6759b5606c9e6a1482796cd83c57d9c",
+    "status": "fail",
+    "timestamp_utc": "2026-12-29T13:17:38Z"
+  },
+  "natural_trigger": {
+    "approach": "isolated synthetic 300 rehearsal auto-enable path",
+    "digest": "sha256:d85b3dba11fcbc5f0a7f96d5e68fff5c4f6d9769e2d1c3f15072b90aa3f58bad",
+    "observed": {
+      "live_denom_after": 116,
+      "mode_after": "FULL",
+      "unique_decision_ids": 300
+    },
+    "ok": true,
+    "ref": "evidence/binding/natural/C5-A13-natural.json"
+  },
+  "run_digest": "sha256:95fa507dc79575cd1ece4f2e5f5ad884324a157e2c6cb8f8b3ef0dce5a0fc5fd",
+  "sabotage_test": {
+    "approach": "mutate a passing synthetic input so the guardrail must reject",
+    "digest": "sha256:cc2af3468939dd5d7d1a58dc1dc196987d0074b12ee90ddea817c2b4534f4d69",
+    "observed": "fail",
+    "ok": true,
+    "ref": "evidence/binding/sabotage/C5-A13-sabotage.json"
+  },
+  "schema": "CARD5_GUARDRAIL_ROW_RUN/1",
+  "status": "BOUND"
+}

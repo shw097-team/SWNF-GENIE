@@ -1,0 +1,70 @@
+{
+  "case": "evaluation_error_denom_unreadable",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "digest": "sha256:a57bc2e9809b182329f586a7c6d4bef185b8b08edf79079def689a709a07984c",
+  "enable_gate": {
+    "case": "evaluation_error_denom_unreadable",
+    "eligible_now": false,
+    "fail_closed": true,
+    "full_enforce_enabled": false,
+    "mode_after": "CANARY",
+    "note": "activation gate rejected or errored; no FULL state",
+    "ok": true,
+    "phase": "enable_gate",
+    "status_counts": {
+      "error": 3,
+      "fail": 1,
+      "pass": 25,
+      "skip": 0,
+      "warn": 0
+    }
+  },
+  "generated_at_utc": "2026-12-29T12:22:10Z",
+  "ok": true,
+  "runtime": {
+    "bell_written": true,
+    "case": "evaluation_error_denom_unreadable",
+    "detail": {
+      "runtime_rollback": true,
+      "status_by_id": {
+        "C5-A01": "error",
+        "C5-A02": "error",
+        "C5-A03": "error",
+        "C5-A04": "pass",
+        "C5-A05": "pass",
+        "C5-A06": "pass",
+        "C5-A07": "pass",
+        "C5-A08": "pass",
+        "C5-A09": "pass",
+        "C5-A10": "pass",
+        "C5-A11": "pass",
+        "C5-A12": "pass",
+        "C5-A13": "fail",
+        "C5-E01": "pass",
+        "C5-G01": "pass",
+        "C5-G02": "pass",
+        "C5-G03": "pass",
+        "C5-G04": "pass",
+        "C5-G05": "pass",
+        "C5-G06": "pass",
+        "C5-G07": "pass",
+        "C5-G08": "pass",
+        "C5-G09": "pass",
+        "C5-G10": "pass",
+        "C5-G11": "pass",
+        "C5-G12": "pass",
+        "C5-G13": "pass",
+        "C5-T01": "pass",
+        "C5-T02": "pass"
+      }
+    },
+    "fail_safe": true,
+    "full_enforce_enabled": false,
+    "mode_after": "SHADOW",
+    "ok": true,
+    "phase": "runtime",
+    "rollback_receipt_count": 1,
+    "subject_change_receipt_count": 0
+  },
+  "schema": "CARD5_FAULT_INJECTION_CASE/1"
+}

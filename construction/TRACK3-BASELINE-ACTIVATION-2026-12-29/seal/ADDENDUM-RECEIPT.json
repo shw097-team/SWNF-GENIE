@@ -1,0 +1,20 @@
+{
+  "archive_bytes": 32376,
+  "archive_path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK3-BASELINE-ACTIVATION-2026-12-29\\seal\\FINAL-ADDENDUM.zip",
+  "archive_sha256": "cb99dac95dafbbc930c538620ed07708ebbe32e81b5af186ee7b17316e38fdbc",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "content_digest": "sha256:84fd0cc523f869057692b8ffe27bc95da745d18cb759911706c02f56d1c7ca56",
+  "content_manifest_path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK3-BASELINE-ACTIVATION-2026-12-29\\seal\\ADDENDUM-MANIFEST.json",
+  "content_manifest_sha256": "922bb7fdf8beb00b5ba7b06e3b2abacc635fb71f2c8a283765c15ef5435e4470",
+  "digest": "sha256:e7e9ecb61611212f5830983235aedd77f099cfa65313f78e3c93817d3ef5a510",
+  "file_count": 17,
+  "generated_at_utc": "2026-12-29T14:49:55Z",
+  "readback_ok": true,
+  "readback_ref": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK3-BASELINE-ACTIVATION-2026-12-29\\seal\\ADDENDUM-READBACK.json",
+  "reporting_only_external_publication": false,
+  "restore_ok": true,
+  "restore_ref": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK3-BASELINE-ACTIVATION-2026-12-29\\seal\\ADDENDUM-RESTORE-DRILL.json",
+  "schema": "T3BA-SEAL-RECEIPT/ADDENDUM/1",
+  "seal_digest": "sha256:c351e182ccc6d87956f88e7b4356504c93768bf0c3d81401a990e5d16ebb4628",
+  "seal_mode": "addendum"
+}

@@ -1,0 +1,95 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "board/board_manifest/v1",
+  "title": "BoardManifest v1",
+  "type": "object",
+  "required": [
+    "board_id",
+    "owner_acceptance",
+    "domain_policy_pack",
+    "true_gate_table",
+    "shadow_exit_policy"
+  ],
+  "properties": {
+    "board_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "board_digest": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "owner_acceptance": {
+      "const": "PAVE-DECISION-RECORD/1"
+    },
+    "domain_policy_pack": {
+      "type": "object",
+      "required": [
+        "id",
+        "version",
+        "digest"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "version": {
+          "type": "string"
+        },
+        "digest": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        }
+      }
+    },
+    "true_gate_table": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "gate_id",
+          "action_class",
+          "scope",
+          "owner_action"
+        ],
+        "properties": {
+          "gate_id": {
+            "type": "string"
+          },
+          "action_class": {
+            "enum": [
+              "real_money",
+              "external_publication",
+              "irreversible_change",
+              "credential_or_permission",
+              "owner_physical_identity",
+              "scope_budget_expansion"
+            ]
+          },
+          "scope": {
+            "type": "string"
+          },
+          "owner_action": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "shadow_exit_policy": {
+      "type": "object",
+      "required": [
+        "policy_id",
+        "digest"
+      ],
+      "properties": {
+        "policy_id": {
+          "type": "string"
+        },
+        "digest": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        }
+      }
+    }
+  }
+}

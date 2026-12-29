@@ -1,0 +1,27 @@
+{
+  "schema": "SWNF-T3-V11-DELIVERY-INDEX/1",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "generated_at_local": "2026-12-29T08:30:54+08:00",
+  "reports": {
+    "README.md": {
+      "sha256": "0f0e51c5fb0e210ae4bb6347f30748e6d7a2ee55a004b028666fae80b47238e9",
+      "bytes": 1961
+    },
+    "FINAL-REPORT.md": {
+      "sha256": "522f5ba4fbdec749d91852eca3a15167b082efb0d806dc4e2d128625e8162d45",
+      "bytes": 8908
+    },
+    "ACCEPTANCE-CARD.md": {
+      "sha256": "bacb6c349ada393e75a802a610fcd5dd684da0273471e054884adaa66c509104",
+      "bytes": 4194
+    },
+    "HANDOFF.md": {
+      "sha256": "ef8049da8c2d2f9c1b1f4616d089bb444d96a0ca6c8cb4b1e2b09a97722980a5",
+      "bytes": 2419
+    }
+  },
+  "pack_digest": "sha256:80472a081d961ea1f811ca2cc6c3e2aa1e59f8737e355a82b20b812dbc343a89",
+  "seal_digest": "sha256:977aad7b5afda4abc0f101edbc939d0a64398eced1a02de3fb70d114b16661a2",
+  "shared_receipt_anchor": "sha256:d8b6071e13bdc7f99280877018b71122588085f536f23eef32aab6690c6f9083",
+  "status": "TECHNICAL_PASS_AWAITING_OWNER_ACCEPTANCE"
+}

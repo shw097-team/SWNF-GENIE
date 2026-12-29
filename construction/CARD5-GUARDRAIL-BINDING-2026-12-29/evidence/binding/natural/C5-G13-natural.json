@@ -1,0 +1,15 @@
+{
+  "approach": "two rollback/recover cycles then third recovery blocked by cap",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "digest": "sha256:08a061121555f0752d7cf796617357bd04ecd8f8158fc91328df878a26825e87",
+  "generated_at_utc": "2026-12-29T13:17:35Z",
+  "guardrail_id": "C5-G13",
+  "kind": "natural",
+  "observed": {
+    "enabled": "FULL",
+    "mode_after": "PETITION",
+    "third_result": "OSCILLATION_LIMIT_EXCEEDED"
+  },
+  "ok": true,
+  "schema": "CARD5_ROW_NATURAL/1"
+}

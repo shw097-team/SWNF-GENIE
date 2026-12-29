@@ -1,0 +1,20 @@
+{
+  "board_card_id": "CARD-MVP-002",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "generated_at_utc": "2026-12-29T13:49:47.848Z",
+  "host_authenticity_verified": false,
+  "schema": "TRACK1-S2-MVP-UX-METRICS-EVIDENCE/1",
+  "source": "JOURNAL_MVP_UX_METRICS_EVENT",
+  "ux_event_id": "evt_982fec1d2e4f413998b22e54b1c870db",
+  "ux_metrics": {
+    "dispatch_to_start_latency_seconds": 0.011,
+    "dropped_count": 0,
+    "end_to_end_seconds": 6287.824,
+    "owner_approval_wait_seconds": 6207.501,
+    "reconcile_latency_seconds": 0.012,
+    "redispatch_count": 0,
+    "reply_latency_seconds": 80.296,
+    "schedule_update_latency_seconds": 0.004
+  },
+  "work_order_id": "WO-MVP-2026-12-29-002"
+}

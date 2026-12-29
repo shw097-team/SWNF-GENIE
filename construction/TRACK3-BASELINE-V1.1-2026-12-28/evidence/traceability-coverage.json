@@ -1,0 +1,13 @@
+{
+  "schema": "SWNF-T3-V11-TRACEABILITY/1",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "adopted_concepts": 306,
+  "concepts_in_body": 306,
+  "conflicts": 21,
+  "conflicts_covered": 21,
+  "matrix_cells": 20,
+  "matrix_cells_covered": 20,
+  "all_covered": true,
+  "doc": "baseline-v1.1/BASELINE-V1.1.md",
+  "matrix": "baseline-v1.1/traceability-matrix-v1.1.tsv"
+}

@@ -1,0 +1,11 @@
+{
+  "chain_ok": true,
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "host_authenticity_verified": false,
+  "projection_digest_after": "1379c06e83e77eaf667534dc810d477dc279bfaa90ba156256cbbd546c5a7901",
+  "projection_digest_before": "1379c06e83e77eaf667534dc810d477dc279bfaa90ba156256cbbd546c5a7901",
+  "receipt_type": "BackupRestoreDrillReceipt/1",
+  "replay_idempotent": true,
+  "result": "PASS",
+  "verify_ok": true
+}

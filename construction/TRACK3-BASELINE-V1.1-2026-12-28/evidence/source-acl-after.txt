@@ -1,0 +1,12 @@
+C:\Projects\Agent_Workspace\E12 & SUNF-VNMCE_Workspace\資料庫\SWNF資料庫 NT AUTHORITY\Authenticated Users:(OI)(CI)(DENY)(DE,WD,AD,WEA,DC,WA)
+                                                                   S-1-5-21-718366252-2451019740-595105608-1513538218:(I)(OI)(CI)(M)
+                                                                   S-1-5-21-947775465-3018968995-1133923944-3166074710:(I)(OI)(CI)(M)
+                                                                   DESKTOP-57EO414\CodexSandboxUsers:(I)(OI)(CI)(M)
+                                                                   S-1-5-21-2939360458-3831534895-2828434169-1755235887:(I)(OI)(CI)(M)
+                                                                   BUILTIN\Administrators:(I)(OI)(CI)(F)
+                                                                   NT AUTHORITY\SYSTEM:(I)(OI)(CI)(F)
+                                                                   BUILTIN\Users:(I)(OI)(CI)(RX)
+                                                                   NT AUTHORITY\Authenticated Users:(I)(M)
+                                                                   NT AUTHORITY\Authenticated Users:(I)(OI)(CI)(IO)(M)
+
+Successfully processed 1 files; Failed processing 0 files

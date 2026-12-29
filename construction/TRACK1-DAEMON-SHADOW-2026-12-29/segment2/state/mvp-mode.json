@@ -1,0 +1,14 @@
+{
+  "activation_gate_not_claimed_passed": true,
+  "activation_gate_separate": true,
+  "config_digest": "sha256:c53b4d889249d9378f5cb08ddcb6d02764bcf4673ae2234769c6ebc9ae3bccbc",
+  "enabled": true,
+  "kill_switch_latched": false,
+  "last_event_id": "evt_b99b0a21276b40abaaf06535922fcfe3",
+  "last_seq": 67,
+  "mvp_mode_enabled": true,
+  "owner_directive_ref": "OWNER-DIRECTIVE-2026-12-29T20:05-MVP",
+  "schema": "TRACK1-S2-MVP-MODE-STATE/1",
+  "source_projection": "JOURNAL_PROJECTION",
+  "updated_at_utc": "2026-12-29T13:50:20.724Z"
+}

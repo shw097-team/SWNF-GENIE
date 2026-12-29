@@ -1,0 +1,10 @@
+{
+  "schema": "TRACK1-S2-ORCA-PIN/1",
+  "ticket_id": "TRACK1-DAEMON-S2-2026-12-29",
+  "pinned_version": "1.4.324",
+  "guide_sha256": "sha256:cf0dcb49e03b5943f71d444b980a53a128374b2b25d4472092b8e473bc8b83be",
+  "global_orca_settings_modified": false,
+  "auto_update_action": "RECORD_AND_REPORT_ONLY",
+  "on_version_guide_or_flag_drift": "REFUSE_START_AND_ALERT",
+  "never_guess_flags": true
+}

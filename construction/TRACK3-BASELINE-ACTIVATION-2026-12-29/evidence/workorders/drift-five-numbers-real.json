@@ -1,0 +1,110 @@
+{
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "digest": "sha256:c7cb890a050d1daf39c8f673d7944392d40a5afbe15ef4729b6b4129297fa5c7",
+  "external_track_scope": {
+    "denominators": {
+      "direct_source_mine_citations": {
+        "denominator": 174,
+        "numerator": 0,
+        "unit": "lines"
+      },
+      "invalid_version_digest_citations": {
+        "denominator": 0,
+        "numerator": 0,
+        "unit": "citations"
+      },
+      "old_wording_or_loser_hits": {
+        "denominator": 174,
+        "numerator": 0,
+        "unit": "lines"
+      },
+      "out_of_baseline_concept_references": {
+        "denominator": 0,
+        "numerator": 0,
+        "unit": "citations"
+      },
+      "sealed_alias_references": {
+        "denominator": 0,
+        "numerator": 0,
+        "unit": "citations"
+      }
+    },
+    "documents_scanned": 2,
+    "external_track_consumer_events": 0,
+    "five_numbers": {
+      "direct_source_mine_citations": 0,
+      "invalid_version_digest_citations": 0,
+      "old_wording_or_loser_hits": 0,
+      "out_of_baseline_concept_references": 0,
+      "sealed_alias_references": 0
+    },
+    "note": "Two real work orders exist but are pre-v1.1 and non-compliant; no external two-track consumer event citing baseline-v1.1 was observed.",
+    "status": "NOBODY_USING_BASELINE_YET"
+  },
+  "generated_at_utc": "2026-12-29T14:03:01Z",
+  "in_ticket_consumer_scope": {
+    "citations_denominator": 94,
+    "consumer_events": 40,
+    "denominators": {
+      "direct_source_mine_citations": {
+        "denominator": 40,
+        "numerator": 0,
+        "unit": "lines"
+      },
+      "invalid_version_digest_citations": {
+        "denominator": 94,
+        "numerator": 0,
+        "unit": "citations"
+      },
+      "old_wording_or_loser_hits": {
+        "denominator": 40,
+        "numerator": 10,
+        "unit": "lines"
+      },
+      "out_of_baseline_concept_references": {
+        "denominator": 94,
+        "numerator": 0,
+        "unit": "citations"
+      },
+      "sealed_alias_references": {
+        "denominator": 94,
+        "numerator": 0,
+        "unit": "citations"
+      }
+    },
+    "documents_scanned": 2,
+    "five_numbers": {
+      "direct_source_mine_citations": 0,
+      "invalid_version_digest_citations": 0,
+      "old_wording_or_loser_hits": 10,
+      "out_of_baseline_concept_references": 0,
+      "sealed_alias_references": 0
+    },
+    "non_empty_lines_denominator": 40,
+    "per_document": [
+      {
+        "allowed": false,
+        "citation_count": 52,
+        "doc_id": "T3BA-BLIND-CONSUMER-AGENT-1",
+        "line_count": 20,
+        "violation_codes": [
+          "SEALED_ALIAS_OR_LOSER_BLOCKED"
+        ]
+      },
+      {
+        "allowed": false,
+        "citation_count": 42,
+        "doc_id": "T3BA-BLIND-CONSUMER-AGENT-2",
+        "line_count": 20,
+        "violation_codes": [
+          "SEALED_ALIAS_OR_LOSER_BLOCKED"
+        ]
+      }
+    ],
+    "question_count": 20,
+    "respondent_runs": 2,
+    "status": "IN_TICKET_INDEPENDENT_CONSUMER_RUN_NOT_EXTERNAL_TRACK_WORKORDER"
+  },
+  "schema": "T3BA-DRIFT-FIVE-NUMBERS-REAL-EVENT/1",
+  "what_this_is_not": "In-ticket blind consumer answers are real events for this ticket's blind test, but they are NOT external track work-order consumption and do NOT close Card18 Gate 5. External track events remain 0 = 沒人用, not 沒漂移."
+}

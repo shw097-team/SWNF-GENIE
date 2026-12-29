@@ -1,0 +1,13 @@
+metric	value
+carrier_rows_total	67
+carrier_active_66	66
+carrier_withdrawn	1
+vt_11_15	5
+closed_generation_and_fuzz	2
+active_denominator_73	73
+full_queue_classification	"{""SUBSTANTIVE"": 29, ""WITHDRAWN_TO_RESIDUAL"": 1, ""WRITE_OFF"": 37}"
+active_queue_classification	"{""SUBSTANTIVE"": 29, ""WRITE_OFF"": 37}"
+batch_counts	"{""BATCH-1"": 55, ""BATCH-3"": 13, ""BATCH-2"": 5}"
+expiry_counts_queue_all	"{""2027-01-15"": 12, ""2027-01-31"": 55}"
+expiry_counts_queue_active	"{""2027-01-15"": 12, ""2027-01-31"": 54}"
+orphan_rows	0

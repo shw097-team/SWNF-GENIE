@@ -1,0 +1,55 @@
+{
+  "schema": "TRACK1-S2-SUPERVISION-CONFIG/1",
+  "ticket_id": "TRACK1-DAEMON-S2-2026-12-29",
+  "service_wrapper_choice": "WINSW",
+  "nssm_forbidden": true,
+  "service": {
+    "id": "AES-Track1-CourierDaemon-S2",
+    "display_name": "AES Track1 Courier Daemon Segment2",
+    "description": "Track1 courier daemon segment2 with singleton lock, startup replay reconciliation, and fail-closed Orca pin.",
+    "start_mode": "Automatic",
+    "executable": "C:/Program Files/WindowsApps/OpenAI.CodexPrimaryRuntime.v26-1221-1159-0_26.1221.1159.0_x64__3k8sg7r9htsxt/dependencies/python/python.exe",
+    "arguments": "-B -m courier2.service --root \"C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK1-DAEMON-SHADOW-2026-12-29\\segment2\"",
+    "working_directory": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK1-DAEMON-SHADOW-2026-12-29\\segment2",
+    "pythonpath": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK1-DAEMON-SHADOW-2026-12-29\\segment2\\src",
+    "stop_timeout_seconds": 20,
+    "log_mode": "roll-by-size",
+    "log_size_threshold": "10485760",
+    "log_keep_files": 5,
+    "recovery_actions": [
+      {"action": "restart", "delay_ms": 5000},
+      {"action": "restart", "delay_ms": 15000},
+      {"action": "restart", "delay_ms": 30000}
+    ],
+    "reset_failure_time_seconds": 86400,
+    "recovery_action_on_non_crash_failure": true
+  },
+  "singleton": {
+    "lock_file": "state/courier2.lock",
+    "startup_sequence": [
+      "acquire_single_instance_lock",
+      "open_journal_writer",
+      "mark_interrupted_indeterminate_to_L1_queue",
+      "replay_and_reconcile_before_accepting_orders",
+      "orca_selfcheck_pin_and_guide",
+      "accept_orders"
+    ]
+  },
+  "heartbeat": {
+    "l1_side_stale_after_seconds": 180,
+    "l1_side_alert_on_stale": true,
+    "daemon_does_not_self_certify_liveness": true
+  },
+  "journal_retention": {
+    "delete_allowed": false,
+    "archive_only": true,
+    "archive_dir": "state/archives",
+    "digest_chain_required": true
+  },
+  "orca_update": {
+    "version_pin": "1.4.324",
+    "on_version_or_flag_or_guide_drift": "REFUSE_START_AND_ALERT",
+    "never_guess_flags": true,
+    "repin_runbook_ref": "governance/ORCA-REPIN-RUNBOOK.md"
+  }
+}

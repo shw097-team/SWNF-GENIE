@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "kind": "CKRS_TOOLCHAIN_RECEIPTS",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "created_at_utc": "2026-12-29T14:07:37.482562+00:00",
+  "runtime": {
+    "name": "ckrs",
+    "version": "0.9.0",
+    "runtime_module_sha256": "805ab1f5dd13aba9922eed2027fbd6ea9095fb11c60138f39980a1e24db2d187",
+    "plugin_tree_sha256": "656278032f96737084e482d6beb7125b9865e663371d252d5a2c99f9d0c32ed3",
+    "load_errors": 0,
+    "registered_commands": 74
+  },
+  "scope_id": "GENIE-MAKER-EXPANSION-2026-12-29-READONLY-MINE",
+  "commands": [
+    {
+      "command": "version/plugins",
+      "status": "PASS",
+      "evidence": "CKRS 0.9.0, 74 commands, 0 load errors"
+    },
+    {
+      "command": "brief",
+      "status": "READY_FOR_RESEARCH",
+      "evidence": "brief.json",
+      "sha256": "879b2f19cacb599e8595ddd220919775700f338431e78bec61fc7539e23d0718"
+    },
+    {
+      "command": "jit-init/advance/status",
+      "status": "COMPLETE",
+      "evidence": "jit-state.json",
+      "sha256": "354a1cf4434ef20633e772b590118f9e9372f07d9a4a8d5d045338c48cd51c03"
+    },
+    {
+      "command": "search",
+      "status": "PASS",
+      "evidence": "searches/* + query-summary.json",
+      "query_count": 6,
+      "total_hits": 2430
+    },
+    {
+      "command": "evidence-span",
+      "status": "ALLOW",
+      "evidence": "evidence/EVIDENCE-SPAN-01.json",
+      "sha256": "6288958c6d32484ae2be19b3785bb1abdea78c424e8a6f527fd914a67af9326d",
+      "semantic_pass": false
+    },
+    {
+      "command": "report-audit",
+      "status": "PASS",
+      "evidence": "report-audit.json",
+      "sha256": "321d6f5391490b1c962b385e930fc59b58b197baedda6362a57aac681daacfe0",
+      "locator_count": 60,
+      "source_coverage_ratio": 0.4112
+    },
+    {
+      "command": "ledger-summary",
+      "status": "PASS",
+      "evidence": "query-summary.json",
+      "sha256": "026dba583b7960d775b821c30a7bdff5a133e97b335608dd6d92175b1972609e"
+    },
+    {
+      "command": "manifest-build/verify",
+      "status": "PASS",
+      "evidence": "delivery-manifest.json",
+      "sha256": "f7d73f57cd8705f4a3d5f122b96a81b3c0a16a88009b2b8dd6609b87c3243fd5",
+      "file_count": 21
+    }
+  ],
+  "notes": [
+    "report-audit is deterministic coverage heuristic, not semantic truth proof",
+    "evidence-span semantic_pass=false and host_authenticity_verified=false",
+    "JIT O0-O8 complete; O6 triggered because independent second-seat review required"
+  ]
+}

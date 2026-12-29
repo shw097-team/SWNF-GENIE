@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "kind": "SECOND_SEAT_REVIEW_FINAL",
+  "reviewer": "independent-fresh-context-same-model",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "same_model_bounded": true,
+  "snapshot_at": "2026-12-29T14:03:25Z",
+  "checks": {
+    "baseline": {
+      "entries": 50,
+      "dimensions": 9,
+      "empty_fields": 0,
+      "sha256": "6f96df472a1e6f3a62970711174c1def65782ee2f9f66ddff42784b622dd1240",
+      "hash_match": true
+    },
+    "delta": {
+      "headers_D01_D18_present": 18,
+      "missing_headers": [],
+      "header_baseline_digest_match": true,
+      "unknown_ND_IDs": [],
+      "D18_references_interface_manifest": true
+    },
+    "full_recheck": {
+      "status": "PASS",
+      "all_recorded_hashes_match": true,
+      "mismatched_hashes": []
+    },
+    "baseline_reference_gate": {
+      "ok": true,
+      "base_decision": "ALLOW",
+      "injections_total": 5,
+      "injections_rejected": 5,
+      "all_five_rejected": true
+    },
+    "spotcheck": {
+      "all_pass": true,
+      "sample_size": 100,
+      "checked": 100,
+      "passed": 100,
+      "failed": 0,
+      "tsv_rows": 100
+    },
+    "claim_extraction": {
+      "ledger_rows": 1938,
+      "claims_total": 1938,
+      "quote_failed": 0,
+      "coverage_pct": 100.0,
+      "coverage_rows_done": true
+    },
+    "ledger": {
+      "rows_total": 74,
+      "carrier_rows": 67,
+      "active_denominator": 73,
+      "queue_active": 66,
+      "queue_withdrawn": 1,
+      "substantive": 29,
+      "write_off": 37,
+      "batch_counts": {
+        "BATCH-0": 0,
+        "BATCH-1": 55,
+        "BATCH-2": 5,
+        "BATCH-3": 13,
+        "BATCH-4": 0
+      },
+      "orphan_rows": 0,
+      "cross_batch_bad": 0,
+      "expiry_preregistered": 12
+    },
+    "adjudication": {
+      "conflicts": 20,
+      "residuals": 9,
+      "errata": 17,
+      "errata_source": "AMBP-FULL-ERRATA.md IDs",
+      "AMBP_FULL_hash": "721497e6e423fb415fc59278875a55973273414e472a9f878787c80d1b8c79e9",
+      "AMBP_FULL_matches_OLD_MINE_DISPOSITION": true
+    },
+    "gen2_interface_manifest": {
+      "version": "1.0.0",
+      "sha256": "2a8d3bcc7d049e71c56af6c4899bcdd3cd3d898b64cf7fefc42e420cf09ccb9d",
+      "hash_match": true,
+      "D18_references_manifest": true,
+      "schema_copied": false,
+      "CARD44_status": "ABSORBED_VERSION_AND_HASH",
+      "R07": "R-07_CLOSED_CONSUMED"
+    },
+    "tasks": {
+      "columns": 6,
+      "rows": 17,
+      "all_rows_six_columns": true,
+      "hold_or_unverified_rows": 0
+    },
+    "claim_ceiling": {
+      "value": "TEST_ENV_ONLY",
+      "verified": true
+    }
+  },
+  "independent_spotcheck": {
+    "sample_size": 100,
+    "checked": 100,
+    "passed": 100,
+    "failed": 0,
+    "pct": 5.16,
+    "seed": 20261229
+  },
+  "blocking": [],
+  "nonblocking": [
+    "Same-model fresh-context bounded review; not an independent-model review.",
+    "Structural and hash recheck only; does not replace Owner acceptance or external semantic qualification."
+  ],
+  "blocking_count": 0,
+  "verdict": "PASS"
+}

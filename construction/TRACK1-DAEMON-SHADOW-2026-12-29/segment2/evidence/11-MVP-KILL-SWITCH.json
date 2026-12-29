@@ -1,0 +1,43 @@
+{
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "dispatcher_called_count": 0,
+  "gate_after_kill": {
+    "allowed": false,
+    "code": "MVP_KILL_SWITCH_LATCHED"
+  },
+  "gate_before": {
+    "allowed": true,
+    "code": null
+  },
+  "generated_at_utc": "2026-12-29T13:50:20.745Z",
+  "host_authenticity_verified": false,
+  "journal_chain_ok": true,
+  "kill_switch_event_id": "evt_19ca207579ca4037afbf061a7e42a789",
+  "kill_switch_latency_ms": 15.184,
+  "kill_switch_state_latched": true,
+  "ok": true,
+  "probe_dispatch_result": {
+    "code": "MVP_KILL_SWITCH_LATCHED",
+    "dispatcher_called": false,
+    "max_allowed_ms": 1000,
+    "reject_latency_ms": 3.727,
+    "status": "REJECTED_WHITELIST"
+  },
+  "prohibited_effects": {
+    "enforce_changed": false,
+    "real_dispatch_executed_in_kill_drill": false,
+    "second_work_order_dispatched": false
+  },
+  "rejected_audit_event_id": "evt_31d0ad4da3664bff9b94e41e59b7d3d9",
+  "restore_after_drill": {
+    "gate_allowed": true,
+    "kill_switch_latched": false,
+    "mvp_mode_enabled": true,
+    "note": "Owner 20:05 directive authorizes mvp_mode on; kill-switch drill is not a standing disable.",
+    "owner_directive_ref": "OWNER-DIRECTIVE-2026-12-29T20:05-MVP",
+    "restore_event_id": "evt_b99b0a21276b40abaaf06535922fcfe3"
+  },
+  "schema": "TRACK1-S2-MVP-KILL-SWITCH/1",
+  "scope": "MVP_MODE_LIVE_JOURNAL_KILL_SWITCH",
+  "ticket_id": "TRACK1-DAEMON-S2-2026-12-29"
+}

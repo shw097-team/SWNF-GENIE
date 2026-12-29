@@ -1,0 +1,197 @@
+{
+  "authority_scope": "SEGMENT3_PIPELINE_PREBUILT_ONLY",
+  "cursor_advanced": true,
+  "cursor_after": 3,
+  "cursor_before": 0,
+  "dedupe_ok": true,
+  "events": [
+    {
+      "digest": "sha256:8a0ab1dd59dccfa12e2178521df16d6daeb650484ae937eb541a8d50f58b9aca",
+      "event_id": "task:T-1",
+      "state": "RUNNING",
+      "trust": "untrusted"
+    },
+    {
+      "digest": "sha256:2bda9afaa6aba0bd01a85a853d9921903e8283aed1c20dbc7ab785888ef365d6",
+      "event_id": "task:T-2",
+      "state": "QUEUED",
+      "trust": "untrusted"
+    },
+    {
+      "digest": "sha256:42c9a1f8975cecf623c13c9459379ce1420f2cfb3bf8939034a3583496e0bc26",
+      "event_id": "task:T-3",
+      "state": "RUNNING",
+      "trust": "untrusted"
+    }
+  ],
+  "failures": [],
+  "first_new_count": 2,
+  "journal_chain_ok": true,
+  "journal_counts": {
+    "WAIT_EVENTS_POLL": 2,
+    "WAIT_EVENTS_RECEIPT": 2
+  },
+  "journal_event_ids": [
+    "evt_4607311ef3794763ad70f98e64819e0c",
+    "evt_a3db8e7df59c4ba8afef7aca19b0fdf4",
+    "evt_861dcc5b99e1426a950f664cad6e8b2f",
+    "evt_507dafa7dc704493bd3e339913d33a23"
+  ],
+  "manual_paste_active": true,
+  "manual_paste_retired": false,
+  "mutating_commands_called": [],
+  "observer_mode": "SCRIPTED_PREBUILT_DRILL",
+  "ok": true,
+  "poll_count": 2,
+  "polls": [
+    {
+      "authority_scope": "SEGMENT3_PIPELINE_PREBUILT_ONLY",
+      "commands_called": [
+        "read_events"
+      ],
+      "cursor": 2,
+      "cursor_after": 2,
+      "cursor_before": 0,
+      "duplicate_count": 0,
+      "events": [
+        {
+          "digest": "sha256:8a0ab1dd59dccfa12e2178521df16d6daeb650484ae937eb541a8d50f58b9aca",
+          "event_id": "task:T-1",
+          "state": "RUNNING",
+          "trust": "untrusted"
+        },
+        {
+          "digest": "sha256:2bda9afaa6aba0bd01a85a853d9921903e8283aed1c20dbc7ab785888ef365d6",
+          "event_id": "task:T-2",
+          "state": "QUEUED",
+          "trust": "untrusted"
+        }
+      ],
+      "journal_event_ids": [
+        "evt_4607311ef3794763ad70f98e64819e0c",
+        "evt_a3db8e7df59c4ba8afef7aca19b0fdf4"
+      ],
+      "journal_poll_event_id": "evt_4607311ef3794763ad70f98e64819e0c",
+      "journal_receipt_event_id": "evt_a3db8e7df59c4ba8afef7aca19b0fdf4",
+      "manual_paste_active": true,
+      "manual_paste_retired": false,
+      "mutating_commands_called": [],
+      "new_count": 2,
+      "new_events": [
+        {
+          "digest": "sha256:8a0ab1dd59dccfa12e2178521df16d6daeb650484ae937eb541a8d50f58b9aca",
+          "event_id": "task:T-1",
+          "state": "RUNNING",
+          "trust": "untrusted"
+        },
+        {
+          "digest": "sha256:2bda9afaa6aba0bd01a85a853d9921903e8283aed1c20dbc7ab785888ef365d6",
+          "event_id": "task:T-2",
+          "state": "QUEUED",
+          "trust": "untrusted"
+        }
+      ],
+      "observed_counts": {
+        "digests": 0,
+        "messages": 0,
+        "tasks": 2,
+        "workers": 0
+      },
+      "ok": true,
+      "poll_index": 1,
+      "prebuilt": true,
+      "prebuilt_only": true,
+      "read_only_commands": [
+        "task-list",
+        "worker-list",
+        "inbox"
+      ],
+      "read_only_commands_only": true,
+      "reason": "POLL_OK_PREBUILT_ONLY",
+      "refused_overrides": [],
+      "schema": "TRACK1-S2-WAIT-EVENTS-RECEIPT/1",
+      "seen_count": 2,
+      "segment3_requires_owner_authorization": true,
+      "takeover_effective": false,
+      "trust": "untrusted",
+      "ts_utc": "2026-12-29T12:45:14.820Z"
+    },
+    {
+      "authority_scope": "SEGMENT3_PIPELINE_PREBUILT_ONLY",
+      "commands_called": [
+        "read_events"
+      ],
+      "cursor": 3,
+      "cursor_after": 3,
+      "cursor_before": 2,
+      "duplicate_count": 2,
+      "events": [
+        {
+          "digest": "sha256:42c9a1f8975cecf623c13c9459379ce1420f2cfb3bf8939034a3583496e0bc26",
+          "event_id": "task:T-3",
+          "state": "RUNNING",
+          "trust": "untrusted"
+        }
+      ],
+      "journal_event_ids": [
+        "evt_861dcc5b99e1426a950f664cad6e8b2f",
+        "evt_507dafa7dc704493bd3e339913d33a23"
+      ],
+      "journal_poll_event_id": "evt_861dcc5b99e1426a950f664cad6e8b2f",
+      "journal_receipt_event_id": "evt_507dafa7dc704493bd3e339913d33a23",
+      "manual_paste_active": true,
+      "manual_paste_retired": false,
+      "mutating_commands_called": [],
+      "new_count": 1,
+      "new_events": [
+        {
+          "digest": "sha256:42c9a1f8975cecf623c13c9459379ce1420f2cfb3bf8939034a3583496e0bc26",
+          "event_id": "task:T-3",
+          "state": "RUNNING",
+          "trust": "untrusted"
+        }
+      ],
+      "observed_counts": {
+        "digests": 0,
+        "messages": 0,
+        "tasks": 3,
+        "workers": 0
+      },
+      "ok": true,
+      "poll_index": 2,
+      "prebuilt": true,
+      "prebuilt_only": true,
+      "read_only_commands": [
+        "task-list",
+        "worker-list",
+        "inbox"
+      ],
+      "read_only_commands_only": true,
+      "reason": "POLL_OK_PREBUILT_ONLY",
+      "refused_overrides": [],
+      "schema": "TRACK1-S2-WAIT-EVENTS-RECEIPT/1",
+      "seen_count": 3,
+      "segment3_requires_owner_authorization": true,
+      "takeover_effective": false,
+      "trust": "untrusted",
+      "ts_utc": "2026-12-29T12:45:14.830Z"
+    }
+  ],
+  "prebuilt": true,
+  "prebuilt_only": true,
+  "read_only_commands": [
+    "task-list",
+    "worker-list",
+    "inbox"
+  ],
+  "read_only_commands_only": true,
+  "requires_owner_authorization_for_segment3_takeover": true,
+  "schema": "TRACK1-S2-WAIT-EVENTS-DRILL/1",
+  "second_new_count": 1,
+  "segment3_requires_owner_authorization": true,
+  "takeover_effective": false,
+  "total_unique_events": 3,
+  "trust": "untrusted",
+  "truthful_scope_note": "Channel/dedupe/cursor read-only drill only; segment3 takeover is not effective and manual paste remains active.",
+  "ts_utc": "2026-12-29T12:45:14.836Z"
+}

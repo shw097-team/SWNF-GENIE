@@ -1,0 +1,21 @@
+{
+  "adapter_kind": "native_plan",
+  "claim_ceiling": "TEST_ENV_ONLY_NOT_ATTESTATION",
+  "created_at": "2026-12-29T10:18:36Z",
+  "digest": "c60318ffff726da9d308b3a6c459b78adff617c9508ce3a23f51358686881e28",
+  "evidence_class": "HOST_RAW_VERIFIED_LOCAL",
+  "freshness_seconds": 0.245,
+  "goal_digest": "2c6151bf69686045c8b2bb2d545d3949db0863bdda9e955996942cea53eedc0f",
+  "goal_ref": "G-CARD5-GUARDRAIL-BINDING-2026-12-29",
+  "host_authenticity_verified": false,
+  "host_family": "codex",
+  "host_version": "local-codex-export-1",
+  "kind": "NATIVE_BINDING_RECEIPT",
+  "observed_at": "2026-12-29T10:18:36Z",
+  "plan_digest": "aa4e00b278ad3e7bb9ea9421a091def5244181a467685a4d7608c4b977dcc4be",
+  "plan_ref": "P-CARD5-GUARDRAIL-BINDING-R1",
+  "raw_source_ref": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\CARD5-GUARDRAIL-BINDING-2026-12-29\\config\\host-raw\\codex-native-goal-plan-raw.json",
+  "schema_version": 1,
+  "source_digest": "736c01f3cd13f6b54fc7723283042aafc6fa948b0f0202c38c727dfbbd22a27a",
+  "source_interface": "codex.native.goal_plan.export.v1"
+}

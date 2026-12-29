@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "board/gate_prepared/v1",
+  "title": "GatePrepared v1",
+  "type": "object",
+  "required": [
+    "gate_id",
+    "gate_version",
+    "board_id",
+    "action_class",
+    "action_digest",
+    "payload",
+    "evidence"
+  ],
+  "properties": {
+    "gate_id": {
+      "type": "string"
+    },
+    "gate_version": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "board_id": {
+      "type": "string"
+    },
+    "action_class": {
+      "enum": [
+        "real_money",
+        "external_publication",
+        "irreversible_change",
+        "credential_or_permission",
+        "owner_physical_identity",
+        "scope_budget_expansion"
+      ]
+    },
+    "action_digest": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "payload": {
+      "type": "object"
+    },
+    "evidence": {
+      "type": "object"
+    }
+  }
+}

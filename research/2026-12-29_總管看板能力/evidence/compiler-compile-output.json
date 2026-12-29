@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "mission_id": "card38-general-manager-board",
+  "revision": "2026.12.29-card38-board-1",
+  "base_ref": "none",
+  "target_ref": "SWNF-GENIE/gen2/board",
+  "acceptance_ref": "ACCEPTANCE-MATRIX.tsv",
+  "scope_ref": "CARD38-BOARD-AMBP-v1.0",
+  "source_refs": [
+    {
+      "turn": "O-01",
+      "role": "explicit"
+    },
+    {
+      "turn": "O-02",
+      "role": "explicit"
+    },
+    {
+      "turn": "O-03",
+      "role": "explicit"
+    },
+    {
+      "turn": "O-04",
+      "role": "explicit"
+    },
+    {
+      "turn": "O-05",
+      "role": "explicit"
+    },
+    {
+      "turn": "O-06",
+      "role": "explicit"
+    },
+    {
+      "turn": "ENV-01",
+      "role": "conflict"
+    }
+  ],
+  "scope_state": "OPEN",
+  "files": [
+    {
+      "path": "packs/01-intent-outcomes.md",
+      "role": "pack01",
+      "sha256": "3db18f60339dd24424a608585d092ddc66dfa754fc5c131898d07b6f4df5d997"
+    },
+    {
+      "path": "packs/02-domain-requirements.md",
+      "role": "pack02",
+      "sha256": "304cc223d5b6f74471d05f567c8a69267d7f7843215e8e31c8e97b037a084301"
+    },
+    {
+      "path": "packs/03-architecture-contracts.md",
+      "role": "pack03",
+      "sha256": "4ebd14e397d577f2ded66fbba77d6923ceae2ed8aea1d0cfa4037b2a16cb4610"
+    },
+    {
+      "path": "packs/04-implementation-verification.md",
+      "role": "pack04",
+      "sha256": "6c91e40fde618fd4ef777272910ddc0f5083908f0afd6de33e11b6e6d14e8da5"
+    },
+    {
+      "path": "dag.tsv",
+      "role": "dag",
+      "sha256": "b20aaa5811b79a22dc14b3ff020d14e1de8e92bf55c4cbcf5bc4e258c32b0bbe"
+    },
+    {
+      "path": "discovery.json",
+      "role": "discovery",
+      "sha256": "35c64ae8b85ce8ccd161e32056670d7b7b19b53a100858b4e6ea19a818aed36d"
+    }
+  ],
+  "created_at": "2026-12-29T20:15:41+0800",
+  "content_digest": "c882ba9a5c2aa7f714434cbf5bf0b413ed260adba42e8b9f1f9538679af0b1f2",
+  "bundle_digest": "bf005deefac202dd11465494bd6524487bac6c0a4ffea5a2a0435f3f28335067"
+}

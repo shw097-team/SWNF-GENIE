@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<service>
+  <id>AES-Track1-CourierDaemon-S2</id>
+  <name>AES Track1 Courier Daemon Segment2</name>
+  <description>Track1 courier daemon segment2 with singleton lock, startup replay reconciliation, and fail-closed Orca pin.</description>
+  <executable>C:/Program Files/WindowsApps/OpenAI.CodexPrimaryRuntime.v26-1221-1159-0_26.1221.1159.0_x64__3k8sg7r9htsxt/dependencies/python/python.exe</executable>
+  <arguments>-B -m courier2.service --root "C:\Projects\Agent_Workspace\E12 &amp; SUNF-VNMCE_Workspace\SWNF_Workspace\TRACK1-DAEMON-SHADOW-2026-12-29\segment2"</arguments>
+  <workingdirectory>C:\Projects\Agent_Workspace\E12 &amp; SUNF-VNMCE_Workspace\SWNF_Workspace\TRACK1-DAEMON-SHADOW-2026-12-29\segment2</workingdirectory>
+  <startmode>Automatic</startmode>
+  <stoptimeout>20sec</stoptimeout>
+  <onfailure action="restart" delay="5sec"/>
+  <onfailure action="restart" delay="15sec"/>
+  <onfailure action="restart" delay="30sec"/>
+  <resetfailure>86400sec</resetfailure>
+  <log mode="roll-by-size">
+    <sizeThreshold>10485760</sizeThreshold>
+    <keepFiles>5</keepFiles>
+  </log>
+  <env name="COURIER2_SINGLETON_LOCK" value="state/courier2.lock"/>
+  <env name="COURIER2_SUPERVISION_CONFIG" value="config/supervision.json"/>
+  <env name="COURIER2_TICKET_ID" value="TRACK1-DAEMON-S2-2026-12-29"/>
+  <env name="PYTHONPATH" value="C:\Projects\Agent_Workspace\E12 &amp; SUNF-VNMCE_Workspace\SWNF_Workspace\TRACK1-DAEMON-SHADOW-2026-12-29\segment2\src"/>
+</service>

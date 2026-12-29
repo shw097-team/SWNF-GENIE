@@ -1,0 +1,518 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/CM6XAfq/2+NQRklpKu4KPgb+uWs</id>
+  <title>arXiv Query: search_query=abs:"planning" AND abs:"LLM agents" AND submittedDate:"202611150000 TO 202612292359"&amp;id_list=&amp;start=0&amp;max_results=15</title>
+  <updated>2026-12-29T11:30:01Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=abs:%22planning%22+AND+(abs:%22LLM+agents%22+AND+submittedDate:%22202611150000+TO+202612292359%22)&amp;start=0&amp;max_results=15&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>15</opensearch:itemsPerPage>
+  <opensearch:totalResults>72</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2612.42483v1</id>
+    <title>Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance</title>
+    <updated>2026-12-26T02:31:14Z</updated>
+    <link href="https://arxiv.org/abs/2612.42483v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.42483v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language model (LLM) agents fall short in group workflows because single-user designs overlook distributed knowledge, diverging goals, and asymmetric decision authority. Team agents use one or more software agents to help interdependent human members coordinate information, shared state, and joint action. Yet adding agents does not guarantee better teamwork: without cross-stage governance, they can lose attribution and approval status, leak private context across channels, and shift checking and repair onto humans. Prior surveys examine group interaction, agent communication, multi-principal authority, and privacy separately, rarely tracing cross-stage transitions or evaluation boundaries. This survey makes three contributions. First, we formalize the multi-user setting, team agent, and team-agent task. We distinguish the number of human users from the number of software agents and organize the literature around six themes. Second, we compare mechanisms for information sharing, team memory, requirement processing and task planning, collaborative execution, privacy and permission governance, and result verification and feedback reuse. We distinguish evidence from real teams, single-human studies, simulated multi-user settings, and pure-agent benchmarks, and catalog selected code and data resources. Third, we examine how locally successful mechanisms can fail across stages and outline open problems in decision-state tracking, permission continuity, commitment stability under replanning, and joint human--machine cost evaluation. This synthesis provides a basis for designing, governing, and evaluating team agents. All the related resources, including research papers, open-source data, and projects, are collected for the community in https://github.com/hw082/awesome-team-agents.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-26T02:31:14Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Jianxing Liu</name>
+    </author>
+    <author>
+      <name>Wan Huang</name>
+    </author>
+    <author>
+      <name>Siqi Meng</name>
+    </author>
+    <author>
+      <name>Yilin Xiao</name>
+    </author>
+    <author>
+      <name>Yu Liu</name>
+    </author>
+    <author>
+      <name>Lihong Wang</name>
+    </author>
+    <author>
+      <name>Xixi Rao</name>
+    </author>
+    <author>
+      <name>Xiangkun Wang</name>
+    </author>
+    <author>
+      <name>Chaofan Pan</name>
+    </author>
+    <author>
+      <name>Xuemei Cao</name>
+    </author>
+    <author>
+      <name>Chuang Zhou</name>
+    </author>
+    <author>
+      <name>Junnan Dong</name>
+    </author>
+    <author>
+      <name>Shengyuan Chen</name>
+    </author>
+    <author>
+      <name>Qinggang Zhang</name>
+    </author>
+    <author>
+      <name>Xiao Huang</name>
+    </author>
+    <author>
+      <name>Xin Yang</name>
+    </author>
+    <author>
+      <name>Lingfei Ren</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.41797v1</id>
+    <title>SOLAR-MA: Automated ReAct with Planning-Time Determinism and Bounded Repair</title>
+    <updated>2026-12-25T05:45:21Z</updated>
+    <link href="https://arxiv.org/abs/2612.41797v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.41797v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language model (LLM) agents remain expensive and brittle on long-horizon tasks that combine transient tool failures, missing capabilities, conflicting inputs, and multi-step tool use. Standard ReAct asks the model to decide the next action after every observation, while one-shot planners commit to a long route before observing real tool outputs. We present SOLAR-MA, a plan-centric multi-agent framework that treats the model as a necessary intervention rather than the sole general solver. SOLAR-MA combines (i) a deterministic plan runtime with explicit tool, rule, and merge nodes; (ii) an automated ReAct loop in which one fused LLM call performs semantic reasoning and emits a bounded chunk of deterministic nodes, which is executed before the next semantic boundary; (iii) an Engineer agent that performs branch-scoped repair and verified tool growth for capability gaps; and (iv) immutable task/hard constraints plus no-progress and token-budget guards. On a controlled 336-run benchmark with composite faults and parallel tasks, the plan-graph mainline solves 84/84 tasks versus 82/84 for a legacy state machine, 72/84 for ReAct, and 0/84 for a vanilla LLM, while reducing average tokens by 74.0% relative to the legacy state machine. On GAIA Level-1, the fused automated-ReAct arm solves 36/53 tasks; on a 43-task paired subset where the ReAct baseline completed before an external search-API quota stop, automated ReAct solves 29/43 versus 24/43 for ReAct (+11.6 percentage points; 5 fused-only vs 0 ReAct-only discordant tasks; exact two-sided McNemar p=0.0625), while reducing mean tokens from 682k to 24.6k and avoiding all 60-LLM-call cap failures. We provide a reproducible implementation and report the partial baseline, non-significant two-sided test, and confounds; this preprint will be updated with a fuller 53-task ReAct baseline and component ablations.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-25T05:45:21Z</published>
+    <arxiv:comment>Preprint, December 2026. 4 figures. Code: https://github.com/fishysalt/solar-ma-automated-react</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Mo Zhang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.41495v1</id>
+    <title>AutoResearch-SQL: Evaluating LLM Agents for Text-to-SQL Model Improvement</title>
+    <updated>2026-12-24T19:29:52Z</updated>
+    <link href="https://arxiv.org/abs/2612.41495v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.41495v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Improving a text-to-SQL model requires researchers to identify promising methods, test them within a compute budget, and revise their plans as evidence accumulates. Can LLM agents make these decisions effectively? We introduce AutoResearch-SQL to study this process from literature review through model evaluation. We evaluate proposals from 13 LLMs and compare six agents that train Gemma 4 12B under a budget of 384 GPU-hours per run. We measure training gains on BIRD-dev by comparing each tuned model with its base under the same inference procedure. Three findings emerge. First, proposal quality alone is an unreliable guide to training outcomes. Under fixed plans, the two highest-rated proposals both yield models that underperform their baselines. Second, training gains are more consistent when agents can revise their experiments in response to measured costs and validation results. All four agents tested under adaptive planning improve greedy execution accuracy over their matched baselines. Third, feedback across research iterations can improve both training and inference. Across three iterations, one agent uses prior BIRD-dev results and error analyses to raise final accuracy from 65.25% to 69.10%.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-24T19:29:52Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Rongguang Wang</name>
+    </author>
+    <author>
+      <name>Zheng Wang</name>
+    </author>
+    <author>
+      <name>Yewen Wang</name>
+    </author>
+    <author>
+      <name>Tao Sheng</name>
+    </author>
+    <author>
+      <name>Sujith Ravi</name>
+    </author>
+    <author>
+      <name>Dan Roth</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.41368v1</id>
+    <title>RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents</title>
+    <updated>2026-12-24T18:21:59Z</updated>
+    <link href="https://arxiv.org/abs/2612.41368v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.41368v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We address this in RSI-Galaxy (Evolve, Scale and Internalize Harness for General Agents), a recursive self-improvement framework unifying three coupled stages. First, Evolve pins invariant mechanics in a plug-and-play Fixed Main Loop and optimizes five selectively activated modules - Prompt, Plan, Tool, Memory, and Compact - per task via a bounded Generate $\to$ Analyze $\to$ Evolve loop. Second, Scale aggregates 1,000+ open-source Model Context Protocol (MCP) services into the verifiable RSI-Task Galaxy (10,000+ tasks) and grows a combinatorially diverse RSI-Harness Galaxy. Third, Internalize performs train-time harness distillation, converting diverse, high-efficiency passing traces - including hard cases unreachable by static retries - into one general agent via supervised fine-tuning. At test time on DeepSeek-V4.1-Flash-1017, plug-and-play evolution atop ReAct lifts AutomationBench (+6.33 pp), MCPMark Verified (+5.51 pp), and SkillsBench (+4.79 pp), and reproduces gains on Codex (avg. +4.48 pp), concentrated on non-Easy tasks. At collection scale, bounded evolution lifts training-pool coverage from 52.4% at $h_0$ to 79.5% (+27.1 pp across $h_1$--$h_5$, vs. 47.8% for static harness pass@4; 65.4% on 0/4 hard cases), cutting median turns 1.67$\times$ (40 $\to$ 24) and SFT length (155.9k $\to$ 126.6k). Internalized into Qwen3.6-27B, task-by-harness scaling beats Static Pass@4 across all three benchmarks - MCPMark 79.53 (vs. 73.23), AutomationBench 52.33 (vs. 47.17), and SkillsBench 62.92 (vs. 49.26; avg. 64.93 vs. 56.55) - under native harnesses.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-24T18:21:59Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Yingxin Li</name>
+    </author>
+    <author>
+      <name>Mingqiao Liu</name>
+    </author>
+    <author>
+      <name>Kaiyu Jiang</name>
+    </author>
+    <author>
+      <name>Yiyang Fan</name>
+    </author>
+    <author>
+      <name>Muxi Diao</name>
+    </author>
+    <author>
+      <name>Lele Yang</name>
+    </author>
+    <author>
+      <name>Chunyang Li</name>
+    </author>
+    <author>
+      <name>Xikai Liu</name>
+    </author>
+    <author>
+      <name>Xiaohui Chen</name>
+    </author>
+    <author>
+      <name>Bin Wen</name>
+    </author>
+    <author>
+      <name>Tingting Gao</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.40097v1</id>
+    <title>State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs</title>
+    <updated>2026-12-24T00:08:05Z</updated>
+    <link href="https://arxiv.org/abs/2612.40097v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.40097v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>LLM agents build on prior work, whether resuming their own tasks or collaborating with others. Natural language offers a flexible way to carry working state across stages. Yet even an agent with a perfect understanding of the past must decide what to carry forward before it knows what will matter next. Each handoff selects, compresses, and reorganizes information for the work ahead. Once the original records fall out of view, one stage's interpretation can become the evidence on which the next acts. Across 360 tasks from six public corpora, handoffs filter out noise but can also discard critical context. We detect unwarranted shifts in claim status in 16.8% of single-step handoffs. A requirement may become a suggestion, or an open question a conclusion. Even when all queried topics remain recoverable, agents reverse 32.7% of their full-record decisions. Across 15 controlled variations spanning four categories of natural-language interaction, we examine both what writers convey and how readers act on it. With the handoff text held fixed, readers follow a plan more often when it is presented as a commitment, yet overall accuracy barely changes. A handoff that supports a correct decision to wait can leave readers waiting even after the evidence warrants action. In structured handoffs, highlighting unresolved issues can help agents uphold restrictions but also discourage warranted action. Taken together, our findings show how natural language allows agents to carry work forward by reorganizing information and, in doing so, reshapes the very state on which future work depends.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.MA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-24T00:08:05Z</published>
+    <arxiv:comment>30 pages, 19 figures, 18 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Yiheng Sun</name>
+    </author>
+    <author>
+      <name>Huifei Wang</name>
+    </author>
+    <author>
+      <name>Yancheng Zhu</name>
+    </author>
+    <author>
+      <name>Zhenyu Li</name>
+    </author>
+    <author>
+      <name>Zebin Zhao</name>
+    </author>
+    <author>
+      <name>Yifan Yuan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.39379v1</id>
+    <title>Coordinating Domain-Specialized LLM Agents for Multi-City Travel Planning</title>
+    <updated>2026-12-23T15:46:50Z</updated>
+    <link href="https://arxiv.org/abs/2612.39379v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.39379v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Multi-city travel planning is a tightly coupled, multi-scale decision problem requiring mobility, accommodation, and activity choices to remain jointly feasible under temporal, spatial, budget, and user-specific constraints. We propose a structured agentic framework that explicitly coordinates these interdependent decisions while separating semantic reasoning from deterministic execution. Domain-specialized LLM agents select from grounded candidates and encode their choices, alternatives, evidence, and unresolved dependencies as decision contracts. A Cross-Domain Coordinator first provides global planning guidance and then reconciles these contracts into a joint contract under explicit authority constraints. The joint contract bounds downstream city-day composition and solver-assisted temporal-spatial scheduling, while deterministic controls validate decisions before execution and verify the materialized itinerary afterward. Detected violations are routed to the responsible decision scope for bounded revision and re-execution. The framework achieves Final Pass Rates of 74.40% on TravelPlanner and 59.44% on ChinaTravel. Ablations show that cross-domain coordination is critical for coupled multi-city decisions, whereas specialist LLM reasoning is most beneficial for semantically rich city-day planning.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.MA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-23T15:46:50Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Yaoxin Wu</name>
+    </author>
+    <author>
+      <name>Yue Yu</name>
+    </author>
+    <author>
+      <name>Hexiang Li</name>
+    </author>
+    <author>
+      <name>Jie Gao</name>
+    </author>
+    <author>
+      <name>Yingqian Zhang</name>
+    </author>
+    <author>
+      <name>Zhiyuan Liu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.39037v1</id>
+    <title>Selection, Not Compression: Adaptive Context Management for Embodied Agents in Long-Horizon Manipulation</title>
+    <updated>2026-12-23T12:56:57Z</updated>
+    <link href="https://arxiv.org/abs/2612.39037v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.39037v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Embodied agents powered by foundation models have become a mainstream paradigm for generalizable robotic manipulation. However, long-horizon manipulation accumulates redundant multimodal context, causing prohibitive token costs, high latency, and degraded task performance. Existing context management methods for LLM agents rely on compression to preserve broad history for open-ended future requests. In contrast, embodied agents execute a fixed physical task requiring only sparse task-critical cues, for which summarization incurs unnecessary latency and information distortion. To this end, we introduce Selective Key Information Management (SKIM), an adaptive framework that constructs compact decision states for frozen embodied agents. Rather than compressing full trajectories, SKIM independently scores visual observations, textual plans, action feedback, and experience memory to select key records via cumulative score coverage thresholds. Beyond a training-free core, a lightweight reinforcement learning policy further adjusts these thresholds at each step across tasks and critical execution stages. Empirically, SKIM reduces input tokens by 53.0% and latency by 24.4% while improving average success rates by 8.3 percentage points on long-horizon simulation tasks, and raises real-world average success from 58.3% to 71.7% with 73.0% fewer input tokens and 55.0% lower latency, demonstrating efficient and scalable long-horizon manipulation.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-23T12:56:57Z</published>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Jiaji Rao</name>
+    </author>
+    <author>
+      <name>Shengbang Liu</name>
+    </author>
+    <author>
+      <name>Yixian Zhang</name>
+    </author>
+    <author>
+      <name>Xinyu Shi</name>
+    </author>
+    <author>
+      <name>Chang Ge</name>
+    </author>
+    <author>
+      <name>Yuyang Yan</name>
+    </author>
+    <author>
+      <name>Yufan Chen</name>
+    </author>
+    <author>
+      <name>Zhilong Wan</name>
+    </author>
+    <author>
+      <name>Wenbo Li</name>
+    </author>
+    <author>
+      <name>Wenhao Tang</name>
+    </author>
+    <author>
+      <name>Yang Zhao</name>
+    </author>
+    <author>
+      <name>Gongyue Teng</name>
+    </author>
+    <author>
+      <name>Feng Gao</name>
+    </author>
+    <author>
+      <name>Ziyu Xiong</name>
+    </author>
+    <author>
+      <name>Guanghui Ren</name>
+    </author>
+    <author>
+      <name>Maoqing Yao</name>
+    </author>
+    <author>
+      <name>Yu Wang</name>
+    </author>
+    <author>
+      <name>Wenbo Ding</name>
+    </author>
+    <author>
+      <name>Chao Yu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.36504v1</id>
+    <title>OPAL: Opponent-Aware Planning with Beliefs over Hidden Preferences for LLM Agents under Incomplete Information</title>
+    <updated>2026-12-22T08:04:37Z</updated>
+    <link href="https://arxiv.org/abs/2612.36504v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.36504v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language model (LLM) agents have progressed from generating responses to making multi-step decisions, yet most planning frameworks assume complete information: participants are truthful and all decision-relevant information is exposed. Real interaction is often incomplete-information, as in negotiation, auctions, and strategic dialogue, where other participants' payoff-relevant attributes form a hidden type and public behavior may deliberately mislead. Our analysis shows that conventional methods degrade sharply in such settings, with ReAct losing over 20% of its performance. Directly querying the LLM for the opponent's hidden state proves inaccurate, overconfident, and unstable as evidence accumulates. Furthermore, an accurate belief is in itself insufficient, since supplying it as prompt text typically collapses it to the most likely type at decision time, leaving remaining uncertainty unused in action selection. We therefore propose Opponent-Aware Planning (OPAL) to provide both an informative belief and a plan that remains sound while the type is in doubt. Rather than eliciting absolute probabilities, OPAL asks the LLM only for relative comparisons between adjacent values and aggregates them under an explicit bounded update, yielding a stable belief as evidence accrues. OPAL then transfers this belief into a compact set of plausible types and evaluates each candidate action by its worst case across the set, turning residual uncertainty into a robust decision instead of committing to a single state. Across incomplete-information environments, OPAL achieves substantial gains over the strongest baselines under both standard and strategically misleading settings, with extensive controls and ablations confirming the contributions of its belief and planning design.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-22T08:04:37Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Li Yunfan</name>
+    </author>
+    <author>
+      <name>Yu Zhao</name>
+    </author>
+    <author>
+      <name>Jiatang Luo</name>
+    </author>
+    <author>
+      <name>Jiawei Wang</name>
+    </author>
+    <author>
+      <name>Bingbing Xu</name>
+    </author>
+    <author>
+      <name>Huawei Shen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.35516v1</id>
+    <title>Agentic Nanoindentation</title>
+    <updated>2026-12-21T18:59:20Z</updated>
+    <link href="https://arxiv.org/abs/2612.35516v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.35516v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language model (LLM) agents now operate laboratory instruments, extending self-driving laboratories from closed-loop Bayesian optimization toward hypothesis-driven autonomous experimentation. We apply this capability to nanoindentation, where material hardness and modulus can be extracted by Oliver-Pharr analysis from every load-displacement curve, even when pile-up, thermal drift, indentation size effects, or spatial heterogeneity confound interpretation. We develop an agentic nanoindenter in which an LLM agent plans, executes, and analyzes campaigns on a Bruker TI 990 through the open-source Atlas harness. We evaluate four open-weight and proprietary LLMs on seven emulator-based benchmarks, including negative controls. Enabling reasoning increases correct answers for every model, primarily by changing the measurement strategy (35 of 44 gains). With reasoning, the open-weight GLM-5.2 answers 43 of 51 criteria correctly, against 38 for the proprietary GPT-5.2. Among the errors, GPT-5.2 most often accepts the user's suggested premise, Gemma-4-31B-it commits to the simplest interpretation, and Inkling-Small rarely commits to any. Most agents size their experimental plan based on default heuristics, leaving some trends undetected. A scripted uncertainty estimate reduces wrong claims in a thermal-drift benchmark at no added cost, whereas an LLM critic improves outcomes less and takes up to 2.7 times longer. In a real-world deployment on aluminum, the agent confirms the existence of a pile-up artifact by in situ imaging, applies a literature-based correction with its own code, and flags the inconsistencies that remain. With an expert in the loop, LLM-driven nanoindentation is practical today, and progress toward full autonomy can be measured with these benchmarks.</summary>
+    <category term="cond-mat.mtrl-sci" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-21T18:59:20Z</published>
+    <arxiv:comment>62 pages, 15 figures, including Supplementary Information</arxiv:comment>
+    <arxiv:primary_category term="cond-mat.mtrl-sci"/>
+    <author>
+      <name>Vivek Chawla</name>
+    </author>
+    <author>
+      <name>Prasad Iyer</name>
+    </author>
+    <author>
+      <name>Yang Ho</name>
+    </author>
+    <author>
+      <name>Ryan R. Wixom</name>
+    </author>
+    <author>
+      <name>Brad L. Boyce</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.35246v1</id>
+    <title>NetPilot: A Tool-Augmented LLM Agent for Gate-Level Netlist Analysis and Transformation</title>
+    <updated>2026-12-21T17:15:12Z</updated>
+    <link href="https://arxiv.org/abs/2612.35246v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.35246v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language models (LLMs) have demonstrated considerable potential in automating complex engineering tasks through natural language interaction and tool-assisted reasoning. However, applying LLM-based agents to electronic design automation (EDA) remains challenging due to the structural complexity of gate-level netlists, the need for precise circuit manipulation, and the dependencies among multi-step instructions. In this work, we present a tool-augmented LLM agent for netlist question answering (QA), analysis, and transformation. The proposed framework integrates intent-aware tool routing, adaptive task planning, and structured evidence management to translate natural language instructions into executable EDA operations. By combining the reasoning capabilities of LLMs with deterministic circuit analysis and synthesis tools, our framework supports structural queries, formal verification, and logic optimization while maintaining design consistency across interactions. Experimental results on 67 test cases comprising 458 natural language instructions demonstrate that our agent achieves prompt-level success rates of 82.97\% and 93.67\% using GPT-4o-mini and Claude Haiku 4.5, respectively, highlighting the potential of tool-augmented LLM agents for automated netlist analysis and manipulation.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-21T17:15:12Z</published>
+    <arxiv:comment>8 pages, 4 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Yonghao Wang</name>
+    </author>
+    <author>
+      <name>Zebang Zhou</name>
+    </author>
+    <author>
+      <name>Yutao Wang</name>
+    </author>
+    <author>
+      <name>Chengxi Li</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.34891v1</id>
+    <title>FoCo-WAM: Force-Enhanced Counterfactual World Action Models for LLM-Based Robot Agents</title>
+    <updated>2026-12-21T14:29:00Z</updated>
+    <link href="https://arxiv.org/abs/2612.34891v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.34891v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Fine-grained manipulation is often decided by millimeters, yet robot agents built on large language models (LLMs) plan mainly from images and observe contact forces only after an action has failed. We introduce FoCo-WAM, a force-enhanced counterfactual world action model that equips an LLM planner with physical foresight before acting. Given a proposed motion, FoCo-WAM predicts how contact forces and physical outcomes (such as jamming, slip, or obstructed motion) will change relative to holding still, so the planner can identify failure modes and refine the action before execution. We pre-train visuo-tactile priors on 1,000 h of human demonstrations and transfer them into a single task-agnostic dual-arm model trained with scale-normalized objectives that prevent action-ignoring shortcuts. At inference time, FoCo-WAM evaluates local action perturbations at low latency, calibrates force scale online to unseen contact stiffnesses, and uses uncertainty gating to regulate when counterfactual guidance modifies a proposed action. Across five contact-rich bimanual tasks in RoboDojo, an LLM agent equipped with FoCo-WAM more than doubles average stage progress over vision alone (20.8 to 42.2 out of 100) and outperforms reactive force feedback (24.1) by 18.1 points; on a physical dual-arm robot, it lifts task success from 30% to 70% over vision alone. We will release our code, pre-trained models, and human visuo-tactile dataset.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-21T14:29:00Z</published>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Jiachen Zhang</name>
+    </author>
+    <author>
+      <name>Kexin Chen</name>
+    </author>
+    <author>
+      <name>Wei Cheng</name>
+    </author>
+    <author>
+      <name>Junlin Wu</name>
+    </author>
+    <author>
+      <name>Binbin Chen</name>
+    </author>
+    <author>
+      <name>Yongxiang Tang</name>
+    </author>
+    <author>
+      <name>Jingyuan Zhang</name>
+    </author>
+    <author>
+      <name>Yuyang Du</name>
+    </author>
+    <author>
+      <name>Shentao Qin</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.34785v1</id>
+    <title>ClarifyVA: Uncertainty-Aware Proactive Clarification for Human-LLM Agent Collaborative Visual Analytics</title>
+    <updated>2026-12-21T13:36:49Z</updated>
+    <link href="https://arxiv.org/abs/2612.34785v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.34785v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language model (LLM) agents increasingly support visual analytics by generating data processing, statistical analysis, and visualization workflows from natural-language queries. However, ambiguous queries can produce plausible workflows that misalign with users' latent intent, requiring costly post-hoc correction. Preventing such misalignment requires agents to identify consequential ambiguity before execution while avoiding unnecessary interruptions. We introduce ClarifyVA, an uncertainty-aware proactive clarification framework for agentic visual analytics that uses a decision-theoretic method for determining what and whether to clarify. ClarifyVA approximates uncertainty about users' latent analytical intent through a belief distribution over generated candidate plans and identifies key divergent decision dimensions among plans. It selects clarification questions by balancing their expected value of clarification against interaction cost to decide whether and what to clarify. User responses will update the plan belief across multi-turn collaboration, progressively constraining the agent's execution. We implement ClarifyVA as an interactive prototype and evaluate it through a technical evaluation, case studies, and a user study. ClarifyVA improved outcome accuracy and clarification quality on controlled tasks, supported open-ended expert analysis, and increased perceived alignment and trust while reducing workload. These results demonstrate that proactive clarification can support more reliable and efficient human-LLM agent visual analytics.</summary>
+    <category term="cs.HC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-21T13:36:49Z</published>
+    <arxiv:comment>11 pages, 7 figures. Accepted to the IEEE PacificVis 2027 TVCG Journal Track</arxiv:comment>
+    <arxiv:primary_category term="cs.HC"/>
+    <author>
+      <name>Yuheng Zhao</name>
+    </author>
+    <author>
+      <name>Xinhang Xie</name>
+    </author>
+    <author>
+      <name>Yicheng Gao</name>
+    </author>
+    <author>
+      <name>Tongyu Wu</name>
+    </author>
+    <author>
+      <name>Jielin Feng</name>
+    </author>
+    <author>
+      <name>Yu Zhang</name>
+    </author>
+    <author>
+      <name>Siming Chen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.33162v1</id>
+    <title>VeriBRT: Plan-Guided, Evidence-Based Automated Bug Reproduction</title>
+    <updated>2026-12-20T11:37:09Z</updated>
+    <link href="https://arxiv.org/abs/2612.33162v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.33162v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Bug-reproducing tests (BRTs) provide executable evidence for localizing, understanding, and validating software defects. Recent large language model (LLM) agents have made substantial progress in generating BRTs directly from natural-language issue reports and source repositories. However, existing approaches largely treat bug reproduction as a sequential generation problem, repeatedly rediscovering behavioral information while uniformly using heterogeneous evidence despite its varying reliability. Consequently, behavioral information extracted early in the pipeline cannot consistently guide subsequent reasoning, and potentially valid BRTs may be discarded due to uncertain execution or LLM-based evidence. We present VeriBRT, an LLM-based framework that rethinks both behavioral representation and evidence utilization. VeriBRT represents issue-report behavior as a persistent Two-Axis Plan, with a Checklist specifying where the generated test should reach and an Intentlist specifying what behavior it should verify. It further introduces a reliability-aware evidence strategy and is the first approach to incorporate localization coverage into the BRT generation loop as a deterministic validity criterion, using deterministic evidence for diagnostic regeneration and uncertain evidence only for confidence-based ranking. We evaluate VeriBRT on SWT-Bench Verified. Under the same DeepSeek-V4-Flash model and evaluation protocol, VeriBRT reproduces 341 of 433 issues, outperforming the strongest baseline by 9.7 absolute percentage points. Ablation, evidence-quality, and human-agreement analyses further support the effectiveness of the proposed approach.</summary>
+    <category term="cs.SE" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-20T11:37:09Z</published>
+    <arxiv:comment>12 pages, 7 figures, 6 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.SE"/>
+    <author>
+      <name>Yeheng Chen</name>
+    </author>
+    <author>
+      <name>Runguo Li</name>
+    </author>
+    <author>
+      <name>Yuling Shi</name>
+    </author>
+    <author>
+      <name>Zimu Wang</name>
+    </author>
+    <author>
+      <name>Xiaodong Gu</name>
+    </author>
+    <author>
+      <name>Yanfu Yan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.32345v1</id>
+    <title>MUSEA: Towards Sample-Efficient Recursive Self-Improvement in Algorithm Synthesis</title>
+    <updated>2026-12-19T15:59:21Z</updated>
+    <link href="https://arxiv.org/abs/2612.32345v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.32345v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>AI for AI (AI4AI) enables AI systems to participate directly in building and improving AI itself, with algorithm synthesis emerging as a prominent application where large language model (LLM) agents write, test, and iteratively evolve executable algorithms. Yet existing frameworks remain highly sample-inefficient, generally lacking explicit task planning and candidate assessment prior to implementation as well as effective mechanisms for self-improvement during search. We propose MUSEA (Multi-Agent Self-Evolution for Algorithm Synthesis), a framework toward sample-efficient recursive self-improvement (RSI) in algorithm synthesis. MUSEA coordinates specialized agents for proposal generation, assessment, and implementation within a tree-search loop. To support self-improvement during search, Branch-Global Memory (BGM) distills past expansions into compact local and global experience while maintaining a calibrated review rubric, progressively refining both proposal generation and assessment. Evaluations across mathematical discovery, combinatorial optimization, and machine learning demonstrate promising results with strong sample efficiency.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-19T15:59:21Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Rui Zhang</name>
+    </author>
+    <author>
+      <name>Chengzhe Feng</name>
+    </author>
+    <author>
+      <name>Jiaqi Cui</name>
+    </author>
+    <author>
+      <name>Chengjun Dai</name>
+    </author>
+    <author>
+      <name>Junshao Zhang</name>
+    </author>
+    <author>
+      <name>Hong Zhu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.31894v1</id>
+    <title>Keep Me, Change the Scene: A Preservation-Aware LLM Agent for Prompt-Driven Video Editing</title>
+    <updated>2026-12-19T03:32:52Z</updated>
+    <link href="https://arxiv.org/abs/2612.31894v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.31894v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>People increasingly edit video by typing what they want: "put me on a beach", "blur the room behind me", "make my shirt red". Instruction-following editors and the LLM agents built on top of them carry out such requests by sending the whole frame through a generative model, so the parts that should stay the same, usually the person, change as well. We describe a small agent that treats preservation as part of the plan. An open LLM turns the request into a structured plan that names the operation, the region to keep and the new scene, colour or edit. Background edits keep the filmed subject out of the generator and composite it through a colour-first video matte; edits to the subject go to an image editor. After execution the agent measures change in the region its plan says to keep and, if it moved, restores that region through the matte. On 90 free-form requests applied to 10 test clips, with five acceptance criteria fixed in code before the run, all five criteria were met. For the 75 background requests the subject's interior reached 54.2 dB PSNR against the filmed subject, compared with 15.7 dB when an LLM rewrote the request for InstructPix2Pix and 16.2 dB for InstructPix2Pix on the raw request, with lower flicker and slightly higher CLIP agreement with the request. The colour-first matte reduced edge error by 42% relative to a fine-tuned RVM matte inside the same agent, on all 68 correctly routed background requests. For the 15 requests that change the subject, verify-and-repair raised the median PSNR of the untouched background from 22.1 dB to the 60 dB ceiling of our metric, at a cost of 0.012 in CLIP agreement. The Qwen2.5-3B planner routed 91% of requests correctly and Phi-3.5-mini 97%; every Qwen routing error still kept the subject intact. The agent runs on a single T4 GPU with open models.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-19T03:32:52Z</published>
+    <arxiv:comment>9 pages, 2 figures, 3 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Venkata Muttineni</name>
+    </author>
+  </entry>
+</feed>
+

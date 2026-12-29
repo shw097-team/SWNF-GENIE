@@ -1,0 +1,6 @@
+{
+  "schema": "TRACK1-S2-PC-SLEEP-DECLARATIONS/1",
+  "ticket_id": "TRACK1-DAEMON-S2-2026-12-29",
+  "note": "PC sleep exclusions are applied only when an exact start/end interval is recorded here with recorded=true, recorded_by OWNER or L1, source DECLARED_PC_SLEEP, and recorded_at_utc. Empty registry means no exclusions are permitted; metric-supplied declaration_ref alone is rejected.",
+  "entries": []
+}

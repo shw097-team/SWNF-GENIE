@@ -1,0 +1,10 @@
+residual_id	title	status	trigger_condition	deadline_absolute	post_expiry_or_trigger_consequence	owner_ticket	compensation	claim_ceiling
+R-01	Muse 初步報告本體未在授權磁碟檢得	OPEN_TRIGGER	Owner 或 Muse 提供 `CKRS_【卡54】GENIE-MAKER九維基線覆蓋與擴編研究形狀` 原檔	2027-01-31	取得後逐條附錄對帳；若揭露新衝突，回衝突裁決表修補，不改已成對帳事實	GENIE-MAKER-EXPANSION-2026-12-29	只採 Owner 票面 0/5/4 作附錄，不作共享前提	TEST_ENV_ONLY
+R-02	VT-11..15 與 Muse 報告的逐字標籤映射暫定	OPEN_TRIGGER	原報告或 Owner 提供正式 VT 對照表	2027-01-31	只改標籤別名，不改五項驗收實質；若原表有不同項，新增 delta 修訂	GENIE-MAKER-EXPANSION-2026-12-29	依 Owner §授權(2) 五項順序暫綁，內容以本票明文為準	TEST_ENV_ONLY
+R-03	近三周外部熱門排名無 U1 實查	OPEN_TRIGGER	Owner 提供授權 U1 allowlist／GET-only endpoint	2027-01-31	重跑外部輪子查核與 current-consensus 對帳；未得前不得宣稱熱門排名	GENIE-MAKER-EXPANSION-2026-12-29	本地 12-26 訊號照列，熱度標 UNVERIFIED_WEB_HEAT	TEST_ENV_ONLY
+R-04	反向缺口 RGP-01..18 不在本批施工	OPEN_NEXT_QUEUE	Owner 接受本票並授權下一批佇列建置	2027-01-31	另建下一批佇列與時程；不得偷塞入本批 73 分母	GENIE-MAKER-EXPANSION-2026-12-29	本批只列、不施工、不納入分母	TEST_ENV_ONLY
+R-05	真門維持 HOLD（enforce／SUNF 組裝／發布／真錢／憑證）	OPEN_TRUE_GATE	Owner 另次真門授權與相應 receipts	無期限（真門常設）	真門不得由本票或施工段自動放寬；未授權即 fail-closed	OWNER-TRUE-GATE-QUEUE	本票只讀、不 publish、不花真錢、不碰憑證	TEST_ENV_ONLY
+R-06	AMBP-FULL 結構級勘誤待 Owner 接受（C-19 配額、C-15/16 終態）	OPEN_OWNER_ACCEPTANCE	Owner 接受 delta D-03/D-04/D-16	Owner 接受時	不接受即回 HOLD，不得自行沿用配額或把 CANDIDATE_ONLY/HANDED_OFF 當全工廠上限	GENIE-MAKER-EXPANSION-2026-12-29	原 AMBP bytes 保留，delta 只作候選加載	TEST_ENV_ONLY
+R-07	卡44 interface manifest 已落盤並吸收（gen2 INTERFACE-MANIFEST 1.0.0，sha256 2a8dc92a…）	CLOSED_CONSUMED	已於定版前消費；僅當介面與 AMBP 假設衝突且屬假完成級時重開	2027-01-31	未來版本變更依 manifest frozen_boundary_rule 重新版本化；目前不阻塞本票停點	GENIE-MAKER-EXPANSION-2026-12-29	D-18 已引用 manifest_version 1.0.0＋hash；六項 IF 已對接 frozen_boundaries，不複製 schema	TEST_ENV_ONLY
+R-08	Owner 20:33／21:03／21:06 決策之磁碟收據未檢得	OPEN_TRIGGER	Owner 或總管端提供 20:33／21:03／21:06 收據原檔	2027-01-31	以 Owner 本次補充指令票面為現行權威；取得磁碟收據後只補 provenance，不改已生效政策；若收據文字與票面衝突，回衝突裁決表	GENIE-MAKER-EXPANSION-2026-12-29	以補充指令票面＋卡44原件為對照，磁碟收據標 UNLOCATED	TEST_ENV_ONLY
+R-09	合卡判準表（V1–V8／S1–S7）本體未落盤	OPEN_TRIGGER	總管派工端提供合卡判準表正式版	2027-01-31	AMBP 只引用其存在與『豁免宣告』查核形，不複製本體；落盤後對照豁免宣告缺類即可，不重開 AMBP	GENIE-MAKER-EXPANSION-2026-12-29	不吸收、不複製、不把細目寫死進 delta；D-17 只保留存在性與查核形	TEST_ENV_ONLY

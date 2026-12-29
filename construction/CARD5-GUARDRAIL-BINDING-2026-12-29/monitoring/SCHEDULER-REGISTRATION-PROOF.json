@@ -1,0 +1,38 @@
+{
+  "ok": true,
+  "phase": "proof_registration",
+  "returncode": 0,
+  "scheduler": "WINDOWS_TASK_SCHEDULER",
+  "schema": "CARD5_SCHEDULER_REGISTRATION_PROOF/1",
+  "stderr": "",
+  "stdout": "REGISTERED\n",
+  "task_names_distinct": true,
+  "tasks": [
+    {
+      "task_name": "SWNF-CARD5-W-SOAK-C5-3H",
+      "watcher_id": "W-SOAK-C5-3H",
+      "wrapper": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\CARD5-GUARDRAIL-BINDING-2026-12-29\\monitoring\\scheduled-wrappers\\run-W-SOAK-C5-3H.ps1",
+      "xml_path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\CARD5-GUARDRAIL-BINDING-2026-12-29\\monitoring\\scheduler-evidence\\SWNF-CARD5-W-SOAK-C5-3H.proof.xml"
+    },
+    {
+      "task_name": "SWNF-CARD5-W-CARD18-PROPOSAL-DAILY",
+      "watcher_id": "W-CARD18-PROPOSAL-DAILY",
+      "wrapper": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\CARD5-GUARDRAIL-BINDING-2026-12-29\\monitoring\\scheduled-wrappers\\run-W-CARD18-PROPOSAL-DAILY.ps1",
+      "xml_path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\CARD5-GUARDRAIL-BINDING-2026-12-29\\monitoring\\scheduler-evidence\\SWNF-CARD5-W-CARD18-PROPOSAL-DAILY.proof.xml"
+    },
+    {
+      "task_name": "SWNF-CARD5-W-EXPIRY-DAILY",
+      "watcher_id": "W-EXPIRY-DAILY",
+      "wrapper": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\CARD5-GUARDRAIL-BINDING-2026-12-29\\monitoring\\scheduled-wrappers\\run-W-EXPIRY-DAILY.ps1",
+      "xml_path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\CARD5-GUARDRAIL-BINDING-2026-12-29\\monitoring\\scheduler-evidence\\SWNF-CARD5-W-EXPIRY-DAILY.proof.xml"
+    },
+    {
+      "task_name": "SWNF-CARD5-W-DEADMAN",
+      "watcher_id": "W-DEADMAN",
+      "wrapper": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\CARD5-GUARDRAIL-BINDING-2026-12-29\\monitoring\\scheduled-wrappers\\run-W-DEADMAN.ps1",
+      "xml_path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\CARD5-GUARDRAIL-BINDING-2026-12-29\\monitoring\\scheduler-evidence\\SWNF-CARD5-W-DEADMAN.proof.xml"
+    }
+  ],
+  "timestamp_utc": "2026-12-29T10:39:31Z",
+  "trigger_source_expected": "scheduled"
+}

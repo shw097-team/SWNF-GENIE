@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0",
+  "lane_id": "D12",
+  "source_file": "SWNF／GENIE MAKER_討論.md",
+  "chunks": [
+    {
+      "chunk_id": "D01",
+      "start_line": 1,
+      "end_line": 2400,
+      "lines_read": 2400,
+      "subwindows": [
+        "1-500",
+        "501-1000",
+        "1001-1500",
+        "1501-2000",
+        "2001-2400"
+      ],
+      "claims_count": 57,
+      "status": "DONE"
+    },
+    {
+      "chunk_id": "D02",
+      "start_line": 2401,
+      "end_line": 4800,
+      "lines_read": 2400,
+      "subwindows": [
+        "2401-2880",
+        "2881-3360",
+        "3361-3840",
+        "3841-4320",
+        "4321-4800"
+      ],
+      "claims_count": 60,
+      "status": "DONE"
+    }
+  ],
+  "total_claims": 117,
+  "quote_validation": {
+    "checked": 117,
+    "passed": 117,
+    "failed": 0
+  },
+  "notes": "D12 以唯讀方式逐段完整閱讀原礦 SWNF／GENIE MAKER_討論.md 第 1-4800 行（D01 1-2400；D02 2401-4800），每批 480-500 行，未用鏡像、未改原礦。D12.jsonl 共 117 筆（D01 57、D02 60），符合每 chunk 30-60 目標。quote_validation 以 Python 逐筆解析 JSON、檢查 quote<=180 字元，並驗證 quote 為 line_start..line_end 原文子串（以 UTF-8 原檔行段精確比對）；117/117 通過。法律位置統計：CURRENT 102、OVERTURNED 12、UNDECIDED 3（可由 JSONL 重算）；意圖落點：AMBP_CLAUSE 95、QUEUE_ROW 10、EXPLICIT_DISCARD 12。已標示 18:23/18:24 前舊定位：薄編譯/MAKER 非產品與最小 Product Compiler、Candidate-only Promotion、PD-15 最終施工交接、Hermes-first 宿主序；仍有效核心意圖（自然語言、全自動委派、領域 GENIE 生成、單一入口、真效果/證據、風險適配治理、重用原則）保留為 CURRENT。未宣稱研究定版或九維基線完成。",
+  "claim_type_counts": {
+    "BOUNDARY": 1,
+    "CAPABILITY": 7,
+    "CONFLICT": 13,
+    "FUNCTION": 5,
+    "GOAL": 9,
+    "GOVERNANCE": 31,
+    "INTENT": 8,
+    "METRIC": 6,
+    "PAIN": 1,
+    "POSITION": 3,
+    "REQUIREMENT": 11,
+    "TECH": 19,
+    "USER": 2,
+    "UX": 1
+  },
+  "gaps": [
+    "本 lane 第 1-4800 行未見明文「資源配額分工／quota」條款；僅見 Token 成本衡量（D12-C033）與無人工逐項審批之風險治理，不能據此推論配額。配額 superseded 之全礦對帳交由其他 lane／總表。",
+    "本 lane 未見明文「真多人格」主張；最接近者為 Persona／Semantic Membrane（Capability 表）與 CompanionMode 條款（D12-C054），後者明言表達豐富度不等於權限，與現行單一 GENIE 總管＋ARTIFICIAL opt-in 無直接衝突。真多人格舊定位待其他 lane 對帳。",
+    "原文未逐字出現「CANDIDATE_ONLY」，但 D12-C034 的 Candidate-only Promotion 對策對應此上限，已標 OVERTURNED；原文未逐字出現「HANDED_OFF」，D12-C018 以 PD-15「最終施工交接」語意對應，已標 OVERTURNED。",
+    "WinUI 3 為 PD11 正式 Host 基線（D12-C062）、DSH 為替代 Host 候選（D12-C095）、WinUI/Hermes Host Selection Delta（D12-C117）均列 UNDECIDED；Owner 12/29 已定 Muse 初期 L1、Hermes 後續軌，惟本段未明示 WinUI／DSH 最終去留，掛殘餘對帳，不自行裁決。",
+    "本 lane 僅覆蓋原礦前 4800 行（全檔 18,735 行），其後段落、12-12 研究、AMBP-FULL、baseline-v1.1、意圖總表及 Muse 初步報告均未在本 lane 抽取範圍或未作共享前提；不得據此宣稱九維基線定版或 delta AMBP 完成。",
+    "D01 與 D02 日期主要為來源章節明示之 2026-12-07 研究報告；D12-C089 為明示 2026-11-02 外部事件。其餘歷史事件若未逐筆標日期，均以所在回應日期記為 2026-12-07。"
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "schema": "TRACK1-S2-MVP-ENVELOPE-SPEC/1",
+  "ticket_id": "TRACK1-DAEMON-S2-2026-12-29",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "host_authenticity_verified": false,
+  "mvp_mode_switch": {
+    "separate_from_activation_gate": true,
+    "default": false,
+    "owner_directive_ref_2026_12_29_2005": "OWNER-DIRECTIVE-2026-12-29T20:05-MVP",
+    "kill_switch_latched_blocks_new_dispatch": true,
+    "activation_gate_not_claimed_passed": true,
+    "shadow_criteria_or_denominator_modified": false
+  },
+  "dispatch_request_envelope": {
+    "schema": "TRACK1-S2-L1-ENVELOPE/1",
+    "identity_source": "DAEMON_GENERATED_ONLY",
+    "request_type": "DISPATCH_REQUEST",
+    "required_fields": [
+      "envelope_id", "issued_by", "request_type", "ticket_id", "work_order_id",
+      "category", "target_seat", "partition", "spec_hash", "idempotency_key",
+      "trust", "structured_fields", "issued_at_utc", "identity_source", "envelope_digest"
+    ],
+    "structured_fields_for_mvp": [
+      "board_card_id", "mvp", "owner_approval_required",
+      "owner_approval_id", "deliverable_path"
+    ],
+    "free_text_ignored_fields": ["body", "note", "notes", "free_text", "comment", "message", "subject"],
+    "owner_approval_required_per_dispatch": true
+  },
+  "dispatch_order_required_fields_for_mvp": [
+    "ticket_id", "work_order_id", "category", "target_seat", "partition",
+    "spec_kind", "spec_hash", "paths", "mvp", "board_card_id",
+    "owner_approved", "owner_approved_at", "owner_approval_id"
+  ],
+  "owner_approval_record_event": {
+    "event_type": "MVP_OWNER_APPROVAL",
+    "required_payload_fields": [
+      "mvp", "work_order_id", "spec_hash", "board_card_id", "owner_approved",
+      "owner_approved_at", "owner_approval_id", "owner_directive_ref",
+      "approval_scope"
+    ],
+    "allowed_sources": ["owner", "owner_verified", "owner_directive"],
+    "binding": ["work_order_id", "spec_hash", "board_card_id"],
+    "single_use": true,
+    "max_age_seconds": 21600,
+    "no_owner_approval_result": "DISPATCH_REJECTED_OWNER_APPROVAL_REQUIRED_AUDITED_NO_DISPATCH"
+  },
+  "dispatch_journal_events": {
+    "mvp_field_required": true,
+    "board_card_id_required": true,
+    "events": [
+      "MVP_BOARD_CARD_CREATED", "MVP_DISPATCH_REQUESTED", "MVP_OWNER_APPROVAL",
+      "DECISION_PENDING", "DISPATCH_DISPATCHED", "OUTCOME",
+      "MVP_BOARD_CARD_UPDATED", "MVP_SEAT_STARTED", "MVP_REPLY_RECEIVED",
+      "MVP_RECONCILED", "MVP_SCHEDULE_UPDATED", "MVP_UX_METRICS"
+    ]
+  },
+  "reply_event_schema_for_board_writeback": {
+    "event_type": "MVP_REPLY_RECEIVED",
+    "required_payload_fields": [
+      "mvp", "board_card_id", "work_order_id", "dispatch_id",
+      "reply_envelope_id", "reply_status", "result_code",
+      "deliverable_paths", "deliverable_digest", "seat_started_at_utc",
+      "seat_completed_at_utc", "trust"
+    ],
+    "reply_status_enum": ["COMPLETED", "NEEDS_FIX", "FAILED", "BLOCKED"],
+    "mechanical_board_writeback": {
+      "schedule_actions": ["CLOSE_CARD", "NEEDS_FIX", "UNLOCK_NEXT_CARD", "OPEN_FOLLOWUP_CARD"],
+      "schedule_to_board_status": {
+        "CLOSE_CARD": "DONE",
+        "NEEDS_FIX": "NEEDS_FIX",
+        "UNLOCK_NEXT_CARD": "UNLOCK_NEXT_CARD",
+        "OPEN_FOLLOWUP_CARD": "FOLLOWUP_CARD"
+      },
+      "no_free_text_state_guessing": true,
+      "deliverables_must_stay_within": "segment2/mvp/work"
+    }
+  },
+  "ux_metric_fields": [
+    "owner_approval_wait_seconds",
+    "dispatch_to_start_latency_seconds",
+    "reply_latency_seconds",
+    "reconcile_latency_seconds",
+    "schedule_update_latency_seconds",
+    "end_to_end_seconds",
+    "dropped_count",
+    "redispatch_count"
+  ],
+  "single_seat_and_scope": {
+    "seat_id": "seat_mvp_codex_01",
+    "seat_type": "REAL_MVP",
+    "max_inflight": 1,
+    "next_dispatch_requires_previous_reply_reconciled_and_scheduled": true,
+    "categories": ["MVP_CODEX_RESEARCH_DOC", "MVP_CODEX_ISOLATED_SMALL_BUILD"],
+    "spec_kinds": ["MVP_RESEARCH_BRIEF", "MVP_DOC_DELIVERABLE", "MVP_ISOLATED_SMALL_BUILD"],
+    "directory_partition": "segment2/mvp/work",
+    "forbidden_effects": ["public_push", "real_spend", "credential_access", "file_delete", "aes_cache_modify"]
+  },
+  "card41_shadow_handoff": {
+    "real_events_directly_reusable": true,
+    "separate_denominator_created": false,
+    "shadow_criteria_modified": false
+  }
+}

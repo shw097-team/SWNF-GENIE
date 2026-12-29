@@ -1,0 +1,16 @@
+{
+  "schema": "T3BA-POST-REVIEW-AMENDMENTS/1",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "reviewed_subject_digest": "sha256:b224f067d4c862bf2a406cdd334fdcf5c29b21f93ca5a1a63565685da1095a82",
+  "round2_verdict": "PASS",
+  "round2_blocking_count": 0,
+  "round2_verdict_sha256": "4f57ec369fb46ab3c4a044a5b9f494b542a595c2260b12d29eae521583a57f7c",
+  "amendments": [
+    "Added second-seat/MINOR-DISPOSITION.json documenting non-blocking minor dispositions.",
+    "Added second-seat/POST-REVIEW-AMENDMENTS.json (this file).",
+    "Updated scripts/t3ba_09_finalize_docs.py to add explicit non-PASS wording for T3BA-02 in final TASK_LIST (minor m-01 in finalization docs).",
+    "Finalization will add second-seat/FINAL-VERDICT.json pointer, main seal + readback + restore, closing shared receipt append + readback, final docs/EXIT-GATE status, and final addendum seal."
+  ],
+  "impact_on_reviewed_claims": "None; no evidence claim, downgrade, UNKNOWN disclosure, or reviewed verdict was altered. All changes are finalization/bookkeeping or disclosed minor disposition.",
+  "note": "Second-seat round-2 PASS was conditional-ready for finalization; later finalization artifacts are covered by the addendum seal."
+}

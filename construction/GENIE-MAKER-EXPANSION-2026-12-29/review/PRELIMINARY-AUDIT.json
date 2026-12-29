@@ -1,0 +1,234 @@
+{
+  "snapshot_at": "2026-12-29T13:16:49Z",
+  "blocking": [
+    {
+      "id": "BLK-01",
+      "severity": "BLOCKING",
+      "file": "delta/AMBP-DELTA-v0.1.md",
+      "issue": "D-01 只有對照表列（line 126），沒有規範條文本體；實際 D 標題只有 15 條（D-02..D-16），與 line 143『本 delta 共 16 條』矛盾。15 條九維基線 entry 與 29 列實質 queue row 的 landing 均包含 D-01，CFX-01、ERR-03、ERR-10 也承接 D-01，形成 dangling landing。",
+      "required_fix": "補入 D-01 規範條款（全工廠定位承接，並承接 ERR-03/ERR-10），或改寫/移除所有 D-01 引用；確保 D-01..D-16 的條文、對照表與 16 條計數一致。"
+    },
+    {
+      "id": "BLK-02",
+      "severity": "BLOCKING",
+      "file": "TASKS.tsv",
+      "issue": "TASKS.tsv 表頭為 6 欄，但 T01-T04 把 depends_on 放進 status 欄（status 值為 T00/T01/T02,T03），T05-T14 為 8 欄、status 空白、依賴落在額外欄位；15 列中有 14 列不可直接使用。TASK-LIST.md 也仍停在 PENDING/IN_PROGRESS。",
+      "required_fix": "將 TASKS.tsv 重寫為一致 6 欄（task_id, phase, task, depends_on, status, evidence），把依賴放回 depends_on、填入合法 status，並同步更新 TASK-LIST.md。"
+    },
+    {
+      "id": "BLK-03",
+      "severity": "BLOCKING",
+      "file": "ledger/QUEUE-ROW-ADJUDICATION.tsv; ledger/DEPENDENCY-GRAPH.tsv; ledger/BATCH-SEQUENCE.md",
+      "issue": "跨批硬依賴倒置：C21-MK-001 與 C21-MK-005 屬 BATCH-1（2027-01-02..05），但其 HARD_DEP 為 C21-MK-057，而 C21-MK-057 屬 BATCH-3（2027-01-08..24）。BATCH-1 無法在其窗口與『no open blocker』出口前完成，與分批序矛盾。",
+      "required_fix": "調整分批或依賴（例如將 C21-MK-057 移入 BATCH-1，或將 C21-MK-001/005 移入 BATCH-3）；同步更新 queue、Dependency Graph、BATCH-SEQUENCE.json/.md/.tsv 與 DENOMINATOR-FREEZE 的 batch_counts，並重算 total_active=73。"
+    },
+    {
+      "id": "BLK-04",
+      "severity": "BLOCKING",
+      "file": "ledger/DENOMINATOR-FREEZE.json",
+      "issue": "分母凍結狀態寫成 FROZEN_AFTER_NINE_DIM_BASELINE_V1_AND_CARD21_CLOSEOUT，但 baseline/NINE-DIM-BASELINE-v1.json 狀態仍是 CANDIDATE_FOR_SECOND_SEAT_AND_OWNER_ACCEPTANCE，第二席審查尚未完成；違反『基線建立並定版前不編 delta、不凍結分母』的門檻。",
+      "required_fix": "在基線定版且第二席 blocking=0 前，把 freeze/delta 標為 PROPOSED/CANDIDATE（或延後凍結）；定版後再更新 status、digest 與 freeze 狀態，不得提前宣稱 FROZEN。"
+    }
+  ],
+  "nonblocking": [
+    {
+      "id": "NB-01",
+      "severity": "NONBLOCKING",
+      "file": "ledger/QUEUE-ROW-ADJUDICATION.tsv; ledger/DENOMINATOR-FREEZE.json",
+      "issue": "QUEUE-ROW-ADJUDICATION.tsv 實際 74 資料列（67 QUEUE + 5 OWNER_TICKET_VT + 2 EXPANSION_EXTRA）；未篩 source_kind 會算成 36 實質/37 核銷/1 withdrawn。以 source_kind=QUEUE 篩選才是 67 列＝29 實質＋37 核銷＋1 withdrawn，與 DENOMINATOR-FREEZE 一致。",
+      "required_fix": "在檔頭加註租戶（67 queue + 7 extras，extras 見 EXTRA-VT-FIX-SHAPE.tsv），或把 extras 拆回另一表，避免自動核算誤讀 74/36。"
+    },
+    {
+      "id": "NB-02",
+      "severity": "NONBLOCKING",
+      "file": "ledger/DEPENDENCY-GRAPH.md",
+      "issue": "TSV 與 Mermaid 的箭頭方向是『dependent -> prerequisite』（例：C21_MK_001 --> C21_MK_007，rationale 為 001 需 007），但『重點鏈』使用 prerequisite -> dependent（例：MK-007 -> MK-057 -> MK-001/MK-005），方向慣例相反。",
+      "required_fix": "加註箭頭方向圖例，或統一 TSV/Mermaid/重點鏈的方向慣例；不影響 cycle=0 與節點完整性。"
+    },
+    {
+      "id": "NB-03",
+      "severity": "NONBLOCKING",
+      "file": "baseline/CONFLICT-ADJUDICATION.md; baseline/CONFLICT-ADJUDICATION.tsv",
+      "issue": "表頭『未裁決／待外部條件 2』與頁尾『3 筆未決／限制（CFX-16、CFX-17 及 R-01）』口徑不同；CFX-11 已 RESOLVED 但連到 R-01。TSV CFX-11 的 residual_ref 為 D-02/R-01，應為 R-01、delta_clause 為 D-02。",
+      "required_fix": "明確區分 2 個未裁決衝突與 1 個已裁決但受 Muse 原檔條件限制的 R-01，並修正 TSV CFX-11 欄位。"
+    },
+    {
+      "id": "NB-04",
+      "severity": "NONBLOCKING",
+      "file": "baseline/AMBP-FULL-ERRATA.md",
+      "issue": "ERR-07（五件接口）delta 承接欄只寫 D-02/D-12；能力標籤接縫實際在 D-09，映射漏列。ERR-03/ERR-10 依賴的 D-01 缺失已另列 BLK-01。",
+      "required_fix": "ERR-07 承接欄補 D-09（保留 D-02/D-12），保持勘誤到 delta 條款的一一可追溯。"
+    },
+    {
+      "id": "NB-05",
+      "severity": "NONBLOCKING",
+      "file": "baseline/AMBP-FULL-ERRATA.md; ledger/FIX-SHAPE-AMENDMENTS.tsv; delta/EXTERNAL-WHEEL-SELECTION.md",
+      "issue": "文字/格式瑕疵：ERRATA line 3『対象』（日文漢字）；FIX-SHAPE row 29『当前』（簡體）；EXTERNAL-WHEEL line 24 寫 `C-21-MK-006`（應 C21-MK-006）；BATCH-1 scope 的『含 1 withdrawn 已外計』與 count 54 不含 withdrawn 措辭易混淆。",
+      "required_fix": "統一繁體用語與 carrier ID，改寫 BATCH-1 括號為『withdrawn 已外計，不計入 54 列』。"
+    },
+    {
+      "id": "NB-06",
+      "severity": "NONBLOCKING",
+      "file": "baseline/CLAIM-LEDGER.tsv",
+      "issue": "1938 claims 的 intent_landing_candidate 只到類型層級（AMBP_CLAUSE/QUEUE_ROW/EXPLICIT_DISCARD）；其中 1546 列 AMBP_CLAUSE 有 1501 列 notes/claim 未出現具體 D-/C- 或 AMBP target ID，未做 claim 到具體 clause/row 的逐列綁定。baseline 48 條則有具體 landing。",
+      "required_fix": "若『無落點不得入表』也套用到 1938 列 claim ledger，補 target_id 欄位（基線/delta clause 或 queue carrier）；若 claim ledger 僅是抽取層，於摘要註明最終落點以 baseline v1 為準。"
+    },
+    {
+      "id": "NB-07",
+      "severity": "NONBLOCKING",
+      "file": "baseline/OLD-MINE-DISPOSITION.tsv; baseline/OLD-MINE-DISPOSITION-SUMMARY.json",
+      "issue": "total_rows=41 混合 36 個檔案列與 5 個條款/列級列（OLD-SUP-037..041），後 5 列 bytes/sha256 空白；不是 41 個獨立檔案。",
+      "required_fix": "在摘要加註 file_rows=36、unit_rows=5，或把條款級列標明非檔案列，避免把 41 當檔案數。"
+    },
+    {
+      "id": "NB-08",
+      "severity": "NONBLOCKING",
+      "file": "PLAN.md; baseline/EXTRACTION-COVERAGE.tsv",
+      "issue": "PLAN P02 退出證據寫 `baseline/RESIDUAL-REGISTER.tsv`，實際檔在根目錄 `RESIDUAL-REGISTER.tsv`；EXTRACTION-COVERAGE 的 status 混用 DONE/COMPLETE，且部分列 lines_read 空白（lines 有值）。",
+      "required_fix": "統一 RESIDUAL-REGISTER 路徑與 status 詞彙，並補齊/移除多餘 lines_read 欄。"
+    }
+  ],
+  "checks": {
+    "nine_dim": {
+      "dimensions_expected": 9,
+      "dimensions_present": 9,
+      "entries": 48,
+      "entries_with_id_and_five_fields": 48,
+      "entries_with_landing": 48,
+      "empty_fields": 0,
+      "landing_types": {
+        "AMBP_CLAUSE": 48,
+        "QUEUE_ROW": 0,
+        "EXPLICIT_DISCARD": 0
+      },
+      "md_json_match": true,
+      "baseline_json_sha256": "769e234370fa614914d7ef20bdbbe4be20b9d801cad055f69caa0c2d19a2232b",
+      "baseline_digest_matches_delta": true,
+      "entries_referencing_missing_delta_clause": 15
+    },
+    "delta": {
+      "declared_clauses": 16,
+      "present_clauses": 15,
+      "missing_clauses": [
+        "D-01"
+      ],
+      "queue_rows_referencing_D01": 29,
+      "required_topics": {
+        "errata_carryover_complete": false,
+        "consumption_protocol": true,
+        "single_ledger_write_point": true,
+        "capability_label_seam": true,
+        "expiry_binding": true,
+        "promotion_72h_window": true,
+        "subject_rebind_46_48": true,
+        "host_persona": true,
+        "external_wheel": true,
+        "reverse_gaps": true
+      }
+    },
+    "queue": {
+      "raw_adjudication_rows": 74,
+      "queue_source_rows": 67,
+      "queue_active": 66,
+      "queue_withdrawn": 1,
+      "queue_substantive": 29,
+      "queue_write_off": 37,
+      "expansion_rows": 7,
+      "vt_rows": 5,
+      "closed_generation_fuzz_rows": 2,
+      "active_denominator": 73,
+      "orphan_rows": 0,
+      "bad_baseline_reference_rows": 0,
+      "expiry_all_queue": {
+        "2027-01-15": 12,
+        "2027-01-31": 55
+      },
+      "expiry_active_queue": {
+        "2027-01-15": 12,
+        "2027-01-31": 54
+      },
+      "expiry_preregistered": 12
+    },
+    "dependency_graph": {
+      "nodes_expected": 73,
+      "nodes_present": 73,
+      "edges": 51,
+      "cycles": 0,
+      "bad_node_edges": 0,
+      "missing_dependency_nodes": 0,
+      "vt_extra_nodes_present": 7,
+      "backward_cross_batch_hard_deps": [
+        "C21-MK-001->C21-MK-057",
+        "C21-MK-005->C21-MK-057"
+      ]
+    },
+    "fix_shape": {
+      "total_rows": 29,
+      "substantive_rows": 29,
+      "refined_non_placeholder": 29,
+      "placeholder_rows": 0,
+      "baseline_id_mismatch_rows": 0
+    },
+    "claim_extraction": {
+      "claims": 1938,
+      "lanes": 10,
+      "chunks": 39,
+      "unique_claim_ids": 1938,
+      "quote_checked": 1938,
+      "quote_passed": 1938,
+      "quote_failed": 0,
+      "coverage_files": 3,
+      "coverage_pct_each": 100.0,
+      "coverage_gaps": 0,
+      "coverage_overlaps": 0,
+      "saturation_pass": true,
+      "last_two_batches_new_types": 0
+    },
+    "spotcheck_5pct": {
+      "table_rows": 100,
+      "checked": 100,
+      "passed": 100,
+      "failed": 0,
+      "pct_of_claims": 5.16,
+      "independent_source_recheck_passed": 100,
+      "independent_full_ledger_recheck_checked": 1938,
+      "independent_full_ledger_recheck_passed": 1938
+    },
+    "conflict_adjudication": {
+      "rows": 17,
+      "resolved": 15,
+      "unresolved_or_conditional": 2,
+      "residual_rows": 6
+    },
+    "ambp_errata": {
+      "rows": 15,
+      "covers_c19_quota": true,
+      "covers_c15_c16": true,
+      "covers_c17": true,
+      "covers_structural_owner_acceptance": true,
+      "ambp_body_hash_matches_old_mine_record": true
+    },
+    "old_mine": {
+      "rows": 41,
+      "ore": 3,
+      "superseded": 30,
+      "current": 8,
+      "action_none_readonly": 41,
+      "file_paths_missing": 0,
+      "file_hashes_verified": 36,
+      "hash_mismatches": 0
+    },
+    "reverse_gaps": {
+      "rows": 18,
+      "bad_baseline_refs": 0
+    },
+    "tasks": {
+      "task_rows": 15,
+      "header_columns": 6,
+      "rows_with_extra_columns": 10,
+      "rows_status_invalid_or_empty": 14
+    }
+  },
+  "blocking_count": 4,
+  "verdict": "BLOCKED"
+}

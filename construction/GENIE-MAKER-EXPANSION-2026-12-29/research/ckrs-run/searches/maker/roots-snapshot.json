@@ -1,0 +1,919 @@
+{
+  "schema_version": 1,
+  "kind": "RootDiscoverySnapshot",
+  "at": "2026-12-29T12:45:06.825562+00:00",
+  "scope_id": "GENIE-MAKER-EXPANSION-2026-12-29-READONLY-MINE",
+  "query": "MAKER",
+  "roots": [
+    {
+      "root_id": "genie-maker-source",
+      "family": "knowledge",
+      "owner": "owner-authorized",
+      "scope": "GENIE MAKER canonical original mine, read-only",
+      "evidence_ref": "Owner-2026-12-29-expansion-ticket",
+      "kind": "directory",
+      "enabled": true,
+      "authorized": true,
+      "query": "MAKER",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 742,
+      "locators": [
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-source",
+          "family": "knowledge",
+          "path": "SWNF／GENIE MAKER_自舉開發_藍圖.md",
+          "line": 1,
+          "column": 16
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-source",
+          "family": "knowledge",
+          "path": "SWNF／GENIE MAKER_自舉開發_藍圖.md",
+          "line": 8,
+          "column": 68
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-source",
+          "family": "knowledge",
+          "path": "SWNF／GENIE MAKER_自舉開發_藍圖.md",
+          "line": 9,
+          "column": 109
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-source",
+          "family": "knowledge",
+          "path": "SWNF／GENIE MAKER_自舉開發_藍圖.md",
+          "line": 11,
+          "column": 105
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-source",
+          "family": "knowledge",
+          "path": "SWNF／GENIE MAKER_自舉開發_藍圖.md",
+          "line": 23,
+          "column": 22
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-source",
+          "family": "knowledge",
+          "path": "SWNF／GENIE MAKER_自舉開發_藍圖.md",
+          "line": 56,
+          "column": 51
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-source",
+          "family": "knowledge",
+          "path": "SWNF／GENIE MAKER_自舉開發_藍圖.md",
+          "line": 57,
+          "column": 18
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-source",
+          "family": "knowledge",
+          "path": "SWNF／GENIE MAKER_自舉開發_藍圖.md",
+          "line": 61,
+          "column": 26
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-source",
+          "family": "knowledge",
+          "path": "SWNF／GENIE MAKER_自舉開發_藍圖.md",
+          "line": 86,
+          "column": 21
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-source",
+          "family": "knowledge",
+          "path": "SWNF／GENIE MAKER_自舉開發_藍圖.md",
+          "line": 137,
+          "column": 39
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-source",
+          "family": "knowledge",
+          "path": "SWNF／GENIE MAKER_自舉開發_藍圖.md",
+          "line": 201,
+          "column": 74
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-source",
+          "family": "knowledge",
+          "path": "SWNF／GENIE MAKER_自舉開發_藍圖.md",
+          "line": 227,
+          "column": 58
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-source",
+          "family": "knowledge",
+          "path": "SWNF／GENIE MAKER_自舉開發_藍圖.md",
+          "line": 277,
+          "column": 34
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-source",
+          "family": "knowledge",
+          "path": "SWNF／GENIE MAKER_自舉開發_藍圖.md",
+          "line": 279,
+          "column": 490
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-source",
+          "family": "knowledge",
+          "path": "SWNF／GENIE MAKER_自舉開發_藍圖.md",
+          "line": 281,
+          "column": 3
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-source",
+          "family": "knowledge",
+          "path": "SWNF／GENIE MAKER_自舉開發_藍圖.md",
+          "line": 289,
+          "column": 386
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-source",
+          "family": "knowledge",
+          "path": "SWNF／GENIE MAKER_自舉開發_藍圖.md",
+          "line": 319,
+          "column": 33
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-source",
+          "family": "knowledge",
+          "path": "SWNF／GENIE MAKER_自舉開發_藍圖.md",
+          "line": 321,
+          "column": 23
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-source",
+          "family": "knowledge",
+          "path": "SWNF／GENIE MAKER_自舉開發_藍圖.md",
+          "line": 342,
+          "column": 3
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-source",
+          "family": "knowledge",
+          "path": "SWNF／GENIE MAKER_自舉開發_藍圖.md",
+          "line": 375,
+          "column": 69
+        }
+      ],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 742,
+      "locators_truncated": true
+    },
+    {
+      "root_id": "genie-maker-research",
+      "family": "knowledge",
+      "owner": "owner-authorized",
+      "scope": "GENIE MAKER 12-12 research index and reconciliation baseline",
+      "evidence_ref": "Owner-2026-12-29-expansion-ticket",
+      "kind": "directory",
+      "enabled": true,
+      "authorized": true,
+      "query": "MAKER",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 857,
+      "locators": [
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-research",
+          "family": "knowledge",
+          "path": "GENIE MAKER_全域技術整合_v1.0/00_README_交付索引.md",
+          "line": 1,
+          "column": 9
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-research",
+          "family": "knowledge",
+          "path": "GENIE MAKER_全域技術整合_v1.0/00_README_交付索引.md",
+          "line": 3,
+          "column": 27
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-research",
+          "family": "knowledge",
+          "path": "GENIE MAKER_全域技術整合_v1.0/00_README_交付索引.md",
+          "line": 6,
+          "column": 24
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-research",
+          "family": "knowledge",
+          "path": "GENIE MAKER_全域技術整合_v1.0/00_README_交付索引.md",
+          "line": 17,
+          "column": 13
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-research",
+          "family": "knowledge",
+          "path": "GENIE MAKER_全域技術整合_v1.0/00_README_交付索引.md",
+          "line": 18,
+          "column": 13
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-research",
+          "family": "knowledge",
+          "path": "GENIE MAKER_全域技術整合_v1.0/00_README_交付索引.md",
+          "line": 39,
+          "column": 9
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-research",
+          "family": "knowledge",
+          "path": "GENIE MAKER_全域技術整合_v1.0/00_README_交付索引.md",
+          "line": 45,
+          "column": 6
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-research",
+          "family": "knowledge",
+          "path": "GENIE MAKER_全域技術整合_v1.0/00_README_交付索引.md",
+          "line": 49,
+          "column": 167
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-research",
+          "family": "knowledge",
+          "path": "GENIE MAKER_全域技術整合_v1.0/02_GENIE_MAKER_全域技術整合_研究報告.md",
+          "line": 1,
+          "column": 9
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-research",
+          "family": "knowledge",
+          "path": "GENIE MAKER_全域技術整合_v1.0/02_GENIE_MAKER_全域技術整合_研究報告.md",
+          "line": 6,
+          "column": 30
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-research",
+          "family": "knowledge",
+          "path": "GENIE MAKER_全域技術整合_v1.0/02_GENIE_MAKER_全域技術整合_研究報告.md",
+          "line": 18,
+          "column": 127
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-research",
+          "family": "knowledge",
+          "path": "GENIE MAKER_全域技術整合_v1.0/02_GENIE_MAKER_全域技術整合_研究報告.md",
+          "line": 21,
+          "column": 31
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-research",
+          "family": "knowledge",
+          "path": "GENIE MAKER_全域技術整合_v1.0/02_GENIE_MAKER_全域技術整合_研究報告.md",
+          "line": 26,
+          "column": 39
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-research",
+          "family": "knowledge",
+          "path": "GENIE MAKER_全域技術整合_v1.0/02_GENIE_MAKER_全域技術整合_研究報告.md",
+          "line": 33,
+          "column": 12
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-research",
+          "family": "knowledge",
+          "path": "GENIE MAKER_全域技術整合_v1.0/02_GENIE_MAKER_全域技術整合_研究報告.md",
+          "line": 35,
+          "column": 110
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-research",
+          "family": "knowledge",
+          "path": "GENIE MAKER_全域技術整合_v1.0/02_GENIE_MAKER_全域技術整合_研究報告.md",
+          "line": 41,
+          "column": 56
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-research",
+          "family": "knowledge",
+          "path": "GENIE MAKER_全域技術整合_v1.0/02_GENIE_MAKER_全域技術整合_研究報告.md",
+          "line": 49,
+          "column": 66
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-research",
+          "family": "knowledge",
+          "path": "GENIE MAKER_全域技術整合_v1.0/02_GENIE_MAKER_全域技術整合_研究報告.md",
+          "line": 55,
+          "column": 9
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-research",
+          "family": "knowledge",
+          "path": "GENIE MAKER_全域技術整合_v1.0/02_GENIE_MAKER_全域技術整合_研究報告.md",
+          "line": 96,
+          "column": 6
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-research",
+          "family": "knowledge",
+          "path": "GENIE MAKER_全域技術整合_v1.0/02_GENIE_MAKER_全域技術整合_研究報告.md",
+          "line": 138,
+          "column": 1
+        }
+      ],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 857,
+      "locators_truncated": true
+    },
+    {
+      "root_id": "genie-maker-ambp",
+      "family": "knowledge",
+      "owner": "owner-authorized",
+      "scope": "AMBP-FULL current errata target, read-only",
+      "evidence_ref": "Owner-2026-12-29-expansion-ticket",
+      "kind": "directory",
+      "enabled": true,
+      "authorized": true,
+      "query": "MAKER",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 26,
+      "locators": [
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-ambp",
+          "family": "knowledge",
+          "path": "CLAUSES.tsv",
+          "line": 15,
+          "column": 10
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-ambp",
+          "family": "knowledge",
+          "path": "CLAUSES.tsv",
+          "line": 16,
+          "column": 114
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-ambp",
+          "family": "knowledge",
+          "path": "CLAUSES.tsv",
+          "line": 17,
+          "column": 112
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-ambp",
+          "family": "knowledge",
+          "path": "CLAUSES.tsv",
+          "line": 18,
+          "column": 96
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-ambp",
+          "family": "knowledge",
+          "path": "TRACEABILITY-MATRIX.tsv",
+          "line": 15,
+          "column": 27
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-ambp",
+          "family": "knowledge",
+          "path": "TRACEABILITY-MATRIX.tsv",
+          "line": 16,
+          "column": 27
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-ambp",
+          "family": "knowledge",
+          "path": "TRACEABILITY-MATRIX.tsv",
+          "line": 17,
+          "column": 27
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-ambp",
+          "family": "knowledge",
+          "path": "TRACEABILITY-MATRIX.tsv",
+          "line": 18,
+          "column": 64
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-ambp",
+          "family": "knowledge",
+          "path": "AMBP-FULL.md",
+          "line": 1,
+          "column": 28
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-ambp",
+          "family": "knowledge",
+          "path": "AMBP-FULL.md",
+          "line": 4,
+          "column": 48
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-ambp",
+          "family": "knowledge",
+          "path": "AMBP-FULL.md",
+          "line": 7,
+          "column": 30
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-ambp",
+          "family": "knowledge",
+          "path": "AMBP-FULL.md",
+          "line": 27,
+          "column": 9
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-ambp",
+          "family": "knowledge",
+          "path": "AMBP-FULL.md",
+          "line": 81,
+          "column": 7
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-ambp",
+          "family": "knowledge",
+          "path": "AMBP-FULL.md",
+          "line": 89,
+          "column": 35
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-ambp",
+          "family": "knowledge",
+          "path": "AMBP-FULL.md",
+          "line": 148,
+          "column": 10
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-ambp",
+          "family": "knowledge",
+          "path": "AMBP-FULL.md",
+          "line": 149,
+          "column": 85
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-ambp",
+          "family": "knowledge",
+          "path": "AMBP-FULL.md",
+          "line": 150,
+          "column": 77
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-ambp",
+          "family": "knowledge",
+          "path": "AMBP-FULL.md",
+          "line": 151,
+          "column": 76
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-ambp",
+          "family": "knowledge",
+          "path": "AMBP-FULL.md",
+          "line": 178,
+          "column": 6
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-ambp",
+          "family": "knowledge",
+          "path": "AMBP-FULL.md",
+          "line": 223,
+          "column": 90
+        }
+      ],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 26,
+      "locators_truncated": true
+    },
+    {
+      "root_id": "track3-baseline",
+      "family": "knowledge",
+      "owner": "owner-authorized",
+      "scope": "baseline-v1.1 design baseline, read-only",
+      "evidence_ref": "Owner-2026-12-29-expansion-ticket",
+      "kind": "directory",
+      "enabled": true,
+      "authorized": true,
+      "query": "MAKER",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 544,
+      "locators": [
+        {
+          "kind": "directory",
+          "root_id": "track3-baseline",
+          "family": "knowledge",
+          "path": "conflicts-v1.1.tsv",
+          "line": 9,
+          "column": 80
+        },
+        {
+          "kind": "directory",
+          "root_id": "track3-baseline",
+          "family": "knowledge",
+          "path": "conflicts-v1.1.tsv",
+          "line": 11,
+          "column": 7
+        },
+        {
+          "kind": "directory",
+          "root_id": "track3-baseline",
+          "family": "knowledge",
+          "path": "conflict-regression-v1.1.tsv",
+          "line": 9,
+          "column": 101
+        },
+        {
+          "kind": "directory",
+          "root_id": "track3-baseline",
+          "family": "knowledge",
+          "path": "conflict-regression-v1.1.tsv",
+          "line": 11,
+          "column": 7
+        },
+        {
+          "kind": "directory",
+          "root_id": "track3-baseline",
+          "family": "knowledge",
+          "path": "conflict-regression-v1.1.json",
+          "line": 202,
+          "column": 50
+        },
+        {
+          "kind": "directory",
+          "root_id": "track3-baseline",
+          "family": "knowledge",
+          "path": "conflict-regression-v1.1.json",
+          "line": 203,
+          "column": 48
+        },
+        {
+          "kind": "directory",
+          "root_id": "track3-baseline",
+          "family": "knowledge",
+          "path": "conflict-regression-v1.1.json",
+          "line": 205,
+          "column": 141
+        },
+        {
+          "kind": "directory",
+          "root_id": "track3-baseline",
+          "family": "knowledge",
+          "path": "conflict-regression-v1.1.json",
+          "line": 209,
+          "column": 10
+        },
+        {
+          "kind": "directory",
+          "root_id": "track3-baseline",
+          "family": "knowledge",
+          "path": "conflict-regression-v1.1.json",
+          "line": 250,
+          "column": 17
+        },
+        {
+          "kind": "directory",
+          "root_id": "track3-baseline",
+          "family": "knowledge",
+          "path": "conflict-regression-v1.1.json",
+          "line": 251,
+          "column": 20
+        },
+        {
+          "kind": "directory",
+          "root_id": "track3-baseline",
+          "family": "knowledge",
+          "path": "conflict-regression-v1.1.json",
+          "line": 252,
+          "column": 27
+        },
+        {
+          "kind": "directory",
+          "root_id": "track3-baseline",
+          "family": "knowledge",
+          "path": "conflict-regression-v1.1.json",
+          "line": 253,
+          "column": 25
+        },
+        {
+          "kind": "directory",
+          "root_id": "track3-baseline",
+          "family": "knowledge",
+          "path": "conflict-regression-v1.1.json",
+          "line": 255,
+          "column": 40
+        },
+        {
+          "kind": "directory",
+          "root_id": "track3-baseline",
+          "family": "knowledge",
+          "path": "conflict-regression-v1.1.json",
+          "line": 257,
+          "column": 10
+        },
+        {
+          "kind": "directory",
+          "root_id": "track3-baseline",
+          "family": "knowledge",
+          "path": "threshold-table-v1.1.tsv",
+          "line": 9,
+          "column": 7
+        },
+        {
+          "kind": "directory",
+          "root_id": "track3-baseline",
+          "family": "knowledge",
+          "path": "traceability-matrix-v1.1.tsv",
+          "line": 226,
+          "column": 26
+        },
+        {
+          "kind": "directory",
+          "root_id": "track3-baseline",
+          "family": "knowledge",
+          "path": "traceability-matrix-v1.1.tsv",
+          "line": 317,
+          "column": 16
+        },
+        {
+          "kind": "directory",
+          "root_id": "track3-baseline",
+          "family": "knowledge",
+          "path": "traceability-matrix-v1.1.tsv",
+          "line": 331,
+          "column": 317
+        },
+        {
+          "kind": "directory",
+          "root_id": "track3-baseline",
+          "family": "knowledge",
+          "path": "traceability-matrix-v1.1.tsv",
+          "line": 341,
+          "column": 517
+        },
+        {
+          "kind": "directory",
+          "root_id": "track3-baseline",
+          "family": "knowledge",
+          "path": "semantic-conversions-v1.1.tsv",
+          "line": 39,
+          "column": 102
+        }
+      ],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 544,
+      "locators_truncated": true
+    },
+    {
+      "root_id": "card21-maker-queue",
+      "family": "knowledge",
+      "owner": "owner-authorized",
+      "scope": "CARD21 MAKER input queue and carrier metadata, read-only",
+      "evidence_ref": "Owner-2026-12-29-expansion-ticket",
+      "kind": "directory",
+      "enabled": true,
+      "authorized": true,
+      "query": "MAKER",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 145,
+      "locators": [
+        {
+          "kind": "directory",
+          "root_id": "card21-maker-queue",
+          "family": "knowledge",
+          "path": "QUEUE-CONSUMER-SIGNIN.json",
+          "line": 28,
+          "column": 34
+        },
+        {
+          "kind": "directory",
+          "root_id": "card21-maker-queue",
+          "family": "knowledge",
+          "path": "QUEUE-CONSUMER-SIGNIN.json",
+          "line": 34,
+          "column": 17
+        },
+        {
+          "kind": "directory",
+          "root_id": "card21-maker-queue",
+          "family": "knowledge",
+          "path": "RESIDUAL-QUEUE.tsv",
+          "line": 47,
+          "column": 292
+        },
+        {
+          "kind": "directory",
+          "root_id": "card21-maker-queue",
+          "family": "knowledge",
+          "path": "RESIDUAL-QUEUE.tsv",
+          "line": 48,
+          "column": 255
+        },
+        {
+          "kind": "directory",
+          "root_id": "card21-maker-queue",
+          "family": "knowledge",
+          "path": "RESIDUAL-QUEUE.tsv",
+          "line": 49,
+          "column": 266
+        },
+        {
+          "kind": "directory",
+          "root_id": "card21-maker-queue",
+          "family": "knowledge",
+          "path": "RESIDUAL-QUEUE.tsv",
+          "line": 50,
+          "column": 260
+        },
+        {
+          "kind": "directory",
+          "root_id": "card21-maker-queue",
+          "family": "knowledge",
+          "path": "RESIDUAL-QUEUE.tsv",
+          "line": 51,
+          "column": 264
+        },
+        {
+          "kind": "directory",
+          "root_id": "card21-maker-queue",
+          "family": "knowledge",
+          "path": "RESIDUAL-QUEUE.tsv",
+          "line": 52,
+          "column": 262
+        },
+        {
+          "kind": "directory",
+          "root_id": "card21-maker-queue",
+          "family": "knowledge",
+          "path": "QUEUE-CARRIERS.json",
+          "line": 18,
+          "column": 34
+        },
+        {
+          "kind": "directory",
+          "root_id": "card21-maker-queue",
+          "family": "knowledge",
+          "path": "QUEUE-CARRIERS.json",
+          "line": 19,
+          "column": 50
+        },
+        {
+          "kind": "directory",
+          "root_id": "card21-maker-queue",
+          "family": "knowledge",
+          "path": "QUEUE-CARRIERS.json",
+          "line": 20,
+          "column": 17
+        },
+        {
+          "kind": "directory",
+          "root_id": "card21-maker-queue",
+          "family": "knowledge",
+          "path": "QUEUE-CARRIERS.json",
+          "line": 54,
+          "column": 10
+        },
+        {
+          "kind": "directory",
+          "root_id": "card21-maker-queue",
+          "family": "knowledge",
+          "path": "QUEUE-CARRIERS.json",
+          "line": 55,
+          "column": 10
+        },
+        {
+          "kind": "directory",
+          "root_id": "card21-maker-queue",
+          "family": "knowledge",
+          "path": "QUEUE-CARRIERS.json",
+          "line": 56,
+          "column": 10
+        },
+        {
+          "kind": "directory",
+          "root_id": "card21-maker-queue",
+          "family": "knowledge",
+          "path": "QUEUE-CARRIERS.json",
+          "line": 57,
+          "column": 10
+        },
+        {
+          "kind": "directory",
+          "root_id": "card21-maker-queue",
+          "family": "knowledge",
+          "path": "QUEUE-CARRIERS.json",
+          "line": 58,
+          "column": 10
+        },
+        {
+          "kind": "directory",
+          "root_id": "card21-maker-queue",
+          "family": "knowledge",
+          "path": "QUEUE-CARRIERS.json",
+          "line": 59,
+          "column": 10
+        },
+        {
+          "kind": "directory",
+          "root_id": "card21-maker-queue",
+          "family": "knowledge",
+          "path": "QUEUE-CARRIERS.json",
+          "line": 60,
+          "column": 10
+        },
+        {
+          "kind": "directory",
+          "root_id": "card21-maker-queue",
+          "family": "knowledge",
+          "path": "QUEUE-CARRIERS.json",
+          "line": 61,
+          "column": 10
+        },
+        {
+          "kind": "directory",
+          "root_id": "card21-maker-queue",
+          "family": "knowledge",
+          "path": "QUEUE-CARRIERS.json",
+          "line": 62,
+          "column": 10
+        }
+      ],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 145,
+      "locators_truncated": true
+    }
+  ]
+}

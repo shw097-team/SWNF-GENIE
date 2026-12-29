@@ -1,0 +1,19 @@
+{
+  "schema": "CARD5_CRITERION_EXCLUSION_ITEMIZATION_ADDENDUM/1",
+  "ticket_id": "CARD5-GUARDRAIL-BINDING-2026-12-29-01",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "does_not_change_criterion_digest": true,
+  "criterion_digest": "sha256:1726e63dadeba6e75823f75317bda81d24a0575775cb4c6f33a9b4bfeee16507",
+  "clarification": {
+    "literal_field_in_criterion": "every_excluded_item_itemized=true",
+    "applies_to": "every observed excluded concrete item row",
+    "concrete_item_rows": 191,
+    "class_only_rows": 6,
+    "class_only_treatment": "explicitly listed as class-level exclusions with class + reason + no concrete item observed; accounted for, not falsely labeled concrete item rows",
+    "every_row_itemized_literal": false,
+    "all_rows_accounted_for": true
+  },
+  "reconciliation_ref": "scope/CARD5-116-RECONCILIATION.json",
+  "effective_criterion_bytes_unchanged": true,
+  "generated_at_utc": "2026-12-29T11:00:00Z"
+}

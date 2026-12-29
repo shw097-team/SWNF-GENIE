@@ -1,0 +1,38 @@
+{
+  "applied_to_baseline": false,
+  "baseline_bytes_modified": false,
+  "baseline_pack_digest": "sha256:80472a081d961ea1f811ca2cc6c3e2aa1e59f8737e355a82b20b812dbc343a89",
+  "baseline_version": "baseline-v1.1",
+  "candidate_population": {
+    "ambiguous_names_excluded": 74,
+    "concept_map_rows_total": 173554,
+    "eligible_unique_names": 170166,
+    "provenance_only_or_downgraded_rows": 173147,
+    "track1_s3_reported_eligible_unique_names": 170233,
+    "unique_names_len_ge_4": 170240
+  },
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "digest": "sha256:70be3fa89d1da6f1bba3442011fa58b2419353867005253676f1b0c977eab6d3",
+  "first_batch_anchor_verified": 24,
+  "first_batch_n": 24,
+  "first_batch_snippet_sha_metadata_mismatch_warnings": 6,
+  "first_batch_source": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK1-GENIE-S3-ENFORCE-READY-2026-12-29\\GOVERNANCE\\R-T3-04-PROVENANCE-UPGRADE\\FIRST-BATCH-CANDIDATES.json",
+  "first_batch_verdicts": {
+    "HOLD_PENDING_SECOND_SEAT_SEMANTIC_REVIEW": 10,
+    "HOLD_QUALITY": 7,
+    "REJECT_QUALITY": 7
+  },
+  "gates": [
+    "G1 provenance row + original source anchor verified (file sha256, line, snippet, snippet sha256)",
+    "G2 no collision with 306 adopted concepts or 85 aliases",
+    "G3 no collision with 21 conflicts winners/losers or loser terms",
+    "G4 quality pre-screen for concept-like name (no sentence fragment/unbalanced quotes/meta fragment)",
+    "G5 independent semantic review by second seat; proposer cannot self-approve",
+    "G6 single entry through Track3 governance additive batch; rollback ref required",
+    "G7 no normative use before governance acceptance; remains PROVENANCE_ONLY until then",
+    "G8 downgrade/merge/delete/flip use same gates and require delete or impact list"
+  ],
+  "generated_at_utc": "2026-12-29T13:58:23Z",
+  "normative_activation": false,
+  "schema": "T3BA-PROVENANCE-UPGRADE-CHANNEL/1"
+}

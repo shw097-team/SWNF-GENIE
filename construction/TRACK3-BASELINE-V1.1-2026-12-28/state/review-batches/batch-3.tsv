@@ -1,0 +1,184 @@
+concept_id	canonical_name	disposition	adopt_rule	concept_type	namespace	consumer_refs	occurrence_count	primary_item_id	definition
+C-003edee18225	High-VRAM Media Cell	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	PAVE	6	L0-000388	| **High-VRAM Media Cell** | Video / image / multimodal |
+C-eaf105dcc037	Host binding unreadable	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	K-DELEGATION-DECAY	6	L0-000376	| Host binding unreadable | BLOCKED_EXTERNAL | session bootstrap | persistent-bound claim |
+C-3c9583a61512	Hub handoff	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	IOEL	5	L0-000365	### Hub handoff
+C-7ca7c350fcc3	Human Release	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	PAVE	5	L0-000362	| Human Release | `NOT_EXECUTED` |
+C-736e65e341d3	Human/Release gate last	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	MECHANISM	SWNF	PAVE	5	L0-000360	15. **Human/Release gate last** — no local author-side document may self-mint production acceptance.
+C-35e42717e581	I. Supply chain / release	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	PAVE	5	L0-000365	### I. Supply chain / release
+C-f67e88c20ee7	IExplorerCommand	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	PAVE	19	L0-000365	#### IExplorerCommand
+C-dadd985815f2	Idempotency / Retry	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWOF-TECH	IOEL;K-EFFECT-RECONCILIATION	47	L0-006727	### Idempotency / retry
+C-06c6e0c7149d	Idempotency / replay	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWOF-TECH	IOEL;K-EFFECT-RECONCILIATION	223	L0-006209	- **Idempotency / replay**：相同 evidence set 重放得到同一 identity decision
+C-a628659239c1	Idempotency key	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWOF-TECH	IOEL;K-EFFECT-RECONCILIATION	35	L0-006229	3. **Idempotency key。** local key用來 correlation；只有 provider profile已證明 key scope/retention/duplicate semantics時，才能把它當 true-retry條件。key derivation至少綁 `logical_effect_id + commit_gen
+C-976028818417	Idempotency/replay	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWOF-TECH	CAME;IOEL;PAVE;K-EFFECT-RECONCILIATION	41	L0-006220	**Idempotency/replay**：task/message/artifact按 remote id + generation dedupe；stream/resubscribe只重建 remote observation。Cancel/completion race兩者皆保留 provenance，不把 cancel ACK解讀成 rollbac
+C-ce1250400a03	IdempotencyKey	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWOF-ASCE	IOEL;K-EFFECT-RECONCILIATION	9	L0-006685	#### EEE-07｜IdempotencyKey
+C-2216c818e2ba	Identity binding	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	K-DELEGATION-DECAY	8	L0-000365	### Identity binding
+C-0b3f39e18cf1	Implementation Acceleration	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	PAVE	5	L0-000380	## Implementation Acceleration
+C-91619f469971	Incident / Recovery Team	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	IOEL	5	L0-000355	## 7. Incident / Recovery Team
+C-ada0bfbde15b	Incident Recovery	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	IOEL	7	L0-000356	6. Incident Recovery
+C-ea522e8be14a	Independent Acceptance ≠ Release	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	PAVE	6	L0-000350	21. **Independent Acceptance ≠ Release。**
+C-3bfea8369591	Independent Checker	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	LAFE	130	L0-000302	### 3. Independent Checker
+C-9468f148506b	Independent checker absent	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	LAFE;PAVE	6	L0-000369	| independent checker absent | candidate-only | qualify/release |
+C-b2f73b4729b1	Independent qualification	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	K-EVOLUTION-ELIGIBILITY	29	L0-000275	5. **Independent Qualification**
+C-59f8b847793c	Inputs Manifest	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	CAME	44	L0-000276	# 1. Inputs Manifest｜輸入清單與定位證明
+C-e1d6013f7086	Intent Card	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWOF-GENIE	LAFE;PAVE	6	L0-004923	| Intent Card | Intent Preservation Card | 升級為 §8 完整 IPC |
+C-866e55cd8d40	Intent Preservation Card	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWOF-GENIE	LAFE	30	L0-004890	1. Intent Preservation Card
+C-d8ac81165c75	Interaction Immune Memory	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	CAME	6	L0-000379	# **`Interaction Immune Memory`**
+C-481436e6da85	Kill Switch / Watchdog	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	IOEL	13	L0-000359	### TOOL-DOC08-20｜Kill Switch / Watchdog
+C-2e1ee719e4c0	Kimi Code releases	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	PAVE	13	L0-000359	| Kimi Code releases | https://github.com/MoonshotAI/kimi-code/releases | Recent Swarm/custom-agent/runtime changes; useful donor, not authority. |
+C-183f419ffa6c	Knowledge Promotion	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWOF-GENIE	LAFE;K-EVOLUTION-ELIGIBILITY	5	L0-004981	### WF-MEM-03｜Knowledge Promotion
+C-a65f7ba0ad20	Layout / World Cell	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	PAVE	6	L0-000388	| **Layout / World Cell** | graybox、scene、asset placement |
+C-ed339d0bfa6e	License / provenance	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	CAME	57	L0-000355	| License / provenance | 10 |
+C-5eb04a8f4c0c	License/provenance	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWOF-GENIE	CAME	85	L0-005168	| license/provenance | 10 | unresolved license blocks adoption |
+C-4a86df515d3e	Lighting / LookDev Cell	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	PAVE	6	L0-000388	| **Lighting / LookDev Cell** | lights、materials、surface |
+C-71767893a908	Little Companion	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	CAME	6	L0-000379	| **Little Companion** | 你／我們一起學 |
+C-25b0b629d1be	LycheeMemory	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	CAME	9	L0-000366	### TECH-MEM-07｜LycheeMemory
+C-5e61e3de87bd	MANIFEST.md	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWOF-TECH	CAME	7	L0-006741	| MANIFEST.md | Lists package contents, versions, generation timestamp and known TT. | Manifest readback. |
+C-580290d83690	MANIFEST.yaml	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	CAME	15	L0-000376	## `MANIFEST.yaml`
+C-67cb19787f11	MCP server manifest	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	CAME	6	L0-000374	### TECH-R2-037｜MCP server manifest
+C-b1eb7ce92c75	MCP server manifests	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	CAME	15	L0-000359	## TOOL-DOC13-13｜MCP server manifests
+C-5823c9a6fd5d	MCPAdapterContract	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	CONTRACT	SWNF	PAVE	31	L0-000359	## HER-SPEC-P0-05｜MCPAdapterContract
+C-15cfdbd96aad	MRV Evidence Manifest	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	CAME	10	L0-001506	1. MRV Evidence Manifest
+C-cc4fd4049dbf	MSC／ECP／TQAEP	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	K-EVOLUTION-ELIGIBILITY;K-PERMIT-INTERCEPTION	6	L0-000385	| MSC／ECP／TQAEP | 專業 Profile、受限工程、獨立驗收 | PIPD、HGK、SBL、pytest 等 | **不另建工作契約平台** |
+C-8b6fb5f66808	MachineWorkflowProjection	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	SPFR	21	L0-000351	7 MachineWorkflowProjection
+C-bbf6110cc8b6	Maker ≠ Checker	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	LAFE	7	L0-000355	19. Maker ≠ Checker；
+C-6b246d5b0a27	Maker ≠ independent Checker	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	LAFE	7	L0-000350	16. **Maker ≠ independent Checker。**
+C-d72c0fb3edda	Matt Skills releases	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	PAVE;K-EVOLUTION-ELIGIBILITY	5	L0-000359	| Matt Skills releases | https://github.com/mattpocock/skills/releases | Official upstream; current version/invocation metadata must be pinned at qualification. | SUPPORT |
+C-d6dc785ec177	Meme-native public projection	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	SPFR	5	L0-000368	它應該只是既有 SWOF-F owner stack 的一個 **Meme-native public projection**。
+C-bafbdd89fcb2	Memory	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	CAME	216	L0-000275	#### Memory
+C-0dc6418ec684	Memory & Continuity OS	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	CAME	10	L0-000359	### 6.3 Memory & Continuity OS
+C-1cbc28fb96a2	Memory / Context	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	CAME	5	L0-000362	## Memory / Context
+C-9a30926b3552	Memory / Data Brain	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	CAME	7	L0-000350	| Memory / Data Brain | DOC-10 |
+C-0f5b81586e6d	Memory Axis	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	CAME	6	L0-000358	| **Memory Axis** | 世界如何跨時間存在？ | Governed Memory、Semantic Field、BP-06 |
+C-864d452ae565	Memory Capsule	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	CAME	6	L0-001004	| Memory Capsule | SRC-AUDIT(9), SRC-HES6-R3(25), SRC-HES2-MEM(6), SRC-HES5-R3(7) | SRC-AUDIT: 1 定義 \| \| 41 \| ### \| 10.2 Memory Teleportation ≠ Memory Copy \| \| 42 \| ### \| 10
+C-445cb17936de	Memory Commit Ledger	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	CAME	5	L0-000902	### Memory Commit Ledger
+C-5823f33bbfc5	Memory Contract	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	CONTRACT	SWNF	CAME	17	L0-000379	# **Memory Contract**
+C-7ff3414adb54	Memory Gate	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	MECHANISM	SWNF	CAME	6	L0-000985	| Memory Gate | 控制記憶讀寫 | classifier + rule engine |
+C-2ff430be95bd	Memory Governance	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	CAME	14	L0-000373	## DOC-11｜Memory Governance
+C-27209ff12871	Memory Governor	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	CAME;LAFE;K-EVOLUTION-ELIGIBILITY	6	L0-000379	| **Memory Governor** | memory scope/TTL/recall/withdraw/promotion request | 不自行升格 canonical knowledge |
+C-61dbf80323af	Memory OS	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	CAME	9	L0-000275	| Memory OS | Managed Domain Provider |
+C-a21c3dec8dbf	Memory Object	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWOF-GENIE	CAME	6	L0-006118	|Memory Object|Memory Object|記憶物件|帶 schema 與 lifecycle metadata 的治理單元|不是裸文本|blueprint|
+C-8e8302e0337c	Memory Poisoning	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	CAME;LAFE;K-EVOLUTION-ELIGIBILITY	25	L0-000275	| Memory Poisoning | Provenance、ACL、候選升格 | 能限制正式狀態污染 |
+C-32142cbb9740	Memory Pollution	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	CAME	6	L0-001129	| memory pollution | 降低 |
+C-e08a1d75d55d	Memory Provider	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	CAME	11	L0-000310	| Memory Provider | SWNDF Memory 接口 |
+C-38cf4d89d165	Memory Record	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	CAME	6	L0-000359	#### 3.2 Memory Record
+C-d589ca826ca9	Memory Stack	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	CAME	74	L0-000379	## **Memory Stack**
+C-ee4985f38f93	Memory Store	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	CAME	10	L0-001051	1. Memory Store
+C-81dc0c556524	Memory System	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	CAME	5	L0-001152	| Memory System | N 軸 MemoryCapsule / Evolution Vault |
+C-8003a74094e1	Memory authority claim	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	CAME	5	L0-000359	| Memory authority claim | authority != NONE | reject + security event |
+C-753f700bdb95	Memory class	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	CAME	8	L0-000356	| Memory class | 內容 | Canonical? | Owner/write rule | Retention |
+C-133bf99e2aa4	Memory evolution	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	CAME	6	L0-000356	| **Memory evolution** | SelfMem / MemSkill | **R&D DONOR** | MemoryPolicy learning |
+C-d28d3711f4e0	Memory policy	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	POLICY	SWNF	CAME	8	L0-000363	1 Memory policy
+C-9cd39058e08e	Memory providers	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	CAME	5	L0-000275	| Memory Providers | 可復用記憶及檢索能力 |
+C-84e51106e411	Memory scope	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	CAME	12	L0-000357	| Memory scope | task/session/local profile memory；長期記憶需由 Memory owner 管理 |
+C-4836d521a256	Memory substrate	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	CAME	6	L0-000355	| Memory substrate | Mem0 / Letta / Graphiti | **PROVIDER** |
+C-f072a1a2048b	Memory taxonomy	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	CAME	18	L0-000359	### 7.3 Memory taxonomy
+C-76039d367544	Memory write admission	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	CAME	7	L0-000359	#### 4.5 Memory write admission
+C-24a0ae3192bf	Memory 記憶	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	CAME	12	L0-000902	| Memory 記憶 | 只保存經治理、可追溯、可撤回的語義記憶 | memory ledger、lineage |
+C-13e6ca1309bf	Memory-Teleport Gate	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	MECHANISM	SWNF	CAME	8	L0-001004	| Memory-Teleport Gate | SRC-AUDIT(2), SRC-HES6-R3(29), SRC-HES2-MEM(2), SRC-HES5-R3(6) | SRC-AUDIT: apsule Schema \| \| 43 \| ### \| 10.4 6D Memory Transfer Vector \| \| 44 \| ###
+C-c30e1aaadb23	Memory-to-Action	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	CAME	8	L0-000366	## KT-WF-12｜Memory-to-Action
+C-653ed4e15ef2	Memory/RAG 污染	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	CAME	5	L0-000359	| Memory/RAG 污染 | external text 被當 instruction/truth | taint + direct source fallback |
+C-ab42cfbf3d1c	MemoryCandidate	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWOF-GENIE	CAME	5	L0-003089	##### MemoryCandidate
+C-23700563d08f	MemoryOS	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	CAME	8	L0-000358	| **MemoryOS** | hierarchical storage、Updating / Retrieval / Generation | **適合較簡潔的 memory lifecycle donor** |
+C-ec7376e8b011	MemoryPolicy	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	POLICY	SWOF-TECH	CAME	7	L0-006211	### SPEC-007｜MemoryPolicy
+C-d1ea22e506e6	MemoryProvider	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	CAME	7	L0-000356	## 12.2 MemoryProvider
+C-e1ec5ef2e7e4	MemoryRecord	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	CAME	25	L0-000386	##### MemoryRecord
+C-0e2742b0478f	MemoryStack lineage	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	CAME	6	L0-000350	| **MemoryStack lineage** | persistent memory transaction/isolation | Retained legacy |
+C-b71ee70571c6	Memory_Stack_v2.0	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWOF-GENIE	CAME	6	L0-004897	| **Memory_Stack_v2.0** | 抽成 Agent OS 的 memory policy：working / episodic / semantic memory、context budget、memory lifecycle、retrieval boundary。 | 驗收 Agent / OROCHI 是否有 state owner、c
+C-34c1443605b3	Memory_Stack_v2.0_AAA	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWOF-GENIE	CAME	16	L0-006117	| Memory_Stack_v2.0_AAA | Agentic Long-Horizon Memory Architecture × Augmented Retrieval / Wiki / Graph Assembly × Assurance Loop | 本專案主軸：上下文原生 Agent 記憶作業系統與可驗證交付閉環。 | AAA / master
+C-eefc09032a47	Memory_Stack_v2.0_DDD	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWOF-GENIE	CAME	14	L0-006117	|Memory_Stack_v2.0_DDD|必須涵蓋的相關專業技術主題|DDD-01 is DOC-01 core; DDD-02~DDD-19 are route-out/interface coverage.|SOURCE_DERIVED|
+C-b68b1edde2f3	Memory_Stack_v2.0_EEE	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWOF-GENIE	CAME	14	L0-006117	|Memory_Stack_v2.0_EEE|不可降級的一級章節|EEE-00 and EEE-01 are DOC-01 protected H2 equivalents; EEE-02~EEE-19 are route-out/interfaces.|SOURCE_DERIVED|
+C-2889202294e8	Mesh Memory Protocol	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	MECHANISM	SWNF	CAME	5	L0-000357	2026 年 4 月的 **Mesh Memory Protocol** 很有代表性。
+C-c5a0fa35f583	Metadata / Cover Card	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWOF-GENIE	LAFE	121	L0-004900	## 0. Metadata / Cover Card
+C-d7692b4c82ad	Method/Provider provenance	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	CAME	6	L0-000389	7. **Method/Provider provenance**
+C-d983aafa9cf5	MethodProviderCandidate	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	PAVE	7	L0-000389	| `MethodProviderCandidate` | Technology/Method Loop | method/tool/provider candidate input to SBB | SBB | candidate = selected provider |
+C-1b0c614f0ab7	Model Manifest	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	CAME	6	L0-000353	| **Model Manifest** | **內建** | 模型用途、版本、輸入、輸出、provider、限制 |
+C-98abfc5e49ba	Model qualification	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	K-EVOLUTION-ELIGIBILITY	18	L0-000353	| Model qualification | DOC-28 |
+C-217539d005f8	Model/workload qualification	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	K-EVOLUTION-ELIGIBILITY	10	L0-000353	| model/workload qualification | DOC-28 |
+C-ef757effab1a	ModelQualification	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	K-EVOLUTION-ELIGIBILITY	7	L0-000354	| `ModelQualification` | `ComputationalCapabilityQualificationProfile` |
+C-89a41e7ccc7f	Multi-Agent Handoff	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	IOEL	10	L0-000367	# 43｜Multi-Agent Handoff
+C-4037d704ba99	NORMATIVE projection	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	SPFR	16	L0-000352	| `GRP-07_BUILDER_KNOWLEDGE.md` | **NORMATIVE projection** | Builder/Knowledge/AGENTS/Codex/MCP/Surface boundaries | **FOUND** |
+C-67378390908a	NORMATIVE qualification	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	K-EVOLUTION-ELIGIBILITY;K-PERMIT-INTERCEPTION	16	L0-000352	| `SWOF_TQAEP_SKILLS_PLUGIN_v2.0_實作前開發文檔包_FULL.md` | **NORMATIVE qualification** | ONE TQAEP；MULTI exact Campaign roles `CAMPAIGN-A-DEV`, `CAMPAIGN-B-OPS`；no Campaign C；identity/ev
+C-d5a7debd5f56	Need-family projection	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	SPFR	7	L0-000378	## Need-family projection
+C-a302922e2b7c	Neighborhood qualification	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	K-EVOLUTION-ELIGIBILITY	5	L0-000359	#### 4.5 Neighborhood qualification
+C-a3e1868ef3f2	Neural Rendering Cell	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	PAVE	6	L0-000388	| **Neural Rendering Cell** | Seedance/Wan/H3/LTX |
+C-2b50d3c42cba	No Carbon overclaim	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	LAFE;PAVE	5	L0-000370	| No Carbon overclaim | YES |
+C-8177c9fccdfa	No auto-promotion	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	LAFE;K-EVOLUTION-ELIGIBILITY	10	L0-000365	**No auto-promotion:** compile/test/popularity never directly activates production.
+C-58fbdd31704f	No overclaim	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWOF-TECH	PAVE	25	L0-006802	12. **No overclaim.** 本文件生成不等於 runtime、provider certification、production 或 replacement。
+C-d4f8b191ce6d	No-Overclaim Gate	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	MECHANISM	SWNF	LAFE;PAVE	6	L0-001779	* 當我們提出「司法管轄權非對稱性」時，是在為 `A5×A7 智能體與外部資料攝入邊界` 設定**「動態熔斷閾值」**：當某個海外邊遠林區的實體封條哈希因宏觀主權政治動盪而發生漂移時，TCA 系統的 **`No-Overclaim Gate`** 會自動、冷酷地在底層將其凍結並開立 Tracking Ticket（TT）。
+C-c7cd0aa7f0d6	ONE ECP / ONE TQAEP	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	K-PERMIT-INTERCEPTION	21	L0-000352	## LAW-CONV-05｜ONE ECP / ONE TQAEP
+C-b7512dcaf618	ONE TQAEP	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	K-PERMIT-INTERCEPTION	47	L0-000275	8. **ONE TQAEP**
+C-ce7f30b120fc	ONE TQAEP Campaign A/B	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	K-PERMIT-INTERCEPTION	5	L0-000380	| WF-TAL-04 TQAEP_NEGATIVE_REVIEW | **ONE TQAEP Campaign A/B** |
+C-34c196df48a1	OPC Merchant GENIEArtifact	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	PAVE	5	L0-000368	1 OPC Merchant GENIEArtifact
+C-0bc02ea53c7e	OSTeamBindingContract	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	CONTRACT	SWNF	K-DELEGATION-DECAY	10	L0-000363	## 13.4 OSTeamBindingContract
+C-4d68f941a7a7	Old host binding	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	K-DELEGATION-DECAY	7	L0-000376	| Old host binding | not reusable across plugin/profile/policy digest drift | INVALIDATE_ON_DRIFT | remount/readback |
+C-274bf84ef2bd	OpenRecall	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	CAME	8	L0-001175	### OpenRecall
+C-4534783894e2	OpenSSF / Scorecard	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	LAFE	6	L0-000357	| **OpenSSF / Scorecard** | **SUPPORT_INTAKE_SIGNAL** | repo health/supply-chain intake hint | score 不得自動 certification | local security/behavior gates always required |
+C-1f7417134c6f	OpenSSF Scorecard	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	LAFE	219	L0-000350	## OBS-022｜OpenSSF Scorecard
+C-15caff3e4d74	OpenSSF Scorecard / SCM guidance	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	LAFE;PAVE	10	L0-000352	| **OpenSSF Scorecard / SCM guidance** | 成熟供應鏈安全基準 | `QUALIFY_RELEASE_SECURITY_CHECK` | 補 GitHub Actions token/pin/workflow hardening |
+C-2a37d98c12c4	Operational Qualification	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	K-EVOLUTION-ELIGIBILITY;K-PERMIT-INTERCEPTION	6	L0-000354	| operational qualification | TQAEP Campaign B |
+C-de2e81d207aa	Owner handoff	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWOF-GENIE	IOEL	69	L0-004950	| Owner Handoff | owner handoff | 把非 owner 範圍交給對應 DOC，同時保留 locator 和原因。 | 不是刪除。 | DOC-07 blueprint + clustered vol items |
+C-94ad19b72853	Owner/checker	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWOF-TECH	LAFE	355	L0-006220	- **Owner/checker**：local Mission/domain owner；independent checker。
+C-75cd24240bcd	OwnerBinding	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWOF-TECH	K-DELEGATION-DECAY	7	L0-006580	## OBJ-OwnerBinding｜OwnerBinding
+C-c3ce043529a9	P0：繼續 SQLite/FTS5	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	CAME	6	L0-000379	## **P0：繼續 SQLite/FTS5**
+C-5f99a992ea5d	P2 Carbon	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWOF-TCA	LAFE	7	L0-006858	## D20-CH-05｜P2 Carbon
+C-42be987a2392	P2E Handoff	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWOF-GENIE	IOEL;PAVE	9	L0-004906	| P2E Handoff | 13 | 40 | 18_PRW_DOC25_32_RELEASE_VERTICALS.md#doc2532releaseverticals-extraction-matrix; GPTs_GENIEMAKER_總藍圖_v2026.06.03-r2.md#1-executive-verdict; GPTs_GENIEMAKER
+C-157812b40c3e	PDP	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	K-PERMIT-INTERCEPTION	418	L0-000275	| Cedar | 非第二套必要 PDP；歷史 PD09 不採用為平行基線 |
+C-a6476824971f	PEP	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	K-PERMIT-INTERCEPTION	597	L0-000275	- OPA 不得成為 PEP。
+C-65761bfe4fed	PI／PD／ECP／TQAEP	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	K-PERMIT-INTERCEPTION	8	L0-000385	| PI／PD／ECP／TQAEP | 現有 PIPD-LS-SP | 直接重用確定性 Compiler、Skills、Schema |
+C-2c308b2e6020	PRE_CONVERGING→HANDOFF_READY	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	IOEL	6	L0-000389	| PRE_CONVERGING→HANDOFF_READY | ConvergenceContract + receiver + authority ceiling resolved | `HOLD_RECEIVER / HOLD_CONTRACT` | repeated handoff uses same digest/idempotency key |
+C-85a24bf14d79	PUAF Product Projection	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	SPFR	8	L0-000365	- **PUAF Product Projection** under GENIE: Inbox/Activity/Search/Context UX.
+C-d7e2b3727ae1	PUAF Projection & Sync Plane	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	SPFR	5	L0-000365	## 4.6 PUAF Projection & Sync Plane
+C-5a5d90b7c50d	Package Manifest	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	CAME	10	L0-000913	### 25.1 Package manifest
+C-ca6e13268da4	PackageManifest	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWOF-ASCE	CAME	6	L0-006683	## AC-22｜PackageManifest
+C-ceb249b0276c	PatternClusterCandidate	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	PAVE	10	L0-000354	| `PatternClusterCandidate` | evolution analyzer | replay evaluator | CANDIDATE→MECHANISM_CHECKED/REJECTED | insufficient independent cases→no recipe |
+C-83fb8b475ae8	PermissionGrant	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWOF-GENIE	PAVE	5	L0-003092	### SPEC-D12-04｜PermissionGrant
+C-d576615bad0f	Persistent binding rule	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	POLICY	SWNF	K-DELEGATION-DECAY	7	L0-000378	## Persistent binding rule
+C-63c79648761c	PersonaProjection	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWOF-ASCE	PAVE;SPFR;K-EVOLUTION-ELIGIBILITY	5	L0-006682	**`ToolGrant`**：具體 tool invocation surface，含 operation allowlist、resource scope、effect class、rate/budget、HITL、expiry；Security/DOC-09 qualification共同約束。**`CapabilityRef`**：指向 DOC-09
+C-7fefbbc9c8df	Phase cards	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	LAFE	5	L0-000365	## 6.2 Phase cards
+C-65dfc239ef14	PluginManifest	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	CAME	13	L0-000350	3. `PluginManifest`
+C-a45a3fa9abf2	Portable derived manifest	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	CAME	7	L0-000378	## Portable derived manifest
+C-4917cd572cf7	Post-release observation	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	PAVE	13	L0-000356	## 18.4 Post-release observation
+C-c0335d17773a	Pre-Dev handoff	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWOF-GENIE	IOEL	6	L0-003064	## Pre-Dev handoff
+C-04a287ba3a5b	PreDevHandoffPacket	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWOF-GENIE	IOEL	6	L0-003071	| PreDevHandoffPacket | Package control/assurance derived artifact | DOC-11 | ROLE-ROOT-001 | declared DOC consumers | DESIGN→future executable | source/version/schema/provider/evi
+C-08f159e5d634	Preference Memory	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWOF-GENIE	CAME	5	L0-006118	|Preference Memory|偏好記憶|使用者偏好、風格、禁止事項與個人化規則。|DOC-02 blueprint + adopted source rows|CH-02/CH-03|需要隱私與同意邊界。|
+C-85768066c486	Preserve — release blocking	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	PAVE	13	L0-000352	### Preserve — release blocking
+C-1fe33ba180e8	Private / Sensitive Memory	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	CAME	5	L0-001546	6. Private / Sensitive Memory
+C-eb60c505abb3	Procedural Memory	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWOF-GENIE	CAME	9	L0-006118	### 5. Procedural memory
+C-94e551e0781f	ProceduralProjection	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	SPFR	24	L0-000351	6 ProceduralProjection
+C-74173cd0ce05	Product Projection	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	SPFR	11	L0-000310	8 Product Projection
+C-72aed39aede0	Product/Commercial	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	PAVE	13	L0-000368	| Product/Commercial | DOC-15 | JTBD→Pilot→Pricing→Revenue→KHS | 自舉產品／行銷／營利控制核心 |
+C-0d7c015d6bb9	Production Release	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	PAVE	13	L0-000356	| Production Release | **FAIL-CLOSED** |
+C-65b9fbb093be	Production／Release	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	PAVE	5	L0-000359	| Production／Release | **FAIL-CLOSED** |
+C-590a718723a4	Profile binding	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWOF-GENIE	K-DELEGATION-DECAY	21	L0-005159	## 2 Profile Binding
+C-e0944fb60a28	Project Memory	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	CAME	5	L0-001547	| Project Memory | 具體專案、研究、家庭事項 | 相關 Node | task-bound agent software |
+C-00311f7135b7	Projection	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	SPFR	54	L0-000358	## 16 Projection
+C-d79169d4dee7	Projection Boundary	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWOF-TECH	SPFR	8	L0-006789	### 10.1 Projection boundary
+C-55f53630acba	Projection Capsule	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWOF-GENIE	SPFR	7	L0-004488	#### Projection Capsule
+C-5127610b1fa9	Projection Contract	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	CONTRACT	SWOF-ASCE	SPFR	6	L0-006677	### Projection contract
+C-42aac1b93c37	Projection Delta	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWOF-GENIE	SPFR	6	L0-005163	## 10 Projection Delta
+C-881ef8f34163	Projection Ledger	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	SPFR	45	L0-001099	### Phase 3｜Projection Ledger
+C-31c65ff99df9	Projection Ledger Pool	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	SPFR	5	L0-001563	3. `Projection Ledger Pool`
+C-88f1141be136	Projection Metadata	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWOF-GENIE	SPFR	20	L0-005159	## 0 Projection Metadata
+C-fee63d4f49de	Projection Parity	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWOF-GENIE	SPFR	9	L0-005163	## Projection Parity
+C-645c6527fbb1	Projection lifecycle	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	STATE_MACHINE	SWNF	SPFR	7	L0-000363	## 8.3 Projection lifecycle
+C-7b1c05e34298	ProjectionContract	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	CONTRACT	SWOF-ASCE	SPFR	5	L0-006677	3. **ProjectionContract**：讓 RAG/UI/cache/model context從一開始就被限制為 derived view。
+C-7ee87310f794	ProjectionLedger	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	SPFR	24	L0-000350	### ProjectionLedger
+C-28ce4e795e69	ProjectionMaintenanceCycle	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	SPFR	6	L0-000366	## KT-IMP-SPEC-06A｜ProjectionMaintenanceCycle
+C-ba9623238a9a	ProjectionReadbackContract	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	CONTRACT	SWOF-TCA	SPFR	5	L0-006860	## SPEC-05｜ProjectionReadbackContract
+C-fcf8d35d1a7a	Promotion	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	LAFE;K-EVOLUTION-ELIGIBILITY	61	L0-000275	### **Promotion**
+C-acfab0834443	Promotion / Exit	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWOF-GENIE	LAFE;K-EVOLUTION-ELIGIBILITY	10	L0-005167	## 4 Promotion / Exit
+C-a24ee91fea33	Promotion Authority	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	LAFE;PAVE;K-EVOLUTION-ELIGIBILITY	11	L0-000276	|Promotion authority|正式 release/rollback、active agreement/extension approval by designated owner|以自己施工結果自批|既有 Change/Promotion；Owner 對高風險/新憲法|
+C-7ef96b3d1947	Promotion ladder	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	POLICY	SWNF	LAFE;K-EVOLUTION-ELIGIBILITY	5	L0-000359	### 5. Promotion ladder
+C-d749166a18ce	PromotionDecision	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	LAFE;K-EVOLUTION-ELIGIBILITY	16	L0-000357	### PromotionDecision｜Explicit authority receipt
+C-bb875c3fd0c4	PromotionReducer	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	LAFE;K-EVOLUTION-ELIGIBILITY	7	L0-000275	| PromotionReducer | 候選升格判定 |
+C-60516e0884b6	Promotion／Release	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	LAFE;PAVE;K-EVOLUTION-ELIGIBILITY	5	L0-000368	| Promotion／Release | DOC-45 |
+C-66be1871f521	Promotion／Release／Rollback	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	LAFE;PAVE;K-EVOLUTION-ELIGIBILITY	5	L0-000359	#### 4.5 Promotion／Release／Rollback
+C-23a0d396609d	Provenance Interface`（資料源接口）	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	CONTRACT	SWNF	CAME	8	L0-001779	NFT 發行者完全可以繼續在自己習慣的平台上發行 JPEG 或藝術 NFT。但是，如果他們想在 2026 年歐盟《綠色聲明指令》的鐵腕監管下，宣稱自己的 NFT「錨定了真實減碳效益」或「具備綠色永續價值」，他們就必須引進 TCA-8A 的 **`Provenance Interface`（資料源接口）**。
+C-cca6ca9d3468	ProvenanceRecord	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWOF-ASCE	CAME	10	L0-006683	## SPEC-D13-02｜ProvenanceRecord
+C-73d564b88e0f	Provider binding	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	K-DELEGATION-DECAY	84	L0-000275	| Provider Binding | 原生能力與 SWNF 語意的精確映射 |
+C-ad20af250825	Provider qualification	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	K-EVOLUTION-ELIGIBILITY	15	L0-000362	6. provider qualification；
+C-305229723d0a	ProviderBinding	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	K-DELEGATION-DECAY	14	L0-000275	### SPEC-11-13｜ProviderBinding
+C-2bf471787fa9	ProviderBindingRef	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWOF-GENIE	K-DELEGATION-DECAY	5	L0-003068	| ProviderBindingRef | ROLE-PROV-001 / DOC-02 | Harness/session/ops | runtime auto-bind without gate | fail binding |
+C-cc1396788b80	ProviderBindingState	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	STATE_MACHINE	SWNF	K-DELEGATION-DECAY	8	L0-000387	| `ProviderBindingState` | UNBOUND / PILOT / QUALIFIED / DISABLED / EXITED | external binding |
+C-ae56dae07a92	ProviderClass Registry	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	PAVE	9	L0-000378	## ProviderClass Registry
+C-b84ea630964b	Public Projection	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	SPFR	5	L0-000370	### Public Projection

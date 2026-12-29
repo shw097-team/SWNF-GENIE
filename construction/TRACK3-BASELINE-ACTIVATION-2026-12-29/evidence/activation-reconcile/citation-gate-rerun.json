@@ -1,0 +1,120 @@
+{
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "clean_real_corpus": {
+    "blocked": 0,
+    "blocked_samples": [],
+    "excluded_history_conflict_lines": 21,
+    "excluded_lines_containing_loser_terms": 4,
+    "false_block_rate": 0.0,
+    "n": 344
+  },
+  "digest": "sha256:38a50aa799f665aaea4f8277d02798f9ae7fa2faa48733ed5c8ba5417a0d7db5",
+  "migrated_allowed": 2,
+  "migrated_count": 2,
+  "migrated_work_orders": [
+    {
+      "allowed": true,
+      "citation_count": 1,
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK1-GENIE-S3-ENFORCE-READY-2026-12-29\\evidence\\zone2-repairs\\WO-CITATION-MIGRATED\\WO-AES-L3-CHECK-001.WO-CITATION-V1.json",
+      "sha256": "6fafa88817e89489194069832a454283883fa954600cbf2b1d7ffd21f68c484c",
+      "violation_codes": []
+    },
+    {
+      "allowed": true,
+      "citation_count": 1,
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK1-GENIE-S3-ENFORCE-READY-2026-12-29\\evidence\\zone2-repairs\\WO-CITATION-MIGRATED\\WO-GEN1-REAL-001-TRUTH-EVENTS.WO-CITATION-V1.json",
+      "sha256": "3642af65176f2a899b7fbb13a0866018a9fd3d8023b6d92647b2aa3927dfc50e",
+      "violation_codes": []
+    }
+  ],
+  "real_violation_corpus": {
+    "caught_all": 82,
+    "caught_all_rate": 0.9879518072289156,
+    "caught_any": 82,
+    "caught_any_rate": 0.9879518072289156,
+    "fixed_gate_caught_all": 83,
+    "fixed_gate_missed": [],
+    "missed": [
+      {
+        "expected": [
+          "MISSING_CLAIM_CEILING"
+        ],
+        "got": [
+          "MISSING_BASELINE_CITATION",
+          "MISSING_VERSION_DIGEST_HEADER"
+        ],
+        "id": "BAD-WORKORDER-NO-CEILING"
+      }
+    ],
+    "n": 83
+  },
+  "real_work_order_allowed": 0,
+  "real_work_order_count": 2,
+  "schema": "T3BA-CITATION-GATE-INDEPENDENT-RERUN/1",
+  "verdict": "VERIFIED_WITH_ONE_MISS_FIXED_LATER",
+  "verdict_reason": "Independent rerun reproduces 0/2 real WO allowed and 82/83 strict catch (the miss is MISSING_CLAIM_CEILING on BAD-WORKORDER-NO-CEILING), clean real corpus false-block 0/344. With Track1-S3 additive FixedCitationGate, migrated WO 2/2 allowed and bad corpus reaches 83/83; original gate's BARE_CONCEPT_ID_WITHOUT_CITATION on migrated header is a known structured-header handling gap fixed additively in T1S3.",
+  "work_orders": [
+    {
+      "allowed": false,
+      "citation_count": 0,
+      "doc_id": "WO-AES-L3-CHECK-001",
+      "path": "C:\\Projects\\Agent_Workspace\\AES_Workspace\\fleet\\l1l2-lite\\dogfood\\WO-AES-L3-CHECK-001.json",
+      "sample_violations": [
+        {
+          "code": "MISSING_BASELINE_CITATION",
+          "detail": "missing baseline_version=baseline-v1.1"
+        },
+        {
+          "code": "MISSING_CLAIM_CEILING",
+          "detail": "work order must state claim_ceiling=TEST_ENV_ONLY"
+        },
+        {
+          "code": "MISSING_VERSION_DIGEST_HEADER",
+          "detail": "missing version_digest header field"
+        },
+        {
+          "code": "MISSING_BASELINE_CITATION",
+          "detail": "no concept_id/citation"
+        }
+      ],
+      "sha256": "061961e13310c31cd7a3ca2a542adef2e86986a401e687dc9cf38c39755f11de",
+      "violation_codes": [
+        "MISSING_BASELINE_CITATION",
+        "MISSING_CLAIM_CEILING",
+        "MISSING_VERSION_DIGEST_HEADER"
+      ],
+      "violation_count": 4
+    },
+    {
+      "allowed": false,
+      "citation_count": 0,
+      "doc_id": "WO-GEN1-REAL-001-TRUTH-EVENTS",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\SWNF GENIE_Workspace\\gen1\\ledger\\wo-truth-events.json",
+      "sample_violations": [
+        {
+          "code": "MISSING_BASELINE_CITATION",
+          "detail": "missing baseline_version=baseline-v1.1"
+        },
+        {
+          "code": "MISSING_CLAIM_CEILING",
+          "detail": "work order must state claim_ceiling=TEST_ENV_ONLY"
+        },
+        {
+          "code": "MISSING_VERSION_DIGEST_HEADER",
+          "detail": "missing version_digest header field"
+        },
+        {
+          "code": "MISSING_BASELINE_CITATION",
+          "detail": "no concept_id/citation"
+        }
+      ],
+      "sha256": "a3b968e45e65d5d27780b9ddb215825877f2efdfff03aa99c334d4118970fe0d",
+      "violation_codes": [
+        "MISSING_BASELINE_CITATION",
+        "MISSING_CLAIM_CEILING",
+        "MISSING_VERSION_DIGEST_HEADER"
+      ],
+      "violation_count": 4
+    }
+  ]
+}

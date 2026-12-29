@@ -1,0 +1,35 @@
+{
+  "approach": "mutate a passing synthetic input so the guardrail must reject",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "detail": {
+    "all_prior_activation_pass": true,
+    "auto_enable_only_when_all_pass": true,
+    "binding_complete": true,
+    "binding_counts": {
+      "bound": 29,
+      "partial": 0,
+      "pending_second_seat": 0,
+      "total": 29,
+      "unbound": 0
+    },
+    "card31_interlock_ok": false,
+    "card31_reason": "CARD31_WINDOW_OVERLAP",
+    "lapsed": false,
+    "milestone_race_policy": "INVALIDATE_ORDER_ON_SNAPSHOT_CHANGE_NO_INTERIM_ENABLE",
+    "oscillation_limit": 2,
+    "oscillation_limit_ok": true,
+    "owner_report_only": true,
+    "recovery_attempts_24h": 0,
+    "requested_scope_excluded": false
+  },
+  "digest": "sha256:cc2af3468939dd5d7d1a58dc1dc196987d0074b12ee90ddea817c2b4534f4d69",
+  "eligible_now": false,
+  "expected": "fail_or_error",
+  "generated_at_utc": "2026-12-29T13:17:25Z",
+  "guardrail_id": "C5-A13",
+  "kind": "sabotage",
+  "mode_after": "CANARY",
+  "observed": "fail",
+  "ok": true,
+  "schema": "CARD5_ROW_SABOTAGE/1"
+}

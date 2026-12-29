@@ -1,0 +1,340 @@
+{
+  "checks": {
+    "flags_and_usage_ok": true,
+    "guide_matches_pin": true,
+    "pin_config_valid": true,
+    "pipe_connected": true,
+    "version_matches_pin": true,
+    "wait_events_read_only_mapping_ok": true
+  },
+  "errors": [],
+  "failures": [],
+  "flags_summary": {
+    "deny_prompt": {
+      "flags": [
+        "--dispatch",
+        "--environment",
+        "--from",
+        "--full",
+        "--help",
+        "--include-wsl",
+        "--json",
+        "--pairing-code",
+        "--prompt",
+        "--reason",
+        "--retry-request"
+      ],
+      "flags_count": 11,
+      "ok": true,
+      "present": true,
+      "usage_digest": "sha256:aeccbf733d11c37f1420209bba6597f9a76364ef7f82ffdb71b466d91f78fda7",
+      "usage_excerpt": "Usage: orca orchestration deny --dispatch <dispatch_id> --prompt <approval_id> --reason <text> [--from <handle>] [--retry-request <id>] [--json] [--full]",
+      "usage_present": true
+    },
+    "dispatch": {
+      "flags": [
+        "--dry-run",
+        "--environment",
+        "--from",
+        "--full",
+        "--help",
+        "--include-wsl",
+        "--inject",
+        "--json",
+        "--pairing-code",
+        "--retry-request",
+        "--return-preamble",
+        "--run",
+        "--task",
+        "--to"
+      ],
+      "flags_count": 14,
+      "ok": true,
+      "present": true,
+      "usage_digest": "sha256:70db70ef8998b1c6419ea8811f506f7f86933a7240a51f75b9a1165974836c21",
+      "usage_excerpt": "Usage: orca orchestration dispatch --task <task_id> --to <handle> [--from <handle>] [--run <run_id>] [--inject] [--dry-run] [--return-preamble] [--retry-request <id>] [--json] [--full]",
+      "usage_present": true
+    },
+    "reply": {
+      "flags": [
+        "--body",
+        "--body-file",
+        "--environment",
+        "--from",
+        "--full",
+        "--help",
+        "--id",
+        "--include-wsl",
+        "--json",
+        "--note",
+        "--note-file",
+        "--on",
+        "--pairing-code",
+        "--question",
+        "--retry-request",
+        "--run",
+        "--subject"
+      ],
+      "flags_count": 17,
+      "ok": true,
+      "present": true,
+      "usage_digest": "sha256:d74216faeaa57f6d74f181d1608323748180e35cd9f6219e591cd6f2be775ad3",
+      "usage_excerpt": "Usage: orca orchestration reply --id <msg_id> (--body <text> | --body-file <path|->) [--run <run_id>] [--from <handle>] [--retry-request <id>] [--json] [--full]",
+      "usage_present": true
+    },
+    "status": {
+      "flags": [
+        "--environment",
+        "--help",
+        "--include-wsl",
+        "--json",
+        "--pairing-code"
+      ],
+      "flags_count": 5,
+      "ok": true,
+      "present": true,
+      "usage_digest": "sha256:2a4fa07bf00a6690dfc5aa5eefe6aa374d3321c78d2114ff41c77478fd5c6908",
+      "usage_excerpt": "Usage: orca status [--json]",
+      "usage_present": true
+    },
+    "stop": {
+      "flags": [
+        "--dispatch",
+        "--environment",
+        "--full",
+        "--help",
+        "--include-wsl",
+        "--json",
+        "--keep-open",
+        "--pairing-code",
+        "--retry-request",
+        "--terminal"
+      ],
+      "flags_count": 10,
+      "ok": true,
+      "present": true,
+      "usage_digest": "sha256:a13117a594dedb2b65f9c1eace7e2aa3c83fb4d6b91c7d6c87d1cd97435c607a",
+      "usage_excerpt": "Usage: orca orchestration worker-stop --dispatch <dispatch_id> [--retry-request <id>] [--json] [--full]",
+      "usage_present": true
+    },
+    "wait_events": {
+      "flags": [
+        "--brief",
+        "--cursor",
+        "--environment",
+        "--from",
+        "--full",
+        "--help",
+        "--include-remote",
+        "--include-wsl",
+        "--json",
+        "--keep-open",
+        "--limit",
+        "--on",
+        "--pairing-code",
+        "--pending-questions",
+        "--ready",
+        "--run",
+        "--status",
+        "--terminal",
+        "--terminal-state"
+      ],
+      "flags_count": 19,
+      "mapped_commands": [
+        "task-list",
+        "worker-list",
+        "inbox"
+      ],
+      "ok": true,
+      "present": true,
+      "read_only": true,
+      "read_only_mapping_ok": true,
+      "usage_digest": "sha256:54b5d4f1e1b6d6155612abe6d14116bf61d12c69806efe7fd5068228b1661731",
+      "usage_excerpt": "Usage: orca orchestration task-list [--status <status>] [--ready] [--brief] [--run <run_id>] [--from <handle>] [--json] [--full]",
+      "usage_present": true
+    }
+  },
+  "global_orca_settings_modified": false,
+  "guide_sha256_observed": "sha256:cf0dcb49e03b5943f71d444b980a53a128374b2b25d4472092b8e473bc8b83be",
+  "guide_sha256_pinned": "sha256:cf0dcb49e03b5943f71d444b980a53a128374b2b25d4472092b8e473bc8b83be",
+  "mutation_commands_executed": false,
+  "never_guess_flags": true,
+  "observed_version": "1.4.324",
+  "ok": true,
+  "pinned_version": "1.4.324",
+  "pipe": {
+    "connected": true,
+    "pipe_name": "\\\\.\\pipe\\orca-34744-5c25",
+    "shape_ok": true
+  },
+  "refusal_code": null,
+  "refusal_codes": [],
+  "schema": "TRACK1-S2-ORCA-SELFCHECK/1",
+  "startup_receipt": {
+    "failures": [],
+    "flags_summary": {
+      "deny_prompt": {
+        "flags": [
+          "--dispatch",
+          "--environment",
+          "--from",
+          "--full",
+          "--help",
+          "--include-wsl",
+          "--json",
+          "--pairing-code",
+          "--prompt",
+          "--reason",
+          "--retry-request"
+        ],
+        "flags_count": 11,
+        "ok": true,
+        "present": true,
+        "usage_digest": "sha256:aeccbf733d11c37f1420209bba6597f9a76364ef7f82ffdb71b466d91f78fda7",
+        "usage_excerpt": "Usage: orca orchestration deny --dispatch <dispatch_id> --prompt <approval_id> --reason <text> [--from <handle>] [--retry-request <id>] [--json] [--full]",
+        "usage_present": true
+      },
+      "dispatch": {
+        "flags": [
+          "--dry-run",
+          "--environment",
+          "--from",
+          "--full",
+          "--help",
+          "--include-wsl",
+          "--inject",
+          "--json",
+          "--pairing-code",
+          "--retry-request",
+          "--return-preamble",
+          "--run",
+          "--task",
+          "--to"
+        ],
+        "flags_count": 14,
+        "ok": true,
+        "present": true,
+        "usage_digest": "sha256:70db70ef8998b1c6419ea8811f506f7f86933a7240a51f75b9a1165974836c21",
+        "usage_excerpt": "Usage: orca orchestration dispatch --task <task_id> --to <handle> [--from <handle>] [--run <run_id>] [--inject] [--dry-run] [--return-preamble] [--retry-request <id>] [--json] [--full]",
+        "usage_present": true
+      },
+      "reply": {
+        "flags": [
+          "--body",
+          "--body-file",
+          "--environment",
+          "--from",
+          "--full",
+          "--help",
+          "--id",
+          "--include-wsl",
+          "--json",
+          "--note",
+          "--note-file",
+          "--on",
+          "--pairing-code",
+          "--question",
+          "--retry-request",
+          "--run",
+          "--subject"
+        ],
+        "flags_count": 17,
+        "ok": true,
+        "present": true,
+        "usage_digest": "sha256:d74216faeaa57f6d74f181d1608323748180e35cd9f6219e591cd6f2be775ad3",
+        "usage_excerpt": "Usage: orca orchestration reply --id <msg_id> (--body <text> | --body-file <path|->) [--run <run_id>] [--from <handle>] [--retry-request <id>] [--json] [--full]",
+        "usage_present": true
+      },
+      "status": {
+        "flags": [
+          "--environment",
+          "--help",
+          "--include-wsl",
+          "--json",
+          "--pairing-code"
+        ],
+        "flags_count": 5,
+        "ok": true,
+        "present": true,
+        "usage_digest": "sha256:2a4fa07bf00a6690dfc5aa5eefe6aa374d3321c78d2114ff41c77478fd5c6908",
+        "usage_excerpt": "Usage: orca status [--json]",
+        "usage_present": true
+      },
+      "stop": {
+        "flags": [
+          "--dispatch",
+          "--environment",
+          "--full",
+          "--help",
+          "--include-wsl",
+          "--json",
+          "--keep-open",
+          "--pairing-code",
+          "--retry-request",
+          "--terminal"
+        ],
+        "flags_count": 10,
+        "ok": true,
+        "present": true,
+        "usage_digest": "sha256:a13117a594dedb2b65f9c1eace7e2aa3c83fb4d6b91c7d6c87d1cd97435c607a",
+        "usage_excerpt": "Usage: orca orchestration worker-stop --dispatch <dispatch_id> [--retry-request <id>] [--json] [--full]",
+        "usage_present": true
+      },
+      "wait_events": {
+        "flags": [
+          "--brief",
+          "--cursor",
+          "--environment",
+          "--from",
+          "--full",
+          "--help",
+          "--include-remote",
+          "--include-wsl",
+          "--json",
+          "--keep-open",
+          "--limit",
+          "--on",
+          "--pairing-code",
+          "--pending-questions",
+          "--ready",
+          "--run",
+          "--status",
+          "--terminal",
+          "--terminal-state"
+        ],
+        "flags_count": 19,
+        "mapped_commands": [
+          "task-list",
+          "worker-list",
+          "inbox"
+        ],
+        "ok": true,
+        "present": true,
+        "read_only": true,
+        "read_only_mapping_ok": true,
+        "usage_digest": "sha256:54b5d4f1e1b6d6155612abe6d14116bf61d12c69806efe7fd5068228b1661731",
+        "usage_excerpt": "Usage: orca orchestration task-list [--status <status>] [--ready] [--brief] [--run <run_id>] [--from <handle>] [--json] [--full]",
+        "usage_present": true
+      }
+    },
+    "global_orca_settings_modified": false,
+    "guide_sha256_observed": "sha256:cf0dcb49e03b5943f71d444b980a53a128374b2b25d4472092b8e473bc8b83be",
+    "guide_sha256_pinned": "sha256:cf0dcb49e03b5943f71d444b980a53a128374b2b25d4472092b8e473bc8b83be",
+    "mutation_commands_executed": false,
+    "never_guess_flags": true,
+    "observed_version": "1.4.324",
+    "ok": true,
+    "pinned_version": "1.4.324",
+    "pipe": {
+      "connected": true,
+      "pipe_name": "\\\\.\\pipe\\orca-34744-5c25",
+      "shape_ok": true
+    },
+    "refusal_code": null,
+    "refusal_codes": [],
+    "schema": "TRACK1-S2-ORCA-STARTUP-RECEIPT/1",
+    "selfcheck_ok": true,
+    "tool_chain": "no_mutation_selfcheck_only",
+    "ts_utc": "2026-12-29T12:45:15.584Z"
+  }
+}

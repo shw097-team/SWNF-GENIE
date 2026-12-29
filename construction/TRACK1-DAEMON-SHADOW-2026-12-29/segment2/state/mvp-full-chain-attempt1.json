@@ -1,0 +1,16 @@
+{
+  "approval_id": "OWNER-APPROVAL-2026-12-29-MVP-001",
+  "board_card_id": "CARD-MVP-001",
+  "dispatcher_called": true,
+  "envelope_digest": "sha256:b3921079668fc8a7f66505193340201129d9f0aea4a3d72db7d1c6d3dcd29a21",
+  "idempotency_key": "idem_221cf6dc1b3eff0f027695243ce12c49",
+  "last_code": "DISPATCH_INDETERMINATE",
+  "last_status": "INDETERMINATE",
+  "owner_directive_ref": "OWNER-DIRECTIVE-2026-12-29T20:05-MVP",
+  "phase": "DISPATCH_NOT_COMPLETED",
+  "prepared_at_utc": "2026-12-29T13:45:12.422Z",
+  "schema": "TRACK1-S2-MVP-FULL-CHAIN-STATE/1",
+  "spec_hash": "sha256:4864959c2e8b596644e1c2d078cd984c648f227cf829f73b9e1fe463416cea01",
+  "updated_at_utc": "2026-12-29T13:45:54.256Z",
+  "work_order_id": "WO-MVP-2026-12-29-001"
+}

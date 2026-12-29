@@ -1,0 +1,49 @@
+{
+  "checks": [
+    {
+      "count": 247,
+      "id": "manifest_files",
+      "ok": true
+    },
+    {
+      "entries": 14,
+      "id": "ownership_reconciliation",
+      "ok": true
+    },
+    {
+      "count": 34,
+      "id": "interface_manifest",
+      "ok": true,
+      "sha256": "2a8d3bcc7d049e71c56af6c4899bcdd3cd3d898b64cf7fefc42e420cf09ccb9d"
+    },
+    {
+      "ac_count": 25,
+      "fault_leaks": 0,
+      "fault_total": 37,
+      "id": "acceptance_and_fault_injection",
+      "ok": true
+    },
+    {
+      "caught": 2,
+      "id": "negative_controls",
+      "ok": true
+    },
+    {
+      "checker_mode": "SAME_MODEL_BOUNDED",
+      "id": "independent_checker",
+      "ok": true
+    },
+    {
+      "id": "required_artifacts",
+      "ok": true
+    }
+  ],
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "errors": [],
+  "host_authenticity_verified": false,
+  "interface_manifest_sha256": "2a8d3bcc7d049e71c56af6c4899bcdd3cd3d898b64cf7fefc42e420cf09ccb9d",
+  "manifest_file_count": 247,
+  "manifest_sha256": "cc9451259e82848968e3eddb5d65fb185c727ad0ed6b636a732810270954778b",
+  "receipt_type": "FinalDeliverableVerification/1",
+  "result": "PASS"
+}

@@ -1,0 +1,26 @@
+{
+  "created_at_utc": "2026-12-29T10:45:58.196Z",
+  "raw": {
+    "_meta": {
+      "runtimeId": "5c25122f-c707-43da-8218-2821580afe70"
+    },
+    "id": "465abbc9-1709-4699-81f5-fc6fa37c67a4",
+    "ok": true,
+    "result": {
+      "terminal": {
+        "executionHostId": "local",
+        "handle": "term_e78e259b-4d88-4f3e-a126-0146c325a10d",
+        "hostPlatform": "win32",
+        "incarnationId": "ed945b00-63d3-491e-86fa-78154fd5ce18",
+        "paneKey": "92e84ac4-8e50-40e6-bf35-67c68ac9bddc:2bca9683-a160-40d0-98cc-afe8892eb63a",
+        "processId": 40832,
+        "ptyId": "a5aea923-a672-4daa-b17d-f49de4a18f61::C:\\Users\\user\\orca\\projects\\Home@@8bdf04ff",
+        "surface": "background",
+        "tabId": "92e84ac4-8e50-40e6-bf35-67c68ac9bddc",
+        "title": "AES Track1 S2 Isolated Seat",
+        "worktreeId": "a5aea923-a672-4daa-b17d-f49de4a18f61::C:\\Users\\user\\orca\\projects\\Home"
+      }
+    }
+  },
+  "terminal_handle": "term_e78e259b-4d88-4f3e-a126-0146c325a10d"
+}

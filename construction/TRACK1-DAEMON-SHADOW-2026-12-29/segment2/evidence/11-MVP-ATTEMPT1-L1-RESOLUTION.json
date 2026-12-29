@@ -1,0 +1,21 @@
+{
+  "basis": [
+    "evidence/11-MVP-ATTEMPT1-REFUSED.json: Orca worker-start returned ok=false error.code=no_active_sender_terminal before any worker/task/dispatch was created",
+    "raw receipt has no dispatchId/taskId/runId",
+    "same work order never retried; new WO-MVP-2026-12-29-002 used for the one real MVP dispatch"
+  ],
+  "board_card_id": "CARD-MVP-001",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "event_id": "evt_63ab671b4e714891851a43936443fb70",
+  "event_seq": 68,
+  "generated_at_utc": "2026-12-29T14:57:30.105Z",
+  "host_authenticity_verified": false,
+  "journal_chain_ok": true,
+  "note": "This is a read-only L1 reconciliation closure of the indeterminate attempt-1 hold; it does not dispatch anything and does not rewrite history. Attempt-1 board card remains BLOCKED for audit.",
+  "ok": true,
+  "open_mvp_work_orders_after": [],
+  "resolution": "REFUSED_BEFORE_START_CONFIRMED",
+  "schema": "TRACK1-S2-MVP-ATTEMPT1-L1-RESOLUTION/1",
+  "ticket_id": "TRACK1-DAEMON-S2-2026-12-29",
+  "work_order_id": "WO-MVP-2026-12-29-001"
+}

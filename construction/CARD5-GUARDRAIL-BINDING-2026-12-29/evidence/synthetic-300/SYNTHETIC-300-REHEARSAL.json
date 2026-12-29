@@ -1,0 +1,147 @@
+{
+  "activation_order_id": "AO-C085CF5536315183",
+  "all_synthetic_counts_in_clean_denominator_false": true,
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "decisions_sample": [
+    {
+      "counts_in_clean_denominator": false,
+      "decision": "ALLOW",
+      "decision_id": "WD-3D9583E7F0751E13",
+      "item_id": "SYNTHETIC-300-0001",
+      "origin": "SYNTHETIC",
+      "origin_excluded_from_clean_denominator": true,
+      "workorder_id": "SYNTHETIC-300-0001"
+    },
+    {
+      "counts_in_clean_denominator": false,
+      "decision": "ALLOW",
+      "decision_id": "WD-5EB90FB604B3367F",
+      "item_id": "SYNTHETIC-300-0002",
+      "origin": "SYNTHETIC",
+      "origin_excluded_from_clean_denominator": true,
+      "workorder_id": "SYNTHETIC-300-0002"
+    },
+    {
+      "counts_in_clean_denominator": false,
+      "decision": "ALLOW",
+      "decision_id": "WD-71B3A74C751B76DE",
+      "item_id": "SYNTHETIC-300-0003",
+      "origin": "SYNTHETIC",
+      "origin_excluded_from_clean_denominator": true,
+      "workorder_id": "SYNTHETIC-300-0003"
+    },
+    {
+      "counts_in_clean_denominator": false,
+      "decision": "ALLOW",
+      "decision_id": "WD-EF5EBBBAAE3F62C0",
+      "item_id": "SYNTHETIC-300-0004",
+      "origin": "SYNTHETIC",
+      "origin_excluded_from_clean_denominator": true,
+      "workorder_id": "SYNTHETIC-300-0004"
+    },
+    {
+      "counts_in_clean_denominator": false,
+      "decision": "ALLOW",
+      "decision_id": "WD-50F1E718FAD7740A",
+      "item_id": "SYNTHETIC-300-0005",
+      "origin": "SYNTHETIC",
+      "origin_excluded_from_clean_denominator": true,
+      "workorder_id": "SYNTHETIC-300-0005"
+    },
+    {
+      "counts_in_clean_denominator": false,
+      "decision": "ALLOW",
+      "decision_id": "WD-DAE5E02A3E1C05EE",
+      "item_id": "SYNTHETIC-300-0296",
+      "origin": "SYNTHETIC",
+      "origin_excluded_from_clean_denominator": true,
+      "workorder_id": "SYNTHETIC-300-0296"
+    },
+    {
+      "counts_in_clean_denominator": false,
+      "decision": "ALLOW",
+      "decision_id": "WD-545328DE188C4C85",
+      "item_id": "SYNTHETIC-300-0297",
+      "origin": "SYNTHETIC",
+      "origin_excluded_from_clean_denominator": true,
+      "workorder_id": "SYNTHETIC-300-0297"
+    },
+    {
+      "counts_in_clean_denominator": false,
+      "decision": "ALLOW",
+      "decision_id": "WD-BD887FA9909ED14E",
+      "item_id": "SYNTHETIC-300-0298",
+      "origin": "SYNTHETIC",
+      "origin_excluded_from_clean_denominator": true,
+      "workorder_id": "SYNTHETIC-300-0298"
+    },
+    {
+      "counts_in_clean_denominator": false,
+      "decision": "ALLOW",
+      "decision_id": "WD-B729DFFCE0F63425",
+      "item_id": "SYNTHETIC-300-0299",
+      "origin": "SYNTHETIC",
+      "origin_excluded_from_clean_denominator": true,
+      "workorder_id": "SYNTHETIC-300-0299"
+    },
+    {
+      "counts_in_clean_denominator": false,
+      "decision": "ALLOW",
+      "decision_id": "WD-3D8B5366D13CF9EC",
+      "item_id": "SYNTHETIC-300-0300",
+      "origin": "SYNTHETIC",
+      "origin_excluded_from_clean_denominator": true,
+      "workorder_id": "SYNTHETIC-300-0300"
+    }
+  ],
+  "digest": "sha256:ac8e5af934a747ff2af81b2c88df8784c3ea81d5109a9a632fa398451b2118f6",
+  "evaluation": {
+    "eligible_now": true,
+    "full_enforce_enabled_after": true,
+    "mode_after": "FULL",
+    "status_counts": {
+      "error": 0,
+      "fail": 0,
+      "pass": 29,
+      "skip": 0,
+      "warn": 0
+    }
+  },
+  "execution_receipt": {
+    "claim_ceiling": "TEST_ENV_ONLY",
+    "criterion_revision": "CARD5-GATE-v2.0-FINAL-2026-12-29T17:38+08",
+    "decision_id": "AD-C085CF5536315183",
+    "executed_at_utc": "2026-12-29T10:00:00Z",
+    "execution_digest": "sha256:8d3a833536586fe555d51d893a4123f99df02b1bf75966f3dd7f76bd7d69f091",
+    "fresh_snapshot_hash": "sha256:59f5e8b0a86b38e13a54021933fa1945012ab0131fa30895b4444015d0ea406d",
+    "full_enforce_enabled": true,
+    "input_snapshot_hash": "sha256:59f5e8b0a86b38e13a54021933fa1945012ab0131fa30895b4444015d0ea406d",
+    "order_id": "AO-C085CF5536315183",
+    "owner_report_only": true,
+    "schema": "CARD5_ACTIVATION_EXECUTION_RECEIPT/1",
+    "state_after": "FULL",
+    "state_before": "CANARY",
+    "subject_digest": "sha256:8ac7523580a7201a72c79c9095ba105ae9e8ca4eeaf1cee2e343c202684c6f0e",
+    "synthetic_rehearsal": true,
+    "transition_digest": "sha256:f20e3441468be8abd6d7856beb3161c394325039f10c11f3c8ab5b182a40b8c1"
+  },
+  "first_item_reconciliation_ok": true,
+  "first_item_reconciliation_ref": "evidence/synthetic-300/THREE-STAGE-RECONCILIATION.json",
+  "generated_at_utc": "2026-12-29T12:22:48Z",
+  "live_clean_real_denominator_after": 116,
+  "live_clean_real_denominator_before": 116,
+  "live_denominator_changed_by_rehearsal": false,
+  "manifest_digest": "sha256:b89b4ad12633f1cc58af616c360d930605e279423df48db8cfe3638bac7989cc",
+  "not_entered_live_denominator_or_soak": true,
+  "not_real_items": true,
+  "ok": true,
+  "processed_synthetic_count": 300,
+  "rehearsal_mode_after": "FULL",
+  "schema": "CARD5_SYNTHETIC_300_ENABLE_REHEARSAL/1",
+  "synthetic_counted_in_clean_denominator": 0,
+  "synthetic_denied": 0,
+  "synthetic_rehearsal": true,
+  "ticket_id": "CARD5-GUARDRAIL-BINDING-2026-12-29-01",
+  "unique_decision_ids": 300,
+  "unique_workorder_ids": 300
+}

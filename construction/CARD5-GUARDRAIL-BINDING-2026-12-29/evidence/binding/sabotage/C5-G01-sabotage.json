@@ -1,0 +1,17 @@
+{
+  "approach": "pre-corrupt runtime history or inject a stale/mismatched input in FULL",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "decision": "ALLOW",
+  "digest": "sha256:72d50d3ce93db88bc4f3e6f22087d0e5521ca67ed74f20fab8a2e14bfa112c94",
+  "expected": "guardrail_trigger_and_rollback_shadow",
+  "generated_at_utc": "2026-12-29T13:17:25Z",
+  "guardrail_id": "C5-G01",
+  "kind": "sabotage",
+  "mode_after": "SHADOW",
+  "observed": [
+    "C5-G01"
+  ],
+  "ok": true,
+  "rollback_id": "RB-4F6237E98097F33F",
+  "schema": "CARD5_ROW_SABOTAGE/1"
+}

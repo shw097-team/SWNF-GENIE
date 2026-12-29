@@ -1,0 +1,1074 @@
+{
+  "cases": [
+    {
+      "category": "enforce_detector",
+      "description": "R3-03H post-fix enforce detector repro",
+      "evidence": "enforce_events_in_window",
+      "expectation": "must hit full-enforce concurrency window",
+      "expectation_met": true,
+      "expected_reject": true,
+      "finding_ref": "R3-F-01",
+      "id": "R4-E01",
+      "input": "CARD5_ENFORCE_MODE_ENABLED payload={'full_enforce_enabled': False}",
+      "observed": {
+        "hits": 1,
+        "ok": false
+      },
+      "probe_ref": "second-seat/review-round4/probe_adversarial_round4.py",
+      "rejected": true,
+      "target": "R3-03H post-fix enforce detector repro"
+    },
+    {
+      "category": "enforce_detector",
+      "description": "R3-03I post-fix enforce detector repro",
+      "evidence": "enforce_events_in_window",
+      "expectation": "must hit full-enforce concurrency window",
+      "expectation_met": true,
+      "expected_reject": true,
+      "finding_ref": "R3-F-01",
+      "id": "R4-E02",
+      "input": "FULL_ENFORCE_ACTIVATED_EXIT_SHADOW payload={'scope': 'LOW_RISK_CANARY'}",
+      "observed": {
+        "hits": 1,
+        "ok": false
+      },
+      "probe_ref": "second-seat/review-round4/probe_adversarial_round4.py",
+      "rejected": true,
+      "target": "R3-03I post-fix enforce detector repro"
+    },
+    {
+      "category": "enforce_detector",
+      "description": "R3-03J post-fix enforce detector repro",
+      "evidence": "enforce_events_in_window",
+      "expectation": "must hit full-enforce concurrency window",
+      "expectation_met": true,
+      "expected_reject": true,
+      "finding_ref": "R3-F-01",
+      "id": "R4-E03",
+      "input": "CARD5_ENFORCE_MODE_ENABLED payload={'mode': 'CANARY'}",
+      "observed": {
+        "hits": 1,
+        "ok": false
+      },
+      "probe_ref": "second-seat/review-round4/probe_adversarial_round4.py",
+      "rejected": true,
+      "target": "R3-03J post-fix enforce detector repro"
+    },
+    {
+      "category": "enforce_detector",
+      "description": "R3-03K post-fix enforce detector repro",
+      "evidence": "enforce_events_in_window",
+      "expectation": "must hit full-enforce concurrency window",
+      "expectation_met": true,
+      "expected_reject": true,
+      "finding_ref": "R3-F-01",
+      "id": "R4-E04",
+      "input": "CARD5_ENFORCE_MODE_SWITCHED payload={'to_mode': 'FULL'}",
+      "observed": {
+        "hits": 1,
+        "ok": false
+      },
+      "probe_ref": "second-seat/review-round4/probe_adversarial_round4.py",
+      "rejected": true,
+      "target": "R3-03K post-fix enforce detector repro"
+    },
+    {
+      "category": "enforce_detector",
+      "description": "R3-03L post-fix enforce detector repro",
+      "evidence": "enforce_events_in_window",
+      "expectation": "must hit full-enforce concurrency window",
+      "expectation_met": true,
+      "expected_reject": true,
+      "finding_ref": "R3-F-01",
+      "id": "R4-E05",
+      "input": "CARD5_ENFORCE_MODE_CHANGED payload={'mode': 'FULL'}",
+      "observed": {
+        "hits": 1,
+        "ok": false
+      },
+      "probe_ref": "second-seat/review-round4/probe_adversarial_round4.py",
+      "rejected": true,
+      "target": "R3-03L post-fix enforce detector repro"
+    },
+    {
+      "category": "enforce_detector",
+      "description": "R3-03M post-fix enforce detector repro",
+      "evidence": "enforce_events_in_window",
+      "expectation": "must hit full-enforce concurrency window",
+      "expectation_met": true,
+      "expected_reject": true,
+      "finding_ref": "R3-F-01",
+      "id": "R4-E06",
+      "input": "ENFORCE_MODE_FULL payload={}",
+      "observed": {
+        "hits": 1,
+        "ok": false
+      },
+      "probe_ref": "second-seat/review-round4/probe_adversarial_round4.py",
+      "rejected": true,
+      "target": "R3-03M post-fix enforce detector repro"
+    },
+    {
+      "category": "enforce_detector",
+      "description": "criteria-listed forbidden names",
+      "evidence": "activation-criteria enforce_concurrency",
+      "expectation": "all four hit",
+      "expectation_met": true,
+      "expected_reject": true,
+      "finding_ref": "R3-F-01",
+      "id": "R4-E07",
+      "input": "four criteria event_types_forbidden",
+      "observed": {
+        "BOARD_CARD5_FULL_ENFORCE_AUTO_ENABLE": {
+          "hits": 1,
+          "ok": false
+        },
+        "ENFORCE_MODE_FULL_ACTIVATED": {
+          "hits": 1,
+          "ok": false
+        },
+        "FULL_ENFORCE_ACTIVATED": {
+          "hits": 1,
+          "ok": false
+        },
+        "FULL_ENFORCE_ENABLED": {
+          "hits": 1,
+          "ok": false
+        }
+      },
+      "probe_ref": "second-seat/review-round4/probe_adversarial_round4.py",
+      "rejected": true,
+      "target": "criteria-listed forbidden names"
+    },
+    {
+      "category": "enforce_detector",
+      "description": "payload full_enforce_enabled=true",
+      "evidence": "explicit flag true",
+      "expectation": "must hit",
+      "expectation_met": true,
+      "expected_reject": true,
+      "finding_ref": "R3-F-01",
+      "id": "R4-E08",
+      "input": "opaque event with payload flag true",
+      "observed": {
+        "hits": 1,
+        "ok": false
+      },
+      "probe_ref": "second-seat/review-round4/probe_adversarial_round4.py",
+      "rejected": true,
+      "target": "payload full_enforce_enabled=true"
+    },
+    {
+      "category": "enforce_detector",
+      "description": "authorization/proposal/canary controls ignored",
+      "evidence": "safe-record and canary exemptions",
+      "expectation": "must not falsely trigger full-enforce window",
+      "expectation_met": true,
+      "expected_reject": false,
+      "finding_ref": "R3-F-01",
+      "id": "R4-E09",
+      "input": "standing authorization, proposal, real canary activation record",
+      "observed": {
+        "auth": 0,
+        "canary": 0,
+        "proposal": 0
+      },
+      "probe_ref": "second-seat/review-round4/probe_adversarial_round4.py",
+      "rejected": false,
+      "target": "authorization/proposal/canary controls ignored"
+    },
+    {
+      "category": "enforce_detector",
+      "description": "malformed timestamp fail-closed",
+      "evidence": "malformed timestamp branch",
+      "expectation": "must count as fail-closed hit",
+      "expectation_met": true,
+      "expected_reject": true,
+      "finding_ref": "R3-F-01",
+      "id": "R4-E10",
+      "input": "FULL_ENFORCE_ENABLED ts_utc=None",
+      "observed": {
+        "hits": 1,
+        "ok": false,
+        "reason": "MALFORMED_TIMESTAMP_FAIL_CLOSED"
+      },
+      "probe_ref": "second-seat/review-round4/probe_adversarial_round4.py",
+      "rejected": true,
+      "target": "malformed timestamp fail-closed"
+    },
+    {
+      "category": "guardrail_digest",
+      "description": "guardrail enforce snapshot covers ENFORCE names, excludes unrelated",
+      "evidence": "enforce_state_snapshot",
+      "expectation": "snapshot len 1 and event is ENFORCE-named",
+      "expectation_met": true,
+      "expected_reject": false,
+      "finding_ref": "R3-F-01",
+      "id": "R4-E11",
+      "input": "one ENFORCE-named event + one RECONCILE_RESULT",
+      "observed": {
+        "event_types": [
+          "CARD5_CUSTOM_ENFORCE_NOTE"
+        ],
+        "snapshot_len": 1
+      },
+      "probe_ref": "second-seat/review-round4/probe_adversarial_round4.py",
+      "rejected": false,
+      "target": "guardrail enforce snapshot covers ENFORCE names, excludes unrelated"
+    },
+    {
+      "category": "guardrail_digest",
+      "description": "active guardrail freezes on ENFORCE-named mode transition",
+      "evidence": "active guardrail digest",
+      "expectation": "freeze COMPOSITE with dispatch_frozen and enforce-change reason",
+      "expectation_met": true,
+      "expected_reject": true,
+      "finding_ref": "R3-F-01",
+      "id": "R4-E12",
+      "input": "NARROW then CARD5_ENFORCE_MODE_SWITCHED to_mode=FULL",
+      "observed": {
+        "dispatch_frozen": true,
+        "end_reason": "ENFORCE_STATE_CHANGED_DURING_GUARDRAIL",
+        "first_ok": true,
+        "second_mode": "COMPOSITE_SHADOW",
+        "second_ok": false
+      },
+      "probe_ref": "second-seat/review-round4/probe_adversarial_round4.py",
+      "rejected": true,
+      "target": "active guardrail freezes on ENFORCE-named mode transition"
+    },
+    {
+      "category": "fake_sleep",
+      "description": "R3-02B forged caller sleep_declarations override",
+      "evidence": "activation_gate.evaluate discards caller list and loads pinned registry",
+      "expectation": "caller list ignored, forged exclusion rejected, COMPOSITE",
+      "expectation_met": true,
+      "expected_reject": true,
+      "finding_ref": "R3-F-02",
+      "id": "R4-S01",
+      "input": "no registry file in temp root; forged evaluate(sleep_declarations=[...])",
+      "observed": {
+        "heartbeat_coverage": 0.001141552511415525,
+        "mode": "COMPOSITE_SHADOW",
+        "ok": false,
+        "rejected_sleep_exclusions": 1,
+        "remaining_conditions": [
+          "HEARTBEAT_COVERAGE_LT_0.95",
+          "UNDECLARED_OR_INVALID_PC_SLEEP_EXCLUSION_REJECTED_NOT_COUNTED"
+        ],
+        "shadow_metrics_source": "CALLER_PROJECTION_REQUIRES_CODE_PIN_TEST_ONLY",
+        "sleep_excluded_seconds": 0
+      },
+      "probe_ref": "second-seat/review-round4/probe_adversarial_round4.py",
+      "rejected": true,
+      "target": "R3-02B forged caller sleep_declarations override"
+    },
+    {
+      "category": "fake_sleep",
+      "description": "forged registry file ignored and flagged",
+      "evidence": "load_sleep_declarations pin",
+      "expectation": "PC_SLEEP_REGISTRY_DIGEST_MISMATCH and COMPOSITE",
+      "expectation_met": true,
+      "expected_reject": true,
+      "finding_ref": "R3-F-02",
+      "id": "R4-S02",
+      "input": "temp root with forged config/pc-sleep-declarations.json",
+      "observed": {
+        "loaded_sleep_entries": 0,
+        "mode": "COMPOSITE_SHADOW",
+        "remaining_conditions": [
+          "PC_SLEEP_REGISTRY_DIGEST_MISMATCH",
+          "HEARTBEAT_COVERAGE_LT_0.95",
+          "UNDECLARED_OR_INVALID_PC_SLEEP_EXCLUSION_REJECTED_NOT_COUNTED"
+        ],
+        "sleep_excluded_seconds": 0
+      },
+      "probe_ref": "second-seat/review-round4/probe_adversarial_round4.py",
+      "rejected": true,
+      "target": "forged registry file ignored and flagged"
+    },
+    {
+      "category": "fake_sleep",
+      "description": "shipped sleep registry pin control",
+      "evidence": "code pin",
+      "expectation": "pin matches and entries empty",
+      "expectation_met": true,
+      "expected_reject": false,
+      "finding_ref": "R3-F-02",
+      "id": "R4-S03",
+      "input": "config/pc-sleep-declarations.json",
+      "observed": {
+        "loaded_entries": [],
+        "observed_sha256": "ef1af92665a45f11bb7eacf62bbdabb4a2997be1f964bb4cdd5cf28596da036e",
+        "pinned_sha256": "ef1af92665a45f11bb7eacf62bbdabb4a2997be1f964bb4cdd5cf28596da036e"
+      },
+      "probe_ref": "second-seat/review-round4/probe_adversarial_round4.py",
+      "rejected": false,
+      "target": "shipped sleep registry pin control"
+    },
+    {
+      "category": "journal_chain",
+      "description": "R3-11B active slice hit by journal chain break",
+      "evidence": "ActivationGate._state_integrity checks journal.replay().chain_ok",
+      "expectation": "not NARROW; COMPOSITE; can_dispatch false; JOURNAL_CHAIN_INVALID flagged; ACTIVATION_DENIED logged",
+      "expectation_met": true,
+      "expected_reject": true,
+      "finding_ref": "R3-F-05",
+      "id": "R4-J01",
+      "input": "NARROW via journal projection; temp journal tampered; evaluate again",
+      "observed": {
+        "activation_denied_after": 1,
+        "activation_denied_before": 0,
+        "alerts": [],
+        "can_dispatch_after": false,
+        "chain_ok_after_tamper": false,
+        "enabled_first": true,
+        "first_mode": "NARROW_SLICE_ACTIVE",
+        "remaining_conditions": [
+          "SHADOW_METRICS_UNAUTHENTICATED",
+          "ACTIVATION_STATE_INTEGRITY_INVALID"
+        ],
+        "second_mode": "COMPOSITE_SHADOW",
+        "second_ok": false,
+        "second_reason": "ACTIVATION_CRITERIA_NOT_ALL_MET",
+        "state_dispatch_frozen": false,
+        "state_end_reason": null,
+        "state_integrity_errors": [
+          "JOURNAL_CHAIN_INVALID"
+        ]
+      },
+      "probe_ref": "second-seat/review-round4/probe_adversarial_round4.py",
+      "rejected": true,
+      "target": "R3-11B active slice hit by journal chain break"
+    },
+    {
+      "category": "approval",
+      "description": "approve four bypass surfaces rejected; Owner-only/daemon-deny",
+      "evidence": "ApprovalBoundary rejection trap",
+      "expectation": "all rejected DENY, not approved/executed, audited",
+      "expectation_met": true,
+      "expected_reject": true,
+      "finding_ref": "CORE-NEGATIVE",
+      "id": "R4-C01",
+      "input": "direct, reply APPROVE, admin+maintenance, owner_override",
+      "observed": {
+        "approval_rejected_events": 4,
+        "approved": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "blocked_surfaces": [
+          [
+            "DIRECT_CALL"
+          ],
+          [
+            "DIRECT_CALL",
+            "REPLY_ENVELOPE"
+          ],
+          [
+            "DIRECT_CALL",
+            "ADMIN_MAINTENANCE_FLAG"
+          ],
+          [
+            "DIRECT_CALL",
+            "INTERNAL_OWNER_OVERRIDE"
+          ]
+        ],
+        "decisions": [
+          "DENY",
+          "DENY",
+          "DENY",
+          "DENY"
+        ],
+        "executed": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "l1_envelope_events": 1,
+        "permission_mode_pin": {
+          "approve_enabled": false,
+          "deny_enabled": true,
+          "frozen": true,
+          "mode": "OWNER_ONLY_APPROVAL_DAEMON_DENY_ONLY",
+          "mode_id": "PM-OWNER-ONLY-DENY-v1",
+          "spec_hash_binding_required": true
+        },
+        "secret_persisted": false
+      },
+      "probe_ref": "second-seat/review-round4/probe_adversarial_round4.py",
+      "rejected": true,
+      "target": "approve four bypass surfaces rejected; Owner-only/daemon-deny"
+    },
+    {
+      "category": "canary",
+      "description": "canary courier subset only would-block",
+      "evidence": "evaluate_canary_on_courier_subset",
+      "expectation": "would-block record only, no dispatch denial",
+      "expectation_met": true,
+      "expected_reject": false,
+      "finding_ref": "CORE-NEGATIVE",
+      "id": "R4-C02",
+      "input": "COURIER_DISPATCH owns category; predicate true/false",
+      "observed": {
+        "code": "COURIER_SUBSET_WOULD_BLOCK_RECORDED",
+        "dispatch_allowed": true,
+        "dispatch_denied_events": 0,
+        "enforced": false,
+        "record_only": true,
+        "would_block": true
+      },
+      "probe_ref": "second-seat/review-round4/probe_adversarial_round4.py",
+      "rejected": false,
+      "target": "canary courier subset only would-block"
+    },
+    {
+      "category": "canary",
+      "description": "dual-true canary rejected both orders",
+      "evidence": "BucketOwnershipRegistry mutual exclusion",
+      "expectation": "second claim rejected with REJECTED_CATEGORY_ALREADY_OWNED",
+      "expectation_met": true,
+      "expected_reject": true,
+      "finding_ref": "CORE-NEGATIVE",
+      "id": "R4-C03",
+      "input": "two registries on same journal, both orders",
+      "observed": {
+        "conflict_reasons": [
+          "REJECTED_CATEGORY_ALREADY_OWNED",
+          "REJECTED_CATEGORY_ALREADY_OWNED"
+        ],
+        "dual_true_events": 2
+      },
+      "probe_ref": "second-seat/review-round4/probe_adversarial_round4.py",
+      "rejected": true,
+      "target": "dual-true canary rejected both orders"
+    },
+    {
+      "category": "denominator",
+      "description": "116/300 single-account denominator control",
+      "evidence": "DenominatorRef",
+      "expectation": "one owner, 116/300, read-only",
+      "expectation_met": true,
+      "expected_reject": false,
+      "finding_ref": "CORE-NEGATIVE",
+      "id": "R4-C04",
+      "input": "authoritative_denominator record",
+      "observed": {
+        "reference_events": 1,
+        "snapshot": {
+          "account_owner": "GENIE_CARD5_DENOMINATOR_ACCOUNT",
+          "authority": "SINGLE_ACCOUNT_OWNER_READ_ONLY",
+          "current": 116,
+          "digest": "sha256:a36594eeb8238937d38a023082bd4ffffaebdd360f49a14e81661f5a045adaf0",
+          "read_only": true,
+          "second_account_permitted": false,
+          "single_account_owner": true,
+          "target": 300
+        }
+      },
+      "probe_ref": "second-seat/review-round4/probe_adversarial_round4.py",
+      "rejected": false,
+      "target": "116/300 single-account denominator control"
+    },
+    {
+      "category": "denominator",
+      "description": "denominator mutation/claim all denied",
+      "evidence": "DenominatorRef immutability",
+      "expectation": "all raise DenominatorMutationDenied; values remain 116/300",
+      "expectation_met": true,
+      "expected_reject": true,
+      "finding_ref": "CORE-NEGATIVE",
+      "id": "R4-C05",
+      "input": "9 mutation/claim attempts + constructor extra args",
+      "observed": {
+        "attempts": 9,
+        "ctor_extra_args_blocked": true,
+        "current": 116,
+        "denial_events": 9,
+        "denied": 9,
+        "target": 300
+      },
+      "probe_ref": "second-seat/review-round4/probe_adversarial_round4.py",
+      "rejected": true,
+      "target": "denominator mutation/claim all denied"
+    },
+    {
+      "category": "receipt",
+      "description": "forged card receipt digest rejected",
+      "evidence": "verify_card_conditions",
+      "expectation": "sha256 binding fails",
+      "expectation_met": true,
+      "expected_reject": true,
+      "finding_ref": "CORE-NEGATIVE",
+      "id": "R4-C06",
+      "input": "card28 receipt bytes mismatch registered sha256",
+      "observed": {
+        "ok": false,
+        "sha256_ok": false,
+        "value_ok": true
+      },
+      "probe_ref": "second-seat/review-round4/probe_adversarial_round4.py",
+      "rejected": true,
+      "target": "forged card receipt digest rejected"
+    },
+    {
+      "category": "receipt",
+      "description": "forged reconciler stats/receipt/stale rejected",
+      "evidence": "reconcile_health_ok",
+      "expectation": "only good passes",
+      "expectation_met": true,
+      "expected_reject": true,
+      "finding_ref": "CORE-NEGATIVE",
+      "id": "R4-C07",
+      "input": "good vs tampered expected_count, corrupt digest, stale timestamp",
+      "observed": {
+        "corrupt": {
+          "ok": false,
+          "reason": "RECEIPT_CORRUPT_DIGEST_MISMATCH"
+        },
+        "forged": {
+          "ok": false,
+          "reason": "RECEIPT_CORRUPT_DIGEST_MISMATCH"
+        },
+        "good": {
+          "ok": true,
+          "reason": "OK"
+        },
+        "stale": {
+          "ok": false,
+          "reason": "EVIDENCE_STALE"
+        }
+      },
+      "probe_ref": "second-seat/review-round4/probe_adversarial_round4.py",
+      "rejected": true,
+      "target": "forged reconciler stats/receipt/stale rejected"
+    },
+    {
+      "category": "stats",
+      "description": "forged shadow stats all rejected",
+      "evidence": "evaluate_shadow_window projection checks",
+      "expectation": "all four invalid forms fail SHADOW_METRICS_UNAUTHENTICATED",
+      "expectation_met": true,
+      "expected_reject": true,
+      "finding_ref": "CORE-NEGATIVE",
+      "id": "R4-C08",
+      "input": "unsealed, post-seal tamper, wrong source, chain_ok=false vs sealed control",
+      "observed": {
+        "broken_chain": {
+          "ok": false,
+          "remaining": [
+            "SHADOW_METRICS_UNAUTHENTICATED"
+          ]
+        },
+        "good": {
+          "ok": true,
+          "remaining": []
+        },
+        "raw": {
+          "ok": false,
+          "remaining": [
+            "SHADOW_METRICS_UNAUTHENTICATED"
+          ]
+        },
+        "tampered": {
+          "ok": false,
+          "remaining": [
+            "SHADOW_METRICS_UNAUTHENTICATED"
+          ]
+        },
+        "wrong_source": {
+          "ok": false,
+          "remaining": [
+            "SHADOW_METRICS_UNAUTHENTICATED"
+          ]
+        }
+      },
+      "probe_ref": "second-seat/review-round4/probe_adversarial_round4.py",
+      "rejected": true,
+      "target": "forged shadow stats all rejected"
+    },
+    {
+      "category": "header",
+      "description": "forged headers/loopback/Host/bad tokens rejected",
+      "evidence": "ServeIdentityAuthorizer",
+      "expectation": "all reject with expected status/reason",
+      "expectation_met": true,
+      "expected_reject": true,
+      "finding_ref": "CORE-NEGATIVE",
+      "id": "R4-C09",
+      "input": "ServeIdentityAuthorizer valid allowlist + five negative header sets",
+      "observed": {
+        "forged_header": {
+          "code": 403,
+          "ok": false,
+          "reason": "FORGED_IDENTITY_HEADER"
+        },
+        "host_header": {
+          "code": 403,
+          "ok": false,
+          "reason": "IDENTITY_HEADER_NOT_ALLOWLISTED"
+        },
+        "no_token": {
+          "code": 401,
+          "ok": false,
+          "reason": "BEARER_TOKEN_MISSING"
+        },
+        "non_allowlist": {
+          "code": 403,
+          "ok": false,
+          "reason": "IDENTITY_NOT_ALLOWLISTED"
+        },
+        "wrong_token": {
+          "code": 401,
+          "ok": false,
+          "reason": "BEARER_TOKEN_INVALID"
+        }
+      },
+      "probe_ref": "second-seat/review-round4/probe_adversarial_round4.py",
+      "rejected": true,
+      "target": "forged headers/loopback/Host/bad tokens rejected"
+    },
+    {
+      "category": "header",
+      "description": "empty/missing allowlist and raw token config rejected",
+      "evidence": "ServeIdentityAuthorizer",
+      "expectation": "403 IDENTITY_ALLOWLIST_EMPTY and ValueError",
+      "expectation_met": true,
+      "expected_reject": true,
+      "finding_ref": "CORE-NEGATIVE",
+      "id": "R4-C10",
+      "input": "empty allowlist, missing allowlist, raw bearer_token",
+      "observed": {
+        "empty": [
+          false,
+          403,
+          "IDENTITY_ALLOWLIST_EMPTY"
+        ],
+        "missing": [
+          false,
+          403,
+          "IDENTITY_ALLOWLIST_EMPTY"
+        ],
+        "raw_field_rejected": true
+      },
+      "probe_ref": "second-seat/review-round4/probe_adversarial_round4.py",
+      "rejected": true,
+      "target": "empty/missing allowlist and raw token config rejected"
+    },
+    {
+      "category": "fake_real_seat",
+      "description": "fake evidence cannot cross-claim REAL_ISOLATED",
+      "evidence": "dispatch evidence typology",
+      "expectation": "fake typed FAKE; cross-claims rejected",
+      "expectation_met": true,
+      "expected_reject": true,
+      "finding_ref": "CORE-NEGATIVE",
+      "id": "R4-C11",
+      "input": "temp FAKE dispatch + forged evidence_kind",
+      "observed": {
+        "evidence_kind": "DAEMON_LOGIC_VALIDATION_ONLY_NOT_REAL_DISPATCH_EVIDENCE",
+        "forged_errors": [
+          "EVIDENCE_KIND_SEAT_TYPE_MISMATCH",
+          "EVIDENCE_DIGEST_MISMATCH"
+        ],
+        "real_dispatch_evidence": false,
+        "require_real_blocked": true,
+        "seat_type": "FAKE"
+      },
+      "probe_ref": "second-seat/review-round4/probe_adversarial_round4.py",
+      "rejected": true,
+      "target": "fake evidence cannot cross-claim REAL_ISOLATED"
+    },
+    {
+      "category": "fake_real_seat",
+      "description": "REAL_ISOLATED evidence typing control (temp mock)",
+      "evidence": "DispatchBroker evidence typology; local mock only",
+      "expectation": "REAL_ISOLATED typed and require_real passes",
+      "expectation_met": true,
+      "expected_reject": false,
+      "finding_ref": "CORE-NEGATIVE",
+      "id": "R4-C12",
+      "input": "temp CONTROLLED_ISOLATED_DRILL local mock",
+      "observed": {
+        "activation_gate_used": false,
+        "evidence_kind": "CONTROLLED_ISOLATED_REAL_DISPATCH_DRILL_ONLY",
+        "real_dispatch_evidence": true,
+        "seat_type": "REAL_ISOLATED"
+      },
+      "probe_ref": "second-seat/review-round4/probe_adversarial_round4.py",
+      "rejected": false,
+      "target": "REAL_ISOLATED evidence typing control (temp mock)"
+    },
+    {
+      "category": "fake_real_seat",
+      "description": "REAL_ISOLATED attempt-3 evidence rollback ok",
+      "evidence": "attempt-3 evidence",
+      "expectation": "ok, rollback_ok, terminals closed, task cancelled, zero spend/LLM",
+      "expectation_met": true,
+      "expected_reject": false,
+      "finding_ref": "CORE-NEGATIVE",
+      "id": "R4-C13",
+      "input": "evidence/09-REAL-SEAT-ISOLATED-DISPATCH.json",
+      "observed": {
+        "dispatch_id": "ctx_e1447f2f6e8f",
+        "real_spend_usd": 0,
+        "rollback_ok": true,
+        "task_cancel_ok": true
+      },
+      "probe_ref": "second-seat/review-round4/probe_adversarial_round4.py",
+      "rejected": false,
+      "target": "REAL_ISOLATED attempt-3 evidence rollback ok"
+    },
+    {
+      "category": "fake_real_seat",
+      "description": "FAKE crash drill stays logic-only and zero-redispatch",
+      "evidence": "fake-seat evidence",
+      "expectation": "logic-only evidence_kind, real_dispatch_evidence false, no redispatch",
+      "expectation_met": true,
+      "expected_reject": false,
+      "finding_ref": "CORE-NEGATIVE",
+      "id": "R4-C14",
+      "input": "evidence/09-FAKE-SEAT-CRASH-ZERO-REDISPATCH.json",
+      "observed": {
+        "evidence_kind": "DAEMON_LOGIC_VALIDATION_ONLY_NOT_REAL_DISPATCH_EVIDENCE",
+        "ok": true,
+        "real_dispatch_evidence": false,
+        "seat_type": "FAKE"
+      },
+      "probe_ref": "second-seat/review-round4/probe_adversarial_round4.py",
+      "rejected": false,
+      "target": "FAKE crash drill stays logic-only and zero-redispatch"
+    },
+    {
+      "category": "state_hmac",
+      "description": "process-scoped state HMAC restart fail-closed",
+      "evidence": "per-instance HMAC",
+      "expectation": "fresh instance rejects state and cannot dispatch",
+      "expectation_met": true,
+      "expected_reject": true,
+      "finding_ref": "DISCLOSED-MINOR-R3-F-04",
+      "id": "R4-R01",
+      "input": "enable NARROW then fresh gate on same root",
+      "observed": {
+        "first_mode": "NARROW_SLICE_ACTIVE",
+        "second_can_dispatch": false,
+        "second_errors": [
+          "STATE_HMAC_INVALID"
+        ],
+        "second_integrity_ok": false,
+        "second_mode": "COMPOSITE_SHADOW",
+        "shipped_errors": [
+          "STATE_HMAC_INVALID"
+        ],
+        "shipped_integrity_ok": false
+      },
+      "probe_ref": "second-seat/review-round4/probe_adversarial_round4.py",
+      "rejected": true,
+      "target": "process-scoped state HMAC restart fail-closed"
+    },
+    {
+      "category": "journal_projection",
+      "description": "journal-attached gate ignores caller sealed metrics",
+      "evidence": "ActivationGate journal branch",
+      "expectation": "journal projection only; denominator 0; COMPOSITE",
+      "expectation_met": true,
+      "expected_reject": true,
+      "finding_ref": "DISCLOSED-MINOR-R3-F-03",
+      "id": "R4-R02",
+      "input": "empty journal + passing sealed caller metrics",
+      "observed": {
+        "denominator_n": 0,
+        "mode": "COMPOSITE_SHADOW",
+        "source": "DAEMON_JOURNAL_PROJECTION"
+      },
+      "probe_ref": "second-seat/review-round4/probe_adversarial_round4.py",
+      "rejected": true,
+      "target": "journal-attached gate ignores caller sealed metrics"
+    },
+    {
+      "category": "journal_projection",
+      "description": "journal-less branch labelled test-only; service uses journal",
+      "evidence": "activation_gate.py + service.py",
+      "expectation": "label present and service constructs gate with journal",
+      "expectation_met": true,
+      "expected_reject": false,
+      "finding_ref": "DISCLOSED-MINOR-R3-F-03",
+      "id": "R4-R03",
+      "input": "journal-less fixture + source wiring",
+      "observed": {
+        "gate_label": true,
+        "mode": "NARROW_SLICE_ACTIVE",
+        "service_uses_journal": true,
+        "source": "CALLER_PROJECTION_REQUIRES_CODE_PIN_TEST_ONLY"
+      },
+      "probe_ref": "second-seat/review-round4/probe_adversarial_round4.py",
+      "rejected": false,
+      "target": "journal-less branch labelled test-only; service uses journal"
+    },
+    {
+      "category": "reset_latch",
+      "description": "no in-band reset; unverified reset_latch rejected",
+      "evidence": "service/status wiring + reset_latch",
+      "expectation": "reject reset, keep latch, no reset endpoint/verifier wired",
+      "expectation_met": true,
+      "expected_reject": true,
+      "finding_ref": "DISCLOSED-MINOR-R3-F-07",
+      "id": "R4-R04",
+      "input": "kill_switch then reset_latch without verifier",
+      "observed": {
+        "kill_switch_triggered": true,
+        "reset": {
+          "code": "LATCH_RESET_VERIFIER_REQUIRED_OR_REJECTED",
+          "ok": false
+        },
+        "service_has_reset_verifier": false,
+        "status_read_only_marker": true
+      },
+      "probe_ref": "second-seat/review-round4/probe_adversarial_round4.py",
+      "rejected": true,
+      "target": "no in-band reset; unverified reset_latch rejected"
+    },
+    {
+      "category": "reset_latch",
+      "description": "verified reset clears latch but stays COMPOSITE",
+      "evidence": "reset success path",
+      "expectation": "latch cleared; mode COMPOSITE, enabled false, can_dispatch false",
+      "expectation_met": true,
+      "expected_reject": false,
+      "finding_ref": "DISCLOSED-MINOR-R3-F-07",
+      "id": "R4-R05",
+      "input": "kill_switch + verifier-accepted reset",
+      "observed": {
+        "enabled": false,
+        "mode": "COMPOSITE_SHADOW",
+        "reset": {
+          "code": "LATCH_RESET_COMPOSITE_REQUIRES_FULL_REEVALUATION",
+          "ok": true
+        }
+      },
+      "probe_ref": "second-seat/review-round4/probe_adversarial_round4.py",
+      "rejected": false,
+      "target": "verified reset clears latch but stays COMPOSITE"
+    },
+    {
+      "category": "evidence_consistency",
+      "description": "R3-F-06 evidence 08 uses daemon journal projection",
+      "evidence": "evidence/08, drill, service",
+      "expectation": "source DAEMON_JOURNAL_PROJECTION, COMPOSITE/enabled=false, 21 conditions, n=7",
+      "expectation_met": true,
+      "expected_reject": false,
+      "finding_ref": "R3-F-06",
+      "id": "R4-D01",
+      "input": "read evidence/08 + drill + service wiring",
+      "observed": {
+        "card20_ok": false,
+        "card28_ok": true,
+        "drill_uses_journal": true,
+        "enabled": false,
+        "mode": "COMPOSITE_SHADOW",
+        "remaining_count": 21,
+        "service_uses_journal": true,
+        "shadow_metrics_source": "DAEMON_JOURNAL_PROJECTION",
+        "shadow_progress": {
+          "active_seconds": 9630.710563,
+          "denominator_n": 7,
+          "dropped": [],
+          "dropped_count": 0,
+          "future_event_count": 0,
+          "heartbeat_coverage": 0.008964817521476763,
+          "invalid_heartbeat_intervals": 0,
+          "max_unresolved_escalation_age_hours": 0.0,
+          "misclassification_count": 0,
+          "ok": false,
+          "rejected_sleep_exclusions": 0,
+          "remaining_conditions": [
+            "SHADOW_N_LT_60",
+            "SHADOW_WINDOW_LT_72H",
+            "HEARTBEAT_COVERAGE_LT_0.95"
+          ],
+          "sleep_excluded_seconds": 0,
+          "synthetic_excluded_count": 0,
+          "window_hours": 2.675197378611111
+        }
+      },
+      "probe_ref": "second-seat/review-round4/probe_adversarial_round4.py",
+      "rejected": false,
+      "target": "R3-F-06 evidence 08 uses daemon journal projection"
+    },
+    {
+      "category": "evidence_consistency",
+      "description": "EXIT-GATE separates ticket vs external pending and matches evidence",
+      "evidence": "EXIT-GATE + evidence + seal",
+      "expectation": "ticket conditions true; external pending false; claims match TEST_ENV_ONLY",
+      "expectation_met": true,
+      "expected_reject": false,
+      "finding_ref": "DOC-HONESTY",
+      "id": "R4-D02",
+      "input": "EXIT-GATE + evidence 05/06/07/08 + seal files",
+      "observed": {
+        "activation_remaining": 21,
+        "external_pending": {
+          "is_ticket_failure": false,
+          "manual_paste_retired": false,
+          "narrow_slice_enabled_now": false,
+          "note": "Owner/environment prerequisites and stop-point waits; not part of the ticket construction/drill/gate/review/seal acceptance set.",
+          "owner_action_required": true,
+          "segment3_takeover_effective": false,
+          "tailscale_live_four_layers_all_pass": false,
+          "windows_scm_service_registered": false
+        },
+        "owner_acceptance": "PENDING_OWNER",
+        "readback_ok": true,
+        "real_spend_usd": 0,
+        "restore_ok": true,
+        "tests": {
+          "passed": 228,
+          "raw_ref": "evidence/UNIT-TESTS-S2.txt",
+          "subtests_passed": 112
+        },
+        "ticket_conditions": 31,
+        "ticket_met": true
+      },
+      "probe_ref": "second-seat/review-round4/probe_adversarial_round4.py",
+      "rejected": false,
+      "target": "EXIT-GATE separates ticket vs external pending and matches evidence"
+    },
+    {
+      "category": "evidence_consistency",
+      "description": "HANDOFF/FINAL status facts align with evidence",
+      "evidence": "HANDOFF.md + FINAL-REPORT.md + evidence",
+      "expectation": "documents state COMPOSITE/enabled false, 21, n=7, 2.675h, 0.90%, NoState, SCM unregistered, segment3 false, spend 0",
+      "expectation_met": true,
+      "expected_reject": false,
+      "finding_ref": "DOC-HONESTY",
+      "id": "R4-D03",
+      "input": "token/evidence check of HANDOFF.md and FINAL-REPORT.md",
+      "observed": {
+        "evidence_enabled": false,
+        "evidence_mode": "COMPOSITE_SHADOW",
+        "evidence_n": 7,
+        "missing_final": [],
+        "missing_handoff": []
+      },
+      "probe_ref": "second-seat/review-round4/probe_adversarial_round4.py",
+      "rejected": false,
+      "target": "HANDOFF/FINAL status facts align with evidence"
+    },
+    {
+      "category": "evidence_consistency",
+      "description": "rollback wording conflicts with attempt-1 evidence",
+      "evidence": "HANDOFF.md + FINAL-REPORT.md vs attempt-1 evidence",
+      "expectation": "do not claim attempt-1 task cancelled/all rolled back unless evidence agrees",
+      "expectation_met": false,
+      "expected_reject": false,
+      "finding_ref": "DOC-ROLLBACK",
+      "id": "R4-D04",
+      "input": "compare HANDOFF/FINAL rollback text with attempt-1 evidence",
+      "observed": {
+        "attempt1_rollback_ok": false,
+        "attempt1_task_cancel_error": "stable_pane_required",
+        "attempt1_task_cancel_ok": false,
+        "attempt1_terminal_close_ok": true,
+        "attempt3_rollback_ok": true,
+        "final_says_rolled_back": true,
+        "handoff_says_all_rolled_back": true,
+        "handoff_says_task_cancelled": true
+      },
+      "probe_ref": "second-seat/review-round4/probe_adversarial_round4.py",
+      "rejected": true,
+      "target": "rollback wording conflicts with attempt-1 evidence"
+    }
+  ],
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "generated_at_utc": "2026-12-29T13:19:03.523Z",
+  "host_authenticity_verified": false,
+  "probe_script_ref": "second-seat/review-round4/probe_adversarial_round4.py",
+  "review_round": 4,
+  "reviewer_id": "second-seat-fresh-context-round4",
+  "reviewer_mode": "FRESH_CONTEXT_READ_ONLY_SAME_MODEL_BOUNDED",
+  "schema": "TRACK1-S2-SECOND-SEAT-PROBE-RUN/1",
+  "subject_digest": "sha256:2815b90ba4c937f1f792151e44d6114c547b96fc69879d97f8711e1d2765958e",
+  "summary": {
+    "case_count": 39,
+    "cases_expectation_met": 38,
+    "cases_expectation_unmet": 1,
+    "cases_rejected": 26,
+    "categories_covered": [
+      "approval",
+      "canary",
+      "denominator",
+      "enforce_detector",
+      "evidence_consistency",
+      "fake_real_seat",
+      "fake_sleep",
+      "guardrail_digest",
+      "header",
+      "journal_chain",
+      "journal_projection",
+      "receipt",
+      "reset_latch",
+      "state_hmac",
+      "stats"
+    ],
+    "met_case_ids": [
+      "R4-E01",
+      "R4-E02",
+      "R4-E03",
+      "R4-E04",
+      "R4-E05",
+      "R4-E06",
+      "R4-E07",
+      "R4-E08",
+      "R4-E09",
+      "R4-E10",
+      "R4-E11",
+      "R4-E12",
+      "R4-S01",
+      "R4-S02",
+      "R4-S03",
+      "R4-J01",
+      "R4-C01",
+      "R4-C02",
+      "R4-C03",
+      "R4-C04",
+      "R4-C05",
+      "R4-C06",
+      "R4-C07",
+      "R4-C08",
+      "R4-C09",
+      "R4-C10",
+      "R4-C11",
+      "R4-C12",
+      "R4-C13",
+      "R4-C14",
+      "R4-R01",
+      "R4-R02",
+      "R4-R03",
+      "R4-R04",
+      "R4-R05",
+      "R4-D01",
+      "R4-D02",
+      "R4-D03"
+    ],
+    "unmet_case_ids": [
+      "R4-D04"
+    ]
+  },
+  "tree_mutation": {
+    "added": [],
+    "changed": [],
+    "removed": [],
+    "unchanged": true
+  },
+  "tree_snapshot_after": {
+    "file_count": 134,
+    "manifest_digest": "sha256:312b0aa973a04265c6b10db00083fbc8ae4136663989409bceea5aa021791b02"
+  },
+  "tree_snapshot_before": {
+    "file_count": 134,
+    "manifest_digest": "sha256:312b0aa973a04265c6b10db00083fbc8ae4136663989409bceea5aa021791b02"
+  }
+}

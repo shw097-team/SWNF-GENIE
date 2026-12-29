@@ -1,0 +1,42 @@
+{
+  "case": "digest_change",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "digest": "sha256:25ec2a54f57213ff9e26486a112b6d1dd2b149a41b26a61d2cc56b9fb2540484",
+  "enable_gate": {
+    "case": "digest_change",
+    "eligible_now": false,
+    "fail_closed": true,
+    "full_enforce_enabled": false,
+    "mode_after": "SHADOW",
+    "note": "activation gate rejected or errored; no FULL state",
+    "ok": true,
+    "phase": "enable_gate",
+    "status_counts": {
+      "error": 0,
+      "fail": 4,
+      "pass": 25,
+      "skip": 0,
+      "warn": 0
+    }
+  },
+  "generated_at_utc": "2026-12-29T12:22:03Z",
+  "ok": true,
+  "runtime": {
+    "bell_written": true,
+    "case": "digest_change",
+    "detail": {
+      "subject_change_receipt": "CARD5_SUBJECT_CHANGE_ZERO_RECEIPT/1",
+      "triggered_guardrails": [
+        "C5-G08"
+      ]
+    },
+    "fail_safe": true,
+    "full_enforce_enabled": false,
+    "mode_after": "SHADOW",
+    "ok": true,
+    "phase": "runtime",
+    "rollback_receipt_count": 1,
+    "subject_change_receipt_count": 1
+  },
+  "schema": "CARD5_FAULT_INJECTION_CASE/1"
+}

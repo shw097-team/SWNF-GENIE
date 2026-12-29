@@ -1,0 +1,176 @@
+{
+  "schema": "SWNF-TRACK3-INTERFACE-CONTRACT/1.1",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "baseline_version": "baseline-v1.1",
+  "source": "research 39 §三 + 40 §五 §14.1（PRELIMINARY-INTEGRATED 引用）+ v1 interface contract",
+  "faces": [
+    {
+      "face": "PAVE",
+      "role": "制度",
+      "verbs": [
+        "compile_intent_card",
+        "make_decision_record",
+        "evaluate_erc",
+        "issue_lease",
+        "grant_intersection",
+        "two_point_intercept"
+      ],
+      "receives": [
+        "Owner 原話",
+        "記憶 manifest",
+        "見證/NO_DEAL",
+        "checker 四分法結果"
+      ],
+      "emits": [
+        "意圖卡",
+        "決策記錄",
+        "lease",
+        "Grant 交集",
+        "兩攔截點判定",
+        "ERC 四態投影"
+      ],
+      "forbidden": [
+        "施工",
+        "存記憶",
+        "呈現",
+        "自判完成"
+      ],
+      "v11_concept_ids": [
+        "C11-6240fe406d42"
+      ]
+    },
+    {
+      "face": "IOEL",
+      "role": "身體",
+      "verbs": [
+        "begin_attempt",
+        "complete_attempt",
+        "mark_unknown",
+        "reconcile",
+        "retry",
+        "recover",
+        "write_handoff",
+        "verify_handoff"
+      ],
+      "receives": [
+        "派工決策",
+        "記憶包",
+        "checker 結果"
+      ],
+      "emits": [
+        "execution journal（STARTED/EXITED/INTERRUPTED/NOT_APPLIED/UNKNOWN）",
+        "HANDOFF"
+      ],
+      "forbidden": [
+        "判完成",
+        "定政策",
+        "擁有引擎選型"
+      ],
+      "v11_concept_ids": [
+        "C11-a4bede565bd1"
+      ]
+    },
+    {
+      "face": "CAME",
+      "role": "記憶",
+      "verbs": [
+        "write_gate",
+        "query",
+        "build_manifest",
+        "verify_manifest",
+        "expire",
+        "authorize_from_memory(always refusal)"
+      ],
+      "receives": [
+        "accepted ERC 收據",
+        "RCA 三型",
+        "定案"
+      ],
+      "emits": [
+        "記憶 manifest",
+        "記憶包",
+        "FTS5 詞彙召回結果"
+      ],
+      "forbidden": [
+        "派工",
+        "判完成",
+        "派生權限",
+        "雙寫真相"
+      ],
+      "v11_concept_ids": [
+        "C11-cdb87f897d9b"
+      ]
+    },
+    {
+      "face": "SPFR",
+      "role": "臉",
+      "verbs": [
+        "project",
+        "projection_digest",
+        "verify_projection",
+        "rebuild",
+        "delete_projection"
+      ],
+      "receives": [
+        "truth ledger 事件",
+        "CAME manifest"
+      ],
+      "emits": [
+        "projection.json",
+        "view.md",
+        "nameplates.json（permissions=[]）"
+      ],
+      "forbidden": [
+        "持憑證",
+        "判定",
+        "存真相",
+        "簽收"
+      ],
+      "v11_concept_ids": [
+        "C11-f48f5a897b01"
+      ]
+    },
+    {
+      "face": "LAFE",
+      "role": "手",
+      "verbs": [
+        "charge",
+        "SeatRegistry",
+        "MeasureFour",
+        "promotion_gate",
+        "retirement_gate"
+      ],
+      "receives": [
+        "lease",
+        "記憶包",
+        "brief 全文"
+      ],
+      "emits": [
+        "收據事件",
+        "量測四數（CAR/spawn_load_fee/checker_handling_minutes/wall_hits）"
+      ],
+      "forbidden": [
+        "擁有記憶/政策/備份選型",
+        "自判完成",
+        "超額挪用他件預算"
+      ],
+      "v11_concept_ids": [
+        "C11-f9480ff32d1b"
+      ]
+    }
+  ],
+  "ledger_faces": {
+    "semantics": "PAVE（ERC 四態、完成定義、分母凍結、見證、型別化拒絕）",
+    "physical_host": "AES（單一收據帳、append-only、digest、hash chain）",
+    "execution_journal": "IOEL（attempt/retry/resume/冷啟；不重複扣費）"
+  },
+  "interface_chain": "SPFR→PAVE 意圖凍結→IOEL L2 向 CAME 要記憶包→PAVE 見證/NO_DEAL→派工邊表格+CEL 放行發 lease→LAFE 施工→checker 四分法→四態入帳→CAME 寫入閘→SPFR 只投影→Owner 接受/拒絕",
+  "forbidden_dual_voice": [
+    "第二權威根",
+    "第二收據帳",
+    "第二 scheduler",
+    "LAFE 擁有完成定義"
+  ],
+  "legacy_baseline": "baseline-v1@sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5",
+  "work_order_citation_format": "[C11-xxxxxxxxxxxx|locator|baseline-v1.1|v1:sha256:<64hex>]"
+}

@@ -1,0 +1,349 @@
+{
+  "blocking_count": 2,
+  "blocking_findings": [
+    {
+      "detail": "Manifest digest self-check: sha256:7e87a25b9a240651bd601de574c4f3db033366e080636784ca50cf8fb749d0ab == sha256:7e87a25b9a240651bd601de574c4f3db033366e080636784ca50cf8fb749d0ab. Current drift: changed=scripts/t3ba_09_finalize_docs.py manifest=31184B/290948eae85c now=33187B/94273751562b; extras(8)=evidence/truth-layer-audit/source-archive-rehash.json, scripts/append_shared_receipt.py, scripts/t3ba_01b_source_archive_rehash.py, scripts/t3ba_10_seal_restore.py, scripts/t3ba_11_closeout.py, scripts/t3ba_12_boundary_check.py, state/shared-receipt/.shared-receipt.lock, state/shared-receipt/opening-append.json; missing=[]. 事後檔案包括 state/shared-receipt/opening-append.json（共用收據第153行，14:18:49Z，晚於 manifest 14:17:45Z）與 evidence/truth-layer-audit/source-archive-rehash.json；同時 EXIT-GATE/HANDOFF/ACCEPTANCE-CARD 仍載 shared_receipt.opening=false。此漂移使第二席無法對同一 bytes 集合背書，必須先停止增量寫入、重建 manifest，再重跑複核。",
+      "evidence_refs": [
+        "second-seat/REVIEW-SUBJECT-MANIFEST.json",
+        "scripts/t3ba_09_finalize_docs.py",
+        "state/shared-receipt/opening-append.json",
+        "evidence/truth-layer-audit/source-archive-rehash.json",
+        "EXIT-GATE.json"
+      ],
+      "id": "B-01",
+      "severity": "BLOCKING",
+      "summary": "REVIEW-SUBJECT-MANIFEST.json 自稱 118 檔／5,974,624 bytes，但其自身 digest 只涵蓋當時清單；目前至少 1 個清單內檔案已變更，且出現多個未列入／未被排除的檔案，並有 manifest 之後的共用收據 append，故 reviewed_subject_digest 不能用來證明當前交付 bytes。",
+      "title": "Review subject manifest 與目前工作樹不一致，審查主體未保持凍結"
+    },
+    {
+      "detail": "evidence/truth-layer-audit/306-source-anchor-audit.json snippet_verification.note: 'Full anchor text was extracted and stored in full TSV; code does not claim full-anchor SHA equality.' 實際檢查：306-full-anchor-audit.tsv rows=306, blank primary_snippet=306; 306-sample-n60.tsv rows=60, blank primary_snippet=60; 同表 snippet_truncated=True 為 84 列。獨立 reviewer 可自行回原件重算，但最終證據 artifact 的陳述不實且不具自足性，需修正 note 或真正寫入 full anchor text（或明確列 UNKNOWN 並重建證據）。",
+      "evidence_refs": [
+        "evidence/truth-layer-audit/306-source-anchor-audit.json",
+        "evidence/truth-layer-audit/306-full-anchor-audit.tsv",
+        "evidence/truth-layer-audit/306-sample-n60.tsv",
+        "evidence/truth-layer-audit/agent-truth-audit-review.json"
+      ],
+      "id": "B-02",
+      "severity": "BLOCKING",
+      "summary": "306-source-anchor-audit.json 的 snippet_verification.note 明言 full anchor text 已存入 full TSV，但 306-full-anchor-audit.tsv 的 primary_snippet 在全部列為空；這使 MF-02 的截斷 snippet 補救主張不成立，且 84/306 截斷列的完整錨點文本未實際落盤於所稱證據。",
+      "title": "Truth-layer audit 宣稱 full anchor text 已存入 full TSV，但實際 primary_snippet 全為空"
+    }
+  ],
+  "checks": [
+    {
+      "detail": "Manifest self-digest recomputes (sha256:7e87a25b9a240651bd601de574c4f3db033366e080636784ca50cf8fb749d0ab), but current worktree has 1 changed listed file(s), 8 extra non-excluded file(s), and post-manifest shared-receipt opening append; current bytes are not covered by reviewed_subject_digest.",
+      "id": "F-01_manifest_integrity",
+      "ok": false
+    },
+    {
+      "detail": "306 anchors sampled 60/60 and full 306/306 declared-layer checks; layer split 269 source-mine / 37 non-source disclosed; strict conflicts 20/21 with CF-04 failed; card54 frozen snapshot 14/14 and live drift 6/14 disclosed. FAIL because audit note falsely claims full anchor text stored in full TSV while primary_snippet is empty in all 306 rows (B-02).",
+      "id": "M01_truth_layer_and_snapshot",
+      "ok": false
+    },
+    {
+      "detail": "Consumer pack VERIFIED; mechanical blind downgraded; citation gate, false-negative batch2, conflict round2 marked DOWNGRADED_*_REDO_REQUIRED; drift five local self-measurement; BF-01..03 and independent 30-sample conflict check integrated. Wording caveat m-03; no raw evidence PASS claim.",
+      "id": "M02_activation_reconciliation",
+      "ok": true
+    },
+    {
+      "detail": "20 questions from card44/card54/real WO materials; card55 UNLOCATED disclosed; sealed key file sha 8dcb... verified, sealed before respondent runs; rubric errata preserves sealed bytes; 2 contexts x 20 answers: 38 correct, 0 misanswer, 2 retrieval failures (BC-17/BC-20) separated; same-model bounded/cross-family false disclosed.",
+      "id": "M03_blind_consumer",
+      "ok": true
+    },
+    {
+      "detail": "2 real WO originals untouched 0/2 compliant; migrated copies 2/2 allowed; Track2 current v1.1 pin verified; old interface stopped; card44/card54 queued; card55 unlocated; delta trigger and 14-row repair queue present. FAIL/issue because frozen-corpus-manifest misdescribes bad/clean corpus and retains no-self-selection claim despite BF-01 prefilter disclosure (M-01).",
+      "id": "M04_workorders_downstream",
+      "ok": false
+    },
+    {
+      "detail": "30 real candidates classified, first batch 24 (10 semantic-pending / 7 quality-hold / 7 quality-reject), 9 isolated drills separate counts_as_real=false, external feedback 0, normative activation false, baseline bytes unmodified; 6 snippet metadata mismatch warnings disclosed.",
+      "id": "M05_governance_provenance",
+      "ok": true
+    },
+    {
+      "detail": "S3 global pass false, CG-19 absent, Track3 consumption closure not all green; Card18 0/9 met, 9 blockers; no other-track evidence fabricated; Card16 16 rows, Card18 9 gates, Card25 provisional (original UNLOCATED). Minor ambiguity: S3 owner_acceptance field unqualified (m-01).",
+      "id": "M06_s3_card18_writeback",
+      "ok": true
+    },
+    {
+      "detail": "16 residuals with all four fields (impact_ceiling, event_and_deadline, owner_ticket, compensation); R-T3-02 UNKNOWN investigated; R-T3-04 channel/first batch; R-T3-05B kit/request pack with off_disk_copy_completed=false; authority registry matches actual baseline manifest/pack/owner receipt, stale baseline status bytes untouched; query CLI status/concept/conflict works.",
+      "id": "M07_residuals_authority",
+      "ok": true
+    },
+    {
+      "detail": "EXIT-GATE/TASKS/docs explicitly keep second-seat, seal/readback/restore, closing shared append and owner acceptance pending; no fake completion claim. M09 opening shared receipt append (line 153) is already valid (prefix unchanged, event digest valid), closing append remains pending; docs at manifest snapshot still say opening=false (captured in B-01).",
+      "id": "M08_M09_M10_pending_finalization",
+      "ok": true
+    },
+    {
+      "detail": "Recomputed baseline-v1.1 17-file pack digest 80472a... and baseline-v1 16-file pack digest 739405... unchanged; 33 start-snapshot key files unchanged except allowed shared receipt; 14 pins + 11 extra pins all current hashes match. No S3 global pass, Gen2, enforce, SUNF assembly, public release, off-disk completion, or baseline byte modification claimed. Card54 live source drifted 6/14 outside this ticket and is disclosed.",
+      "id": "F-02_forbidden_writes_and_claims",
+      "ok": true
+    },
+    {
+      "detail": "Activation BF-01..03 and conflict 30-sample findings are honestly integrated in activation-item-verdicts/S3/repair queue/residuals. Truth MF-01/MF-03 are reflected (layer split, CF-04 strict fail); MF-02 is only partly reflected because the claimed full-TSV anchor text is actually blank (B-02).",
+      "id": "F-03_independent_reviews_integrated",
+      "ok": false
+    },
+    {
+      "detail": "Answer key sha256 8dcb0e21289346870422df1db803d3452597029b6630e10a0581c899a31f85e6 matches score summary/errata/seal receipt; questions sha256 b3d92418e0e30a5abbccfbed3d8f1829642aa56e6ac69d2f53debe300ac6c7cb matches seal receipt; sealed_answer_key_bytes_modified=false; v1 scores preserved alongside v2 errata; retrieval failures separated from misanswers.",
+      "id": "F-04_blind_seal_errata",
+      "ok": true
+    },
+    {
+      "detail": "CHANNEL/first-batch/flywheel/drills clearly separate REAL vs DRILL_NOT_REAL; first batch 24 all applied_to_baseline/normative_activation false; drills 9/9 counts_as_real=false; external feedback 0.",
+      "id": "F-05_provenance_real_vs_drill",
+      "ok": true
+    },
+    {
+      "detail": "All 9 checked JSON self-digests recompute exactly; manifest self-digest recomputes to sha256:7e87a25b9a240651bd601de574c4f3db033366e080636784ca50cf8fb749d0ab.",
+      "id": "F-06_json_digest_integrity",
+      "ok": true
+    },
+    {
+      "detail": "Opening shared append line 153: prefix 204820 bytes sha256 matches, line count 153, event digest and prior digest chain valid. Closing append not executed; docs remain at manifest-state pending (subject drift B-01).",
+      "id": "F-07_shared_receipt_mechanics",
+      "ok": true
+    }
+  ],
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "finalization_readiness": "NOT_READY_FOR_SEAL_OR_FINALIZATION until B-01 (re-freeze/re-manifest the complete subject) and B-02 (correct truth-audit full-anchor storage claim/evidence) are resolved; second-seat finalization, seal/readback/restore, closing shared-receipt append, and Owner acceptance remain pending and are not claimed passed.",
+  "findings_ref": [
+    "second-seat/REVIEW-SUBJECT-MANIFEST.json",
+    "evidence/truth-layer-audit/306-source-anchor-audit.json",
+    "evidence/truth-layer-audit/306-full-anchor-audit.tsv",
+    "evidence/truth-layer-audit/306-sample-n60.tsv",
+    "evidence/workorders/frozen-corpus-manifest.json",
+    "state/shared-receipt/opening-append.json",
+    "scripts/t3ba_09_finalize_docs.py"
+  ],
+  "generated_at_utc": "2026-12-29T14:32:17Z",
+  "major_count": 1,
+  "major_findings": [
+    {
+      "detail": "BF-01 已指出原始重放需由 09_drift_enforcement.py 重建 101 注入，raw 結果 74/83、18 GOOD 被擋 17、未預濾 clean 為 4/348。上述問題雖已在 activation audit、repair queue RQ-T3BA-12 與 residual ledger 揭露，因此不另判隱匿；但 frozen-corpus-manifest 本身仍保留過時且不精確的 corpus 定性，M04 的 frozen real corpus 不能當作未加限定的通過。",
+      "evidence_refs": [
+        "evidence/workorders/frozen-corpus-manifest.json",
+        "evidence/workorders/workorder-compliance-replay.json",
+        "evidence/activation-reconcile/agent-activation-audit.json",
+        "evidence/workorders/REPAIR-QUEUE.tsv"
+      ],
+      "id": "M-01",
+      "severity": "MAJOR",
+      "summary": "frozen-corpus-manifest 將 drift-enforcement.json 標為 83 筆『real baseline-v1.1 drift-enforcement injection corpus』，但該 JSON 是 101 筆 injection 結果／違規 detail，並未保存原始注入全文；clean control 344 仍是在排除 4 條會被誤擋的否定式規範列後形成，卻仍宣稱 no_self_selected_soft_corpus=true，M04 note 也只寫 frozen real corpus。",
+      "title": "frozen-corpus-manifest 對 bad/clean corpus 的描述失真且未隨 BF-01 更新"
+    }
+  ],
+  "minor_count": 3,
+  "minor_findings": [
+    {
+      "evidence_refs": [
+        "evidence/s3/S3-TRACK3-CELL-REFRESH.json",
+        "evidence/s3/S3-TRACK3-CELL-REFRESH.md",
+        "EXIT-GATE.json",
+        "ACCEPTANCE-CARD.md"
+      ],
+      "id": "m-01",
+      "severity": "MINOR",
+      "summary": "S3-TRACK3-CELL-REFRESH.json 頂層 owner_acceptance='ACCEPTED'、S3 md 寫 Owner acceptance ACCEPTED，但本票 EXIT-GATE/ACCEPTANCE-CARD 為 owner_acceptance=PENDING_OWNER；此欄位實指 baseline-v1.1 已接受，未加限定易被誤讀。",
+      "title": "S3-TRACK3-CELL-REFRESH 的 owner_acceptance 欄位未標明是 baseline-v1.1 而非本票"
+    },
+    {
+      "evidence_refs": [
+        "evidence/activation-reconcile/activation-item-verdicts.json",
+        "evidence/activation-reconcile/blind-answer-reconcile.json"
+      ],
+      "id": "m-02",
+      "severity": "MINOR",
+      "summary": "details 對 agent_activation_audit/citation_gate 等填檔案 sha256，但 blind_answer/consumer_pack 填內部 JSON digest（例如 blind_answer=sha256:1357...，實際檔案 sha 為 f0a9...），且部分值無 sha256: 前綴，降低可審核性。",
+      "title": "activation-item-verdicts.details 混用檔案 SHA 與 JSON 內部 digest"
+    },
+    {
+      "evidence_refs": [
+        "EXIT-GATE.json",
+        "TASKS.tsv",
+        "evidence/activation-reconcile/activation-item-verdicts.json"
+      ],
+      "id": "m-03",
+      "severity": "MINOR",
+      "summary": "activation-item-verdicts 的 citation gate、false-negative batch2、conflict round2 已正確標 DOWNGRADED_*_REDO_REQUIRED，但 EXIT-GATE M02 仍用含 PASS 的狀態字串、TASKS T3BA-02 為 DONE；雖註解已寫 REDO_REQUIRED，仍應更明確區分『核銷完成』與『證據通過』。",
+      "title": "M02 PASS_AS_RECONCILIATION_WITH_DOWNGRADES 與 TASKS DONE 的措辭有被誤讀成證據 PASS 的風險"
+    }
+  ],
+  "reviewed_subject_digest": "sha256:7e87a25b9a240651bd601de574c4f3db033366e080636784ca50cf8fb749d0ab",
+  "reviewer": "fresh-context second seat",
+  "round": 1,
+  "same_model_bounded": true,
+  "sampled_recomputations": [
+    {
+      "kind": "file_sha256",
+      "manifest_sha256": "1a0eb5f5e7a3e33f285b848ff5c928a4c61187fa586986dbc4884e023f121a89",
+      "match": true,
+      "path": "MUST-PASS-FREEZE.json",
+      "recomputed_sha256": "1a0eb5f5e7a3e33f285b848ff5c928a4c61187fa586986dbc4884e023f121a89"
+    },
+    {
+      "kind": "file_sha256",
+      "manifest_sha256": "608cb841215d51079d851ff4d3a583b12023e67ebb16fd05e7923462809073ca",
+      "match": true,
+      "path": "ACCEPTANCE-CARD.md",
+      "recomputed_sha256": "608cb841215d51079d851ff4d3a583b12023e67ebb16fd05e7923462809073ca"
+    },
+    {
+      "kind": "file_sha256",
+      "manifest_sha256": "50f8f3b3036e09c862fb7f58d8aa5043f2fccd70a53d0393d439357c6647789c",
+      "match": true,
+      "path": "EXIT-GATE.json",
+      "recomputed_sha256": "50f8f3b3036e09c862fb7f58d8aa5043f2fccd70a53d0393d439357c6647789c"
+    },
+    {
+      "kind": "file_sha256",
+      "manifest_sha256": "57dd7a0e0cb23211b34179b1a96a433a503ff7ce5caa6715b68d7af47822cf0a",
+      "match": true,
+      "path": "evidence/truth-layer-audit/306-source-anchor-audit.json",
+      "recomputed_sha256": "57dd7a0e0cb23211b34179b1a96a433a503ff7ce5caa6715b68d7af47822cf0a"
+    },
+    {
+      "kind": "file_sha256",
+      "manifest_sha256": "744ca90b82272efad7c4e494d92af5a94b21600078df172a4b74afe7467e7295",
+      "match": true,
+      "path": "evidence/truth-layer-audit/21-conflicts-audit.json",
+      "recomputed_sha256": "744ca90b82272efad7c4e494d92af5a94b21600078df172a4b74afe7467e7295"
+    },
+    {
+      "kind": "file_sha256",
+      "manifest_sha256": "770ab99446d74d15958d297ee8e293fa0d734ce85f9da2cdeab312d5c2852420",
+      "match": true,
+      "path": "evidence/truth-layer-audit/card54-snapshot-freeze.json",
+      "recomputed_sha256": "770ab99446d74d15958d297ee8e293fa0d734ce85f9da2cdeab312d5c2852420"
+    },
+    {
+      "kind": "file_sha256",
+      "manifest_sha256": "7a3e1f64a9ee02d92b9ba17abf839ffb2271b8c53c7237aca2ea6b8468991dc4",
+      "match": true,
+      "path": "evidence/activation-reconcile/activation-item-verdicts.json",
+      "recomputed_sha256": "7a3e1f64a9ee02d92b9ba17abf839ffb2271b8c53c7237aca2ea6b8468991dc4"
+    },
+    {
+      "kind": "file_sha256",
+      "manifest_sha256": "8dcb0e21289346870422df1db803d3452597029b6630e10a0581c899a31f85e6",
+      "match": true,
+      "path": "evidence/blind-consumer/ANSWER-KEY-SEALED.json",
+      "recomputed_sha256": "8dcb0e21289346870422df1db803d3452597029b6630e10a0581c899a31f85e6"
+    },
+    {
+      "kind": "file_sha256",
+      "manifest_sha256": "56f10785771811f268c1aff7bf4126fc09c206f508dc94257e0882ae82218794",
+      "match": true,
+      "path": "evidence/blind-consumer/score-summary-v2.json",
+      "recomputed_sha256": "56f10785771811f268c1aff7bf4126fc09c206f508dc94257e0882ae82218794"
+    },
+    {
+      "kind": "file_sha256",
+      "manifest_sha256": "0bd281d6200bbf89a37e3376ee4344ae2f7d292b4819bb1c4ffbb224d141800b",
+      "match": true,
+      "path": "evidence/governance/provenance-upgrade/CHANNEL.json",
+      "recomputed_sha256": "0bd281d6200bbf89a37e3376ee4344ae2f7d292b4819bb1c4ffbb224d141800b"
+    },
+    {
+      "kind": "file_sha256",
+      "manifest_sha256": "bc72a4a37d66031e594a520875434cb467fb34766d377034527c62fe5b708a56",
+      "match": true,
+      "path": "evidence/s3/CARD18-NINE-GATE-WRITEBACK.json",
+      "recomputed_sha256": "bc72a4a37d66031e594a520875434cb467fb34766d377034527c62fe5b708a56"
+    },
+    {
+      "kind": "file_sha256",
+      "manifest_sha256": "b44729fc87e5635b275784f23fc853d4aad86bd08123a6fdfb34a13872606468",
+      "match": true,
+      "path": "evidence/residuals/residual-ledger.json",
+      "recomputed_sha256": "b44729fc87e5635b275784f23fc853d4aad86bd08123a6fdfb34a13872606468"
+    },
+    {
+      "kind": "file_sha256",
+      "manifest_sha256": "909e4ab3737b230ebb828be69c8e41cd373209f7c195592bee74f8d2b1f3fcca",
+      "match": true,
+      "path": "evidence/acceptance/ACCEPTANCE-STATUS-REGISTER.json",
+      "recomputed_sha256": "909e4ab3737b230ebb828be69c8e41cd373209f7c195592bee74f8d2b1f3fcca"
+    },
+    {
+      "kind": "file_sha256",
+      "manifest_sha256": "67d5f9afe60e5bbf5c5960baa482486261334914791a8fe711f8d0a3ff771cfa",
+      "match": true,
+      "path": "evidence/workorders/REPAIR-QUEUE.tsv",
+      "recomputed_sha256": "67d5f9afe60e5bbf5c5960baa482486261334914791a8fe711f8d0a3ff771cfa"
+    },
+    {
+      "kind": "file_sha256",
+      "manifest_sha256": "290948eae85c37ef62d769bc1c1c68030d273d15fc29fa1d69a48de4d391568b",
+      "match": false,
+      "path": "scripts/t3ba_09_finalize_docs.py",
+      "recomputed_sha256": "94273751562b8694a248a1a745940e744415e0577df42281f7a0b222a592be87"
+    },
+    {
+      "declared_digest": "sha256:9a4b2f06305841dc6df8db06d1ce865ab8381b5e9eaac921b9c36aa9bbe4f9f1",
+      "kind": "json_self_digest",
+      "match": true,
+      "path": "EXIT-GATE.json",
+      "recomputed_digest": "sha256:9a4b2f06305841dc6df8db06d1ce865ab8381b5e9eaac921b9c36aa9bbe4f9f1"
+    },
+    {
+      "declared_digest": "sha256:df20bd025c5c120466978b92427f0839131b63bdf7b56fe0381ae36400e04d4f",
+      "kind": "json_self_digest",
+      "match": true,
+      "path": "evidence/truth-layer-audit/306-source-anchor-audit.json",
+      "recomputed_digest": "sha256:df20bd025c5c120466978b92427f0839131b63bdf7b56fe0381ae36400e04d4f"
+    },
+    {
+      "declared_digest": "sha256:2b470d072728b808548a22b7a698a37de0ba5804b1afc2dbd4d253491e40e485",
+      "kind": "json_self_digest",
+      "match": true,
+      "path": "evidence/truth-layer-audit/21-conflicts-audit.json",
+      "recomputed_digest": "sha256:2b470d072728b808548a22b7a698a37de0ba5804b1afc2dbd4d253491e40e485"
+    },
+    {
+      "declared_digest": "sha256:21962f8af991455c3e7896474c16e4fd51e953714664e151b62c0cdbc8e3faf0",
+      "kind": "json_self_digest",
+      "match": true,
+      "path": "evidence/activation-reconcile/activation-item-verdicts.json",
+      "recomputed_digest": "sha256:21962f8af991455c3e7896474c16e4fd51e953714664e151b62c0cdbc8e3faf0"
+    },
+    {
+      "declared_digest": "sha256:dd7c3960c5209365e3a69f3ef1e838d6832aa25ea48928ccf304caac2f8361b9",
+      "kind": "json_self_digest",
+      "match": true,
+      "path": "evidence/blind-consumer/score-summary-v2.json",
+      "recomputed_digest": "sha256:dd7c3960c5209365e3a69f3ef1e838d6832aa25ea48928ccf304caac2f8361b9"
+    },
+    {
+      "declared_digest": "sha256:70be3fa89d1da6f1bba3442011fa58b2419353867005253676f1b0c977eab6d3",
+      "kind": "json_self_digest",
+      "match": true,
+      "path": "evidence/governance/provenance-upgrade/CHANNEL.json",
+      "recomputed_digest": "sha256:70be3fa89d1da6f1bba3442011fa58b2419353867005253676f1b0c977eab6d3"
+    },
+    {
+      "declared_digest": "sha256:4a6b7ebd54b71bdfb3cbdf9f1a20b035663e8c3e81afd0502fab2b1a09e0c8da",
+      "kind": "json_self_digest",
+      "match": true,
+      "path": "evidence/s3/CARD18-NINE-GATE-WRITEBACK.json",
+      "recomputed_digest": "sha256:4a6b7ebd54b71bdfb3cbdf9f1a20b035663e8c3e81afd0502fab2b1a09e0c8da"
+    },
+    {
+      "declared_digest": "sha256:3577cad30fff4353574026c8102034003c7b0b667d6912ccf186f2638e022cdc",
+      "kind": "json_self_digest",
+      "match": true,
+      "path": "evidence/residuals/residual-ledger.json",
+      "recomputed_digest": "sha256:3577cad30fff4353574026c8102034003c7b0b667d6912ccf186f2638e022cdc"
+    },
+    {
+      "declared_digest": "sha256:c7dd742f7ee7c31a531d648c812e88a2458faa4bc312c1e6fe7b0182176b6b7a",
+      "kind": "json_self_digest",
+      "match": true,
+      "path": "evidence/acceptance/ACCEPTANCE-STATUS-REGISTER.json",
+      "recomputed_digest": "sha256:c7dd742f7ee7c31a531d648c812e88a2458faa4bc312c1e6fe7b0182176b6b7a"
+    }
+  ],
+  "schema": "T3BA-SECOND-SEAT-VERDICT/1",
+  "verdict": "FAIL"
+}

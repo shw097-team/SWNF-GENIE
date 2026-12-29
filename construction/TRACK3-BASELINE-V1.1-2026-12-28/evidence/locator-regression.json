@@ -1,0 +1,10 @@
+{
+  "schema": "SWNF-T3-V11-LOCATOR-REGRESSION/1",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "checked": 306,
+  "failed": 0,
+  "ok": true,
+  "basis": "evidence/name-dynamics.json (computed from raw files; no hardcoded pass)",
+  "rule": "file exists; sha matches; line>0; snippet exact substring; name/alias or definition token support; name continuity explicit",
+  "failures": []
+}

@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "board/nine_dim_baseline/v1",
+  "title": "Nine-dimension baseline check v1",
+  "type": "object",
+  "required": [
+    "result",
+    "dimensions"
+  ],
+  "properties": {
+    "result": {
+      "enum": [
+        "PASS",
+        "FAIL"
+      ]
+    },
+    "claim_ceiling": {
+      "type": "string"
+    },
+    "host_authenticity_verified": {
+      "type": "boolean"
+    },
+    "dimensions": {
+      "type": "array",
+      "minItems": 9,
+      "items": {
+        "type": "object",
+        "required": [
+          "dim_id",
+          "dimension",
+          "anchors",
+          "verdict"
+        ],
+        "properties": {
+          "dim_id": {
+            "enum": [
+              "R1",
+              "R2",
+              "R3",
+              "R4",
+              "R5",
+              "R6",
+              "R7",
+              "R8",
+              "R9"
+            ]
+          },
+          "dimension": {
+            "type": "string"
+          },
+          "anchors": {
+            "type": "string",
+            "minLength": 1
+          },
+          "verdict": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "schema": "TRACK1-S2-NATIVE-GOAL-RECEIPT/1",
+  "source": "codex_native_goals_create_goal",
+  "captured_at_utc": "2026-12-29T10:04:42Z",
+  "ticket_id": "TRACK1-DAEMON-S2-2026-12-29",
+  "goal": {
+    "threadId": "01a2c13c-39a1-7963-abe7-acf9ef996721",
+    "objective": "執行 AES【卡31】傳令員段2最大範圍：完成 S2-01 至 S2-05、常設監督、段3預建、自動啟用閘與故障注入、第二席獨立審查、封存讀回還原與 HANDOFF；以真實驗證證據結案，無未驗證/殘餘出口，真派工僅依事前判準自動窄切片首啟，段3接管待 Owner 授權。",
+    "status": "active",
+    "tokensUsed": 0,
+    "timeUsedSeconds": 0,
+    "createdAt": 1798538290,
+    "updatedAt": 1798538290
+  },
+  "remainingTokens": null,
+  "completionBudgetReport": null,
+  "token_budget_cleared": true,
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "host_authenticity_verified": false
+}

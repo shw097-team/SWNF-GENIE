@@ -1,0 +1,42 @@
+{
+  "schema": "SWNF-T3-V11-SOURCE-ACL/1",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "generated_at_utc": "2026-12-29T00:09:26Z",
+  "source_root": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\資料庫\\SWNF資料庫",
+  "acl_method": "PowerShell/.NET FileSystemAccessRule: Deny S-1-5-11 WriteData+AppendData+WriteExtendedAttributes+WriteAttributes+Delete+DeleteSubdirectoriesAndFiles, ContainerInherit+ObjectInherit (read retained)",
+  "acl_after_contains_deny": true,
+  "child_inherits_deny": true,
+  "write_probes": [
+    {
+      "label": "SOURCE_ROOT_DIR",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\資料庫\\SWNF資料庫",
+      "opened_for_write": false,
+      "last_error": 5,
+      "write_denied": true
+    },
+    {
+      "label": "SAMPLE_FILE",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\資料庫\\SWNF資料庫/SWNF/SWNF VAGF／QSRF/SWNF VAGF／QSRF_討論.md",
+      "opened_for_write": false,
+      "last_error": 5,
+      "write_denied": true
+    }
+  ],
+  "write_denied_all": true,
+  "source_files_rehashed": 5985,
+  "source_hash_mismatches": 0,
+  "bytes_total": 757694770,
+  "tree_digest_expected": "sha256:9d5201473d62d5a556c7d5fe83b93d709e0b18437af8dd19203746febeec5adb",
+  "tree_digest_recomputed": "sha256:9d5201473d62d5a556c7d5fe83b93d709e0b18437af8dd19203746febeec5adb",
+  "source_mutated": false,
+  "off_disk_second_copy": {
+    "decision": "NOT_DONE_EXPLICIT_TRADEOFF",
+    "reason": "無已授權的異碟可寫根；寫入 D:/G: 會越出本票 workspace 邊界並新增 custody 面；依 Owner 指示不做則以殘餘四欄位續列，不宣稱封存完備。",
+    "residual_id": "R-T3-05B",
+    "impact_ceiling": "5,985 files / 933 dirs / 757,694,770 bytes；單碟受損時無異地副本",
+    "trigger": "Owner 提供授權異碟目標或單碟故障/遷移前",
+    "owner_ticket": "T3V11-SEAL-OFFDISK-01",
+    "compensation": "源礦已做 ACL Write/Delete Deny＋逐檔 sha256＋tree_digest；v1.1 本地 bare 封存讀回列為第二席過門後執行（PENDING，不在本檔宣稱完成）；不含異碟冗餘"
+  },
+  "ok": true
+}

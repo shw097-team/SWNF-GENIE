@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "criterion": "連續兩批切塊無新主張類型",
+  "batches": [
+    {
+      "batch": "BATCH-A-DISCUSSION-1",
+      "lanes": [
+        "D12",
+        "D03",
+        "D04"
+      ],
+      "claims": 217,
+      "claim_types": [
+        "BOUNDARY",
+        "CAPABILITY",
+        "CONFLICT",
+        "FUNCTION",
+        "GOAL",
+        "GOVERNANCE",
+        "INTENT",
+        "METRIC",
+        "PAIN",
+        "POSITION",
+        "REQUIREMENT",
+        "TECH",
+        "USER",
+        "UX",
+        "WORKFLOW"
+      ],
+      "new_claim_types": [
+        "BOUNDARY",
+        "CAPABILITY",
+        "CONFLICT",
+        "FUNCTION",
+        "GOAL",
+        "GOVERNANCE",
+        "INTENT",
+        "METRIC",
+        "PAIN",
+        "POSITION",
+        "REQUIREMENT",
+        "TECH",
+        "USER",
+        "UX",
+        "WORKFLOW"
+      ],
+      "cumulative_type_count": 15
+    },
+    {
+      "batch": "BATCH-B-DISCUSSION-2",
+      "lanes": [
+        "D56",
+        "D78"
+      ],
+      "claims": 478,
+      "claim_types": [
+        "BOUNDARY",
+        "CAPABILITY",
+        "CONFLICT",
+        "FUNCTION",
+        "GOAL",
+        "GOVERNANCE",
+        "INTENT",
+        "METRIC",
+        "OTHER",
+        "PAIN",
+        "POSITION",
+        "REQUIREMENT",
+        "TECH",
+        "USER",
+        "UX",
+        "WORKFLOW"
+      ],
+      "new_claim_types": [
+        "OTHER"
+      ],
+      "cumulative_type_count": 16
+    },
+    {
+      "batch": "BATCH-C-AES-1",
+      "lanes": [
+        "A12",
+        "A34"
+      ],
+      "claims": 1037,
+      "claim_types": [
+        "BOUNDARY",
+        "CAPABILITY",
+        "CONFLICT",
+        "FUNCTION",
+        "GOAL",
+        "GOVERNANCE",
+        "INTENT",
+        "METRIC",
+        "PAIN",
+        "POSITION",
+        "REQUIREMENT",
+        "TECH",
+        "USER",
+        "UX",
+        "WORKFLOW"
+      ],
+      "new_claim_types": [],
+      "cumulative_type_count": 16
+    },
+    {
+      "batch": "BATCH-D-AES-2",
+      "lanes": [
+        "A05",
+        "A06"
+      ],
+      "claims": 97,
+      "claim_types": [
+        "BOUNDARY",
+        "CAPABILITY",
+        "CONFLICT",
+        "GOAL",
+        "GOVERNANCE",
+        "INTENT",
+        "METRIC",
+        "OTHER",
+        "PAIN",
+        "POSITION",
+        "REQUIREMENT",
+        "TECH",
+        "USER",
+        "UX",
+        "WORKFLOW"
+      ],
+      "new_claim_types": [],
+      "cumulative_type_count": 16
+    },
+    {
+      "batch": "BATCH-E-BLUEPRINT",
+      "lanes": [
+        "B12"
+      ],
+      "claims": 109,
+      "claim_types": [
+        "BOUNDARY",
+        "CAPABILITY",
+        "CONFLICT",
+        "FUNCTION",
+        "GOAL",
+        "GOVERNANCE",
+        "INTENT",
+        "PAIN",
+        "POSITION",
+        "REQUIREMENT",
+        "TECH",
+        "UX"
+      ],
+      "new_claim_types": [],
+      "cumulative_type_count": 16
+    }
+  ],
+  "last_two_batches_new_claim_types": 0,
+  "saturated": true,
+  "stop_rule": "本票完成全礦 100% 切塊；若未來擴抽，遇連續兩批無新類型才可停抽。"
+}

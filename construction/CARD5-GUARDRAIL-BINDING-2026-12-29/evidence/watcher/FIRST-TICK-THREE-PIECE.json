@@ -1,0 +1,407 @@
+{
+  "captured_at_utc": "2026-12-29T10:43:48Z",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "deadman_heartbeat": {
+    "as_of_utc": "2026-12-29T10:42:48Z",
+    "bell": false,
+    "checks": {
+      "W-CARD18-PROPOSAL-DAILY": {
+        "age_seconds": 50.934665,
+        "fresh": true,
+        "grace_seconds": 300,
+        "last_heartbeat_utc": "2026-12-29T10:41:58Z",
+        "max_age_seconds": 108000,
+        "reason": "FRESH",
+        "trigger_source": "scheduled",
+        "watcher_id": "W-CARD18-PROPOSAL-DAILY"
+      },
+      "W-EXPIRY-DAILY": {
+        "age_seconds": 21.934665,
+        "fresh": true,
+        "grace_seconds": 300,
+        "last_heartbeat_utc": "2026-12-29T10:42:27Z",
+        "max_age_seconds": 108000,
+        "reason": "FRESH",
+        "trigger_source": "scheduled",
+        "watcher_id": "W-EXPIRY-DAILY"
+      },
+      "W-SOAK-C5-3H": {
+        "age_seconds": 55.934665,
+        "fresh": true,
+        "grace_seconds": 120,
+        "last_heartbeat_utc": "2026-12-29T10:41:53Z",
+        "max_age_seconds": 14400,
+        "reason": "FRESH",
+        "trigger_source": "scheduled",
+        "watcher_id": "W-SOAK-C5-3H"
+      }
+    },
+    "claim_ceiling": "TEST_ENV_ONLY",
+    "criterion_digest": "sha256:1726e63dadeba6e75823f75317bda81d24a0575775cb4c6f33a9b4bfeee16507",
+    "criterion_revision": "CARD5-GATE-v2.0-FINAL-2026-12-29T17:38+08",
+    "denominator_current": 116,
+    "denominator_target": 300,
+    "failures": [],
+    "heartbeat_at_utc": "2026-12-29T10:42:48Z",
+    "heartbeat_digest": "sha256:90cc2af7e7b5e83e7c78ce0c24d1aa302677aed3e50d3b9d6fb249e9032f6940",
+    "input_snapshot_hash": "sha256:3e5674e2238fb76e0ed5b9d379f7a48fce0dd9a0ad9da6647f3de98cda57a4c2",
+    "kind": "CARD5_WATCHER_HEARTBEAT",
+    "pid": 45224,
+    "scheduler_kind": "WINDOWS_TASK_SCHEDULER",
+    "scheduler_task": "SWNF-CARD5-W-DEADMAN",
+    "schema": "CARD5_DEADMAN_HEARTBEAT/1",
+    "status": "OK",
+    "subject_digest": "sha256:8ac7523580a7201a72c79c9095ba105ae9e8ca4eeaf1cee2e343c202684c6f0e",
+    "trigger_source": "scheduled",
+    "watcher_id": "W-DEADMAN",
+    "work_performed": true
+  },
+  "deadman_ok": true,
+  "digest": "sha256:88c7bf34de6c678dbe22c4ed9d62b13a9c85dc4a9d82e2abcf987bfb9a17e410",
+  "global_scheduler_stdout_stderr": "",
+  "ok": true,
+  "os_reboot_not_performed_honest_limit": true,
+  "peer_health_ok": true,
+  "scheduler": "WINDOWS_TASK_SCHEDULER",
+  "schema": "CARD5_WATCHER_FIRST_TICK_THREE_PIECE/1",
+  "shared_automation_single_point_disposition": "Three watcher tasks + W-DEADMAN are distinct scheduled jobs; Card30 does not use BOARD shared f3bd077c.",
+  "task_names_distinct": true,
+  "three_piece_definition": [
+    "scheduler_registration_evidence",
+    "consecutive trigger_source=scheduled ticks",
+    "restart persistence"
+  ],
+  "ticket_id": "CARD5-GUARDRAIL-BINDING-2026-12-29-01",
+  "watchers": {
+    "W-CARD18-PROPOSAL-DAILY": {
+      "consecutive_scheduled_ticks": [
+        {
+          "criterion_digest": "sha256:1726e63dadeba6e75823f75317bda81d24a0575775cb4c6f33a9b4bfeee16507",
+          "denominator_current": 116,
+          "heartbeat_at_utc": "2026-12-29T10:39:57Z",
+          "heartbeat_digest": "sha256:cfcd61d69262299043c08d47233045f331b482c1f40d993ccfbf93b2be2d691e",
+          "heartbeat_id": "HB-DED5550AB6134B4B",
+          "pid": 47660,
+          "scheduler_task": "SWNF-CARD5-W-CARD18-PROPOSAL-DAILY",
+          "status": "OK",
+          "subject_digest": "sha256:8ac7523580a7201a72c79c9095ba105ae9e8ca4eeaf1cee2e343c202684c6f0e",
+          "trigger_source": "scheduled",
+          "work_performed": true
+        },
+        {
+          "criterion_digest": "sha256:1726e63dadeba6e75823f75317bda81d24a0575775cb4c6f33a9b4bfeee16507",
+          "denominator_current": 116,
+          "heartbeat_at_utc": "2026-12-29T10:40:58Z",
+          "heartbeat_digest": "sha256:38810a714437e128971252685275793fe8c51ff001acb67ffa540808053234d1",
+          "heartbeat_id": "HB-E8962014A0AD75F4",
+          "pid": 40480,
+          "scheduler_task": "SWNF-CARD5-W-CARD18-PROPOSAL-DAILY",
+          "status": "OK",
+          "subject_digest": "sha256:8ac7523580a7201a72c79c9095ba105ae9e8ca4eeaf1cee2e343c202684c6f0e",
+          "trigger_source": "scheduled",
+          "work_performed": true
+        },
+        {
+          "criterion_digest": "sha256:1726e63dadeba6e75823f75317bda81d24a0575775cb4c6f33a9b4bfeee16507",
+          "denominator_current": 116,
+          "heartbeat_at_utc": "2026-12-29T10:41:58Z",
+          "heartbeat_digest": "sha256:1befe70b2925e9cfe99ea3e293505fcd2b5c965b0cbac1ce43c0b2279d37e2ac",
+          "heartbeat_id": "HB-0E907B0B9221208A",
+          "pid": 47412,
+          "scheduler_task": "SWNF-CARD5-W-CARD18-PROPOSAL-DAILY",
+          "status": "OK",
+          "subject_digest": "sha256:8ac7523580a7201a72c79c9095ba105ae9e8ca4eeaf1cee2e343c202684c6f0e",
+          "trigger_source": "scheduled",
+          "work_performed": true
+        },
+        {
+          "criterion_digest": "sha256:1726e63dadeba6e75823f75317bda81d24a0575775cb4c6f33a9b4bfeee16507",
+          "denominator_current": 116,
+          "heartbeat_at_utc": "2026-12-29T10:42:58Z",
+          "heartbeat_digest": "sha256:beb2bd2556bad51359542f4a1be2579c21c4a7cf6ad9ec31c8bec31587a132ff",
+          "heartbeat_id": "HB-E268D29D9A55D5FA",
+          "pid": 9028,
+          "scheduler_task": "SWNF-CARD5-W-CARD18-PROPOSAL-DAILY",
+          "status": "OK",
+          "subject_digest": "sha256:8ac7523580a7201a72c79c9095ba105ae9e8ca4eeaf1cee2e343c202684c6f0e",
+          "trigger_source": "scheduled",
+          "work_performed": true
+        }
+      ],
+      "consecutive_scheduled_ticks_ok": true,
+      "distinct_scheduled_pids": [
+        "40480",
+        "47412",
+        "47660",
+        "9028"
+      ],
+      "ok": true,
+      "restart_persistence": {
+        "ok": true,
+        "scheduler_registration_persisted_after_ticks": true,
+        "scope": "WATCHER_PROCESS_RESTART_PER_SCHEDULED_TICK + SCHEDULER_REGISTRATION_READBACK; OS_REBOOT_NOT_PERFORMED",
+        "separate_process_pid_per_scheduled_tick": true
+      },
+      "scheduled_tick_count": 4,
+      "scheduler_registration_evidence": {
+        "scheduler": "WINDOWS_TASK_SCHEDULER",
+        "task_info": {
+          "last_run_time": "2026-12-29T10:42:57Z",
+          "last_task_result": 0,
+          "next_run_time": "2026-12-29T10:43:56Z",
+          "number_of_missed_runs": 0,
+          "state": "Ready",
+          "task_name": "SWNF-CARD5-W-CARD18-PROPOSAL-DAILY"
+        },
+        "task_xml_exists": true,
+        "task_xml_path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\CARD5-GUARDRAIL-BINDING-2026-12-29\\monitoring\\scheduler-evidence\\SWNF-CARD5-W-CARD18-PROPOSAL-DAILY.proof.xml",
+        "task_xml_sha256": "6a74e28afb02b4623a60f1f2b554c18e9f487ca605531e1eb34584fa8729fbf8"
+      },
+      "task_name": "SWNF-CARD5-W-CARD18-PROPOSAL-DAILY"
+    },
+    "W-DEADMAN": {
+      "consecutive_scheduled_ticks": [
+        {
+          "criterion_digest": "sha256:1726e63dadeba6e75823f75317bda81d24a0575775cb4c6f33a9b4bfeee16507",
+          "denominator_current": 116,
+          "heartbeat_at_utc": "2026-12-29T10:41:49Z",
+          "heartbeat_digest": "sha256:619e1f401fbddd06e968e0e70d384c7ebbed44266dae63259104f3555ab09c45",
+          "heartbeat_id": null,
+          "pid": 48828,
+          "scheduler_task": "SWNF-CARD5-W-DEADMAN",
+          "status": "OK",
+          "subject_digest": "sha256:8ac7523580a7201a72c79c9095ba105ae9e8ca4eeaf1cee2e343c202684c6f0e",
+          "trigger_source": "scheduled",
+          "work_performed": true
+        },
+        {
+          "criterion_digest": "sha256:1726e63dadeba6e75823f75317bda81d24a0575775cb4c6f33a9b4bfeee16507",
+          "denominator_current": 116,
+          "heartbeat_at_utc": "2026-12-29T10:42:48Z",
+          "heartbeat_digest": "sha256:90cc2af7e7b5e83e7c78ce0c24d1aa302677aed3e50d3b9d6fb249e9032f6940",
+          "heartbeat_id": null,
+          "pid": 45224,
+          "scheduler_task": "SWNF-CARD5-W-DEADMAN",
+          "status": "OK",
+          "subject_digest": "sha256:8ac7523580a7201a72c79c9095ba105ae9e8ca4eeaf1cee2e343c202684c6f0e",
+          "trigger_source": "scheduled",
+          "work_performed": true
+        }
+      ],
+      "consecutive_scheduled_ticks_ok": true,
+      "distinct_scheduled_pids": [
+        "45224",
+        "48828"
+      ],
+      "ok": true,
+      "restart_persistence": {
+        "ok": true,
+        "scheduler_registration_persisted_after_ticks": true,
+        "scope": "WATCHER_PROCESS_RESTART_PER_SCHEDULED_TICK + SCHEDULER_REGISTRATION_READBACK; OS_REBOOT_NOT_PERFORMED",
+        "separate_process_pid_per_scheduled_tick": true
+      },
+      "scheduled_tick_count": 2,
+      "scheduler_registration_evidence": {
+        "scheduler": "WINDOWS_TASK_SCHEDULER",
+        "task_info": {
+          "last_run_time": "2026-12-29T10:43:47Z",
+          "last_task_result": 267009,
+          "next_run_time": "2026-12-29T10:44:46Z",
+          "number_of_missed_runs": 0,
+          "state": "Running",
+          "task_name": "SWNF-CARD5-W-DEADMAN"
+        },
+        "task_xml_exists": true,
+        "task_xml_path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\CARD5-GUARDRAIL-BINDING-2026-12-29\\monitoring\\scheduler-evidence\\SWNF-CARD5-W-DEADMAN.proof.xml",
+        "task_xml_sha256": "c9cf63f202599ee546c9dc4c05a90c1c366d2a34b1fcfc15d0f1e3b3e02b6b2c"
+      },
+      "task_name": "SWNF-CARD5-W-DEADMAN"
+    },
+    "W-EXPIRY-DAILY": {
+      "consecutive_scheduled_ticks": [
+        {
+          "criterion_digest": "sha256:1726e63dadeba6e75823f75317bda81d24a0575775cb4c6f33a9b4bfeee16507",
+          "denominator_current": 116,
+          "heartbeat_at_utc": "2026-12-29T10:40:27Z",
+          "heartbeat_digest": "sha256:1fa24f3ff2590620f778ac33ac99ed815f50c7685821816f09ebbaf9a4740692",
+          "heartbeat_id": "HB-801E6C4D485A9FD8",
+          "pid": 39136,
+          "scheduler_task": "SWNF-CARD5-W-EXPIRY-DAILY",
+          "status": "OK",
+          "subject_digest": "sha256:8ac7523580a7201a72c79c9095ba105ae9e8ca4eeaf1cee2e343c202684c6f0e",
+          "trigger_source": "scheduled",
+          "work_performed": true
+        },
+        {
+          "criterion_digest": "sha256:1726e63dadeba6e75823f75317bda81d24a0575775cb4c6f33a9b4bfeee16507",
+          "denominator_current": 116,
+          "heartbeat_at_utc": "2026-12-29T10:41:28Z",
+          "heartbeat_digest": "sha256:7a4effae06d88bd72d8e8d61d50ac21f525496e1df4f2e882c216a5a80f696ef",
+          "heartbeat_id": "HB-0F6DA90B4CDFF797",
+          "pid": 45436,
+          "scheduler_task": "SWNF-CARD5-W-EXPIRY-DAILY",
+          "status": "OK",
+          "subject_digest": "sha256:8ac7523580a7201a72c79c9095ba105ae9e8ca4eeaf1cee2e343c202684c6f0e",
+          "trigger_source": "scheduled",
+          "work_performed": true
+        },
+        {
+          "criterion_digest": "sha256:1726e63dadeba6e75823f75317bda81d24a0575775cb4c6f33a9b4bfeee16507",
+          "denominator_current": 116,
+          "heartbeat_at_utc": "2026-12-29T10:42:27Z",
+          "heartbeat_digest": "sha256:53ce927598ca3c86f8ec6031e2dcef2dd22425b9193f6d1d1c3b3db5c572f8cc",
+          "heartbeat_id": "HB-F00C9DA07523572B",
+          "pid": 48192,
+          "scheduler_task": "SWNF-CARD5-W-EXPIRY-DAILY",
+          "status": "OK",
+          "subject_digest": "sha256:8ac7523580a7201a72c79c9095ba105ae9e8ca4eeaf1cee2e343c202684c6f0e",
+          "trigger_source": "scheduled",
+          "work_performed": true
+        },
+        {
+          "criterion_digest": "sha256:1726e63dadeba6e75823f75317bda81d24a0575775cb4c6f33a9b4bfeee16507",
+          "denominator_current": 116,
+          "heartbeat_at_utc": "2026-12-29T10:43:29Z",
+          "heartbeat_digest": "sha256:82dbac205b49d4564960f9c5c4e8599c59a84ac8d00f64b4cf36158018510d81",
+          "heartbeat_id": "HB-F324D2135EA13653",
+          "pid": 31576,
+          "scheduler_task": "SWNF-CARD5-W-EXPIRY-DAILY",
+          "status": "OK",
+          "subject_digest": "sha256:8ac7523580a7201a72c79c9095ba105ae9e8ca4eeaf1cee2e343c202684c6f0e",
+          "trigger_source": "scheduled",
+          "work_performed": true
+        }
+      ],
+      "consecutive_scheduled_ticks_ok": true,
+      "distinct_scheduled_pids": [
+        "31576",
+        "39136",
+        "45436",
+        "48192"
+      ],
+      "ok": true,
+      "restart_persistence": {
+        "ok": true,
+        "scheduler_registration_persisted_after_ticks": true,
+        "scope": "WATCHER_PROCESS_RESTART_PER_SCHEDULED_TICK + SCHEDULER_REGISTRATION_READBACK; OS_REBOOT_NOT_PERFORMED",
+        "separate_process_pid_per_scheduled_tick": true
+      },
+      "scheduled_tick_count": 4,
+      "scheduler_registration_evidence": {
+        "scheduler": "WINDOWS_TASK_SCHEDULER",
+        "task_info": {
+          "last_run_time": "2026-12-29T10:43:27Z",
+          "last_task_result": 0,
+          "next_run_time": "2026-12-29T10:44:26Z",
+          "number_of_missed_runs": 0,
+          "state": "Ready",
+          "task_name": "SWNF-CARD5-W-EXPIRY-DAILY"
+        },
+        "task_xml_exists": true,
+        "task_xml_path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\CARD5-GUARDRAIL-BINDING-2026-12-29\\monitoring\\scheduler-evidence\\SWNF-CARD5-W-EXPIRY-DAILY.proof.xml",
+        "task_xml_sha256": "2bb12ff6cd222d4e514d698ced2dee6fb20dfe69aa2647523c83fbbb07d9b4c5"
+      },
+      "task_name": "SWNF-CARD5-W-EXPIRY-DAILY"
+    },
+    "W-SOAK-C5-3H": {
+      "consecutive_scheduled_ticks": [
+        {
+          "criterion_digest": "sha256:1726e63dadeba6e75823f75317bda81d24a0575775cb4c6f33a9b4bfeee16507",
+          "denominator_current": 116,
+          "heartbeat_at_utc": "2026-12-29T10:39:04Z",
+          "heartbeat_digest": "sha256:5105d316adb2a797f6de57f39243558826b3fbce7fbabf8c62261295bd7e5166",
+          "heartbeat_id": "HB-4300BF7839E0357C",
+          "pid": 40616,
+          "scheduler_task": "SWNF-CARD5-W-SOAK-C5-3H",
+          "status": "OK",
+          "subject_digest": "sha256:8ac7523580a7201a72c79c9095ba105ae9e8ca4eeaf1cee2e343c202684c6f0e",
+          "trigger_source": "scheduled",
+          "work_performed": true
+        },
+        {
+          "criterion_digest": "sha256:1726e63dadeba6e75823f75317bda81d24a0575775cb4c6f33a9b4bfeee16507",
+          "denominator_current": 116,
+          "heartbeat_at_utc": "2026-12-29T10:39:52Z",
+          "heartbeat_digest": "sha256:155437991632b4442502b75a7f7f28343bf99f82decceac6123e9b7fd1e07588",
+          "heartbeat_id": "HB-E3CE7A3F9365CF5A",
+          "pid": 47672,
+          "scheduler_task": "SWNF-CARD5-W-SOAK-C5-3H",
+          "status": "OK",
+          "subject_digest": "sha256:8ac7523580a7201a72c79c9095ba105ae9e8ca4eeaf1cee2e343c202684c6f0e",
+          "trigger_source": "scheduled",
+          "work_performed": true
+        },
+        {
+          "criterion_digest": "sha256:1726e63dadeba6e75823f75317bda81d24a0575775cb4c6f33a9b4bfeee16507",
+          "denominator_current": 116,
+          "heartbeat_at_utc": "2026-12-29T10:40:54Z",
+          "heartbeat_digest": "sha256:078cdf3bd31406d405c1547408ed07271b82e6e113a59faadf589435377e5e04",
+          "heartbeat_id": "HB-0773182E42830803",
+          "pid": 11720,
+          "scheduler_task": "SWNF-CARD5-W-SOAK-C5-3H",
+          "status": "OK",
+          "subject_digest": "sha256:8ac7523580a7201a72c79c9095ba105ae9e8ca4eeaf1cee2e343c202684c6f0e",
+          "trigger_source": "scheduled",
+          "work_performed": true
+        },
+        {
+          "criterion_digest": "sha256:1726e63dadeba6e75823f75317bda81d24a0575775cb4c6f33a9b4bfeee16507",
+          "denominator_current": 116,
+          "heartbeat_at_utc": "2026-12-29T10:41:53Z",
+          "heartbeat_digest": "sha256:de585855a6d145b26868fc25056fe23c18a51fcd9287558e031fc33bbd9a211e",
+          "heartbeat_id": "HB-C9CFF2CB83FC9721",
+          "pid": 47872,
+          "scheduler_task": "SWNF-CARD5-W-SOAK-C5-3H",
+          "status": "OK",
+          "subject_digest": "sha256:8ac7523580a7201a72c79c9095ba105ae9e8ca4eeaf1cee2e343c202684c6f0e",
+          "trigger_source": "scheduled",
+          "work_performed": true
+        },
+        {
+          "criterion_digest": "sha256:1726e63dadeba6e75823f75317bda81d24a0575775cb4c6f33a9b4bfeee16507",
+          "denominator_current": 116,
+          "heartbeat_at_utc": "2026-12-29T10:42:53Z",
+          "heartbeat_digest": "sha256:6781f30ccc4530dfee10ab798c9616d907481926a8ba2b508eebaa4ab6bf040a",
+          "heartbeat_id": "HB-F5C029C288FC65AC",
+          "pid": 48868,
+          "scheduler_task": "SWNF-CARD5-W-SOAK-C5-3H",
+          "status": "OK",
+          "subject_digest": "sha256:8ac7523580a7201a72c79c9095ba105ae9e8ca4eeaf1cee2e343c202684c6f0e",
+          "trigger_source": "scheduled",
+          "work_performed": true
+        }
+      ],
+      "consecutive_scheduled_ticks_ok": true,
+      "distinct_scheduled_pids": [
+        "11720",
+        "40616",
+        "47672",
+        "47872",
+        "48868"
+      ],
+      "ok": true,
+      "restart_persistence": {
+        "ok": true,
+        "scheduler_registration_persisted_after_ticks": true,
+        "scope": "WATCHER_PROCESS_RESTART_PER_SCHEDULED_TICK + SCHEDULER_REGISTRATION_READBACK; OS_REBOOT_NOT_PERFORMED",
+        "separate_process_pid_per_scheduled_tick": true
+      },
+      "scheduled_tick_count": 5,
+      "scheduler_registration_evidence": {
+        "scheduler": "WINDOWS_TASK_SCHEDULER",
+        "task_info": {
+          "last_run_time": "2026-12-29T10:42:52Z",
+          "last_task_result": 0,
+          "next_run_time": "2026-12-29T10:43:51Z",
+          "number_of_missed_runs": 0,
+          "state": "Ready",
+          "task_name": "SWNF-CARD5-W-SOAK-C5-3H"
+        },
+        "task_xml_exists": true,
+        "task_xml_path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\CARD5-GUARDRAIL-BINDING-2026-12-29\\monitoring\\scheduler-evidence\\SWNF-CARD5-W-SOAK-C5-3H.proof.xml",
+        "task_xml_sha256": "29450d00ea242838735d3e9c209d7f15ec6734a3f49a562bb34e4341ad80050c"
+      },
+      "task_name": "SWNF-CARD5-W-SOAK-C5-3H"
+    }
+  }
+}

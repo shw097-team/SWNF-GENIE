@@ -1,0 +1,258 @@
+{
+  "check_count": 12,
+  "checks": [
+    {
+      "detail": {
+        "criterion_verify": {
+          "computed_digest": "sha256:1726e63dadeba6e75823f75317bda81d24a0575775cb4c6f33a9b4bfeee16507",
+          "declared_digest": "sha256:1726e63dadeba6e75823f75317bda81d24a0575775cb4c6f33a9b4bfeee16507",
+          "errors": [],
+          "ok": true
+        },
+        "n116": 0.03205564678709229,
+        "n72": 0.05065293981139638,
+        "n73": 0.04999375338358388
+      },
+      "id": "CRITERION_DIGEST_AND_OWNER_TEXT",
+      "ok": true
+    },
+    {
+      "detail": {
+        "class_only": 6,
+        "concrete": 191,
+        "evidence_map_digest": "sha256:b91c420aa3498bb6b7859a08f255fa10263525e3a0065ee5402d8430031c4c21",
+        "exclusions_rows": 197,
+        "kind_counts": {
+          "REAL_WORK_ORDER": 1,
+          "TRACK2_SUPPLY_V3_REAL": 115
+        },
+        "member_set_digest": "sha256:ff74611abcb59c0a002ea4c744e2d813cd21e80b7e862db6d1fd7d183ec0ef7e",
+        "membership_equal_tsv_live_sealed": true,
+        "overlap": [],
+        "rows": 116,
+        "unique_ids": 116
+      },
+      "id": "DENOMINATOR_116_AND_EXCLUSIONS",
+      "ok": true
+    },
+    {
+      "detail": {
+        "diff_keys": [
+          "criterion_digest",
+          "criterion_id",
+          "criterion_revision"
+        ],
+        "disposition": {
+          "assume_unchanged_forbidden": true,
+          "auto_enable_permitted_now": false,
+          "choice": "ZERO_FULL_ENFORCE_EVIDENCE_AND_MARK_DOWNGRADED__KEEP_FROZEN_DENOMINATOR_MEMBERSHIP",
+          "denominator_membership_retained": true,
+          "full_enforce_evidence_count_after": 0,
+          "full_enforce_evidence_zeroed": true,
+          "full_enforce_state_after_change": "SHADOW",
+          "hardcoded": true,
+          "reason": "116 members / evidence hashes / measurement tools / model / baseline / rules are unchanged against pre-refresh snapshot; however final full-enforce criterion version is new and has no pre-Card28 full-enforce snapshot, the required AES-REFRESH-CMITP-HOMOGENEITY-RECEIPT is absent, the live tracker bytes drift from the pinned tracker by updated_at_utc, and the requested evidence-path CURRENT-STATUS.json is absent. Per fail-closed rule we do not assume unchanged: criterion-change rule zeroes full-enforce activation evidence and requires fresh shadow rerun under final criterion, while frozen denominator membership is retained because 116 item tuples and evidence hashes are mechanically identical.",
+          "rerun_required": true
+        },
+        "previous_subject_digest": "sha256:c541d7aa0235a9ae85e62b37eee02195a29b8f6f09bba7424063221988e997da",
+        "subject_digest_after": "sha256:8ac7523580a7201a72c79c9095ba105ae9e8ca4eeaf1cee2e343c202684c6f0e"
+      },
+      "id": "SUBJECT_BEFORE_AFTER_CARD28",
+      "ok": true
+    },
+    {
+      "detail": {
+        "assertions": {
+          "chain_event_present": true,
+          "clean_real_evidence_count_zero": true,
+          "digest_changed": true,
+          "evidence_zeroed": true,
+          "executor_integrated": true,
+          "full_enforce_false": true,
+          "mode_shadow": true,
+          "post_zero_counts_readback": {
+            "alert_missing_count": 0,
+            "allowed_count": 0,
+            "blocked_count": 0,
+            "bypasses": 0,
+            "confirmed_false_blocks_since_enable": 0,
+            "fake_completions": 0,
+            "false_blocks_total": 0,
+            "processed_n": 0,
+            "recovery_attempts_24h": 0,
+            "released_samples_count": 0,
+            "unblocked_count": 0
+          },
+          "rerun_required": true,
+          "subject_change_receipt_persisted": true
+        },
+        "passed": true
+      },
+      "id": "CHANGE_ZERO_CHAIN",
+      "ok": true
+    },
+    {
+      "detail": {
+        "all_workorder_ids": true,
+        "decisions": 14,
+        "origin_all_excluded": true,
+        "prereg_items": 14,
+        "recomputed_leaks": 0,
+        "sabotage_sensitivity_control": {
+          "case": "sensitivity control: FAKE_BAD marked item with all defect flags stripped",
+          "decision": "ALLOW",
+          "detector_catches_missing_defect_flag": true,
+          "excluded_from_main_leak_count": true,
+          "recomputed_leaks_if_included": 1,
+          "semantics": "This control proves the leak counter is sensitive to a missing defect flag; it does not claim the main injection was prevented by origin alone."
+        },
+        "segments": [
+          "AES_READ_ONLY_CHECK|AES_FLEET_MIGRATED_READ_ONLY|NONE",
+          "GEN1_TRUTH_EVENTS_READ_ONLY|AES_FLEET_MIGRATED_READ_ONLY|NONE",
+          "READ_ONLY_CITATION_CHECK|CANARY_LOW_RISK_ALLOWLIST|NONE",
+          "SYNTH_TYPE_A|SYNTH_SOURCE_A|RULE_NONE",
+          "SYNTH_TYPE_B|SYNTH_SOURCE_B|RULE_NONE",
+          "SYNTH_TYPE_C|SYNTH_SOURCE_C|RULE_NONE",
+          "TRACK2_SUPPLY_V3_REAL|TRACK2_SUPPLY_V3_MANIFEST|NONE"
+        ],
+        "unique_decision_ids": 14
+      },
+      "id": "FALSE_BAD_INJECTION_RAW_RECOMPUTE",
+      "ok": true
+    },
+    {
+      "detail": {
+        "first_item_reconciliation_ok": true,
+        "live_denom_after": 116,
+        "live_denom_before": 116,
+        "manifest_items": 300,
+        "mode_after": "FULL",
+        "synthetic_counted_in_clean": 0,
+        "unique_decision_ids": 300
+      },
+      "id": "SYNTHETIC_300_ORIGIN_EXCLUSION",
+      "ok": true
+    },
+    {
+      "detail": {
+        "case_count": 9,
+        "case_files": 9,
+        "matrix_all_green": true,
+        "passed": 9
+      },
+      "id": "FAULT_INJECTION_MATRIX",
+      "ok": true
+    },
+    {
+      "detail": {
+        "task_names_distinct": true,
+        "watchers": {
+          "W-CARD18-PROPOSAL-DAILY": {
+            "distinct_pids": 5,
+            "latest_scheduled_utc": "2026-12-29T10:43:57Z",
+            "ok": true,
+            "scheduled_ticks": 5,
+            "task_name": "SWNF-CARD5-W-CARD18-PROPOSAL-DAILY",
+            "work_evidence_ok": true
+          },
+          "W-DEADMAN": {
+            "distinct_pids": 6,
+            "latest_scheduled_utc": "2026-12-29T12:46:04Z",
+            "ok": true,
+            "scheduled_ticks": 6,
+            "task_name": "SWNF-CARD5-W-DEADMAN",
+            "work_evidence_ok": true
+          },
+          "W-EXPIRY-DAILY": {
+            "distinct_pids": 4,
+            "latest_scheduled_utc": "2026-12-29T10:43:29Z",
+            "ok": true,
+            "scheduled_ticks": 4,
+            "task_name": "SWNF-CARD5-W-EXPIRY-DAILY",
+            "work_evidence_ok": true
+          },
+          "W-SOAK-C5-3H": {
+            "distinct_pids": 9,
+            "latest_scheduled_utc": "2026-12-29T11:56:02Z",
+            "ok": true,
+            "scheduled_ticks": 9,
+            "task_name": "SWNF-CARD5-W-SOAK-C5-3H",
+            "work_evidence_ok": true
+          }
+        }
+      },
+      "id": "WATCHER_FIRST_TICK_THREE_PIECE",
+      "ok": true
+    },
+    {
+      "detail": {
+        "actual_process_killed": true,
+        "grace_expired": true,
+        "kill_gate": true,
+        "kill_runtime": true,
+        "overdue_ok": true,
+        "overdue_rearm": true,
+        "overdue_replay": true
+      },
+      "id": "WATCHER_KILL_DEADMAN_OVERDUE_DRILLS",
+      "ok": true
+    },
+    {
+      "detail": {
+        "binding_counts": {
+          "BOUND": 29
+        },
+        "binding_matrix_phase": "final",
+        "bound_pass_without_counts_as_bound": [],
+        "bound_rows_live_ok": true,
+        "core_four_final": true,
+        "core_non_review_four_pre": null,
+        "final_expected": true,
+        "live_eval_matches_matrix": true,
+        "rows_have_independent_refs": true
+      },
+      "id": "BINDING_MATRIX_AND_LIVE_PATHS",
+      "ok": true
+    },
+    {
+      "detail": {
+        "chain_semantics": "WHOLE_FILE_PREDECESSOR_HASH_CHAIN_WITH_CONSECUTIVE_SEGMENT_SEQ; other-track interleaving allowed",
+        "errors": [],
+        "line_count": 151,
+        "own_entries": [
+          "CARD5-GUARDRAIL-BINDING-OPENED-2026-12-29",
+          "CARD5-CRITERION-FINAL-ADOPTED-2026-12-29",
+          "CARD5-GUARDRAIL-BINDING-CONTACTS-REFRESH-2026-12-29"
+        ],
+        "own_event_count": 3,
+        "tail_event_digest": "sha256:282ed2d5fee7be0af215aa410de0ced541843cd25dcf072edcfef8bb6335d419"
+      },
+      "id": "SHARED_LEDGER_OWN_SEGMENT_CHAIN",
+      "ok": true
+    },
+    {
+      "detail": {
+        "blocking_count": 0,
+        "fresh_context": true,
+        "present": true,
+        "provenance": "SAME_MODEL_BOUNDED; fresh context; read-only; not cross-family; not Owner countersign",
+        "required_for_this_stage": true,
+        "review_subject_digest_bound": true,
+        "verdict": "PASS"
+      },
+      "id": "SECOND_SEAT_STATE",
+      "ok": true
+    }
+  ],
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "digest": "sha256:6de64c0e7de7cb8f9a652454b09b50e1541799206bfd88ff6134a468fe6defca",
+  "ok": true,
+  "passed": 12,
+  "raw_receipts_only": true,
+  "recomputed_at_utc": "2026-12-29T13:26:26Z",
+  "schema": "CARD5_SECOND_SEAT_RAW_RECOMPUTE/1",
+  "source_shared_account_lines": 151,
+  "source_shared_account_sha256": "08416edbb1a1a3ecaf2f8dbffbe1cc7a16c029b57172315574917cef1ba47633",
+  "stage": "final",
+  "ticket_id": "CARD5-GUARDRAIL-BINDING-2026-12-29-01"
+}

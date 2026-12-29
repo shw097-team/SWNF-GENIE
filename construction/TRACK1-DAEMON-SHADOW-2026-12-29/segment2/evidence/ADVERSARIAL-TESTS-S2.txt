@@ -1,0 +1,17 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.16, pytest-9.1.1, pluggy-1.7.0 -- C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1221-1159-0_26.1221.1159.0_x64__3k8sg7r9htsxt\dependencies\python\python.exe
+rootdir: C:\Projects\Agent_Workspace\E12 & SUNF-VNMCE_Workspace\SWNF_Workspace\TRACK1-DAEMON-SHADOW-2026-12-29\segment2
+collecting ... collected 9 items
+
+tests/test_s211_adversarial.py::AdversarialForgeryTests::test_caller_cannot_shift_shadow_window_or_inflate_with_synthetic PASSED [ 11%]
+tests/test_s211_adversarial.py::AdversarialForgeryTests::test_forged_card_receipt_digest_rejected PASSED [ 22%]
+tests/test_s211_adversarial.py::AdversarialForgeryTests::test_forged_reconciler_stats_and_receipt_rejected PASSED [ 33%]
+tests/test_s211_adversarial.py::AdversarialHeaderTests::test_empty_allowlist_and_raw_token_field_denied PASSED [ 44%]
+tests/test_s211_adversarial.py::AdversarialHeaderTests::test_forged_headers_loopback_and_host_not_trusted PASSED [ 55%]
+tests/test_s211_adversarial.py::AdversarialCanaryTests::test_canary_on_courier_subset_only_would_block PASSED [ 66%]
+tests/test_s211_adversarial.py::AdversarialCanaryTests::test_dual_true_same_category_rejected_both_orders PASSED [ 77%]
+tests/test_s211_adversarial.py::AdversarialApprovalTests::test_approve_bypass_four_surfaces_rejected_and_journaled PASSED [ 88%]
+tests/test_s211_adversarial.py::AdversarialFakeRealTests::test_fake_evidence_cannot_claim_real_dispatch PASSED [100%]
+
+============================== 9 passed in 0.29s ==============================
+

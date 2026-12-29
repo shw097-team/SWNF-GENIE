@@ -1,0 +1,178 @@
+{
+  "generated_at_utc": "2026-12-29T13:53:29.355Z",
+  "items": [
+    {
+      "external_write_performed": false,
+      "id": "EW-01-MUSE-CONNECTOR-HELPER",
+      "owner_action_if_deployed": "VM_APPROVAL",
+      "owner_action_required": "VM_APPROVAL",
+      "planned_paths": [
+        "deliverables/muse-connector/CONNECTOR-SPEC.json",
+        "deliverables/muse-connector/connector_helper.py"
+      ],
+      "rollback": "Delete the helper/spec from the deployment target and revoke any token hash; local artifact remains in own receipt room. No external deployment is claimed.",
+      "scope": "Artifact and helper created only in segment2/deliverables/muse-connector; no deployment to VM Muse or external host",
+      "status": "HELPER_ARTIFACT_ONLY_NOT_DEPLOYED_TO_VM_MUSE",
+      "target": "Muse-side custom connector helper/spec",
+      "verification": "connector helper/spec tests + raw-token scan; deployment not claimed"
+    },
+    {
+      "external_write_performed": false,
+      "id": "EW-02-WINDOWS-SUPERVISION-REGISTRATION",
+      "owner_action_if_registration_blocked": "ADMIN_ELEVATION_OR_OWNER_INSTALL",
+      "owner_action_required": "ADMIN_ELEVATION_OR_OWNER_INSTALL",
+      "planned_paths": [
+        "deliverables/winsw/AES-Track1-CourierDaemon-S2.xml",
+        "state/service-registration-receipt.json"
+      ],
+      "rollback": "WinSW uninstall / sc.exe delete AES-Track1-CourierDaemon-S2; restore previous service config if any; retain immutable receipt.",
+      "scm_probe_ref": "evidence/06-SUPERVISION-DRILL.json",
+      "shape_verified": true,
+      "status": "WINSW_SHAPE_VALIDATED_SCM_NOT_REGISTERED_NON_ADMIN",
+      "target": "Windows SCM service AES-Track1-CourierDaemon-S2 via WinSW (NSSM forbidden)",
+      "verification": "WinSW XML/recovery/startup selftest green; sc.exe query 1060 service absent; non-admin token cannot register"
+    },
+    {
+      "evidence_ref": "evidence/05-TAILSCALE-FOUR-LAYERS.json",
+      "external_write_performed": false,
+      "id": "EW-03-TAILSCALE-SERVE-CONFIG",
+      "owner_action_if_blocked": "PC_LOGIN",
+      "owner_action_required": [
+        "PC_LOGIN",
+        "GUI_RESTART_IF_BLOCKED",
+        "VM_APPROVAL"
+      ],
+      "planned_command": "tailscale serve --bg --https=443 http://127.0.0.1:18766",
+      "rollback": "tailscale serve --https=443 off (or tailscale serve reset if no prior config); re-read tailscale serve status",
+      "status": "NOT_CONFIGURED_TAILNET_NOSTATE",
+      "target": "Tailscale serve config for http://127.0.0.1:18766 and exact MagicDNS HTTPS",
+      "verification": "RCA three planes + auth matrix positive/negative green; live four layers false; no serve mutation"
+    },
+    {
+      "external_write_performed": true,
+      "id": "EW-04-ORCA-VERSION-PIN",
+      "owner_action_if_blocked": "GUI_RESTART",
+      "planned_paths": [
+        "config/orca-pin.json"
+      ],
+      "rollback": "Restore prior pin file or remove new pin file; Orca global config untouched.",
+      "status": "PIN_FILE_IN_OWN_DIR_ONLY",
+      "target": "Orca version pin in segment2 config only (no Orca global settings change)",
+      "verification": "orca --version=1.4.324; guide sha matches; startup selfcheck fail-closed"
+    },
+    {
+      "actual": {
+        "ack_dispatch_id_matches": true,
+        "ack_marker_received": true,
+        "coordinator_terminal_closed_after_drill": true,
+        "coordinator_terminal_handle": "term_f8011288-aa3a-4004-bf47-7d37ee7ef1f2",
+        "dispatch_id": "ctx_e1447f2f6e8f",
+        "idempotency_key": "idem_dc7ac3de72b76b422cc8f0087f5c4d14",
+        "run_id": "run_ad53b6aff389",
+        "seat_terminal_closed_after_drill": true,
+        "seat_terminal_handle": "term_092e5a49-6368-41b7-8fe4-1e53da18c032",
+        "task_cancelled_after_drill": true,
+        "task_id": "task_7390ab7e2432"
+      },
+      "attempt1": {
+        "dispatch_id": "ctx_ea8ff9ba2617",
+        "performed": true,
+        "result": "RECORDED_DISPATCH_NO_TEXT_INJECT_FALSE",
+        "same_work_order_redispatched": false
+      },
+      "attempt2": {
+        "dispatch_id": null,
+        "performed": false,
+        "result": "ORCA_INJECT_REJECTED_NO_DISPATCH",
+        "same_work_order_redispatched": false,
+        "work_order_id": "WO-S2-ISOLATED-2026-12-29-002"
+      },
+      "authorized_categories": [
+        "CONTROLLED_ISOLATED_DRILL",
+        "CONTROLLED_ISOLATED_DRILL_INJECT",
+        "CONTROLLED_ISOLATED_DRILL_PULL"
+      ],
+      "authorized_category": "CONTROLLED_ISOLATED_DRILL",
+      "authorized_directory": "segment2/drills/real-isolated-seat",
+      "external_write_performed": true,
+      "id": "EW-05-CONTROLLED-ISOLATED-ORCA-DISPATCH",
+      "planned_paths": [
+        "segment2/drills/real-isolated-seat/**"
+      ],
+      "rollback": "Close isolated terminal by handle (orca terminal close); mark task cancelled/done via orca orchestration task-update; retain immutable dispatch/session receipts; do not delete Orca audit history.",
+      "seat_cap": 1,
+      "status": "ATTEMPT3_REAL_PULL_DISPATCH_EXECUTED_AND_ROLLED_BACK_AUDIT_RETAINED",
+      "target": "Orca runtime state for one controlled isolated work order (new run, task, isolated terminal, one dispatch)",
+      "verification": "real Orca dispatch record + isolated seat pull via dispatch-show + matching dispatch_id + idempotency re-submit rejected + rollback executed + audit retained; zero LLM/zero spend",
+      "whitelist_revision_log_ref": "governance/WHITELIST-REVISION-LOG.json"
+    },
+    {
+      "actual": {
+        "coordinator_tab_id": "76ba5768-7e34-4007-b156-f140bcf6af17",
+        "coordinator_terminal_handle": "term_ae8de0c3-ca16-40fa-914e-c8036dabefcb",
+        "orca_folder_repo_id": "6c636bb6-643d-4f6b-af6b-6aab0603e0ed",
+        "worktree_id": "6c636bb6-643d-4f6b-af6b-6aab0603e0ed::segment2/mvp/work"
+      },
+      "authorized_by": "Owner 2026-12-29 20:05/20:12 MVP directive (single Codex seat, isolated directory small build; mvp_mode switch)",
+      "evidence_ref": "mvp/coordinator-terminal.json; evidence/11-MVP-FULL-CHAIN.json",
+      "external_write_performed": true,
+      "id": "EW-06-MVP-ORCA-FOLDER-WORKSPACE",
+      "planned_paths": [
+        "segment2/mvp/work",
+        "mvp/coordinator-terminal.json"
+      ],
+      "rollback": "orca terminal close --terminal term_ae8de0c3-ca16-40fa-914e-c8036dabefcb --json; orca worktree rm --worktree \"path:<segment2/mvp/work>\" --force --json (removes the folder workspace entry, does not delete files); Orca audit retained. If MVP continues, keep registration and record Owner acceptance.",
+      "status": "MVP_FOLDER_WORKSPACE_REGISTERED_COORDINATOR_TERMINAL_CREATED",
+      "target": "Orca runtime: register isolated MVP folder workspace segment2/mvp/work and create courier-owned caller terminal handle for worker-start --from",
+      "verification": "orca repo add --kind folder returned ok repo id; orca worktree show --worktree path returned ok; coordinator terminal created with handle and used as --from for worker-start"
+    },
+    {
+      "actual": {
+        "attempt1": {
+          "board_card_id": "CARD-MVP-001",
+          "broker_status": "INDETERMINATE_FAIL_CLOSED_NEVER_RETRIED",
+          "dispatch_id": null,
+          "orca_result": "refused_before_worker_start:hook_no_active_sender_terminal",
+          "task_id": null,
+          "work_order_id": "WO-MVP-2026-12-29-001",
+          "worker_started": false
+        },
+        "attempt2": {
+          "agent": "codex",
+          "agent_model": "codex/deepseek-v4.1-flash",
+          "board_card_id": "CARD-MVP-002",
+          "deliverable_sha256": "sha256:15264c9f771ce0cefcc7826637dbd633152790e81f4af1bdaaa592b34c37c88d",
+          "llm_agent_started": true,
+          "orca_dispatch_id": "ctx_2de0700b0b3f",
+          "orca_run_id": "run_8482ace47609",
+          "orca_task_id": "task_203ed905e444",
+          "owner_approval_id": "OWNER-APPROVAL-2026-12-29-MVP-002",
+          "real_spend_usd": 0,
+          "seat_terminal_handle": "term_8e9bbf0c-8db0-4763-b8e4-fc58c05cc6d8",
+          "task_status": "completed",
+          "work_order_id": "WO-MVP-2026-12-29-002",
+          "worker_state": "succeeded"
+        }
+      },
+      "authorized_by": "Owner 2026-12-29 20:05 MVP directive: mvp_mode on, each dispatch requires current Owner approval, single Codex seat, one at a time; full-chain one real work order test",
+      "evidence_ref": "evidence/11-MVP-FULL-CHAIN.json; evidence/11-MVP-KILL-SWITCH.json; evidence/11-MVP-ATTEMPT1-REFUSED.json; evidence/11-MVP-UX-METRICS.json",
+      "external_write_performed": true,
+      "id": "EW-07-MVP-CODEX-SEAT-LIVE-DISPATCH",
+      "planned_paths": [
+        "segment2/mvp/work/MVP-001-DELIVERABLE.md",
+        "mvp/work-orders/WO-MVP-2026-12-29-002.json"
+      ],
+      "rollback": "Worker settled succeeded; Orca auto-releases terminal at 2026-12-29T13:51:44Z. If still present: orca orchestration worker-stop --dispatch ctx_2de0700b0b3f --json; orca terminal close --terminal term_8e9bbf0c-8db0-4763-b8e4-fc58c05cc6d8 --json. Deliverable stays as MVP artifact; Orca audit history retained; journal append-only.",
+      "status": "MVP_ONE_REAL_CODEX_SEAT_DISPATCH_SUCCEEDED_ATTEMPT1_REFUSED_NEVER_RETRIED",
+      "target": "Orca runtime: one Owner-approved MVP real Codex seat dispatch (supervised worker-start) in isolated worktree segment2/mvp/work",
+      "verification": "evidence/11-MVP-FULL-CHAIN.json ok=true; deliverable valid; journal dispatch events carry mvp=true, board_card_id, owner_approved, owner_approved_at; same identity resubmission impossible; board card DONE; evidence/11-MVP-KILL-SWITCH.json ok=true"
+    }
+  ],
+  "plan_ref": "governance/EXTERNAL-WRITES.json",
+  "plan_sha256": "a2d3620e2d7deab2ceae9785daf5831667e3de1cf62fa6603c36eb5e54dc6bc2",
+  "rule": "Only listed items were performed; each includes rollback and verification.",
+  "schema": "TRACK1-S2-EXTERNAL-WRITES-RESULTS/1",
+  "ticket_id": "TRACK1-DAEMON-S2-2026-12-29",
+  "updated_at_utc": "2026-12-29T13:53:29.355Z",
+  "whitelist_revision_log_ref": "governance/WHITELIST-REVISION-LOG.json"
+}

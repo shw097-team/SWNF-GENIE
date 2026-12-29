@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "kind": "AES_V1_COMPILER_PATH_RECEIPT",
+  "ok": true,
+  "route": "CONTRACT_PROJECTION",
+  "compile_path": "CREATE",
+  "bundle_digest": "bf005deefac202dd11465494bd6524487bac6c0a4ffea5a2a0435f3f28335067",
+  "revision": "2026.12.29-card38-board-1",
+  "delta_impact": null,
+  "semantic_delta": null,
+  "semantic_status": "NOT_APPLICABLE",
+  "requires_recompile": false,
+  "intent_status": "UNVERIFIED_LEGACY",
+  "intent_binding": null,
+  "claim_ceiling": "UNVERIFIED_LEGACY"
+}

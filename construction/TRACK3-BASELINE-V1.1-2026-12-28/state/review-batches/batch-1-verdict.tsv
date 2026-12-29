@@ -1,0 +1,184 @@
+concept_id	verdict	merge_into	category	reason	clean_name	clean_definition
+C-98e7c98b3d81	DROP		DROP	PROVENANCE_ONLY：僅為裁決未處置狀態標籤，非設計概念。		
+C-1840931ae322	KEEP		IOEL	CORE_CONCEPT：在 IOEL 中明確定義本機單調嘗試序號。	Attempt	Attempt 是單調遞增的本機嘗試編號，用於區分同一邏輯動作的重試。
+C-d83e1a4558aa	DROP		DROP	PLACEHOLDER_ONLY：僅為裁決匯入佔位，未提供「CAR」的可定義語意或機制。		
+C-c589fb9f5c63	KEEP		LAFE	CORE_CONCEPT：定義獨立驗證角色與禁止事項。	Checker	Checker 是獨立驗證角色，須唯讀受測 snapshot、使用受信 test/oracle 與讀回證據，且不得修改受測 subject 或凍結 oracle，也不接受模型自評替代獨立測試。
+C-be4d3317f812	DROP		DROP	HEADING_ONLY：原文僅為章節標題，未提供「ERC」的機制定義。		
+C-b3cc57691680	KEEP		PAVE	CORE_CONCEPT：明確定義 K0／Bridge Authorization 授權。	Grant	Grant 是 K0／Bridge Authorization 的授權授予機制。
+C-2f39ac71c98c	DROP		DROP	HEADING_ONLY：原文僅為章節標題，未提供「HANDOFF」的機制定義。		
+C-1a56c45607aa	DROP		DROP	HEADING_ONLY：原文僅為章節標題，未提供「Idempotency」的機制定義。		
+C-cc07af07d122	DROP		DROP	HEADING_ONLY：原文僅為章節標題，未提供「Manifest」的機制定義。		
+C-00854920a6ae	DROP		DROP	FRAGMENT_ONLY：僅為 CR-V09 表格片段，未形成 NO_DEAL 的清楚定義。		
+C-01346ae16400	DROP		DROP	HEADING_ONLY：原文僅為章節標題，未提供「Provenance」的機制定義。		
+C-1bd9172e90a8	DROP		DROP	HEADING_ONLY：原文僅為章節標題，未提供「Retry」的機制定義。		
+C-ce56304b7196	DROP		DROP	DEFINITION_MISMATCH：原文列舉 K0 項目而非定義 TTL，且名稱過泛。		
+C-57d495140033	DROP		DROP	HEADING_ONLY：原文僅為章節標題，未提供「UNKNOWN_EFFECT」的機制定義。		
+C-3206e839ff2b	KEEP		CROSS_CUTTING	CORE_CONCEPT：定義 append-only 帳本與投影真相來源約束。	Append-only Ledger	Append-only Ledger 是只允許追加寫入的帳本機制，RunStateProjection 必須由 ledger 與 owner states 推導，不得成為另一個 acceptance/release truth。
+C-63155579fbf2	DROP		DROP	GENERIC_PHRASE：僅為 as-of 與 historical validity 的泛用時序片語，無機制。		
+C-b29e36d42479	DROP		DROP	PLACEHOLDER_ONLY：僅為裁決匯入佔位，未提供「checker 處置分鐘」的可定義語意或機制。		
+C-27f221c27be6	DROP		DROP	PLACEHOLDER_ONLY：僅為裁決匯入佔位，未提供「erc 四態」的可定義語意或機制。		
+C-68134f761d0e	DROP		DROP	PLACEHOLDER_ONLY：僅為裁決匯入佔位，未提供「execution journal」的可定義語意或機制。		
+C-2ff5f090fc0f	DROP		DROP	PLACEHOLDER_ONLY：僅為裁決匯入佔位，未提供「findings」的可定義語意或機制。		
+C-c2615f1bea28	DROP		DROP	PLACEHOLDER_ONLY：僅為裁決匯入佔位，未提供「grant 交集」的可定義語意或機制。		
+C-1132686bd2cb	DROP		DROP	PROVENANCE_ONLY：僅為裁決去重分析單位，非設計概念。		
+C-3a06aaba4d32	DROP		DROP	PROVENANCE_ONLY：僅為裁決概念計數單位，非設計概念。		
+C-4da2585f4812	DROP		DROP	PROVENANCE_ONLY：僅為版本收斂標籤，非設計概念。		
+C-4ae16bcf5046	KEEP		PAVE	CORE_CONCEPT：明確定義受控期限內的執行權。	Lease	Lease 是賦予受控有效期限之執行權的租約機制。
+C-b5ca3d8e39b4	DROP		DROP	PLACEHOLDER_ONLY：僅為裁決匯入佔位，未提供「permit 攔截」的可定義語意或機制。		
+C-e6c8ed5d266a	DROP		DROP	PLACEHOLDER_ONLY：僅為裁決匯入佔位，未提供「provenance 四層」的可定義語意或機制。		
+C-223085dfb60c	DROP		DROP	PLACEHOLDER_ONLY：僅為裁決匯入佔位，未提供「rca 三型」的可定義語意或機制。		
+C-111ae680a4a4	DROP		DROP	PLACEHOLDER_ONLY：僅為裁決匯入佔位，未提供「spawn 裝載費」的可定義語意或機制。		
+C-fa370ba8d6dc	DROP		DROP	PLACEHOLDER_ONLY：僅為裁決匯入佔位，未提供「typed 429」的可定義語意或機制。		
+C-16a1daa412f3	DROP		DROP	PLACEHOLDER_ONLY：僅為裁決匯入佔位，未提供「七態」的可定義語意或機制。		
+C-213f6d076586	DROP		DROP	PLACEHOLDER_ONLY：僅為裁決匯入佔位，未提供「五件契約」的可定義語意或機制。		
+C-f75d578c8c77	DROP		DROP	PLACEHOLDER_ONLY：僅為裁決匯入佔位，未提供「五層」的可定義語意或機制。		
+C-c6518e2c29ab	DROP		DROP	PLACEHOLDER_ONLY：僅為裁決匯入佔位，未提供「任務資格」的可定義語意或機制。		
+C-0b595a5adfb4	DROP		DROP	PLACEHOLDER_ONLY：僅為裁決匯入佔位，未提供「兩攔截點」的可定義語意或機制。		
+C-cb65dcae2043	DROP		DROP	PLACEHOLDER_ONLY：僅為裁決匯入佔位，未提供「共用收據帳」的可定義語意或機制。		
+C-b8f23fa71332	DROP		DROP	PLACEHOLDER_ONLY：僅為裁決匯入佔位，未提供「冪等」的可定義語意或機制。		
+C-d645c89f1817	DROP		DROP	PLACEHOLDER_ONLY：僅為裁決匯入佔位，未提供「冪等鍵」的可定義語意或機制。		
+C-a9cec50da273	DROP		DROP	PLACEHOLDER_ONLY：僅為裁決匯入佔位，未提供「冷啟」的可定義語意或機制。		
+C-55a2a0d16251	DROP		DROP	PLACEHOLDER_ONLY：僅為裁決匯入佔位，未提供「分母凍結」的可定義語意或機制。		
+C-4979df75bdc8	DROP		DROP	PROVENANCE_ONLY：僅為裁決別名封存紀錄，非設計概念。		
+C-264c38281a9b	DROP		DROP	FRAGMENT_ONLY：僅為「不是強迫 candidate 升格」的上下文片段，未形成概念定義。		
+C-2bdb9e524724	DROP		DROP	PLACEHOLDER_ONLY：僅為裁決匯入佔位，未提供「召回」的可定義語意或機制。		
+C-91bc60765cbb	DROP		DROP	PLACEHOLDER_ONLY：僅為裁決匯入佔位，未提供「名冊」的可定義語意或機制。		
+C-df2d61a0c360	DROP		DROP	PLACEHOLDER_ONLY：僅為裁決匯入佔位，未提供「名牌」的可定義語意或機制。		
+C-8e521a637f4f	KEEP		SPFR	CORE_CONCEPT：給出唯讀投影的並行邊界與施工資格限制。	唯讀投影	唯讀投影是以唯讀視圖呈現狀態的投影設計，可與無關的 Source 修補並行，但未完成必要 Source Binding 時不得據此取得正式施工資格。
+C-80d423befa25	DROP		DROP	PLACEHOLDER_ONLY：僅為裁決匯入佔位，未提供「四分法」的可定義語意或機制。		
+C-6309004200bd	DROP		DROP	PLACEHOLDER_ONLY：僅為裁決匯入佔位，未提供「四態 erc」的可定義語意或機制。		
+C-62b504710904	DROP		DROP	PLACEHOLDER_ONLY：僅為裁決匯入佔位，未提供「回歸題集」的可定義語意或機制。		
+C-fb2e131a9808	DROP		DROP	PLACEHOLDER_ONLY：僅為裁決匯入佔位，未提供「型別化拒絕」的可定義語意或機制。		
+C-b124742894ca	DROP		DROP	PLACEHOLDER_ONLY：僅為裁決匯入佔位，未提供「執行 journal」的可定義語意或機制。		
+C-019746762c90	DROP		DROP	PLACEHOLDER_ONLY：僅為裁決匯入佔位，未提供「執行准入」的可定義語意或機制。		
+C-771dc7b48a67	DROP		DROP	PLACEHOLDER_ONLY：僅為裁決匯入佔位，未提供「執行日誌」的可定義語意或機制。		
+C-90c551aedd99	DROP		DROP	PLACEHOLDER_ONLY：僅為裁決匯入佔位，未提供「委派衰減」的可定義語意或機制。		
+C-4cae2c2fc2f3	DROP		DROP	PLACEHOLDER_ONLY：僅為裁決匯入佔位，未提供「寫入閘」的可定義語意或機制。		
+C-54d901179abc	DROP		DROP	PLACEHOLDER_ONLY：僅為裁決匯入佔位，未提供「席位列」的可定義語意或機制。		
+C-5001f0e20d43	DROP		DROP	PLACEHOLDER_ONLY：僅為裁決匯入佔位，未提供「席位名冊」的可定義語意或機制。		
+C-db1ad3c13b7b	DROP		DROP	PLACEHOLDER_ONLY：僅為裁決匯入佔位，未提供「引用閘」的可定義語意或機制。		
+C-97735c4622cd	DROP		DROP	PLACEHOLDER_ONLY：僅為裁決匯入佔位，未提供「意圖凍結」的可定義語意或機制。		
+C-5793414c5aab	DROP		DROP	PLACEHOLDER_ONLY：僅為裁決匯入佔位，未提供「意圖卡」的可定義語意或機制。		
+C-c6d30ba00e2c	DROP		DROP	PLACEHOLDER_ONLY：僅為裁決匯入佔位，未提供「意圖綁定」的可定義語意或機制。		
+C-364409ecc32f	DROP		DROP	PLACEHOLDER_ONLY：僅為裁決匯入佔位，未提供「投影」的可定義語意或機制。		
+C-03e284452998	DROP		DROP	PLACEHOLDER_ONLY：僅為裁決匯入佔位，未提供「授權交集」的可定義語意或機制。		
+C-831223fc5c06	DROP		DROP	PLACEHOLDER_ONLY：僅為裁決匯入佔位，未提供「授權衰減」的可定義語意或機制。		
+C-c8d40205adde	DROP		DROP	PLACEHOLDER_ONLY：僅為裁決匯入佔位，未提供「提取完整性門」的可定義語意或機制。		
+C-44c337639dc0	DROP		DROP	PLACEHOLDER_ONLY：僅為裁決匯入佔位，未提供「撞牆次數」的可定義語意或機制。		
+C-4ff985fd0c5e	DROP		DROP	PLACEHOLDER_ONLY：僅為裁決匯入佔位，未提供「攔截點」的可定義語意或機制。		
+C-effde36454a4	DROP		DROP	PLACEHOLDER_ONLY：僅為裁決匯入佔位，未提供「放鬆階梯」的可定義語意或機制。		
+C-a3a2c7b9180c	DROP		DROP	PLACEHOLDER_ONLY：僅為裁決匯入佔位，未提供「政策判定面」的可定義語意或機制。		
+C-fa51a44c76f2	DROP		DROP	PLACEHOLDER_ONLY：僅為裁決匯入佔位，未提供「效應對帳」的可定義語意或機制。		
+C-05b8db81e2d2	DROP		DROP	PLACEHOLDER_ONLY：僅為裁決匯入佔位，未提供「效果對帳」的可定義語意或機制。		
+C-087381fd5ae2	DROP		DROP	PROVENANCE_ONLY：僅為裁決概念登記媒介，非設計概念。		
+C-d71e38d4dc82	DROP		DROP	PROVENANCE_ONLY：僅為裁決處置動作標籤，非設計概念。		
+C-117cbcfcd8b2	DROP		DROP	PLACEHOLDER_ONLY：僅為裁決匯入佔位，未提供「殼輪替」的可定義語意或機制。		
+C-cc826869e62d	DROP		DROP	PLACEHOLDER_ONLY：僅為裁決匯入佔位，未提供「決策記錄」的可定義語意或機制。		
+C-13516c5b32ca	DROP		DROP	PLACEHOLDER_ONLY：僅為裁決匯入佔位，未提供「漂移五數」的可定義語意或機制。		
+C-1663fd7c69db	DROP		DROP	PLACEHOLDER_ONLY：僅為裁決匯入佔位，未提供「演化資格」的可定義語意或機制。		
+C-bfcf09fde108	DROP		DROP	PLACEHOLDER_ONLY：僅為裁決匯入佔位，未提供「熔斷」的可定義語意或機制。		
+C-3da8a53e2d45	DROP		DROP	HEADING_ONLY：原文僅為章節標題，未提供「獨立驗收」的機制定義。		
+C-f3eb272eb5ae	DROP		DROP	PLACEHOLDER_ONLY：僅為裁決匯入佔位，未提供「發布資格」的可定義語意或機制。		
+C-a0365803e9dd	DROP		DROP	PLACEHOLDER_ONLY：僅為裁決匯入佔位，未提供「總管」的可定義語意或機制。		
+C-8b007f971979	DROP		DROP	PLACEHOLDER_ONLY：僅為裁決匯入佔位，未提供「總規劃」的可定義語意或機制。		
+C-eeace4e01afb	DROP		DROP	PLACEHOLDER_ONLY：僅為裁決匯入佔位，未提供「缺陷字典序」的可定義語意或機制。		
+C-e294487323fc	DROP		DROP	PLACEHOLDER_ONLY：僅為裁決匯入佔位，未提供「能力資格」的可定義語意或機制。		
+C-5132b5f58523	DROP		DROP	PLACEHOLDER_ONLY：僅為裁決匯入佔位，未提供「見證」的可定義語意或機制。		
+C-4548fd97fd70	DROP		DROP	PLACEHOLDER_ONLY：僅為裁決匯入佔位，未提供「觀測台」的可定義語意或機制。		
+C-d1667e36eda7	MERGE_INTO	C-c8d4b09f1727	CAME	duplicate of Agent Memory：「記憶」即 Agent Memory，內容已由同義正本涵蓋。	Agent Memory	
+C-66d53296f699	DROP		DROP	PLACEHOLDER_ONLY：僅為裁決匯入佔位，未提供「記憶包」的可定義語意或機制。		
+C-f147466dc0af	DROP		DROP	PLACEHOLDER_ONLY：僅為裁決匯入佔位，未提供「轉向摘要」的可定義語意或機制。		
+C-660df96ba241	DROP		DROP	PLACEHOLDER_ONLY：僅為裁決匯入佔位，未提供「退場」的可定義語意或機制。		
+C-2a03ebc91bb3	DROP		DROP	PLACEHOLDER_ONLY：僅為裁決匯入佔位，未提供「週池」的可定義語意或機制。		
+C-4bd2930f2715	DROP		DROP	PLACEHOLDER_ONLY：僅為裁決匯入佔位，未提供「量測四數」的可定義語意或機制。		
+C-337734f84223	DROP		DROP	PLACEHOLDER_ONLY：僅為裁決匯入佔位，未提供「零權限」的可定義語意或機制。		
+C-36f39b35be91	DROP		DROP	PLACEHOLDER_ONLY：僅為裁決匯入佔位，未提供「額度池」的可定義語意或機制。		
+C-badfb067f34c	DROP		DROP	HEADING_ONLY：原文僅為章節標題，未提供「3.2 Fabric Memory Stack」的機制定義。		
+C-7db12ba8cbd1	DROP		DROP	HEADING_ONLY：原文僅為章節標題，未提供「4.2 Fabric Memory Stack」的機制定義。		
+C-3d7c2de8724c	KEEP		KERNEL	KERNEL_CONCEPT：對應 K-EVOLUTION-ELIGIBILITY，定義本地再資格化邊界。	Local Requalification	Local Requalification 是避免遠端成功直接污染本地 truth 的本地再資格化機制。
+C-420ef6965ac2	DROP		DROP	HEADING_ONLY：原文僅為章節標題，未提供「6D-STP-Memory」的機制定義。		
+C-462ffe48dce8	DROP		DROP	TABLE_LABEL_ONLY：僅為「A retry/repair」矩陣列標籤，名稱不清且非獨立概念。		
+C-fe78973525eb	DROP		DROP	HEADING_ONLY：原文僅為章節標題，未提供「A. Public Persona Projection」的機制定義。		
+C-6b41b991bd1c	DROP		DROP	HEADING_ONLY：原文僅為章節標題，未提供「A2A v1：傳輸與 AgentCard」的機制定義。		
+C-0e41ad138604	DROP		DROP	OFF_TOPIC_CARBON：A2A × Carbon 屬碳權／MRV 垂直領域材料，非核心設計概念。		
+C-d9c9b0326033	DROP		DROP	PROVENANCE_ONLY：僅為「Crossref｜ADOPT identity/provenance」裁決片段，非設計概念。		
+C-28e76e50582e	DROP		DROP	OFF_TOPIC_CARBON：AI Carbon Receipt 屬碳權／MRV 垂直領域材料，非核心設計概念。		
+C-89916372cdc3	DROP		DROP	HEADING_ONLY：原文僅為章節標題，未提供「AS-GAIA / world-memory field」的機制定義。		
+C-af15f4836317	KEEP		LAFE	CORE_CONCEPT：明確定義審計旁車的內容與追蹤鍵。	Audit Sidecars	Audit Sidecars 是承載 audit-content 與 CSV rows 的審計旁車資料，以 source_id、item_id、target_anchor 支援證據追蹤。
+C-94e46266f7ec	DROP		DROP	HEADING_ONLY：原文僅為章節標題，未提供「Accelerate」的機制定義。		
+C-094517a402f6	DROP		DROP	HEADING_ONLY：原文僅為章節標題，未提供「AdapterContract」的機制定義。		
+C-3f26e9a577ed	DROP		DROP	HEADING_ONLY：原文僅為章節標題，未提供「AdapterManifest」的機制定義。		
+C-d82b41de9eb6	KEEP		LAFE	CORE_CONCEPT：定義 Agent Card 的不可信來源、Passport 候選與查驗要素。	Agent Card	Agent Card 是不受信任的遠端描述符，可轉為 Passport candidate，並依 JCS/JWS（若存在）、issuer、endpoint 與本地資格進行查驗。
+C-cf4a6730172a	KEEP		LAFE	CORE_CONCEPT：定義 Agent Card 注入防護的資料化與 allowlist 機制。	Agent Card Injection	Agent Card injection 將 Agent Card 視為 descriptor DATA 並套用 allowlist，同時丟棄其中指令，以防範描述符注入。
+C-5982c7f16d04	DROP		DROP	HEADING_ONLY：原文僅為章節標題，未提供「Agent Handoff」的機制定義。		
+C-c8d4b09f1727	KEEP		CAME	CORE_CONCEPT：記憶引擎的代理記憶正本，涵蓋儲存媒介與工作脈絡。	Agent Memory	Agent Memory 是記憶引擎中以 SWNDF／ContextCapsule 承載個人工作脈絡的代理記憶機制。
+C-5a0fb240cb2c	DROP		DROP	HEADING_ONLY：原文僅為章節標題，未提供「Agent Skills projection」的機制定義。		
+C-5a7ed8e2d599	DROP		DROP	OFF_TOPIC_COMMERCE：Agent commerce 屬商務／電商材料，非核心設計概念。		
+C-07fd558e2f95	DROP		DROP	TOOL_SPEC_ONLY：僅為工具／規格文件標題，未定義 AgentLease。		
+C-f29851198368	DROP		DROP	OFF_TOPIC_COMMERCE：Agentic Commerce 屬市場新聞與商務材料，非核心設計概念。		
+C-242e05569802	DROP		DROP	HEADING_ONLY：原文僅為章節標題，未提供「Anti-Case / Recovery」的機制定義。		
+C-4717fe8b60ab	DROP		DROP	HEADING_ONLY：原文僅為章節標題，未提供「AppCards」的機制定義。		
+C-64f3265a3eac	DROP		DROP	HEADING_ONLY：原文僅為章節標題，未提供「Appendix C. Handoff」的機制定義。		
+C-858eb531373b	KEEP		CAME	CORE_CONCEPT：明確定義可版本化產品清單。	ArtifactManifest	ArtifactManifest 是可版本化產品的產物清單，用於標識具版本狀態的交付物。
+C-f370ac693003	KEEP		PAVE	CORE_CONCEPT：定義 artifact 狀態混淆與 package／semantic PASS 分離規則。	Artifact Overclaim	Artifact overclaim 指將 manifest／readback 誤當成 semantic PASS 的狀態混淆，須以狀態分離確保 package PASS 不提升為 semantic PASS。
+C-e9d0196a37d4	MERGE_INTO	C-858eb531373b	CAME	duplicate of ArtifactManifest：僅為同一產物清單的標題式變體。	ArtifactManifest	
+C-e22b9207e8b3	MERGE_INTO	C-858eb531373b	CAME	duplicate of ArtifactManifest：AM 為同義縮寫且原文僅列標題。	ArtifactManifest	
+C-91694306644e	MERGE_INTO	C-b3cc57691680	PAVE	duplicate of Grant：Authority Token／Grant 為同一授權授予概念。	Grant	
+C-d4fddb2ef626	MERGE_INTO	C-4f436ce61d5d	GOVERNANCE	duplicate of Automatic Self-promotion：同屬候選不等於升格的自動升格禁令。	Automatic Self-promotion	
+C-4f436ce61d5d	KEEP		GOVERNANCE	CORE_CONCEPT：明示禁止候選自動自我升格。	Automatic Self-promotion	Automatic self-promotion 必須被拒絕，候選狀態不得自動轉為升格。
+C-408cc98228f3	DROP		DROP	HEADING_ONLY：原文僅為章節標題，未提供「AxisInteractionCard」的機制定義。		
+C-fd57615b4257	DROP		DROP	HEADING_ONLY：原文僅為章節標題，未提供「B.6 Supply chain / Release」的機制定義。		
+C-b4b2a0b9c4c5	DROP		DROP	OFF_TOPIC_COMMERCE：Business/Commerce 為商務垂直分類與優先級片段，非核心設計概念。		
+C-9652d48187f9	DROP		DROP	HEADING_ONLY：原文僅為章節標題，未提供「BeliefStateProjection」的機制定義。		
+C-a6167e4e9781	KEEP		KERNEL	KERNEL_CONCEPT：K-DELEGATION-DECAY 的實作供應者選擇機制。	Binding	Binding 是依目前條件選擇適合實作供應者的綁定機制。
+C-0c2358e91361	MERGE_INTO	C-a6167e4e9781	KERNEL	duplicate of Binding：Binding／Resolution 為綁定解析的同義章節名。	Binding	
+C-c386ee53fbf1	DROP		DROP	HEADING_ONLY：原文僅為章節標題，未提供「Binding / invalidation law」的機制定義。		
+C-d56b1b00d5a2	DROP		DROP	DECISION_RECORD：屬產品策略裁決紀錄，非可重用設計概念。		
+C-97f5b9f8b9f3	DROP		DROP	HEADING_ONLY：原文僅為章節標題，未提供「Binding law」的機制定義。		
+C-a28886e998a5	DROP		DROP	HEADING_ONLY：原文僅為章節標題，未提供「Binding rule」的機制定義。		
+C-fc553bd34d2c	KEEP		GOVERNANCE	CORE_CONCEPT：定義綁定資格與執行啟用的狀態集。	Binding Status	Binding status 是綁定治理狀態集，包含 FIRST_CLASS_RECOMMENDED_DESIGN_ITEM、QUALIFICATION_NOT_RUN、RUNTIME_NOT_ACTIVE 與 BINDING_BLOCKED_UNTIL_QUALIFIED。
+C-75de7d54182f	KEEP		KERNEL	CORE_CONCEPT：完整定義綁定狀態轉換與 BINDABLE 前提。	BindingState	BindingState 是綁定狀態機，依 UNBOUND → BINDABLE → BOUND → DEGRADED → MIGRATING → UNBOUND／RETIRED 轉換，且 BINDABLE 必須同時具備 current identity、conformance、qualification 與 current capability generation。
+C-7c483274860c	KEEP		KERNEL	CORE_CONCEPT：定義工作階段綁定的 session_id 與 generation 語意。	Bindings	Bindings 約定 session_id 在單一邏輯 session lineage 內保持穩定，且 generation 於 recovery／rebind／fork 使 in-flight writers 或 tokens 失效時變更。
+C-f58c44867326	KEEP		IOEL	CORE_CONCEPT：定義 UNKNOWN_EFFECT 下的盲目重試風險。	Blind Retry	Blind Retry 是在 UNKNOWN_EFFECT 尚未對帳前直接重試的 CRITICAL 風險，應以 reconcile 處理。
+C-0470ca9f99c3	DROP		DROP	HEADING_ONLY：原文僅為章節標題，未提供「Bootstrap Teacher Fleet」的機制定義。		
+C-650b3882ef1f	KEEP		GOVERNANCE	CORE_CONCEPT：定義 break-glass 的 TTL／audit 契約必要條件。	Break-glass 無 TTL/audit	Break-glass 若無 TTL 或 audit，即屬契約不完整且 override 不存在，不得作為有效覆寫。
+C-c46aa115d821	DROP		DROP	EXTERNAL_STANDARD：僅列 SLSA v1.2 外部框架與 provenance／authenticity／isolation 標籤，未形成 SWNF 可重用機制。		
+C-516b61374924	DROP		DROP	HEADING_ONLY：原文僅為章節標題，未提供「C5 Tool Qualification」的機制定義。		
+C-927b62bcdb88	DROP		DROP	HEADING_ONLY：原文僅為章節標題，未提供「CAPABILITY_CELL/1」的機制定義。		
+C-e454991b3a7a	DROP		DROP	OFF_TOPIC_CARBON：CARB / TCU-GOV 屬碳權／MRV 垂直領域材料，非核心設計概念。		
+C-9012c502caf9	DROP		DROP	DOC_FILENAME：CARBON-KOL_GENIE.md 僅為檔案名稱，不是設計概念。		
+C-e3010baa68bf	DROP		DROP	HEADING_ONLY：原文僅為章節標題，未提供「COGNITIVE_BINDING/1」的機制定義。		
+C-c9ce2b2bd175	KEEP		PAVE	CORE_CONCEPT：定義 CPU／分析型能力單元的工作負載範圍。	CPU / Analytical Cell	CPU / Analytical Cell 是承載 tabular、statistical 與 light ML 工作負載的能力單元類型。
+C-de03482bf6f7	KEEP		IOEL	CORE_CONCEPT：handoff 範圍內的版本化跨工作階段交接契約。	CROSS_SESSION_HANDOFF/2	CROSS_SESSION_HANDOFF/2 是 BP-03／BP-06 的跨工作階段交接契約，以 os://command 執行並採 ACTIVE_WITH_OWNER_REMAP 狀態。
+C-5763156f2fe9	DROP		DROP	OFF_TOPIC_MEDIA：Camera／Previs Cell 屬影視／預演垂直材料，非核心設計概念。		
+C-9c611cb3dd5b	MERGE_INTO	C-049508480736	PAVE	duplicate of Cancel Task：同屬送往本地 adapter 的取消請求概念。	Cancel Task	
+C-049508480736	KEEP		PAVE	CORE_CONCEPT：定義取消提案的本地裁決與 lease／policy 邊界。	Cancel Task	Cancel Task 是送往本地 adapter 的取消請求／cancellation proposal，由本地執行管理器依 lease ownership 與 policy 裁決。
+C-8b35e14c8866	MERGE_INTO	C-049508480736	PAVE	duplicate of Cancel Task：Cancellation 為同一取消動作的標題式變體。	Cancel Task	
+C-04e9b3c93416	DROP		DROP	HEADING_ONLY：原文僅為章節標題，未提供「CancellationRecord」的機制定義。		
+C-8c91eb45dbcc	KEEP		CAME	CORE_CONCEPT：定義候選記憶與非同步處理許可。	Candidate Memory	Candidate Memory 是記憶引擎中允許以非同步方式處理的候選記憶。
+C-953b69fe7ec8	DROP		DROP	HEADING_ONLY：原文僅為章節標題，未提供「Capability Manifest」的機制定義。		
+C-226bab97f0e8	DROP		DROP	DOC_REF_ONLY：僅指向 DOC-13，未提供 Capability Promotion 的機制定義。		
+C-408708db84bd	DROP		DROP	HEADING_ONLY：原文僅為章節標題，未提供「Capability Relation Projection」的機制定義。		
+C-0f407d98b4ca	DROP		DROP	DOC_REF_ONLY：僅指向 DOC-04／DOC-13，未提供 Capability qualification 的機制定義。		
+C-281e4b142367	DROP		DROP	HEADING_ONLY：原文僅為章節標題，未提供「CapabilityManifest」的機制定義。		
+C-0a2914d2ba76	DROP		DROP	HEADING_ONLY：原文僅為章節標題，未提供「CapabilityPackageManifest」的機制定義。		
+C-b5261ec4fef0	DROP		DROP	HEADING_ONLY：原文僅為章節標題，未提供「CapabilityQualificationDecision」的機制定義。		
+C-1b69906ddc1f	DROP		DROP	OFF_TOPIC_CARBON：Carbon 屬碳權／MRV 垂直領域材料，非核心設計概念。		
+C-34ac66982d2d	DROP		DROP	OFF_TOPIC_CARBON：Carbon Account NFT 屬碳權／MRV 垂直領域材料，非核心設計概念。		
+C-cc5e9b3a202a	DROP		DROP	OFF_TOPIC_CARBON：Carbon Axis 屬碳權／MRV 垂直領域材料，非核心設計概念。		
+C-b0e959a37637	DROP		DROP	OFF_TOPIC_CARBON：Carbon Evidence 屬碳權／MRV 垂直領域材料，非核心設計概念。		
+C-14f3c67c53ee	DROP		DROP	OFF_TOPIC_CARBON：Carbon Evidence NFT 屬碳權／MRV 垂直領域材料，非核心設計概念。		
+C-ed5569d5b96c	DROP		DROP	OFF_TOPIC_CARBON：Carbon Evidence NFT`（碳證據 NFT） 屬碳權／MRV 垂直領域材料，非核心設計概念。		
+C-47a108d50ef0	DROP		DROP	OFF_TOPIC_CARBON：Carbon Evidence Package 屬碳權／MRV 垂直領域材料，非核心設計概念。		
+C-700c67045b03	DROP		DROP	OFF_TOPIC_CARBON：Carbon Evidence Readiness 屬碳權／MRV 垂直領域材料，非核心設計概念。		
+C-97a53cddad9b	DROP		DROP	OFF_TOPIC_CARBON：Carbon Footprint 屬碳權／MRV 垂直領域材料，非核心設計概念。		
+C-ed865951fbc2	DROP		DROP	OFF_TOPIC_CARBON：Carbon KOL 屬碳權／MRV 垂直領域材料，非核心設計概念。		
+C-2048958124c5	DROP		DROP	OFF_TOPIC_CARBON：Carbon MRV Agent 屬碳權／MRV 垂直領域材料，非核心設計概念。		
+C-2a579049d099	DROP		DROP	OFF_TOPIC_CARBON：Carbon OSS reuse-first 屬碳權／MRV 垂直領域材料，非核心設計概念。		
+C-6c1fba4288f5	DROP		DROP	OFF_TOPIC_CARBON：Carbon Reality 屬碳權／MRV 垂直領域材料，非核心設計概念。		
+C-9b42948464b4	DROP		DROP	OFF_TOPIC_CARBON：Carbon Reality Show 屬碳權／MRV 垂直領域材料，非核心設計概念。		
+C-871cbbc5f121	DROP		DROP	OFF_TOPIC_CARBON：Carbon Receipt 屬碳權／MRV 垂直領域材料，非核心設計概念。		
+C-3d86a3926222	DROP		DROP	OFF_TOPIC_CARBON：Carbon Registry／VVB finality 屬碳權／MRV 垂直領域材料，非核心設計概念。		
+C-1144ae81bcb3	DROP		DROP	OFF_TOPIC_CARBON：Carbon Responsibility 屬碳權／MRV 垂直領域材料，非核心設計概念。		
+C-485130ac4192	DROP		DROP	OFF_TOPIC_CARBON：Carbon Semantic World 屬碳權／MRV 垂直領域材料，非核心設計概念。		
+C-52a6583d5dca	DROP		DROP	OFF_TOPIC_CARBON：Carbon Value Standard 屬碳權／MRV 垂直領域材料，非核心設計概念。		

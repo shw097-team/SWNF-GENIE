@@ -1,0 +1,559 @@
+{
+  "schema": "SWNF-T3-V11-CONFLICT-REGRESSION/1",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "execution": "DERIVED_FROM_V11_REGISTRY_AND_CONFLICT_TABLE",
+  "conflicts_total": 21,
+  "questions": [
+    {
+      "conflict_id": "CF-01",
+      "topic": "policy_engine",
+      "question": "政策引擎現行唯一執法面是什麼？Cedar 與 OPA 如何處置？",
+      "expected_answer": "表格＋CEL 唯一執法面；OPA 延後觸發；Cedar 砍出 runtime。",
+      "actual_answer": "表格＋CEL 唯一執法面；OPA 延後觸發；Cedar 砍出 runtime。",
+      "actual_answer_source": "baseline-v1.1/BASELINE-V1.1.md §9 conflict table",
+      "winner_definition_supplement": "表格+CEL（表格+CEL：PAVE 中以表格化規則搭配 CEL 表達式共同描述可判定政策的機制。）；CEL（CEL：與表格規則共同構成 PAVE 唯一執法面（表格＋CEL）的政策表達式能力。）",
+      "required_answer_terms": [
+        "表格",
+        "CEL",
+        "唯一執法面",
+        "OPA",
+        "延後",
+        "Cedar",
+        "砍出"
+      ],
+      "missing_answer_terms": [],
+      "answer_content_score": true,
+      "evidence": "baseline-v1.1/BASELINE-V1.1.md §9 conflict table row CF-01",
+      "winner_concept_ids": [
+        "C11-6f09fdbc3749",
+        "C11-d822c6819c39"
+      ],
+      "loser_term_hits_in_adopted": [],
+      "basis": "LATER_OWNER_DECISION_39_40",
+      "pass": true
+    },
+    {
+      "conflict_id": "CF-02",
+      "topic": "memory_engine",
+      "question": "記憶引擎一期現行口徑是什麼？Hindsight 如何處置？",
+      "expected_answer": "CAME 五層＋FTS5 一期引擎；Hindsight 延後替換非疊加。",
+      "actual_answer": "CAME 五層＋FTS5 一期引擎；Hindsight 延後替換非疊加。",
+      "actual_answer_source": "baseline-v1.1/BASELINE-V1.1.md §9 conflict table",
+      "winner_definition_supplement": "FTS5（FTS5：SWNF 最新藍圖採用的 SQLite 全文檢索索引元件，與 SQLite、Git、受控檔案及按需 Ontology 同列；外部記憶系統視為可替換的檢索／記憶供應者。）；CAME（CAME（Context-Atlas-Memory-Engine，GBRAIN 資料腦技術實現）：記憶面；五層（封存／釘選／圖冊／分流／邊界）、引擎選型、寫入閘、provenance／到期、RCA 三型、召回量測、manifest；不派工、不判完成；單向引用帳本禁雙寫。）",
+      "required_answer_terms": [
+        "CAME",
+        "五層",
+        "FTS5",
+        "一期引擎",
+        "Hindsight",
+        "延後替換",
+        "非疊加"
+      ],
+      "missing_answer_terms": [],
+      "answer_content_score": true,
+      "evidence": "baseline-v1.1/BASELINE-V1.1.md §9 conflict table row CF-02",
+      "winner_concept_ids": [
+        "C11-176ca5789d9a",
+        "C11-cdb87f897d9b"
+      ],
+      "loser_term_hits_in_adopted": [],
+      "basis": "REVIEW_SCORE_WINS_39_40",
+      "pass": true
+    },
+    {
+      "conflict_id": "CF-03",
+      "topic": "topology",
+      "question": "常駐編制與拓撲編譯的現行口徑是什麼？",
+      "expected_answer": "常駐編制（≤4／一期3）＋拓撲決策表；拓撲編譯器延後。",
+      "actual_answer": "常駐編制（≤4／一期3）＋拓撲決策表；拓撲編譯器延後。",
+      "actual_answer_source": "baseline-v1.1/BASELINE-V1.1.md §9 conflict table",
+      "winner_definition_supplement": "拓撲決策表（拓撲決策表：編制三層中的拓撲層，每任務編譯最小拓撲（預設單席＋原生 subagents）。）；常駐編制（常駐編制：常駐部件總量 ≤4、一期 3；按件預算不挪用，超額在本件內砍舊換新。）",
+      "required_answer_terms": [
+        "常駐編制",
+        "一期3",
+        "拓撲決策表",
+        "編譯器延後"
+      ],
+      "missing_answer_terms": [],
+      "answer_content_score": true,
+      "evidence": "baseline-v1.1/BASELINE-V1.1.md §9 conflict table row CF-03",
+      "winner_concept_ids": [
+        "C11-7e0cad7753a8",
+        "C11-8fec6f3afae4"
+      ],
+      "loser_term_hits_in_adopted": [],
+      "basis": "REVIEW_SCORE_WINS_39",
+      "pass": true
+    },
+    {
+      "conflict_id": "CF-04",
+      "topic": "loop_rounds",
+      "question": "LOOP 與修補輪次有沒有上限？",
+      "expected_answer": "無 LOOP 上限；每 5 輪未結案強制自我 RCA 續跑。",
+      "actual_answer": "無 LOOP 上限；每 5 輪未結案強制自我 RCA 續跑。",
+      "actual_answer_source": "baseline-v1.1/BASELINE-V1.1.md §9 conflict table",
+      "winner_definition_supplement": "強制自我 RCA（強制自我 RCA：每 5 輪未結案強制自我 RCA 修機制後續跑。）；無 LOOP 上限（無 LOOP 上限：每 5 輪未結案強制自我 RCA 修機制後續跑。）；無 LOOP 上限（無 LOOP 上限：每 5 輪未結案強制自我 RCA 修機制後續跑。）",
+      "required_answer_terms": [
+        "無LOOP上限",
+        "5輪",
+        "強制自我RCA",
+        "續跑"
+      ],
+      "missing_answer_terms": [],
+      "answer_content_score": true,
+      "evidence": "baseline-v1.1/BASELINE-V1.1.md §9 conflict table row CF-04",
+      "winner_concept_ids": [
+        "C11-1be51cfa7669",
+        "C11-5a1e29b2fb96",
+        "C11-5a1e29b2fb96"
+      ],
+      "loser_term_hits_in_adopted": [],
+      "basis": "OWNER_CORRECTION_40_14",
+      "pass": true
+    },
+    {
+      "conflict_id": "CF-05",
+      "topic": "freeze_object",
+      "question": "凍結三對象與舊錨點五件凍結的現行口徑是什麼？",
+      "expected_answer": "源礦封存＋提取升級基線＋SUNF 本體三對象凍結（§十四）；舊錨點五件凍結作廢。",
+      "actual_answer": "源礦封存＋提取升級基線＋SUNF 本體三對象凍結（§十四）；舊錨點五件凍結作廢。",
+      "actual_answer_source": "baseline-v1.1/BASELINE-V1.1.md §9 conflict table",
+      "winner_definition_supplement": "源礦封存（源礦封存：源礦提取完封存唯讀，只作來源查證。）；凍結設計基線（凍結設計基線：完整提取、處置、語意升級為凍結設計基線；提取完源礦封存唯讀，日常只引用基線；不原地升級、不回寫源礦、不發 B v2、不直接引用源礦作現行規格。）；提取升級基線（提取升級基線：B 的現行形雙物件之一（源礦＋提取升級基線）；由源礦完整提取、處置、語意升級而成的凍結版本，是日常唯一引用面。）",
+      "required_answer_terms": [
+        "源礦封存",
+        "提取升級基線",
+        "SUNF本體",
+        "三對象凍結"
+      ],
+      "missing_answer_terms": [],
+      "answer_content_score": true,
+      "evidence": "baseline-v1.1/BASELINE-V1.1.md §9 conflict table row CF-05",
+      "winner_concept_ids": [
+        "C11-4fb8f89f58cc",
+        "C11-7d50c20a9ff0",
+        "C11-a487023b4890"
+      ],
+      "loser_term_hits_in_adopted": [],
+      "basis": "OWNER_CORRECTION_2026-12-28_40_14",
+      "pass": true
+    },
+    {
+      "conflict_id": "CF-06",
+      "topic": "freeze_object_old",
+      "question": "三層架構與五件家族的現行口徑是什麼？",
+      "expected_answer": "五件家族 PAVE×IOEL×CAME×SPFR×LAFE 收斂修訂版唯一口徑；三層架構只作歷史對映。",
+      "actual_answer": "五件家族 PAVE×IOEL×CAME×SPFR×LAFE 收斂修訂版唯一口徑；三層架構只作歷史對映。",
+      "actual_answer_source": "baseline-v1.1/BASELINE-V1.1.md §9 conflict table",
+      "winner_definition_supplement": "SPFR（SPFR（Single-Persona Facade Roster）：臉面；名牌名冊、觀測台投影、事件→呈現表、轉向摘要、故障白話化；不持憑證、不判定、不存真相；刪整層無損。）；CAME（CAME（Context-Atlas-Memory-Engine，GBRAIN 資料腦技術實現）：記憶面；五層（封存／釘選／圖冊／分流／邊界）、引擎選型、寫入閘、provenance／到期、RCA 三型、召回量測、manifest；不派工、不判完成；單向引用帳本禁雙寫。）；五件家族（五件家族：PAVE（制度）、IOEL（身體）、CAME（記憶）、SPFR（臉）、LAFE（手）五件核心契約共同構成的契約家族。）；LAFE（LAFE（Ledger-governed Agent Fleet Execution）：手面；編制名冊、供應登記與執行路由、派工路由、checker／RCA 觸發、findings 四分法、退場量測；不擁有記憶／政策／監控備份選型；受帳本管轄非擁有帳本。）；IOEL（IOEL（Interaction–Orchestration–Execution, Ledger-governed）：身體面；三層骨架（L1 總管接待／L2 JIT 副房殼零權限／L3 工作房施工）、層間契約、HANDOFF、殼輪替冷啟、排程與自維護執行；不判完成、不定政策、不擁有各件引擎選型。）；PAVE（PAVE（Paved-path Authorization with Verifiable Evidence）：制度面；擁有意圖卡、共同可行見證與型別化拒絕、政策判定面、lease、完成四態語意（ERC／分母凍結／缺陷字典序）、NO_DEAL 放鬆階梯、晉升門；不施工、不存記憶、不呈現，掛派工邊＋記憶邊界兩攔截點。）",
+      "required_answer_terms": [
+        "五件家族",
+        "PAVE",
+        "IOEL",
+        "CAME",
+        "SPFR",
+        "LAFE"
+      ],
+      "missing_answer_terms": [],
+      "answer_content_score": true,
+      "evidence": "baseline-v1.1/BASELINE-V1.1.md §9 conflict table row CF-06",
+      "winner_concept_ids": [
+        "C11-f48f5a897b01",
+        "C11-cdb87f897d9b",
+        "C11-749cbd945dd1",
+        "C11-f9480ff32d1b",
+        "C11-a4bede565bd1",
+        "C11-6240fe406d42"
+      ],
+      "loser_term_hits_in_adopted": [],
+      "basis": "LATER_VERSION_WINS_39_40",
+      "pass": true
+    },
+    {
+      "conflict_id": "CF-07",
+      "topic": "family_budget",
+      "question": "部件預算與八期串聯的現行口徑是什麼？",
+      "expected_answer": "按件歸屬按件預算＋前置兩期＋生產線平行三軌；八期串聯降歷史。",
+      "actual_answer": "按件歸屬按件預算＋前置兩期＋生產線平行三軌；八期串聯降歷史。",
+      "actual_answer_source": "baseline-v1.1/BASELINE-V1.1.md §9 conflict table",
+      "winner_definition_supplement": "平行三軌（平行三軌：依包 39 採兩前置期＋生產線平行三軌，讓真實工單提前；包 37 舊串聯節奏降為歷史。）；前置兩期（前置兩期：第 0 期紙面定版→第 1 期宿主前置門；過了就開生產線，不等試驗。）；按件預算（按件預算：部件預算按件編列，超額在本件內砍舊換新、不准挪用他件額度；合計常駐 ≤4、第一期 3，分配為 PAVE 0／IOEL ≤2／CAME ≤1／SPFR 0／LAFE ≤1。）",
+      "required_answer_terms": [
+        "按件",
+        "按件預算",
+        "前置兩期",
+        "生產線",
+        "平行三軌"
+      ],
+      "missing_answer_terms": [],
+      "answer_content_score": true,
+      "evidence": "baseline-v1.1/BASELINE-V1.1.md §9 conflict table row CF-07",
+      "winner_concept_ids": [
+        "C11-5792160ec02b",
+        "C11-441faf8f5cf2",
+        "C11-50403b96a2f3"
+      ],
+      "loser_term_hits_in_adopted": [],
+      "basis": "LATER_VERSION_WINS_39",
+      "pass": true
+    },
+    {
+      "conflict_id": "CF-08",
+      "topic": "bootstrap",
+      "question": "自舉階梯與雙腳手架並行的現行口徑是什麼？",
+      "expected_answer": "自舉階梯：AES 生 MAKER＋首版四件薄核→MAKER 長成 SWNF GENIE＋升級版四件→完整自舉；雙腳手架並行降歷史。",
+      "actual_answer": "自舉階梯：AES 生 MAKER＋首版四件薄核→MAKER 長成 SWNF GENIE＋升級版四件→完整自舉；雙腳手架並行降歷史。",
+      "actual_answer_source": "baseline-v1.1/BASELINE-V1.1.md §9 conflict table",
+      "winner_definition_supplement": "自舉階梯（自舉階梯：第 0 代 AES P0 結案＋提取分母凍結→第 1 代 AES 生 GENIE MAKER＋首版四件薄核→第 2 代 MAKER 長成 SWNF GENIE＋升級版四件→第 3 代起完整自舉。）",
+      "required_answer_terms": [
+        "自舉階梯",
+        "AES",
+        "MAKER",
+        "首版四件",
+        "SWNFGENIE",
+        "完整自舉"
+      ],
+      "missing_answer_terms": [],
+      "answer_content_score": true,
+      "evidence": "baseline-v1.1/BASELINE-V1.1.md §9 conflict table row CF-08",
+      "winner_concept_ids": [
+        "C11-e02fb8857a9d"
+      ],
+      "loser_term_hits_in_adopted": [],
+      "basis": "LATER_VERSION_WINS_40",
+      "pass": true
+    },
+    {
+      "conflict_id": "CF-09",
+      "topic": "single_entry",
+      "question": "單一入口與 Hermes 主房的現行口徑是什麼？",
+      "expected_answer": "單人格總管＋SPFR 名牌；房間是耗材，Hermes 主房不作現行入口。",
+      "actual_answer": "單人格總管＋SPFR 名牌；房間是耗材，Hermes 主房不作現行入口。",
+      "actual_answer_source": "baseline-v1.1/BASELINE-V1.1.md §9 conflict table",
+      "winner_definition_supplement": "SPFR（SPFR（Single-Persona Facade Roster）：臉面；名牌名冊、觀測台投影、事件→呈現表、轉向摘要、故障白話化；不持憑證、不判定、不存真相；刪整層無損。）；單人格總管（單人格總管：單人格總管＋SPFR 名牌；CAME 記憶包＋manifest；殼輪替冷啟，連續性由系統負責。）",
+      "required_answer_terms": [
+        "單人格總管",
+        "SPFR名牌",
+        "房間是耗材"
+      ],
+      "missing_answer_terms": [],
+      "answer_content_score": true,
+      "evidence": "baseline-v1.1/BASELINE-V1.1.md §9 conflict table row CF-09",
+      "winner_concept_ids": [
+        "C11-f48f5a897b01",
+        "C11-dcdaa8efd9e7"
+      ],
+      "loser_term_hits_in_adopted": [],
+      "basis": "LATER_VERSION_WINS_40",
+      "pass": true
+    },
+    {
+      "conflict_id": "CF-10",
+      "topic": "maker_scope",
+      "question": "MAKER 是薄契約層還是 OS 級複用基礎設施？",
+      "expected_answer": "MAKER OS 級複用 SWNF GENIE 基礎設施、無第二權威根；Maker≠Checker 與准入紀律保留。",
+      "actual_answer": "MAKER OS 級複用 SWNF GENIE 基礎設施、無第二權威根；Maker≠Checker 與准入紀律保留。",
+      "actual_answer_source": "baseline-v1.1/BASELINE-V1.1.md §9 conflict table",
+      "winner_definition_supplement": "MAKER（MAKER（GENIE MAKER）意圖編譯工廠：OS 級、複用 SWNF GENIE 基礎設施、無第二權威根；產出 Artifact Candidate，不是驗收者、不是日常入口。）",
+      "required_answer_terms": [
+        "MAKER",
+        "OS級",
+        "SWNFGENIE",
+        "基礎設施",
+        "無第二權威根"
+      ],
+      "missing_answer_terms": [],
+      "answer_content_score": true,
+      "evidence": "baseline-v1.1/BASELINE-V1.1.md §9 conflict table row CF-10",
+      "winner_concept_ids": [
+        "C11-4b1e4d3d9685"
+      ],
+      "loser_term_hits_in_adopted": [],
+      "basis": "LATER_VERSION_WINS_40",
+      "pass": true
+    },
+    {
+      "conflict_id": "CF-11",
+      "topic": "fleet_size",
+      "question": "艦隊規模與並發寫死 15–25 的現行口徑是什麼？",
+      "expected_answer": "一常駐＋按需 checker＋紙面備援＋DSH 槽；並發寫死 15–25 全速作廢。",
+      "actual_answer": "一常駐＋按需 checker＋紙面備援＋DSH 槽；並發寫死 15–25 全速作廢。",
+      "actual_answer_source": "baseline-v1.1/BASELINE-V1.1.md §9 conflict table",
+      "winner_definition_supplement": "LAFE（LAFE（Ledger-governed Agent Fleet Execution）：手面；編制名冊、供應登記與執行路由、派工路由、checker／RCA 觸發、findings 四分法、退場量測；不擁有記憶／政策／監控備份選型；受帳本管轄非擁有帳本。）；一常駐+按需 checker（一常駐＋按需 checker：一常駐＋按需 checker＋紙面備援＋DSH 槽；任務時編譯最小拓撲。）",
+      "required_answer_terms": [
+        "一常駐",
+        "按需checker",
+        "紙面備援",
+        "DSH槽"
+      ],
+      "missing_answer_terms": [],
+      "answer_content_score": true,
+      "evidence": "baseline-v1.1/BASELINE-V1.1.md §9 conflict table row CF-11",
+      "winner_concept_ids": [
+        "C11-f9480ff32d1b",
+        "C11-670144599eec"
+      ],
+      "loser_term_hits_in_adopted": [],
+      "basis": "LATER_VERSION_WINS_40",
+      "pass": true
+    },
+    {
+      "conflict_id": "CF-12",
+      "topic": "b_v2",
+      "question": "B v2 與 B 原地升級的現行口徑是什麼？",
+      "expected_answer": "Owner 更正撤回「同步點發 B v2」；B 不原地升級、A 收待驗件；不發 B v2。",
+      "actual_answer": "Owner 更正撤回「同步點發 B v2」；B 不原地升級、A 收待驗件；不發 B v2。",
+      "actual_answer_source": "baseline-v1.1/BASELINE-V1.1.md §9 conflict table",
+      "winner_definition_supplement": "凍結設計基線（凍結設計基線：完整提取、處置、語意升級為凍結設計基線；提取完源礦封存唯讀，日常只引用基線；不原地升級、不回寫源礦、不發 B v2、不直接引用源礦作現行規格。）",
+      "required_answer_terms": [
+        "Bv2",
+        "不原地升級",
+        "A收待驗件",
+        "撤回"
+      ],
+      "missing_answer_terms": [],
+      "answer_content_score": true,
+      "evidence": "baseline-v1.1/BASELINE-V1.1.md §9 conflict table row CF-12",
+      "winner_concept_ids": [
+        "C11-7d50c20a9ff0"
+      ],
+      "loser_term_hits_in_adopted": [],
+      "basis": "OWNER_RETRACTION_40",
+      "pass": true
+    },
+    {
+      "conflict_id": "CF-13",
+      "topic": "release_gate",
+      "question": "OWNER_EXPLICIT 可否由 AI 提案或 reviewer 推論替代？",
+      "expected_answer": "OWNER_EXPLICIT 需 PA trusted-pin 驗證與完整外部證據；AI 提案／reviewer 推論不可替代。",
+      "actual_answer": "OWNER_EXPLICIT 需 PA trusted-pin 驗證與完整外部證據；AI 提案／reviewer 推論不可替代。",
+      "actual_answer_source": "baseline-v1.1/BASELINE-V1.1.md §9 conflict table",
+      "winner_definition_supplement": "OWNER_EXPLICIT（OWNER_EXPLICIT：原意保真軸上的明確 Owner 意圖／要求（verified Owner intent）；AI 推導／摘要不得升格為 OWNER_EXPLICIT，衝突保留不得靜默合併。）；PAVE（PAVE（Paved-path Authorization with Verifiable Evidence）：制度面；擁有意圖卡、共同可行見證與型別化拒絕、政策判定面、lease、完成四態語意（ERC／分母凍結／缺陷字典序）、NO_DEAL 放鬆階梯、晉升門；不施工、不存記憶、不呈現，掛派工邊＋記憶邊界兩攔截點。）",
+      "required_answer_terms": [
+        "OWNER_EXPLICIT",
+        "PA",
+        "trusted-pin",
+        "外部證據"
+      ],
+      "missing_answer_terms": [],
+      "answer_content_score": true,
+      "evidence": "baseline-v1.1/BASELINE-V1.1.md §9 conflict table row CF-13",
+      "winner_concept_ids": [
+        "C11-6f8f1d7e92be",
+        "C11-6240fe406d42"
+      ],
+      "loser_term_hits_in_adopted": [],
+      "basis": "POLICY_V3_STRICTER_WINS",
+      "pass": true
+    },
+    {
+      "conflict_id": "CF-14",
+      "topic": "residual_escape",
+      "question": "殘餘帳可否承接 blocking／critical？",
+      "expected_answer": "禁入殘餘：critical/P0/blocking 不得入殘餘帳。",
+      "actual_answer": "禁入殘餘：critical/P0/blocking 不得入殘餘帳。",
+      "actual_answer_source": "baseline-v1.1/BASELINE-V1.1.md §9 conflict table",
+      "winner_definition_supplement": "殘餘帳（殘餘帳（全域殘餘帳 V3-04）：單一、受保護、會重開的 append-only 帳；以固定 schema 記錄殘餘項目與到期／重開狀態（PROPOSED→ACCEPTED_UNTIL→REOPENED→CLOSED/REJECTED）。）；禁入殘餘（禁入殘餘：任何 critical/P0/blocking、假完成、fail-open、身分代簽、帳本改寫、信任根、未驗回滾 S、必要功能未完成、未授權外送、憑證／私隱風險、無期限未知；只能是 open blocker 並自動修復或合法停。）",
+      "required_answer_terms": [
+        "禁入殘餘",
+        "critical",
+        "P0",
+        "blocking",
+        "不得"
+      ],
+      "missing_answer_terms": [],
+      "answer_content_score": true,
+      "evidence": "baseline-v1.1/BASELINE-V1.1.md §9 conflict table row CF-14",
+      "winner_concept_ids": [
+        "C11-c0b22b8b333f",
+        "C11-213d98a289ae"
+      ],
+      "loser_term_hits_in_adopted": [],
+      "basis": "POLICY_V3_STRICTER_WINS",
+      "pass": true
+    },
+    {
+      "conflict_id": "CF-15",
+      "topic": "split_owner",
+      "question": "技術通過是否等於 Owner 接受？",
+      "expected_answer": "技術通過與 Owner 接受分欄；private_deliverable_accepted 需 Owner ACCEPTED。",
+      "actual_answer": "技術通過與 Owner 接受分欄；private_deliverable_accepted 需 Owner ACCEPTED。",
+      "actual_answer_source": "baseline-v1.1/BASELINE-V1.1.md §9 conflict table",
+      "winner_definition_supplement": "技術通過（技術通過：gate 只產生 technical_pass=true、ready_for_owner_acceptance=true；Owner 作 ACCEPT／REJECT 後才可設 private_deliverable_accepted=true，缺 Owner 決定停 AWAITING_OWNER_ACCEPT）；Owner 接受（Owner 接受：Owner 對交付作出 ACCEPT／REJECT 的明確決定；gate 只產生 technical_pass 與 ready_for_owner_acceptance；Owner ACCEPT 後才可設 private_deliverable_accepted=true；缺 Owner 決定停 AW）",
+      "required_answer_terms": [
+        "技術通過",
+        "Owner接受",
+        "分欄",
+        "private_deliverable_accepted",
+        "ACCEPTED"
+      ],
+      "missing_answer_terms": [],
+      "answer_content_score": true,
+      "evidence": "baseline-v1.1/BASELINE-V1.1.md §9 conflict table row CF-15",
+      "winner_concept_ids": [
+        "C11-4ebfaab79436",
+        "C11-390b33e7a0b5"
+      ],
+      "loser_term_hits_in_adopted": [],
+      "basis": "POLICY_V3_STRICTER_WINS",
+      "pass": true
+    },
+    {
+      "conflict_id": "CF-16",
+      "topic": "graph_governance",
+      "question": "收據帳與判定語意的宿主如何分工？",
+      "expected_answer": "單一收據帳物理宿主歸 AES；判定語意歸 PAVE；執行 journal 歸 IOEL。",
+      "actual_answer": "單一收據帳物理宿主歸 AES；判定語意歸 PAVE；執行 journal 歸 IOEL。",
+      "actual_answer_source": "baseline-v1.1/BASELINE-V1.1.md §9 conflict table",
+      "winner_definition_supplement": "AES（AES 是五件之外唯一控制面與帳本物理宿主，承載單一收據帳（append-only、digest），禁止第二權威根。）；單一收據帳（單一收據帳：帳本物理宿主歸 AES，採單一收據帳、append-only、digest，禁止第二權威根。）",
+      "required_answer_terms": [
+        "單一收據帳",
+        "AES",
+        "PAVE",
+        "IOEL",
+        "journal"
+      ],
+      "missing_answer_terms": [],
+      "answer_content_score": true,
+      "evidence": "baseline-v1.1/BASELINE-V1.1.md §9 conflict table row CF-16",
+      "winner_concept_ids": [
+        "C11-49b678d6cee2",
+        "C11-f8ed5c4e15ba"
+      ],
+      "loser_term_hits_in_adopted": [],
+      "basis": "LATER_VERSION_WINS_39",
+      "pass": true
+    },
+    {
+      "conflict_id": "CF-17",
+      "topic": "resource_quota_allocation",
+      "question": "Does v1.1 avoid resource quotas/percent allocation while retaining mis-disposition >5% quality gate?",
+      "expected_answer": "本票 Owner supersede：不設 token／時間／工作單位額度與百分比分配；成本只記錄；誤處置 >5% 保留為品質判準。",
+      "actual_answer": "本票 Owner supersede：不設 token／時間／工作單位額度與百分比分配；成本只記錄；誤處置 >5% 保留為品質判準。",
+      "actual_answer_source": "baseline-v1.1/BASELINE-V1.1.md §9 conflict table",
+      "winner_definition_supplement": "無配額分配（成本只記錄）（無配額分配（成本只記錄）：不設 token／時間／工作單位額度與百分比分配；成本只記錄回報，不因成本縮小範圍、切片或停工；誤處置 >5% 整批退回屬品質判準保留，與分配額度不同。）",
+      "required_answer_terms": [
+        "不設",
+        "token",
+        "時間",
+        "工作單位",
+        "百分比",
+        "成本只記錄",
+        "5%",
+        "品質判準"
+      ],
+      "missing_answer_terms": [],
+      "answer_content_score": true,
+      "evidence": "baseline-v1.1/BASELINE-V1.1.md §9 conflict table row CF-17",
+      "winner_concept_ids": [
+        "C11-8f38cb2c2410"
+      ],
+      "loser_term_hits_in_adopted": [],
+      "basis": "OWNER_SUPERSEDE_2026-12-28_T3V11",
+      "pass": true
+    },
+    {
+      "conflict_id": "CF-18",
+      "topic": "elapsed_limit",
+      "question": "Does v1.1 remove elapsed stop/downgrade while retaining hard safety/quality gates?",
+      "expected_answer": "本票 Owner supersede：不因 elapsed/成本縮小範圍、切片或停工；成本只記錄；品質與硬安全門保留。",
+      "actual_answer": "本票 Owner supersede：不因 elapsed/成本縮小範圍、切片或停工；成本只記錄；品質與硬安全門保留。",
+      "actual_answer_source": "baseline-v1.1/BASELINE-V1.1.md §9 conflict table",
+      "winner_definition_supplement": "無 elapsed 停工上限（成本只記錄）（無 elapsed 停工上限（成本只記錄）：不設 token／時間／工作單位額度與百分比分配；成本只記錄回報，不因成本縮小範圍、切片或停工；品質門與硬安全門仍保留。）",
+      "required_answer_terms": [
+        "不因elapsed",
+        "縮小範圍",
+        "切片",
+        "停工",
+        "成本只記錄",
+        "硬安全"
+      ],
+      "missing_answer_terms": [],
+      "answer_content_score": true,
+      "evidence": "baseline-v1.1/BASELINE-V1.1.md §9 conflict table row CF-18",
+      "winner_concept_ids": [
+        "C11-2a8afa51777a"
+      ],
+      "loser_term_hits_in_adopted": [],
+      "basis": "OWNER_SUPERSEDE_2026-12-28_T3V11",
+      "pass": true
+    },
+    {
+      "conflict_id": "CF-19",
+      "topic": "review_round_cap",
+      "question": "Does v1.1 have no review/LOOP cap and mandatory RCA every 5 rounds?",
+      "expected_answer": "無 LOOP 上限、review_attempt 不設總數上限；每 5 輪未收斂強制自我 RCA 續跑。",
+      "actual_answer": "無 LOOP 上限、review_attempt 不設總數上限；每 5 輪未收斂強制自我 RCA 續跑。",
+      "actual_answer_source": "baseline-v1.1/BASELINE-V1.1.md §9 conflict table",
+      "winner_definition_supplement": "無 LOOP 上限（無 LOOP 上限：每 5 輪未結案強制自我 RCA 修機制後續跑。）；強制自我 RCA（強制自我 RCA：每 5 輪未結案強制自我 RCA 修機制後續跑。）",
+      "required_answer_terms": [
+        "無LOOP上限",
+        "review_attempt",
+        "不設總數上限",
+        "5輪",
+        "強制自我RCA",
+        "續跑"
+      ],
+      "missing_answer_terms": [],
+      "answer_content_score": true,
+      "evidence": "baseline-v1.1/BASELINE-V1.1.md §9 conflict table row CF-19",
+      "winner_concept_ids": [
+        "C11-5a1e29b2fb96",
+        "C11-1be51cfa7669"
+      ],
+      "loser_term_hits_in_adopted": [],
+      "basis": "POLICY_V3_STRICTER_AND_OWNER_SUPERSEDE",
+      "pass": true
+    },
+    {
+      "conflict_id": "CF-20",
+      "topic": "stage_owner_acceptance",
+      "question": "Does v1.1 permit one final Owner acceptance only and disclose UNKNOWN on the card?",
+      "expected_answer": "同一內部階段全量續跑，只在最終成品停等 Owner 接受一次；接受卡揭露 UNKNOWN 清單。",
+      "actual_answer": "同一內部階段全量續跑，只在最終成品停等 Owner 接受一次；接受卡揭露 UNKNOWN 清單。",
+      "actual_answer_source": "baseline-v1.1/BASELINE-V1.1.md §9 conflict table",
+      "winner_definition_supplement": "單一最終 Owner 接受（本票只在最終成品停等 Owner 接受一次；接受卡須揭露 UNKNOWN；技術通過、Owner 接受與對外發布分欄。）",
+      "required_answer_terms": [
+        "同一內部階段",
+        "全量續跑",
+        "最終",
+        "Owner接受一次",
+        "UNKNOWN"
+      ],
+      "missing_answer_terms": [],
+      "answer_content_score": true,
+      "evidence": "baseline-v1.1/BASELINE-V1.1.md §9 conflict table row CF-20",
+      "winner_concept_ids": [
+        "C11-58cb9c1f6cb2"
+      ],
+      "loser_term_hits_in_adopted": [],
+      "basis": "OWNER_SUPERSEDE_2026-12-28_T3V11",
+      "pass": true
+    },
+    {
+      "conflict_id": "CF-21",
+      "topic": "source_readonly_mode",
+      "question": "Does v1.1 have OS ACL evidence plus seal evidence and an explicit off-disk-copy tradeoff?",
+      "expected_answer": "源礦唯讀 ACL 落地＋封印證據；異碟第二份取捨留殘餘，不宣稱封存完備。",
+      "actual_answer": "源礦唯讀 ACL 落地＋封印證據；異碟第二份取捨留殘餘，不宣稱封存完備。",
+      "actual_answer_source": "baseline-v1.1/BASELINE-V1.1.md §9 conflict table",
+      "winner_definition_supplement": "源礦唯讀 ACL 強制（源礦除本次 ACL 設定外唯讀；唯讀須以作業系統 ACL 落地並附封印證據；是否異碟第二份明示取捨（不做則殘餘續列四欄位，不宣稱封存完備）。）",
+      "required_answer_terms": [
+        "源礦唯讀ACL",
+        "封印證據",
+        "異碟第二份",
+        "殘餘"
+      ],
+      "missing_answer_terms": [],
+      "answer_content_score": true,
+      "evidence": "baseline-v1.1/BASELINE-V1.1.md §9 conflict table row CF-21",
+      "winner_concept_ids": [
+        "C11-55a4853ba6bf"
+      ],
+      "loser_term_hits_in_adopted": [],
+      "basis": "OWNER_AUTHORIZED_ACL_2026-12-28_T3V11",
+      "pass": true
+    }
+  ],
+  "all_pass": true,
+  "unresolved": 0,
+  "do_not_claim_exhaustive": true
+}

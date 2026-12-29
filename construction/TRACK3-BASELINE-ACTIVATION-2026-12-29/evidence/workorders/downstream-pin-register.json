@@ -1,0 +1,171 @@
+{
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "digest": "sha256:e0ae723ee60e23a278e17fd59bfb535e08b821c4d786abbad5a0fe44dba94e6e",
+  "downstream_artifacts": [
+    {
+      "action": "no_repair_required",
+      "all_checks_pass": true,
+      "artifact": "track2_fabric_TRACK3_INTERFACE_current",
+      "baseline_version_ref": "TRACK3-INTERFACE/V1.1",
+      "checks": {
+        "adopted_concepts_306": true,
+        "conflicts_21_resolved": true,
+        "conflicts_sha_match": true,
+        "handoff_sha_match": true,
+        "interface_version_v11": true,
+        "manifest_sha_match": true,
+        "owner_acceptance_receipt_sha_match": true,
+        "pack_digest_match": true,
+        "provenance_only_172411": true,
+        "status_owner_accepted": true,
+        "track2_interface_md_sha_match": true
+      },
+      "owner": "E12 Track2 closure / fabric owner",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\AES_CKRS_LOOP_E12_CRE_KAF_BLUEPRINT_2026-12-25\\track2-closure-2026-12-29\\fabric\\TRACK3-INTERFACE.json",
+      "pin_status": "CURRENT_PIN_VERIFIED",
+      "sha256": "021d4cfffe860da4ad2b8d2de1fb676065e7cc001761c6d952a52cf911cb150c"
+    },
+    {
+      "action": "queue_confirm_no_consumer_uses_old_path",
+      "artifact": "track2_fabric_TRACK3_INTERFACE_old",
+      "baseline_version_ref": "baseline-v1",
+      "owner": "E12 Track2 closure / fabric owner",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\AES_CKRS_LOOP_E12_CRE_KAF_BLUEPRINT_2026-12-25\\track2-full-2026-12-28\\fabric\\TRACK3-INTERFACE.json",
+      "pin_status": "STOPPED_OLD_VERSION_SUPERSEDED_BY_CURRENT_PIN",
+      "reason": "Pins baseline-v1 pack digest 7394... and pre-v1.1 interface; must not be used as current consumer reference.",
+      "sha256": "0c475c7197215b678254a643bc78e11179b46b6e066b996905d559f01e114e3d"
+    },
+    {
+      "action": "queue_add_consumer_declaration_and_WO_CITATION_V1_if_normative",
+      "all_required_header_fields": false,
+      "artifact": "card44_board_AMBP_v1.0",
+      "bare_c11_count": 0,
+      "baseline_v11_mentions": 0,
+      "baseline_v1_mentions": 0,
+      "baseline_version_ref": "not declared in document citation format",
+      "bytes": 43344,
+      "exists": true,
+      "header_fields": {
+        "baseline_version=baseline-v1.1": false,
+        "claim_ceiling=TEST_ENV_ONLY": false,
+        "concept_id=": false,
+        "locator=": false,
+        "version_digest=": false
+      },
+      "inline_c11_citation_count": 0,
+      "old_digest_mentions": 0,
+      "owner": "總管看板 owner / L2 board",
+      "pack_digest_v11_mentions": 0,
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\SWNF GENIE_Workspace\\research\\2026-12-29_總管看板能力\\02_總管看板能力_AMBP_v1.0.md",
+      "pin_status": "UNPINNED_TO_BASELINE_V11_CITATION_FORMAT",
+      "sha256": "4d18c4c226172c248076cc537fe590070a12c1af4b67b0dda1f69b6216fd7bc8",
+      "uses_wo_citation_v1": false
+    },
+    {
+      "action": "read_only_reference_for_consumer_material",
+      "artifact": "card44_delivery_manifest",
+      "owner": "總管看板 owner / L2 board",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\SWNF GENIE_Workspace\\research\\2026-12-29_總管看板能力\\DELIVERY-MANIFEST.json",
+      "pin_status": "REFERENCE_INPUT_NOT_CURRENT_BASELINE_PIN",
+      "sha256": "6523c4efb1c9d864285aab48ebea963c1e5e7ed74cf8a1b5c74fa8232c256612"
+    },
+    {
+      "action": "queue_migrate_citations_to_concept_id_locator_version_digest",
+      "all_required_header_fields": false,
+      "artifact": "card54_nine_dim_baseline_draft_snapshot",
+      "bare_c11_count": 0,
+      "baseline_v11_mentions": 18,
+      "baseline_v1_mentions": 0,
+      "baseline_version_ref": "baseline-v1.1 mentioned but no C11/locator/version_digest citations",
+      "bytes": 40683,
+      "exists": true,
+      "header_fields": {
+        "baseline_version=baseline-v1.1": false,
+        "claim_ceiling=TEST_ENV_ONLY": false,
+        "concept_id=": false,
+        "locator=": false,
+        "version_digest=": false
+      },
+      "inline_c11_citation_count": 0,
+      "old_digest_mentions": 0,
+      "owner": "GENIE MAKER expansion owner",
+      "pack_digest_v11_mentions": 0,
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\GENIE-MAKER-EXPANSION-2026-12-29\\baseline\\NINE-DIM-BASELINE-v1.md",
+      "pin_status": "NO_C11_CITATION_FORMAT_NEEDS_REPAIR_QUEUE",
+      "sha256": "ee40c22ed6f0b0bf4b11c48192ad19844d2ea107644e845a97ddb9999eb49646",
+      "uses_wo_citation_v1": false
+    },
+    {
+      "action": "queue_request_location_and_version_for_citation_audit",
+      "artifact": "card55_current_material",
+      "baseline_version_ref": null,
+      "owner": "card55 owner (unknown)",
+      "path": null,
+      "pin_status": "UNLOCATED_IN_AUTHORIZED_READ_ONLY_SURFACES",
+      "sha256": null
+    },
+    {
+      "action": "none",
+      "artifact": "track2_kaf_external_reference_registration",
+      "owner": "E12 Track2 closure / fabric owner",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\AES_CKRS_LOOP_E12_CRE_KAF_BLUEPRINT_2026-12-25\\track2-closure-2026-12-29\\fabric\\KAF-EXTERNAL-REFERENCE-REGISTRATION.json",
+      "pin_status": "PRESENT_REFERENCE_ONLY",
+      "sha256": "71da9e15a75a440daabf3c83db8af95ac91c49864681e23e87ecee276546928e"
+    },
+    {
+      "action": "none",
+      "artifact": "track2_baseline_delta_revalidation_trigger",
+      "owner": "E12 Track2 closure / fabric owner",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\AES_CKRS_LOOP_E12_CRE_KAF_BLUEPRINT_2026-12-25\\track2-closure-2026-12-29\\fabric\\BASELINE-DELTA-REVALIDATION-TRIGGER.json",
+      "pin_status": "PRESENT",
+      "sha256": "0b752457044ebf3985022b39029b848ff5d256b3320f2e634ce6fd3e7b9c9986"
+    },
+    {
+      "action": "none",
+      "artifact": "track2_supply_v3_manifest",
+      "owner": "E12 Track2 closure / supply owner",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\AES_CKRS_LOOP_E12_CRE_KAF_BLUEPRINT_2026-12-25\\track2-closure-2026-12-29\\supply-v3\\SUPPLY-MANIFEST.json",
+      "pin_status": "PRESENT_CURRENT_CONSUMED",
+      "sha256": "92db40b087a211d2bd62c2fd205212c8785fd89461c58aa0290e7f739d81ed53"
+    },
+    {
+      "action": "writeback_shape_only_not_modify_owner_bytes",
+      "artifact": "board_card18_proposal_pack",
+      "owner": "BOARD owner",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\BOARD-STANDING-AUTH-2026-12-29\\gates\\CARD18-PROPOSAL-PACK-CURRENT.json",
+      "pin_status": "PRESENT_READ_ONLY_WRITEBACK_TARGET",
+      "sha256": "6578472c87192161952e713c231efa55e2bda509f9b9c89c76c864b374e36603"
+    },
+    {
+      "action": "cross_track_adoption_queue_to_AES_Gen1_owners",
+      "artifact": "track1_s3_migrated_workorders_dir",
+      "owner": "Track1-S3 owner",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK1-GENIE-S3-ENFORCE-READY-2026-12-29\\evidence\\zone2-repairs\\WO-CITATION-MIGRATED",
+      "pin_status": "PRESENT_OWN_DIR_MIGRATION_PACK",
+      "sha256": null
+    }
+  ],
+  "generated_at_utc": "2026-12-29T13:52:41Z",
+  "old_version_stopped_items": [
+    "track2_fabric_TRACK3_INTERFACE_old"
+  ],
+  "repair_queue_count": 7,
+  "schema": "T3BA-DOWNSTREAM-PIN-REGISTER/1",
+  "track2_current_pin_all_pass": true,
+  "track2_current_pin_checks": {
+    "adopted_concepts_306": true,
+    "conflicts_21_resolved": true,
+    "conflicts_sha_match": true,
+    "handoff_sha_match": true,
+    "interface_version_v11": true,
+    "manifest_sha_match": true,
+    "owner_acceptance_receipt_sha_match": true,
+    "pack_digest_match": true,
+    "provenance_only_172411": true,
+    "status_owner_accepted": true,
+    "track2_interface_md_sha_match": true
+  },
+  "unlocated_items": [
+    "card55_current_material"
+  ]
+}

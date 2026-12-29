@@ -1,0 +1,14 @@
+{
+  "archive_sha256": "de278ded190ec8eaf594d178bc311e688bad40780663bf93b11ad29047f5e62b",
+  "criteria_pin_matches_restored_code": true,
+  "external_write_rollback_records_ok": true,
+  "file_count": 234,
+  "manifest_digest": "sha256:68526c4acc19b5342533aa12f6abe5b260509cb7d743f6c4cd518cc338371aa8",
+  "ok": true,
+  "readback": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK1-DAEMON-SHADOW-2026-12-29\\segment2\\seal\\READBACK.json",
+  "readback_ok": true,
+  "receipt": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK1-DAEMON-SHADOW-2026-12-29\\segment2\\seal\\SEAL-RECEIPT.json",
+  "restore": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK1-DAEMON-SHADOW-2026-12-29\\segment2\\seal\\RESTORE-DRILL.json",
+  "restore_ok": true,
+  "seal_digest": "sha256:d348f84a52c417711544ea8f7775af1e16ef1d06a1c41cf3551ec6ede3135a8b"
+}

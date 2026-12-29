@@ -1,0 +1,65 @@
+{
+  "chunks": [
+    {
+      "chunk_id": "D04",
+      "start_line": 7201,
+      "end_line": 9600,
+      "lines_read": 2400,
+      "subwindows": 5,
+      "claims_count": 50,
+      "status": "DONE"
+    }
+  ],
+  "claims": 50,
+  "total_claims": 50,
+  "quote_validation": {
+    "checked": 50,
+    "passed": 50,
+    "failed": 0,
+    "max_quote_length": 119
+  },
+  "notes": "D04 覆蓋 source 討論 7201-9600 全段（12-07 SWNF 命名/七單位/Profile-ESMM/OS Team/Pi/能力織體，及 SWNDF 原意與外部技術選型研究）。全段早於 Owner 2026-12-29 18:23/18:24 戰略更正；已按現行錨點重判法位。OVERTURNED/EXPLICIT_DISCARD：Hermes Desktop 主基座（8192）、Multi-Agent Collaboration（8187）。UNDECIDED：Hindsight、OpenViking、Graphiti、Semantica/Plasmod、PD06 舊基線清單（候選或舊選型，須與現行共識對帳）。保留現行意圖：GENIE 單一入口、SWNF/SWNDF 分層、能力織體與 Owner Separation、JIT/Agent-less、最小可治理單位、真門/真相權威、外部 Harness 不取得主權。",
+  "claim_type_counts": {
+    "BOUNDARY": 5,
+    "CAPABILITY": 4,
+    "CONFLICT": 1,
+    "FUNCTION": 1,
+    "GOAL": 4,
+    "GOVERNANCE": 4,
+    "PAIN": 1,
+    "POSITION": 12,
+    "REQUIREMENT": 8,
+    "TECH": 8,
+    "UX": 1,
+    "WORKFLOW": 1
+  },
+  "legal_position_counts": {
+    "CURRENT": 43,
+    "OVERTURNED": 2,
+    "UNDECIDED": 5
+  },
+  "intent_landing_candidate_counts": {
+    "AMBP_CLAUSE": 37,
+    "EXPLICIT_DISCARD": 2,
+    "QUEUE_ROW": 11
+  },
+  "dimension_hint_counts": {
+    "功能": 1,
+    "原始意圖": 4,
+    "技術選型": 9,
+    "用戶現況": 1,
+    "目標": 6,
+    "能力": 3,
+    "要求": 10,
+    "設計升級原意": 15,
+    "需求痛點": 1
+  },
+  "gaps": [
+    "D04 區段無薄編譯腳手架、CANDIDATE_ONLY、終態 HANDED_OFF、真多人格、資源配額/無配額、ARTIFICIAL opt-in、Muse、艦隊副手外部 RCA、SUNF/enforce 等明文；最接近者為 Profile 的受控 Candidate/Qualification、Multi-Agent Collaboration 修正、ephemeral composition 銷毀/保留，已分別標記，未補造原文。",
+    "Hermes-first 以 8192 舊方案列『Hermes Desktop 為主基座』辨識，已標 OVERTURNED/EXPLICIT_DISCARD；8192 同列與 8174 的早期 Harness 接入屬一般相容性，不等於現行宿主序。",
+    "D04 無 AMBP-FULL C-19 LAFE 額度帳、VT-11~15 或封閉生成/fuzz 明文（C-19 矛盾在 AMBP-FULL 本體，不在本礦段）；封閉生成/fuzz 僅能連到 8883-8893 的 Executable≠Qualified/世界作用閉環要求。",
+    "部分長表（7420-7427 四層原生化、7432-7444 八特徵、7539-7547 七單位、7597-7606 Agent/Profile 對比、7909-7919 多尺度槽位、8282-8294 十一項 Qualification、9163-9185 PD06 清單、9575-9583 七原則）以代表列或總綱句為 quote，完整清單寫入 claim；未逐列成 claim。",
+    "原礦 7201-8471 為 12-07 前一回合回覆尾段（原檔未在該段重印時間戳），8473 後為 12-07 23:48 另一回合；整段均按 2026-12-07 標記。",
+    "D04 只抽取與重判原礦主張，不裁決 66+VT5+2 分母、38/29 重判、九維基線定版或 delta AMBP 本體。"
+  ]
+}

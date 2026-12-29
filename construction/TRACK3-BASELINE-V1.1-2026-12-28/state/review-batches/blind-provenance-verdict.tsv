@@ -1,0 +1,121 @@
+sample_id	concept_id	verdict	category	reason
+BP-0001	C-2b4a91c084b9	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅是『不要寫成 GPU 版 CPU 虛擬核心』的寫作警語片段，未提出可重用機制。
+BP-0002	C-44a7a4cf5f2e	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	Vibe Engineering 僅是未穩定術語與外部評述，不是核心設計概念。
+BP-0003	C-2e899673db0f	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅 Oracle 章節標題，無定義或可重用機制。
+BP-0004	C-8c9298903ab5	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅『風險、誤用與防護』章節標題。
+BP-0005	C-f4047ea47646	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	MVP 僅為一般專案名詞與章節標題。
+BP-0006	C-99709e58d687	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅孤立詞 consumer，未給角色契約或核心規則。
+BP-0007	C-54717aa59434	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅『Mandatory C1→C4 semantic gates』章節標題，未定義 C1–C4 機制或條件。
+BP-0008	C-e9f55013ed82	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅 AI-learnable Summary 章節標題，無核心機制。
+BP-0009	C-3a0e1b5b5b9b	FALSE_NEGATIVE_MERGE	KERNEL	protocol revision 明列 interface mapping、重建 AdapterBoundary/parity、protocol-bound profiles 與保留前版 profile，屬 drift/requalification 與 adapter contract 可重用規則；併入既有正本。
+BP-0010	C-e65b528a30e3	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅 Preconditions 章節標題，無特定前置條件。
+BP-0011	C-74725e8bb092	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅 Source Metadata 章節標題，無中介資料契約。
+BP-0012	C-2adef0815cdc	FALSE_NEGATIVE_MERGE	SPFR	canonical machine status 分軸且 UI projection 不再具權威 lifecycle，是正本／投影分離核心規則；併入既有 ProjectionContract/RunStateProjection 正本。
+BP-0013	C-1dc3f6ca7f18	FALSE_NEGATIVE_ADOPT	CAME	明確區分來源 anchor 已定位的 ROUTED 與 reader-facing prose 已存在的 PROSE_LANDED，是可重用 provenance/trace 防假完成狀態機，應收養。
+BP-0014	C-755b66843e79	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅反例標籤與一則領域示例，不是設計概念。
+BP-0015	C-a0dc522f35df	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅正例標籤與單一客服示例，不是可重用機制。
+BP-0016	C-74ffb2038d95	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	GENIE.md 種子／基因圖譜／啟動契約屬檔案隱喻且明示非規範，未提供可操作契約。
+BP-0017	C-fe3ee65097b2	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅一句專案指標取捨『REJECT LOC target』，未形成核心可重用治理機制。
+BP-0018	C-74778e016f9b	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅 PredevMinimumClosure Policy 章節標題，無策略內容或閘門規則。
+BP-0019	C-1478edfa627b	UNKNOWN	UNKNOWN	僅『三套 schema｜D3｜D2｜降低』殘表，未說明三套 schema 的內容、權威或 Consumer，證據不足。
+BP-0020	C-1a1e61e8a9cf	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅 Source locator 章節標題，未提出定位契約。
+BP-0021	C-2e5c8632c369	UNKNOWN	UNKNOWN	僅『Fan-in schema｜simple output｜root output｜typed candidate collapse｜REQUIRED』殘表，缺上下游語境與契約定義，無法確定是否核心。
+BP-0022	C-4cc8c6554696	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅『Evidence loop 必須真能跑』標題，未給證據迴圈結構或規則。
+BP-0023	C-e460f39a965b	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅 Rollback 章節標題，無特定回滾不變量。
+BP-0024	C-0337d7900d1c	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅 Check/Applicability/Purpose/Failure 表頭，非設計概念。
+BP-0025	C-56eb6de076ad	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅 Local SPEC Full Contracts 章節標題。
+BP-0026	C-11013979cc35	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅 Step/Microcycle 表頭，無機制內容。
+BP-0027	C-6d757cb55c81	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅框架衍生之 ABI 標籤列（Cordis-derived），無契約條款與核心可重用規則。
+BP-0028	C-d1d60e196708	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅刷遊戲 reward 失敗示例，屬領域示例而非核心概念。
+BP-0029	C-1dbf63c840fc	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅泛用 meta-controller 角色註解，無核心權威、生命週期或治理契約。
+BP-0030	C-9b90889bb4c4	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅 Object/State Matrix 章節標題，未呈現矩陣或不變量。
+BP-0031	C-1126d0be664d	FALSE_NEGATIVE_ADOPT	PAVE	payload 或 generation 變更即觸發 REAPPROVAL_REQUIRED，是明確的核准失效與重批規則，應收養。
+BP-0032	C-b82648f268c1	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅 Owner 章節標題，屬泛用角色詞。
+BP-0033	C-a429a586c867	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅 chatgpt response 章節標題，不是概念。
+BP-0034	C-29678de7e25e	FALSE_NEGATIVE_ADOPT	CROSS_CUTTING	SelectionContext→InteractionIntent→owner validation→task/session projection 是跨 PAVE/SPFR 的固定有序機制，保留 owner validation 邊界，應收養。
+BP-0035	C-369ddcd42e98	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅 Readback 章節標題，未給讀回契約或不變量。
+BP-0036	C-ad200eab86a6	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅 AI/LLM 檢索提示章節標題，無核心機制。
+BP-0037	C-ceff61269c44	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	GitHub rulesets 僅工具／平台功能名，非核心概念。
+BP-0038	C-35189f155322	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅 Output 章節標題，屬泛用詞。
+BP-0039	C-0e712e255514	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅 phase 0→5 施工流程標題，未列階段責任或閘門。
+BP-0040	C-2b61adea3690	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	CLI 僅工具介面名稱與章節標題。
+BP-0041	C-ff3e4056ccef	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅第一個 MVP 驗收門檻章節標題，屬專案里程碑而非核心機制。
+BP-0042	C-f4a70e2bb226	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	AG-UI protocol 僅外部協定／工具名稱。
+BP-0043	C-29d227811ace	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	屬 TCA 定價意見，非 SWNF GENIE 五件／kernel／帳本等核心機制。
+BP-0044	C-d4beb52026e6	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅泛用 Business KPI 舉例，未提出核心量測契約。
+BP-0045	C-ce5970c3580d	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅『選擇 artifact-specific schema』泛用指引，無具體 schema 或治理規則。
+BP-0046	C-883f5026a067	FALSE_NEGATIVE_MERGE	LAFE	『啟用 F06 角色職族不等於共享同一 authority』是可重用權威分離規則；併入既有角色／權威邊界與 Maker≠Checker、Owner/checker 正本。
+BP-0047	C-f8a418c31acc	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅高階價值協議哲學與隱喻，無可操作契約；依範圍只作語意溯源。
+BP-0048	C-5915536d859a	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	SGLang 為供應商／工具說明與垂直基建材料。
+BP-0049	C-a09e8c11d7b8	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅 Product rules 章節標題。
+BP-0050	C-6659462fc853	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅 Acceptance 章節標題，未定義 acceptance 語義。
+BP-0051	C-65a83a157014	FALSE_NEGATIVE_MERGE	GOVERNANCE	stateless provider 以 shadow→parity→cutover、單一 canonical writer、達 parity 後撤舊路，是明確遷移治理規則；併入既有 Release/migration 與 RELEASE_AUTHORIZED→SHADOW 正本。
+BP-0052	C-f0e667a244ff	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅 Negative Fixture 章節標題，屬泛用測試詞。
+BP-0053	C-ecb2383b5f73	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅 Decision 章節標題，無決策契約。
+BP-0054	C-594d674ec0b8	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅來源技巧與細節整合章節標題，無可重用結構。
+BP-0055	C-497d53f6cf52	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅 Required fields 章節標題，未列欄位或規則。
+BP-0056	C-08f960deddbe	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅 Migration 章節標題，屬泛用流程詞。
+BP-0057	C-d026ce15c66e	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅 Legal transition shortcuts 章節標題，未定義合法轉移或捷徑規則。
+BP-0058	C-9f7a7d14b21e	UNKNOWN	UNKNOWN	僅列 source_item／integrated_rule_or_detail／landing_reason／status 欄名，無狀態語義、不可變或權威規則，證據不足。
+BP-0059	C-66529e1a051e	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅 Input 章節標題，屬泛用詞。
+BP-0060	C-5c6f507eb7cb	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅 SWOF 名稱標題，不是設計概念。
+BP-0061	C-e21b32a91654	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅 Handoff security invariants 章節標題，未列任何 handoff 安全不變量。
+BP-0062	C-669ad3eb9dde	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅『Acceptance schema = contract/schema』表格片段，未給具體契約。
+BP-0063	C-6e16d25cb91e	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	AI 大模型商業戰術歷史屬外部產業評論，非核心設計。
+BP-0064	C-1b87acd71237	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅章節定位章節標題。
+BP-0065	C-d7b2be7bd6ee	FALSE_NEGATIVE_ADOPT	CROSS_CUTTING	先凍結高價值 User Job、取准入來源、做最小 Artifact、以最簡 surface 執行並收 receipt，只有證據顯示能力不足才加 runtime investment；是明確可重用的最小充分路徑原則，應收養。
+BP-0066	C-f1f1fbcb1971	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅 Culture-as-hard-rule 的 REJECT 標記，未提供可重用治理機制。
+BP-0067	C-ad3f659077ea	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅 Term/r1 meaning/Must not be confused with 表頭。
+BP-0068	C-cbd332ae2171	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅 Human 章節標題，屬泛用角色詞。
+BP-0069	C-f960c9189464	FALSE_NEGATIVE_MERGE	PAVE	objective 與 acceptance 先行定義、training execution truth 另由 DOC-08 單一擁有，體現 acceptance／execution 權威分離；併入 PAVE 既有 acceptance 與單一 owner 正本。
+BP-0070	C-4b3baa009acf	FALSE_NEGATIVE_MERGE	KERNEL	protocol generation 變更需把舊 session 假設標 drift，建 migration adapter＋conformance 後 requalify，反例是不作為到 runtime 才失敗；屬既有 Drift/requalification 核心，應併入。
+BP-0071	C-d8ee0f7caeeb	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅風險與邊界章節標題。
+BP-0072	C-6618e8ea4b5a	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	GitHub Actions/rulesets 僅工具／平台名稱。
+BP-0073	C-fdd78dc6a10d	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅『engineering narrow waist』一句隱喻，未定義腰部介面或契約。
+BP-0074	C-c69f7cb3584c	FALSE_NEGATIVE_MERGE	LAFE	Owner（canonical owner）／Producer（intake compiler）／Checker（獨立稽核）三角色分離與 hard-required 證據閘，是可重用角色治理；併入既有 Maker≠Checker、Owner/checker 正本。
+BP-0075	C-fe2c2a138726	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅 Status 章節標題，屬泛用詞。
+BP-0076	C-8c17ad8c4ab2	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅 Evidence 章節標題，屬泛用詞。
+BP-0077	C-a082bdb2fad1	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅 Mirror event ledger schema 章節標題，未列事件欄位、不可變性或冪等規則。
+BP-0078	C-34a7e5e0873c	FALSE_NEGATIVE_ADOPT	CAME	JIT 明確限定為核對 source clause 或 provider currentness 時才取回，是按需新鮮度驗證政策而非泛用口號，應收養。
+BP-0079	C-2ceff33faca2	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅 Type／定義／可否接受 WorkOrder／典型例表頭。
+BP-0080	C-412b0f849cfb	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅泛用 API 驗證步驟註記，未形成可重用核心機制。
+BP-0081	C-1f46645d2542	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅 Purpose 章節標題。
+BP-0082	C-c54ecd44163c	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅 SWNF 章節標題。
+BP-0083	C-6fd06998ad2e	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅『左手拿槍、外套破損位置』示例，屬虛構情節／領域材料。
+BP-0084	C-3ae317c51f0f	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅 Positive fixture 章節標題，屬泛用測試詞。
+BP-0085	C-d2d09ad7fa9e	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅單一 Federation 部署註記（BG0 local signed DAG／預設離線），未形成核心治理契約。
+BP-0086	C-02f1682e182b	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅 Reproducibility envelope 章節標題，未列重現包內容或驗證規則。
+BP-0087	C-7b1fab666cbd	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅單一 DOC-07/web evidence 查詢句，不是可重用概念。
+BP-0088	C-583c63590385	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅驗收標準章節標題。
+BP-0089	C-29ba24207a9a	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅 Placement Rules 章節標題，未列放置規則。
+BP-0090	C-3ebddc9f4c00	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅 Field/Value 表頭，不是概念。
+BP-0091	C-cf1015ac04bb	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅 GENIE 章節標題，不是設計概念。
+BP-0092	C-728efe09593d	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅 Source Fence 章節標題，未定義 fence 邊界或政策。
+BP-0093	C-d9b3d3efc39b	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	機器人／世界模型屬垂直領域材料，非 SWNF GENIE 核心。
+BP-0094	C-e79b1f3a9909	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅 Claim Ceiling 章節標題，未定義 claim 上限機制。
+BP-0095	C-2aa9e54cd849	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅 Interface 章節標題，屬泛用詞。
+BP-0096	C-b5c180aad2ed	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅 Positive case 章節標題。
+BP-0097	C-d11eb709ffee	FALSE_NEGATIVE_ADOPT	IOEL	初始 producer/consumer handoff state 要求先過 schema/authority precondition，並帶 correlation_id／operation_id／schema_version，是可重用執行交接 envelope 契約，應收養。
+BP-0098	C-de59371fe4a3	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅 Trigger 章節標題，屬泛用詞。
+BP-0099	C-5485591ed450	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅 Residency／DR Contract 章節標題，無核心契約內容。
+BP-0100	C-27e5198612a5	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅 you asked 對話標題，不是概念。
+BP-0101	C-a1d9db73eb1d	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅 MissionCharacterization contract 名稱片段，未給契約。
+BP-0102	C-4a062da81f19	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅實例與反例章節標題。
+BP-0103	C-6b7a6f4805f6	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅 Admission Gate 章節標題，未列准入條件、權威或拒絕型別。
+BP-0104	C-2b24eeb56535	FALSE_NEGATIVE_MERGE	PAVE	trace state 不得以 PASS 混淆 prose landing 與 acceptance；acceptance 是另一 object 的 predicate，屬既有 status/artifact overclaim 與狀態分離正本，應併入。
+BP-0105	C-de71e8acbe02	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅世界模型片段標題，屬泛用／垂直材料。
+BP-0106	C-dc91c5a2e234	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅『Phase 3 接主流 agent 的薄契約』章節標題，未列薄契約條款。
+BP-0107	C-03d600f6dc6a	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅 Interfaces 章節標題，屬泛用詞。
+BP-0108	C-4354e2e40357	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅 BODY 章節的撰寫順序規範（先正面約束再反模式），非五件／kernel／帳本等核心治理機制。
+BP-0109	C-1391013f2b79	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅核心定義與術語章節標題。
+BP-0110	C-6250ddc8e30d	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅孤立 fallback 詞，未定義回退機制。
+BP-0111	C-9f5f6c8d6a51	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅 Route-out 章節標題，屬泛用路由詞。
+BP-0112	C-b10379cc3bca	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	碳匯／碳權 AI-dMRV 證據引擎屬垂直領域材料，非核心通用設計。
+BP-0113	C-1e0a20b253c3	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅『vendor schema 定義 correctness』風險備註，未提出控制機制。
+BP-0114	C-58cee513c83f	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅 Workflow 章節標題，屬泛用詞。
+BP-0115	C-2fc09ccef538	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅 Agent Engine 化四優勢章節標題，屬效益提綱。
+BP-0116	C-a423e11db9f1	FALSE_NEGATIVE_MERGE	PAVE	ProductOutcome→StateCommit 不得直接成立且標 REJECTED，owner／acceptance 必須獨立；屬既有 Independent Acceptance≠Release／狀態分離正本，應併入。
+BP-0117	C-fd10b4369434	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅 Engineering Contract Annex 標題，未列核心狀態機與資料契約正文。
+BP-0118	C-330f7823cd35	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅 Authority 章節標題，屬泛用詞。
+BP-0119	C-a5b969d3eeba	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅 Source Basis 章節標題，無來源依據契約。
+BP-0120	C-7fc6ffc4c538	CONFIRM_PROVENANCE_ONLY	PROVENANCE_ONLY	僅 Merge 章節標題，屬泛用詞。

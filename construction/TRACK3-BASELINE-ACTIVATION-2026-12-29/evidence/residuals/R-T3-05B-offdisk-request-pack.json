@@ -1,0 +1,82 @@
+{
+  "authorization_required": [
+    "authorized off-disk target path",
+    "write permission for that target",
+    "Owner approval"
+  ],
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "digest": "sha256:9090cf88d583ee5ddea9c789153c58fe1cd32fbdef01c2ddd20fa4475f866fa6",
+  "four_fields": {
+    "compensation": "portable seal kit + verifier + off-disk request pack; source ACL and hashes; no off-disk redundancy yet",
+    "event_and_deadline": "Owner provides authorized off-disk target OR before single-disk failure/migration ; 2027-03-28T23:59:59+08:00",
+    "impact_ceiling": "5,985 files / 933 dirs / 757,694,770 bytes have no off-disk second copy; single-disk loss risk",
+    "owner_ticket": "T3-V11-SEAL-OFFDISK-01 / T3BA-SEAL-OFFDISK-01"
+  },
+  "generated_at_utc": "2026-12-29T14:06:30Z",
+  "not_claiming_complete": true,
+  "off_disk_copy_completed": false,
+  "portable_kit": {
+    "contents": [
+      {
+        "bytes": 1063,
+        "name": "SOURCE-ARCHIVE-RECEIPT.json",
+        "sha256": "2a214f75740a62fd33c9cd07b62fba8f09ccb3a0270cbb56b2b0d67610ff9a2e",
+        "source_path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK3-EXTRACTION-BASELINE-2026-12-28\\source-archive\\SOURCE-ARCHIVE-RECEIPT.json"
+      },
+      {
+        "bytes": 2505537,
+        "name": "SOURCE-ARCHIVE-MANIFEST.json",
+        "sha256": "4e1a3bd35f4377cf2ef36cba7583bc771435eac8d176c55c9ebe506532ca56dd",
+        "source_path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK3-EXTRACTION-BASELINE-2026-12-28\\source-archive\\SOURCE-ARCHIVE-MANIFEST.json"
+      },
+      {
+        "bytes": 3682,
+        "name": "BASELINE-MANIFEST.json",
+        "sha256": "dcc90b0d2624438b9245ff48e3c693f6bca6550d0d0e27a016f1ed9fc6eadf1a",
+        "source_path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK3-BASELINE-V1.1-2026-12-28\\baseline-v1.1\\BASELINE-MANIFEST.json"
+      },
+      {
+        "bytes": 460,
+        "name": "PACK-DIGEST.json",
+        "sha256": "d63d791f544eaf9a527db849736e4f6004d4cbe00fa1bd42170b63ebe3cd176f",
+        "source_path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK3-BASELINE-V1.1-2026-12-28\\baseline-v1.1\\PACK-DIGEST.json"
+      },
+      {
+        "bytes": 5177,
+        "name": "OWNER-ACCEPTANCE-RECEIPT.json",
+        "sha256": "ff169649277023a5556847bc13b2569289b67d8ee7c01dc33a07251209bbd8ad",
+        "source_path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK3-BASELINE-V1.1-2026-12-28\\evidence\\post-acceptance\\OWNER-ACCEPTANCE-RECEIPT.json"
+      },
+      {
+        "bytes": 5538,
+        "name": "ACCEPTANCE-STATUS-REGISTER.json",
+        "sha256": "909e4ab3737b230ebb828be69c8e41cd373209f7c195592bee74f8d2b1f3fcca",
+        "source_path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK3-BASELINE-ACTIVATION-2026-12-29\\evidence\\acceptance\\ACCEPTANCE-STATUS-REGISTER.json"
+      }
+    ],
+    "dir": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK3-BASELINE-ACTIVATION-2026-12-29\\evidence\\residuals\\R-T3-05B-portable-seal-kit",
+    "does_not_include_source_bytes": true,
+    "zip": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK3-BASELINE-ACTIVATION-2026-12-29\\evidence\\residuals\\R-T3-05B-portable-seal-kit.zip",
+    "zip_bytes": 493550,
+    "zip_sha256": "37c3deb0d3b413f1d8bd152a9ea2ae9b94650efb021bb2638c45089267e09110"
+  },
+  "request": "Authorize an off-disk target for a second copy of the source mine (5,985 files / 933 dirs / 757,694,770 bytes).",
+  "request_to": "Owner / storage owner",
+  "schema": "T3BA-R-T3-05B-OFFDISK-REQUEST-PACK/1",
+  "source_mine": {
+    "archive_receipt": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK3-EXTRACTION-BASELINE-2026-12-28\\source-archive\\SOURCE-ARCHIVE-RECEIPT.json",
+    "archive_receipt_sha256": "2a214f75740a62fd33c9cd07b62fba8f09ccb3a0270cbb56b2b0d67610ff9a2e",
+    "bytes": 757694770,
+    "dirs": 933,
+    "files": 5985,
+    "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\資料庫\\SWNF資料庫",
+    "tree_digest": "sha256:9d5201473d62d5a556c7d5fe83b93d709e0b18437af8dd19203746febeec5adb"
+  },
+  "verification_steps": [
+    "copy source mine recursively to authorized target",
+    "run kit verify_source_archive.py <offdisk_root>",
+    "require 5,985 files hashed 0 mismatch and tree digest match",
+    "append readback receipt to shared ledger"
+  ],
+  "why": "R-T3-05B single-disk loss risk; no authorized off-disk writable root exists at this time."
+}

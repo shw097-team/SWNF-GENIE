@@ -1,0 +1,77 @@
+{
+  "bad_violation_corpus": {
+    "n": 83,
+    "original_injection_definition_source": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK3-BASELINE-V1.1-2026-12-28\\scripts\\09_drift_enforcement.py",
+    "raw_replay_required": true,
+    "role": "101 result/detail rows (83 bad / 18 good) in drift-enforcement.json, not original injection full text; independent raw replay from 09_drift_enforcement.py caught 74/83 bad and blocked 17/18 good controls",
+    "sha256": "837659d84bad4eaf78eec391b43a10440392f26420751eefa646556446c41df8",
+    "source": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK3-BASELINE-V1.1-2026-12-28\\evidence\\drift-enforcement.json"
+  },
+  "card55_status": "UNLOCATED_IN_AUTHORIZED_READ_ONLY_SURFACES",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "clean_real_control": {
+    "citation_bearing_non_history_non_loser_lines": 344,
+    "construction": "derived from real baseline-v1.1 doc; 21 history CF rows and 4 loser/negation normative lines excluded in Track1 activation evidence; unfiltered 4/348 block is disclosed and citation-gate evidence is REDO_REQUIRED",
+    "current_gate_blocks_on_unfiltered": 4,
+    "excluded_loser_or_negation_lines": 4,
+    "lines_after_history_exclusion_only": 348,
+    "prefiltered_clean_control": true,
+    "sha256": "9a3a388113adaa6e6f1e89d70eb4ad3bb6518a9575a887426c434bb3ffec634c",
+    "source": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK3-BASELINE-V1.1-2026-12-28\\baseline-v1.1\\BASELINE-V1.1.md"
+  },
+  "digest": "sha256:7d13d9759f10b83ef0b2235ed1fdfe0245051ec08b33093f1ded66d111fe6365",
+  "downstream_materials": [
+    {
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\SWNF GENIE_Workspace\\research\\2026-12-29_總管看板能力\\02_總管看板能力_AMBP_v1.0.md",
+      "role": "card44 current consumer material",
+      "sha256": "4d18c4c226172c248076cc537fe590070a12c1af4b67b0dda1f69b6216fd7bc8"
+    },
+    {
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\SWNF GENIE_Workspace\\research\\2026-12-29_總管看板能力\\DELIVERY-MANIFEST.json",
+      "role": "card44 reference manifest",
+      "sha256": "6523c4efb1c9d864285aab48ebea963c1e5e7ed74cf8a1b5c74fa8232c256612"
+    },
+    {
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\GENIE-MAKER-EXPANSION-2026-12-29\\baseline\\NINE-DIM-BASELINE-v1.md",
+      "role": "card54 draft consumer material",
+      "sha256": "ee40c22ed6f0b0bf4b11c48192ad19844d2ea107644e845a97ddb9999eb49646"
+    },
+    {
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\AES_CKRS_LOOP_E12_CRE_KAF_BLUEPRINT_2026-12-25\\track2-closure-2026-12-29\\fabric\\TRACK3-INTERFACE.json",
+      "role": "track2 current pinned interface",
+      "sha256": "021d4cfffe860da4ad2b8d2de1fb676065e7cc001761c6d952a52cf911cb150c"
+    }
+  ],
+  "generated_at_utc": "2026-12-29T14:38:59Z",
+  "migrated_work_orders": [
+    {
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK1-GENIE-S3-ENFORCE-READY-2026-12-29\\evidence\\zone2-repairs\\WO-CITATION-MIGRATED\\WO-AES-L3-CHECK-001.WO-CITATION-V1.json",
+      "role": "Track1-S3 own-dir migrated WO-CITATION-V1 copy",
+      "sha256": "6fafa88817e89489194069832a454283883fa954600cbf2b1d7ffd21f68c484c"
+    },
+    {
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK1-GENIE-S3-ENFORCE-READY-2026-12-29\\evidence\\zone2-repairs\\WO-CITATION-MIGRATED\\WO-GEN1-REAL-001-TRUTH-EVENTS.WO-CITATION-V1.json",
+      "role": "Track1-S3 own-dir migrated WO-CITATION-V1 copy",
+      "sha256": "3642af65176f2a899b7fbb13a0866018a9fd3d8023b6d92647b2aa3927dfc50e"
+    }
+  ],
+  "no_self_made_clean_corpus": true,
+  "no_self_selected_soft_corpus": false,
+  "prefilter_disclosure": "Clean control excludes 4 negation/loser lines; raw unfiltered 4/348 block is disclosed. Corpus is real baseline text, not self-made, but not an unfiltered soft-free corpus.",
+  "rule": "Real corpus only; no self-selected soft corpus and no self-made clean corpus. Clean control is real baseline-v1.1 citation-bearing lines; bad corpus is baseline-v1.1 drift-enforcement real injection corpus.",
+  "schema": "T3BA-FROZEN-REAL-CORPUS-MANIFEST/1",
+  "work_orders_frozen": [
+    {
+      "id": "WO-AES-L3-CHECK-001",
+      "path": "C:\\Projects\\Agent_Workspace\\AES_Workspace\\fleet\\l1l2-lite\\dogfood\\WO-AES-L3-CHECK-001.json",
+      "role": "real pre-v1.1 WO original",
+      "sha256": "061961e13310c31cd7a3ca2a542adef2e86986a401e687dc9cf38c39755f11de"
+    },
+    {
+      "id": "WO-GEN1-REAL-001-TRUTH-EVENTS",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\SWNF GENIE_Workspace\\gen1\\ledger\\wo-truth-events.json",
+      "role": "real pre-v1.1 WO truth events original",
+      "sha256": "a3b968e45e65d5d27780b9ddb215825877f2efdfff03aa99c334d4118970fe0d"
+    }
+  ]
+}

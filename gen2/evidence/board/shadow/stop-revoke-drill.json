@@ -1,0 +1,15 @@
+{
+  "board_id": "B-SHADOW-DRILL",
+  "dispatch_effect": 0,
+  "drill_only": true,
+  "lease_created_in_drill": true,
+  "new_dispatch_allowed": false,
+  "old_token_active_after_stop": false,
+  "old_token_code": "LEASE_REVOKED",
+  "ready_after_stop": 0,
+  "receipt_type": "StopRevokeDrillReceipt/1",
+  "result": "PASS",
+  "revoked_leases": 1,
+  "side_effect_calls": 0,
+  "stage": "S0"
+}

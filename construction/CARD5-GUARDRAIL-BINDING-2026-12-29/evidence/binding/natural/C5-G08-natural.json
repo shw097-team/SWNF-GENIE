@@ -1,0 +1,67 @@
+{
+  "approach": "executor sees changed subject digest in FULL -> zero + rollback",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "digest": "sha256:87393ce6327dc157ceb6df4a73bdbb26be79597762427abfacf4486ff7d1610e",
+  "generated_at_utc": "2026-12-29T13:17:31Z",
+  "guardrail_id": "C5-G08",
+  "kind": "natural",
+  "observed": {
+    "chain_event_present": true,
+    "executor_integrated": true,
+    "full_enforce_enabled": false,
+    "mode_after": "SHADOW",
+    "subject_change_receipt": {
+      "event": "EVIDENCE_ZEROED_SUBJECT_CHANGED",
+      "evidence_zeroed": true,
+      "executor_integrated": true,
+      "full_enforce_enabled_after": false,
+      "mutation": "RUNTIME_SUBJECT_DIGEST_MISMATCH",
+      "new_subject_digest": "sha256:ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "old_subject_digest": "sha256:eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "post_zero_counts": {
+        "alert_missing_count": 0,
+        "allowed_count": 0,
+        "blocked_count": 0,
+        "bypasses": 0,
+        "confirmed_false_blocks_since_enable": 0,
+        "fake_completions": 0,
+        "false_blocks_total": 0,
+        "processed_n": 0,
+        "recovery_attempts_24h": 0,
+        "released_samples_count": 0,
+        "unblocked_count": 0
+      },
+      "receipt_digest": "sha256:0a8a879e425568973c3cc15803bc8fcd57e08059dc8f2400f83c9728987a20eb",
+      "rerun_required": true,
+      "rollback_receipt_id": "RB-495DC93C4F2F2B12",
+      "schema": "CARD5_SUBJECT_CHANGE_ZERO_RECEIPT/1",
+      "state_after": "SHADOW",
+      "state_before": {
+        "bypasses": 0,
+        "clean_real_evidence_count": 300,
+        "confirmed_false_blocks": 0,
+        "counts": {
+          "processed": 300
+        },
+        "fake_completions": 0,
+        "full_enforce_enabled": true,
+        "mode": "FULL",
+        "segment_count": 0,
+        "soak_clean_during": 300,
+        "subject_digest": "sha256:eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+      },
+      "timestamp_utc": "2026-12-29T10:00:00Z",
+      "trigger_guardrail_ids": [
+        "C5-A06",
+        "C5-G08"
+      ],
+      "zeroed": true
+    },
+    "subject_receipt_persisted": true,
+    "triggered_guardrails": [
+      "C5-G08"
+    ]
+  },
+  "ok": true,
+  "schema": "CARD5_ROW_NATURAL/1"
+}

@@ -1,0 +1,30 @@
+{
+  "schema": "SWNF-T3-V11-SECOND-SEAT-VERDICT/1",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "round": "round-12-final",
+  "review_mode": "fresh_read_only",
+  "pass": true,
+  "must_pass": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d": true,
+    "e": true,
+    "f": true,
+    "g": true,
+    "h": true
+  },
+  "concepts_reviewed": 306,
+  "misdisposition_found": 0,
+  "misdisposition_rate": 0.0,
+  "misdisposition_concept_ids": [],
+  "findings_count": 0,
+  "findings": [],
+  "conditions": [
+    "PASS: round-12 candidate passes the independent fresh read-only second-seat gate for must-pass (a)-(h) at claim_ceiling=TEST_ENV_ONLY. host_authenticity_verified=false and production_release=false remain; this verdict is not Owner acceptance and does not authorize public release or S3 completion.",
+    "R11-01 and R11-02 verified fixed: drift official suite 101/101 (83 BAD blocked, 18 GOOD allowed), baseline lint 0 violations, drift five numbers 0, provenance trace intact; whole-sentence polarity, suffix-tail re-assertion, bare prefix 非 / 非…不可 guards, 同 and 、 coordination, full-width and Cf normalization all pass independent probes; checker_v11 full reference 0 violations, 21/21 mutations caught, hardened negated() probes pass (4 R11 definition mutations emit OLD_WORDING_IN_DEFINITION independently).",
+    "Prior invariants preserved: v1 pack 16-file digest sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5; source tree 5,985 files 0 mismatch, tree digest sha256:9d5201473d62d5a556c7d5fe83b93d709e0b18437af8dd19203746febeec5adb; 306 adopted / 85 aliases / 173,554 v1 IDs mapped; 21 conflicts RESOLVED with 21/21 regression; 20-cell matrix DIRECT 9 / PARTIAL 8 / N/A 3 with 20/20 independent review; 306/306 primary locators plus 5 supporting locators; 6 negative controls rejected; blind v15 14/14 with 0 UNKNOWN; provenance 26/26 scripts match.",
+    "TH-07 remains PENDING_POST_SECOND_SEAT (not PASS); no seal/readback/restore or baseline-v1.1 BASELINE-MANIFEST/PACK-DIGEST is claimed by this verdict.",
+    "Post-pass finalize: with this verdict present at second-seat/VERDICT.json, rerun 15_residual_sync.py additively so R-T3-01 closes and the 9th residual evidence_ref resolves (9/9); then perform local bare seal/readback/restore per TH-07, finalize provenance/manifest, and present baseline-v1.1 to Owner for the single final acceptance decision. Do not claim Owner acceptance, public release, or SUNF ontology delivery."
+  ]
+}

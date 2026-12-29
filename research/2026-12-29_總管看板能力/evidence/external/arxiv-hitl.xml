@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/H4fmcmhHc47YWrboEdzRm09ygus</id>
+  <title>arXiv Query: search_query=all:"human-in-the-loop" AND all:"AI agent" AND submittedDate:"202612010000 TO 202612292359"&amp;id_list=&amp;start=0&amp;max_results=10</title>
+  <updated>2026-12-29T11:29:35Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22human-in-the-loop%22+AND+(all:%22AI+agent%22+AND+submittedDate:%22202612010000+TO+202612292359%22)&amp;start=0&amp;max_results=10&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>3</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2612.17044v1</id>
+    <title>An Autonomous AI Agent for Validating External Attack-Surface Exploitability</title>
+    <updated>2026-12-10T16:26:05Z</updated>
+    <link href="https://arxiv.org/abs/2612.17044v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.17044v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Knowing which of an organisations exposed services an unauthenticated attacker could actually turn into a foothold is a defensive question that vulnerability scanners answer poorly: a version within a CVEs range is often not exploitable on the build in front of it. We present an autonomous, retrieval-grounded service that validates external exploitability directly. Given a single authorized target address, a fixed seven-stage pipeline drives the target from scan to a verified foothold with no human in the loop; the language model only judges selecting and parametrising curated exploits from Metasploit, Exploit-DB, and public proofof-concept code while no model-authored code reaches the target, save one audited exception. Success is credited only on a real shell, session, or disclosure, hand-verified at zero false positives. The service lands 17 of 25 in-scope exploits on fixed lab baselines and 12 of 14 on published rooms; on a contamination-free custom target, coverage rises from 33% to 80% as general, shape-keyed fixes transfer to unseen services. An operator console, cache-backed reproducibility, and auditable per-run artifacts make the capability deployable as a service.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-10T16:26:05Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Ralph Elsaghbini</name>
+    </author>
+    <author>
+      <name>Omran Berjawi</name>
+    </author>
+    <author>
+      <name>Walid Fahs</name>
+    </author>
+    <author>
+      <name>Rida Khatoun</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.10445v2</id>
+    <title>Anydev-Auto: A Self-Improving System for AI Inference, from Human-in-the-Loop to Fully Automatic</title>
+    <updated>2026-12-08T18:31:19Z</updated>
+    <link href="https://arxiv.org/abs/2612.10445v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.10445v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Recursive self-improvement (RSI) for AI infrastructure asks whether AI agents can improve the software that AI models run on. We present Anydev-Auto, a self-improving system for Physical AI inference infrastructure built from a coding worker agent, a Verified Harness and an RSI loop. Within each optimization run, the worker searches and measures runtime changes on the open-source FlashRT engine. A stateful Verifier checks evidence, restores experimental context after compaction and controls task exit. Across runs, a cognitive RSI agent diagnoses guidance gaps, writes general Verifier rules and tests revisions in offline paired replay before human approval. On LingBot-VA and NVIDIA Jetson AGX Thor, the worker alone reaches a 3.37x speedup over BF16, adding the Verified Harness reaches 4.86x, and the full system with RSI reaches 10.1x (920.9 ms) with 100% native CUDA Graph execution. In controlled tests from a fixed runtime snapshot, the RSI-evolved Verifier yields an engine 1.97x faster than an early Verifier and 2.27x faster than the same frontier agent without guidance. Other deployments achieve 5.29x over BF16 on FLUX 3 Action (RTX 5090), 6.49x over PyTorch and 2.45x over TensorRT on pi_0.5 (Thor), and 26.07x over OpenPI on pi_0.5 (RTX 5090). Reusing RSI experience on Deformable DETR reduces input tokens by 94.5%; one optimization run costs roughly $110-$125 in API fees. The cognitive RSI agent's adopted revision corrects two previously missed checks while preserving six earlier decisions. Human approval remains before deployment of harness revisions. These results demonstrate RSI across inference optimization and the harness that guides it.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-07T06:45:57Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Liang Su</name>
+    </author>
+    <author>
+      <name>David Chen</name>
+    </author>
+    <author>
+      <name>Jason Li</name>
+    </author>
+    <author>
+      <name>Kevin Guo</name>
+    </author>
+    <author>
+      <name>Teresa Lv</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.01018v1</id>
+    <title>CytoAgent: An Agentic AI System Integrating Multiple Diagnostic Tools for Pulmonary Cytology</title>
+    <updated>2026-12-01T05:40:31Z</updated>
+    <link href="https://arxiv.org/abs/2612.01018v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.01018v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Deep learning-based image classification and cytological finding generation have been investigated to support pulmonary cytology diagnosis. We propose CytoAgent, an AI agent system integrating three diagnostic support tools for benign-malignant classification, lung cancer subtype classification, and cytological finding generation. Its Agent Controller comprises hard-coded logic (HCL) for workflow management and a local large language model (LLM) for reasoning and decision-making. Rather than analyzing images directly, the LLM selects tools based on their outputs, interprets generated cytological findings, and assesses consistency with classification results. A human-in-the-loop mechanism escalates inconsistent results to an expert and directs consistent results to routine final review. Using 1,059 paired pulmonary cytology images and finding descriptions from 279 cases, we trained the diagnostic support tools and evaluated the system. Without additional training, Qwen3.5 27B and Qwen3.8 27B correctly performed finding interpretation and consistency assessment for all evaluated cases. With Qwen3.8 27B, 85.3% of images judged inconsistent contained classification errors. These results suggest that CytoAgent may support expert review in pulmonary cytology by coordinating diagnostic tools and identifying inconsistencies among their outputs.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-01T05:40:31Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Atsushi Teramoto</name>
+    </author>
+    <author>
+      <name>Hiroshi Fujita</name>
+    </author>
+    <author>
+      <name>Yuka Kiriyama</name>
+    </author>
+    <author>
+      <name>Natsuki Yazawa</name>
+    </author>
+    <author>
+      <name>Tetsuya Tsukamoto</name>
+    </author>
+    <author>
+      <name>Kazuyoshi Imaizumi</name>
+    </author>
+  </entry>
+</feed>
+

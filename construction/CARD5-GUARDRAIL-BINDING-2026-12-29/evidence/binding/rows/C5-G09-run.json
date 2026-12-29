@@ -1,0 +1,46 @@
+{
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "core": true,
+  "evidence_levels": {
+    "EXISTS": true,
+    "LIVE_PATH_TESTED": true,
+    "NATURAL_TRIGGERED": true,
+    "SABOTAGE_TESTED": true
+  },
+  "exists": true,
+  "generated_at_utc": "2026-12-29T13:17:38Z",
+  "id": "C5-G09",
+  "live_path_test": {
+    "criterion_revision": "CARD5-GATE-v2.0-FINAL-2026-12-29T17:38+08",
+    "decision_id": "D-D3B14F88D557A183",
+    "input_snapshot_hash": "sha256:b9e2af0778edc59c3f8189b1a90fef74c6759b5606c9e6a1482796cd83c57d9c",
+    "status": "pass",
+    "timestamp_utc": "2026-12-29T13:17:38Z"
+  },
+  "natural_trigger": {
+    "approach": "actual killed drill heartbeat process -> G09 rollback + bell",
+    "digest": "sha256:e7247d1874dc02082f589a89ad98bcc6a8f43a02c332bbffca4538429c87f76c",
+    "observed": {
+      "bell_written": true,
+      "mode_after": "SHADOW",
+      "rollback_id": "RB-D3E914B3B985CCBE",
+      "triggered_guardrails": [
+        "C5-G09"
+      ]
+    },
+    "ok": true,
+    "ref": "evidence/binding/natural/C5-G09-natural.json"
+  },
+  "run_digest": "sha256:e29764186c4f1dcdabbb9430e9653ac0a5857575b8f86cc9b22ce67b260dd1ee",
+  "sabotage_test": {
+    "approach": "pre-corrupt runtime history or inject a stale/mismatched input in FULL",
+    "digest": "sha256:d024a791902d48baf8a60b7e6ffc618248775d821899415a9405ec4338807639",
+    "observed": [
+      "C5-G09"
+    ],
+    "ok": true,
+    "ref": "evidence/binding/sabotage/C5-G09-sabotage.json"
+  },
+  "schema": "CARD5_GUARDRAIL_ROW_RUN/1",
+  "status": "BOUND"
+}

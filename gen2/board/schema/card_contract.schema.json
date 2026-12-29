@@ -1,0 +1,213 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "board/card_contract/v1",
+  "title": "CardContract v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "card_id",
+    "board_id",
+    "contract_version",
+    "card_type",
+    "title",
+    "outcome",
+    "intent_refs",
+    "research_refs",
+    "depends_on",
+    "write_scope",
+    "forbidden_scope",
+    "authorization_shape",
+    "budget",
+    "acceptance_contract",
+    "risk_tier",
+    "independence_requirement",
+    "stop_conditions",
+    "max_attempts",
+    "deadline",
+    "rollback_plan"
+  ],
+  "properties": {
+    "card_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "board_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "contract_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "card_type": {
+      "enum": [
+        "WORK",
+        "RESEARCH",
+        "TRUE_GATE"
+      ]
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "outcome": {
+      "type": "string",
+      "minLength": 1
+    },
+    "intent_refs": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "atom_id",
+          "quote",
+          "quote_digest",
+          "source_locator"
+        ],
+        "properties": {
+          "atom_id": {
+            "type": "string"
+          },
+          "quote": {
+            "type": "string"
+          },
+          "quote_digest": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "source_locator": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "research_refs": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      }
+    },
+    "depends_on": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "write_scope": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "forbidden_scope": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "authorization_shape": {
+      "enum": [
+        "READ_ONLY",
+        "AUTO_WITHIN_POLICY",
+        "GATE_REQUIRED"
+      ]
+    },
+    "gate_ref": {
+      "type": "string"
+    },
+    "budget": {
+      "type": "object",
+      "required": [
+        "unit",
+        "limit",
+        "reserve"
+      ],
+      "properties": {
+        "unit": {
+          "type": "string"
+        },
+        "limit": {
+          "type": "number"
+        },
+        "reserve": {
+          "type": "number"
+        }
+      }
+    },
+    "acceptance_contract": {
+      "type": "object",
+      "required": [
+        "outputs",
+        "oracle",
+        "negative_controls",
+        "sample",
+        "freshness",
+        "evidence_required"
+      ],
+      "properties": {
+        "outputs": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string"
+          }
+        },
+        "oracle": {
+          "type": "object",
+          "required": [
+            "kind",
+            "command",
+            "expected"
+          ]
+        },
+        "negative_controls": {
+          "type": "array",
+          "minItems": 1
+        },
+        "sample": {},
+        "freshness": {},
+        "evidence_required": {}
+      }
+    },
+    "risk_tier": {
+      "enum": [
+        "LOW",
+        "MEDIUM",
+        "HIGH",
+        "CRITICAL"
+      ]
+    },
+    "independence_requirement": {
+      "enum": [
+        "AUTO_ORACLE",
+        "FRESH_SAME_MODEL_BOUNDED",
+        "CROSS_MODEL_CALIBRATED",
+        "OWNER"
+      ]
+    },
+    "stop_conditions": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      }
+    },
+    "max_attempts": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "deadline": {
+      "type": "string",
+      "minLength": 1
+    },
+    "rollback_plan": {
+      "type": "string",
+      "minLength": 1
+    },
+    "priority": {
+      "type": "integer"
+    }
+  }
+}

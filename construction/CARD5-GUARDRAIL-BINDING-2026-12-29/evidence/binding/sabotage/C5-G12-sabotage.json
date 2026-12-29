@@ -1,0 +1,17 @@
+{
+  "approach": "pre-set bypass history and verify G12 wrapper emits fail receipt",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "digest": "sha256:d86ce3e0acaf569d9f7aaa38f8e9ca6e2c54db9dfe257251238cf4ec4d633269",
+  "generated_at_utc": "2026-12-29T13:17:32Z",
+  "guardrail_id": "C5-G12",
+  "kind": "sabotage",
+  "observed": {
+    "g12_fail": true,
+    "mode_after": "SHADOW",
+    "triggered": [
+      "C5-G06"
+    ]
+  },
+  "ok": true,
+  "schema": "CARD5_ROW_SABOTAGE/1"
+}

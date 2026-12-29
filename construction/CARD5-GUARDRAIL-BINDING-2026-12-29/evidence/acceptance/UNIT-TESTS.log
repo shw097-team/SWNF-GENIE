@@ -1,0 +1,27 @@
+
+--- STDERR ---
+test_01_live_snapshot_not_eligible (test_card5_enforce.TestCard5Executor.test_01_live_snapshot_not_eligible) ... ok
+test_02_decision_event_schema_and_five_state_exclusion (test_card5_enforce.TestCard5Executor.test_02_decision_event_schema_and_five_state_exclusion) ... ok
+test_03_six_state_machine_transitions (test_card5_enforce.TestCard5Executor.test_03_six_state_machine_transitions) ... ok
+test_04_all_pass_auto_enable_and_three_stage (test_card5_enforce.TestCard5Executor.test_04_all_pass_auto_enable_and_three_stage) ... ok
+test_05_toctou_milestone_race_invalidates_order (test_card5_enforce.TestCard5Executor.test_05_toctou_milestone_race_invalidates_order) ... ok
+test_06_idempotent_activation_execution (test_card5_enforce.TestCard5Executor.test_06_idempotent_activation_execution) ... ok
+test_07_card31_overlap_blocks_enable (test_card5_enforce.TestCard5Executor.test_07_card31_overlap_blocks_enable) ... ok
+test_08_missing_input_blocks_activation (test_card5_enforce.TestCard5Executor.test_08_missing_input_blocks_activation) ... ok
+test_09_clock_30d_report_and_90d_lapse (test_card5_enforce.TestCard5Executor.test_09_clock_30d_report_and_90d_lapse) ... ok
+test_10_subject_change_zero_chain (test_card5_enforce.TestCard5Executor.test_10_subject_change_zero_chain) ... ok
+test_11_peeking_criterion_mutation_fails_closed (test_card5_enforce.TestCard5Executor.test_11_peeking_criterion_mutation_fails_closed) ... ok
+test_12_all_runtime_guardrails_trigger_rollback (test_card5_enforce.TestCard5Executor.test_12_all_runtime_guardrails_trigger_rollback) ... ok
+test_13_recovery_oscillation_limit (test_card5_enforce.TestCard5Executor.test_13_recovery_oscillation_limit) ... ok
+test_14_gate_faults_fail_closed_and_runtime_rollback (test_card5_enforce.TestCard5Executor.test_14_gate_faults_fail_closed_and_runtime_rollback) ... ok
+test_15_fake_bad_injection_denied_not_counted (test_card5_enforce.TestCard5Executor.test_15_fake_bad_injection_denied_not_counted) ... ok
+test_16_synthetic_300_excluded_from_real_denominator (test_card5_enforce.TestCard5Executor.test_16_synthetic_300_excluded_from_real_denominator) ... ok
+test_17_binding_pending_second_seat_blocks_completion (test_card5_enforce.TestCard5Executor.test_17_binding_pending_second_seat_blocks_completion) ... ok
+test_18_stale_three_stage_snapshot_hash_rejected (test_card5_enforce.TestCard5Executor.test_18_stale_three_stage_snapshot_hash_rejected) ... ok
+test_19_second_seat_gate_rejects_incomplete_or_reject_review (test_card5_enforce.TestCard5Executor.test_19_second_seat_gate_rejects_incomplete_or_reject_review) ... ok
+test_20_unseen_source_auto_registers_via_workorder_path (test_card5_enforce.TestCard5Executor.test_20_unseen_source_auto_registers_via_workorder_path) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 35.045s
+
+OK

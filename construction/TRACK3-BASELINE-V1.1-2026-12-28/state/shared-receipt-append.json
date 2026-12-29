@@ -1,0 +1,25 @@
+{
+  "schema": "SWNF-T3-V11-SHARED-RECEIPT-APPEND/1",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "generated_at_utc": "2026-12-29T00:30:35Z",
+  "ledger": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\SHARED-RECEIPT-ACCOUNT.jsonl",
+  "segment_id": "TRACK3-BASELINE-V1.1-2026-12-28",
+  "pre_size": 108528,
+  "pre_sha256": "cd9996ad062ab8bd00002a106c1907723e77e1017a955452e600b628d4f19c28",
+  "post_size": 115241,
+  "append_bytes": 6713,
+  "existing_bytes_unchanged": true,
+  "events": 8,
+  "segment_anchor_digest": "sha256:d8b6071e13bdc7f99280877018b71122588085f536f23eef32aab6690c6f9083",
+  "event_entry_ids": [
+    "T3V11-SCOPE-FREEZE",
+    "T3V11-V1-CHECK",
+    "T3V11-CURATION-PASS",
+    "T3V11-DRIFT-PASS",
+    "T3V11-ACL",
+    "T3V11-SECOND-SEAT",
+    "T3V11-SEAL-READBACK",
+    "T3V11-SEMANTIC-BASELINE-ANCHOR"
+  ],
+  "digest_method": "sha256(canonical JSON without event_digest; utf-8; sort_keys; compact separators)"
+}

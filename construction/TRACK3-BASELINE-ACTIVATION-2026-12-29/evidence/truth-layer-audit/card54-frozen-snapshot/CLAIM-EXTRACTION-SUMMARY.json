@@ -1,0 +1,363 @@
+{
+  "ok": true,
+  "claims_total": 1938,
+  "lanes": {
+    "A05": {
+      "claims": 49,
+      "quote_pass": 49,
+      "quote_fail": 0,
+      "types": {
+        "TECH": 10,
+        "BOUNDARY": 8,
+        "REQUIREMENT": 6,
+        "GOVERNANCE": 3,
+        "POSITION": 4,
+        "OTHER": 3,
+        "WORKFLOW": 4,
+        "PAIN": 2,
+        "UX": 1,
+        "INTENT": 2,
+        "USER": 1,
+        "CONFLICT": 3,
+        "GOAL": 1,
+        "METRIC": 1
+      },
+      "legal": {
+        "CURRENT": 42,
+        "UNDECIDED": 5,
+        "OVERTURNED": 2
+      },
+      "landing": {
+        "QUEUE_ROW": 17,
+        "AMBP_CLAUSE": 30,
+        "EXPLICIT_DISCARD": 2
+      }
+    },
+    "A06": {
+      "claims": 48,
+      "quote_pass": 48,
+      "quote_fail": 0,
+      "types": {
+        "POSITION": 4,
+        "BOUNDARY": 3,
+        "GOVERNANCE": 11,
+        "TECH": 8,
+        "REQUIREMENT": 10,
+        "CAPABILITY": 1,
+        "METRIC": 5,
+        "USER": 1,
+        "GOAL": 2,
+        "PAIN": 1,
+        "WORKFLOW": 1,
+        "UX": 1
+      },
+      "legal": {
+        "CURRENT": 45,
+        "OVERTURNED": 3
+      },
+      "landing": {
+        "AMBP_CLAUSE": 45,
+        "EXPLICIT_DISCARD": 3
+      }
+    },
+    "A12": {
+      "claims": 558,
+      "quote_pass": 558,
+      "quote_fail": 0,
+      "types": {
+        "GOVERNANCE": 1,
+        "REQUIREMENT": 92,
+        "INTENT": 14,
+        "POSITION": 228,
+        "BOUNDARY": 128,
+        "METRIC": 36,
+        "CONFLICT": 25,
+        "USER": 3,
+        "PAIN": 5,
+        "GOAL": 11,
+        "CAPABILITY": 3,
+        "WORKFLOW": 10,
+        "UX": 1,
+        "FUNCTION": 1
+      },
+      "legal": {
+        "CURRENT": 499,
+        "OVERTURNED": 54,
+        "UNDECIDED": 5
+      },
+      "landing": {
+        "AMBP_CLAUSE": 497,
+        "EXPLICIT_DISCARD": 54,
+        "QUEUE_ROW": 7
+      }
+    },
+    "A34": {
+      "claims": 479,
+      "quote_pass": 479,
+      "quote_fail": 0,
+      "types": {
+        "TECH": 32,
+        "POSITION": 91,
+        "BOUNDARY": 100,
+        "CAPABILITY": 34,
+        "INTENT": 7,
+        "METRIC": 21,
+        "PAIN": 7,
+        "REQUIREMENT": 125,
+        "GOAL": 8,
+        "USER": 12,
+        "FUNCTION": 1,
+        "GOVERNANCE": 12,
+        "WORKFLOW": 29
+      },
+      "legal": {
+        "CURRENT": 442,
+        "UNDECIDED": 8,
+        "OVERTURNED": 29
+      },
+      "landing": {
+        "QUEUE_ROW": 82,
+        "AMBP_CLAUSE": 368,
+        "EXPLICIT_DISCARD": 29
+      }
+    },
+    "B12": {
+      "claims": 109,
+      "quote_pass": 109,
+      "quote_fail": 0,
+      "types": {
+        "POSITION": 8,
+        "BOUNDARY": 12,
+        "GOVERNANCE": 15,
+        "INTENT": 14,
+        "REQUIREMENT": 12,
+        "TECH": 13,
+        "GOAL": 3,
+        "PAIN": 10,
+        "CONFLICT": 3,
+        "FUNCTION": 5,
+        "UX": 7,
+        "CAPABILITY": 7
+      },
+      "legal": {
+        "OVERTURNED": 11,
+        "CURRENT": 92,
+        "UNDECIDED": 6
+      },
+      "landing": {
+        "EXPLICIT_DISCARD": 11,
+        "AMBP_CLAUSE": 81,
+        "QUEUE_ROW": 17
+      }
+    },
+    "D03": {
+      "claims": 50,
+      "quote_pass": 50,
+      "quote_fail": 0,
+      "types": {
+        "POSITION": 7,
+        "REQUIREMENT": 3,
+        "CONFLICT": 5,
+        "INTENT": 3,
+        "UX": 2,
+        "TECH": 5,
+        "METRIC": 2,
+        "PAIN": 2,
+        "GOVERNANCE": 9,
+        "FUNCTION": 5,
+        "BOUNDARY": 3,
+        "WORKFLOW": 1,
+        "GOAL": 2,
+        "CAPABILITY": 1
+      },
+      "legal": {
+        "CURRENT": 41,
+        "OVERTURNED": 6,
+        "UNDECIDED": 3
+      },
+      "landing": {
+        "AMBP_CLAUSE": 32,
+        "EXPLICIT_DISCARD": 6,
+        "QUEUE_ROW": 12
+      }
+    },
+    "D04": {
+      "claims": 50,
+      "quote_pass": 50,
+      "quote_fail": 0,
+      "types": {
+        "GOVERNANCE": 4,
+        "POSITION": 12,
+        "BOUNDARY": 5,
+        "REQUIREMENT": 8,
+        "CAPABILITY": 4,
+        "UX": 1,
+        "FUNCTION": 1,
+        "TECH": 8,
+        "PAIN": 1,
+        "GOAL": 4,
+        "WORKFLOW": 1,
+        "CONFLICT": 1
+      },
+      "legal": {
+        "CURRENT": 43,
+        "OVERTURNED": 2,
+        "UNDECIDED": 5
+      },
+      "landing": {
+        "AMBP_CLAUSE": 37,
+        "QUEUE_ROW": 11,
+        "EXPLICIT_DISCARD": 2
+      }
+    },
+    "D12": {
+      "claims": 117,
+      "quote_pass": 117,
+      "quote_fail": 0,
+      "types": {
+        "INTENT": 8,
+        "POSITION": 3,
+        "GOVERNANCE": 31,
+        "PAIN": 1,
+        "REQUIREMENT": 11,
+        "FUNCTION": 5,
+        "CAPABILITY": 7,
+        "CONFLICT": 13,
+        "TECH": 19,
+        "GOAL": 9,
+        "UX": 1,
+        "METRIC": 6,
+        "USER": 2,
+        "BOUNDARY": 1
+      },
+      "legal": {
+        "CURRENT": 102,
+        "OVERTURNED": 12,
+        "UNDECIDED": 3
+      },
+      "landing": {
+        "AMBP_CLAUSE": 95,
+        "QUEUE_ROW": 10,
+        "EXPLICIT_DISCARD": 12
+      }
+    },
+    "D56": {
+      "claims": 119,
+      "quote_pass": 119,
+      "quote_fail": 0,
+      "types": {
+        "TECH": 35,
+        "FUNCTION": 3,
+        "INTENT": 16,
+        "PAIN": 2,
+        "REQUIREMENT": 10,
+        "METRIC": 3,
+        "GOAL": 4,
+        "BOUNDARY": 8,
+        "POSITION": 14,
+        "GOVERNANCE": 14,
+        "USER": 3,
+        "WORKFLOW": 3,
+        "CONFLICT": 1,
+        "CAPABILITY": 2,
+        "UX": 1
+      },
+      "legal": {
+        "CURRENT": 99,
+        "UNDECIDED": 6,
+        "OVERTURNED": 14
+      },
+      "landing": {
+        "AMBP_CLAUSE": 104,
+        "EXPLICIT_DISCARD": 14,
+        "QUEUE_ROW": 1
+      }
+    },
+    "D78": {
+      "claims": 359,
+      "quote_pass": 359,
+      "quote_fail": 0,
+      "types": {
+        "POSITION": 62,
+        "TECH": 44,
+        "CAPABILITY": 16,
+        "FUNCTION": 32,
+        "REQUIREMENT": 35,
+        "UX": 4,
+        "BOUNDARY": 65,
+        "PAIN": 16,
+        "GOAL": 13,
+        "WORKFLOW": 25,
+        "GOVERNANCE": 13,
+        "INTENT": 3,
+        "USER": 2,
+        "METRIC": 7,
+        "OTHER": 7,
+        "CONFLICT": 15
+      },
+      "legal": {
+        "CURRENT": 251,
+        "UNDECIDED": 93,
+        "OVERTURNED": 15
+      },
+      "landing": {
+        "AMBP_CLAUSE": 257,
+        "QUEUE_ROW": 87,
+        "EXPLICIT_DISCARD": 15
+      }
+    }
+  },
+  "quote_checked": 1938,
+  "quote_failed": 0,
+  "coverage": {
+    "SWNF／GENIE MAKER_討論.md": {
+      "total_lines": 18735,
+      "covered_lines": 18735,
+      "coverage_pct": 100.0,
+      "chunks": 15
+    },
+    "GENIE MAKER x AES_討論-1.md": {
+      "total_lines": 12759,
+      "covered_lines": 12759,
+      "coverage_pct": 100.0,
+      "chunks": 22
+    },
+    "SWNF／GENIE MAKER_自舉開發_藍圖.md": {
+      "total_lines": 2011,
+      "covered_lines": 2011,
+      "coverage_pct": 100.0,
+      "chunks": 2
+    }
+  },
+  "saturation_pass": true,
+  "last_two_new_types": 0,
+  "claim_type_counts": {
+    "TECH": 174,
+    "BOUNDARY": 333,
+    "REQUIREMENT": 312,
+    "GOVERNANCE": 113,
+    "POSITION": 433,
+    "OTHER": 10,
+    "WORKFLOW": 74,
+    "PAIN": 47,
+    "UX": 19,
+    "INTENT": 67,
+    "USER": 24,
+    "CONFLICT": 66,
+    "GOAL": 57,
+    "METRIC": 81,
+    "CAPABILITY": 75,
+    "FUNCTION": 53
+  },
+  "legal_position_counts": {
+    "CURRENT": 1656,
+    "UNDECIDED": 134,
+    "OVERTURNED": 148
+  },
+  "intent_landing_counts": {
+    "QUEUE_ROW": 244,
+    "AMBP_CLAUSE": 1546,
+    "EXPLICIT_DISCARD": 148
+  },
+  "landing_scope_note": "1938 claims are extraction-layer rows with candidate landing types; binding claims to concrete clause/row IDs is reconciled at baseline v1 (50 entries) and QUEUE-ROW-ADJUDICATION (73 active + 1 withdrawn)."
+}

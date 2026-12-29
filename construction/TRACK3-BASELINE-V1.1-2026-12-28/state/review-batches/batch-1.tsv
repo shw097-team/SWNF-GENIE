@@ -1,0 +1,184 @@
+concept_id	canonical_name	disposition	adopt_rule	concept_type	namespace	consumer_refs	occurrence_count	primary_item_id	definition
+C-98e7c98b3d81	0 未處置	ADOPT_UPGRADED	CORE_LEXICON	TERM	BASELINE-ADJUDICATION		0	PACK39/40	baseline adjudication term 0 未處置 (curated) from research pack 39/40
+C-1840931ae322	Attempt	ADOPT_UPGRADED	CORE_LEXICON	TERM	SWOF-GENIE	IOEL	6	L0-003094	| `attempt` | monotonic local attempt number |
+C-d83e1a4558aa	CAR	ADOPT_UPGRADED	CORE_LEXICON	TERM	BASELINE-ADJUDICATION	LAFE	0	PACK39/40	baseline adjudication term CAR (curated) from research pack 39/40
+C-c589fb9f5c63	Checker	ADOPT_UPGRADED	CORE_LEXICON	TERM	SWNF	LAFE	1461	L0-000309	| Checker | 唯讀受測 snapshot、受信 test/oracle、讀回證據 | 不修改受測 subject 或凍結 oracle，不接受 model 自評代替獨立測試 |
+C-be4d3317f812	ERC	ADOPT_UPGRADED	CORE_LEXICON	TERM	SWNF	PAVE	322	L0-000275	## 4.5 第五個拼圖：BDRC × ERC × Reachability × Flywheel
+C-b3cc57691680	GRANT	ADOPT_UPGRADED	CORE_LEXICON	TERM	SWNF	PAVE	42	L0-000275	| Grant | K0／Bridge Authorization |
+C-2f39ac71c98c	HANDOFF	ADOPT_UPGRADED	CORE_LEXICON	TERM	SWNF	IOEL	2866	L0-000310	## 15.2 Handoff
+C-1a56c45607aa	Idempotency	ADOPT_UPGRADED	CORE_LEXICON	TERM	SWNF	IOEL;K-EFFECT-RECONCILIATION	920	L0-000310	## INV-07｜Idempotency
+C-cc07af07d122	Manifest	ADOPT_UPGRADED	CORE_LEXICON	TERM	SWNF	CAME	97	L0-000356	1 Manifest
+C-00854920a6ae	NO_DEAL	ADOPT_UPGRADED	CORE_LEXICON	TERM	SWNF	PAVE	312	L0-000276	|CR-V09|value model units/floors/true stakeholder utility、oracle/threshold/benchmark/third-party externality 未核|高效/共贏優勢、真跨主權 agreement|versioned UtilityVector/AcceptanceDelta；equal
+C-01346ae16400	Provenance	ADOPT_UPGRADED	CORE_LEXICON	TERM	SWNF	CAME	565	L0-000310	## 11.5 Provenance
+C-1bd9172e90a8	Retry	ADOPT_UPGRADED	CORE_LEXICON	TERM	SWNF	IOEL	593	L0-000376	## 27.3 Retry
+C-ce56304b7196	TTL	ADOPT_UPGRADED	CORE_LEXICON	TERM	SWNF	CAME;LAFE;PAVE;K-EVOLUTION-ELIGIBILITY	1874	L0-000276	K0 完整 12 項（V31 L11862+）沿用：canonical identity、authority ownership/exactly-one writer、FABRIC_EVENT/1、SoD/ceiling、candidate/promotion、evidence admission、release、rollback/supersession、
+C-57d495140033	UNKNOWN_EFFECT	ADOPT_UPGRADED	CORE_LEXICON	TERM	SWNF	K-EFFECT-RECONCILIATION	4818	L0-000275	## FR-01｜UNKNOWN_EFFECT
+C-3206e839ff2b	append-only	ADOPT_UPGRADED	CORE_LEXICON	TERM	SWNF	PAVE;SPFR	13	L0-000377	來源已要求 Ledger **append-only**，而 `RunStateProjection` 應由 ledger + owner states 推導，不能變成另一個 acceptance/release truth。
+C-63155579fbf2	as-of	ADOPT_UPGRADED	CORE_LEXICON	TERM	SWOF-TCA	CAME	1	L0-006867	| as-of | historical validity |
+C-b29e36d42479	checker 處置分鐘	ADOPT_UPGRADED	CORE_LEXICON	TERM	BASELINE-ADJUDICATION	LAFE	0	PACK39/40	baseline adjudication term checker 處置分鐘 (curated) from research pack 39/40
+C-27f221c27be6	erc 四態	ADOPT_UPGRADED	CORE_LEXICON	TERM	BASELINE-ADJUDICATION	PAVE	0	PACK39/40	baseline adjudication term erc 四態 (curated) from research pack 39/40
+C-68134f761d0e	execution journal	ADOPT_UPGRADED	CORE_LEXICON	TERM	BASELINE-ADJUDICATION	IOEL	0	PACK39/40	baseline adjudication term execution journal (curated) from research pack 39/40
+C-2ff5f090fc0f	findings	ADOPT_UPGRADED	CORE_LEXICON	TERM	BASELINE-ADJUDICATION	LAFE	0	PACK39/40	baseline adjudication term findings (curated) from research pack 39/40
+C-c2615f1bea28	grant 交集	ADOPT_UPGRADED	CORE_LEXICON	TERM	BASELINE-ADJUDICATION	PAVE	0	PACK39/40	baseline adjudication term grant 交集 (curated) from research pack 39/40
+C-1132686bd2cb	l2 重複簇	ADOPT_UPGRADED	CORE_LEXICON	TERM	BASELINE-ADJUDICATION		0	PACK39/40	baseline adjudication term l2 重複簇 (curated) from research pack 39/40
+C-3a06aaba4d32	l3 概念單位	ADOPT_UPGRADED	CORE_LEXICON	TERM	BASELINE-ADJUDICATION		0	PACK39/40	baseline adjudication term l3 概念單位 (curated) from research pack 39/40
+C-4da2585f4812	lafe 收斂修訂版	ADOPT_UPGRADED	CORE_LEXICON	TERM	BASELINE-ADJUDICATION		0	PACK39/40	baseline adjudication term lafe 收斂修訂版 (curated) from research pack 39/40
+C-4ae16bcf5046	lease	ADOPT_UPGRADED	CORE_LEXICON	TERM	SWNF	PAVE	19	L0-000275	| Lease | 執行權具有受控的有效期限 |
+C-b5ca3d8e39b4	permit 攔截	ADOPT_UPGRADED	CORE_LEXICON	TERM	BASELINE-ADJUDICATION	K-PERMIT-INTERCEPTION	0	PACK39/40	baseline adjudication term permit 攔截 (curated) from research pack 39/40
+C-e6c8ed5d266a	provenance 四層	ADOPT_UPGRADED	CORE_LEXICON	TERM	BASELINE-ADJUDICATION	CAME	0	PACK39/40	baseline adjudication term provenance 四層 (curated) from research pack 39/40
+C-223085dfb60c	rca 三型	ADOPT_UPGRADED	CORE_LEXICON	TERM	BASELINE-ADJUDICATION	CAME	0	PACK39/40	baseline adjudication term rca 三型 (curated) from research pack 39/40
+C-111ae680a4a4	spawn 裝載費	ADOPT_UPGRADED	CORE_LEXICON	TERM	BASELINE-ADJUDICATION	LAFE	0	PACK39/40	baseline adjudication term spawn 裝載費 (curated) from research pack 39/40
+C-fa370ba8d6dc	typed 429	ADOPT_UPGRADED	CORE_LEXICON	TERM	BASELINE-ADJUDICATION	LAFE	0	PACK39/40	baseline adjudication term typed 429 (curated) from research pack 39/40
+C-16a1daa412f3	七態	ADOPT_UPGRADED	CORE_LEXICON	TERM	BASELINE-ADJUDICATION		0	PACK39/40	baseline adjudication term 七態 (curated) from research pack 39/40
+C-213f6d076586	五件契約	ADOPT_UPGRADED	CORE_LEXICON	TERM	BASELINE-ADJUDICATION		0	PACK39/40	baseline adjudication term 五件契約 (curated) from research pack 39/40
+C-f75d578c8c77	五層	ADOPT_UPGRADED	CORE_LEXICON	TERM	BASELINE-ADJUDICATION	CAME	0	PACK39/40	baseline adjudication term 五層 (curated) from research pack 39/40
+C-c6518e2c29ab	任務資格	ADOPT_UPGRADED	CORE_LEXICON	TERM	BASELINE-ADJUDICATION	K-EVOLUTION-ELIGIBILITY	0	PACK39/40	baseline adjudication term 任務資格 (curated) from research pack 39/40
+C-0b595a5adfb4	兩攔截點	ADOPT_UPGRADED	CORE_LEXICON	TERM	BASELINE-ADJUDICATION	PAVE;K-PERMIT-INTERCEPTION	0	PACK39/40	baseline adjudication term 兩攔截點 (curated) from research pack 39/40
+C-cb65dcae2043	共用收據帳	ADOPT_UPGRADED	CORE_LEXICON	TERM	BASELINE-ADJUDICATION		0	PACK39/40	baseline adjudication term 共用收據帳 (curated) from research pack 39/40
+C-b8f23fa71332	冪等	ADOPT_UPGRADED	CORE_LEXICON	TERM	BASELINE-ADJUDICATION	IOEL;K-EFFECT-RECONCILIATION	0	PACK39/40	baseline adjudication term 冪等 (curated) from research pack 39/40
+C-d645c89f1817	冪等鍵	ADOPT_UPGRADED	CORE_LEXICON	TERM	BASELINE-ADJUDICATION	IOEL;K-EFFECT-RECONCILIATION	0	PACK39/40	baseline adjudication term 冪等鍵 (curated) from research pack 39/40
+C-a9cec50da273	冷啟	ADOPT_UPGRADED	CORE_LEXICON	TERM	BASELINE-ADJUDICATION	IOEL	0	PACK39/40	baseline adjudication term 冷啟 (curated) from research pack 39/40
+C-55a2a0d16251	分母凍結	ADOPT_UPGRADED	CORE_LEXICON	TERM	BASELINE-ADJUDICATION	PAVE	0	PACK39/40	baseline adjudication term 分母凍結 (curated) from research pack 39/40
+C-4979df75bdc8	別名封存清單	ADOPT_UPGRADED	CORE_LEXICON	TERM	BASELINE-ADJUDICATION		0	PACK39/40	baseline adjudication term 別名封存清單 (curated) from research pack 39/40
+C-264c38281a9b	升格	ADOPT_UPGRADED	CORE_LEXICON	TERM	SWNF	LAFE;K-EVOLUTION-ELIGIBILITY	3	L0-000355	不是強迫 candidate **升格**。
+C-2bdb9e524724	召回	ADOPT_UPGRADED	CORE_LEXICON	TERM	BASELINE-ADJUDICATION	CAME	0	PACK39/40	baseline adjudication term 召回 (curated) from research pack 39/40
+C-91bc60765cbb	名冊	ADOPT_UPGRADED	CORE_LEXICON	TERM	BASELINE-ADJUDICATION	SPFR	0	PACK39/40	baseline adjudication term 名冊 (curated) from research pack 39/40
+C-df2d61a0c360	名牌	ADOPT_UPGRADED	CORE_LEXICON	TERM	BASELINE-ADJUDICATION	SPFR	0	PACK39/40	baseline adjudication term 名牌 (curated) from research pack 39/40
+C-8e521a637f4f	唯讀投影	ADOPT_UPGRADED	CORE_LEXICON	TERM	SWNF	SPFR;K-DELEGATION-DECAY	2	L0-000385	例如 LS-UP-04 的唯讀投影設計，可以與 LS-UP-02 中無關的 Source 修補並行；但尚未完成必要 Source Binding 的工作，不能因此取得正式施工資格。
+C-80d423befa25	四分法	ADOPT_UPGRADED	CORE_LEXICON	TERM	BASELINE-ADJUDICATION	LAFE	0	PACK39/40	baseline adjudication term 四分法 (curated) from research pack 39/40
+C-6309004200bd	四態 erc	ADOPT_UPGRADED	CORE_LEXICON	TERM	BASELINE-ADJUDICATION	PAVE	0	PACK39/40	baseline adjudication term 四態 erc (curated) from research pack 39/40
+C-62b504710904	回歸題集	ADOPT_UPGRADED	CORE_LEXICON	TERM	BASELINE-ADJUDICATION		0	PACK39/40	baseline adjudication term 回歸題集 (curated) from research pack 39/40
+C-fb2e131a9808	型別化拒絕	ADOPT_UPGRADED	CORE_LEXICON	TERM	BASELINE-ADJUDICATION	PAVE	0	PACK39/40	baseline adjudication term 型別化拒絕 (curated) from research pack 39/40
+C-b124742894ca	執行 journal	ADOPT_UPGRADED	CORE_LEXICON	TERM	BASELINE-ADJUDICATION	IOEL	0	PACK39/40	baseline adjudication term 執行 journal (curated) from research pack 39/40
+C-019746762c90	執行准入	ADOPT_UPGRADED	CORE_LEXICON	TERM	BASELINE-ADJUDICATION	K-PERMIT-INTERCEPTION	0	PACK39/40	baseline adjudication term 執行准入 (curated) from research pack 39/40
+C-771dc7b48a67	執行日誌	ADOPT_UPGRADED	CORE_LEXICON	TERM	BASELINE-ADJUDICATION	IOEL	0	PACK39/40	baseline adjudication term 執行日誌 (curated) from research pack 39/40
+C-90c551aedd99	委派衰減	ADOPT_UPGRADED	CORE_LEXICON	TERM	BASELINE-ADJUDICATION	K-DELEGATION-DECAY	0	PACK39/40	baseline adjudication term 委派衰減 (curated) from research pack 39/40
+C-4cae2c2fc2f3	寫入閘	ADOPT_UPGRADED	CORE_LEXICON	TERM	BASELINE-ADJUDICATION	CAME	0	PACK39/40	baseline adjudication term 寫入閘 (curated) from research pack 39/40
+C-54d901179abc	席位列	ADOPT_UPGRADED	CORE_LEXICON	TERM	BASELINE-ADJUDICATION	LAFE	0	PACK39/40	baseline adjudication term 席位列 (curated) from research pack 39/40
+C-5001f0e20d43	席位名冊	ADOPT_UPGRADED	CORE_LEXICON	TERM	BASELINE-ADJUDICATION	LAFE;SPFR	0	PACK39/40	baseline adjudication term 席位名冊 (curated) from research pack 39/40
+C-db1ad3c13b7b	引用閘	ADOPT_UPGRADED	CORE_LEXICON	TERM	BASELINE-ADJUDICATION		0	PACK39/40	baseline adjudication term 引用閘 (curated) from research pack 39/40
+C-97735c4622cd	意圖凍結	ADOPT_UPGRADED	CORE_LEXICON	TERM	BASELINE-ADJUDICATION		0	PACK39/40	baseline adjudication term 意圖凍結 (curated) from research pack 39/40
+C-5793414c5aab	意圖卡	ADOPT_UPGRADED	CORE_LEXICON	TERM	BASELINE-ADJUDICATION	PAVE	0	PACK39/40	baseline adjudication term 意圖卡 (curated) from research pack 39/40
+C-c6d30ba00e2c	意圖綁定	ADOPT_UPGRADED	CORE_LEXICON	TERM	BASELINE-ADJUDICATION	PAVE	0	PACK39/40	baseline adjudication term 意圖綁定 (curated) from research pack 39/40
+C-364409ecc32f	投影	ADOPT_UPGRADED	CORE_LEXICON	TERM	BASELINE-ADJUDICATION	SPFR	0	PACK39/40	baseline adjudication term 投影 (curated) from research pack 39/40
+C-03e284452998	授權交集	ADOPT_UPGRADED	CORE_LEXICON	TERM	BASELINE-ADJUDICATION		0	PACK39/40	baseline adjudication term 授權交集 (curated) from research pack 39/40
+C-831223fc5c06	授權衰減	ADOPT_UPGRADED	CORE_LEXICON	TERM	BASELINE-ADJUDICATION	K-DELEGATION-DECAY	0	PACK39/40	baseline adjudication term 授權衰減 (curated) from research pack 39/40
+C-c8d40205adde	提取完整性門	ADOPT_UPGRADED	CORE_LEXICON	TERM	BASELINE-ADJUDICATION		0	PACK39/40	baseline adjudication term 提取完整性門 (curated) from research pack 39/40
+C-44c337639dc0	撞牆次數	ADOPT_UPGRADED	CORE_LEXICON	TERM	BASELINE-ADJUDICATION	LAFE	0	PACK39/40	baseline adjudication term 撞牆次數 (curated) from research pack 39/40
+C-4ff985fd0c5e	攔截點	ADOPT_UPGRADED	CORE_LEXICON	TERM	BASELINE-ADJUDICATION	PAVE;K-PERMIT-INTERCEPTION	0	PACK39/40	baseline adjudication term 攔截點 (curated) from research pack 39/40
+C-effde36454a4	放鬆階梯	ADOPT_UPGRADED	CORE_LEXICON	TERM	BASELINE-ADJUDICATION	PAVE	0	PACK39/40	baseline adjudication term 放鬆階梯 (curated) from research pack 39/40
+C-a3a2c7b9180c	政策判定面	ADOPT_UPGRADED	CORE_LEXICON	TERM	BASELINE-ADJUDICATION	PAVE	0	PACK39/40	baseline adjudication term 政策判定面 (curated) from research pack 39/40
+C-fa51a44c76f2	效應對帳	ADOPT_UPGRADED	CORE_LEXICON	TERM	BASELINE-ADJUDICATION	K-EFFECT-RECONCILIATION	0	PACK39/40	baseline adjudication term 效應對帳 (curated) from research pack 39/40
+C-05b8db81e2d2	效果對帳	ADOPT_UPGRADED	CORE_LEXICON	TERM	BASELINE-ADJUDICATION	K-EFFECT-RECONCILIATION	0	PACK39/40	baseline adjudication term 效果對帳 (curated) from research pack 39/40
+C-087381fd5ae2	概念登記表	ADOPT_UPGRADED	CORE_LEXICON	TERM	BASELINE-ADJUDICATION		0	PACK39/40	baseline adjudication term 概念登記表 (curated) from research pack 39/40
+C-d71e38d4dc82	概念處置	ADOPT_UPGRADED	CORE_LEXICON	TERM	BASELINE-ADJUDICATION		0	PACK39/40	baseline adjudication term 概念處置 (curated) from research pack 39/40
+C-117cbcfcd8b2	殼輪替	ADOPT_UPGRADED	CORE_LEXICON	TERM	BASELINE-ADJUDICATION	IOEL	0	PACK39/40	baseline adjudication term 殼輪替 (curated) from research pack 39/40
+C-cc826869e62d	決策記錄	ADOPT_UPGRADED	CORE_LEXICON	TERM	BASELINE-ADJUDICATION	PAVE	0	PACK39/40	baseline adjudication term 決策記錄 (curated) from research pack 39/40
+C-13516c5b32ca	漂移五數	ADOPT_UPGRADED	CORE_LEXICON	TERM	BASELINE-ADJUDICATION		0	PACK39/40	baseline adjudication term 漂移五數 (curated) from research pack 39/40
+C-1663fd7c69db	演化資格	ADOPT_UPGRADED	CORE_LEXICON	TERM	BASELINE-ADJUDICATION	K-EVOLUTION-ELIGIBILITY	0	PACK39/40	baseline adjudication term 演化資格 (curated) from research pack 39/40
+C-bfcf09fde108	熔斷	ADOPT_UPGRADED	CORE_LEXICON	TERM	BASELINE-ADJUDICATION	LAFE	0	PACK39/40	baseline adjudication term 熔斷 (curated) from research pack 39/40
+C-3da8a53e2d45	獨立驗收	ADOPT_UPGRADED	CORE_LEXICON	TERM	SWNF	K-EVOLUTION-ELIGIBILITY	14	L0-000275	# 3.8 Stage 6｜獨立驗收
+C-f3eb272eb5ae	發布資格	ADOPT_UPGRADED	CORE_LEXICON	TERM	BASELINE-ADJUDICATION	K-EVOLUTION-ELIGIBILITY	0	PACK39/40	baseline adjudication term 發布資格 (curated) from research pack 39/40
+C-a0365803e9dd	總管	ADOPT_UPGRADED	CORE_LEXICON	TERM	BASELINE-ADJUDICATION	SPFR	0	PACK39/40	baseline adjudication term 總管 (curated) from research pack 39/40
+C-8b007f971979	總規劃	ADOPT_UPGRADED	CORE_LEXICON	TERM	BASELINE-ADJUDICATION		0	PACK39/40	baseline adjudication term 總規劃 (curated) from research pack 39/40
+C-eeace4e01afb	缺陷字典序	ADOPT_UPGRADED	CORE_LEXICON	TERM	BASELINE-ADJUDICATION	PAVE	0	PACK39/40	baseline adjudication term 缺陷字典序 (curated) from research pack 39/40
+C-e294487323fc	能力資格	ADOPT_UPGRADED	CORE_LEXICON	TERM	BASELINE-ADJUDICATION	K-EVOLUTION-ELIGIBILITY	0	PACK39/40	baseline adjudication term 能力資格 (curated) from research pack 39/40
+C-5132b5f58523	見證	ADOPT_UPGRADED	CORE_LEXICON	TERM	BASELINE-ADJUDICATION	PAVE	0	PACK39/40	baseline adjudication term 見證 (curated) from research pack 39/40
+C-4548fd97fd70	觀測台	ADOPT_UPGRADED	CORE_LEXICON	TERM	BASELINE-ADJUDICATION	SPFR	0	PACK39/40	baseline adjudication term 觀測台 (curated) from research pack 39/40
+C-d1667e36eda7	記憶	ADOPT_UPGRADED	CORE_LEXICON	TERM	SWNF	CAME	33	L0-000275	| 記憶 | Agent Memory／Providers | 個人工作脈絡 | SWNDF＋MemoryStack |
+C-66d53296f699	記憶包	ADOPT_UPGRADED	CORE_LEXICON	TERM	BASELINE-ADJUDICATION	CAME	0	PACK39/40	baseline adjudication term 記憶包 (curated) from research pack 39/40
+C-f147466dc0af	轉向摘要	ADOPT_UPGRADED	CORE_LEXICON	TERM	BASELINE-ADJUDICATION	SPFR	0	PACK39/40	baseline adjudication term 轉向摘要 (curated) from research pack 39/40
+C-660df96ba241	退場	ADOPT_UPGRADED	CORE_LEXICON	TERM	BASELINE-ADJUDICATION	LAFE	0	PACK39/40	baseline adjudication term 退場 (curated) from research pack 39/40
+C-2a03ebc91bb3	週池	ADOPT_UPGRADED	CORE_LEXICON	TERM	BASELINE-ADJUDICATION	LAFE	0	PACK39/40	baseline adjudication term 週池 (curated) from research pack 39/40
+C-4bd2930f2715	量測四數	ADOPT_UPGRADED	CORE_LEXICON	TERM	BASELINE-ADJUDICATION	LAFE	0	PACK39/40	baseline adjudication term 量測四數 (curated) from research pack 39/40
+C-337734f84223	零權限	ADOPT_UPGRADED	CORE_LEXICON	TERM	BASELINE-ADJUDICATION	SPFR	0	PACK39/40	baseline adjudication term 零權限 (curated) from research pack 39/40
+C-36f39b35be91	額度池	ADOPT_UPGRADED	CORE_LEXICON	TERM	BASELINE-ADJUDICATION	LAFE	0	PACK39/40	baseline adjudication term 額度池 (curated) from research pack 39/40
+C-badfb067f34c	3.2 Fabric Memory Stack	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	CAME	6	L0-000379	# **3.2 Fabric Memory Stack**
+C-7db12ba8cbd1	4.2 Fabric Memory Stack	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	CAME	6	L0-000379	# **4.2 Fabric Memory Stack**
+C-3d7c2de8724c	6. Local Requalification	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	K-EVOLUTION-ELIGIBILITY	8	L0-000368	| **6. Local Requalification** | 避免遠端成功直接污染本地 truth |
+C-420ef6965ac2	6D-STP-Memory	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	CAME	12	L0-001003	## 3.4 6D-STP-Memory
+C-462ffe48dce8	A retry/repair	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	IOEL	6	L0-000376	| A retry/repair | finding/repair receipt | same role,new run/gen/attempt | affected A; B if downstream | REQUALIFY |
+C-fe78973525eb	A. Public Persona Projection	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	SPFR	5	L0-000368	## A. Public Persona Projection
+C-6b41b991bd1c	A2A v1：傳輸與 AgentCard	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	LAFE	6	L0-000379	### **A2A v1：傳輸與 AgentCard**
+C-0e41ad138604	A2A × Carbon	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	LAFE	8	L0-000368	| **A2A × Carbon** | Agent 執行 MRV、碳資料服務、field evidence procurement、carbon project OPC |
+C-d9c9b0326033	ADOPT identity/provenance	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	CAME	5	L0-000388	| Crossref | **ADOPT identity/provenance** |
+C-28e76e50582e	AI Carbon Receipt	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	LAFE	8	L0-001562	5. AI Carbon Receipt
+C-89916372cdc3	AS-GAIA / world-memory field	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	CAME	6	L0-000358	5. **AS-GAIA / world-memory field**
+C-af15f4836317	AUDIT sidecars	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWOF-ASCE	LAFE	24	L0-006652	|audit sidecars|audit-content + CSV rows|source_id, item_id, target_anchor|證據追蹤|
+C-94e46266f7ec	Accelerate	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	PAVE	12	L0-000387	## 7.1.4 Accelerate
+C-094517a402f6	AdapterContract	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	CONTRACT	SWOF-ASCE	PAVE	10	L0-006684	## AdapterContract
+C-3f26e9a577ed	AdapterManifest	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	CAME	20	L0-000350	#### AdapterManifest
+C-d82b41de9eb6	Agent Card	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	LAFE;K-EVOLUTION-ELIGIBILITY	18	L0-000359	| Agent Card | untrusted remote descriptor → Passport candidate | JCS/JWS if present；issuer/endpoint/local qualification |
+C-cf4a6730172a	Agent Card injection	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	LAFE	5	L0-000359	| Agent Card injection | descriptor DATA + allowlist | discard instructions |
+C-5982c7f16d04	Agent Handoff	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	IOEL	7	L0-000367	# 77｜SPEC-12｜Agent Handoff
+C-c8d4b09f1727	Agent Memory	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	CAME	16	L0-000310	| Agent Memory | SWNDF／ContextCapsule |
+C-5a0fb240cb2c	Agent Skills projection	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	SPFR	8	L0-000373	### Agent Skills projection
+C-5a7ed8e2d599	Agent commerce	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	PAVE	5	L0-000367	# 14｜Agent Commerce
+C-07fd558e2f95	AgentLease	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	PAVE	21	L0-000359	## TOOL-D07-04｜AgentLease
+C-f29851198368	Agentic Commerce	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	PAVE	7	L0-000368	Google 目前自己就在積極鋪 **Agentic Commerce** 基礎層。2026 年 Google 推出了 Universal Commerce Protocol（UCP），而且明確說它要建立 agents、businesses、payment providers 的 common language；UCP 同時相容 A2A、AP2、MCP，並由
+C-242e05569802	Anti-Case / Recovery	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWOF-TECH	IOEL	7	L0-006208	### 5.6 Anti-case / recovery
+C-4717fe8b60ab	AppCards	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	LAFE	14	L0-000378	### TECH-40-28｜AppCards
+C-64f3265a3eac	Appendix C. Handoff	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	IOEL	16	L0-000352	# Appendix C. Handoff
+C-858eb531373b	Artifact manifest	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	CAME	6	L0-000275	| Artifact Manifest | 可版本化產品 |
+C-f370ac693003	Artifact overclaim	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWOF-GENIE	CAME;PAVE	49	L0-004979	| artifact overclaim | manifest/readback 被當作 semantic PASS | status separation | package PASS 不提升 semantic PASS | YES for phrase-level/NRTV |
+C-e9d0196a37d4	ArtifactManifest	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	CAME	26	L0-000350	### `ArtifactManifest`
+C-e22b9207e8b3	ArtifactManifest — AM	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	CAME	9	L0-000350	3. **ArtifactManifest — AM**
+C-91694306644e	Authority Token / Grant	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWOF-GENIE	PAVE	100	L0-005166	## Authority Token / Grant
+C-d4fddb2ef626	Auto ESM/ESMM promotion	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	LAFE;K-EVOLUTION-ELIGIBILITY	9	L0-000382	| Auto ESM/ESMM promotion | candidate ≠ promotion |
+C-4f436ce61d5d	Automatic self-promotion	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	LAFE;K-EVOLUTION-ELIGIBILITY	6	L0-000356	| **Automatic self-promotion** | **REJECT** |
+C-408cc98228f3	AxisInteractionCard	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	LAFE	6	L0-000354	# `AxisInteractionCard`
+C-fd57615b4257	B.6 Supply chain / Release	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	PAVE	16	L0-000352	## B.6 Supply chain / Release
+C-b4b2a0b9c4c5	BUSINESS/COMMERCE	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	PAVE	17	L0-000353	| Business/Commerce | **极高** | P0 |
+C-9652d48187f9	BeliefStateProjection	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	STATE_MACHINE	SWNF	SPFR	11	L0-000389	# `BeliefStateProjection`
+C-a6167e4e9781	Binding	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	K-DELEGATION-DECAY	274	L0-000275	| Binding | 選擇目前適合的實作供應者 |
+C-0c2358e91361	Binding / Resolution	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	K-DELEGATION-DECAY	6	L0-000350	## **Binding / Resolution**
+C-c386ee53fbf1	Binding / invalidation law	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	K-DELEGATION-DECAY	10	L0-000352	### Binding / invalidation law
+C-d56b1b00d5a2	Binding decision	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWOF-GENIE	K-DELEGATION-DECAY	29	L0-007065	**Binding decision.** Desktop Consumer/Prosumer FUO remains the primary Product Truth wedge; Creator/OSS and bounded
+C-97f5b9f8b9f3	Binding law	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	K-DELEGATION-DECAY	7	L0-000353	### Binding law
+C-a28886e998a5	Binding rule	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	POLICY	SWNF	K-DELEGATION-DECAY	10	L0-000353	### Binding rule
+C-fc553bd34d2c	Binding status	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWOF-PLAN	K-DELEGATION-DECAY;K-EVOLUTION-ELIGIBILITY	94	L0-007094	| Binding status | FIRST_CLASS_RECOMMENDED_DESIGN_ITEM / QUALIFICATION_NOT_RUN / RUNTIME_NOT_ACTIVE / BINDING_BLOCKED_UNTIL_QUALIFIED |
+C-75de7d54182f	BindingState	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	STATE_MACHINE	SWOF-TECH	K-DELEGATION-DECAY;K-EVOLUTION-ELIGIBILITY	24	L0-006220	**BindingState**：`UNBOUND → BINDABLE → BOUND → DEGRADED → MIGRATING → UNBOUND / RETIRED`。`BINDABLE` 必須同時看到 current identity、conformance、qualification、current capability generation 
+C-7c483274860c	Bindings	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWOF-GENIE	IOEL;K-DELEGATION-DECAY	342	L0-003068	`session_id` is stable within one logical session lineage; `generation` changes whenever a recovery/rebind/fork invalidates in-flight writers or tokens. Provider session IDs, OpenA
+C-f58c44867326	Blind retry	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	IOEL;K-EFFECT-RECONCILIATION	5	L0-000356	| blind retry | CRITICAL | UNKNOWN_EFFECT/reconcile |
+C-0470ca9f99c3	Bootstrap Teacher Fleet	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	LAFE	6	L0-000386	# **Bootstrap Teacher Fleet**
+C-650b3882ef1f	Break-glass 無 TTL/audit	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	CAME	5	L0-000359	| Break-glass 無 TTL/audit | contract incomplete | override 不存在 |
+C-c46aa115d821	Build provenance	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	CAME;PAVE	13	L0-000359	| Build provenance | SLSA v1.2 | **RELEASE SUPPORT STANDARD** | provenance/authenticity/isolation |
+C-516b61374924	C5 Tool Qualification	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	K-EVOLUTION-ELIGIBILITY	6	L0-000352	### C5 Tool Qualification
+C-927b62bcdb88	CAPABILITY_CELL/1	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	PAVE	6	L0-000359	#### 4.5.4 `CAPABILITY_CELL/1`
+C-e454991b3a7a	CARB / TCU-GOV	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	LAFE	14	L0-001534	| **CARB / TCU-GOV** | 平台 utility / governance token | 否 | 高 | 高 |
+C-9012c502caf9	CARBON-KOL_GENIE.md	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	LAFE	6	L0-000369	# `CARBON-KOL_GENIE.md`
+C-e3010baa68bf	COGNITIVE_BINDING/1	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	K-DELEGATION-DECAY	5	L0-000358	# `COGNITIVE_BINDING/1`
+C-c9ce2b2bd175	CPU / Analytical Cell	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	PAVE	6	L0-000388	| **CPU / Analytical Cell** | tabular / statistical / light ML |
+C-de03482bf6f7	CROSS_SESSION_HANDOFF/2	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	IOEL	11	L0-000359	| `CROSS_SESSION_HANDOFF/2` | BP-03/BP-06 | `os://command` | `ACTIVE_WITH_OWNER_REMAP` |
+C-5763156f2fe9	Camera / Previs Cell	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	CAME;PAVE	6	L0-000388	| **Camera / Previs Cell** | shot、lens、camera path |
+C-9c611cb3dd5b	Cancel	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	PAVE	54	L0-000365	| cancel | request to local adapter; local execution manager decides |
+C-049508480736	Cancel Task	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	PAVE	5	L0-000359	| Cancel Task | cancellation proposal | local lease ownership/policy |
+C-8b35e14c8866	Cancellation	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	PAVE	18	L0-000310	#### 07.3 Cancellation
+C-04e9b3c93416	CancellationRecord	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	PAVE	5	L0-000381	### CancellationRecord
+C-8c91eb45dbcc	Candidate Memory	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	CAME	5	L0-000366	| Candidate memory | async allowed |
+C-953b69fe7ec8	Capability Manifest	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWOF-GENIE	CAME	6	L0-006119	## 8.3 SPEC-03｜Capability Manifest
+C-226bab97f0e8	Capability Promotion	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	LAFE;K-EVOLUTION-ELIGIBILITY	9	L0-000356	| Capability promotion | DOC-13 |
+C-408708db84bd	Capability Relation Projection	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	SPFR	6	L0-000350	> **Capability Relation Projection**
+C-0f407d98b4ca	Capability qualification	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	K-EVOLUTION-ELIGIBILITY	10	L0-000356	| Capability qualification | DOC-04 / DOC-13 |
+C-281e4b142367	CapabilityManifest	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	CAME	14	L0-000386	### 6.2.8 `CapabilityManifest`
+C-0a2914d2ba76	CapabilityPackageManifest	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	CAME	26	L0-000359	## SC-DOC13-03｜CapabilityPackageManifest
+C-b5261ec4fef0	CapabilityQualificationDecision	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	K-EVOLUTION-ELIGIBILITY	6	L0-000350	> **`CapabilityQualificationDecision`**
+C-1b69906ddc1f	Carbon	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	LAFE	86	L0-000355	- Carbon：撤回未授權 credit/offset wording，降為 raw/MRV-ready/PENDING_EXTERNAL。
+C-34ac66982d2d	Carbon Account NFT	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	LAFE;PAVE	38	L0-001525	| **Carbon Account NFT** | 我的碳账户 / 项目账户 / 企业账户 | ERC-721 + ERC-6551 + metadata update |
+C-cc5e9b3a202a	Carbon Axis	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	LAFE	13	L0-000368	### Carbon Axis
+C-b0e959a37637	Carbon Evidence	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	LAFE	7	L0-000363	### Phase 6｜Carbon Evidence
+C-14f3c67c53ee	Carbon Evidence NFT	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	LAFE	7	L0-001586	| Carbon Evidence NFT | 只代表證據包，不代表正式碳權 |
+C-ed5569d5b96c	Carbon Evidence NFT`（碳證據 NFT）	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	LAFE	5	L0-001779	* **文檔落地**：`《DOC-14》` 的 **`Carbon Evidence NFT`（碳證據 NFT）** 與 **`可信度封條`** 機制，正是為了滿足「多重背書（Multi-Endorsement Envelope）」而設計。該 NFT 內嵌了地政、林務與產學專家的三方簽名哈希，構成一個自我封裝（Self-Encapsulated）的合規數據包
+C-47a108d50ef0	Carbon Evidence Package	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	LAFE	12	L0-001508	5. Carbon Evidence Package
+C-700c67045b03	Carbon Evidence Readiness	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	IOEL;LAFE	5	L0-000368	DOC-04 已经把 Carbon 设计成熟到 MRV/dMRV、CarbonEvidenceEnvelope、SubmissionPack、Registry/VVB handoff，但它同时明确规定 TCA 只拥有 **Carbon Evidence Readiness**，不拥有 issuance/retirement/verification auth
+C-97a53cddad9b	Carbon Footprint	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	LAFE	6	L0-001627	#### 6.4.4 Carbon Footprint
+C-ed865951fbc2	Carbon KOL	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	LAFE	6	L0-000369	| Carbon KOL | **娛樂入口＋Evidence authority separation** |
+C-2048958124c5	Carbon MRV Agent	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	LAFE	5	L0-001553	| **Carbon MRV Agent** | 碳資料、MRV readiness、registry adapter、claim boundary |
+C-2a579049d099	Carbon OSS reuse-first	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	LAFE	10	L0-000368	6. **Carbon OSS reuse-first。**
+C-6c1fba4288f5	Carbon Reality	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	LAFE	8	L0-000368	### Carbon Reality
+C-9b42948464b4	Carbon Reality Show	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	LAFE	6	L0-000369	# 9. Carbon Reality Show｜主 Mission 完全保留
+C-871cbbc5f121	Carbon Receipt	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWOF-TCA	LAFE	41	L0-006887	| Carbon Receipt | Carbon Receipt | 方法、資料來源、版本、時間、來源定位、proof hash 與 claim status 的可追溯收據。 | 不是自動發行的 credit 或 offset。 | DOC-07 CH blueprint + source-to-anchor map |
+C-3d86a3926222	Carbon Registry／VVB finality	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	LAFE	5	L0-000368	| Carbon Registry／VVB finality | DOC-15 External Formal Authority | 高度契合 |
+C-1144ae81bcb3	Carbon Responsibility	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWOF-TCA	LAFE	7	L0-006896	| Carbon Responsibility | 碳責任 | 以可稽核資料與責任鏈描述行為、證據、歸因和現實責任。 | 不等同可交易碳權。 | DOC-00藍圖/P0/P1/P3 |
+C-485130ac4192	Carbon Semantic World	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	LAFE	9	L0-000367	## 24.2 Carbon Semantic World
+C-52a6583d5dca	Carbon Value Standard	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	LAFE	6	L0-001527	| **Carbon Value Standard** | 碳權、碳費、碳匯、碳信用、碳責任 | 用 MRV、registry、碳價、碳費、風險折扣估值 |

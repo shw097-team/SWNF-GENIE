@@ -1,0 +1,100 @@
+{
+  "checks": {
+    "child_killed_mid_dispatch": true,
+    "dispatcher_entered_before_kill": true,
+    "dispatcher_not_called_on_restart": true,
+    "evidence_label_is_logic_only": true,
+    "indeterminate_queue_nonempty": true,
+    "journal_chain_ok": true,
+    "marked_indeterminate_once": true,
+    "no_auto_reexecution_events": true,
+    "pre_restart_pending_inflight": true,
+    "queue_auto_reexecuted_false": true,
+    "queue_requires_l1_review": true,
+    "resubmit_rejected_already_consumed": true,
+    "seat_type_fake": true
+  },
+  "child_exit_code": 1,
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "dispatcher_entered_before_kill": true,
+  "evidence_kind": "DAEMON_LOGIC_VALIDATION_ONLY_NOT_REAL_DISPATCH_EVIDENCE",
+  "generated_at_utc": "2026-12-29T11:48:06.005Z",
+  "host_authenticity_verified": false,
+  "idempotency_key": "idem_d5ad4a6eb535d9c76f9a4ec9e75f05cd",
+  "killed_at_utc": "2026-12-29T11:48:05.979Z",
+  "l1_indeterminate_queue": [
+    {
+      "action": "DISPATCH",
+      "action_id": "dispatch:WO-S2-FAKE-CRASH-2026-12-29-001:a1",
+      "auto_reexecuted": false,
+      "category": "FAKE_SEAT_LOGIC_DRILL",
+      "dispatch_id": "disp_8edccb2010e6e7e8d21e3fc1cc4cc628",
+      "event_id": "evt_c13bbc4d3f93483ebcdc776fb2f31e42",
+      "idempotency": "idem_d5ad4a6eb535d9c76f9a4ec9e75f05cd",
+      "idempotency_key": "idem_d5ad4a6eb535d9c76f9a4ec9e75f05cd",
+      "isolated_to_l1_queue": true,
+      "reason": "CONTROLLED_FAKE_SEAT_DISPATCH_MID_KILL",
+      "requires_l1_review": true,
+      "seat_type": "FAKE",
+      "seq": 2,
+      "spec_hash": "sha256:3077fb960d9d961aabf5d8013a5be2bf6c4d6713b137922260a8fa3130d5d14f",
+      "status": "INDETERMINATE",
+      "target_seat": "seat_fake_logic",
+      "ts_utc": "2026-12-29T11:48:05.993Z",
+      "work_order": "WO-S2-FAKE-CRASH-2026-12-29-001",
+      "work_order_id": "WO-S2-FAKE-CRASH-2026-12-29-001"
+    }
+  ],
+  "marked_indeterminate_count": 1,
+  "note": "This is a fake-seat daemon logic crash drill. It is NOT real-seat dispatch evidence.",
+  "ok": true,
+  "post_restart_replay": {
+    "chain_ok": true,
+    "indeterminate": [
+      "dispatch:WO-S2-FAKE-CRASH-2026-12-29-001:a1"
+    ],
+    "inflight": [],
+    "seq_count": 2
+  },
+  "pre_restart_replay": {
+    "chain_ok": true,
+    "inflight": [
+      "dispatch:WO-S2-FAKE-CRASH-2026-12-29-001:a1"
+    ],
+    "seq_count": 1
+  },
+  "real_dispatch_evidence": false,
+  "restart_dispatcher_call_count": 0,
+  "resubmit_result": {
+    "action_id": null,
+    "activation_gate_used": false,
+    "auto_reexecuted": false,
+    "category": "FAKE_SEAT_LOGIC_DRILL",
+    "claim_ceiling": "TEST_ENV_ONLY",
+    "code": "ALREADY_CONSUMED",
+    "consumed_idempotency_key": true,
+    "dispatch_id": null,
+    "dispatcher_called": false,
+    "evidence_kind": null,
+    "evidence_label": null,
+    "idempotency_key": "idem_d5ad4a6eb535d9c76f9a4ec9e75f05cd",
+    "indeterminate": false,
+    "ok": false,
+    "partition": "segment2/drills/fake-seat",
+    "real_dispatch_evidence": false,
+    "reason": "PRIOR_INDETERMINATE_MARKED",
+    "rejected": true,
+    "requires_l1_review": false,
+    "retryable": false,
+    "seat_type": null,
+    "spec_hash": "sha256:3077fb960d9d961aabf5d8013a5be2bf6c4d6713b137922260a8fa3130d5d14f",
+    "spec_kind": "FAKE_ACK_ONLY",
+    "status": "REJECTED_ALREADY_CONSUMED",
+    "target_seat": "seat_fake_logic",
+    "ticket_id": "TRACK1-DAEMON-S2-2026-12-29",
+    "work_order_id": "WO-S2-FAKE-CRASH-2026-12-29-001"
+  },
+  "schema": "TRACK1-S2-FAKE-SEAT-CRASH-DRILL/1",
+  "seat_type": "FAKE",
+  "ticket_id": "TRACK1-DAEMON-S2-2026-12-29"
+}

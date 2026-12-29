@@ -1,0 +1,33 @@
+{
+  "scope_id": "card38-general-manager-board-2026-12-29",
+  "authorized_sources": [
+    {
+      "kind": "local-originals",
+      "path": "C:/Projects/Agent_Workspace/E12 & SUNF-VNMCE_Workspace/SWNF_Workspace/SWNF GENIE_Workspace",
+      "mode": "read-only"
+    },
+    {
+      "kind": "local-originals",
+      "path": "C:/Projects/Agent_Workspace/E12 & SUNF-VNMCE_Workspace/SWNF_Workspace/GENIE MAKER_Workspace",
+      "mode": "read-only"
+    },
+    {
+      "kind": "local-originals",
+      "path": "C:/Projects/Agent_Workspace/AES_Workspace",
+      "mode": "read-only"
+    },
+    {
+      "kind": "local-originals",
+      "path": "C:/Projects/Agent_Workspace/E12 & SUNF-VNMCE_Workspace/research/2026-12-27_五SESSION_SUNF-VNMCE整合研究包",
+      "mode": "read-only"
+    },
+    {
+      "kind": "public-web",
+      "mode": "U1-GET-only-no-credentials",
+      "time_window": "2026-12-01 to 2026-12-29"
+    }
+  ],
+  "write_boundary": "research/2026-12-29_總管看板能力 only; no source modification; no external publication; no implementation",
+  "owner": "single private non-engineer owner; zero-decision preset; research and blueprint only",
+  "commitment_ceiling": "RESEARCH_AND_BLUEPRINT_ONLY; TEST_ENV_ONLY; NO_IMPLEMENTATION; NO_AUTOMATION_ENABLED"
+}

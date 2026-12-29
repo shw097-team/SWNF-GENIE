@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="UTF-16"?>
+<Task version="1.3" xmlns="http://schemas.microsoft.com/windows/2004/02/mit/task">
+  <RegistrationInfo>
+    <Description>Card30 Card5 watcher proof schedule W-EXPIRY-DAILY</Description>
+    <URI>\SWNF-CARD5-W-EXPIRY-DAILY</URI>
+  </RegistrationInfo>
+  <Principals>
+    <Principal id="Author">
+      <UserId>S-1-5-21-2687334950-3868438633-1592137926-1000</UserId>
+      <LogonType>InteractiveToken</LogonType>
+    </Principal>
+  </Principals>
+  <Settings>
+    <DisallowStartIfOnBatteries>false</DisallowStartIfOnBatteries>
+    <StopIfGoingOnBatteries>false</StopIfGoingOnBatteries>
+    <ExecutionTimeLimit>PT2M</ExecutionTimeLimit>
+    <MultipleInstancesPolicy>IgnoreNew</MultipleInstancesPolicy>
+    <StartWhenAvailable>true</StartWhenAvailable>
+    <IdleSettings>
+      <Duration>PT10M</Duration>
+      <WaitTimeout>PT1H</WaitTimeout>
+      <StopOnIdleEnd>true</StopOnIdleEnd>
+      <RestartOnIdle>false</RestartOnIdle>
+    </IdleSettings>
+    <UseUnifiedSchedulingEngine>true</UseUnifiedSchedulingEngine>
+  </Settings>
+  <Triggers>
+    <TimeTrigger>
+      <StartBoundary>2026-12-29T18:40:26+08:00</StartBoundary>
+      <Repetition>
+        <Interval>PT1M</Interval>
+        <Duration>PT6M</Duration>
+        <StopAtDurationEnd>true</StopAtDurationEnd>
+      </Repetition>
+    </TimeTrigger>
+  </Triggers>
+  <Actions Context="Author">
+    <Exec>
+      <Command>powershell.exe</Command>
+      <Arguments>-NoProfile -ExecutionPolicy Bypass -File "C:\Projects\Agent_Workspace\E12 &amp; SUNF-VNMCE_Workspace\SWNF_Workspace\CARD5-GUARDRAIL-BINDING-2026-12-29\monitoring\scheduled-wrappers\run-W-EXPIRY-DAILY.ps1"</Arguments>
+      <WorkingDirectory>C:\Projects\Agent_Workspace\E12 &amp; SUNF-VNMCE_Workspace\SWNF_Workspace\CARD5-GUARDRAIL-BINDING-2026-12-29</WorkingDirectory>
+    </Exec>
+  </Actions>
+</Task>

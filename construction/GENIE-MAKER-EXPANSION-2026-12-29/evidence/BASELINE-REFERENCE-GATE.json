@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "kind": "MAKER_BASELINE_REFERENCE_GATE",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "baseline_digest": "6f96df472a1e6f3a62970711174c1def65782ee2f9f66ddff42784b622dd1240",
+  "must_entries": 50,
+  "table_rows": 50,
+  "base_decision": "ALLOW",
+  "base_checks": {
+    "missing_must": 0,
+    "uncovered_must": 0,
+    "orphan_tasks": 0,
+    "unverified_must": 0,
+    "version_mismatch": 0,
+    "exemption_declared_missing": 0
+  },
+  "failure_injections": {
+    "NO_BASELINE_TICKET": {
+      "decision": "REJECT",
+      "expected": "REJECT",
+      "dispatch_count": 0,
+      "checks": {
+        "missing_must": 1,
+        "uncovered_must": 0,
+        "orphan_tasks": 0,
+        "unverified_must": 0,
+        "version_mismatch": 0,
+        "exemption_declared_missing": 0
+      }
+    },
+    "INCOMPLETE_NINE_DIM": {
+      "decision": "REJECT",
+      "expected": "REJECT",
+      "dispatch_count": 0,
+      "checks": {
+        "missing_must": 7,
+        "uncovered_must": 0,
+        "orphan_tasks": 0,
+        "unverified_must": 0,
+        "version_mismatch": 0,
+        "exemption_declared_missing": 0
+      }
+    },
+    "STALE_VERSION_HASH": {
+      "decision": "REJECT",
+      "expected": "REJECT",
+      "dispatch_count": 0,
+      "checks": {
+        "missing_must": 0,
+        "uncovered_must": 0,
+        "orphan_tasks": 0,
+        "unverified_must": 0,
+        "version_mismatch": 1,
+        "exemption_declared_missing": 0
+      }
+    },
+    "SCOPE_MISMATCH": {
+      "decision": "REJECT",
+      "expected": "REJECT",
+      "dispatch_count": 0,
+      "checks": {
+        "missing_must": 0,
+        "uncovered_must": 0,
+        "orphan_tasks": 1,
+        "unverified_must": 1,
+        "version_mismatch": 0,
+        "exemption_declared_missing": 0
+      }
+    },
+    "EXEMPTION_DECLARED_MISSING": {
+      "decision": "REJECT",
+      "expected": "REJECT",
+      "dispatch_count": 0,
+      "checks": {
+        "missing_must": 0,
+        "uncovered_must": 0,
+        "orphan_tasks": 0,
+        "unverified_must": 0,
+        "version_mismatch": 0,
+        "exemption_declared_missing": 1
+      }
+    }
+  },
+  "all_five_rejected": true,
+  "guardrail_removal_test": {
+    "guardrail_present_red": true,
+    "guardrail_removed_returns_allow": true,
+    "red_green_cycle_valid": true,
+    "guardrail_present_blocks_invalid": true,
+    "guardrail_removed_allows_invalid": true,
+    "restored_blocks_invalid": true
+  },
+  "quality_dispute_return_rejected": true,
+  "quality_dispute_return_decision": "REJECT",
+  "reference_mode": "SEMANTIC_LANDING_TOC_AUTHORITATIVE",
+  "literal_clause_pair_check_required": false,
+  "allowed_return_reasons": [
+    "不齊全",
+    "對位失敗",
+    "缺失",
+    "豁免宣告缺失",
+    "過期"
+  ],
+  "appendix_refs_excluded": true,
+  "version_hash_pinned": true,
+  "ok": true
+}

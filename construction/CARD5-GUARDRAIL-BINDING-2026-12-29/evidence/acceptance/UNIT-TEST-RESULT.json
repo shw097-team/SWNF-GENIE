@@ -1,0 +1,23 @@
+{
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "command": [
+    "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1221-1159-0_26.1221.1159.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+    "-B",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\CARD5-GUARDRAIL-BINDING-2026-12-29\\tests",
+    "-p",
+    "test_*.py",
+    "-v"
+  ],
+  "cwd": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\CARD5-GUARDRAIL-BINDING-2026-12-29",
+  "digest": "sha256:ad0b0076c8527652f960bcd180ae04037480260341970a3c49b7a8c6c6d42b2c",
+  "exit_code": 0,
+  "generated_at_utc": "2026-12-29T13:17:05Z",
+  "log_ref": "evidence/acceptance/UNIT-TESTS.log",
+  "ok": true,
+  "schema": "CARD5_UNIT_TEST_RESULT/1",
+  "tests_run": 20
+}

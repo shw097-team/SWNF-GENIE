@@ -1,0 +1,14 @@
+{
+  "archive": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK3-BASELINE-ACTIVATION-2026-12-29\\seal\\FINAL-ADDENDUM.zip",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "digest": "sha256:69049589d41b02cc678a625d501c23db1b965dedb0a986567dfbf90324867051",
+  "files_checked": 17,
+  "generated_at_utc": "2026-12-29T14:49:55Z",
+  "isolation": "extracted to a separate restore directory; original archive and readback preserved",
+  "mismatch_count": 0,
+  "mismatches": [],
+  "ok": true,
+  "restored_dir": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK3-BASELINE-ACTIVATION-2026-12-29\\seal\\ADDENDUM-restore-drill\\restored",
+  "rto_seconds": 0.0269,
+  "schema": "T3BA-SEAL-RESTORE-DRILL/ADDENDUM/1"
+}

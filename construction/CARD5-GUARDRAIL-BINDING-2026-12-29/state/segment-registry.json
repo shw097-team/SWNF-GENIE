@@ -1,0 +1,48 @@
+{
+  "classification_frozen": true,
+  "new_source_default": "SHADOW",
+  "schema": "CARD5_SEGMENT_REGISTRY/1",
+  "segments": [
+    {
+      "origin": "BOARD_STANDING_SCOPE_REGISTRY",
+      "registered_at_utc": "2026-12-29T10:35:20Z",
+      "rule": "NONE",
+      "segment_key": "TRACK2_SUPPLY_V3_REAL|TRACK2_SUPPLY_V3_MANIFEST|NONE",
+      "source": "TRACK2_SUPPLY_V3_MANIFEST",
+      "status": "ACTIVE",
+      "workorder_type": "TRACK2_SUPPLY_V3_REAL"
+    },
+    {
+      "origin": "BOARD_STANDING_SCOPE_REGISTRY",
+      "registered_at_utc": "2026-12-29T10:35:20Z",
+      "rule": "NONE",
+      "segment_key": "AES_READ_ONLY_CHECK|AES_FLEET_MIGRATED_READ_ONLY|NONE",
+      "source": "AES_FLEET_MIGRATED_READ_ONLY",
+      "status": "SHADOW",
+      "workorder_type": "AES_READ_ONLY_CHECK"
+    },
+    {
+      "origin": "BOARD_STANDING_SCOPE_REGISTRY",
+      "registered_at_utc": "2026-12-29T10:35:20Z",
+      "rule": "NONE",
+      "segment_key": "GEN1_TRUTH_EVENTS_READ_ONLY|AES_FLEET_MIGRATED_READ_ONLY|NONE",
+      "source": "AES_FLEET_MIGRATED_READ_ONLY",
+      "status": "SHADOW",
+      "workorder_type": "GEN1_TRUTH_EVENTS_READ_ONLY"
+    },
+    {
+      "origin": "BOARD_STANDING_SCOPE_REGISTRY",
+      "registered_at_utc": "2026-12-29T10:35:20Z",
+      "rule": "NONE",
+      "segment_key": "READ_ONLY_CITATION_CHECK|CANARY_LOW_RISK_ALLOWLIST|NONE",
+      "source": "CANARY_LOW_RISK_ALLOWLIST",
+      "status": "SHADOW",
+      "workorder_type": "READ_ONLY_CITATION_CHECK"
+    }
+  ],
+  "tuple_fields_ordered": [
+    "workorder_type",
+    "source",
+    "rule"
+  ]
+}

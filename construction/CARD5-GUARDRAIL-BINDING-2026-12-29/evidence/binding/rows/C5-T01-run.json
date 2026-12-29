@@ -1,0 +1,41 @@
+{
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "core": false,
+  "evidence_levels": {
+    "EXISTS": true,
+    "LIVE_PATH_TESTED": true,
+    "NATURAL_TRIGGERED": true,
+    "SABOTAGE_TESTED": true
+  },
+  "exists": true,
+  "generated_at_utc": "2026-12-29T13:17:38Z",
+  "id": "C5-T01",
+  "live_path_test": {
+    "criterion_revision": "CARD5-GATE-v2.0-FINAL-2026-12-29T17:38+08",
+    "decision_id": "D-74D69BC15309B8F5",
+    "input_snapshot_hash": "sha256:b9e2af0778edc59c3f8189b1a90fef74c6759b5606c9e6a1482796cd83c57d9c",
+    "status": "pass",
+    "timestamp_utc": "2026-12-29T13:17:38Z"
+  },
+  "natural_trigger": {
+    "approach": "clock at 30-day boundary emits unmet report and PETITION",
+    "digest": "sha256:ecdbf0c55df51c0762256c9afb1da79b1bbf7f1ef1073641f6d32d75a6c488b9",
+    "observed": {
+      "mode_after": "PETITION",
+      "report_30d_emitted": true,
+      "t01_status": "warn"
+    },
+    "ok": true,
+    "ref": "evidence/binding/natural/C5-T01-natural.json"
+  },
+  "run_digest": "sha256:f68346dc36cc311e473204c2458a18f2c5865f87ad93a2ebeb941b5a64923604",
+  "sabotage_test": {
+    "approach": "remove clock input at 30-day boundary",
+    "digest": "sha256:29da22ca1da1df281eebc5d5ac3481ec7766804c7d41434781e4795237c90751",
+    "observed": "error",
+    "ok": true,
+    "ref": "evidence/binding/sabotage/C5-T01-sabotage.json"
+  },
+  "schema": "CARD5_GUARDRAIL_ROW_RUN/1",
+  "status": "BOUND"
+}

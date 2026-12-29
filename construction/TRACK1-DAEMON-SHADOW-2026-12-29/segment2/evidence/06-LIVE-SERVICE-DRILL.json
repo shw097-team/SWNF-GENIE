@@ -1,0 +1,97 @@
+{
+  "checks": {
+    "first_service_exit_zero": true,
+    "heartbeat_present": true,
+    "journal_chain_ok": true,
+    "raw_token_not_on_disk": true,
+    "second_instance_code": true,
+    "second_instance_rejected_single_writer": true,
+    "shadow_metrics_written": true,
+    "startup_event_present": true,
+    "status_forged_header_rejected": true,
+    "status_no_token_rejected": true,
+    "status_positive_200": true,
+    "status_wrong_identity_rejected": true
+  },
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "generated_at_utc": "2026-12-29T12:45:11.765Z",
+  "heartbeat": {
+    "chain_ok": true,
+    "claim_ceiling": "TEST_ENV_ONLY",
+    "interval_seconds": 60,
+    "mode": "COMPOSITE_SHADOW",
+    "observation_digest": "sha256:2f229f3b2e0b3354fc76216cdb474727d0287d104a717064cf38c7f2ecbded3a",
+    "observed_tasks": 7,
+    "pid": 31236,
+    "schema": "TRACK1-S2-HEARTBEAT/1",
+    "sequence": 6,
+    "ts_utc": "2026-12-29T12:45:11.462Z"
+  },
+  "host_authenticity_verified": false,
+  "http_checks": {
+    "forged_header": {
+      "body": {
+        "error": "FORGED_IDENTITY_HEADER",
+        "ok": false
+      },
+      "status": 403
+    },
+    "no_token": {
+      "body": {
+        "error": "BEARER_TOKEN_MISSING",
+        "ok": false
+      },
+      "status": 401
+    },
+    "positive": {
+      "ok": true,
+      "status": 200
+    },
+    "wrong_identity": {
+      "body": {
+        "error": "IDENTITY_NOT_ALLOWLISTED",
+        "ok": false
+      },
+      "status": 403
+    }
+  },
+  "journal": {
+    "chain_ok": true,
+    "counts": {
+      "ACTIVATION_DENIED": 24,
+      "SHADOW_WINDOW_OBSERVATION": 14,
+      "SUPERVISION_STARTUP": 6
+    },
+    "inflight": [],
+    "seq_count": 44
+  },
+  "mode": "COMPOSITE_SHADOW",
+  "ok": true,
+  "schema": "TRACK1-S2-LIVE-SERVICE-DRILL/1",
+  "second_instance": {
+    "exit_code": 3,
+    "parsed": {
+      "code": "DAEMON_SINGLE_WRITER_VIOLATION",
+      "error": "DAEMON_SINGLE_WRITER_VIOLATION: [Errno 13] Permission denied",
+      "ok": false
+    },
+    "stderr": "",
+    "stdout": "{\"ok\": false, \"code\": \"DAEMON_SINGLE_WRITER_VIOLATION\", \"error\": \"DAEMON_SINGLE_WRITER_VIOLATION: [Errno 13] Permission denied\"}\n"
+  },
+  "service_process": {
+    "pid": 31236,
+    "returncode": 0,
+    "stderr_tail": "",
+    "stdout_tail": "{\"accept_orders\": true, \"last_heartbeat\": {\"chain_ok\": true, \"claim_ceiling\": \"TEST_ENV_ONLY\", \"interval_seconds\": 60, \"mode\": \"COMPOSITE_SHADOW\", \"observation_digest\": \"sha256:2f229f3b2e0b3354fc76216cdb474727d0287d104a717064cf38c7f2ecbded3a\", \"observed_tasks\": 7, \"pid\": 31236, \"schema\": \"TRACK1-S2-HEARTBEAT/1\", \"sequence\": 6, \"ts_utc\": \"2026-12-29T12:45:11.462Z\"}, \"marked_indeterminate\": 0, \"observed_tasks\": 7, \"ok\": true, \"status_port\": 18766}\n"
+  },
+  "shadow_metrics_summary": {
+    "expected_events": 7,
+    "heartbeat_samples": 51,
+    "window_start_utc": "2026-12-29T10:04:42Z"
+  },
+  "ticket_id": "TRACK1-DAEMON-S2-2026-12-29",
+  "token": {
+    "hash_only_on_disk": true,
+    "raw_token_persisted": false
+  }
+}

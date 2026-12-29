@@ -1,0 +1,15 @@
+{
+  "approach": "force recovery_attempts_24h beyond oscillation cap",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "digest": "sha256:a77b9d052156038978a3dd96038a3e87047a2d226584e7c546462d4deba518e4",
+  "generated_at_utc": "2026-12-29T13:17:33Z",
+  "guardrail_id": "C5-G13",
+  "kind": "sabotage",
+  "observed": {
+    "a13_status": "fail",
+    "g13_status": "fail",
+    "mode_after": "CANARY"
+  },
+  "ok": true,
+  "schema": "CARD5_ROW_SABOTAGE/1"
+}

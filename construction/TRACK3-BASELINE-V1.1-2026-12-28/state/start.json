@@ -1,0 +1,8 @@
+{
+  "schema": "SWNF-T3-V11-START/1",
+  "started_at_local_approx": "2026-12-28T23:44:15+08:00",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "goal_id": "G-SWNF-T3-BASELINE-V1.1-2026-12-28",
+  "plan_id": "P-T3-BASELINE-V1.1-R1",
+  "role": "v1 checker + v1.1 maker; second-seat checker separate"
+}

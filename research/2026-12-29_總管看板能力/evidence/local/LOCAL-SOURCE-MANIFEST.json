@@ -1,0 +1,349 @@
+{
+  "card": "CARD38",
+  "initial_snapshot_utc": "2026-12-29T11:37:48.065773Z",
+  "resnapshot_utc": "2026-12-29T12:08:00.4570458Z",
+  "path_conflict_note": "Original SWNF GENIE_Workspace and GENIE MAKER_Workspace root paths absent; actual projects under E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace",
+  "change_note": "Rehashed all 34 sources after independent review; files marked changed_since_initial_snapshot were modified concurrently by other work and are treated as snapshot drift, not hidden.",
+  "files": [
+    {
+      "source_group": "SWNF_GENIE",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\SWNF GENIE_Workspace\\gen1\\AMBP-1.md",
+      "bytes": 9571,
+      "lines": 56,
+      "sha256": "2fbf1c5260e6ca3fcf5d98eb563014c37c42b1fa8ac659727b0d8f5ef2a9c0e9",
+      "exists": true,
+      "changed_since_initial_snapshot": false,
+      "previous_sha256": null
+    },
+    {
+      "source_group": "SWNF_GENIE",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\SWNF GENIE_Workspace\\gen1\\HANDOFF.md",
+      "bytes": 14296,
+      "lines": 119,
+      "sha256": "1968d81e17cef032d7f05399e00d17113002ed3f526e503401521f7f0c0e69c6",
+      "exists": true,
+      "changed_since_initial_snapshot": false,
+      "previous_sha256": null
+    },
+    {
+      "source_group": "SWNF_GENIE",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\SWNF GENIE_Workspace\\gen1\\README.md",
+      "bytes": 2789,
+      "lines": 38,
+      "sha256": "059ee3a639c288ca9e5d87e5029e2602ff33360fb33c88cefec5f4de36491e83",
+      "exists": true,
+      "changed_since_initial_snapshot": false,
+      "previous_sha256": null
+    },
+    {
+      "source_group": "SWNF_GENIE",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\SWNF GENIE_Workspace\\gen1\\MODULE-CONTRACT.md",
+      "bytes": 5204,
+      "lines": 69,
+      "sha256": "7976e42748bedbaab7d6107a084ad00b05a7e9193d765f69b137824dae203ecf",
+      "exists": true,
+      "changed_since_initial_snapshot": false,
+      "previous_sha256": null
+    },
+    {
+      "source_group": "SWNF_GENIE",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\SWNF GENIE_Workspace\\gen1\\TASKS.tsv",
+      "bytes": 3105,
+      "lines": 16,
+      "sha256": "57698bd19213e2c2886c3f8c9d265b9641351ec96d0ed0813dbb807aac16ce7e",
+      "exists": true,
+      "changed_since_initial_snapshot": false,
+      "previous_sha256": null
+    },
+    {
+      "source_group": "SWNF_GENIE",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\SWNF GENIE_Workspace\\gen1\\src\\swngenie\\pave.py",
+      "bytes": 111770,
+      "lines": 2589,
+      "sha256": "94ea05a0d5c01d568d7408eee421586f59203d98799f2e494d810a41175229ab",
+      "exists": true,
+      "changed_since_initial_snapshot": false,
+      "previous_sha256": null
+    },
+    {
+      "source_group": "SWNF_GENIE",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\SWNF GENIE_Workspace\\gen1\\src\\swngenie\\ioel.py",
+      "bytes": 54473,
+      "lines": 1355,
+      "sha256": "cd24218578dde4665ed494ddde3f67b65d7376e43ca59d04a702880cc0074d75",
+      "exists": true,
+      "changed_since_initial_snapshot": false,
+      "previous_sha256": null
+    },
+    {
+      "source_group": "SWNF_GENIE",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\SWNF GENIE_Workspace\\gen1\\src\\swngenie\\workorder.py",
+      "bytes": 36561,
+      "lines": 707,
+      "sha256": "28a563a621484034e6975258449a75627484dbabedb007aa490f707c75638378",
+      "exists": true,
+      "changed_since_initial_snapshot": false,
+      "previous_sha256": null
+    },
+    {
+      "source_group": "SWNF_GENIE",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\SWNF GENIE_Workspace\\gen1\\src\\swngenie\\gate.py",
+      "bytes": 32305,
+      "lines": 670,
+      "sha256": "d24f1201be65c2dc49aef16e8e71792fc69c50c8e6a2dd50ae6c5571980961c7",
+      "exists": true,
+      "changed_since_initial_snapshot": false,
+      "previous_sha256": null
+    },
+    {
+      "source_group": "SWNF_GENIE",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\SWNF GENIE_Workspace\\gen1\\src\\swngenie\\spfr.py",
+      "bytes": 38799,
+      "lines": 927,
+      "sha256": "a3e298801489e17caa4edb447ffe6e9326918bfed8e975709b39b61c7b5154fc",
+      "exists": true,
+      "changed_since_initial_snapshot": false,
+      "previous_sha256": null
+    },
+    {
+      "source_group": "SWNF_GENIE",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\SWNF GENIE_Workspace\\gen1\\src\\swngenie\\lafe.py",
+      "bytes": 68983,
+      "lines": 1697,
+      "sha256": "d9526e68063775c5f8c54300760cd4009bedb2d2e4451ce2e9ec9d01b3678cbd",
+      "exists": true,
+      "changed_since_initial_snapshot": false,
+      "previous_sha256": null
+    },
+    {
+      "source_group": "SWNF_GENIE",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\SWNF GENIE_Workspace\\gen1\\src\\swngenie\\aes_ledger.py",
+      "bytes": 6310,
+      "lines": 146,
+      "sha256": "4e57a45179a5ec37fadf8727827071e0ee1098a76fee705b662e97604a5d4d39",
+      "exists": true,
+      "changed_since_initial_snapshot": false,
+      "previous_sha256": null
+    },
+    {
+      "source_group": "SWNF_GENIE",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\SWNF GENIE_Workspace\\gen1\\evidence\\verification.json",
+      "bytes": 7575,
+      "lines": 227,
+      "sha256": "e6fefe268724391136501705c8481607ef6b3d6c12880a79f2d394bd3d0b75e2",
+      "exists": true,
+      "changed_since_initial_snapshot": false,
+      "previous_sha256": null
+    },
+    {
+      "source_group": "SWNF_GENIE",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\SWNF GENIE_Workspace\\gen1\\evidence\\threshold-adjudication.tsv",
+      "bytes": 47859,
+      "lines": 56,
+      "sha256": "f2e18e4bd80921b46b9d6df39fb5b8f6ede6c7ed58f0b9306af4cac3ed1956e0",
+      "exists": true,
+      "changed_since_initial_snapshot": false,
+      "previous_sha256": null
+    },
+    {
+      "source_group": "SWNF_GENIE",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\SWNF GENIE_Workspace\\gen1\\evidence\\residual-ledger.json",
+      "bytes": 18471,
+      "lines": 328,
+      "sha256": "5846284405ecbebb3b54376fa0173c117f60822fd9edf5131281a94335de2bf8",
+      "exists": true,
+      "changed_since_initial_snapshot": false,
+      "previous_sha256": null
+    },
+    {
+      "source_group": "SWNF_GENIE",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\SWNF GENIE_Workspace\\gen1\\evidence\\workorder\\fake-completion-injections.json",
+      "bytes": 2369,
+      "lines": 101,
+      "sha256": "f7d4aa6cf48afd666bab761adfa7badd284b93adaed48b0b73efe51cc9709cfe",
+      "exists": true,
+      "changed_since_initial_snapshot": false,
+      "previous_sha256": null
+    },
+    {
+      "source_group": "GENIE_MAKER",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\GENIE MAKER_Workspace\\research\\01_GENIE_MAKER_意圖原意需求_總表.md",
+      "bytes": 44226,
+      "lines": 222,
+      "sha256": "a40281193fbead728403b0daa6d28f6f3c74658989bcbdef5e303ec987b63c63",
+      "exists": true,
+      "changed_since_initial_snapshot": false,
+      "previous_sha256": null
+    },
+    {
+      "source_group": "GENIE_MAKER",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\GENIE MAKER_Workspace\\research\\02_GENIE_MAKER_研究報告.md",
+      "bytes": 50783,
+      "lines": 631,
+      "sha256": "e3fef8fc167f293ea2e4222518d401c7a157336f9886267d0f9f3660c1246e48",
+      "exists": true,
+      "changed_since_initial_snapshot": false,
+      "previous_sha256": null
+    },
+    {
+      "source_group": "GENIE_MAKER",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\GENIE MAKER_Workspace\\research\\GENIE MAKER_原生能力復用與最小自建_v1.0\\02_GENIE_MAKER_原生能力復用與最小自建_研究報告.md",
+      "bytes": 25066,
+      "lines": 373,
+      "sha256": "f96f82eb330dbf48ce83e95d38e012ec208b6ba2dafd57a2d735ef44871b84e9",
+      "exists": true,
+      "changed_since_initial_snapshot": false,
+      "previous_sha256": null
+    },
+    {
+      "source_group": "GENIE_MAKER",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\GENIE MAKER_Workspace\\source\\GENIE MAKER x AES_討論-1.md",
+      "bytes": 481456,
+      "lines": 8417,
+      "sha256": "574e8b09c272010939f7b36022aedd2a44f7cbc518e5d2158eea60ac3b81f808",
+      "exists": true,
+      "changed_since_initial_snapshot": false,
+      "previous_sha256": null
+    },
+    {
+      "source_group": "GENIE_MAKER",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\GENIE MAKER_Workspace\\gen1\\HANDOFF.md",
+      "bytes": 14296,
+      "lines": 119,
+      "sha256": "1968d81e17cef032d7f05399e00d17113002ed3f526e503401521f7f0c0e69c6",
+      "exists": true,
+      "changed_since_initial_snapshot": false,
+      "previous_sha256": null
+    },
+    {
+      "source_group": "AES",
+      "path": "C:\\Projects\\Agent_Workspace\\AES_Workspace\\GOAL.md",
+      "bytes": 2196,
+      "lines": 20,
+      "sha256": "1570e167eb2715ab51c4528054e6400e8ece0674083703ded726c186082cce18",
+      "exists": true,
+      "changed_since_initial_snapshot": false,
+      "previous_sha256": null
+    },
+    {
+      "source_group": "AES",
+      "path": "C:\\Projects\\Agent_Workspace\\AES_Workspace\\PLAN.md",
+      "bytes": 1894,
+      "lines": 14,
+      "sha256": "538af2db975b4431a3dcf1c9b601c76063c32d2ed61eb3ff2dd3f141beb28383",
+      "exists": true,
+      "changed_since_initial_snapshot": false,
+      "previous_sha256": null
+    },
+    {
+      "source_group": "AES",
+      "path": "C:\\Projects\\Agent_Workspace\\AES_Workspace\\TASKS.md",
+      "bytes": 788,
+      "lines": 14,
+      "sha256": "aaa591b687772a712a86523d9f8df823a7c08c630c0c5a6cfa952e6841dc6fdf",
+      "exists": true,
+      "changed_since_initial_snapshot": false,
+      "previous_sha256": null
+    },
+    {
+      "source_group": "AES",
+      "path": "C:\\Projects\\Agent_Workspace\\AES_Workspace\\CURRENT-STATUS.json",
+      "bytes": 4654,
+      "lines": 96,
+      "sha256": "c89fb7cff0ff01ee481a97079e0d0be7361bff83fa80f7d1ba622aef94f10c37",
+      "exists": true,
+      "changed_since_initial_snapshot": true,
+      "previous_sha256": "4771d66bdf9f7cd5cd28d23ef60fbf9b84750890d6a044740fd90d97fdb4b236"
+    },
+    {
+      "source_group": "AES",
+      "path": "C:\\Projects\\Agent_Workspace\\AES_Workspace\\AES\\README.md",
+      "bytes": 9323,
+      "lines": 129,
+      "sha256": "91ea543ffc318ea2ec82a2e02aa2bd280288399086cf3acc11287d7e7ae84a93",
+      "exists": true,
+      "changed_since_initial_snapshot": false,
+      "previous_sha256": null
+    },
+    {
+      "source_group": "AES",
+      "path": "C:\\Projects\\Agent_Workspace\\AES_Workspace\\AES\\src\\aes\\full_scope.py",
+      "bytes": 94466,
+      "lines": 1716,
+      "sha256": "efbebc59f4e38f79a406d073c9173c6005dc9ef9ec6a92f4624a574059271d7e",
+      "exists": true,
+      "changed_since_initial_snapshot": false,
+      "previous_sha256": null
+    },
+    {
+      "source_group": "AES",
+      "path": "C:\\Projects\\Agent_Workspace\\AES_Workspace\\AES\\src\\aes\\orchestrator.py",
+      "bytes": 87038,
+      "lines": 1526,
+      "sha256": "846c6c90385a293ecf41126a72d762d4d5d4e2a4d8b0e16df7980321d03a3bd2",
+      "exists": true,
+      "changed_since_initial_snapshot": false,
+      "previous_sha256": null
+    },
+    {
+      "source_group": "AES",
+      "path": "C:\\Projects\\Agent_Workspace\\AES_Workspace\\AES\\src\\aes\\r21\\policy_runtime.py",
+      "bytes": 207106,
+      "lines": 4828,
+      "sha256": "8dc22f5c7da5474707fc17fdd74c1b27c28716389a90c886641103e18bae0153",
+      "exists": true,
+      "changed_since_initial_snapshot": false,
+      "previous_sha256": null
+    },
+    {
+      "source_group": "AES",
+      "path": "C:\\Projects\\Agent_Workspace\\AES_Workspace\\AES\\src\\aes\\effects_v2.py",
+      "bytes": 29906,
+      "lines": 571,
+      "sha256": "ad91274d3f97746f05a278be518a25f7657ed7654b42696c25fe69dfdb4bfc57",
+      "exists": true,
+      "changed_since_initial_snapshot": false,
+      "previous_sha256": null
+    },
+    {
+      "source_group": "AES",
+      "path": "C:\\Projects\\Agent_Workspace\\AES_Workspace\\AES\\src\\aes\\control_ledger.py",
+      "bytes": 13780,
+      "lines": 421,
+      "sha256": "32a79d6f692d76e11e90ed5c82db3d9a1778c7e84ac72e309d98ab7abc8904fd",
+      "exists": true,
+      "changed_since_initial_snapshot": false,
+      "previous_sha256": null
+    },
+    {
+      "source_group": "E12_PLANNING",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\research\\2026-12-27_五SESSION_SUNF-VNMCE整合研究包\\07_SWNF-GENIE_GENIE-MAKER工程整合方案CKRS\\CKRS_SWNF-GENIE_GENIE-MAKER_工程整合方案_2026-12-27.md",
+      "bytes": 22139,
+      "lines": 94,
+      "sha256": "2f578a969ec5291996e65811574d8152806b2a3af435e5f93870ea26beadfd69",
+      "exists": true,
+      "changed_since_initial_snapshot": false,
+      "previous_sha256": null
+    },
+    {
+      "source_group": "E12_PLANNING",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\research\\2026-12-27_五SESSION_SUNF-VNMCE整合研究包\\22_PAVE正式規格\\PAVE_正式規格_SWNF-GENIE預設技術_術語對映與系統銜接_2026-12-28.md",
+      "bytes": 16378,
+      "lines": 86,
+      "sha256": "a2032454ee085a844e52f2a78750107b75754e6d4747a290be447f8880158876",
+      "exists": true,
+      "changed_since_initial_snapshot": false,
+      "previous_sha256": null
+    },
+    {
+      "source_group": "E12_PLANNING",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\research\\2026-12-27_五SESSION_SUNF-VNMCE整合研究包\\40_升級新版總規劃CKRS\\CKRS_E12-SUNF-VNMCE_SWNF-GENIE-MAKER_升級新版總規劃_2026-12-28.md",
+      "bytes": 57812,
+      "lines": 226,
+      "sha256": "0766d4d6790fa5e42639879f1e2a833cd3c7c99d92406ea7133e65e5c1ac7487",
+      "exists": true,
+      "changed_since_initial_snapshot": false,
+      "previous_sha256": null
+    }
+  ]
+}

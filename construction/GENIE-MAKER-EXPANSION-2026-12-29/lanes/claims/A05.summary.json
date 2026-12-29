@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0",
+  "lane_id": "A05",
+  "source_file": "GENIE MAKER_Workspace\\source\\GENIE MAKER x AES_討論-1.md",
+  "chunks": [
+    {
+      "chunk_id": "A05",
+      "start_line": 8801,
+      "end_line": 11000,
+      "lines_read": 2200,
+      "subwindows": [
+        "8801-9200",
+        "9201-9600",
+        "9601-10000",
+        "10001-10400",
+        "10401-10800",
+        "10801-11000"
+      ],
+      "claims_count": 49,
+      "status": "DONE"
+    }
+  ],
+  "total_claims": 49,
+  "quote_validation": {
+    "checked": 49,
+    "passed": 49,
+    "failed": 0
+  },
+  "notes": "A05 以唯讀方式完整閱讀原礦 GENIE MAKER x AES_討論-1.md 第 8801-11000 行（六個子窗，最後不足 400 行者為收尾），未用鏡像、未改原礦；僅寫 A05.jsonl 與 A05.summary.json。共 49 筆。quote_validation 以 Python 重新解析 JSONL，逐筆驗證 quote<=180 且為 line_start..line_end 行段原文精確子串，49/49 通過。法律位置統計：CURRENT 42、OVERTURNED 2、UNDECIDED 5；意圖落點：AMBP_CLAUSE 30、QUEUE_ROW 17、EXPLICIT_DISCARD 2。18:24 對帳：A05-C046 將 MAKER 描述為 AES 重構／H&C 自舉的舊定位標 OVERTURNED/EXPLICIT_DISCARD；A05-C041 將 Hermes 納入首批 MVP 硬門依現行 Muse 初期 L1、Hermes 後續軌標 OVERTURNED/EXPLICIT_DISCARD；A05-C012 的薄契約包僅指 AES Tuned 外部調校工具，不是 MAKER 本體。仍有效並標 CURRENT 的原則含：Native-first、外部工具與 AES 分離、控制面／執行面分離、零自製 Gateway/Runtime、Owner Sovereignty、秘密隔離、無自動付費 fallback、MVP-first、真任務增益證據與不預宣稱百分比。本 lane 的配額語句均指 OpenCode Go 外部供應商配額，不是 MAKER 內部配額分工；未見真多人格或單一 GENIE 總管明文。未宣稱研究定版或九維基線完成。",
+  "claim_type_counts": {
+    "BOUNDARY": 8,
+    "CONFLICT": 3,
+    "GOAL": 1,
+    "GOVERNANCE": 3,
+    "INTENT": 2,
+    "METRIC": 1,
+    "OTHER": 3,
+    "PAIN": 2,
+    "POSITION": 4,
+    "REQUIREMENT": 6,
+    "TECH": 10,
+    "USER": 1,
+    "UX": 1,
+    "WORKFLOW": 4
+  },
+  "gaps": [
+    "本 lane 第 8801-11000 行未逐字出現『薄編譯腳手架』、『CANDIDATE_ONLY』或『HANDED_OFF』；最接近舊定位為把 GENIE MAKER 寫成 AES 重構／H&C 自舉（A05-C046），已標 OVERTURNED。A05-C012 的『薄契約包』僅指 AES Tuned 外部調校工具，不得當成 MAKER 定位。",
+    "本 lane 未見『真多人格』或『單一 GENIE 總管＋ARTIFICIAL opt-in』明文；僅有單人單機 Owner（A05-C035）與 AES Tuned 單一管理入口候選（A05-C029），不足以作為 GENIE 人格／總管架構證據。",
+    "本 lane 的配額內容均為 OpenCode Go 訂閱／API Key 外部供應商配額（A05-C015、A05-C025），未主張 MAKER 內部資源配額分工；與現行無配額政策不衝突，但也不能作為無配額機制設計證據。",
+    "宿主序：本 lane 將 Hermes 描述為未來工程調派宿主、又要求 Desktop／Hermes 雙宿主 MVP 驗收；A05-C041 已依現行 Muse 初期 L1、Hermes 後續軌把首批 Hermes 硬門標 OVERTURNED，Muse 未在本 lane 出現；DSH/H&D 僅保留原生配置邊界（A05-C010）。",
+    "外部輪子熱度：來源明言多數官方頁缺 12/15 後明確日期、缺獨立社群統計，不能宣稱共識；OpenCode Go Proxy 僅列技術供體研究候選、無足夠證據列必要依賴；Codex 0.180.0 功能為來源報告而非本 lane 獨立驗證（A05-C011、A05-C030、A05-C034、A05-C049）。",
+    "本 lane 僅覆蓋 12,759 行原礦中的 8801-11000 行；未對照 12-12 三包、AMBP-FULL、baseline-v1.1、意圖總表或 Muse 初步報告，不得據此宣稱九維基線定版、衝突全裁或 delta AMBP 完成。"
+  ]
+}

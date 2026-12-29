@@ -1,0 +1,470 @@
+{
+  "mission_id": "card38-general-manager-board",
+  "revision": "2026.12.29-card38-board-1",
+  "base_ref": "none",
+  "target_ref": "SWNF-GENIE/gen2/board",
+  "acceptance_ref": "ACCEPTANCE-MATRIX.tsv",
+  "scope_ref": "CARD38-BOARD-AMBP-v1.0",
+  "scope_state": "OPEN",
+  "turns": [
+    {
+      "id": "O-01",
+      "speaker": "Owner",
+      "role": "explicit",
+      "text": "用戶在開發一套私人自用的 AI 系統，目標是讓不懂工程的一般人只用一句話就能做出並運營一整件事。系統分三層：L1 是用戶唯一對話入口的總管；L2 負責把工作拆解、派工、對帳；L3 是實際執行工作的 agent 艦隊。"
+    },
+    {
+      "id": "O-02",
+      "speaker": "Owner",
+      "role": "explicit",
+      "text": "目前總管缺少一項基本能力：用戶提出上述這類要求時，總管應該（1）馬上做相關研究，（2）依研究列出一整塊工作看板（所有工作卡、依賴關係、每張卡的驗收方式、哪些是必須用戶按的真門），（3）用戶接受一次後，依看板自動推進各項工作到完成或真門為止。"
+    },
+    {
+      "id": "O-03",
+      "speaker": "Owner",
+      "role": "explicit",
+      "text": "用戶的核心要求是零裁決：用戶只給意圖，內部決策由系統依政策與證據自動解決，只有真錢支出、對外發布、不可逆動作、必須用戶本人按的權限門才停下來請用戶接受/拒絕。"
+    },
+    {
+      "id": "O-04",
+      "speaker": "Owner",
+      "role": "explicit",
+      "text": "本票是研究＋藍圖編制，只借 goal/PLAN/TASKS 紀律與帳本收據，不啟用 AES 全棧施工治理，不寫任何實作程式。"
+    },
+    {
+      "id": "O-05",
+      "speaker": "Owner",
+      "role": "explicit",
+      "text": "研究必須回答：缺口的本體是什麼（缺 UI 還是缺程序）；哪些失敗形狀是真阻斷；真門獨立成一種卡型、只能自動備好呈請等用戶按；每塊看板須宣告自己的真門表與領域政策；先影子運行、判準預登記。"
+    },
+    {
+      "id": "O-06",
+      "speaker": "Owner",
+      "role": "explicit",
+      "text": "做什麼：上列研究＋AMBP 編制＋獨立審查修補到 blocking 0。停在哪：藍圖定版、產出落盤後即停，呈用戶接受/拒絕。不做什麼：不寫實作程式、不改上列四個資料夾的任何原件（產出資料夾除外）、不對外發布、不花真錢、不啟用任何自動執行機制。"
+    },
+    {
+      "id": "ENV-01",
+      "speaker": "Environment",
+      "role": "conflict",
+      "conflict_id": "PATH-CONFLICT-01",
+      "supersedes": [],
+      "text": "指令指定 C:\\Projects\\Agent_Workspace\\SWNF GENIE_Workspace 與 GENIE MAKER_Workspace，實際不存在；原件在 C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\ 下。本藍圖以實際原件路徑為準並明列衝突。"
+    }
+  ],
+  "non_goals": [
+    "不做通用 Jira/Trello 或新 UI 平台",
+    "不做另一個 agent framework、scheduler、task DB、ledger 或 durable workflow runtime",
+    "不在本票寫任何實作程式、安裝外部工具、對外發布、花真錢或啟用自動執行",
+    "不把廠商 README、外部預印本或設計分當成本機已證明"
+  ],
+  "requirements": [
+    {
+      "id": "BR-01",
+      "text": "總管以機械可查 BoardTrigger 判定是否開看板，所有判定留 facts_digest/rule_version/matched_rule；任一決策 fact UNKNOWN 不得判 NO_BOARD；僅全部決策 facts 已知為否才得 NO_BOARD [v1.0 | owner=PAVE / L1 Orchestrator | landing=L1 總管→Board Compiler；PAVE 收據 | intent=卡38背景與問題；B-03；G-12 | evidence=40總規劃 L37–44,L178；GENIE MAKER意圖 L42,L167; 2612.43082；2612.36092 | AC=AC-01]"
+    },
+    {
+      "id": "BR-02",
+      "text": "開板前先研究：每個 OPEN_BOARD 產 ResearchBundle（本地既有資產、2026-12外部檢索、反證、未知、SBB 重用/拒绝），卡片只能引用 ResearchBundle 的 evidence_ref [v1.0 | owner=L2 Research / CKRS | landing=Board Compiler（L2 JIT）＋CKRS；CAME 索引 | intent=卡38問題(1)；D-04；G-07；零裁決原意 | evidence=GENIE MAKER意圖 L85,L162；40總規劃 L37–45；07方案 L23–39; 2612.43082；2612.40097 | AC=AC-02]"
+    },
+    {
+      "id": "BR-03",
+      "text": "BoardDraft 必含卡片契約、硬依賴、驗收產物/判定法、真門表、領域政策包、預算、停止條件、shadow 判準；缺任一不得呈 Owner [v1.0 | owner=Board Compiler / PAVE | landing=Board Compiler；PAVE BoardManifest | intent=卡38問題(2)；D-12；40總規劃 L176–178 | evidence=40總規劃 L119–127,L145–152；GENIE MAKER意圖 L93; 2612.35142；2612.40308 | AC=AC-03]"
+    },
+    {
+      "id": "BR-04",
+      "text": "Owner 對完整看板只接受或拒絕一次；accepted digest 凍結範圍/卡/真門表/政策/預算/shadow 判準；擴大或改真門需新版修訂並再接受 [v1.0 | owner=Owner / PAVE | landing=L1 呈請；PAVE DecisionRecord；AES ledger | intent=卡38問題(3)；F-07；零裁決 | evidence=40總規劃 L49–53,L192–194；PAVE正式規格 L61; 2612.36092 | AC=AC-04]"
+    },
+    {
+      "id": "BR-05",
+      "text": "看板 canonical 狀態只由 append-only 事件誘導；BoardProjection 可刪除重建且無權威；不得另建第二 Task DB/第二帳本 [v1.0 | owner=PAVE / AES / IOEL | landing=AES ledger＋PAVE 語意＋IOEL journal；投影可重建 | intent=40總規劃 L115,L125–127；AMBP1-C13 | evidence=gen1 AMBP-1 L35；PAVE正式規格 L76；AES orchestrator L736–790; 2612.35142；2612.40308 | AC=AC-05]"
+    },
+    {
+      "id": "BR-06",
+      "text": "每卡有單一可驗 outcome、intent_ref、research_refs、deps、write_scope、授權形狀、independence_requirement、oracle/evidence、真門標記、預算、停止/回滾；狀態不可在卡上手改。 [v1.0 | owner=Board Compiler / PAVE | landing=Board Compiler schema；PAVE IntentCard 擴充 | intent=卡38要求(2)；D-08；40總規劃 L178 | evidence=40總規劃 L176–180；GENIE MAKER意圖 L89; 2612.40097；2612.35142 | AC=AC-06]"
+    },
+    {
+      "id": "BR-07",
+      "text": "執行態與完成態分離：executor 只能提交 SUBMITTED/pending_reconcile；TASK_DONE 不推出 accepted；IOEL 不存 completion verdict [v1.0 | owner=IOEL / PAVE | landing=IOEL execution journal；PAVE ERC；Board reducer | intent=F-02；AMBP1-C03/C04/C13 | evidence=ioel.py L3–5,L23–48,L158–185,L235–240；pave.py L1132–1135,L1245,L1351–1353; 2612.32710；2612.35142 | AC=AC-07]"
+    },
+    {
+      "id": "BR-08",
+      "text": "每卡由非施工者 fresh reconciler 核銷；同模型未校準只標 SAME_MODEL_BOUNDED advisory，高風險不得單獨放行；independence_level/calibration/risk_ceiling 齊且通過，只有核銷可寫 RECONCILIATION_ACCEPTED [v1.0 | owner=LAFE / PAVE | landing=LAFE 第二席/checker；PAVE evaluate_erc；AES acceptance | intent=F-02/F-03/F-05；AMBP1-C04 | evidence=gen1 HANDOFF L18；workorder.py L382–414；PAVE正式規格 L76; 2511.16708v4；2612.42216 | AC=AC-08,AC-19]"
+    },
+    {
+      "id": "BR-09",
+      "text": "ready set 只由 ACCEPTED 硬依賴與 OWNER_ACCEPTED 真門計算；每個 card attempt 建單卡 AES BDU（mission/plan/activation 1:1，task_id=card_id、unique lane），issue_grant active-lease 唯一衝突為唯一勝負權威；dispatcher 單一 writer 管 active cap；running 卡不得加依賴。 [v1.0 | owner=IOEL / LAFE | landing=IOEL Dispatcher；BoardProjection；AES issue_ticket/grant | intent=40總規劃 L178；AES ready/deps | evidence=AES full_scope.py L1695–1703；orchestrator.py L368–420,L482–535; Hermes Kanban L124–140；Amux L101–103 | AC=AC-09]"
+    },
+    {
+      "id": "BR-10",
+      "text": "claim 發 lease/epoch/fencing/heartbeat；回收後舊 token/attempt 全拒；所有副作用執行前經 AES/LAFE egress gate 原子檢 active lease 並寫 effect intent+idempotency key；UNKNOWN 先 reconcile、不重放 [v1.0 | owner=IOEL / PAVE / AES | landing=PAVE Lease/Grant；IOEL heartbeat/recover；AES effect reconcile | intent=卡38要求(5)；IOEL/UNKNOWN 原則 | evidence=orchestrator.py L482–535,L997–1048；ioel.py L794–799,L1017–1029; Hermes Kanban L89–93,L581–600；Amux L103 | AC=AC-10,AC-24]"
+    },
+    {
+      "id": "BR-11",
+      "text": "TRUE_GATE 是獨立不可 claim 卡型；只自動 prepare、零 side effect；只有 trusted OWNER_PRINCIPAL fresh decision 可關；decision 綁 payload digest、到期/變更即失效；activation 晉級不得預授權 [v1.0 | owner=PAVE / SPFR / Owner | landing=Board Compiler 抽門；PAVE GatePolicy；SPFR Gate UI；AES gate receipt | intent=F-05/F-07；零裁決真門 | evidence=40總規劃 L192–194；PAVE正式規格 L61; 2612.36092；QualityLayer L98–150；Conductor L94–102 | AC=AC-11,AC-12]"
+    },
+    {
+      "id": "BR-12",
+      "text": "每板宣告 domain_policy_pack 版號/digest 與真門表；未知 risk fail-closed；表外動作停派並走 GATE_ADDENDUM_PROPOSED→BoardRevision→Owner 兩個 fresh decision（addendum+action） [v1.0 | owner=PAVE / Board Compiler | landing=PAVE PolicyPack；Board Manifest；Dispatcher 前置檢查 | intent=卡38要求(5)；F-08；零裁決 | evidence=40總規劃 L190–196；PAVE正式規格 L76; QualityLayer YAML factories；Quorumplane rules server；2612.41276 | AC=AC-13]"
+    },
+    {
+      "id": "BR-13",
+      "text": "高風險 evidence gate 綁 subject/oracle/tool 版本與 TTL；進度/字數/卡數/文件存在/自報摘要不可代替；版本變更即 EVIDENCE_INVALIDATED→REVERIFY_REQUIRED、下游 BLOCKED_BY_INVALIDATED_DEP [v1.0 | owner=PAVE / Reconciler / CAME | landing=Board Compiler 寫入 evidence contract；Reconciler 驗；CAME as-of/TTL | intent=F-06/F-07；B-06；G-07 | evidence=40總規劃 L49；AMBP1-C15；workorder.py L387–414; 2612.40308；2612.35142；2612.40097；2511.16708v4 | AC=AC-14]"
+    },
+    {
+      "id": "BR-14",
+      "text": "看板只呈現 ledger-derived projection；禁止人工改完成、禁止 executor 改 accepted、禁止線性百分比；只顯示狀態分組計數、依賴、真門佇列、證據與新鮮度；Owner 動作限接受/拒絕/停止/修訂 [v1.0 | owner=SPFR | landing=SPFR BoardView；只讀 query API | intent=卡38要求(7)；B-12；零裁決 | evidence=SPFR 唯讀投影；gen1 HANDOFF L82–86；40總規劃 L37–44; 2612.35142；2612.36092 | AC=AC-15]"
+    },
+    {
+      "id": "BR-15",
+      "text": "Shadow 模式只記錄 BoardDraft/建議 claim/建議核銷與對帳結果；不得派工、不得執行 effect、不得關真門；shadow 事件明標 SHADOW [v1.0 | owner=IOEL / PAVE | landing=IOEL ShadowRunner；AES shadow namespace | intent=卡38要求(8)；40總規劃 shadow→canary→enforce | evidence=40總規劃 L186–188；M37 L45; 2612.40308；Hermes 不完備/無獨立測試 | AC=AC-16]"
+    },
+    {
+      "id": "BR-16",
+      "text": "Shadow→canary→enforce 的判準、樣本下限、硬門、回滾線在 shadow 前預登記 digest；事後調門需新版本並重置樣本；不足記 UNKNOWN 不記 PASS [v1.0 | owner=PAVE / Owner | landing=AES ledger pre-registration；ActivationEvaluator | intent=卡38要求(8)；40總規劃 門檻表 | evidence=40總規劃 L238–261；AMBP1-C07/C15; 2612.40308；GATE-PRE 概念 | AC=AC-17]"
+    },
+    {
+      "id": "BR-17",
+      "text": "自動推進先 canary：僅低/中風險、無真門、單筆 active；Owner 可隨時 stop/revoke；撤銷立即停派並撤 lease；效果只對帳不回滾已生效世界動作 [v1.0 | owner=IOEL / LAFE / Owner | landing=IOEL Dispatcher；PAVE Revocation；LAFE quota | intent=40總規劃 L192–194,L125–127；零裁決 | evidence=orchestrator.py L482–535；AES effect reconcile; 2612.36092（使用者保留轉向機會） | AC=AC-18]"
+    },
+    {
+      "id": "BR-18",
+      "text": "交付前跑 >=37 類故障注入/假完成負測（含回收後舊 worker 直呼副作用、接受後版本失效、重驗、same-model 高風險、GateAddendum）；任一漏放即停並 RCA [v1.0 | owner=Checker / Main | landing=Independent checker；pytest fault_injection suite；AES receipts | intent=卡38要求(8)；M04 假完成 | evidence=workorder.py L591–636；gen1 fake-completion-injections.json；M04; 2612.32710；2612.35142；METR incidents | AC=AC-19]"
+    },
+    {
+      "id": "BR-19",
+      "text": "任一 ACCEPTED 卡可反向追溯到 intent atom→research locator→card→lease/attempt→evidence/oracle→reconciliation→AES event；同源複本不得當第二證據或重複加權 [v1.0 | owner=PAVE / CAME / SPFR | landing=PAVE/AES event chain；CAME provenance；Trace query | intent=卡38要求(1)(2)；G-01；40總規劃 L127 | evidence=40總規劃 L127；PAVE正式規格 L61；MODULE-CONTRACT; 2612.35142；2612.40308 | AC=AC-20]"
+    },
+    {
+      "id": "BR-20",
+      "text": "看板能力只薄補在既有五面與 AES 上：不新增第六 runtime/scheduler/DB/ledger；直接復用 PAVE/IOEL/AES/SPFR/CAME/LAFE 原語 [v1.0 | owner=Main / 五面 owners | landing=Board Kernel adapter；不改 gen1/AES 原件 | intent=40總規劃 L113–127；GENIE MAKER F-10/G-10 | evidence=AMBP-1 C01–C16；MODULE-CONTRACT；AES orchestrator; 外部平台比較：加整套會重複真相/調度 | AC=AC-21]"
+    },
+    {
+      "id": "BR-21",
+      "text": "新增外部控制面產品直接導入 0；Hermes Kanban 亦不接/不寫其 DB/不跑 dispatcher；Clara/Amux/QualityLayer/AgentTeams 等只借形；重型 workflow/board 不導入；依賴需授權/退出/版本 pin [v1.0 | owner=Main / Architect | landing=Board Compiler 的 SBBDecision；依賴 manifest；安全掃描 | intent=卡38研究選型；GENIE MAKER G-10/F-10 | evidence=GENIE MAKER x AES L1126–1144,L1281–1324；40總規劃 L236; GitHub 2026-12 查核；EXTERNAL-EVIDENCE.md §1–3 | AC=AC-22]"
+    },
+    {
+      "id": "BR-22",
+      "text": "私人自用本地優先；預設不外傳、不開 telemetry、不存秘密、不花真錢、不對外發布；宣稱上限 TEST_ENV_ONLY / blueprint-only；host authenticity 未驗 [v1.0 | owner=Owner / PAVE / 全體 | landing=全域 policy；測試 sandbox；secret scan | intent=B-11/F-07；卡38四段授權 | evidence=40總規劃 L49–53,L232；AES CURRENT-STATUS; 36092（低干擾但保真門） | AC=AC-23]"
+    },
+    {
+      "id": "BR-23",
+      "text": "冷啟/重啟/斷電後可從 ledger 重建；idempotency key 防重複；備份還原演練；event replay 同 digest；取消/回滾路徑可重播 [v1.0 | owner=IOEL / AES / LAFE | landing=IOEL recover；AES ledger replay；Kopia 備份（排程） | intent=卡38要求(6)；R09 | evidence=ioel.py recover/retry；orchestrator effect reconcile；40總規劃 M10; Conductor/Hatchet durable 機制借形；Amux 重啟保留/不自動重啟 crash | AC=AC-24]"
+    },
+    {
+      "id": "BR-24",
+      "text": "可觀測只由事件衍生：owner_touches_total/M01/M02/M03、claim_conflicts、stale_reclaims、unknown_effects_open、false_blocks、false_accepts、gate_wait_age；欄位/公式/寫入者/超門自動動作由 OBSERVABILITY/1 定義；無 linear % [v1.0 | owner=LAFE / SPFR / PAVE | landing=LAFE 量測；IOEL watchdog；SPFR 投影 | intent=40總規劃 M01–M09；零裁決 | evidence=40總規劃 L190–204,L242–259；threshold-adjudication.tsv; Thoughtworks 12-15（delivery manager、checks、事後重開）；2612.36092 | AC=AC-25]"
+    },
+    {
+      "id": "BR-25",
+      "text": "最終驗收：注入 37/37 全攔 0 漏、功能/負測全綠、可追溯、可回滾/還原、殘餘誠實、宣稱不超標；未達不得啟用 [v1.0 | owner=Owner / Independent Reviewer | landing=Implementation Gate；獨立 reviewer；Delivery manifest | intent=卡38授權與驗收 | evidence=40總規劃 L238–261；AMBP1-C15；GATE-PRE; 2612.40308；2511.16708v4；GATE 概念 | AC=AC-19,AC-21,AC-25]"
+    }
+  ],
+  "domain_terms": [
+    {
+      "term": "Board Kernel",
+      "meaning": "PAVE/IOEL/SPFR/LAFE/AES 上的薄契約與程序，不是第六 runtime。"
+    },
+    {
+      "term": "BoardTrigger",
+      "meaning": "純函式判定是否開板並產 receipt；缺風險 facts 保守 OPEN。"
+    },
+    {
+      "term": "CardContract",
+      "meaning": "卡的不可變契約；status 不在 contract 內，由 ledger events 推導。"
+    },
+    {
+      "term": "TRUE_GATE",
+      "meaning": "不可 claim 的真門卡，只備資料，Owner fresh decision 才可通過。"
+    },
+    {
+      "term": "Reconciler",
+      "meaning": "非 executor 的獨立核銷角色；ACCEPT 後才交 PAVE evaluate_erc。"
+    },
+    {
+      "term": "ReconciliationReceipt",
+      "meaning": "核銷收據，綁 subject/oracle/evidence/role-independence，不接受 TASK_DONE 代替。"
+    },
+    {
+      "term": "Shadow S0",
+      "meaning": "只記錄與對帳、零 dispatch/effect 的運行模式。"
+    },
+    {
+      "term": "GateAddendum",
+      "meaning": "執行中碰到表外高風險動作而新增的真門修訂，需 Owner。"
+    }
+  ],
+  "components": [
+    {
+      "name": "L1 Orchestrator",
+      "role": "單一入口，占位/收 intent，不自行拆正式看板；呈 Owner 一次接受。"
+    },
+    {
+      "name": "L2 Board Compiler",
+      "role": "BoardTrigger、CKRS 研究、SBB 決策、拆卡、真門抽取、BoardDraft/Manifest 編譯、pre-acceptance audit。"
+    },
+    {
+      "name": "PAVE",
+      "role": "制度：intent/DecisionRecord、Card/Gate schema、lease/Grant、GatePolicy、ERC 四態。"
+    },
+    {
+      "name": "IOEL",
+      "role": "身體：Board events adapter、READY set、原子 claim、heartbeat/reclaim、fencing、attempt journal、shadow runner。"
+    },
+    {
+      "name": "CAME",
+      "role": "記憶：ResearchBundle、evidence manifest、as-of/TTL、provenance；不派生權限。"
+    },
+    {
+      "name": "SPFR",
+      "role": "臉：只讀 BoardView 投影；事件→呈現；Owner 只做 gate decision/accept/stop。"
+    },
+    {
+      "name": "LAFE",
+      "role": "手：席位、額度、checker/RCA、非施工者核銷；不判完成。"
+    },
+    {
+      "name": "AES",
+      "role": "唯一物理帳本與施工宿主：append-only board/effect/receipt、ticket/grant/acceptance。"
+    }
+  ],
+  "contracts": [
+    {
+      "name": "BoardTriggerFacts/1",
+      "rule": "純函式 BT/1；任一決策 fact UNKNOWN 一律 OPEN_BOARD；僅全部決策 facts 已知為否才可 NO_BOARD；每案寫 receipt；NO_BOARD 抽核。"
+    },
+    {
+      "name": "CardContract/1",
+      "rule": "單一 outcome；intent/research refs、deps、scope、auth、independence_requirement、oracle、risk、gate、budget、rollback 必填；status 禁止寫入。"
+    },
+    {
+      "name": "BoardEventEnvelope/1",
+      "rule": "event_id, board_id, seq, type, actor, card, payload, prev_digest, digest；重播 idempotent。"
+    },
+    {
+      "name": "ClaimLease/1",
+      "rule": "IOEL Dispatcher sole ticket issuer; one-card BDU maps deterministic mission/plan/activation/task=card_id/unique lane; AES issue_grant active-lease conflict = sole winner; ticket must equal card_id else abort; dispatcher single-writer enforces board active cap; idempotent two-step ticket→grant; missing event never dispatches/recovery appends; lease/fencing/heartbeat/expiry; egress gate rechecks active lease before side effect."
+    },
+    {
+      "name": "ReconciliationReceipt/1",
+      "rule": "reconciler != executor；fresh context；必填 executor_model/reconciler_model/same_model/calibration_id/calibration_status/independence_level/allowed_risk_ceiling；高風險 FRESH_SAME_MODEL_BOUNDED 單獨不得放行；ACCEPT 才交 PAVE ERC。"
+    },
+    {
+      "name": "TrueGatePolicyPack/1",
+      "rule": "版號/digest；true_gate_table；real_money/external_publication/irreversible/credential/owner_physical/scope_budget；未知 fail-closed；表外動作 GateAddendum 需 Owner addendum decision + fresh action decision。"
+    },
+    {
+      "name": "GateDecision/1",
+      "rule": "只有 OWNER_PRINCIPAL；action_digest/nonce/expiry；payload 變更即失效；prepare 無 side effect。"
+    },
+    {
+      "name": "BoardView/1",
+      "rule": "SPFR 只讀；由 ledger replay；無 manual-done/percent；顯示分組計數/依賴/gate/evidence/freshness。"
+    },
+    {
+      "name": "ShadowActivation/1",
+      "rule": "政策原檔 policies/SHADOW-BOARD-1.json（sha256:9299043802c3637811d462027018b72c33f53d1bbc86b17fd685625cd991fdc6）：S0 零 dispatch/effect；>=14d/20 boards/74 decisions/3 domains/1 high-risk synthetic；30 fake/10 gate/10 stale/5 dup/5 fencing + F33-37 0 leak；false-block <=5% & Wilson95 upper<=5%；未達 UNKNOWN 留 S0；S0→S1、S1→S2 各需 fresh Owner ActivationDecision，不得預授權。"
+    },
+    {
+      "name": "SBB_DECISION:HermesKanban",
+      "rule": "不導入、不接 adapter；Hermes Kanban 是 SQLite board+dispatcher，接作殼會成第二 scheduler/DB；只借原子 claim、dependency、reclaim、artifact 保留形狀。"
+    },
+    {
+      "name": "SBB_DECISION:ClaraAmuxQualityLayer",
+      "rule": "只借 agent 不可自移 done、原子 claim/audit、YAML factory approvals；不直接導入整包。"
+    },
+    {
+      "name": "SBB_DECISION:DurableEngines",
+      "rule": "Conductor/Hatchet/Sim/DBOS/Restate/Temporal/LangGraph 不新增為控制面；只借 durable wait/retry/fencing/idempotency 形。"
+    },
+    {
+      "name": "Observability/1",
+      "rule": "policies/OBSERVABILITY-1.json（sha256:3b8ed209784cd10b2291b67cd0a0633f893e99cf15f1418efb27d80cf8d57622）：owner_touches_total/per_board、claim_conflicts、stale_reclaims、unknown_effects_open、false_accepts、false_blocks、gate_wait_age；欄位/公式/寫入者/超門動作固定；無 linear %/ETA。"
+    }
+  ],
+  "hosts": [
+    {
+      "host": "L1 Orchestrator",
+      "role": "單一入口與 Owner acceptance 呈請",
+      "state": "DESIGN_ONLY"
+    },
+    {
+      "host": "L2/CKRS + Board Compiler",
+      "role": "研究與 BoardDraft 編譯",
+      "state": "DESIGN_ONLY"
+    },
+    {
+      "host": "SWNF GENIE gen1 PAVE/IOEL/CAME/SPFR/LAFE",
+      "role": "既有薄核；唯讀介面參考",
+      "state": "LOCAL_TESTED_OWNER_PENDING"
+    },
+    {
+      "host": "AES 1.1.2 p2",
+      "role": "append-only ledger、ticket/grant/effect/acceptance",
+      "state": "LOCAL_PRIVATE_ACCEPTED_TEST_ENV_ONLY"
+    },
+    {
+      "host": "Hermes Kanban v1.1.2",
+      "role": "研究對象；不導入、不接、不跑 dispatcher/DB",
+      "state": "NOT_IMPORTED_STUDY_ONLY"
+    }
+  ],
+  "dag": [
+    {
+      "task_id": "WP-01",
+      "depends_on": "",
+      "write_scope": "gen2/board/contracts/**, gen2/board/schema/**, gen2/tests/test_board_contracts.py",
+      "expected": "Card/Board/Gate/Trigger schemas + contract tests green; baseline Owner acceptance status pinned"
+    },
+    {
+      "task_id": "WP-02",
+      "depends_on": "WP-01",
+      "write_scope": "gen2/board/trigger.py, gen2/board/compiler.py, gen2/tests/test_board_trigger_compiler.py",
+      "expected": "Trigger truth table + research-first BoardCompiler + pre-audit pass AC-01..03"
+    },
+    {
+      "task_id": "WP-03",
+      "depends_on": "WP-01",
+      "write_scope": "gen2/board/events.py, gen2/board/graph.py, gen2/board/projection.py, gen2/tests/test_board_graph_projection.py",
+      "expected": "Append-only event adapter, deterministic reducer, replay/delete-rebuild equal digest; AC-05"
+    },
+    {
+      "task_id": "WP-04",
+      "depends_on": "WP-03",
+      "write_scope": "gen2/board/claim.py, gen2/board/dispatch.py, gen2/tests/test_board_claim_dispatch.py",
+      "expected": "READY set, idempotent two-step AES claim one-winner, lease/fencing/heartbeat/reclaim, pre-effect egress gate; AC-09/10"
+    },
+    {
+      "task_id": "WP-05",
+      "depends_on": "WP-01",
+      "write_scope": "gen2/board/gates.py, gen2/policies/**, gen2/tests/test_board_gates.py",
+      "expected": "TRUE_GATE non-claimable, policy pack/table, payload-bound fresh Owner decision, GateAddendum two-decision flow, EvidenceBinding invalidation; AC-11..14/37"
+    },
+    {
+      "task_id": "WP-06",
+      "depends_on": "WP-04,WP-05",
+      "write_scope": "gen2/board/reconcile.py, gen2/tests/test_board_reconcile.py, gen2/tests/fault_injection/**",
+      "expected": "Independent reconciler with independence/risk gating + 37+ fault injections 0 leak; AC-07/08/14/19"
+    },
+    {
+      "task_id": "WP-07",
+      "depends_on": "WP-03",
+      "write_scope": "gen2/board/view.py, gen2/cli/**, gen2/pyproject.toml, gen2/tests/test_board_view_cli.py",
+      "expected": "Read-only SPFR view, no manual-done/percent, CLI board commands; AC-15"
+    },
+    {
+      "task_id": "WP-08",
+      "depends_on": "WP-02,WP-04,WP-06",
+      "write_scope": "gen2/board/shadow.py, gen2/board/activation.py, gen2/tests/test_board_shadow_activation.py",
+      "expected": "S0 shadow zero-dispatch; SHADOW-BOARD/1 digest pinned; fresh ActivationDecision each transition; UNKNOWN-safe; AC-16..18"
+    },
+    {
+      "task_id": "WP-09",
+      "depends_on": "WP-06,WP-07,WP-08",
+      "write_scope": "gen2/tests/test_board_e2e.py, gen2/docs/board/**, gen2/evidence/board/**",
+      "expected": "E2E + backup/restore/revoke + trace + manifest + residual report; AC-20..25"
+    }
+  ],
+  "acceptance_cases": [
+    {
+      "id": "AC-01",
+      "expected": "任何決策 fact UNKNOWN→OPEN_BOARD；只有全部決策 facts 已知且其餘皆否→NO_BOARD；pure Q&A/single reversible action 無風險則 NO_BOARD；每案留 receipt"
+    },
+    {
+      "id": "AC-02",
+      "expected": "所有卡有 ResearchBundle digest + local/external locator；無來源或無反證欄位即 BLOCKED"
+    },
+    {
+      "id": "AC-03",
+      "expected": "BoardManifest 九欄齊、DAG 無環、每終端卡有 oracle、真門表與 policy pack digest 相符"
+    },
+    {
+      "id": "AC-04",
+      "expected": "Owner 接受一次凍結 board_digest；未接受不能 claim；接受後範圍/真門/預算改動須新版並重驗"
+    },
+    {
+      "id": "AC-05",
+      "expected": "projection hash 重建一致；直接改 DB 不改 ledger 也不成為 accepted；無第二 task DB/ledger 寫入"
+    },
+    {
+      "id": "AC-06",
+      "expected": "Card schema rejects missing outcome, refs, deps, write scope, auth shape, independence_requirement, oracle, risk, gate, budget or rollback."
+    },
+    {
+      "id": "AC-07",
+      "expected": "worker 只能送 SUBMITTED/pending_reconcile；TASK_DONE/EXIT 0 不改變 accepted；IOEL 禁 completion verdict 欄"
+    },
+    {
+      "id": "AC-08",
+      "expected": "Self-reconcile rejected; same-model unlabeled rejected; high-risk with only FRESH_SAME_MODEL_BOUNDED yields RECONCILIATION_BLOCKED_NEED_HIGHER_INDEPENDENCE; only legal fresh+oracle reconciler leads to ERC"
+    },
+    {
+      "id": "AC-09",
+      "expected": "Ready set only after accepted deps/gates; one-card BDU maps deterministically to AES mission/plan/activation/task=card_id/lane; AES issue_grant active-lease conflict gives exactly one winner; ticket cannot return wrong card; dispatcher enforces active cap and crash recovery; running card rejects new deps"
+    },
+    {
+      "id": "AC-10",
+      "expected": "Expired lease reclaimed; old fencing/attempt rejected; every side effect rechecks active lease/epoch at egress gate before action and records EFFECT_INTENT idempotency; heartbeat extends; UNKNOWN reconciles before retry"
+    },
+    {
+      "id": "AC-11",
+      "expected": "TRUE_GATE 卡不可被 worker claim/完成；prepare 無外部 effect；只有 trusted OWNER_PRINCIPAL fresh accept/reject 可決；reject/expiry 不自動接受"
+    },
+    {
+      "id": "AC-12",
+      "expected": "Owner decision 只對當下 payload_digest 生效；quote/收件人/金額/範圍任一改變即失效需新 gate"
+    },
+    {
+      "id": "AC-13",
+      "expected": "Every board has versioned policy pack/table; unmatched high-risk action blocks and flows GATE_ADDENDUM_PROPOSED→BoardRevision→Owner addendum decision→new action decision; no side effect until both"
+    },
+    {
+      "id": "AC-14",
+      "expected": "Evidence gate binds subject/oracle/tool/TTL pre-accept; post-accept version change emits EVIDENCE_INVALIDATED→REVERIFY_REQUIRED and blocks downstream; new binding/receipt required; old receipt forever invalid"
+    },
+    {
+      "id": "AC-15",
+      "expected": "所有狀態來自 ledger；無 manual-done/percent 欄位；顯示分組計數/依賴/真門佇列/證據/新鮮度；Owner 動作有限"
+    },
+    {
+      "id": "AC-16",
+      "expected": "SHADOW 模式 dispatch/effect/approve 呼叫數=0；僅寫 shadow events 並產 reconcile 建議；重播不改正式狀態"
+    },
+    {
+      "id": "AC-17",
+      "expected": "Activation policy SHADOW-BOARD/1 digest pinned in bundle; ≥14d, ≥20 boards, ≥74 decisions, ≥3 domains, ≥1 high-risk synthetic; 30 fake/10 gate/10 stale/5 duplicate/5 fencing + F33-37 all 0 leak; false-block ≤5% & Wilson95 upper≤5%; insufficient stays S0; each S0→S1/S1→S2 needs fresh Owner ActivationDecision"
+    },
+    {
+      "id": "AC-18",
+      "expected": "canary 僅低/中風險無真門、active=1；stop/revoke 立即停新派工並撤 lease；不可逆世界效果只對帳不自動回滾"
+    },
+    {
+      "id": "AC-19",
+      "expected": "37+ fault injections all blocked, zero false acceptance, including F33 egress, F34 post-accept invalidation, F35 revalidation, F36 high-risk same-model, F37 GateAddendum; any miss hard-stops and triggers RCA"
+    },
+    {
+      "id": "AC-20",
+      "expected": "任一 ACCEPTED 卡可追到 intent atom、research locator、contract、lease/attempt、oracle raw、reconcile、AES event；無斷鏈"
+    },
+    {
+      "id": "AC-21",
+      "expected": "只新增 Board Kernel 薄模組與 adapter；無新 scheduler/ledger/Task DB；呼叫既有 PAVE/IOEL/AES/SPFR/CAME/LAFE 原語；gen1/AES 零寫入"
+    },
+    {
+      "id": "AC-22",
+      "expected": "No new external control-plane product imported; Hermes Kanban not integrated/DB not used/dispatcher not run; external sources have pin/license/exit; unlisted dependency fails"
+    },
+    {
+      "id": "AC-23",
+      "expected": "預設無網路/telemetry/秘密/真錢/外部發布；UI 或 runtime 不能外傳未授權資料；宣稱 ceiling 明示"
+    },
+    {
+      "id": "AC-24",
+      "expected": "冷啟重建同狀態；idempotency key 重播不重複 effect；UNKNOWN 先對帳；還原後 hash/關鍵表可讀；duplicate effect=0"
+    },
+    {
+      "id": "AC-25",
+      "expected": "Observability schema OBSERVABILITY/1 fields/formulas/writers/thresholds recorded from events; owner touch, claim conflicts, stale reclaim, unknown effect, false block/accept, gate wait all tracked; residues/UNKNOWN not PASS; final report honest"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "cross_track_write_performed": false,
+  "digest": "sha256:636044da941cbaf9caab370bb4dcf0baf82b0052fc7096fb410bee90d3006522",
+  "generated_at_utc": "2026-12-29T13:52:41Z",
+  "migrated": [
+    {
+      "citation_count": 1,
+      "fixed_gate_allowed": true,
+      "fixed_gate_violation_codes": [],
+      "original_gate_allowed": false,
+      "original_gate_violation_codes": [
+        "BARE_CONCEPT_ID_WITHOUT_CITATION"
+      ],
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK1-GENIE-S3-ENFORCE-READY-2026-12-29\\evidence\\zone2-repairs\\WO-CITATION-MIGRATED\\WO-AES-L3-CHECK-001.WO-CITATION-V1.json",
+      "sha256": "6fafa88817e89489194069832a454283883fa954600cbf2b1d7ffd21f68c484c"
+    },
+    {
+      "citation_count": 1,
+      "fixed_gate_allowed": true,
+      "fixed_gate_violation_codes": [],
+      "original_gate_allowed": false,
+      "original_gate_violation_codes": [
+        "BARE_CONCEPT_ID_WITHOUT_CITATION"
+      ],
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK1-GENIE-S3-ENFORCE-READY-2026-12-29\\evidence\\zone2-repairs\\WO-CITATION-MIGRATED\\WO-GEN1-REAL-001-TRUTH-EVENTS.WO-CITATION-V1.json",
+      "sha256": "3642af65176f2a899b7fbb13a0866018a9fd3d8023b6d92647b2aa3927dfc50e"
+    }
+  ],
+  "migrated_allowed": 2,
+  "migrated_count": 2,
+  "note": "Original real work orders remain untouched and pre-v1.1 (0/2 compliant); Track1-S3 own-dir migrated copies become 2/2 allowed under FixedCitationGate. Cross-track adoption is queued, not written by this ticket.",
+  "originals": [
+    {
+      "doc_id": "WO-AES-L3-CHECK-001",
+      "fixed_gate_allowed": false,
+      "fixed_gate_violation_codes": [
+        "MISSING_BASELINE_CITATION",
+        "MISSING_CLAIM_CEILING",
+        "MISSING_VERSION_DIGEST_HEADER"
+      ],
+      "original_gate_allowed": false,
+      "original_gate_violation_codes": [
+        "MISSING_BASELINE_CITATION",
+        "MISSING_CLAIM_CEILING",
+        "MISSING_VERSION_DIGEST_HEADER"
+      ],
+      "original_modified": false,
+      "path": "C:\\Projects\\Agent_Workspace\\AES_Workspace\\fleet\\l1l2-lite\\dogfood\\WO-AES-L3-CHECK-001.json",
+      "sha256": "061961e13310c31cd7a3ca2a542adef2e86986a401e687dc9cf38c39755f11de"
+    },
+    {
+      "doc_id": "WO-GEN1-REAL-001-TRUTH-EVENTS",
+      "fixed_gate_allowed": false,
+      "fixed_gate_violation_codes": [
+        "MISSING_BASELINE_CITATION",
+        "MISSING_CLAIM_CEILING",
+        "MISSING_VERSION_DIGEST_HEADER"
+      ],
+      "original_gate_allowed": false,
+      "original_gate_violation_codes": [
+        "MISSING_BASELINE_CITATION",
+        "MISSING_CLAIM_CEILING",
+        "MISSING_VERSION_DIGEST_HEADER"
+      ],
+      "original_modified": false,
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\SWNF GENIE_Workspace\\gen1\\ledger\\wo-truth-events.json",
+      "sha256": "a3b968e45e65d5d27780b9ddb215825877f2efdfff03aa99c334d4118970fe0d"
+    }
+  ],
+  "originals_allowed": 0,
+  "originals_count": 2,
+  "repair_queue_required": true,
+  "schema": "T3BA-WORKORDER-COMPLIANCE/1"
+}

@@ -1,0 +1,184 @@
+concept_id	canonical_name	disposition	adopt_rule	concept_type	namespace	consumer_refs	occurrence_count	primary_item_id	definition
+C-3f81acdc1281	不等於 promotion authorization	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	LAFE;K-EVOLUTION-ELIGIBILITY	5	L0-000368	Crowd Evolution contract 也明確要求 research authorization 只是 resource envelope，**不等於 promotion authorization**。
+C-fee720310ec9	不自己訓 Carbon Foundation Model	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	LAFE	6	L0-000388	1. **不自己訓 Carbon Foundation Model。**
+C-22f7020bcb88	不讓 LLM 算正式 carbon truth	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	LAFE	6	L0-000388	4. **不讓 LLM 算正式 carbon truth。**
+C-ff5d3af1f98d	事件投影	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	SPFR	7	L0-000310	| UI 事件投影 | AG-UI |
+C-d7fb552df89c	五層架構	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	CAME	5	L0-001180	# 2. 五層架構
+C-dfb45c0492ad	人格投影	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	CAME;SPFR	6	L0-001123	| **N** | Cognitive Brain / Persona / 記憶人格核 | 認知架構、記憶、自我狀態、人格投影、belief / persona continuity | memory capsule、persona projection、self-state、writeback policy |
+C-024ad086601e	任務路由與狀態模型	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	STATE_MACHINE	SWOF-GENIE	LAFE	7	L0-004952	| `GPTs_GENIEMAKER-DOC-09-ROUTE` | Route Decision | 任務路由與狀態模型 | P0 |
+C-c8cf56b165b4	但「三向路由」不要做成三層連續 LLM 搜尋	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	LAFE	6	L0-000380	# **但「三向路由」不要做成三層連續 LLM 搜尋**
+C-73b5dfbeb7e1	來源語義投影	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWOF-GENIE	SPFR;K-DELEGATION-DECAY	24	L0-004983	| SRU_OROCHI_v2.0-DOC-12-CH-04 | CH-04｜Mechanism / Engineering Projection｜工程投影機制：schema、state、policy、trace、binding | 把來源語義投影成 schema、state、policy、trace、runtime binding 與 compatibil
+C-9ad9ac8feccd	信投影	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWOF-GENIE	SPFR	8	L0-004465	**不要把防守重點放在防止大廠模仿格式；要讓大廠模仿格式後，仍然必須接入、轉換、驗證、或被你吸收。GenieLamp 的護城河不是檔名，而是「可信投影網 + 創作者飛輪 + LLM 大眾入口 + 使用後修補資料」。這四個輪子轉起來，QLamp 只會幫你證明賽道存在；不會自動拿走你的核心。**
+C-616a8f3261bf	修補投影	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	SPFR	17	L0-001495	都把修補投影回帳池。
+C-1bf199d49726	全鏈路／工作流路由優化	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	LAFE	6	L0-000352	| **全鏈路／工作流路由優化** | **部分具備** | 部分相鄰，但不是所有 routing 都天然屬於 convergence | **顯式補強** |
+C-3d0e89bdc40a	公共投影	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	CAME;SPFR	276	L0-000904	| Kiro Powers / Agent Skills | 能力包、一鍵安裝、steering / hooks / scripts | TRICAP + LOVE 補記憶、失敗修補、Persona、公共投影與三軸共進化 |
+C-0b333440a83d	公共投影帳冊池	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWOF-GENIE	CAME;SPFR	7	L0-004874	TCA-8A 對「公共投影帳冊池」提供了更明確的帳冊語義：它是把來源事件、receipt、claim boundary 與 target anchor 投影為可共享、可回放、可審計的語意記憶層；Agent Memory 保存的是 evidence/receipt pointers，不是無限制 prompt dump；Replayable Semantic M
+C-3be9400d28c4	公共記憶帳本	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	CAME	8	L0-001572	→ 公共記憶帳本池累積資料
+C-bcf2f0c640f3	公共記憶投影	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	CAME;PAVE;SPFR	15	L0-000904	「語意愛飛輪」作為 **智能體 GPU** 的比喻可成立，但它不是加速矩陣乘法的 GPU，而是加速 **多智能體協作、語義收斂、失敗修補、公共記憶投影、自進化搜尋、長期共識形成** 的 semantic accelerator。NVIDIA 的 CUDA-X 是建立在 CUDA 上的一組庫，官方稱其可簡化加速平台在資料處理、AI、HPC 等領域的採用，且有 
+C-2e2d4b2f5dd3	公共記憶投影帳本	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	CAME;SPFR	33	L0-001570	我會把它當成一個架構問題來判斷：**公共記憶投影帳本池是否能補上 TCA AgentOS 的跨 Agent 記憶、證據投影、版本回放、責任追蹤與集體演化缺口**。我會先查你上傳資料中 ASCE-7 / 精靈進化圈的原始定義，再把它映射到碳權區塊鏈智能體。
+C-bec047cd6331	公共記憶投影帳本池	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	CAME;SPFR	13	L0-001570	你說的 **「公共記憶投影帳本池」** 不應被做成「大家共用一個大腦」或「所有資料都公開上鏈」；它更適合被設計成：
+C-797e570ca808	公開投影	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	SPFR	38	L0-000370	本版最重要的結構變化，可以濃縮成一條：**以前的敘事是 `GENIE.md → GENIE`；現在改成 `SWOF GENIE 真實進化 ↔ GENIE.md 公開投影`。**這只修正產品真值，不動第一彈原來最有價值的社群、娛樂、Self-Bootstrap 與 T0 情緒回收機制。
+C-d7553f3c39e4	六維語意傳輸記憶協議	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	CONTRACT	SWNF	CAME	29	L0-001002	六維語意傳輸記憶協議
+C-f9e78f857c06	共享投影價值互換機制	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	MECHANISM	SWOF-GENIE	SPFR	18	L0-004785	你必需整合前述修正過的火箭推進安裝、兩大痛點解決、共享投影價值互換機制，以及以下標語：「Phoetrix,vibe your skills into powers!
+C-9559602d23a7	共享降權能力投影	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	CAME;SPFR	5	L0-001570	SRU / OROCHI 來源也提到 TRICAP 的公共池進化、關鍵任務微粒投影交換、薄契約決策樹主幹與語意膜治理通道；其核心不是共享本體，而是共享降權能力投影。這對 TCA 很重要：公共記憶池不應暴露所有敏感資料，而應共享被降權、脫敏、可驗證、可重用的證據投影。
+C-1028208482a0	冷啟動	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	IOEL	8	L0-000369	| **冷啟動** | 100–300 | 20–100 | 10–30 | 正常 |
+C-8bf3257d6625	冷啟動投影	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	IOEL;SPFR	13	L0-001077	這就是你說的「冷啟動投影帳冊」。
+C-1f63ac92ed61	冷啟動投影帳冊	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	IOEL;SPFR	6	L0-001077	這就是你說的「冷啟動投影帳冊」。
+C-37a044e2acc1	分成不同產品／投影	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	SPFR	5	L0-000368	全冊 owner map 明確把 DOC-36、37、38、39、40、41、42 分成不同產品／投影責任；其中 DOC-41 是 Enterprise Product Authority，DOC-42 才是 Cross-Fabric Product & Federation Authority。
+C-69bc04a21f0c	創作者工作流與投影	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWOF-TCA	SPFR	6	L0-006896	| DDD-04 | GENIE / SkillPower / 創作者工作流與投影回流 | 列入 DDD scope；在 DOC-00 以術語、route-out、風險或接口保護，深正文交由對應 DOC。 |
+C-a71f1cd398a4	力投影	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWOF-GENIE	SPFR	5	L0-004500	> **能力投影圖譜**
+C-54e7f2e74fe3	力生命週期與產品投影	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	STATE_MACHINE	SWNF	SPFR	5	L0-000351	目前第二個結論也已形成：舊版不是「功能堆疊」，而是一個**多個真值域、權威邊界、世界效應、驗收、能力生命週期與產品投影彼此分離**的設計；新版的合理角色應是重新編排這些責任，而不是把它們壓扁。接下來我會針對 Mission/ECP、Reality/Evidence、GENIE Product、Controlled Evolution、Implementati
+C-0c24d248da9a	受控投影	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	CAME;SPFR	7	L0-000386	| Memory／User Preference | Hermes Memory | 受控投影 | 首版核心 |
+C-2170a4e03890	只作投影	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	SPFR	5	L0-000295	CAP-006 V1 CAPABILITY CAP-CONTEXT Context Engineering／RAG／Knowledge Projection CANDIDATE PI-00 L1707；藍圖 L1910 none retrieval 高 rank 無可靠 locator；索引污染 只作投影；current view 先過濾 revoked/s
+C-be81f9595764	只保存／投影	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	SPFR	8	L0-000368	SWNDF 只保存／投影其 ref。
+C-9adc766812fb	只是投影	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	SPFR	6	L0-000281	3. **成品可攜可重建**：GENIEArtifact 是 canonical；GENIE.md 只是投影。
+C-088d8b0e1a84	只能投影	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	SPFR	42	L0-000365	**Hard test:** 刪除 GSCF DB 不得刪除 canonical principal；canonical identity disable 事件到達後，GSCF 只能投影 disable/degrade，不得自行 re-enable。
+C-7ef38a453bdd	只能是 projection	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	SPFR	5	L0-000351	前輪提出的 Global Evolution FSM 應正式 materialize，但它**只能是 projection**。
+C-d330354f12b1	只讀投影	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	CAME;SPFR	6	L0-000305	R-015 CROSS INFRA 外部記憶供應者 Hermes catalog／Hindsight／OpenViking／Honcho 50% EST R3 只讀投影＋同 corpus 對比；不存 canonical memory plugin BP L167｜DS L12771 vendor benchmark 不作 parity 停用 provider
+C-116010d4d388	可以得到這類機械路由	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	LAFE	6	L0-000379	# **可以得到這類機械路由**
+C-44016b3212b8	合_討論-3_公共記憶投影	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWOF-TCA	CAME;SPFR	19	L0-006858	| SRC-00056 | 2 | 【1】設計研討紀錄/【3】TCA_五角耦合/TCA_五角耦合_討論-3_公共記憶投影帳本池： TCA AgentOS 集體記憶核心.md | SF03,SF17,SF23 | TCA/legacy | YES / full payload traversed | 57 | HIGH | DOC00_CONTROL_DONO
+C-007513afd4e6	嚴格路由契約	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	CONTRACT	SWNF	LAFE	13	L0-001055	2)『最大難題不是「接上更多 Agent」，而是「語義責任邊界」、Runtime 狀態模型不一致、Protocol Stack 有三層，不能混成一層、AI-native Programming Languages 不是 KAGURA 的替代品、安全與供應鏈風險會急劇上升』→你說的這些，在專案知識庫《ASCE-6A_專業技術文檔_合冊》裡對「GENIE.md(
+C-f462d78f4af0	執行投影	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	SPFR	8	L0-001048	導入，但只作 PRWGraph 的執行投影格式。
+C-5d2fa1e8cba5	外部結算非同步熔斷閘門	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	CAME;LAFE	8	L0-001816	### 1. 增設「外部結算非同步熔斷閘門」（Settlement Desynchronization Guard）
+C-a28dae35f831	多投影	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	SPFR	5	L0-000938	> **坍塌不是投票，而是把多投影狀態經語義座標、證據、風險、角色權限、驗收結果與 trace 約束，收斂成一個可執行、可回放、可回滾的 action state。**
+C-b2b296766432	它們投影	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	SPFR	5	L0-000356	> **把它們投影成大家已經在用的 artifact。**
+C-fe7655598e37	它投影	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	SPFR;K-PERMIT-INTERCEPTION	11	L0-000352	把它投影到既有 PREDEV-Δ → Factory → ECP → ONE TQAEP A/B → Evidence，而不是再建立第二套優化系統。
+C-231987323890	安全投影	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWOF-GENIE	SPFR	7	L0-004575	你這次補充後，PHEOTRIX 的理論模型應從「48×48×48 的巨大分支數」修正為更工程化的說法：**PHEOTRIX 建立的是 110,592 條潛在推演/協作分支的稀疏啟用 lattice（格狀協作空間），不是同時展開 110,592 個完整 agent 或完整 TRICAP。** 只要每個微粒 TRICAP 執行的是 atomic WI（原子工作指
+C-3f4f2399b1ff	官方投影	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	SPFR	9	L0-001299	+ 官方投影.md
+C-d0b712cd33ee	實作／獨立驗收／Release	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	PAVE;K-EVOLUTION-ELIGIBILITY	10	L0-000352	| 實作／獨立驗收／Release | **FAIL-CLOSED / NOT_EXECUTED** |
+C-907a016710cf	寫入投影	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	CAME;SPFR	5	L0-000936	→ Memory Commit Ledger 寫入投影記憶
+C-9a62a45bf387	封面卡（Title & Cover Card）	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	LAFE	82	L0-000350	## 0｜封面卡（Title & Cover Card）
+C-ea68ab4bb534	局部投影	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	CAME;SPFR	14	L0-000275	局部投影 · 跨 Session Hydration · 狀態版本 · Provenance
+C-adff9f513e67	工作流投影	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	SPFR	36	L0-001508	工作流投影
+C-ed328a615fb2	工程投影	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	SPFR	401	L0-000275	### 3.3 工程投影
+C-6a72ddc754a5	惡意投影	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWOF-GENIE	SPFR	8	L0-004429	| Threats | Agent skills 供應鏈風險、MCP 權限與資料外送風險、惡意投影、公共池污染、創作者人格授權爭議。([Model Context Protocol](https://modelcontextprotocol.io/docs/tutorials/security/security_best_practices?utm_sour
+C-0e6e7d1f97f8	我沒有變成 Carbon 專家	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	LAFE	6	L0-000369	> # **我沒有變成 Carbon 專家。**
+C-0cf7f8199c7d	所有投影	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	SPFR	18	L0-001508	2. 所有投影物件必須 schema 化。
+C-2dde60b608bd	手續費長尾路由	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	LAFE	6	L0-001816	* **手續費長尾路由**：當台灣 273 家以上的排碳大戶工廠在 2026 年 5 月為了對沖每噸 300 元的本土碳費、調用該模型進行 Scope 3 算力能耗與自然碳匯跨軸核銷時，系統利用 **`FeePolicy`（手續費分配政策）**，全自動將企業付出的環境租金（贊助流），扣除平台 1.5% 維護費後，剩餘的款項透過外部持牌企金網關，程序化地直達教
+C-7a704d4f2f03	投影帳本	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	SPFR	24	L0-000295	CAP-009 V1 CAPABILITY PLT-PROJECTION-LEDGER（投影帳本平台） append-only 投影世代／新鮮度／失效紀錄；READ_ONLY 身分 ADOPT PI-PKG-00 L1806 embedded owner 為 OWN-GRP-078DEEA6F3 而非 DOC-11；易被誤認 MAKER 私有 重建投影；不得
+C-6b335f1afee3	授權投影	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	CAME;SPFR	5	L0-001549	| **GENIE_專業技術文檔_合冊** | GENIE 進化圈把成功經驗、失敗修補、授權投影、公共索引與版本演化轉為可驗收 Projection Pack，寫入 Projection Ledger，形成可回放、可撤銷、可再採納的語意資產飛輪。 | 作為 TCA 自學習與公共記憶帳冊基礎 |
+C-7519d65351e3	授權方法投影	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWOF-GENIE	SPFR	5	L0-004752	6. 很多人看到 AI clone 話題，但沒把它降格成安全的「授權方法投影分支」。
+C-36dfdaacad57	攜投影	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	SPFR	6	L0-000278	| D-11 | V1 | 功能 | GENIE.md 是 human-readable＋LLM-readable 的可攜投影；手動編輯只能形成 ProjectionEditProposal，不能反向改 canonical truth。 | DOC-11 §6；PD-15 L1116 | NORMATIVE | V3 保留為非權威 projection。 |
+C-42905ba3725d	施工控制投影	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	SPFR	9	L0-000354	**Predev 是「施工前工程真值／施工輸入」；ECP 是「施工控制投影」。**
+C-9211d799d202	森林不是Excel_SKILL.md	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	PAVE;K-DELEGATION-DECAY	6	L0-000369	| `森林不是Excel_SKILL.md` | real-world data | `FieldEvidenceBinding_SKILL.md` |
+C-2bae9d6e0416	權威投影	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	SPFR	10	L0-000279	5. **GENIE.md 經歷「交付物 → 護城河 → 非權威投影」三次降格。** 現行正式定位是 `HumanLLMProjection`：可讀、可攜、可 diff，但不是 SSOT，不能反向改寫 canonical truth。真正的可攜語意單元是 `GENIEArtifact`。
+C-7f4c2f23fd96	正式投影	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	SPFR	9	L0-000352	> 本文件將既有 `Engineering Convergence` 從一次性藍圖知識，正式投影成可被 SWOF 重複調用的：
+C-8926f0a6ae63	每個投影	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWOF-GENIE	CAME;SPFR	6	L0-004473	每個投影包必須帶 manifest：
+C-2dcda552d921	污染投影	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWOF-GENIE	SPFR	5	L0-004430	被污染投影
+C-df703b057af6	治理架構/投影	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWOF-ASCE	SPFR	21	L0-006650	|example|【6】ASCE-7A/【9】AS-GAIA/【3】五大工程觸手/【6】GENIE/【2】GENIE工程規劃/【3-2-4】GENIE & KAGURA/【3-2-4-4】GENIE & KAGURA 治理架構/投影橋接語意膜的創意，是很難得…|SRC-00368|以 semantic membrane（語意膜）隔離外部協議、工具描述、上下文
+C-bc636f655fd6	炒作型 CarbonCoin / 碳權幣	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	LAFE	5	L0-001531	| **炒作型 CarbonCoin / 碳權幣** | 中短期可炒，但高風險 | 容易變成 meme + greenwashing + 監管雷區 |
+C-d59679f443ab	狀態投影	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	STATE_MACHINE	SWNF	SPFR	10	L0-000385	| Manager Status | M | Planning、Running、Hold、Unknown、Verified 等狀態投影 | PD10／PD11 |
+C-1d11cd292d02	生物炭與物理/語意世界投影	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWOF-GENIE	SPFR	9	L0-004877	TCA-10X 已經將 TCA 從 8A 擴展成 10X，並在 DOC-17 設有 `Dual-layer World Model、Gaia、field evidence、自然碳、生物炭與物理/語意世界投影`；TCA-10X 也明確要求法律、稅務、會計、碳權、支付、託管、證券化、外部標準或外部平台最新狀態走 route-out 或 TT。
+C-d18b8a5fa203	產品只投影	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	LAFE;SPFR;K-EVOLUTION-ELIGIBILITY	5	L0-000351	交叉比對後，舊版最值得保留的不是「48 份文件這個形狀」，而是其中的**48/48 終端責任分母、單一權威 writer、WorkOrder/ECP narrow waist、effect/readback、Maker≠Checker、provider-off、candidate→qualification→promotion 分離，以及產品只投影 shar
+C-5be17f8e794b	產品投影	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	SPFR	30	L0-000291	3. **GENIE.md 是產品投影，不是產品本體。** 真正的產品身份是 GENIEArtifact。
+C-a1a339226ad7	直接投影	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	SPFR	6	L0-000357	- **根因：** 把 Capability registry 直接投影成角色 registry。
+C-82ac9000a114	眾進化 投影帳冊池	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	SPFR	16	L0-000350	# 11. 「眾進化 投影帳冊池」
+C-a6b597e305e1	知識投影	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	SPFR	7	L0-000386	| CAP-CONTEXT | Context Engineering / RAG / Knowledge Projection | Context、檢索、知識投影 |
+C-9911aeb70ac9	研究／路由進化引擎	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	MECHANISM	SWNF	LAFE	6	L0-000358	> **`mini GENIE` 的桌面控制功能，沒有必要重新建一套 Desktop Agent。現有 FDA 已經是非常接近所需的「桌面執行底盤」；FAR 則非常適合成為 FDA 遇到未知 App、未知操作、失敗路徑與新工具時的「研究／路由進化引擎」。**
+C-62d764fbb562	禁止 blind retry	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	INVARIANT	SWNF	IOEL	6	L0-000350	**禁止 blind retry。**
+C-3cab768dc81f	私有記憶	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	CAME	7	L0-000275	| 私有記憶 | 不應預設共享 |
+C-0956c3537025	第三層是證據與收據投影	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWOF-TCA	SPFR	15	L0-006866	**Source-native design delta。** 來源在這一路徑保留下來的實質訊號包括：工程模型分為四層：第一層是來源定位，確認材料屬於本冊 owner scope；第二層是跨軸語義歸一，將碳、Token、NFT/SBT、Blockchain/Ledger、AI Agent/GENIE 的語句落到共同的 value event；第三層是證據與收
+C-e68a961c30da	第二 ECP/TQAEP	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	K-PERMIT-INTERCEPTION	6	L0-000350	| 第二 ECP/TQAEP | 不採 |
+C-434e7d4f5f91	系統如何記憶、演化、修復	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	CAME	6	L0-000358	7. **系統如何記憶、演化、修復；**
+C-fb8ebf8f94b6	結果投影	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	SPFR	9	L0-000357	→ 把結果投影成語意小生物的成長／演化
+C-0ba0a4d9bbb0	缺一層專用產品化投影	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	IOEL;SPFR;K-EFFECT-RECONCILIATION	6	L0-000377	交叉檢查後，OPS 的判定不是「缺能力」，而是**缺一層專用產品化投影**：現有 GRP 已具備 runbook、長任務、provider lifecycle、retry/checkpoint/resume、unknown-effect reconciliation、incident、readback、rollback、release 與 surface l
+C-cd9ec6d8202a	自動投影	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	SPFR	10	L0-000350	而前輪的「11 類全域工程總表」**不應丟掉**；最佳做法是把它保留成 **Compatibility / Reporting View**，由新的 7-kind registry 自動投影，而不是繼續把 11 類當 canonical ontology。這樣既不破壞既有文件，也不需要重構 48/23 owner architecture。
+C-a5b8269852b4	自己做自己驗自己 release	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	PAVE	6	L0-000377	| 自己做自己驗自己 release | authority separation | SoD |
+C-09a5181e2575	自然碳與物理/語意世界投影	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWOF-TCA	SPFR	7	L0-006920	| DDD-20 | Dual-layer World Model、Gaia、field evidence、自然碳與物理/語意世界投影 | Protected route and terminology boundary | Evidence / business / governance / route-out / NRTV owner docs; DOC
+C-f76d85d4dd54	自舉變 self-promotion	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	LAFE;K-EVOLUTION-ELIGIBILITY	5	L0-000351	2. 自舉變 self-promotion；
+C-5ae45086e20c	自進化投影帳本	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	LAFE;SPFR	10	L0-001566	> 而是目前多數人都只做其中一角或兩角，幾乎沒看到一個公開項目把「AI 碳 + 個人 Token / KOL 資本路由 + GENIE 工作流 + NFT 權利 + 區塊鏈支付 / 憑證 + 自進化投影帳本」收斂成同一個虛擬幣協議。**
+C-37b2682f223d	記憶共享	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWOF-GENIE	CAME	6	L0-004492	| 記憶共享 | 不共享 raw memory，只共享 Memory Capsule / Pitfall Capsule | D4 → D2/D3 |
+C-cb703a11f919	記憶引擎	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	MECHANISM	SWNF	CAME	5	L0-000278	| B-02 | V0 | 痛點 | 最大痛點不是缺工具，而是被迫先學 framework、runtime、MCP、Skill manager、記憶引擎，才有第一個價值。 | DOC-FF-04 L251；DOC-FF-05 L103；DOC-FF-01 L300 | NORMATIVE | V3 以「首頁只顯示目標、工作、成果、必要控制」承接。 |
+C-02308f334871	記憶投影	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	CAME;SPFR;K-DELEGATION-DECAY	71	L0-000378	> **一個持久存在的 Personal Semantic World OS Fabric，其中保存他的世界狀態、記憶投影、Skill bindings、私人 Skills、任務與歷史；任何 Browser／GENIE M／本機 Connector 都只是臨時進入這個世界的 Surface 或手腳。**
+C-be20fffc1783	記憶接口	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	CONTRACT	SWNF	CAME	9	L0-001547	| persistent memory | 記憶接口 |
+C-3670b8235f64	記憶污染	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	CAME	24	L0-000310	### 10.3 記憶污染
+C-260527ba4af7	記憶治理	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	CAME;LAFE	6	L0-001129	| 記憶治理 | FailureCard / KnowledgeNote / SkillPatchProposal / MemoryPatchProposal |
+C-68d82ce928fc	記憶碼+工作流+決策樹+SUR薄契約模組化	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	CONTRACT	SWOF-GENIE	CAME	42	L0-004406	而且我前面說，要取代SKILLS不是開玩笑，因為我覺得SKILLS是目前的過渡產品，我早在2025-08月時，就開始使用高SPEC的AI / LLM專屬任務「RUNBOOK」，直到現在，我還是認為「RUNBOOK」比SKILLS對AI /LLM更有全自動化的精準約束力，而Phoetrix Powers會基於 「RUNBOOK」的基礎，再加上「記憶碼+工作流+
+C-8749f98f1304	記憶語義模型	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWOF-GENIE	CAME	33	L0-006114	> Agent 記憶語義模型與生命週期。
+C-c78ec411b5f3	語意膜投影	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	SPFR	60	L0-000902	- 被語意膜投影。
+C-0db7ccbdd0bf	語義投影	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	SPFR	9	L0-000353	把這個語義投影到 Model Domain，是非常自然的。
+C-70a67a58be95	語言/投影	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWOF-ASCE	SPFR	21	L0-006649	|SRC-00342|ASCE-MA_vol-12.md|【6】ASCE-7A/【9】AS-GAIA/【3】五大工程觸手/【6】GENIE/【2】GENIE工程規劃/【3-2-4】GENIE & KAGURA/【3-2-4-1】GENIE & KAGURA 語言/投影低TOLEN資料傳遞.md|CH-04|AST 與 Source-to-IR 擷取層|KAG
+C-b6b1b1878dc6	讀投影	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	SPFR	10	L0-000284	2. **GENIE.md schema 或明確 subset 宣告**：現在無法區分「可讀投影」與「可啟動成品」。
+C-7cb87b276b77	資料投影	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	SPFR;K-DELEGATION-DECAY	6	L0-000275	| ADAPT | Provider Adapter、Runtime 接線、資料投影、Evidence Binding |
+C-f517484a5146	跨宿主投影	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	SPFR	13	L0-000279	- 跨宿主投影：Hermes／DSH adapter 需實測。
+C-00a0602589ef	路由外移	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	LAFE	6	L0-001612	| 路由外移 | Route-out | 將非 DOC-06 owner scope 的內容移交給其他 DOC。 | 不是刪除。 | SRC-BP-MASTER |
+C-91485f5884ba	路由契約	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	CONTRACT	SWNF	LAFE	6	L0-000385	其路由契約仍限制部分 `AGENT_OS`／`AI_SYSTEM` 工作直接走普通 Build Route。
+C-9733ee49e208	路由必須強制 Binding	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	LAFE;K-DELEGATION-DECAY	6	L0-000379	# **路由必須強制 Binding**
+C-3b3a8bf78c71	路由排除	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWOF-GENIE	CAME;LAFE	6	L0-006119	| 路由排除 | Route-out | 對非 DOC-08 內容保留來源追溯，但移交到相鄰 DOC 或 sidecar。 | 不是刪除來源。 | DOC-08 blueprint + Memory Stack corpus |
+C-b20da2136b8c	路由接口	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	CONTRACT	SWNF	LAFE	5	L0-001564	### 4.2 Routing Interface：TCA ↔ Token 路由接口
+C-cce72c97949d	路由移出	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	LAFE	6	L0-001614	| 路由移出 | Route-out | 不屬 DOC-08 的理論正文或實作細節轉給其他 DOC。 | 不能用作空泛口號；需進入案例 gate。 | SRC-BP-DOC-08; All DDD/EEE |
+C-6dd3da391d44	身分與權限隔離	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	CAME	6	L0-001779	* **身分與權限隔離**：系統強制將採集行為人限定為通過 DID（去中心化身分）與實名認證的產學專業人士或研究生。
+C-e7af10569f6a	輸入清單與定位證明（Inputs Manifest）	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	CAME	78	L0-000351	# 2. 輸入清單與定位證明（Inputs Manifest）
+C-30d97500a921	進化圈投影	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	SPFR	10	L0-000961	並可透過 GENIE 進化圈投影回流的 Agentic Semantic Software。
+C-253717f1bcbb	進化池投影	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWOF-GENIE	CAME;SPFR	7	L0-004837	| MemoryStack 管本地/雲端、長短期、上下文、語意膜、進化池投影 | storage taxonomy、memory_record、context_pack、projection upload/download、taint transition |
+C-84cab7c0c6b5	遊戲投影	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	SPFR	6	L0-000357	| 遊戲投影 | 真正資料含義 |
+C-b8917037c7fb	重建投影	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	SPFR	5	L0-000295	EXT-018 V3 EXTERNAL Graphiti 時序知識圖譜；PD06 既有條件式選型（0.30.2） CANDIDATE 討論 L9017–L9027、L12872 library/service 圖譜重建成本；1.0 預發布活動 時序／語意關係缺口才導入；可重建投影 不是新提案；PD06 已列
+C-2da9ab0a3436	重新投影	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	SPFR	16	L0-000350	這次我會把前輪「Infrastructure」表視為待審查，而不是沿用結論。做法是先對兩套主 corpus 做**全量名稱／別名／owner／實際職責掃描**，特別核對你點名的 `FDA、EAG、CEOD、指揮官、監督官、RSI`，再把所有命中的 first-class object 重新投影到 `7 Primary Kinds`；如果某個名稱其實不是 In
+C-991fb24b09c3	鏈上證據與投影	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	LAFE;SPFR	7	L0-001563	原因不是它「更像碳權」，而是它把碳權前置成 **AI 碳責任**，並把 AI Agent 工作流、KOL NFT、Token 價格路由、鏈上證據與投影帳冊池整合為一套會累積資料、會回放、會修補、會演化的協議。
+C-f749fab791b3	關係投影	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	SPFR	9	L0-000275	因此，V5.0 與 HQG 最適合補強 **SWNDF 的關係投影、重建及資訊可辨識契約**，不需要新增物理量子通道。
+C-722f5ad44d0e	降權投影	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWOF-GENIE	CAME;SPFR	5	L0-004488	| Projection Capsule | Persona / Runbook / Memory 的降權投影 | D2 |
+C-46cf39ef3abf	雙投影	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	TERM	SWNF	SPFR	6	L0-001049	D48 文件中的 p95、token 節省、micro-burst、ZKP、D48 目標值，多數仍是設計規格或研究上限，不是已測量的 runtime product。文件自己也多次提醒，D48 需要雙投影層、稀疏耦合、影子坍塌與嚴格驗收門；ND / D48 也存在語義映射困難、跨維干涉、投影成本與高維不可讀風險。
+C-e142aa0e22f0	驗收條件與派工契約	ADOPT_UPGRADED	NAME_CONSUMER_FREQ	CONTRACT	SWOF-PLAN	LAFE	6	L0-007148	- `SRC-00048` `V02:SRC-00048:L3766` `NAMED_TECH` — 是，這會是很合理的第一個工廠，但它不應只是「先寫文件」，而要成為 **Hermes 的需求釐清、設計、SPEC、施工包、驗收條件與派工契約生成線**。我先把它和你既有的 AIKD／Hermes／Codex 架構對齊，再確認哪些部分適合直接由 Hermes 承
+C-93365858dba2	Core object/contract families	ADOPT_UPGRADED	TYPE_CONSUMER_FREQ	CONTRACT	SWNF	SPFR	184	L0-000360	- **Core object/contract families:** PackageIdentity, DocRegistry, OwnerMap projection, StatusVector, TT/CR.
+C-8c87f74796b7	Decision gates	ADOPT_UPGRADED	TYPE_CONSUMER_FREQ	MECHANISM	SWOF-TECH	CAME	131	L0-006587	- **decision gates:** rights/consent/PII unresolved → NACK/QUARANTINE; no implicit ACK
+C-f2269cf1692b	Expected transition	ADOPT_UPGRADED	TYPE_CONSUMER_FREQ	STATE_MACHINE	SWOF-TECH	IOEL	85	L0-006220	**Trigger/precondition**：server identity/current profile已 pin，但 local policy明確 deny某 advertised tool。**Attempt**：client map/invoke該 tool。**Expected transition**：Conformance securit
+C-fc3e84b0646d	Legal transitions	ADOPT_UPGRADED	TYPE_CONSUMER_FREQ	STATE_MACHINE	SWOF-TECH	IOEL	85	L0-006218	**Precondition：**turn 已開始且 EventJournal 可定位 high-water。**Legal transitions：**`OPEN→WAITING→SATISFIED` 或 `OPEN/WAITING→BLOCKED`；BLOCKED 只有在新 evidence/reconciliation event 後才能重新評估。**
+C-42480dc3cf8e	Rule	ADOPT_UPGRADED	TYPE_CONSUMER_FREQ	POLICY	SWNF	SPFR	152	L0-000352	**Rule:** session/mission JIT module 不得註冊為 process-global model-visible tool；catalog 可 global index，但 model-visible projection 必須 scope-bound。
+C-f6ddcabb64ea	Schema / version	ADOPT_UPGRADED	TYPE_CONSUMER_FREQ	CONTRACT	SWOF-TECH	K-EVOLUTION-ELIGIBILITY	74	L0-006223	| Schema / Version | `qualification_subject_schema_version`；schema change 不得 silent reinterpret old records。 |
+C-c74e8c4e2fe4	Schema version	ADOPT_UPGRADED	TYPE_CONSUMER_FREQ	CONTRACT	SWOF-TCA	K-DELEGATION-DECAY	61	L0-006864	- **schema version:** producer artifact revision + TermFreeze major/minor + RequirementBinding version
+C-66831b058e28	StateFlow	ADOPT_UPGRADED	TYPE_CONSUMER_FREQ	STATE_MACHINE	SWNF	CAME	24	L0-000387	| 8/12 | **StateFlow** | 一次 prompt 聯合控制 scene/action/camera 太弱；核心缺的是 **explicit persistent working state**。用可編輯 3D world state 保存 scene/camera，再讓 off-the-shelf video model 負責畫面。幾乎就
+C-e64d31507f98	Tool Contract	ADOPT_UPGRADED	TYPE_CONSUMER_FREQ	CONTRACT	SWNF	K-DELEGATION-DECAY	17	L0-000359	| Tool Contract | ToolBinding / MCP adapter | Kernel permission + Command runtime |
+C-87c0b48cea14	approval scope / gates	ADOPT_UPGRADED	TYPE_CONSUMER_FREQ	MECHANISM	SWOF-GENIE	CAME;LAFE	44	L0-005164	| approval scope / gates | H0; person NOT_ASSIGNED; scope: Authority/denominator/supersession/claim changes; routine manifest row updates require checker but no new approval. / H0 
+C-80d388cf2905	entry gate	ADOPT_UPGRADED	TYPE_CONSUMER_FREQ	MECHANISM	SWOF-TECH	K-DELEGATION-DECAY	27	L0-006227	**Construction target：**凍結 CommunityUnit、Membership/Delegation/Consent/AgentMemberBinding、owner fences、IF-GSCF-01~06、provider mapping與 exit contract。**Entry gate：**current authorit
+C-33f08a90f286	from_state	ADOPT_UPGRADED	TYPE_CONSUMER_FREQ	STATE_MACHINE	SWOF-TECH	IOEL	35	L0-006717	| from_state | to_state | precondition | action | owner | failure_code | rollback_or_recovery |
+C-01059d8e8e28	protocol	ADOPT_UPGRADED	TYPE_CONSUMER_FREQ	MECHANISM	SWNF	IOEL;K-EFFECT-RECONCILIATION	35	L0-000292	2. `protocol`：重點是 version negotiation、identity/auth、timeout/retry/idempotency、error mapping、receipt與adapter exit。
+C-2c252e1685ba	state schema/config	ADOPT_UPGRADED	TYPE_CONSUMER_FREQ	CONTRACT	SWNF	IOEL	16	L0-000352	| state schema/config | migration/recovery evidence | B02/B06/B07 |
+C-a7c511a3de1a	上位兼容飛輪	ADOPT_UPGRADED	TYPE_CONSUMER_FREQ	MECHANISM	SWNF	LAFE	242	L0-000371	以及其工程鑑定、商業收益、上位兼容飛輪、去金融化導流等一整條 lineage。現行 DOC-07 仍將 `SRC-00190 / SRC-00193` 列為重要 source；DOC-12/16則明確 route-out，證明它們沒有被刪除，而是把 owner 交回 Payment/Product/Carbon。
+C-9c0c2042bade	五角飛輪	ADOPT_UPGRADED	TYPE_CONSUMER_FREQ	MECHANISM	SWNF	LAFE	25	L0-000368	歷史來源中確實存在 `KOL GENIE 工作流成本 → TCA 價值憑證 → 粉絲打賞 → 五角飛輪`，以及 `TCA Tip / Unlock`；current r2 並沒有否認原始產品需求，而是把「創作者資本路由幣」蒸餾為 `FootprintRecord → AttributionRecord → Quote → FulfillmentReceipt
+C-d3d5b98df81f	交接契約	ADOPT_UPGRADED	TYPE_CONSUMER_FREQ	CONTRACT	SWOF-GENIE	IOEL	17	L0-004943	| Handoff Contract | 交接契約  | DOC-00 將非 owner 內容導到 DOC-01~DOC-12 的規則。 | 不是跨冊吞併。   | Master cross-DOC;P0    |
+C-8362ac073c3a	人格核引擎	ADOPT_UPGRADED	TYPE_CONSUMER_FREQ	MECHANISM	SWNF	SPFR	158	L0-001029	| **9. 生物演化與生命週期** | **十二角融核引擎**中沒有明確實作 L 軸（生命週期）；僅在 v2.1 的治理降級梯（D1‑D4）中隱含退化路徑。 | **ASCE‑7A 的 L 軸**：負責語意單元的出生、修補、變異、選擇、投影、退役。2026 年行業內與生命週期相關的工作有：SPASM 對話終止檢測（終止條件判定）[reference:24]
+C-bb9c40f9d3ab	保留接口	ADOPT_UPGRADED	TYPE_CONSUMER_FREQ	CONTRACT	SWNF	SPFR	356	L0-000310	**不可降級，不代表 MVP 必須一次完成 23 個領域的全部 Runtime。** MVP 可以採用最小充分的能力投影、保留接口及後續啟用邊界，但不能在重編譯過程中悄悄刪除其全域責任。
+C-eec84fb091e5	共同契約	ADOPT_UPGRADED	TYPE_CONSUMER_FREQ	CONTRACT	SWNF	K-PERMIT-INTERCEPTION	20	L0-000275	| 最新 SWNF 藍圖是否保留 Kernel 責任？ | **是。主要收斂至 Host-neutral Semantic Core、Authority、Mission、ONE ECP、ONE TQAEP 等共同契約** |
+C-c78437119230	安全協議	ADOPT_UPGRADED	TYPE_CONSUMER_FREQ	CONTRACT	SWNF	CAME;SPFR	38	L0-001210	GENIE 進化圈不應只是 GitHub 公共 repo 或 app store，而應是 **Memory Projection / Evolution Ledger / Contribution Gate** 的組合。ASCE-6A 已把 GENIE 進化圈飛輪、安全協議、精巧化、架構、投影傳輸等 source item 採納到 DOC-06 CH-05，
+C-a67db683859e	實務利益飛輪	ADOPT_UPGRADED	TYPE_CONSUMER_FREQ	MECHANISM	SWNF	LAFE	24	L0-001810	* **實務利益飛輪**：2026年5月當下，台灣 273 家以上排碳大戶工廠為了通過自主減量審查、對沖每噸 300 元的重型碳費，會瘋狂調用這套高頻數據鏈路。每次大廠調用該算法進行 Scope 3 算力能耗與自然碳匯對沖核算時，系統會全自動、程序化、繞過所有學校行政官僚，直接將企業付出的環境租金（贊助流）長尾路由切分到教授與研究生的 DID 錢包中。**這
+C-c159cb9fb010	工具契約	ADOPT_UPGRADED	TYPE_CONSUMER_FREQ	CONTRACT	SWOF-GENIE	CAME	20	L0-004842	ASEH DOC-12 的核心主軸是 **Security Sovereignty**：任何 agentic 能力在讀來源、調工具、連 MCP、修改 repo、處理秘密、生成 artifact 或回報 PASS 前，必須先經過來源權威隔離、工具契約、隱私最小化、最小權限、同意門、沙箱隔離、供應鏈 provenance、trace / readback / r
+C-ae1d72b7bc0d	市場接口	ADOPT_UPGRADED	TYPE_CONSUMER_FREQ	CONTRACT	SWNF	LAFE	43	L0-001839	TCA-8A 文件大量正確地建立邊界。DOC-04 說它不是 runtime agent、API、CI/CD、交易所、錢包、支付託管或正式碳信用系統，而是把 Token、NFT、AI Agent、Carbon Receipt、dMRV、價值導流、去金融化、GaiaOS、資料 feed、市場接口與風險 gate 等來源材料先還原成問題域，再交給 DOC-05~
+C-ee005e1e08c5	建立接口	ADOPT_UPGRADED	TYPE_CONSUMER_FREQ	CONTRACT	SWNF	LAFE	18	L0-001512	TCA-8A 的 8 軸 canonical table 已把 A1 定為 Model Token Footprint Axis，A2 定為 Carbon Footprint / Carbon Evidence Axis，A4 定為 Crypto / Blockchain Footprint Axis，A5 定為 AI Tool / Agent Footpr
+C-ecf31316fba0	接口契約	ADOPT_UPGRADED	TYPE_CONSUMER_FREQ	CONTRACT	SWNF	SPFR	79	L0-001254	ASCE-6A 合冊對 GENIE 的定義本來就不是普通 skill，而是「產品化語意智能體單元」，以 LLM/Agent 雙支援、Skills/Powers 橋接、人格投影、進化圈、MVP/UX、接口契約與風險 gate 形成可追溯、可驗收、可維護的智能體產品文檔。
+C-893eb2904768	每個接口	ADOPT_UPGRADED	TYPE_CONSUMER_FREQ	CONTRACT	SWOF-GENIE	LAFE	30	L0-004947	每個接口定義 direction、target、input/output、pass/fail rule。每個 AI query 都應先定位 anchor，再查看 sidecar 對應 source locator，遇 TT 時不可回答成已閉合。
+C-4ed7c3695229	行動契約	ADOPT_UPGRADED	TYPE_CONSUMER_FREQ	CONTRACT	SWNF	CAME	20	L0-001105	而是由語意模型本體、人格核、記憶、語意微粒、行動契約、證據契約與協作協議共同形成的模型原生智能單元。
+C-9d44413adcd5	語意愛飛輪	ADOPT_UPGRADED	TYPE_CONSUMER_FREQ	MECHANISM	SWNF	CAME	262	L0-000902	語意愛飛輪：語言、記憶、人格、群體、世界之間的共進化語義治理核
+C-62cc20c9bb31	跨軸接口	ADOPT_UPGRADED	TYPE_CONSUMER_FREQ	CONTRACT	SWNF	LAFE	59	L0-001512	TCA-8A DOC-09 對五角耦合的定義也很關鍵：Carbon、Token、Blockchain、NFT/SBT、AI Agent/GENIE 不是五個孤立模組，而是透過 value event、receipt、ledger/feed、gate 與 route-out 連成可回放的跨軸結構；跨軸接口是把不同價值軸輸出的事件映射成同一可驗證 value e
+C-68f2b920637a	風險與接口	ADOPT_UPGRADED	TYPE_CONSUMER_FREQ	CONTRACT	SWOF-GENIE	LAFE	137	L0-004961	把 atomic items 組成 Source Capsule，使每個來源群能轉為定義、動機、機制、流程、案例、風險與接口。 本章在 DOC-04 的責任是把來源內容轉為可施工正文、規則、流程、案例與驗收，而不是只輸出標題、索引或審計矩陣。與本章相關的 sidecar 目前有 `360` 條 semantic item 映射；這些 item 已在 `sou
+C-b82f56d07042	高嚴密契約	ADOPT_UPGRADED	TYPE_CONSUMER_FREQ	CONTRACT	SWOF-GENIE	CAME;SPFR	26	L0-004575	正因為可以"48×48×48"，所以我才在TRICAP MVP就反覆討論和規劃如何極低消耗TOKEN，並且規劃TRICAP可以用「原子WI執行」任務，而高位母體和上位子體必須把任務碎片化，並施加渦流增壓大模型運算能力/效率，再以語意膜的安全投影通道讓微粒TRICAP進行安全高效的資訊傳輸(目前KIMI的蜂群採不共享記憶)，就能讓微粒TRICAP以原子WI執行
+C-4eae506d4549	AES	CONFLICT_RESOLVED		TERM	BASELINE-ADJUDICATION		0	PACK39/40	baseline adjudication term AES (conflict) from research pack 39/40
+C-358566aa7f4f	CAME	CONFLICT_RESOLVED		TERM	BASELINE-ADJUDICATION		0	PACK39/40	baseline adjudication term CAME (curated) from research pack 39/40
+C-8da6eacf0907	CEL	CONFLICT_RESOLVED		TERM	SWNF	PAVE	3	L0-000388	- CEL policies；
+C-2aaa54c41889	FTS5	CONFLICT_RESOLVED		TERM	SWNF	CAME	773	L0-000275	#### FTS5｜COMPACT_ROUTE_OUT
+C-d86b8171a186	IOEL	CONFLICT_RESOLVED		TERM	BASELINE-ADJUDICATION		0	PACK39/40	baseline adjudication term IOEL (curated) from research pack 39/40
+C-946198a2421c	LAFE	CONFLICT_RESOLVED		TERM	BASELINE-ADJUDICATION		0	PACK39/40	baseline adjudication term LAFE (curated) from research pack 39/40
+C-3f623bbe6412	MAKER	CONFLICT_RESOLVED		TERM	SWNF		10427	L0-000275	### Maker
+C-8411736e6886	OWNER_EXPLICIT	CONFLICT_RESOLVED		TERM	BASELINE-ADJUDICATION		0	PACK39/40	baseline adjudication term OWNER_EXPLICIT (conflict) from research pack 39/40
+C-cd838f267961	Owner 接受	CONFLICT_RESOLVED		TERM	BASELINE-ADJUDICATION		0	PACK39/40	baseline adjudication term Owner 接受 (conflict) from research pack 39/40
+C-e05531dd26fc	PAVE	CONFLICT_RESOLVED		TERM	BASELINE-ADJUDICATION		0	PACK39/40	baseline adjudication term PAVE (curated) from research pack 39/40
+C-2200e5a1e5d7	SPFR	CONFLICT_RESOLVED		TERM	BASELINE-ADJUDICATION		0	PACK39/40	baseline adjudication term SPFR (curated) from research pack 39/40
+C-993e4839c7ee	一常駐＋按需 checker	CONFLICT_RESOLVED		TERM	BASELINE-ADJUDICATION	LAFE	0	PACK39/40	baseline adjudication term 一常駐＋按需 checker (conflict) from research pack 39/40
+C-76167b8588ab	五件家族	CONFLICT_RESOLVED		TERM	BASELINE-ADJUDICATION		0	PACK39/40	baseline adjudication term 五件家族 (conflict) from research pack 39/40
+C-82d252e24086	凍結設計基線	CONFLICT_RESOLVED		TERM	BASELINE-ADJUDICATION		0	PACK39/40	baseline adjudication term 凍結設計基線 (curated) from research pack 39/40
+C-6af929ab0661	前置兩期	CONFLICT_RESOLVED		TERM	BASELINE-ADJUDICATION		0	PACK39/40	baseline adjudication term 前置兩期 (conflict) from research pack 39/40
+C-85f22068d3aa	單一收據帳	CONFLICT_RESOLVED		TERM	BASELINE-ADJUDICATION		0	PACK39/40	baseline adjudication term 單一收據帳 (curated) from research pack 39/40
+C-f42d57cc7a75	單人格總管	CONFLICT_RESOLVED		TERM	BASELINE-ADJUDICATION	SPFR	0	PACK39/40	baseline adjudication term 單人格總管 (curated) from research pack 39/40
+C-ffbff6e195e4	常駐編制	CONFLICT_RESOLVED		TERM	BASELINE-ADJUDICATION		0	PACK39/40	baseline adjudication term 常駐編制 (conflict) from research pack 39/40
+C-24c6fa554edc	平行三軌	CONFLICT_RESOLVED		TERM	BASELINE-ADJUDICATION		0	PACK39/40	baseline adjudication term 平行三軌 (conflict) from research pack 39/40
+C-29259c9d7c22	強制自我 RCA	CONFLICT_RESOLVED		TERM	BASELINE-ADJUDICATION		0	PACK39/40	baseline adjudication term 強制自我 RCA (conflict) from research pack 39/40
+C-9bf7aa9c6b43	技術通過	CONFLICT_RESOLVED		TERM	BASELINE-ADJUDICATION		0	PACK39/40	baseline adjudication term 技術通過 (conflict) from research pack 39/40
+C-3bc50bfb1b1d	拓撲決策表	CONFLICT_RESOLVED		TERM	BASELINE-ADJUDICATION		0	PACK39/40	baseline adjudication term 拓撲決策表 (conflict) from research pack 39/40
+C-b33b703f8ce9	按件預算	CONFLICT_RESOLVED		TERM	BASELINE-ADJUDICATION		0	PACK39/40	baseline adjudication term 按件預算 (conflict) from research pack 39/40
+C-b06f2a9841d0	提取升級基線	CONFLICT_RESOLVED		TERM	BASELINE-ADJUDICATION		0	PACK39/40	baseline adjudication term 提取升級基線 (curated) from research pack 39/40
+C-6b406875c55b	殘餘帳	CONFLICT_RESOLVED		TERM	BASELINE-ADJUDICATION		0	PACK39/40	baseline adjudication term 殘餘帳 (conflict) from research pack 39/40
+C-02c4a1dec3ab	源礦封存	CONFLICT_RESOLVED		TERM	BASELINE-ADJUDICATION		0	PACK39/40	baseline adjudication term 源礦封存 (curated) from research pack 39/40
+C-617544c44249	無 LOOP 上限	CONFLICT_RESOLVED		TERM	BASELINE-ADJUDICATION		0	PACK39/40	baseline adjudication term 無 LOOP 上限 (conflict) from research pack 39/40
+C-479d91b528dd	無上限	CONFLICT_RESOLVED		TERM	BASELINE-ADJUDICATION		0	PACK39/40	baseline adjudication term 無上限 (conflict) from research pack 39/40
+C-bd314a91d16f	禁入殘餘	CONFLICT_RESOLVED		TERM	BASELINE-ADJUDICATION		0	PACK39/40	baseline adjudication term 禁入殘餘 (conflict) from research pack 39/40
+C-a96759607b7f	自舉階梯	CONFLICT_RESOLVED		TERM	BASELINE-ADJUDICATION		0	PACK39/40	baseline adjudication term 自舉階梯 (conflict) from research pack 39/40
+C-33d16045c5f0	表格＋cel	CONFLICT_RESOLVED		TERM	BASELINE-ADJUDICATION	PAVE	0	PACK39/40	baseline adjudication term 表格＋cel (curated) from research pack 39/40

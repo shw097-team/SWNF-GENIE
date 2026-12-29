@@ -1,0 +1,42 @@
+{
+  "captured_at_utc": "2026-12-29T10:44:19Z",
+  "ok": true,
+  "scheduler": "WINDOWS_TASK_SCHEDULER",
+  "schema": "CARD5_SCHEDULER_STANDING_STATUS/1",
+  "stderr": "",
+  "task_names_distinct": true,
+  "tasks": [
+    {
+      "last_run_time": "2026-12-29T10:43:52Z",
+      "last_task_result": 0,
+      "next_run_time": "2026-12-29T10:46:01Z",
+      "number_of_missed_runs": 0,
+      "state": "Ready",
+      "task_name": "SWNF-CARD5-W-SOAK-C5-3H"
+    },
+    {
+      "last_run_time": "2026-12-29T10:43:57Z",
+      "last_task_result": 0,
+      "next_run_time": "2026-12-29T19:05:00Z",
+      "number_of_missed_runs": 0,
+      "state": "Ready",
+      "task_name": "SWNF-CARD5-W-CARD18-PROPOSAL-DAILY"
+    },
+    {
+      "last_run_time": "2026-12-29T10:43:27Z",
+      "last_task_result": 0,
+      "next_run_time": "2026-12-29T19:35:00Z",
+      "number_of_missed_runs": 0,
+      "state": "Ready",
+      "task_name": "SWNF-CARD5-W-EXPIRY-DAILY"
+    },
+    {
+      "last_run_time": "2026-12-29T10:43:47Z",
+      "last_task_result": 0,
+      "next_run_time": "2026-12-29T10:46:02Z",
+      "number_of_missed_runs": 0,
+      "state": "Ready",
+      "task_name": "SWNF-CARD5-W-DEADMAN"
+    }
+  ]
+}

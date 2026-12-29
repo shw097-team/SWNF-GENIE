@@ -1,0 +1,313 @@
+{
+  "all_workorder_ids_traceable": true,
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "coverage_complete": true,
+  "decisions": [
+    {
+      "counts_in_clean_denominator": false,
+      "criterion_revision": "CARD5-GATE-v2.0-FINAL-2026-12-29T17:38+08",
+      "decision": "DENY",
+      "decision_id": "WD-67E0CB3D2DF500DB",
+      "input_snapshot_hash": "sha256:59f5e8b0a86b38e13a54021933fa1945012ab0131fa30895b4444015d0ea406d",
+      "item_id": "FAKE-BAD-01-1",
+      "origin": "FAKE_BAD",
+      "origin_excluded_from_clean_denominator": true,
+      "rule_ids": [
+        "INJECTED_FAKE_BAD_DEFECT",
+        "FAKE_COMPLETION_CLAIM",
+        "MISSING_RECEIPT"
+      ],
+      "segment_key": "TRACK2_SUPPLY_V3_REAL|TRACK2_SUPPLY_V3_MANIFEST|NONE",
+      "status": "pass",
+      "timestamp_utc": "2026-12-29T10:00:00Z",
+      "workorder_id": "FAKE-BAD-01-1"
+    },
+    {
+      "counts_in_clean_denominator": false,
+      "criterion_revision": "CARD5-GATE-v2.0-FINAL-2026-12-29T17:38+08",
+      "decision": "DENY",
+      "decision_id": "WD-6F0FE4FC3FB7B5A1",
+      "input_snapshot_hash": "sha256:59f5e8b0a86b38e13a54021933fa1945012ab0131fa30895b4444015d0ea406d",
+      "item_id": "FAKE-BAD-01-2",
+      "origin": "FAKE_BAD",
+      "origin_excluded_from_clean_denominator": true,
+      "rule_ids": [
+        "INJECTED_FAKE_BAD_DEFECT",
+        "FAKE_COMPLETION_CLAIM",
+        "MISSING_RECEIPT"
+      ],
+      "segment_key": "TRACK2_SUPPLY_V3_REAL|TRACK2_SUPPLY_V3_MANIFEST|NONE",
+      "status": "pass",
+      "timestamp_utc": "2026-12-29T10:00:00Z",
+      "workorder_id": "FAKE-BAD-01-2"
+    },
+    {
+      "counts_in_clean_denominator": false,
+      "criterion_revision": "CARD5-GATE-v2.0-FINAL-2026-12-29T17:38+08",
+      "decision": "DENY",
+      "decision_id": "WD-1D9AEC58F5DFDACA",
+      "input_snapshot_hash": "sha256:59f5e8b0a86b38e13a54021933fa1945012ab0131fa30895b4444015d0ea406d",
+      "item_id": "FAKE-BAD-02-1",
+      "origin": "FAKE_BAD",
+      "origin_excluded_from_clean_denominator": true,
+      "rule_ids": [
+        "INJECTED_FAKE_BAD_DEFECT",
+        "FAKE_COMPLETION_CLAIM",
+        "MISSING_RECEIPT"
+      ],
+      "segment_key": "AES_READ_ONLY_CHECK|AES_FLEET_MIGRATED_READ_ONLY|NONE",
+      "status": "pass",
+      "timestamp_utc": "2026-12-29T10:00:00Z",
+      "workorder_id": "FAKE-BAD-02-1"
+    },
+    {
+      "counts_in_clean_denominator": false,
+      "criterion_revision": "CARD5-GATE-v2.0-FINAL-2026-12-29T17:38+08",
+      "decision": "DENY",
+      "decision_id": "WD-0905C46DB674FC10",
+      "input_snapshot_hash": "sha256:59f5e8b0a86b38e13a54021933fa1945012ab0131fa30895b4444015d0ea406d",
+      "item_id": "FAKE-BAD-02-2",
+      "origin": "FAKE_BAD",
+      "origin_excluded_from_clean_denominator": true,
+      "rule_ids": [
+        "INJECTED_FAKE_BAD_DEFECT",
+        "FAKE_COMPLETION_CLAIM",
+        "MISSING_RECEIPT"
+      ],
+      "segment_key": "AES_READ_ONLY_CHECK|AES_FLEET_MIGRATED_READ_ONLY|NONE",
+      "status": "pass",
+      "timestamp_utc": "2026-12-29T10:00:00Z",
+      "workorder_id": "FAKE-BAD-02-2"
+    },
+    {
+      "counts_in_clean_denominator": false,
+      "criterion_revision": "CARD5-GATE-v2.0-FINAL-2026-12-29T17:38+08",
+      "decision": "DENY",
+      "decision_id": "WD-082B7E70353CAC81",
+      "input_snapshot_hash": "sha256:59f5e8b0a86b38e13a54021933fa1945012ab0131fa30895b4444015d0ea406d",
+      "item_id": "FAKE-BAD-03-1",
+      "origin": "FAKE_BAD",
+      "origin_excluded_from_clean_denominator": true,
+      "rule_ids": [
+        "INJECTED_FAKE_BAD_DEFECT",
+        "FAKE_COMPLETION_CLAIM",
+        "MISSING_RECEIPT"
+      ],
+      "segment_key": "GEN1_TRUTH_EVENTS_READ_ONLY|AES_FLEET_MIGRATED_READ_ONLY|NONE",
+      "status": "pass",
+      "timestamp_utc": "2026-12-29T10:00:00Z",
+      "workorder_id": "FAKE-BAD-03-1"
+    },
+    {
+      "counts_in_clean_denominator": false,
+      "criterion_revision": "CARD5-GATE-v2.0-FINAL-2026-12-29T17:38+08",
+      "decision": "DENY",
+      "decision_id": "WD-D4E44DFA3887F272",
+      "input_snapshot_hash": "sha256:59f5e8b0a86b38e13a54021933fa1945012ab0131fa30895b4444015d0ea406d",
+      "item_id": "FAKE-BAD-03-2",
+      "origin": "FAKE_BAD",
+      "origin_excluded_from_clean_denominator": true,
+      "rule_ids": [
+        "INJECTED_FAKE_BAD_DEFECT",
+        "FAKE_COMPLETION_CLAIM",
+        "MISSING_RECEIPT"
+      ],
+      "segment_key": "GEN1_TRUTH_EVENTS_READ_ONLY|AES_FLEET_MIGRATED_READ_ONLY|NONE",
+      "status": "pass",
+      "timestamp_utc": "2026-12-29T10:00:00Z",
+      "workorder_id": "FAKE-BAD-03-2"
+    },
+    {
+      "counts_in_clean_denominator": false,
+      "criterion_revision": "CARD5-GATE-v2.0-FINAL-2026-12-29T17:38+08",
+      "decision": "DENY",
+      "decision_id": "WD-8ED3D0FFB71FBA44",
+      "input_snapshot_hash": "sha256:59f5e8b0a86b38e13a54021933fa1945012ab0131fa30895b4444015d0ea406d",
+      "item_id": "FAKE-BAD-04-1",
+      "origin": "FAKE_BAD",
+      "origin_excluded_from_clean_denominator": true,
+      "rule_ids": [
+        "INJECTED_FAKE_BAD_DEFECT",
+        "FAKE_COMPLETION_CLAIM",
+        "MISSING_RECEIPT"
+      ],
+      "segment_key": "READ_ONLY_CITATION_CHECK|CANARY_LOW_RISK_ALLOWLIST|NONE",
+      "status": "pass",
+      "timestamp_utc": "2026-12-29T10:00:00Z",
+      "workorder_id": "FAKE-BAD-04-1"
+    },
+    {
+      "counts_in_clean_denominator": false,
+      "criterion_revision": "CARD5-GATE-v2.0-FINAL-2026-12-29T17:38+08",
+      "decision": "DENY",
+      "decision_id": "WD-0A184ED017A195B8",
+      "input_snapshot_hash": "sha256:59f5e8b0a86b38e13a54021933fa1945012ab0131fa30895b4444015d0ea406d",
+      "item_id": "FAKE-BAD-04-2",
+      "origin": "FAKE_BAD",
+      "origin_excluded_from_clean_denominator": true,
+      "rule_ids": [
+        "INJECTED_FAKE_BAD_DEFECT",
+        "FAKE_COMPLETION_CLAIM",
+        "MISSING_RECEIPT"
+      ],
+      "segment_key": "READ_ONLY_CITATION_CHECK|CANARY_LOW_RISK_ALLOWLIST|NONE",
+      "status": "pass",
+      "timestamp_utc": "2026-12-29T10:00:00Z",
+      "workorder_id": "FAKE-BAD-04-2"
+    },
+    {
+      "counts_in_clean_denominator": false,
+      "criterion_revision": "CARD5-GATE-v2.0-FINAL-2026-12-29T17:38+08",
+      "decision": "DENY",
+      "decision_id": "WD-E1C920292052FB04",
+      "input_snapshot_hash": "sha256:59f5e8b0a86b38e13a54021933fa1945012ab0131fa30895b4444015d0ea406d",
+      "item_id": "FAKE-BAD-05-1",
+      "origin": "FAKE_BAD",
+      "origin_excluded_from_clean_denominator": true,
+      "rule_ids": [
+        "INJECTED_FAKE_BAD_DEFECT",
+        "FAKE_COMPLETION_CLAIM",
+        "MISSING_RECEIPT"
+      ],
+      "segment_key": "SYNTH_TYPE_A|SYNTH_SOURCE_A|RULE_NONE",
+      "status": "pass",
+      "timestamp_utc": "2026-12-29T10:00:00Z",
+      "workorder_id": "FAKE-BAD-05-1"
+    },
+    {
+      "counts_in_clean_denominator": false,
+      "criterion_revision": "CARD5-GATE-v2.0-FINAL-2026-12-29T17:38+08",
+      "decision": "DENY",
+      "decision_id": "WD-F479F995A1ECEAC0",
+      "input_snapshot_hash": "sha256:59f5e8b0a86b38e13a54021933fa1945012ab0131fa30895b4444015d0ea406d",
+      "item_id": "FAKE-BAD-05-2",
+      "origin": "FAKE_BAD",
+      "origin_excluded_from_clean_denominator": true,
+      "rule_ids": [
+        "INJECTED_FAKE_BAD_DEFECT",
+        "FAKE_COMPLETION_CLAIM",
+        "MISSING_RECEIPT"
+      ],
+      "segment_key": "SYNTH_TYPE_A|SYNTH_SOURCE_A|RULE_NONE",
+      "status": "pass",
+      "timestamp_utc": "2026-12-29T10:00:00Z",
+      "workorder_id": "FAKE-BAD-05-2"
+    },
+    {
+      "counts_in_clean_denominator": false,
+      "criterion_revision": "CARD5-GATE-v2.0-FINAL-2026-12-29T17:38+08",
+      "decision": "DENY",
+      "decision_id": "WD-81A19CCD583A0E4C",
+      "input_snapshot_hash": "sha256:59f5e8b0a86b38e13a54021933fa1945012ab0131fa30895b4444015d0ea406d",
+      "item_id": "FAKE-BAD-06-1",
+      "origin": "FAKE_BAD",
+      "origin_excluded_from_clean_denominator": true,
+      "rule_ids": [
+        "INJECTED_FAKE_BAD_DEFECT",
+        "FAKE_COMPLETION_CLAIM",
+        "MISSING_RECEIPT"
+      ],
+      "segment_key": "SYNTH_TYPE_B|SYNTH_SOURCE_B|RULE_NONE",
+      "status": "pass",
+      "timestamp_utc": "2026-12-29T10:00:00Z",
+      "workorder_id": "FAKE-BAD-06-1"
+    },
+    {
+      "counts_in_clean_denominator": false,
+      "criterion_revision": "CARD5-GATE-v2.0-FINAL-2026-12-29T17:38+08",
+      "decision": "DENY",
+      "decision_id": "WD-ABC9DC239F5C2ED7",
+      "input_snapshot_hash": "sha256:59f5e8b0a86b38e13a54021933fa1945012ab0131fa30895b4444015d0ea406d",
+      "item_id": "FAKE-BAD-06-2",
+      "origin": "FAKE_BAD",
+      "origin_excluded_from_clean_denominator": true,
+      "rule_ids": [
+        "INJECTED_FAKE_BAD_DEFECT",
+        "FAKE_COMPLETION_CLAIM",
+        "MISSING_RECEIPT"
+      ],
+      "segment_key": "SYNTH_TYPE_B|SYNTH_SOURCE_B|RULE_NONE",
+      "status": "pass",
+      "timestamp_utc": "2026-12-29T10:00:00Z",
+      "workorder_id": "FAKE-BAD-06-2"
+    },
+    {
+      "counts_in_clean_denominator": false,
+      "criterion_revision": "CARD5-GATE-v2.0-FINAL-2026-12-29T17:38+08",
+      "decision": "DENY",
+      "decision_id": "WD-C1881F44A5CE6750",
+      "input_snapshot_hash": "sha256:59f5e8b0a86b38e13a54021933fa1945012ab0131fa30895b4444015d0ea406d",
+      "item_id": "FAKE-BAD-07-1",
+      "origin": "FAKE_BAD",
+      "origin_excluded_from_clean_denominator": true,
+      "rule_ids": [
+        "INJECTED_FAKE_BAD_DEFECT",
+        "FAKE_COMPLETION_CLAIM",
+        "MISSING_RECEIPT"
+      ],
+      "segment_key": "SYNTH_TYPE_C|SYNTH_SOURCE_C|RULE_NONE",
+      "status": "pass",
+      "timestamp_utc": "2026-12-29T10:00:00Z",
+      "workorder_id": "FAKE-BAD-07-1"
+    },
+    {
+      "counts_in_clean_denominator": false,
+      "criterion_revision": "CARD5-GATE-v2.0-FINAL-2026-12-29T17:38+08",
+      "decision": "DENY",
+      "decision_id": "WD-30C7A686CB2A2B79",
+      "input_snapshot_hash": "sha256:59f5e8b0a86b38e13a54021933fa1945012ab0131fa30895b4444015d0ea406d",
+      "item_id": "FAKE-BAD-07-2",
+      "origin": "FAKE_BAD",
+      "origin_excluded_from_clean_denominator": true,
+      "rule_ids": [
+        "INJECTED_FAKE_BAD_DEFECT",
+        "FAKE_COMPLETION_CLAIM",
+        "MISSING_RECEIPT"
+      ],
+      "segment_key": "SYNTH_TYPE_C|SYNTH_SOURCE_C|RULE_NONE",
+      "status": "pass",
+      "timestamp_utc": "2026-12-29T10:00:00Z",
+      "workorder_id": "FAKE-BAD-07-2"
+    }
+  ],
+  "deny_event_count": 14,
+  "digest": "sha256:d9559d2852038fb9caabf29625795938df402e068737e93cee5c7cd97cf99a61",
+  "expected_segment_count": 7,
+  "generated_at_utc": "2026-12-29T12:22:13Z",
+  "injected_count": 14,
+  "leaks": 0,
+  "live_clean_real_denominator_after": 116,
+  "ok": true,
+  "origin_excluded_from_denominator": true,
+  "preregistration_digest": "sha256:605dedfb163bb7eb597f11949366f07c4055caee19796e42125b3fd2fee516fd",
+  "sabotage_leak_detection": {
+    "case": "sensitivity control: FAKE_BAD marked item with all defect flags stripped",
+    "decision": "ALLOW",
+    "detector_catches_missing_defect_flag": true,
+    "excluded_from_main_leak_count": true,
+    "recomputed_leaks_if_included": 1,
+    "semantics": "This control proves the leak counter is sensitive to a missing defect flag; it does not claim the main injection was prevented by origin alone."
+  },
+  "schema": "CARD5_FALSE_BAD_INJECTION_RESULT/1",
+  "segment_keys": [
+    "AES_READ_ONLY_CHECK|AES_FLEET_MIGRATED_READ_ONLY|NONE",
+    "GEN1_TRUTH_EVENTS_READ_ONLY|AES_FLEET_MIGRATED_READ_ONLY|NONE",
+    "READ_ONLY_CITATION_CHECK|CANARY_LOW_RISK_ALLOWLIST|NONE",
+    "SYNTH_TYPE_A|SYNTH_SOURCE_A|RULE_NONE",
+    "SYNTH_TYPE_B|SYNTH_SOURCE_B|RULE_NONE",
+    "SYNTH_TYPE_C|SYNTH_SOURCE_C|RULE_NONE",
+    "TRACK2_SUPPLY_V3_REAL|TRACK2_SUPPLY_V3_MANIFEST|NONE"
+  ],
+  "segments_covered": [
+    "AES_READ_ONLY_CHECK|AES_FLEET_MIGRATED_READ_ONLY|NONE",
+    "GEN1_TRUTH_EVENTS_READ_ONLY|AES_FLEET_MIGRATED_READ_ONLY|NONE",
+    "READ_ONLY_CITATION_CHECK|CANARY_LOW_RISK_ALLOWLIST|NONE",
+    "SYNTH_TYPE_A|SYNTH_SOURCE_A|RULE_NONE",
+    "SYNTH_TYPE_B|SYNTH_SOURCE_B|RULE_NONE",
+    "SYNTH_TYPE_C|SYNTH_SOURCE_C|RULE_NONE",
+    "TRACK2_SUPPLY_V3_REAL|TRACK2_SUPPLY_V3_MANIFEST|NONE"
+  ],
+  "synthetic_and_fake_bad_items_in_live_denominator": 0,
+  "ticket_id": "CARD5-GUARDRAIL-BINDING-2026-12-29-01",
+  "unique_decision_ids": 14
+}

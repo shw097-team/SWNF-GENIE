@@ -1,0 +1,35 @@
+{
+  "applied_to_baseline": false,
+  "candidates": [
+    {
+      "applied_to_baseline": false,
+      "candidate_id": "GOV-T3BA-CONFLICT-CF-04",
+      "conflict_id": "CF-04",
+      "proposed_change": "REOPEN_CONFLICT_AUDIT",
+      "reason": "strict conflict v2 gate failed: winner_terms_missing_in_doc=無上限",
+      "requires_baseline_mutation": true,
+      "source": "truth_layer_conflict_audit"
+    },
+    {
+      "all_anchor_layer_counts": {
+        "aes_policy": 5,
+        "research_pack": 25,
+        "source_mine": 269,
+        "t3_state": 7
+      },
+      "applied_to_baseline": false,
+      "candidate_id": "GOV-T3BA-ANCHOR-LAYER-POLICY-01",
+      "non_source_count": 37,
+      "proposed_change": "CLARIFY_NON_SOURCE_ANCHOR_LAYER_POLICY",
+      "reason": "37/306 concepts are anchored to declared non-source layers (research_pack/t3_state/aes_policy), not the source mine; policy must state layer explicitly.",
+      "requires_baseline_mutation": false,
+      "source": "truth_layer_anchor_audit"
+    }
+  ],
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "count": 2,
+  "digest": "sha256:80d3266f2ab7c4e24b7ccdd60f25e70c0b221f1f8aebc2901a6ecf45cae4d3b3",
+  "generated_at_utc": "2026-12-29T14:38:58Z",
+  "note": "Candidates only; baseline-v1.1 bytes remain untouched.",
+  "schema": "T3BA-TRUTH-AUDIT-GOVERNANCE-CANDIDATES/1"
+}

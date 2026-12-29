@@ -1,0 +1,143 @@
+{
+  "all_gates_met": false,
+  "blocker_count": 9,
+  "card": "CARD18",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "digest": "sha256:0ab85e5bf6fdf91487d29b8de4a41afa4f411f1f1163c33680620b4519b16bad",
+  "gate_count": 9,
+  "gates": [
+    {
+      "board_met_origin": false,
+      "board_status_origin": "NOT_MET_S3_ACTUAL_ASSEMBLY_NOT_EXECUTED",
+      "gate_id": "G18-01",
+      "name": "S3 三軌對帳全格",
+      "new_blockers": [],
+      "new_evidence_refs": [
+        "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK3-BASELINE-ACTIVATION-2026-12-29\\evidence\\s3\\S3-TRACK3-CELL-REFRESH.json",
+        "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\AES_CKRS_LOOP_E12_CRE_KAF_BLUEPRINT_2026-12-25\\track2-closure-2026-12-29\\CLOSEOUT.md"
+      ],
+      "notes": "Track2 closure consumed and Track3 cell refreshed; actual S3 assembly still not executed (CG-19 absent), so Gate 1 remains NOT_MET.",
+      "writeback_change": "EVIDENCE_ADDED_STATUS_UNCHANGED",
+      "writeback_met": false,
+      "writeback_status": "NOT_MET_S3_ACTUAL_ASSEMBLY_NOT_EXECUTED"
+    },
+    {
+      "board_met_origin": false,
+      "board_status_origin": "NOT_MET_G4_OWNER_COUNTERSIGN_PENDING",
+      "gate_id": "G18-02",
+      "name": "G4 處置",
+      "new_blockers": [],
+      "new_evidence_refs": [],
+      "notes": "Carry R-T2H-02 (2 no-anchor excluded DESIGN_ONLY), R-T2H-03 (reference-only not implementation proof), and no Owner countersign yet; G4 is not a SUNF assembly premise.",
+      "writeback_change": "UNCHANGED",
+      "writeback_met": false,
+      "writeback_status": "NOT_MET_G4_OWNER_COUNTERSIGN_PENDING"
+    },
+    {
+      "board_met_origin": false,
+      "board_status_origin": "NOT_MET_DRYRUN_ONLY_12_HOLDS_OPEN",
+      "gate_id": "G18-03",
+      "name": "166 formal 實跑與 12 HOLD 處置",
+      "new_blockers": [],
+      "new_evidence_refs": [],
+      "notes": "Carry all 12 OPEN_HOLD open item-by-item; carry 166 formal NOT_RUN; watermark/dry-run cannot be cited as formal acceptance; OH-05 rights roster/edition freeze remains Owner gate.",
+      "writeback_change": "UNCHANGED",
+      "writeback_met": false,
+      "writeback_status": "NOT_MET_DRYRUN_ONLY_12_HOLDS_OPEN"
+    },
+    {
+      "board_met_origin": false,
+      "board_status_origin": "NOT_MET_NOT_ISSUED",
+      "gate_id": "G18-04",
+      "name": "AMBP-2 定版與 AMBP-3 驗收",
+      "new_blockers": [],
+      "new_evidence_refs": [],
+      "notes": "Carry R-C18-AMBP2-01 (AMBP-2 not issued), R-C18-AMBP3-01 (AMBP-3 not issued/accepted); require a new additive issue before Gate 4.",
+      "writeback_change": "UNCHANGED",
+      "writeback_met": false,
+      "writeback_status": "NOT_MET_NOT_ISSUED"
+    },
+    {
+      "board_met_origin": false,
+      "board_status_origin": "NOT_MET_NO_EXTERNAL_CONSUMER",
+      "gate_id": "G18-05",
+      "name": "軌三消費閉環實跑",
+      "new_blockers": [
+        "TRACK3_EXTERNAL_CONSUMER_EVENTS_STILL_ZERO",
+        "TWO_REAL_WORK_ORDER_ORIGINALS_STILL_PRE_V11_CROSS_TRACK_ADOPTION_QUEUED",
+        "TWO_BLIND_RETRIEVAL_GAPS_BC17_BC20",
+        "CITATION_GATE_DRIFT_FIVE_FALSE_NEGATIVE_CONFLICT_ROUND2_DOWNGRADED_REDO_QUEUED",
+        "CARD55_MATERIAL_UNLOCATED"
+      ],
+      "new_evidence_refs": [
+        "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK3-BASELINE-ACTIVATION-2026-12-29\\evidence\\activation-reconcile\\activation-item-verdicts.json",
+        "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK3-BASELINE-ACTIVATION-2026-12-29\\evidence\\blind-consumer\\score-summary-v2.json",
+        "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK3-BASELINE-ACTIVATION-2026-12-29\\evidence\\workorders\\workorder-compliance-replay.json",
+        "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK3-BASELINE-ACTIVATION-2026-12-29\\evidence\\governance\\provenance-upgrade\\first-batch.json",
+        "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK3-BASELINE-ACTIVATION-2026-12-29\\evidence\\s3\\S3-TRACK3-CELL-REFRESH.json"
+      ],
+      "notes": "This ticket adds independent-context blind test (38/40 correct, 0 misanswer, 2 NOT_FOUND), 306/21 truth audit, citation-gate repair verification and provenance channel. It still lacks external track work-order dispatch/consumption; Gate 5 remains NOT_MET.",
+      "writeback_change": "PARTIAL_UPGRADE_STILL_NOT_MET",
+      "writeback_met": false,
+      "writeback_status": "PARTIAL_IN_TICKET_CONSUMER_TEST_ONLY_NO_EXTERNAL_WORKORDER"
+    },
+    {
+      "board_met_origin": false,
+      "board_status_origin": "NOT_MET_30D_REJUDGE_PENDING",
+      "gate_id": "G18-06",
+      "name": "雙升格 30 天重判",
+      "new_blockers": [],
+      "new_evidence_refs": [],
+      "notes": "Carry 30-day expiry and runtime cross-family second-seat hard gate; labels are non-runtime and cannot be used as S3/SUNF/enforce premise.",
+      "writeback_change": "UNCHANGED",
+      "writeback_met": false,
+      "writeback_status": "NOT_MET_30D_REJUDGE_PENDING"
+    },
+    {
+      "board_met_origin": false,
+      "board_status_origin": "NOT_MET_SCAFFOLD_STATE_RECEIPT_ABSENT",
+      "gate_id": "G18-07",
+      "name": "鷹架拆除條件",
+      "new_blockers": [],
+      "new_evidence_refs": [],
+      "notes": "Carry R-C18-SCAFFOLD-01; do not dismantle before conditions; do not expand scaffolding as permanent product.",
+      "writeback_change": "UNCHANGED",
+      "writeback_met": false,
+      "writeback_status": "NOT_MET_SCAFFOLD_STATE_RECEIPT_ABSENT"
+    },
+    {
+      "board_met_origin": false,
+      "board_status_origin": "NOT_MET_FIVE_COMPONENT_ACCEPTANCE_PENDING",
+      "gate_id": "G18-08",
+      "name": "五件逐件過驗口徑",
+      "new_blockers": [],
+      "new_evidence_refs": [],
+      "notes": "Carry per-component residuals: PAVE full policy table/CEL pending; IOEL host/UAC/unattended boundary not proven; CAME full semantic layer vs lexical FTS5 distinction; SPFR zero-permission runtime enforcement; LAFE cross-family checker and fleet metrics; require per-item receipts.",
+      "writeback_change": "UNCHANGED",
+      "writeback_met": false,
+      "writeback_status": "NOT_MET_FIVE_COMPONENT_ACCEPTANCE_PENDING"
+    },
+    {
+      "board_met_origin": false,
+      "board_status_origin": "NOT_MET_FINAL_ASSEMBLY_EVIDENCE_ABSENT",
+      "gate_id": "G18-09",
+      "name": "第二席 blocking 0＋封存讀回還原＋宣稱措辭凍結",
+      "new_blockers": [],
+      "new_evidence_refs": [],
+      "notes": "Carry same-model bounded disclosure; carry claim wording freeze matrix; carry fresh second-seat + seal/restore mandatory on final assembly subject.",
+      "writeback_change": "UNCHANGED",
+      "writeback_met": false,
+      "writeback_status": "NOT_MET_FINAL_ASSEMBLY_EVIDENCE_ABSENT"
+    }
+  ],
+  "generated_at_utc": "2026-12-29T14:38:59Z",
+  "met_count": 0,
+  "no_sunf_vnmce_claim": true,
+  "not_an_assembly_authorization": true,
+  "note": "Writeback package shows what this ticket adds to G18-05 evidence while leaving all 9 gates NOT_MET; other-track evidence was not fabricated.",
+  "schema": "T3BA-CARD18-NINE-GATE-WRITEBACK/1",
+  "source_gate_draft": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\BOARD-STANDING-AUTH-2026-12-29\\gates\\CARD18-GATE-CRITERIA-DRAFT-9.json",
+  "source_pack": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\BOARD-STANDING-AUTH-2026-12-29\\gates\\CARD18-PROPOSAL-PACK-CURRENT.json",
+  "source_pack_sha256": "6578472c87192161952e713c231efa55e2bda509f9b9c89c76c864b374e36603",
+  "writeback_only_owner_bytes_untouched": true
+}

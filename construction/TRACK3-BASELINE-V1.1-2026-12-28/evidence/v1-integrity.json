@@ -1,0 +1,152 @@
+{
+  "schema": "SWNF-T3-V11-V1-INTEGRITY/1",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "generated_at_utc": "2026-12-28T15:50:38.038676+00:00",
+  "wall_seconds": 4.485,
+  "role": "THIS_SESSION_IS_V1_INDEPENDENT_CHECKER_AND_V11_MAKER",
+  "v1_session_separate": true,
+  "baseline_version": "baseline-v1",
+  "baseline_status": "FROZEN",
+  "expected_pack_digest": "sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5",
+  "recomputed_pack_digest": "sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5",
+  "pack_digest_ok": true,
+  "manifest_sha256": "522484a20ca53c2e00b70c6ac945d363432a3b171ff1dc5aa0b1e51f77581041",
+  "manifest_sha256_matches_pack_record": true,
+  "file_count": 16,
+  "file_checks_all_ok": true,
+  "files": [
+    {
+      "path": "concepts-v1.sqlite",
+      "ok": true,
+      "sha256": "c407444f1099a1af0f01c14568c0bb969adeb3f8a1600714b5dc7955ad276135",
+      "bytes": 220020736
+    },
+    {
+      "path": "concepts-v1.tsv",
+      "ok": true,
+      "sha256": "c6d8d266dbdadf149f6e634df800841b20e4c5e754bb33dd74c9934ecf627932",
+      "bytes": 180338837
+    },
+    {
+      "path": "conflict-regression-v1.json",
+      "ok": true,
+      "sha256": "e094fd4fbc81fa50bfaf0a8bd1a2cf84ef2ef441e639979bf4cdc192fea13eb7",
+      "bytes": 2539
+    },
+    {
+      "path": "conflicts-v1.tsv",
+      "ok": true,
+      "sha256": "7c42272ac8d5cd4e51fce0cf145abbb7150c4e9723a2ac5c56fd03efb0609567",
+      "bytes": 5246
+    },
+    {
+      "path": "contract-mapping-v1.tsv",
+      "ok": true,
+      "sha256": "c54d0fe76f8f2960fe67a0640e129c8d5e382c0e8eb0eaf308d6b2fbbfad067b",
+      "bytes": 6527
+    },
+    {
+      "path": "contract-matrix-v1.tsv",
+      "ok": true,
+      "sha256": "874bebcd8aa175123198b140a59cb24165a5867b053c225d6ba9dbf90373980e",
+      "bytes": 3815
+    },
+    {
+      "path": "D-selfchecks-v1.json",
+      "ok": true,
+      "sha256": "e9f9b57e774ccb01acd8b43671924852ab2a1d458bbf96cea089c3ad48e015ea",
+      "bytes": 2280
+    },
+    {
+      "path": "denominator-freeze-v1.json",
+      "ok": true,
+      "sha256": "1be1fe3924cd9fa77c23a81366ad9c3ff9664c8906c68431858506f0e762ef27",
+      "bytes": 1386
+    },
+    {
+      "path": "interface-contract-v1.json",
+      "ok": true,
+      "sha256": "1576c9c0d7e0d4cbcd72a10d2bf87ca446b4a7a9dc62cac9f105ee6b9b25c761",
+      "bytes": 3944
+    },
+    {
+      "path": "ledger-semantics-v1.json",
+      "ok": true,
+      "sha256": "d766095a8e43d3ec8009b04b2ce53bcd04091378e4781f01a19cf70e4d97ac04",
+      "bytes": 1554
+    },
+    {
+      "path": "namespace-lexicon-v1.tsv",
+      "ok": true,
+      "sha256": "53e855e54b2f566a12e7fdae5c2607e5769e4d36e31263f7b1638c68ae4f09ca",
+      "bytes": 97232
+    },
+    {
+      "path": "provenance-v1.json",
+      "ok": true,
+      "sha256": "2849fcab4bbea69dc67c4e69e5e5597db3e196ea185e349e6da1d243226ffc64",
+      "bytes": 4418
+    },
+    {
+      "path": "registry-v1.sqlite",
+      "ok": true,
+      "sha256": "423a5d90d7df9f54b443a1c2165bc64e61214d8147ec8f685533c243a0290482",
+      "bytes": 4149248
+    },
+    {
+      "path": "registry-v1.tsv",
+      "ok": true,
+      "sha256": "c5794fb82fdff7caf0959ad84a3fda7bb412045f7bf3239b2c5ca27c4d8ad778",
+      "bytes": 3416341
+    },
+    {
+      "path": "supersede-map-v1.tsv",
+      "ok": true,
+      "sha256": "eda9134f0640a8385e760de582641662a264af755c5b1880ae1629cb635c4153",
+      "bytes": 3393
+    },
+    {
+      "path": "threshold-table-v1.tsv",
+      "ok": true,
+      "sha256": "054125f95421467fd54178c51ac6b64be9d8c4a593c1783c7dc8f5cae9da5ee9",
+      "bytes": 2187
+    }
+  ],
+  "pins_checked": 25,
+  "pins_all_ok": true,
+  "pin_failures": [],
+  "registry_rows": 6918,
+  "registry_kinds": {
+    "file": 5985,
+    "dir": 933
+  },
+  "registry_disposition_counts": {
+    "PROVENANCE_ONLY": 3545,
+    "ADOPT_UPGRADED": 284,
+    "MERGE_INTO": 2952,
+    "SUPERSEDED_BY": 123,
+    "REJECT_ARCHIVE": 14
+  },
+  "concept_rows": 173554,
+  "concept_disposition_counts": {
+    "ADOPT_UPGRADED": 1067,
+    "CONFLICT_RESOLVED": 31,
+    "DEFER_TRIGGER": 5,
+    "MERGE_INTO": 9,
+    "PROVENANCE_ONLY": 172414,
+    "REJECT_ARCHIVE": 4,
+    "SUPERSEDED_BY": 24
+  },
+  "source_files_rehashed": 5985,
+  "source_hash_mismatches": [],
+  "source_mismatch_count": 0,
+  "source_bytes_total": 757694770,
+  "source_tree_digest_expected": "sha256:9d5201473d62d5a556c7d5fe83b93d709e0b18437af8dd19203746febeec5adb",
+  "source_tree_digest_recomputed": "sha256:9d5201473d62d5a556c7d5fe83b93d709e0b18437af8dd19203746febeec5adb",
+  "source_tree_digest_ok": true,
+  "source_dirs_count": 933,
+  "source_dirs_exist_claim": 933,
+  "v1_bytes_modified_by_this_run": false,
+  "source_mutated_by_this_run": false,
+  "ok": true
+}

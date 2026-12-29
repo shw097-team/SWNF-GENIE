@@ -1,0 +1,196 @@
+{
+  "schema": "SWNF-T3-V11-SECOND-SEAT-VERDICT/1",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "pass": false,
+  "must_pass": {
+    "a": false,
+    "b": false,
+    "c": false,
+    "d": false,
+    "e": false,
+    "f": false,
+    "g": false,
+    "h": false
+  },
+  "concepts_reviewed": 195,
+  "misdisposition_found": 16,
+  "misdisposition_rate": 0.08205128205128205,
+  "additional_unverifiable_locator_risk_rows": 26,
+  "confirmed_or_unverifiable_rows": 42,
+  "dropped_v1_keep_count": 12,
+  "findings_count": 18,
+  "findings": [
+    {
+      "id": "F-01",
+      "severity": "HIGH",
+      "must_pass": "a",
+      "status": "FAIL",
+      "concept_ids": "C11-b133245876ae",
+      "summary": "Checker misses an independent consumer swap: Memory Gate CAME→PAVE returns 0 violations; only the cherry-picked Idempotency swap was caught.",
+      "required_fix": "Add multiple independent consumer-swap regressions per face/kernel; do not rely on one lexical-domain example."
+    },
+    {
+      "id": "F-02",
+      "severity": "HIGH",
+      "must_pass": "a",
+      "status": "FAIL",
+      "concept_ids": "",
+      "summary": "Loser-variant mutant escapes: 軌三 20% and elapsed 上限 inserted as canonical name/definition return 0 violations.",
+      "required_fix": "Build banned/loser variants from conflicts-v1.1.tsv winner/loser terms and enforce across canonical name, aliases and definitions."
+    },
+    {
+      "id": "F-03",
+      "severity": "HIGH",
+      "must_pass": "a",
+      "status": "FAIL",
+      "concept_ids": "C11-2be6a789060c,C11-df00446b53c1",
+      "summary": "Definition swap between Release Gate and Release Decision returns 0 violations because the shared token Release satisfies the naive alignment check.",
+      "required_fix": "Replace shared-token alignment with concept-specific semantic checks or mandatory fingerprints; test pairwise swaps."
+    },
+    {
+      "id": "F-04",
+      "severity": "HIGH",
+      "must_pass": "a",
+      "status": "FAIL",
+      "concept_ids": "C11-1dedee374a73",
+      "summary": "Synonym duplicate 工作記憶 added alongside Working Memory(工作記憶) returns 0 violations.",
+      "required_fix": "Normalize multilingual/alias forms and detect canonical-vs-alias and cross-language synonym duplicates."
+    },
+    {
+      "id": "F-05",
+      "severity": "HIGH",
+      "must_pass": "a",
+      "status": "FAIL",
+      "concept_ids": "C11-2be6a789060c",
+      "summary": "Old wording in a definition escapes: appending Cedar 作為 policy engine or 修補≤3輪停 returns 0 violations.",
+      "required_fix": "Scan conflict loser terms/phrases in definitions with variant and negation handling, derived from the conflict table."
+    },
+    {
+      "id": "F-06",
+      "severity": "CRITICAL",
+      "must_pass": "b",
+      "status": "FAIL",
+      "concept_ids": "C11-28ec5e03daee,C11-f9480ff32d1b,C11-60cf407d0594,C11-807cde4f6787,C11-2be6a789060c,C11-8bea3e8330d9,C11-f0bf6476e8e6,C11-29b0f7442000,C11-ebaef6367682,C11-18bf8c4d5d65,C11-f47ffd2e19cb,C11-1d7d00153e21,C11-2a8afa51777a,C11-643da3ce338f,C11-8e146f4be426,C11-0fe9d8911ac2",
+      "summary": "16/195 adopted records (8.21%, above the 5% quality gate) have confirmed misdisposition/defect: 9 semantic overmerges, 3 invalid provenance-FN promotions, 1 wrong owner locator, 1 malformed definition, 2 category/consumer contradictions.",
+      "required_fix": "Reject the v1.1 batch; RCA the curation rules and re-adjudicate all 16 before any new release or re-review."
+    },
+    {
+      "id": "F-07",
+      "severity": "HIGH",
+      "must_pass": "b",
+      "status": "FAIL",
+      "concept_ids": "C-2783978a6816,C-39062ac90510,C-8362ac073c3a,C-85a24bf14d79,C-85ec09fe2a2c,C-988dca122c91,C-9911aeb70ac9,C-9d44413adcd5,C-ceb249b0276c,C-d33710277f26,C-d7553f3c39e4,C-e2c14b856f5c",
+      "summary": "12 v1 concepts marked agent KEEP were silently downgraded to PROVENANCE_ONLY by hard-coded DROP_NAMES, with only a generic mapping reason and no concept-specific exclusion rationale.",
+      "required_fix": "Restore or explicitly re-adjudicate each concept and record the per-concept exclusion/merge basis in the traceability register."
+    },
+    {
+      "id": "F-08",
+      "severity": "HIGH",
+      "must_pass": "c",
+      "status": "FAIL",
+      "concept_ids": "C11-28ec5e03daee,C11-807cde4f6787,C11-29b0f7442000,C11-2e6d48b35fe6",
+      "summary": "Semantic alias/正本 conflicts remain despite mechanical zeros: Memory/RAG 污染→Agent Memory conflicts with Memory Poisoning; 狀態投影→Read-Only Projection conflicts with State 投影; Blind Retry→Retry Policy conflicts with 禁止 blind retry; Automatic self-promotion→No Auto-Promotion inverts polarity.",
+      "required_fix": "Remove false aliases; split or correctly map concepts (e.g. Memory/RAG 污染→Memory Poisoning); rerun semantic variant clustering."
+    },
+    {
+      "id": "F-09",
+      "severity": "HIGH",
+      "must_pass": "d/g",
+      "status": "FAIL",
+      "concept_ids": "PACK39/40 x27 rows (e.g. C11-6240fe406d42,C11-6f09fdbc3749,C11-a4bede565bd1)",
+      "summary": "27/195 primary locators are synthetic PACK39/40:0 entries (line 0, synthetic snippet/hash), with no raw source line to verify; this contradicts the claimed 195/195 raw locator regression.",
+      "required_fix": "Replace with real source locators where applicable, or define a separate verifiable adjudication receipt and stop claiming raw 195/195 verification."
+    },
+    {
+      "id": "F-10",
+      "severity": "HIGH",
+      "must_pass": "d/g",
+      "status": "FAIL",
+      "concept_ids": "C11-2a8afa51777a,C11-18bf8c4d5d65,C11-f47ffd2e19cb,C11-1d7d00153e21",
+      "summary": "Four primary locators do not support their concept: elapsed points to owner header line 1 (rule is line 3); REAPPROVAL_REQUIRED points to a black-swan example table; Trace State points to a micro-encounter case row; JIT Source Freshness points to SWNF Ontology/JIT 建模 row.",
+      "required_fix": "Re-anchor each to a line that actually states the definition; remove generic-name collisions if no supporting source exists."
+    },
+    {
+      "id": "F-11",
+      "severity": "HIGH",
+      "must_pass": "b/d",
+      "status": "FAIL",
+      "concept_ids": "C11-643da3ce338f",
+      "summary": "ComputationalCapabilityManifest has a raw table fragment as its definition (`| DomainModelManifest | ComputationalCapabilityManifest |`), and BASELINE-V1.1.md line 113 corrupts it to a slash-separated fragment.",
+      "required_fix": "Write a real normative definition from the source, escape table pipes correctly, and assert doc table equals registry."
+    },
+    {
+      "id": "F-12",
+      "severity": "HIGH",
+      "must_pass": "b/d",
+      "status": "FAIL",
+      "concept_ids": "C11-8e146f4be426,C11-0fe9d8911ac2",
+      "summary": "Category/consumer contradiction: Effect Reconciliation is category IOEL but consumer_refs only K-EFFECT-RECONCILIATION; Unknown Effect Fixture is category LAFE but consumer_refs only K-EFFECT-RECONCILIATION.",
+      "required_fix": "Assign a consistent category/consumer or mark them CROSS_CUTTING/KERNEL with evidence; recheck every concept's category-consumer coherence."
+    },
+    {
+      "id": "F-13",
+      "severity": "HIGH",
+      "must_pass": "e",
+      "status": "FAIL",
+      "concept_ids": "CF-01..CF-16",
+      "summary": "conflict-regression-v1.1.json does not contain 21 real regression questions: CF-01..CF-16 have question values 'True'/'False' (legacy boolean column), only CF-17..CF-21 are natural-language questions; pass=true is not backed by executed answers.",
+      "required_fix": "Create explicit question, expected answer, actual answer and evidence columns for all 21 conflicts, then execute and score them independently."
+    },
+    {
+      "id": "F-14",
+      "severity": "HIGH",
+      "must_pass": "f",
+      "status": "FAIL",
+      "concept_ids": "",
+      "summary": "Drift enforcement only blocks the 8 selected injections; independent tests allow Cedar/OPA/Hindsight alone, allow an 舊口徑：Hindsight-first line via exemption, allow DESIGN-mode sealed aliases such as Cancel, and allow 'source 正本'.",
+      "required_fix": "Derive loser terms from the conflict table, remove broad exemption bypasses, block sealed-alias/loser wording in all normative modes, and add negative variants."
+    },
+    {
+      "id": "F-15",
+      "severity": "HIGH",
+      "must_pass": "f",
+      "status": "FAIL",
+      "concept_ids": "",
+      "summary": "Provenance channel does not persist a trace: check_text returns a boolean provenance_trace but no append-only trace record/receipt is emitted; GOOD-PROVENANCE evidence has no TRACE-ID field recorded.",
+      "required_fix": "Append trace_id, subject_digest, source_locator and timestamp to an append-only provenance ledger and include the receipt/hash in evidence."
+    },
+    {
+      "id": "F-16",
+      "severity": "MEDIUM",
+      "must_pass": "f/d",
+      "status": "FAIL",
+      "concept_ids": "",
+      "summary": "BASELINE-V1.1.md contains empty citation placeholders left by removed refs (`、、[`, `、、、。`, `見 、[`).",
+      "required_fix": "Regenerate the baseline prose from the final concept set with no empty refs; add a lint rule for dangling separators/empty citation slots."
+    },
+    {
+      "id": "F-17",
+      "severity": "HIGH",
+      "must_pass": "g",
+      "status": "FAIL",
+      "concept_ids": "",
+      "summary": "locator-regression.json claims checked=195/failed=0 but is hard-coded in 12_baseline_metadata.py; name_continuity only checks any name length>=2; 08_name_dynamics.py forces PACK39/40 line_ok/mismatch true. The claimed independent regression is therefore circular.",
+      "required_fix": "Remove hardcoded pass; compute all counts from raw checks; fail on line 0 and unsupported snippets; rerun after repairs."
+    },
+    {
+      "id": "F-18",
+      "severity": "HIGH",
+      "must_pass": "g",
+      "status": "FAIL",
+      "concept_ids": "",
+      "summary": "rule-scan/checker report 0 violations but do not test semantic overmerges, alias polarity, semantic locator support, category-consumer coherence, or dropped KEEP records; 0 is therefore not evidence of a clean baseline.",
+      "required_fix": "Expand the rule scan with these invariants, include independent semantic-audit receipts, and rerun before re-review."
+    }
+  ],
+  "conditions": [
+    "Reject the current v1.1 batch; do not present it to Owner as accepted or second-seat-passed.",
+    "Repair the checker so independent mutations in all five classes (consumer swap, loser variant, definition swap, synonym duplicate, old wording) are caught, not only the five pre-baked examples.",
+    "Re-adjudicate the 16/195 confirmed defective records and the 12 v1 KEEP concepts dropped by DROP_NAMES; rebuild registry, aliases, mapping, traceability and baseline prose.",
+    "Replace or separately certify the 27 PACK39/40 synthetic locators and fix the four unsupported primary locators; never claim raw 195/195 locator pass until each locator is verifiable.",
+    "Create a genuine 21-item conflict-regression question/answer/score set; preserve the independent 14/14 blind-answer test separately.",
+    "Harden drift enforcement against standalone loser terms, exemption bypasses, DESIGN-mode sealed aliases and source-mine wording variants; persist provenance traces in an append-only receipt.",
+    "Clean empty citation placeholders in BASELINE-V1.1.md and assert baseline prose is regenerated from the final 195-row set.",
+    "Remove hard-coded D-selfcheck/locator-regression passes, expand rule-scan invariants, and rerun all D checks plus a fresh read-only second-seat review before requesting Owner acceptance."
+  ]
+}

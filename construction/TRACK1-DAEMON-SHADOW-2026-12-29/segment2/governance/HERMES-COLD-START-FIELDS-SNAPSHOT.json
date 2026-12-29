@@ -1,0 +1,16 @@
+{
+  "schema": "TRACK1-HERMES-COLD-START-RESERVED/1",
+  "ticket_id": "TRACK1-DAEMON-S0S1-2026-12-29",
+  "hermes_track_touched": false,
+  "l1_initial_owner": "MUSE",
+  "note": "Reserved optional envelope metadata only. This ticket runs on Orca and does not invoke, configure, or modify Hermes.",
+  "reserved_fields": {
+    "host_kind": {"type": "string", "default": "orca", "future_example": "hermes"},
+    "host_instance_id": {"type": "string_or_null", "default": null},
+    "session_origin": {"type": "string_or_null", "default": null},
+    "resume_token_digest": {"type": "sha256_or_null", "default": null, "note": "digest only; raw token forbidden"},
+    "memory_projection_ref": {"type": "string_or_null", "default": null, "note": "Muse projection reference by ID only"},
+    "chat_lineage_ref": {"type": "string_or_null", "default": null},
+    "carry_over_ref": {"type": "string_or_null", "default": null}
+  }
+}

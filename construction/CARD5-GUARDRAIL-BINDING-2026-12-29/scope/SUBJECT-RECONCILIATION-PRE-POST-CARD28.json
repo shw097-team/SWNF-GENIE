@@ -1,0 +1,169 @@
+{
+  "actual_current_status_exists": true,
+  "actual_current_status_path": "C:\\Projects\\Agent_Workspace\\AES_Workspace\\CURRENT-STATUS.json",
+  "actual_current_status_sha256": "c89fb7cff0ff01ee481a97079e0d0be7361bff83fa80f7d1ba622aef94f10c37",
+  "caller_supplied_prev_subject_digest_ignored_for_equality": "sha256:8ac7523580a7201a72c79c9095ba105ae9e8ca4eeaf1cee2e343c202684c6f0e",
+  "card28_refresh_receipt": {
+    "baseline_subject": "34feeb09f03c9338ed221baa619ba7d44f4f0b9c9847892450fb4b195ee4afb1",
+    "exists": true,
+    "path": "C:\\Projects\\Agent_Workspace\\AES_Workspace\\evidence\\install-refresh-2026-12-29\\INSTALL-REFRESH-RECEIPT.json",
+    "refreshed_at_utc": "2026-12-29T09:56:24Z",
+    "sha256": "3897a660873f735220fc9531e11fcde8045eb8fa4088e2bcc68d9e7119804a9e"
+  },
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "components": [
+    {
+      "after": "deepseek-v4.1-flash",
+      "before": "deepseek-v4.1-flash",
+      "component": "model_version",
+      "pre_snapshot": "CANARY-AUTHORIZATION-MANIFEST.json + SUBJECT-FREEZE-v2.json",
+      "unchanged": true
+    },
+    {
+      "after": "sha256:80472a081d961ea1f811ca2cc6c3e2aa1e59f8737e355a82b20b812dbc343a89",
+      "before": "sha256:80472a081d961ea1f811ca2cc6c3e2aa1e59f8737e355a82b20b812dbc343a89",
+      "component": "baseline_pack_digest",
+      "pre_snapshot": "CANARY-POLICY-PACK.json + SUBJECT-FREEZE-v2.json",
+      "unchanged": true
+    },
+    {
+      "after": "sha256:a7dba854152dad5334d4d67a9a159e4a79071a9fe2f2cc1b1dd19dd975e78f7b",
+      "before": "sha256:a7dba854152dad5334d4d67a9a159e4a79071a9fe2f2cc1b1dd19dd975e78f7b",
+      "component": "rules_digest",
+      "pre_snapshot": "CANARY-POLICY-PACK.json",
+      "unchanged": true
+    },
+    {
+      "after": {
+        "IMPLEMENTATION/canary_enforce.py": "131c2dcc1f65ac98e12686748e1978b1bd2c67acd915c6bb0d75bc8310985888",
+        "harness/policy_runtime.py": "5d09bc4e5cd8a7a21b461958223554c2c4c1e7a1cd5312c5af4b36cc770d104c",
+        "policy/CANARY-POLICY-PACK.json": "895440cddd9401e49332bc6b29d2468f1b2ece8690150de24ce5fe593e80a71d"
+      },
+      "before": {
+        "IMPLEMENTATION/canary_enforce.py": "131c2dcc1f65ac98e12686748e1978b1bd2c67acd915c6bb0d75bc8310985888",
+        "harness/policy_runtime.py": "5d09bc4e5cd8a7a21b461958223554c2c4c1e7a1cd5312c5af4b36cc770d104c",
+        "policy/CANARY-POLICY-PACK.json": "895440cddd9401e49332bc6b29d2468f1b2ece8690150de24ce5fe593e80a71d"
+      },
+      "component": "measurement_tools",
+      "pre_snapshot": "CANARY-AUTHORIZATION-MANIFEST.json",
+      "unchanged": true
+    },
+    {
+      "after_count": 116,
+      "after_evidence_map_digest": "sha256:b91c420aa3498bb6b7859a08f255fa10263525e3a0065ee5402d8430031c4c21",
+      "after_member_set_digest": "sha256:ff74611abcb59c0a002ea4c744e2d813cd21e80b7e862db6d1fd7d183ec0ef7e",
+      "before_count": 116,
+      "before_evidence_map_digest": "sha256:b91c420aa3498bb6b7859a08f255fa10263525e3a0065ee5402d8430031c4c21",
+      "before_member_set_digest": "sha256:ff74611abcb59c0a002ea4c744e2d813cd21e80b7e862db6d1fd7d183ec0ef7e",
+      "component": "116_members_and_evidence_hash",
+      "frozen_tsv_count": 116,
+      "membership_equal": true,
+      "pre_snapshot": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK1-GENIE-S3-ENFORCE-READY-2026-12-29\\seal\\canary-authorization-readback\\state\\canary_enforce\\MILESTONE-TRACKER.json"
+    },
+    {
+      "after": "sha256:37233aae0b213ad91e09aa24cdb4b20d9fac7f0255d724632fecc915b9bcb974",
+      "before": "sha256:37233aae0b213ad91e09aa24cdb4b20d9fac7f0255d724632fecc915b9bcb974",
+      "component": "canary_subject_digest",
+      "pre_snapshot": "SUBJECT-FREEZE-v2.json",
+      "unchanged": true
+    },
+    {
+      "after": "CARD5-GATE-v2.0-FINAL-2026-12-29T17:38+08",
+      "before": null,
+      "component": "criterion_version",
+      "disposition": "PRE_REFRESH_SNAPSHOT_ABSENT_FOR_FINAL_FULL_ENFORCE_CRITERION",
+      "pre_snapshot_absent": true,
+      "unchanged": false
+    }
+  ],
+  "disposition": {
+    "assume_unchanged_forbidden": true,
+    "auto_enable_permitted_now": false,
+    "choice": "ZERO_FULL_ENFORCE_EVIDENCE_AND_MARK_DOWNGRADED__KEEP_FROZEN_DENOMINATOR_MEMBERSHIP",
+    "denominator_membership_retained": true,
+    "full_enforce_evidence_count_after": 0,
+    "full_enforce_evidence_zeroed": true,
+    "full_enforce_state_after_change": "SHADOW",
+    "hardcoded": true,
+    "reason": "116 members / evidence hashes / measurement tools / model / baseline / rules are unchanged against pre-refresh snapshot; however final full-enforce criterion version is new and has no pre-Card28 full-enforce snapshot, the required AES-REFRESH-CMITP-HOMOGENEITY-RECEIPT is absent, the live tracker bytes drift from the pinned tracker by updated_at_utc, and the requested evidence-path CURRENT-STATUS.json is absent. Per fail-closed rule we do not assume unchanged: criterion-change rule zeroes full-enforce activation evidence and requires fresh shadow rerun under final criterion, while frozen denominator membership is retained because 116 item tuples and evidence hashes are mechanically identical.",
+    "rerun_required": true
+  },
+  "exclusions_sha256": "2d1e6082838e26991064274693f5d3bddc4dd533b5d6c90b2da5f3d141fec705",
+  "frozen_items_sha256": "01d80410810c0688767168c92da939c3d5080cd5df7ca414cbfe3f8ed48af04c",
+  "generated_at_utc": "2026-12-29T12:21:56Z",
+  "homogeneity_receipt_candidates": [
+    "C:\\Projects\\Agent_Workspace\\AES_Workspace\\evidence\\install-refresh-2026-12-29\\AES-REFRESH-CMITP-HOMOGENEITY-RECEIPT.json",
+    "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\BOARD-STANDING-AUTH-2026-12-29\\definition\\AES-REFRESH-CMITP-HOMOGENEITY-RECEIPT.json"
+  ],
+  "homogeneity_receipt_exists": false,
+  "homogeneity_receipt_required": true,
+  "identity_changed": true,
+  "kind": "CARD5_SUBJECT_IDENTITY_RECONCILIATION",
+  "live_subject_digest": "sha256:8ac7523580a7201a72c79c9095ba105ae9e8ca4eeaf1cee2e343c202684c6f0e",
+  "mismatches": [],
+  "pre_refresh_subject_digest": "sha256:c541d7aa0235a9ae85e62b37eee02195a29b8f6f09bba7424063221988e997da",
+  "pre_refresh_subject_projection": {
+    "baseline_pack_digest": "sha256:80472a081d961ea1f811ca2cc6c3e2aa1e59f8737e355a82b20b812dbc343a89",
+    "baseline_version": "baseline-v1.1",
+    "canary_policy_digest": "sha256:69d44287fc83c4f7df113b36a4bcdd9726e4bb2ae270e0330b4726805149b434",
+    "canary_policy_file_sha256": "895440cddd9401e49332bc6b29d2468f1b2ece8690150de24ce5fe593e80a71d",
+    "criterion_digest": null,
+    "criterion_id": null,
+    "criterion_revision": null,
+    "denominator_membership_evidence_map_digest": "sha256:b91c420aa3498bb6b7859a08f255fa10263525e3a0065ee5402d8430031c4c21",
+    "denominator_membership_member_set_digest": "sha256:ff74611abcb59c0a002ea4c744e2d813cd21e80b7e862db6d1fd7d183ec0ef7e",
+    "frozen_tsv_count": 116,
+    "frozen_tsv_evidence_map_digest": "sha256:b91c420aa3498bb6b7859a08f255fa10263525e3a0065ee5402d8430031c4c21",
+    "frozen_tsv_member_set_digest": "sha256:ff74611abcb59c0a002ea4c744e2d813cd21e80b7e862db6d1fd7d183ec0ef7e",
+    "measurement_tools": {
+      "IMPLEMENTATION/canary_enforce.py": "131c2dcc1f65ac98e12686748e1978b1bd2c67acd915c6bb0d75bc8310985888",
+      "harness/policy_runtime.py": "5d09bc4e5cd8a7a21b461958223554c2c4c1e7a1cd5312c5af4b36cc770d104c",
+      "policy/CANARY-POLICY-PACK.json": "895440cddd9401e49332bc6b29d2468f1b2ece8690150de24ce5fe593e80a71d"
+    },
+    "model_version": "deepseek-v4.1-flash",
+    "rules_digest": "sha256:a7dba854152dad5334d4d67a9a159e4a79071a9fe2f2cc1b1dd19dd975e78f7b",
+    "s3_subject_digest": "sha256:37233aae0b213ad91e09aa24cdb4b20d9fac7f0255d724632fecc915b9bcb974",
+    "track2_manifest_sha256": "92db40b087a211d2bd62c2fd205212c8785fd89461c58aa0290e7f739d81ed53",
+    "tracker_item_count": 116
+  },
+  "previous_subject_digest": "sha256:c541d7aa0235a9ae85e62b37eee02195a29b8f6f09bba7424063221988e997da",
+  "projection_diff_keys_pre_vs_live": [
+    "criterion_digest",
+    "criterion_id",
+    "criterion_revision"
+  ],
+  "requested_current_status_exists": false,
+  "requested_current_status_path": "C:\\Projects\\Agent_Workspace\\AES_Workspace\\evidence\\install-refresh-2026-12-29\\CURRENT-STATUS.json",
+  "schema": "CARD5_SUBJECT_RECONCILIATION_PRE_POST_CARD28/1",
+  "subject_digest_after": "sha256:8ac7523580a7201a72c79c9095ba105ae9e8ca4eeaf1cee2e343c202684c6f0e",
+  "subject_projection": {
+    "baseline_pack_digest": "sha256:80472a081d961ea1f811ca2cc6c3e2aa1e59f8737e355a82b20b812dbc343a89",
+    "baseline_version": "baseline-v1.1",
+    "canary_policy_digest": "sha256:69d44287fc83c4f7df113b36a4bcdd9726e4bb2ae270e0330b4726805149b434",
+    "canary_policy_file_sha256": "895440cddd9401e49332bc6b29d2468f1b2ece8690150de24ce5fe593e80a71d",
+    "criterion_digest": "sha256:1726e63dadeba6e75823f75317bda81d24a0575775cb4c6f33a9b4bfeee16507",
+    "criterion_id": "CARD5-FULL-ENFORCE-GATE-FINAL-2026-12-29",
+    "criterion_revision": "CARD5-GATE-v2.0-FINAL-2026-12-29T17:38+08",
+    "denominator_membership_evidence_map_digest": "sha256:b91c420aa3498bb6b7859a08f255fa10263525e3a0065ee5402d8430031c4c21",
+    "denominator_membership_member_set_digest": "sha256:ff74611abcb59c0a002ea4c744e2d813cd21e80b7e862db6d1fd7d183ec0ef7e",
+    "frozen_tsv_count": 116,
+    "frozen_tsv_evidence_map_digest": "sha256:b91c420aa3498bb6b7859a08f255fa10263525e3a0065ee5402d8430031c4c21",
+    "frozen_tsv_member_set_digest": "sha256:ff74611abcb59c0a002ea4c744e2d813cd21e80b7e862db6d1fd7d183ec0ef7e",
+    "measurement_tools": {
+      "IMPLEMENTATION/canary_enforce.py": "131c2dcc1f65ac98e12686748e1978b1bd2c67acd915c6bb0d75bc8310985888",
+      "harness/policy_runtime.py": "5d09bc4e5cd8a7a21b461958223554c2c4c1e7a1cd5312c5af4b36cc770d104c",
+      "policy/CANARY-POLICY-PACK.json": "895440cddd9401e49332bc6b29d2468f1b2ece8690150de24ce5fe593e80a71d"
+    },
+    "model_version": "deepseek-v4.1-flash",
+    "rules_digest": "sha256:a7dba854152dad5334d4d67a9a159e4a79071a9fe2f2cc1b1dd19dd975e78f7b",
+    "s3_subject_digest": "sha256:37233aae0b213ad91e09aa24cdb4b20d9fac7f0255d724632fecc915b9bcb974",
+    "track2_manifest_sha256": "92db40b087a211d2bd62c2fd205212c8785fd89461c58aa0290e7f739d81ed53",
+    "tracker_item_count": 116
+  },
+  "ticket_id": "CARD5-GUARDRAIL-BINDING-2026-12-29-01",
+  "tracker_byte_disposition": "BYTE_SHA_DRIFT_ONLY_NON_SEMANTIC_TIMESTAMP; 116 membership and per-item evidence hashes identical",
+  "tracker_live_sha256": "eb82e3aed1930dcc42a83fc20544b3e055009f6cec467226ec8858865987935c",
+  "tracker_pin_matches_live": false,
+  "tracker_pin_sha256_in_denominator_freeze": "a786b492833e427c3d8640bd82f14e7dad2d2fe1ac4fef418988a69e185e98fc",
+  "tracker_pre_sha256": "a786b492833e427c3d8640bd82f14e7dad2d2fe1ac4fef418988a69e185e98fc"
+}

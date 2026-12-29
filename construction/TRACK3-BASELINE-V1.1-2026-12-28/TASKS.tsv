@@ -1,0 +1,16 @@
+task_id	task	status	evidence
+T3V11-00	開工核實、範圍對帳、must-pass 凍結、goal/plan/TASKS/TASK_LIST	DONE	SCOPE-RECONCILIATION.md; MUST-PASS-FREEZE.json
+T3V11-01	v1 封包/pins/digest 唯讀重算與角色分離	DONE	evidence/v1-integrity.json
+T3V11-02	checker 語意錯誤變異鑑別力先行	DONE	evidence/checker-v11.json
+T3V11-03	分層語意盲抽、分層誤處置率、檔案/受害負測、殘留抽查	DONE	evidence/semantic-audit.json
+T3V11-04	深度分級補提取（正本深提取/舊版差異/討論稿定案與推翻）	DONE	evidence/deep-extraction.json
+T3V11-05	變體聚簇/合併/別名/ID 映射/消費者對位	DONE	baseline-v1.1/concept-map-v1-to-v1.1.tsv
+T3V11-06	跨 namespace 衝突完整性搜尋與新題回歸	DONE	evidence/conflict-search.json
+T3V11-07	可讀設計基線 v1.1、追溯矩陣、矛盾掃描、盲答測試	DONE	baseline-v1.1/BASELINE-V1.1.md
+T3V11-08	漂移執法面、引用閘注入全擋、漂移五數、工單引用格式	DONE	evidence/drift-enforcement.json
+T3V11-09	版本治理、批次/緊急通道、討論稿禁用、飛輪回流接口	DONE	governance/VERSION-GOVERNANCE.md
+T3V11-10	threshold 18 條裁對、源礦 ACL/封印、異碟取捨、namespace 八個沿用	DONE	evidence/threshold-review.json
+T3V11-11	軌一/軌二/S3/飛輪接口清單	DONE	interfaces/INTERFACE-REGISTER.md
+T3V11-12	residual-ledger 同步、共用收據 append、全套回歸	DONE	evidence/residual-ledger-v1.1.json
+T3V11-13	第二席 checker 複核 v1.1	DONE	second-seat/SECOND-SEAT-REVIEW.md
+T3V11-14	v1.1 封存推送本地 bare、讀回、還原演練、HANDOFF 更新、接受卡	DONE	evidence/post-acceptance/CLOSEOUT-RECEIPT.json

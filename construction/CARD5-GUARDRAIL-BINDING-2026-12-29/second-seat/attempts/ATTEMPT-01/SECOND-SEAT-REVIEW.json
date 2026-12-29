@@ -1,0 +1,79 @@
+{
+  "attempt": 1,
+  "blocking_count": 7,
+  "blocking_findings": [
+    {
+      "id": "B1",
+      "title": "C5-G11 is marked BOUND despite a skip live decision"
+    },
+    {
+      "id": "B2",
+      "title": "NATURAL_TRIGGERED is not independently evidenced for 21 non-core rows"
+    },
+    {
+      "id": "B3",
+      "title": "Core C5-A06/C5-G08 natural-trigger and subject-change zeroing evidence is helper-only, not live-path"
+    },
+    {
+      "id": "B4",
+      "title": "Fault matrix runtime cases call an unconditional rollback stub instead of injecting the named fault"
+    },
+    {
+      "id": "B5",
+      "title": "Watcher overdue-RCA repair and continuation are hardcoded with no repair or replay mechanism"
+    },
+    {
+      "id": "B6",
+      "title": "Three-stage reconciliation is tautological and can bind the first-item decision to a stale snapshot hash"
+    },
+    {
+      "id": "B7",
+      "title": "C5-A12 second-seat gate accepts incomplete review data and defaults fresh_context to true"
+    }
+  ],
+  "major_findings": [
+    {
+      "id": "M1",
+      "title": "Distinct fake-bad and synthetic decisions collapse to one decision_id and have null workorder_id"
+    },
+    {
+      "id": "M2",
+      "title": "False-bad sabotage field treats an ALLOW bypass as successful leak detection"
+    },
+    {
+      "id": "M3",
+      "title": "Kill-watcher drill is a simulated clock/override test, not an actual watcher kill"
+    },
+    {
+      "id": "M4",
+      "title": "Binding completeness check ignores pending_second_seat and does not verify row evidence"
+    }
+  ],
+  "minor_findings": [
+    {
+      "id": "m1",
+      "title": "Task status artifacts are stale for the produced work"
+    },
+    {
+      "id": "m2",
+      "title": "Shared-ledger opening event contact count differs from refreshed live-contact baseline"
+    },
+    {
+      "id": "m3",
+      "title": "Exclusion criterion wording versus class-only rows"
+    },
+    {
+      "id": "m4",
+      "title": "Review-subject digest does not bind several raw evidence artifacts used in the review"
+    },
+    {
+      "id": "m5",
+      "title": "W-DEADMAN itself has no peer freshness check"
+    }
+  ],
+  "provenance": "SAME_MODEL_BOUNDED; fresh context; read-only; not cross-family; not Owner countersign",
+  "reviewed_subject_digest": "sha256:deefd8f3d5dd9666cf9f121cdde60d1cb7420df0ba0283e16259ad6a494d5de8",
+  "schema": "CARD5_SECOND_SEAT_REVIEW/1",
+  "summary": "REJECT with 7 blocking findings; prior artifacts preserved. Fixes to follow in attempt 2.",
+  "verdict": "REJECT"
+}

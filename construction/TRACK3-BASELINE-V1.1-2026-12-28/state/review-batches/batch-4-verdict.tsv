@@ -1,0 +1,184 @@
+concept_id	verdict	merge_into	category	reason	clean_name	clean_definition
+C-10b0246d6aa0	KEEP		PAVE	CORE_ROLE: 定義 Publisher／Release Authority 的發布權責及 gate／token 前置條件，屬 PAVE 可重用治理概念。	Publisher／Release Authority	Publisher／Release Authority 是 F16-01 Release／Readback 的發布權責角色，僅在適用的 gate 與 token 均滿足後方得發布。
+C-0e225619f2f5	DROP		DROP	HEADING_ONLY: 原文僅有 Qualification 章節標題，無可據以定義之內容。		
+C-5f4a2a4f67f6	DROP		DROP	HEADING_ONLY: 原文僅有 Qualification Plan 章節標題，無定義內容。		
+C-cc10564fb1c3	KEEP		KERNEL	CORE_ROLE: 定義資格規劃角色的 build suite 與 promote candidate 職責，屬 qualification 機制。	Qualification Planner	Qualification Planner 是負責 build suite 與 promote candidate 的資格規劃角色。
+C-a5065daf48e4	DROP		DROP	HEADING_ONLY: 原文僅有 Qualification Registry 章節標題，無定義內容。		
+C-4daea90059ed	KEEP		KERNEL	CORE_CONCEPT: 明定 qualification 對產品成果、Native E2E、Checker 與 Release 的必要門檻。	Qualification Requirements	Qualification Requirements 是產品成果、Native E2E、Checker 與 Release 必須滿足的資格門檻。
+C-9f73fe34bccd	DROP		DROP	HEADING_ONLY: 原文僅有 DOC08-S019 標題，屬章節標題而非定義。		
+C-7353b9af51a8	DROP		DROP	HEADING_ONLY: 原文僅有 Qualification Engineer 標題，無職責或機制內容。		
+C-c9dd65c4e22c	KEEP		KERNEL	CORE_FIXTURE: 定義具 stale generation 與 PEP bypass 的 shadow qualification fixture，屬資格驗證機制。	Qualification Fixture	Qualification Fixture 是用於資格驗證的 shadow fixture，帶有 stale generation 與 PEP bypass 情境。
+C-3b16c8b28320	MERGE_INTO	C-c9dd65c4e22c	KERNEL	duplicate of Qualification Fixture：Qualification fixtures 僅為複數標題變體，指向已具定義之單數正本。	Qualification Fixture	
+C-4edcc3f406c5	MERGE_INTO	C-4daea90059ed	KERNEL	duplicate of Qualification Requirements：Qualification requirement 為單數變體，其 schema／migration fixture 語意併入資格要求正本。	Qualification Requirements	
+C-ffd7e82e3f54	KEEP		KERNEL	CORE_CONCEPT: 定義 qualification workload 的具體檢核面向，屬資格評估機制。	Qualification Workload	Qualification Workload 是涵蓋 projection parity、tool-off regeneration、no owner／non-goal loss 與 supply-chain review 的資格工作負載。
+C-0098950960d5	DROP		DROP	LABEL_ONLY: 原文僅列編號名稱 QualificationAttestation，無定義或機制。		
+C-67d3058586cb	DROP		DROP	HEADING_ONLY: 原文僅有 DOC14 標題與 NON_NORMATIVE 狀態字樣，未定義收據內容。		
+C-9c38c609158f	DROP		DROP	HEADING_ONLY: 原文僅有 QualificationRecord 章節標題，無定義內容。		
+C-c4a0baafa363	DROP		DROP	LABEL_ONLY: 原文僅列編號名稱 QualificationRef，無定義或機制。		
+C-cf4e6c6509c2	KEEP		KERNEL	CORE_STATE_MACHINE: 明定 QualificationState 的技術／評估狀態集合，屬 qualification 狀態模型。	QualificationState	QualificationState 是表示技術／評估狀態的狀態機，狀態集為 RESEARCH、CANDIDATE、QUALIFIED、REJECTED、QUARANTINED。
+C-1865cea4a237	DROP		DROP	HEADING_ONLY: 原文僅有 QualificationSubject 章節標題，無定義內容。		
+C-618148762d23	DROP		DROP	HEADING_ONLY: 原文僅有 R2 Chapter Status Card 章節標題，非可定義概念。		
+C-6c160db15ae9	DROP		DROP	DECISION_RECORD: 僅為對 Thin TQAEP／Campaign C 的單次否決紀錄，非可重用設計概念。		
+C-bd72c53ba2d8	DROP		DROP	INSTANCE_ROW: 僅為特定 migration 情境的狀態移轉表格列，非可重用設計概念。		
+C-dc6c43d99ab0	KEEP		IOEL	CORE_MECHANISM: 定義由 CP0 至 CP3 檢查點把關的 Re-entry/Resume 條件與重入機制，屬 IOEL。	Re-entry/Resume	Re-entry/Resume 是僅在來源雜湊、TaskSpec 版本與權限等前提仍相符時，從 CP0 raw hash、CP1 child requirement count、CP2 conflict ledger、CP3 human decision 等檢查點重新進入的機制。
+C-d4368970b031	DROP		DROP	HEADING_ONLY: 原文僅有 Ready for GitHub MVP release 章節標題，無定義內容。		
+C-3d713607416a	DROP		DROP	OFF_TOPIC_CARBON: 僅為碳領域章節標題，且無定義內容。		
+C-4d23513fc09a	DROP		DROP	LABEL_ONLY: 僅有 Reconcile 條目字樣而無機制內容。		
+C-6dc53c82d16b	KEEP		IOEL	CORE_MECHANISM: 定義 incident flow 的歸因與圍堵機制，Recover 屬 IOEL 復原流程階段。	Recover	Recover 是 incident flow 的復原階段；實際流程須依序執行，先由 Detect 將 signal 綁定至 exact model／policy／provider／runtime／version 以保留歸因，再由 Contain 執行立即圍堵。
+C-347705f11fa1	KEEP		IOEL	CORE_PROPERTY: 定義 recoverability 的恢復手段與 human／LKG 路徑，屬 IOEL。	Recoverability	Recoverability 是系統可透過 retry／rollback／fallback、human intervention 與 LKG restore 恢復運作的能力。
+C-8a0aa6ddfa65	DROP		DROP	HEADING_ONLY: 雖出現次數高，原文仍僅有 Recovery 章節標題，不得補造定義。		
+C-8c963600648b	KEEP		IOEL	CORE_MECHANISM: 定義 recovery cleanup 的帳號重選／重新綁定與 stale binding 清理動作。	Recovery / Cleanup	Recovery / Cleanup 是復原時執行 explicit account selection／rebind 並清理 stale binding 的機制。
+C-f441eecc3228	MERGE_INTO	C-6b430e00c199	IOEL	duplicate of Recovery / Readback：Recovery / readback 與正本僅斜線間距差異。	Recovery / Readback	
+C-74007de1fb12	KEEP		IOEL	CORE_MECHANISM: 定義 recovery rollback 以取代 baseline 並使相依 gate 失效的機制。	Recovery / Rollback	Recovery / Rollback 是透過 supersede baseline 並使相依 gate 失效來完成復原的機制。
+C-a7a2e6f2ed97	DROP		DROP	HEADING_ONLY: 原文僅有 Recovery Case／Correction propagation 標題，無定義內容。		
+C-4910882a425e	DROP		DROP	THIN_STATUS: 僅有崩潰及撤權恢復的結果標籤，未提供判定條件或機制。		
+C-3e4533a6aa7b	DROP		DROP	HEADING_ONLY: 原文僅有 Recovery UX 章節標題，無定義內容。		
+C-92ced2443711	KEEP		IOEL	CORE_RULE: 定義以 re-observation 與 reconciliation 驗證復原狀態、不可確認時 HOLD／HumanGate 的規則。	Recovery Assertion	Recovery Assertion 是以 re-observation 加 reconciliation 確認實際狀態的復原斷言；不可逆 effect 無法確認時必須 HOLD 或轉 HumanGate。
+C-25925e4bf5d8	KEEP		IOEL	CORE_FIXTURE: 定義注入 shadow ownership、manual glue、semantic takeover 等故障的 recovery fixture 及停止 consequential mutation 的預期。	Recovery Fixture	Recovery Fixture 是對 Risks／Vendor & Shadow-SSOT Failure 注入 shadow ownership、manual glue、semantic takeover、shadow registry／SSOT 的復原測試夾具，要求系統停止 consequential mutation 並保留 last-known-good。
+C-99dcf159f2bb	DROP		DROP	HEADING_ONLY: 原文僅有 Recovery law 章節標題，無定義內容。		
+C-bd2407ecf0a5	DROP		DROP	THIN_CRITERION: 僅註記 recovery 路徑存在，未提出具體復原機制或可操作定義。		
+C-a6d203e9dc5e	DROP		DROP	HEADING_ONLY: 原文僅有 Recovery semantics 章節標題，無定義內容。		
+C-301808384a92	DROP		DROP	HEADING_ONLY: 原文僅有 Recovery sequence 章節標題，無定義內容。		
+C-097c395c23e2	DROP		DROP	HEADING_ONLY: 原文僅有 TEC-D04-12／recovery validation 標題，無定義內容。		
+C-3286809bfe92	DROP		DROP	VAGUE_TABLE_ROW: 僅為可靠性分類表格列（基本可靠性、升級／遷移／備份／回復），語意未收斂。		
+C-6b430e00c199	KEEP		IOEL	CORE_MECHANISM: 定義 recovery/readback 從第一個變動相依重新整理並重啟的機制。	Recovery / Readback	Recovery / Readback 是從第一個變更的 dependency 起重新 refresh 並 restart 的復原讀回機制。
+C-75ad9395ea26	KEEP		IOEL	CORE_STATE_MACHINE: 定義 RecoveryPlan 的 RTO／RPO／LKG／restore／validation 內容、狀態流轉與 FAIL 條件。	RecoveryPlan	RecoveryPlan 是涵蓋 RTO、RPO、LKG、restore path 與 validation 的復原計畫，狀態依 READY→TRIGGERED→RESTORED→VERIFIED 流轉，缺少 LKG 或還原後驗證即判 FAIL。
+C-a2d09bde74d8	DROP		DROP	HEADING_ONLY: 原文僅有 RecoveryRecord 章節標題，無定義內容。		
+C-c9c16226ef51	DROP		DROP	HEADING_ONLY: 原文僅有 RecoverySlice 章節標題，無定義內容。		
+C-fd38f5534b95	DROP		DROP	HEADING_ONLY: 原文僅有 Reference schema projection 章節標題，無定義內容。		
+C-7163d0eb0cec	DROP		DROP	HEADING_ONLY: 原文僅有 KT-P06／Registry Projection 標題，無定義內容。		
+C-9c75927adf52	DROP		DROP	VERTICAL_SCOPE: 僅為醫療／金融受限資料的表格標籤，屬垂直合規範圍而非核心設計概念。		
+C-fd6751c91a00	DROP		DROP	HEADING_ONLY: 原文僅有 Release 章節標題，無定義內容。		
+C-79ca473328e0	DROP		DROP	HEADING_ONLY: 原文僅有 Release / Delivery 章節標題，無定義內容。		
+C-4f2feca94dd2	DROP		DROP	DOC_REF_ONLY: 僅有 DOC-45 引用，未提供概念定義。		
+C-c63cdd67021d	DROP		DROP	THIN_STATUS: 僅註記 NOT_CLAIMED 狀態，未定義發布／生產邊界。		
+C-4273c1e63e1c	DROP		DROP	HEADING_ONLY: 原文僅為含口號的章節標題，非概念定義。		
+C-88f7526eeb6d	DROP		DROP	HEADING_ONLY: 原文僅有 Release / rollback 章節標題，無定義內容。		
+C-74d1161f3625	MERGE_INTO	C-10b0246d6aa0	PAVE	duplicate of Publisher／Release Authority：Release Authority 為同一發布權責角色之簡稱變體。	Publisher／Release Authority	
+C-dc3b7ccc07c6	DROP		DROP	HEADING_ONLY: 原文僅有 Release Calculation 章節標題，無定義內容。		
+C-77ab3d7199c8	DROP		DROP	HEADING_ONLY: 原文僅有 DOC-27-H07／Release Candidate 標題，無定義內容。		
+C-85f74ef139eb	DROP		DROP	HEADING_ONLY: 原文僅有 Release checklist 章節標題，無定義內容。		
+C-3a96a39d9638	KEEP		PAVE	CORE_ROLE: 定義 Release Curator 僅發布通過 gate 之 candidate 的發布職責。	Release Curator	Release Curator 是僅將通過 gate 的 candidate 對外發布的發布角色。
+C-8442bd2928dc	DROP		DROP	HEADING_ONLY: 原文僅有 Release gate 章節標題，無定義內容，不得補造 gate 機制。		
+C-6a82bf1a21db	KEEP		PAVE	CORE_ROLE: 定義 Release Gatekeeper 對 release accepted digest 與 acceptance verdict 的職責。	Release Gatekeeper	Release Gatekeeper 是負責處理 release accepted digest 並修改 acceptance verdict 的發布閘門角色。
+C-0c47b1ee204e	DROP		DROP	LABEL_ONLY: 僅註記 Release Gatekeeper REF 為 external，屬外部引用標籤而非角色定義。		
+C-5005a34f868a	DROP		DROP	HEADING_ONLY: 原文僅有 Release Gatekeeper Reference 章節標題，無定義內容。		
+C-485ed65e7387	DROP		DROP	HEADING_ONLY: 原文僅有 Release gates 章節標題，無定義內容。		
+C-608a8b0f32c2	DROP		DROP	HEADING_ONLY: 原文僅有 Release Honesty 章節標題，無定義內容。		
+C-7cdf6631bcde	DROP		DROP	HEADING_ONLY: 原文僅有 Release owner 章節標題，無定義內容。		
+C-5181afd31e83	DROP		DROP	NOISE_ROW: 僅有 273 與 40 兩個數字欄位，無語意定義。		
+C-9a89bef8ea83	DROP		DROP	TOOL_NAME: 僅為 Argo CD／Argo Rollouts 的工具角色表格列，非核心設計概念。		
+C-b928c83de55a	DROP		DROP	HEADING_ONLY: 原文僅有 Release Preparation 章節標題，無定義內容。		
+C-016ec60194c4	KEEP		PAVE	CORE_CRITERION: 定義 Release Readiness 的交付門檻及非 semantic strict pass 的界線。	Release Readiness	Release Readiness 指正文、sidecars、manifest、checksums、ZIP 與 readback 均達到交付門檻，且不等同於 semantic strict pass。
+C-1d9a76c5dfbf	KEEP		PAVE	CORE_GATE: 定義 Release Decision 只能位於 IA PASS 下游並連結 gatekeeper、readback 與 release workflow。	Release Decision	Release Decision 是僅能在 IA PASS 下游作出的發布裁決，連結 release gatekeeper 角色、release readback 技能與 release workflow。
+C-67b61f9c6a19	DROP		DROP	HEADING_ONLY: 原文僅有 Release gate reference 章節標題，無定義內容。		
+C-3c19e76bc7ea	KEEP		PAVE	CORE_COMPONENT: 定義 Release reducer 為 Fabric deterministic service 且不得由 Agent Team 擁有的架構約束。	Release Reducer	Release Reducer 是 Fabric 的確定性服務，負責 release 的化約運算，且不應由任何 Agent Team 擁有。
+C-a3efcfa9a340	DROP		DROP	DOC_REF_ONLY: 僅有 Release sequencing 與 DOC-26 引用，未提供概念定義。		
+C-a4af6e7028b4	DROP		DROP	HEADING_ONLY: 原文僅有 Release verdict 章節標題，無定義內容。		
+C-55ae018736a3	DROP		DROP	SLOGAN_ONLY: 僅為 Release ≠ PMF／Product Truth 的原則口號，無可實作機制。		
+C-591c2aae42d1	DROP		DROP	BINDING_ROW: 僅列 P14、W6、WF-05-release、PROPOSED_BINDING 等綁定代號，未定義 handoff。		
+C-8e13f2b92df0	DROP		DROP	ORG_LABEL: 僅為特定團隊名稱與功能清單／No 欄位，非可重用設計概念。		
+C-2887c15fe23d	DROP		DROP	DOC_REF_ONLY: 僅有 DOC-45 引用，未提供概念定義。		
+C-82e390e0734e	DROP		DROP	AMBIGUOUS_POLICY_ROW: 僅為 forbidden／recommendation only／H3／DENY 的政策表格片段，語意不足以構成可重用概念。		
+C-fbc55068614d	MERGE_INTO	C-1d9a76c5dfbf	PAVE	duplicate of Release Decision：ReleaseDecision 與正本僅大小寫與空格差異。	Release Decision	
+C-5a2e60fe40e5	DROP		DROP	LABEL_ONLY: 僅有 ReleaseDecision semantics 條目字樣，無定義或機制內容。		
+C-79a185100162	DROP		DROP	HEADING_ONLY: 原文僅有 TOOL-D04-19／ReleaseEnvelope 標題，無定義內容。		
+C-2317b780a607	DROP		DROP	HEADING_ONLY: 原文僅有 ReleaseHandoff 章節標題，無定義內容。		
+C-accbe41bc38c	DROP		DROP	HEADING_ONLY: 原文僅有 ART-14／ReleaseManifest 標題，無定義內容。		
+C-2009ea5e8860	MERGE_INTO	C-3c19e76bc7ea	PAVE	duplicate of Release Reducer：ReleaseReducer 與正本僅大小寫與空格差異。	Release Reducer	
+C-7763f1cfd657	DROP		DROP	HEADING_ONLY: 原文僅有 ReleaseVerdict 章節標題，無定義內容。		
+C-0def6e1abbc1	DROP		DROP	SLOGAN_ONLY: 僅有 DOC-45 引用與不得由真人秀自己宣稱的口號，無可定義機制。		
+C-828809290d87	KEEP		IOEL	CORE_MECHANISM: 定義事件 append 守衛與 replay/idempotency 規則，屬 IOEL 效果一致性機制。	Replay / Idempotency	Replay／Idempotency 要求同一 Run 內 seq 單調、EventID 唯一且 accepted event 不可變，遇 generation stale、causal parent 不存在或 payload digest mismatch 即拒絕 append，重放僅重建 projection。
+C-a0c8c9d08448	DROP		DROP	HEADING_ONLY: 原文僅有 Reputation projection 章節標題，無定義內容。		
+C-64bf9357bda1	DROP		DROP	HEADING_ONLY: 原文僅有 ReputationProjection 章節標題，無定義內容。		
+C-0536b51f01d6	DROP		DROP	HEADING_ONLY: 原文僅有 WF-D04-06／Requalification 標題，無定義內容。		
+C-099b68022d75	DROP		DROP	HEADING_ONLY: 原文僅有 Requalification lineage 章節標題，無定義內容。		
+C-cd06631625a4	DROP		DROP	HEADING_ONLY: 原文僅有 H1-13.4／Requalification Trigger 標題，無定義內容。		
+C-8bb0fc1c3328	DROP		DROP	HEADING_ONLY: 原文僅有 Requalification Triggers 章節標題，無定義內容。		
+C-2ef511bf987e	KEEP		SPFR	CORE_PROJECTION_SET: 明定產品必要投影包含 Program baseline、FULL_SYSTEM_DEVELOPMENT_PROFILE 與 source＋owner projections。	Required Product Projections	Required Product Projections 是產品必須提供的投影集合，包含 Program baseline、FULL_SYSTEM_DEVELOPMENT_PROFILE 與 source＋owner projections。
+C-d33710277f26	KEEP		SPFR	CORE_PROJECTION: 定義 ResearchCard 作為反炒作 Top-N 候選展示投影及其內容界線。	ResearchCard	ResearchCard 是面向專業使用者、採 anti-hype Top-N 候選呈現的 portfolio presentation projection，不得以內部辯論或未經驗證的「革命性」標籤作為內容。
+C-7e3bf3d7b6d1	DROP		DROP	HEADING_ONLY: 原文僅有 ResearchCard acceptance 章節標題，無定義內容。		
+C-f14e4c7f79f0	DROP		DROP	HEADING_ONLY: 原文僅有 Resume 章節標題，無定義內容。		
+C-ca254bef9fd0	DROP		DROP	LABEL_ONLY: 原文僅列編號名稱 ResumeConformance，無定義或機制。		
+C-86ad5e6fba75	DROP		DROP	HEADING_ONLY: 原文僅有 HPS-006／ResumeConformanceProfile 標題，無定義內容。		
+C-87b549170242	MERGE_INTO	C-d54292baad60	IOEL	duplicate of Retry / Idempotency：Retry / idempotency 與正本僅大小寫及斜線間距差異。	Retry / Idempotency	
+C-4d164f772c59	MERGE_INTO	C-f5dbc2b19728	IOEL	duplicate of Retry / Recovery：Retry / recovery 與正本僅大小寫及斜線間距差異。	Retry / Recovery	
+C-02f0b5bd4620	DROP		DROP	GENERIC_PHRASE: 僅將 retry amplification 對應到穩定性，屬泛用可靠性片語而無機制。		
+C-b7fa15590ac8	KEEP		IOEL	CORE_POLICY: 定義依錯誤類型分流的 retry policy 與禁止盲重試條件。	Retry Policy	Retry Policy 規定 parse／transport transient 錯誤可作 bounded retry，CAS conflict 須 re-read head 再重算，grounding／conflict 須取得新 observation 而不可盲重試。
+C-1809c8a11494	DROP		DROP	HEADING_ONLY: 原文僅有 retry storm 章節標題，無定義內容。		
+C-70f6940907db	KEEP		IOEL	CORE_BOUNDARY: 定義 parse 僅可重試一次、權利／安全缺口須人工審查的 retry boundary。	Retry Boundary	Retry Boundary 規定 parse 僅可重試一次，權利或安全缺口必須交由人工審查。
+C-4586e98f0bf3	DROP		DROP	INSTANCE_CONFIG: 僅為 ceiling 0、route-back none、rollback://intake 的單一政策設定列，非可重用設計概念。		
+C-3458126d1858	DROP		DROP	TABLE_HEADER_ONLY: 僅有 Retry class／Predicate／Action 欄名，無定義內容。		
+C-e14a7a2f0ccb	DROP		DROP	CONTENT_MISMATCH: definition 僅是 Producer／Consumer／Payload 通訊欄位，未定義 Retry legality。		
+C-ce5c75da3151	KEEP		IOEL	CORE_RULE: 定義僅在補齊缺漏／歧義欄位或 canonical context 改變後才可重試的規則。	Retry Rule	Retry Rule 規定僅在缺少或歧義的欄位已補齊，或 canonical context 已改變後，方可重試。
+C-89013bedc402	DROP		DROP	HEADING_ONLY: 原文僅有 DDD-DOC05-13／Retry semantics 標題，無定義內容。		
+C-d54292baad60	KEEP		IOEL	CORE_MECHANISM: 定義 metadata／probe read 可重試，但 effectful tool 不得藉 probe retry 繞過 effect fence 的界線。	Retry / Idempotency	Retry／Idempotency 規定 metadata／probe read 可重試，但 effectful tool 不得以 probe retry 繞過 effect fence。
+C-f5dbc2b19728	KEEP		IOEL	CORE_POLICY: 定義 retry/recovery 的 idempotency、stop、checkpoint、reconciliation 要求及 UNKNOWN_EFFECT_RETRY_FORBIDDEN。	Retry / Recovery	Retry／Recovery 須滿足 idempotency、stop、checkpoint、reconciliation 要求並以實際執行／reconciliation 驗證；未知效果的重試一律為 UNKNOWN_EFFECT_RETRY_FORBIDDEN。
+C-133aaa50def9	KEEP		IOEL	CORE_POLICY: 定義 retry/timeout 由 TaskProfile／RuntimePolicy 提供且須 bounded、可觀測、對副作用使用 receipt／idempotency。	Retry / Timeout	Retry／Timeout 的數值不硬編，由 TaskProfile／RuntimePolicy 提供；所有 retry 必須 bounded、可觀測、對 side effect 使用 receipt／idempotency，並禁止無限重試。
+C-aa87ce90030a	KEEP		IOEL	CORE_RULE: 定義 retryability 僅在新／修正來源到達後成立，不得靠重跑同一模型。	Retryability	Retryability 僅在取得新或修正後的來源時成立，不得以重跑同一模型作為重試依據。
+C-7d96adb6affd	KEEP		IOEL	CORE_HAZARD_RULE: 定義未知非冪等效果可能重複副作用時不得重試，須 rollback 或轉人工。	Retry 可能重複副作用	Retry 可能重複副作用是指對 unknown non-idempotent 效果重試可能造成重複副作用，因此不得重試，必須 rollback 或轉人工處理。
+C-c4072953fcd1	KEEP		CAME	CORE_GOVERNANCE: 定義 D07 為 rights／provenance 權威、D08 僅消費 IF-006 且不得自我核准的責任界線。	Rights / Provenance	Rights／Provenance 以 D07 為權威來源，D08 僅能消費 IF-006，不得自行核准。
+C-5ecdd6b4b30a	DROP		DROP	CONTENT_MISMATCH: definition 僅為 AI-Native pilot 的背景敘述，未定義風險／復原概念。		
+C-235a4b7c7331	DROP		DROP	LIST_ONLY: 僅列 identity flattening／overclaim 風險詞，無可定義機制。		
+C-46bc5220d823	MERGE_INTO	C-74007de1fb12	IOEL	duplicate of Recovery / Rollback：Rollback / recovery 與正本僅詞序與斜線間距差異。	Recovery / Rollback	
+C-29c772a538c6	DROP		DROP	TOOL_NAME: Ruff 與 type checker 為外部工具／工具類別名稱，非設計概念。		
+C-757a69db3ad7	DROP		DROP	LABEL_ONLY: 僅有 Run performance/paired attempts 條目字樣，無定義或機制。		
+C-91a4553e9e64	DROP		DROP	HEADING_ONLY: 原文僅有 RunStateProjection 章節標題，無定義內容。		
+C-d6562695d0ae	KEEP		KERNEL	CORE_DESIGN: 定義 Runtime Binding 對應 ProviderBinding／Native Adapter 的已保留設計。	Runtime Binding	Runtime Binding 是對應 ProviderBinding／Native Adapter 的執行期綁定設計，列為已保留設計。
+C-2c49f168806a	KEEP		PAVE	CORE_ANTI_PATTERN: 定義文件 pass 被誤當進化圈 pass 的 runtime overclaim 及其禁止意涵。	Runtime Overclaim	Runtime Overclaim 是將文件 pass 誤當成進化圈 pass 的過度宣稱，屬必須防止的評定偏誤。
+C-a47e323a5a9b	MERGE_INTO	C-d6562695d0ae	KERNEL	duplicate of Runtime Binding：Runtime / provider binding 為同一執行期綁定之展開變體，原文僅 DOC-16 引用。	Runtime Binding	
+C-89bcb43a2fad	KEEP		IOEL	CORE_GATE: 定義 S6 Handoff Accepted 係 Evidence Pack 被真實 reviewer／finance／policy actor 接受並進入下一階段。	S6 Handoff Accepted	S6 Handoff Accepted 是 Evidence Pack 被真實 reviewer／finance／policy actor 接受而得以進入下一階段的交接閘門。
+C-b2d54b777b6c	DROP		DROP	OFF_TOPIC_CARBON: 屬碳結果階段 S8 的 Authority 關閉條件，非核心設計概念。		
+C-10957c0dbad0	KEEP		CAME	CORE_PROVENANCE: 定義 SBOM／provenance 的 CycloneDX／SLSA 投影、原生 manifest／checksum 與仍需確認的相依屬性。	SBOM / Provenance	SBOM／Provenance 以 CycloneDX／SLSA 投影及原生 dependency manifest／checksum 表達供應鏈證據，且仍須確認 dependency identity、license 與 security。
+C-349b0d79665d	DROP		DROP	HEADING_ONLY: 僅為外部框架 SLSA 的章節標題，未定義本系統之 provenance 機制。		
+C-6833f5b3648f	KEEP		GOVERNANCE	CORE_BINDING_RULE: 定義 SPEC binding 須併同 PI12-DOC-SPEC-03 與確切適用的 AIW 條款，屬規格綁定治理。	SPEC Binding	SPEC Binding 是將規格綁定至 PI12-DOC-SPEC-03 及確切適用的 AIW-SPEC-0051、AIW-SPEC-0052 或跨情境 AIW-SPEC-0049 條款的規則。
+C-0273ebb43614	DROP		DROP	TOOL_NAME: SQLite／FTS5 為外部工具名稱；僅註記 LOCAL_INDEX_CANDIDATE、not Memory truth，非設計概念。		
+C-7dbe1979d8e8	DROP		DROP	TOOL_NAME: 僅為 SQLite FTS5 工具作為 local lexical baseline 的評估列，非核心設計概念。		
+C-01cab84d1dbb	DROP		DROP	TOOL_NAME: 僅列 SQLite＋FTS5 工具名稱，非核心設計概念。		
+C-40bdfaf53277	DROP		DROP	TOOL_NAME: 僅為 SQLite／FTS5 工具章節標題，非核心設計概念。		
+C-1110f2db23a7	KEEP		KERNEL	CORE_KERNEL_PRIMITIVE: 定義 SUBJECT_LEASE/2 在 kernel://fabric 上銜接 BP-01 policy 與 BP-03 execution 的版本化租約。	SUBJECT_LEASE/2	SUBJECT_LEASE/2 是在 kernel://fabric 上銜接 BP-01 policy 與 BP-03 execution、狀態為 ACTIVE_WITH_OWNER_REMAP 的版本化主體租約。
+C-d003f5da46f5	DROP		DROP	EXTERNAL_PRODUCT: 指特定後訓練 open-weight general agent model，非可重用設計概念。		
+C-0fc83f8e34e7	DROP		DROP	HEADING_ONLY: 僅為特定 Skills Plugin 的章節標題，無定義內容。		
+C-6016982a93e2	DROP		DROP	HEADING_ONLY: 原文僅有 Safety / recovery 章節標題，無定義內容。		
+C-a2b427de4f29	DROP		DROP	HEADING_ONLY: 原文僅有 Same-Workload Qualification 章節標題，無定義內容。		
+C-f2b496c14279	DROP		DROP	EXTERNAL_PRODUCT: 僅為 OpenUSD 的採用列，屬外部產品／垂直材料而非核心設計概念。		
+C-741341f105e2	KEEP		KERNEL	CORE_MECHANISM: 定義 ScopeBinding 作為 runtime scope resolver 的元件、生命週期與 scope leak 時 FAIL_CLOSED。	ScopeBinding	ScopeBinding 是位於 tool bridge／router 的 runtime scope resolver，生命週期由 ACTIVE_SCOPE 到 TEARDOWN，發生 scope leak 時必須 FAIL_CLOSED。
+C-696d9df6016d	DROP		DROP	VAGUE_LABEL: 僅註記 P2 真正需要的答案，無法界定 Seat 的語意或機制。		
+C-487950556ec8	DROP		DROP	ID_ONLY: 僅有 Security checker／F16-03 角色代號，無職責定義。		
+C-e67a4a834a88	KEEP		LAFE	CORE_ROLE: 定義 Security/Rights Checker 對 license／data／supply 的否決權及 product scope。	Security/Rights Checker	Security/Rights Checker 是對 license、data 與 supply 行使否決權的檢查角色，其作用範圍為 product scope。
+C-68b9ecaf7f01	KEEP		PAVE	CORE_PROHIBITION: 定義 self-accept／self-release 為禁止行為、不得冒充 Human 且應 DENY。	Self-accept/self-release	Self-accept／Self-release 指由產出者自行接受或自行發布，屬 FORBIDDEN 行為，亦不得冒充 Human，應予 DENY。
+C-85ec09fe2a2c	KEEP		LAFE	CORE_MAPPING: 定義 Semantic Cartographer 將真實 entity／state 映射為 SemanticPlaceTwin 的職能。	Semantic Cartographer	Semantic Cartographer 是將真實 entity／state 映射成 SemanticPlaceTwin 的語意映射元件。
+C-146a519be8be	DROP		DROP	HEADING_ONLY: 原文僅有 Semantic Memory 章節標題，無定義內容。		
+C-39062ac90510	KEEP		LAFE	CORE_COMPONENT: 定義 Semantic World Sidecar 承載本地世界狀態、語義表示、關係、latent prediction 與 context continuity。	Semantic World Sidecar	Semantic World Sidecar 是維護本地世界狀態、語義表示、關係、latent prediction 與 context continuity 的旁掛元件。
+C-9090170b3aa3	DROP		DROP	HEADING_ONLY: 原文僅有 Session Memory 章節標題，無定義內容。		
+C-e4116df809bd	DROP		DROP	OFF_TOPIC_FINANCE: 僅列銀行／穩定幣／代幣化存款／區塊鏈等支付結算垂直名詞。		
+C-744c241a90a2	DROP		DROP	OFF_TOPIC_FINANCE: 屬鏈上／支付結算之 receipt metadata 引用，非核心帳本收據機制。		
+C-dad51f88c103	KEEP		CAME	CORE_MECHANISM: 定義 Shared Memory 以 scoped view 與 rights 防止 cross-agent contamination。	Shared Memory	Shared Memory 是跨 agent 共享記憶的機制，須以 scoped view 與 rights 防止 cross-agent contamination。
+C-2783978a6816	KEEP		LAFE	CORE_GOVERNANCE: 定義 Shared/Fleet 分享須符合 consent、de-identification、policy 並嚴格執行 tenant／retention。	Shared/Fleet	Shared/Fleet 是跨 tenant／fleet 的共享機制，須符合 consent、de-identification 與 policy，並嚴格執行 tenant／retention 界線。
+C-a362a23987cc	DROP		DROP	HEADING_ONLY: 原文僅有 PRW-10／Skill Manifest 標題，無定義內容。		
+C-b440c6b4731a	DROP		DROP	EXTERNAL_PRODUCT: 僅註記 HyperSkill 為 RESEARCH_DONOR，未定義 skill relational memory 機制。		
+C-e5359883d8ba	KEEP		KERNEL	CORE_VALIDATOR: 定義 SkillBindingValidator 負責 Skill 接線驗證。	SkillBindingValidator	SkillBindingValidator 是負責驗證 Skill 接線是否正確的驗證器。
+C-58c7c3e7d339	DROP		DROP	HEADING_ONLY: 原文僅有 DOC14-SPEC-003／SkillManifest／CANONICAL 標題，未定義其語意。		
+C-5b5364cfc4e3	DROP		DROP	HEADING_ONLY: 原文僅有 HPS-010／SkillPromotionRecord 標題，無定義內容。		
+C-50efff1e29dc	DROP		DROP	HEADING_ONLY: 原文僅有 SocialPostingGrant 章節標題，無定義內容。		
+C-95f0a6bff3fa	DROP		DROP	HEADING_ONLY: 原文僅有 HER-LEDGER-01／Source Manifest 標題，無定義內容。		
+C-e047fb9135fb	DROP		DROP	NOISE_ROW: 僅有 YES 欄位，無任何定義內容。		
+C-56314d14dc38	DROP		DROP	HEADING_ONLY: 原文僅有 Source Binding 章節標題，無定義內容。		
+C-09bb527ee366	DROP		DROP	HEADING_ONLY: 原文僅有 SourceBindingLedger 章節標題，無定義內容。		
+C-75f30c31ad75	DROP		DROP	LABEL_ONLY: 僅有 Spec Kit projection 名稱，且 Spec Kit 屬外部工具名，未定義投影機制。		
+C-27d38aa83d7d	DROP		DROP	HEADING_ONLY: 原文僅有 Stack promotion 章節標題，無定義內容。		
+C-740bdb502363	DROP		DROP	HEADING_ONLY: 原文僅有 WF-D10-07／Stale Memory 標題，無定義內容。		
+C-ebfd334d1139	DROP		DROP	VENDOR_NAME: SuperLocalMemory 4.0 為外部記憶產品名，原文僅有標題。		
+C-8c22452e24e5	DROP		DROP	HEADING_ONLY: 原文僅有 Supply-chain provenance 章節標題，無定義內容。		
+C-36a7ad7b0be2	DROP		DROP	HEADING_ONLY: 原文僅有 OBJ-D12-SURFACEPROJECTION／SurfaceProjection 標題，無定義內容。		
+C-988dca122c91	KEEP		SPFR	CORE_PROJECTION: 定義 T2 Projection 的內容（index、chunk、embedding、KG／CodeGraph edge、summary）及其 BP-06 writer。	T2 Projection	T2 Projection 是由 BP-06 projection writer 產生、包含 index、chunk、embedding、KG／CodeGraph edge 與 summary 的投影。
+C-e2c14b856f5c	KEEP		CAME	CORE_MEMORY_TIER: 定義 T3 Memory 的五類記憶與 scoped memory writer。	T3 Memory	T3 Memory 是包含 working、episodic、semantic、procedural、shared 五類記憶的層級，由 scoped memory writer 寫入。
+C-a721d9d1dadd	DROP		DROP	OFF_TOPIC_CARBON: 屬碳權治理／流動性代幣，非核心設計概念。		
+C-0e91e2c2d5b1	DROP		DROP	OFF_TOPIC_CARBON: 僅為碳帳戶條目標籤，屬碳權垂直領域。		
+C-2a4fc02677c1	DROP		DROP	OFF_TOPIC_CARBON: 描述用戶／企業／項目／算力節點的碳狀態帳戶 NFT，屬碳權垂直領域。		
+C-a4f15e7b5cd0	DROP		DROP	OFF_TOPIC_CARBON: 僅定義碳權核心單位 TCU，屬碳權垂直領域。		
+C-f55f48f6130e	DROP		DROP	HEADING_ONLY: 僅為特定 TQAEP Campaign B 章節標題，無定義內容。		
+C-0d318bdb7034	DROP		DROP	HEADING_ONLY: 僅為 TQAEP Campaign execution 章節標題，無定義內容。		
+C-9710eacd6e77	DROP		DROP	HEADING_ONLY: 僅為 TQAEP Deployment Prompt 章節標題，無定義內容。		
+C-50b2c85049c4	DROP		DROP	HEADING_ONLY: 僅為 TQAEP Fixture / Testability 章節標題，無定義內容。		
+C-ee91735b2520	DROP		DROP	HEADING_ONLY: 僅為 TQAEP Integration Contract 章節標題，無定義內容。		

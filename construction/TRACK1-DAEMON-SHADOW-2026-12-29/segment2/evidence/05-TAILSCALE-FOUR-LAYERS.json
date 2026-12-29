@@ -1,0 +1,231 @@
+{
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "evaluation": {
+    "layer_results": {
+      "TS-L1": {},
+      "TS-L2": {},
+      "TS-L3": {},
+      "TS-L4": {
+        "checks": {
+          "evidence_fresh": true,
+          "host_header_rejected": true,
+          "loopback_alone_rejected": true,
+          "negative_empty_allowlist_rejected": true,
+          "negative_forged_header_rejected": true,
+          "negative_no_token_rejected": true,
+          "negative_non_allowlist_rejected": true,
+          "negative_wrong_token_rejected": true,
+          "positive_allowlisted_identity_and_valid_token": true,
+          "serve_injected_header_used_only": true
+        },
+        "evidence_age_minutes": 2.955e-05,
+        "layer": "TS-L4",
+        "ok": true,
+        "remaining_conditions": []
+      }
+    },
+    "ok": false,
+    "owner_actions": [
+      {
+        "class": "PC_LOGIN",
+        "reason": "BACKEND_NOSTATE",
+        "reasons": [
+          "BACKEND_NOSTATE",
+          "SELF_NOT_ONLINE",
+          "SERVE_CONFIG_MISSING"
+        ]
+      },
+      {
+        "class": "VM_APPROVAL",
+        "reason": "CONNECTOR_UNKNOWN"
+      }
+    ],
+    "remaining_conditions": [
+      "TS-L1_BACKEND_NOT_RUNNING",
+      "TS-L1_SELF_NOT_ONLINE",
+      "TS-L2_SERVE_CONFIG_MISSING",
+      "TS-L2_SERVE_TARGET_MISMATCH",
+      "TS-L2_CERT_NOT_READY",
+      "TS-L2_FUNNEL_NOT_EXPLICITLY_DISABLED",
+      "TS-L3_CHECKED_FROM_NOT_MUSE",
+      "TS-L3_URL_NOT_EXACT_MAGICDNS_STATUS",
+      "TS-L3_TLS_NOT_VERIFIED",
+      "TS-L3_HTTPS_NOT_OK",
+      "TS-L3_STATUS_CODE_NOT_200",
+      "OWNER_ACTION_REQUIRED"
+    ]
+  },
+  "fake_online_claim": false,
+  "generated_at_utc": "2026-12-29T12:45:12.528Z",
+  "honest_live_state": "NOT_ONLINE",
+  "host_authenticity_verified": false,
+  "live_serve_four_layers_all_pass": false,
+  "ok": false,
+  "owner_action_classes": [
+    "PC_LOGIN",
+    "GUI_RESTART",
+    "VM_APPROVAL"
+  ],
+  "owner_actions": [
+    {
+      "class": "PC_LOGIN",
+      "reason": "BACKEND_NOSTATE",
+      "reasons": [
+        "BACKEND_NOSTATE",
+        "SELF_NOT_ONLINE",
+        "SERVE_CONFIG_MISSING"
+      ]
+    },
+    {
+      "class": "VM_APPROVAL",
+      "reason": "CONNECTOR_UNKNOWN"
+    }
+  ],
+  "policy_ref": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK1-DAEMON-SHADOW-2026-12-29\\segment2\\config\\tailscale-policy.json",
+  "policy_serve_target": "http://127.0.0.1:18766",
+  "receipt": {
+    "auth_matrix": {
+      "additional_negatives": {
+        "host_header_without_identity": {
+          "rejected": true,
+          "status_code": 403
+        },
+        "loopback_without_identity": {
+          "rejected": true,
+          "status_code": 403
+        }
+      },
+      "claim_ceiling": "TEST_ENV_ONLY",
+      "generated_at_utc": "2026-12-29T12:45:12.523Z",
+      "host_header_rejected": true,
+      "loopback_alone_rejected": true,
+      "negatives": {
+        "empty_allowlist": {
+          "reason": "IDENTITY_ALLOWLIST_EMPTY",
+          "rejected": true,
+          "status_code": 403
+        },
+        "forged_header": {
+          "reason": "FORGED_IDENTITY_HEADER",
+          "rejected": true,
+          "status_code": 403
+        },
+        "no_token": {
+          "rejected": true,
+          "status_code": 401
+        },
+        "non_allowlist": {
+          "rejected": true,
+          "status_code": 403
+        },
+        "wrong_token": {
+          "rejected": true,
+          "status_code": 401
+        }
+      },
+      "ok": true,
+      "positives": {
+        "allowlisted_identity_and_valid_token": {
+          "accepted": true,
+          "status_code": 200
+        }
+      },
+      "raw_token_persisted": false,
+      "schema": "TRACK1-S2-AUTH-MATRIX-LIVE/1",
+      "serve_injected_header_used_only": true,
+      "token_storage": "sha256_hash_only"
+    },
+    "checked_at_utc": "2026-12-29T12:45:12.526Z",
+    "claim_ceiling": "TEST_ENV_ONLY",
+    "local_status": {
+      "AuthURL": "",
+      "BackendState": "NoState",
+      "CertDomains": null,
+      "ClientVersion": {
+        "RunningLatest": true
+      },
+      "CurrentTailnet": null,
+      "ExtraRecords": null,
+      "HaveNodeKey": true,
+      "Health": [
+        "Tailscale is starting. Please wait."
+      ],
+      "MagicDNSSuffix": "",
+      "Peer": null,
+      "Self": {
+        "Active": false,
+        "Addrs": [
+          "182.155.43.14:41641",
+          "192.168.0.1:41641"
+        ],
+        "Created": "0001-01-01T00:00:00Z",
+        "CurAddr": "",
+        "DNSName": "",
+        "ExitNode": false,
+        "ExitNodeOption": false,
+        "HostName": "DESKTOP-57EO414",
+        "ID": "",
+        "InEngine": false,
+        "InMagicSock": false,
+        "InNetworkMap": false,
+        "LastHandshake": "0001-01-01T00:00:00Z",
+        "LastSeen": "0001-01-01T00:00:00Z",
+        "LastWrite": "0001-01-01T00:00:00Z",
+        "NoFileSharingReason": "",
+        "NodeID": 0,
+        "OS": "windows",
+        "Online": false,
+        "PeerAPIURL": null,
+        "PeerRelay": "",
+        "PublicKey": "nodekey:0000000000000000000000000000000000000000000000000000000000000000",
+        "Relay": "hkg",
+        "RxBytes": 0,
+        "TaildropTarget": 0,
+        "TailscaleIPs": null,
+        "TxBytes": 0,
+        "UserID": 0
+      },
+      "TUN": true,
+      "TailscaleIPs": null,
+      "User": null,
+      "Version": "1.106.6-1-t30c547a20-g232ccd588"
+    },
+    "muse_https": {
+      "checked_at_utc": "2026-12-29T12:45:12.526Z",
+      "checked_from": "MUSE_NOT_RUN_OWNER_ACTION_REQUIRED",
+      "https_ok": false,
+      "status_code": null,
+      "tls_verified": false,
+      "url": null
+    },
+    "owner_action_required": true,
+    "owner_actions": [
+      {
+        "class": "PC_LOGIN",
+        "reason": "BACKEND_NOSTATE",
+        "reasons": [
+          "BACKEND_NOSTATE",
+          "SELF_NOT_ONLINE",
+          "SERVE_CONFIG_MISSING"
+        ]
+      },
+      {
+        "class": "VM_APPROVAL",
+        "reason": "CONNECTOR_UNKNOWN"
+      }
+    ],
+    "schema": "TRACK1-S2-TAILSCALE-FOUR-LAYER-RECEIPT/1",
+    "serve": {
+      "cert_ready": false,
+      "checked_at_utc": "2026-12-29T12:45:12.526Z",
+      "config_present": false,
+      "funnel_enabled": null,
+      "magicdns_name": null,
+      "target": null
+    },
+    "ticket_id": "TRACK1-DAEMON-S2-2026-12-29"
+  },
+  "schema": "TRACK1-S2-TAILSCALE-FOUR-LAYERS/1",
+  "serve_config_modified": false,
+  "tailscale_up_login_executed": false
+}

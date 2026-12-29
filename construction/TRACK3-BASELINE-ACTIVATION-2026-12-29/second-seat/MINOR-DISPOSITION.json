@@ -1,0 +1,37 @@
+{
+  "schema": "T3BA-SECOND-SEAT-MINOR-DISPOSITION/1",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "round": 2,
+  "verdict_file": "second-seat/round-2/VERDICT.json",
+  "verdict_sha256": "4f57ec369fb46ab3c4a044a5b9f494b542a595c2260b12d29eae521583a57f7c",
+  "blocking_count": 0,
+  "major_count": 0,
+  "minor_count": 3,
+  "dispositions": [
+    {
+      "minor_id": "m-01",
+      "finding": "TASKS/TASK_LIST T3BA-02 DONE wording could be misread as evidence PASS",
+      "disposition": "FIX_IN_FINALIZATION_DOCS",
+      "detail": "Final TASK_LIST explicitly states DONE means reconciliation performed only; activation evidence is DOWNGRADED/REDO_REQUIRED, not PASS. EXIT-GATE M02/M04 already contain no PASS wording."
+    },
+    {
+      "minor_id": "m-02",
+      "finding": "CARD25 writeback queue_request references RQ-T3BA-09 while actual Card25 row is RQ-T3BA-10",
+      "disposition": "ACCEPTED_DISCLOSED_TYPO_NO_TRUTH_IMPACT",
+      "detail": "Cross-reference typo only; actual RQ-T3BA-10 exists in REPAIR-QUEUE.tsv. Reviewed subject bytes are kept unchanged after second-seat PASS; correction queued for next governance batch."
+    },
+    {
+      "minor_id": "m-03",
+      "finding": "t3ba_07_residuals_registry.py baseline_pack_digest_recomputed uses hard-coded constant",
+      "disposition": "ACCEPTED_DISCLOSED_AUDITABILITY_ONLY",
+      "detail": "Second seat independently recomputed pack digest and it matches sha256:80472a081d961ea1f811ca2cc6c3e2aa1e59f8737e355a82b20b812dbc343a89; no false-green truth impact. Script improvement queued."
+    }
+  ],
+  "non_blocking_pending_at_review": [
+    "second-seat FINAL-VERDICT pointer / main seal / addendum seal",
+    "shared receipt closing append readback",
+    "final HANDOFF/ACCEPTANCE-CARD/EXIT-GATE status update",
+    "Owner ACCEPT/REJECT (not self-signed)"
+  ],
+  "applied_to_reviewed_subject": false
+}

@@ -1,0 +1,123 @@
+{
+  "card": "CARD25",
+  "card25_original_file_unlocated": true,
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "definition_status": "PROVISIONAL_RECONSTRUCTED_FROM_SOURCE_MINE; card25 original file not located in authorized surfaces",
+  "digest": "sha256:072ae900e621da7ce5f9cf63220ae0986e95eebbf99eca5a693fe9e2b565cd59",
+  "generated_at_utc": "2026-12-29T14:38:59Z",
+  "queue_request": "RQ-T3BA-09: Owner/card25 owner provide original card25 material to replace provisional interpretation.",
+  "schema": "T3BA-CARD25-FOUR-SOURCE-WRITEBACK/1",
+  "source_definition_evidence": "source mine document GPTs_GENIEMAKER_開發討論-11_「四源三角色、雙鏈閉環」抽取方案.md (read-only); four sources = SDLC_PRW_v2.0 DOC-00~16, AI產品經理_合冊, SRU_OROCHI_合冊, AI_Coding_v3.0",
+  "sources": [
+    {
+      "baseline_pack_digest": "sha256:80472a081d961ea1f811ca2cc6c3e2aa1e59f8737e355a82b20b812dbc343a89",
+      "baseline_v11_mapped": {
+        "count": 0,
+        "sample": []
+      },
+      "baseline_version_ref": "baseline-v1.1",
+      "citation_format": "WO-CITATION-V1 (concept_id + locator + version digest)",
+      "evidence_ref": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK3-BASELINE-ACTIVATION-2026-12-29\\evidence\\truth-layer-audit\\306-source-anchor-audit.json",
+      "mapped_concept_id": null,
+      "mapped_locator": null,
+      "name": "SDLC_PRW_v2.0 DOC-00~16",
+      "owner": "Track3 governance / source extraction owner",
+      "role": "需求到規格到交付流程",
+      "rollback_ref": "sha256:80472a081d961ea1f811ca2cc6c3e2aa1e59f8737e355a82b20b812dbc343a89",
+      "source_anchor": "source mine SWOF／GENIE ... SDLC_PRW_v2.0 合冊/DOC-00~16",
+      "source_id": "SRC-01",
+      "status": "UNKNOWN"
+    },
+    {
+      "baseline_pack_digest": "sha256:80472a081d961ea1f811ca2cc6c3e2aa1e59f8737e355a82b20b812dbc343a89",
+      "baseline_v11_mapped": {
+        "count": 1,
+        "sample": [
+          "C11-2be6a789060c"
+        ]
+      },
+      "baseline_version_ref": "baseline-v1.1",
+      "citation_format": "WO-CITATION-V1 (concept_id + locator + version digest)",
+      "evidence_ref": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK3-BASELINE-ACTIVATION-2026-12-29\\evidence\\truth-layer-audit\\306-source-anchor-audit.json",
+      "mapped_concept_id": "C11-2be6a789060c",
+      "mapped_locator": null,
+      "name": "AI產品經理_合冊",
+      "owner": "Track3 governance / source extraction owner",
+      "role": "產品價值、任務切片、HITL、Agent 產品規格",
+      "rollback_ref": "sha256:80472a081d961ea1f811ca2cc6c3e2aa1e59f8737e355a82b20b812dbc343a89",
+      "source_anchor": "source mine SWOF／GENIE ... AI產品經理_合冊",
+      "source_id": "SRC-02",
+      "status": "PARTIAL"
+    },
+    {
+      "baseline_pack_digest": "sha256:80472a081d961ea1f811ca2cc6c3e2aa1e59f8737e355a82b20b812dbc343a89",
+      "baseline_v11_mapped": {
+        "count": 6,
+        "sample": [
+          "C11-5d2720ce52e3",
+          "C11-4e46a3b75148",
+          "C11-077e849f0206",
+          "C11-022800e65ecc",
+          "C11-21a23e0dcd7d",
+          "C11-36627b86013c"
+        ]
+      },
+      "baseline_version_ref": "baseline-v1.1",
+      "citation_format": "WO-CITATION-V1 (concept_id + locator + version digest)",
+      "evidence_ref": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK3-BASELINE-ACTIVATION-2026-12-29\\evidence\\truth-layer-audit\\306-source-anchor-audit.json",
+      "mapped_concept_id": "C11-5d2720ce52e3",
+      "mapped_locator": null,
+      "name": "SRU_OROCHI_合冊",
+      "owner": "Track3 governance / source extraction owner",
+      "role": "施工工廠、Repo Harness、隔離執行、diff/test/evidence/rollback",
+      "rollback_ref": "sha256:80472a081d961ea1f811ca2cc6c3e2aa1e59f8737e355a82b20b812dbc343a89",
+      "source_anchor": "source mine SWOF／GENIE ... SRU_OROCHI_合冊",
+      "source_id": "SRC-03",
+      "status": "PARTIAL"
+    },
+    {
+      "baseline_pack_digest": "sha256:80472a081d961ea1f811ca2cc6c3e2aa1e59f8737e355a82b20b812dbc343a89",
+      "baseline_v11_mapped": {
+        "count": 0,
+        "sample": []
+      },
+      "baseline_version_ref": "baseline-v1.1",
+      "citation_format": "WO-CITATION-V1 (concept_id + locator + version digest)",
+      "evidence_ref": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK3-BASELINE-ACTIVATION-2026-12-29\\evidence\\truth-layer-audit\\306-source-anchor-audit.json",
+      "mapped_concept_id": null,
+      "mapped_locator": null,
+      "name": "AI_Coding_v3.0",
+      "owner": "Track3 governance / source extraction owner",
+      "role": "AI Coding SDLC、Prompt/Context/Instruction、工具使用、測試/Review/DevOps/Experiment Factory 補強源",
+      "rollback_ref": "sha256:80472a081d961ea1f811ca2cc6c3e2aa1e59f8737e355a82b20b812dbc343a89",
+      "source_anchor": "source mine SWOF／GENIE ... AI_Coding_v3.0",
+      "source_id": "SRC-04",
+      "status": "UNKNOWN"
+    }
+  ],
+  "writeback_shape": {
+    "citation_rule": "WO-CITATION-V1: baseline_version + version_digest + concept_id + locator + claim_ceiling",
+    "required_fields": [
+      "source_id",
+      "name",
+      "role",
+      "source_anchor",
+      "baseline_version_ref",
+      "baseline_pack_digest",
+      "mapped_concept_id",
+      "mapped_locator",
+      "citation_format",
+      "status",
+      "owner",
+      "evidence_ref",
+      "rollback_ref"
+    ],
+    "status_values": [
+      "MAPPED",
+      "PARTIAL",
+      "UNMAPPED",
+      "UNKNOWN",
+      "REJECTED"
+    ]
+  }
+}

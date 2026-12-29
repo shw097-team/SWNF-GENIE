@@ -1,0 +1,21 @@
+{
+  "approach": "execute live snapshot evaluator with actual source files",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "decision_id": "D-E90F10E846CE88D7",
+  "detail": {
+    "clean_real_during_soak": 0,
+    "complete": false,
+    "elapsed_hours": 7.5289,
+    "expiry_reevaluation_pass": false,
+    "guardrail_triggers_during_soak": 0,
+    "soak_origin_filter": "REAL only; SYNTHETIC/DRILL/FAKE_BAD excluded by origin"
+  },
+  "digest": "sha256:1bdbf5e9f72a71b79c1b91d7937c4307e760032c05755e7ac66b998a9cd56328",
+  "generated_at_utc": "2026-12-29T13:17:20Z",
+  "guardrail_id": "C5-A07",
+  "kind": "natural",
+  "mode_after": "CANARY",
+  "observed": "fail",
+  "ok": true,
+  "schema": "CARD5_ROW_NATURAL/1"
+}

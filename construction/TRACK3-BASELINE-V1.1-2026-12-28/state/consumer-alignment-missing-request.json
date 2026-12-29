@@ -1,0 +1,17 @@
+{
+  "schema": "SWNF-T3-V11-ALIGNMENT-INDEPENDENT-REVIEW-REQUEST/1",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "instructions": "Judge whether this concept semantically belongs to target contract from definition only. Return judgments with sample_id, aligns, rationale.",
+  "rows": [
+    {
+      "sample_id": "CSA-4f75c30205d51d",
+      "target_type": "contract",
+      "target": "CAME",
+      "concept_id": "C11-4ddc38c258d1",
+      "canonical_name": "PatternClusterCandidate",
+      "definition": "PatternClusterCandidate 經 evolution analyzer 與 replay evaluator 評估,狀態由 CANDIDATE 轉為 MECHANISM_CHECKED 或 REJECTED;缺乏足夠獨立案例時不得形成 recipe。",
+      "category": "CAME",
+      "closed_loop_path": "意圖→意圖卡→見證/NO_DEAL→派工邊(Grant∩lease)→入帳四態(ERC)→接受/拒絕"
+    }
+  ]
+}

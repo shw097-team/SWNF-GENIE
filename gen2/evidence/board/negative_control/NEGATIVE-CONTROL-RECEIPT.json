@@ -1,0 +1,12 @@
+{
+  "receipt_type": "NegativeControlReceipt/1",
+  "mode": "disable-guard",
+  "disabled_guard": "F01",
+  "suite_exit_code": 1,
+  "leaks": 1,
+  "leaked_ids": [
+    "F01"
+  ],
+  "caught_as_fail": true,
+  "raw_sha256": "747b4c0919029430e196dc36c6c23a07eff6e1903bdc06c207f01ef5655389db"
+}

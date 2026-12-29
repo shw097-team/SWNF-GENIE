@@ -1,0 +1,69 @@
+{
+  "lane": "A06",
+  "chunks": [
+    {
+      "chunk_id": "A06",
+      "line_start": 11001,
+      "line_end": 12759,
+      "read_windows": [
+        "11001-11400",
+        "11401-11800",
+        "11801-12200",
+        "12201-12600",
+        "12601-12759"
+      ],
+      "status": "DONE"
+    }
+  ],
+  "claims": 48,
+  "quote_validation": {
+    "checked": 48,
+    "passed": 48,
+    "failed": 0,
+    "max_quote_chars": 121,
+    "all_quotes_within_line_span": true
+  },
+  "notes": "A06 完整唯讀 11001-12759，共 48 筆高資訊 claim。內容為 2026-12-26 CMITP 候選施工方案與其外部技術研究限制；已將 MAKER 薄編譯／舊 H&C 自舉路線及 Hermes 立即並列首發宿主序標 OVERTURNED，保留原生優先、真實呼叫面驗收、單一來源／單一寫入、來源完整性、能力不虛構等控制面與來源原則。所有 quote 均以 Python 先驗證為指定行段逐字子串且 ≤180 字元，通過後才寫檔。",
+  "claim_type_counts": {
+    "BOUNDARY": 3,
+    "CAPABILITY": 1,
+    "GOAL": 2,
+    "GOVERNANCE": 11,
+    "METRIC": 5,
+    "PAIN": 1,
+    "POSITION": 4,
+    "REQUIREMENT": 10,
+    "TECH": 8,
+    "USER": 1,
+    "UX": 1,
+    "WORKFLOW": 1
+  },
+  "legal_position_counts": {
+    "CURRENT": 45,
+    "OVERTURNED": 3
+  },
+  "intent_landing_counts": {
+    "AMBP_CLAUSE": 45,
+    "EXPLICIT_DISCARD": 3
+  },
+  "dimension_counts": {
+    "功能": 4,
+    "原始意圖": 1,
+    "技術選型": 9,
+    "用戶現況": 1,
+    "目標": 3,
+    "能力": 2,
+    "要求": 24,
+    "設計升級原意": 3,
+    "需求痛點": 1
+  },
+  "gaps": [
+    "本 lane 無「真多人格」「ARTIFICIAL opt-in」「單一 GENIE 總管」明文；僅有 OWNER sole authority、CMITP 無 Planner、單一寫入者等相鄰單一權威原則，不能冒充人格／總管條款。",
+    "本 lane 無 18:23/18:24 Owner 更正原文，也無 MAKER 全自動工廠、領域 GENIE、60 歲阿伯語音開網路商城等表述；薄編譯與 H&C 自舉僅能作被外部裁決推翻的前身來源。",
+    "本 lane 無 VT-11~15、封閉生成／fuzz、AMBP-FULL C-19 LAFE 額度帳、資源配額分工、AES 佇列列 ID 等文字。",
+    "DSH 僅出現為靜態模型目錄反方證據，並非已選宿主；Hermes 只為 A06 候選並列宿主，現行宿主序 Muse 初期 L1／Hermes 後續軌由外部裁決處理。",
+    "本 lane 無外部輪子實際採用統計、arXiv／影片／KOL／OSS 採用數據；原文僅明言證據不足、不能宣稱全面覆蓋、不追近期熱門。",
+    "「No Quota Evasion」是供應商限制合规，不是資源配額分工；不得據此解讀現行無配額政策被改寫。",
+    "A06 全部為 2026-12-26 候選設計（DRAFT/LIMITED/NOT_RUN/NOT_RELEASED），非 Owner 核定或已實作驗收；本段設計所列 35 REQ/40 AC/22 WO/7 Wave 均明列未經 Owner 正式核定。"
+  ]
+}

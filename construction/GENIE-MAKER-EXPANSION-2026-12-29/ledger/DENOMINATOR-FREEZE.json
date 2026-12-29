@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "kind": "GENIE_MAKER_EXPANSION_DENOMINATOR_FREEZE",
+  "status": "CANDIDATE_FREEZE_FULLY_RECHECKED_SECOND_SEAT_0_PENDING_OWNER_ACCEPTANCE",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "source_queue": "C:\\Projects\\Agent_Workspace\\AES_Workspace\\CARD21-B-LEDGER-2026-12-29\\queues\\MAKER-INPUT-QUEUE.tsv",
+  "freeze_basis": [
+    "CARD21-B-LEDGER-2026-12-29/CLOSEOUT-REPORT.md（66 active + 1 withdrawn）",
+    "baseline/NINE-DIM-BASELINE-v1.json（50 entries, 9/9 dimensions; digest rechecked）",
+    "evidence/FULL-RECHECK.json（full claim-ledger re-reconciliation）"
+  ],
+  "counts": {
+    "carrier_rows_total": 67,
+    "carrier_active_66": 66,
+    "carrier_withdrawn": 1,
+    "vt_11_15": 5,
+    "closed_generation_and_fuzz": 2,
+    "active_denominator_73": 73,
+    "full_queue_classification": {
+      "SUBSTANTIVE": 29,
+      "WITHDRAWN_TO_RESIDUAL": 1,
+      "WRITE_OFF": 37
+    },
+    "active_queue_classification": {
+      "SUBSTANTIVE": 29,
+      "WRITE_OFF": 37
+    },
+    "batch_counts": {
+      "BATCH-1": 55,
+      "BATCH-3": 13,
+      "BATCH-2": 5
+    },
+    "expiry_counts_queue_all": {
+      "2027-01-15": 12,
+      "2027-01-31": 55
+    },
+    "expiry_counts_queue_active": {
+      "2027-01-15": 12,
+      "2027-01-31": 54
+    },
+    "orphan_rows": 0
+  },
+  "dedup_note": "封閉生成 C21-EXTRA-CG-01 與 fuzz C21-EXTRA-FZ-01 彼此不同；VT-11..15 為五件不同驗收形狀；與 queue 同義列以 cluster 合併施工，不重複計分母。",
+  "not_in_denominator": [
+    "資料庫 SWNF／GENIE MAKER 鏡像（明文排除）",
+    "C21-MK-003 withdrawn（外計至 residual，不列 66 active）",
+    "reverse gaps RGP-01..18（下一批佇列，不塞入本批）",
+    "卡44總管看板能力（既有在建資產；外部消費依賴，不入 73 分母）",
+    "MAKER 九維查核門能力 D-17（AMBP 條款、非佇列列、不入 73；若二席判實質新施工，下一批呈請）"
+  ],
+  "recheck": {
+    "status": "PASS",
+    "baseline_digest": "6f96df472a1e6f3a62970711174c1def65782ee2f9f66ddff42784b622dd1240",
+    "claim_ledger_digest": "1f7c62bdd241cf59d02c790a537d981b702bac91b455d9b8462e230a424a2b2c",
+    "row_adjudication_digest": "643f89361c878e0b1867430b309f6e054a54cc4cafed20ade734af18bd3b4620",
+    "delta_digest": "b838bb913d00905e1dfa4ba359dd70250136037fa73c2d12df57ef48b2d44a25",
+    "reference_table_digest": "8b973b257522eb3573bf59e4d320ae8bc37d186163ef6f6c14a4fe6164f6f4d4",
+    "claim_quote_fail": 0,
+    "orphan_rows": 0,
+    "spotcheck_sample": 100,
+    "spotcheck_all_pass": true,
+    "reference_gate_ok": true,
+    "second_seat_final_required": false
+  }
+}

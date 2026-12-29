@@ -1,0 +1,14 @@
+{
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "created_at_utc": "2026-12-29T10:35:20Z",
+  "full_enforce_enabled": false,
+  "history": [],
+  "last_reason": "INITIALIZED",
+  "mode": "CANARY",
+  "oscillation_limit": 2,
+  "recovery_events_24h": [],
+  "schema": "CARD5_FULL_ENFORCE_STATE_MACHINE/1",
+  "ticket_id": "CARD5-GUARDRAIL-BINDING-2026-12-29-01",
+  "transition_count": 0,
+  "updated_at_utc": "2026-12-29T10:35:20Z"
+}

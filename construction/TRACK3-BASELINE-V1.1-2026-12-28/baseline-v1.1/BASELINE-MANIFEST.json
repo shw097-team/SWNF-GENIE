@@ -1,0 +1,105 @@
+{
+  "schema": "SWNF-TRACK3-BASELINE-MANIFEST/1.1",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "baseline_version": "baseline-v1.1",
+  "version_tag": "2026-12-28.v1.1-r1",
+  "status": "TECHNICAL_PASS_AWAITING_OWNER_ACCEPTANCE",
+  "candidate": false,
+  "freeze_state": "FROZEN_PENDING_OWNER_ACCEPTANCE",
+  "owner_acceptance": "PENDING_OWNER",
+  "generated_at_utc": "2026-12-29T00:29:13Z",
+  "legacy_baseline": "baseline-v1",
+  "legacy_pack_digest": "sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5",
+  "pack_digest": "sha256:80472a081d961ea1f811ca2cc6c3e2aa1e59f8737e355a82b20b812dbc343a89",
+  "file_count": 17,
+  "bytes_total": 27828147,
+  "files": [
+    {
+      "path": "BASELINE-V1.1.md",
+      "sha256": "9a3a388113adaa6e6f1e89d70eb4ad3bb6518a9575a887426c434bb3ffec634c",
+      "bytes": 155013
+    },
+    {
+      "path": "concept-aliases-v1.1.tsv",
+      "sha256": "9d1df313c158b8583cec8aed1b34aeda4ca9f13a6037f8cb97c3a4af0bfdba97",
+      "bytes": 12764
+    },
+    {
+      "path": "concept-map-v1-to-v1.1.tsv",
+      "sha256": "c1a208504fd07ae43e5a3de83e1b40e540d430ad9a3de4edde54d7e163a38546",
+      "bytes": 27146172
+    },
+    {
+      "path": "concept-registry-v1.1.tsv",
+      "sha256": "4bea6873aa4870ab9f5867581de646386a95cc99acd6c8fd446a861d903d8a9a",
+      "bytes": 276572
+    },
+    {
+      "path": "conflict-regression-v1.1.json",
+      "sha256": "e6ca95538a11ec668e40806596ef8b5dae0ec7b3191104fb95d89d638cba1944",
+      "bytes": 30767
+    },
+    {
+      "path": "conflict-regression-v1.1.tsv",
+      "sha256": "6419e68029b2c92418a31f7372a3492e7575d6f342eb5fab228cdc08ea1b3cc8",
+      "bytes": 7287
+    },
+    {
+      "path": "conflicts-v1.1.tsv",
+      "sha256": "bcea88785c17d912b7f8082bb132de560e8ddf1a7dcafcb7f1be0216f641ba42",
+      "bytes": 9605
+    },
+    {
+      "path": "contract-mapping-v1.1.tsv",
+      "sha256": "4c07e1319a06f8a9cfb5e6bd57efd8373e4a221113739e995acefcac2e2d360e",
+      "bytes": 9199
+    },
+    {
+      "path": "contract-matrix-v1.1.tsv",
+      "sha256": "8e3ccf89b003b96c5bf7490524b7e73c995544d4b4fe0c3667047b80dde1315a",
+      "bytes": 22970
+    },
+    {
+      "path": "D-selfchecks-v1.1.json",
+      "sha256": "825d01869f21ca9fae6c5d8083c82d7ba99c076af50dc69baf0001d09541b060",
+      "bytes": 1552
+    },
+    {
+      "path": "denominator-freeze-v1.1.json",
+      "sha256": "3eaef2d59cc30f4b6d0f76040f9575d724d2e51317b2bde44d138725861ba11d",
+      "bytes": 1484
+    },
+    {
+      "path": "interface-contract-v1.1.json",
+      "sha256": "a65c4b5f02308ca83444adb8f5b4ecd0c93b4b5bf5321b30ea80a38104af2a26",
+      "bytes": 4513
+    },
+    {
+      "path": "ledger-semantics-v1.1.json",
+      "sha256": "2ed4287b88def4e0c46b32b849e21c1420025ea4819050adb27136d62e3b58ff",
+      "bytes": 2074
+    },
+    {
+      "path": "provenance-v1.1.json",
+      "sha256": "bc3cdbc73236df841316be8d6dfe2df3fe523a271a0798a6dbfd571d6c608ef7",
+      "bytes": 4810
+    },
+    {
+      "path": "semantic-conversions-v1.1.tsv",
+      "sha256": "67f1e351ca934d460d8ed53185bcebd4dc790295ead27f0f904177d83d9a63c2",
+      "bytes": 62347
+    },
+    {
+      "path": "threshold-table-v1.1.tsv",
+      "sha256": "253acd0b390c8d8ee01a0b9c828fcdb19689fa1e99cf4c329f6545c4d4974893",
+      "bytes": 4709
+    },
+    {
+      "path": "traceability-matrix-v1.1.tsv",
+      "sha256": "e54f88abf09cfc04caedb27e04558cb0ce4e80fab36015c3f7d94a222beda7e5",
+      "bytes": 76309
+    }
+  ],
+  "digest_scope": "all files in baseline-v1.1 except BASELINE-MANIFEST.json, PACK-DIGEST.json, VERSION.json",
+  "immutability": "additive only; old baseline-v1 bytes unchanged"
+}

@@ -1,0 +1,8 @@
+{
+  "bell_lines": [
+    "{\"bell\":\"DEAD_MAN_OR_FAIL_CLOSED_BELL\",\"detail\":{\"rollback_id\":\"RB-D3E914B3B985CCBE\",\"to_mode\":\"SHADOW\",\"trigger_ids\":[\"C5-G09\"]},\"kind\":\"CARD5_AUTO_ROLLBACK_REPORT_ONLY\",\"timestamp_utc\":\"2026-12-29T12:23:41Z\"}"
+  ],
+  "captured_at_utc": "2026-12-29T12:23:41Z",
+  "schema": "CARD5_KILL_WATCHER_BELL_WITNESS/1",
+  "source": "isolated FULL runtime rollback after killed drill heartbeat"
+}

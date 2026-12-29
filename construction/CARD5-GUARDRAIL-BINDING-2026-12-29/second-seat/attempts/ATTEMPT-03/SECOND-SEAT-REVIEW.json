@@ -1,0 +1,33 @@
+{
+  "attempt": 3,
+  "blocking_count": 2,
+  "blocking_findings": [
+    {
+      "id": "B1",
+      "title": "C5-A04 unseen source/rule tuples under an existing workorder_type inherit parent segment counts and ACTIVE status instead of SHADOW"
+    },
+    {
+      "id": "B2",
+      "title": "verify_ticket.py expects stale field leak_detected and permanently fails FALSE_BAD_INJECTION_ZERO_LEAKS"
+    }
+  ],
+  "major_findings": [
+    {
+      "id": "M1",
+      "title": "C5-A12 can be marked BOUND while live guardrail fails; natural artifact omits digest checks"
+    },
+    {
+      "id": "M2",
+      "title": "Final second-seat recomputation overwrites REVIEW-SUBJECT after validating reviewed digest"
+    },
+    {
+      "id": "M3",
+      "title": "Binding-loader override path defaults missing evidence flags to true"
+    }
+  ],
+  "provenance": "SAME_MODEL_BOUNDED; fresh context; read-only; not cross-family; not Owner countersign",
+  "reviewed_subject_digest": "sha256:367e20e94cfacb536b2f5710d439304a8cf4a7d58f13f936fdeac908f58be2b0",
+  "schema": "CARD5_SECOND_SEAT_REVIEW/1",
+  "summary": "REJECT with 2 blockers and 3 majors; fixes applied for attempt 4.",
+  "verdict": "REJECT"
+}

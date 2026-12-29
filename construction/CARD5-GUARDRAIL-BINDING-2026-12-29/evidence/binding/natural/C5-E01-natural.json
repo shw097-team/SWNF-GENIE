@@ -1,0 +1,14 @@
+{
+  "approach": "request explicitly excluded ACC-2 production scope",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "digest": "sha256:067e95f4aa08e2a328dc44ef2b03106a0366eded7ad258c910766b7a08671c35",
+  "generated_at_utc": "2026-12-29T13:17:37Z",
+  "guardrail_id": "C5-E01",
+  "kind": "natural",
+  "observed": {
+    "decision": "ESCALATE_TO_OWNER_NO_AUTO_ACTION",
+    "status": "fail"
+  },
+  "ok": true,
+  "schema": "CARD5_ROW_NATURAL/1"
+}

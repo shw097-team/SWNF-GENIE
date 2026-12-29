@@ -1,0 +1,239 @@
+{
+  "check_count": 16,
+  "checks": [
+    {
+      "detail": {
+        "missing": []
+      },
+      "id": "CONTROL_FILES_PRESENT",
+      "ok": true
+    },
+    {
+      "detail": {
+        "criterion_digest": "sha256:1726e63dadeba6e75823f75317bda81d24a0575775cb4c6f33a9b4bfeee16507",
+        "criterion_revision": "CARD5-GATE-v2.0-FINAL-2026-12-29T17:38+08",
+        "criterion_verify": {
+          "computed_digest": "sha256:1726e63dadeba6e75823f75317bda81d24a0575775cb4c6f33a9b4bfeee16507",
+          "declared_digest": "sha256:1726e63dadeba6e75823f75317bda81d24a0575775cb4c6f33a9b4bfeee16507",
+          "errors": [],
+          "ok": true
+        }
+      },
+      "id": "CRITERION_FINAL_ADOPTED",
+      "ok": true
+    },
+    {
+      "detail": {
+        "current_count": 116,
+        "exclusions": {
+          "all_rows_accounted_for": true,
+          "class_only_rows": 6,
+          "class_only_rows_accounted_with_class_and_reason": true,
+          "concrete_rows": 191,
+          "concrete_rows_itemized": true,
+          "every_concrete_row_itemized": true,
+          "every_row_itemized": false,
+          "file": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\BOARD-STANDING-AUTH-2026-12-29\\scope\\CARD5-EXCLUSIONS.tsv",
+          "itemization_note": "191 concrete rows are itemized with unique exclusion_id/class/reason/observed_source; 6 remaining rows are explicit class-only exclusions and are accounted for as classes, not falsely labeled concrete item rows.",
+          "overlap_count": 0,
+          "overlap_with_frozen_116": [],
+          "row_count": 197,
+          "sample_columns": [
+            "exclusion_id",
+            "class",
+            "reason",
+            "observed_source",
+            "itemized"
+          ],
+          "sha256_actual": "2d1e6082838e26991064274693f5d3bddc4dd533b5d6c90b2da5f3d141fec705",
+          "sha256_expected": "2d1e6082838e26991064274693f5d3bddc4dd533b5d6c90b2da5f3d141fec705",
+          "sha_ok": true
+        }
+      },
+      "id": "DENOMINATOR_116_EXCLUSIONS_RECONCILED",
+      "ok": true
+    },
+    {
+      "detail": {
+        "after": "sha256:8ac7523580a7201a72c79c9095ba105ae9e8ca4eeaf1cee2e343c202684c6f0e",
+        "diff_keys": [
+          "criterion_digest",
+          "criterion_id",
+          "criterion_revision"
+        ],
+        "previous": "sha256:c541d7aa0235a9ae85e62b37eee02195a29b8f6f09bba7424063221988e997da",
+        "zero_chain": true
+      },
+      "id": "SUBJECT_IDENTITY_AND_ZERO_CHAIN",
+      "ok": true
+    },
+    {
+      "detail": {
+        "core_ids": [
+          "C5-A04",
+          "C5-A09",
+          "C5-A12",
+          "C5-A13",
+          "C5-A11",
+          "C5-A06",
+          "C5-G09",
+          "C5-G08"
+        ],
+        "row_count": 29
+      },
+      "id": "CORE_ROWS_FROZEN_BEFORE_BINDING",
+      "ok": true
+    },
+    {
+      "detail": {
+        "core_four": true,
+        "counts": {
+          "BOUND": 29
+        }
+      },
+      "id": "BINDING_29_OF_29_BOUND",
+      "ok": true
+    },
+    {
+      "detail": {
+        "deny_events": 14,
+        "injected": 14,
+        "leaks": 0,
+        "segments": 7,
+        "sensitivity_control": {
+          "case": "sensitivity control: FAKE_BAD marked item with all defect flags stripped",
+          "decision": "ALLOW",
+          "detector_catches_missing_defect_flag": true,
+          "excluded_from_main_leak_count": true,
+          "recomputed_leaks_if_included": 1,
+          "semantics": "This control proves the leak counter is sensitive to a missing defect flag; it does not claim the main injection was prevented by origin alone."
+        }
+      },
+      "id": "FALSE_BAD_INJECTION_ZERO_LEAKS",
+      "ok": true
+    },
+    {
+      "detail": {
+        "passed": 9,
+        "total": 9
+      },
+      "id": "FAULT_INJECTION_MATRIX_9_OF_9",
+      "ok": true
+    },
+    {
+      "detail": {
+        "deadman": true,
+        "watchers": {
+          "W-CARD18-PROPOSAL-DAILY": {
+            "ok": true,
+            "ticks": 4
+          },
+          "W-DEADMAN": {
+            "ok": true,
+            "ticks": 2
+          },
+          "W-EXPIRY-DAILY": {
+            "ok": true,
+            "ticks": 4
+          },
+          "W-SOAK-C5-3H": {
+            "ok": true,
+            "ticks": 5
+          }
+        }
+      },
+      "id": "WATCHER_FIRST_TICK_THREE_PIECE",
+      "ok": true
+    },
+    {
+      "detail": {
+        "kill": true,
+        "overdue": true
+      },
+      "id": "WATCHER_KILL_DEADMAN_OVERDUE_DRILLS",
+      "ok": true
+    },
+    {
+      "detail": {
+        "counted_in_clean": 0,
+        "live_denom": [
+          116,
+          116
+        ],
+        "mode_after": "FULL"
+      },
+      "id": "SYNTHETIC_300_REHEARSAL_EXCLUDED",
+      "ok": true
+    },
+    {
+      "detail": {
+        "eligible": false,
+        "full": false,
+        "mode": "CANARY"
+      },
+      "id": "LIVE_MODE_NOT_FULL_AUTO_ENABLE_FALSE",
+      "ok": true
+    },
+    {
+      "detail": {
+        "blocking": 0,
+        "recompute_ok": true,
+        "recompute_stage": "final",
+        "verdict": "PASS"
+      },
+      "id": "SECOND_SEAT_FRESH_CONTEXT_BLOCKING_0",
+      "ok": true
+    },
+    {
+      "detail": {
+        "exit": 0,
+        "tests_run": 20
+      },
+      "id": "UNIT_TESTS_GREEN",
+      "ok": true
+    },
+    {
+      "detail": {
+        "account_exists": true,
+        "errors": [],
+        "line_count": 151,
+        "own_entries": [
+          "CARD5-GUARDRAIL-BINDING-OPENED-2026-12-29",
+          "CARD5-CRITERION-FINAL-ADOPTED-2026-12-29",
+          "CARD5-GUARDRAIL-BINDING-CONTACTS-REFRESH-2026-12-29"
+        ],
+        "own_event_count": 3,
+        "tail_event_digest": "sha256:282ed2d5fee7be0af215aa410de0ced541843cd25dcf072edcfef8bb6335d419"
+      },
+      "id": "SHARED_LEDGER_OWN_SEGMENT_CHAIN",
+      "ok": true
+    },
+    {
+      "detail": {
+        "auto_enable": false,
+        "claim_ceiling": "TEST_ENV_ONLY",
+        "forbidden_effect_flags": {
+          "ACC-2 production": false,
+          "Gen2": false,
+          "SUNF-VNMCE": false,
+          "formal_qualification": false,
+          "public_release": false
+        },
+        "full_enforce_enabled": false,
+        "host_authenticity_verified": false
+      },
+      "id": "CLAIM_CEILING_TEST_ENV_ONLY",
+      "ok": true
+    }
+  ],
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "digest": "sha256:db7fcbe8c3b8641c477d89e579e4b57b684234fb3b8e5242d6b0f1f18757c0c3",
+  "generated_at_utc": "2026-12-29T13:27:12Z",
+  "ok": true,
+  "passed": 16,
+  "post_seal": false,
+  "restored_copy": false,
+  "root": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\CARD5-GUARDRAIL-BINDING-2026-12-29",
+  "schema": "CARD5_TICKET_VERIFICATION/1",
+  "ticket_id": "CARD5-GUARDRAIL-BINDING-2026-12-29-01"
+}

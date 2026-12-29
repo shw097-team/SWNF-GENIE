@@ -1,0 +1,21 @@
+{
+  "files_checked": 197,
+  "mismatches": [],
+  "mismatch_count": 0,
+  "bytes_checked": 91280249,
+  "seal_digest_recomputed": "sha256:7aa2217438b740c5390271a69c65923e08864e0d43f69e5e82b3eba1bbd830c8",
+  "seal_digest_ok": true,
+  "pack_digest_recomputed": "sha256:80472a081d961ea1f811ca2cc6c3e2aa1e59f8737e355a82b20b812dbc343a89",
+  "pack_digest_recorded": "sha256:80472a081d961ea1f811ca2cc6c3e2aa1e59f8737e355a82b20b812dbc343a89",
+  "pack_digest_ok": true,
+  "ok": true,
+  "schema": "SWNF-T3-V11-RESTORE-DRILL/1",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "generated_at_utc": "2026-12-29T00:53:22Z",
+  "rto_seconds": 0.611,
+  "registry_rows": 306,
+  "concept_map_rows": 173554,
+  "conflict_rows": 21,
+  "threshold_rows": 18,
+  "traceability_rows": 347
+}

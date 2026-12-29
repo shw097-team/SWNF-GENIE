@@ -1,0 +1,436 @@
+{
+  "schema_version": 1,
+  "kind": "RootDiscoverySnapshot",
+  "at": "2026-12-29T12:45:52.700444+00:00",
+  "scope_id": "GENIE-MAKER-EXPANSION-2026-12-29-READONLY-MINE",
+  "query": "配額",
+  "roots": [
+    {
+      "root_id": "genie-maker-source",
+      "family": "knowledge",
+      "owner": "owner-authorized",
+      "scope": "GENIE MAKER canonical original mine, read-only",
+      "evidence_ref": "Owner-2026-12-29-expansion-ticket",
+      "kind": "directory",
+      "enabled": true,
+      "authorized": true,
+      "query": "配額",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 30,
+      "locators": [
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-source",
+          "family": "knowledge",
+          "path": "GENIE MAKER x AES_討論-1.md",
+          "line": 5035,
+          "column": 29
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-source",
+          "family": "knowledge",
+          "path": "GENIE MAKER x AES_討論-1.md",
+          "line": 5109,
+          "column": 33
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-source",
+          "family": "knowledge",
+          "path": "GENIE MAKER x AES_討論-1.md",
+          "line": 5333,
+          "column": 20
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-source",
+          "family": "knowledge",
+          "path": "GENIE MAKER x AES_討論-1.md",
+          "line": 5342,
+          "column": 29
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-source",
+          "family": "knowledge",
+          "path": "GENIE MAKER x AES_討論-1.md",
+          "line": 5357,
+          "column": 7
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-source",
+          "family": "knowledge",
+          "path": "GENIE MAKER x AES_討論-1.md",
+          "line": 5544,
+          "column": 33
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-source",
+          "family": "knowledge",
+          "path": "GENIE MAKER x AES_討論-1.md",
+          "line": 6504,
+          "column": 9
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-source",
+          "family": "knowledge",
+          "path": "GENIE MAKER x AES_討論-1.md",
+          "line": 6803,
+          "column": 51
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-source",
+          "family": "knowledge",
+          "path": "GENIE MAKER x AES_討論-1.md",
+          "line": 6816,
+          "column": 40
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-source",
+          "family": "knowledge",
+          "path": "GENIE MAKER x AES_討論-1.md",
+          "line": 6839,
+          "column": 39
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-source",
+          "family": "knowledge",
+          "path": "GENIE MAKER x AES_討論-1.md",
+          "line": 7130,
+          "column": 121
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-source",
+          "family": "knowledge",
+          "path": "GENIE MAKER x AES_討論-1.md",
+          "line": 7309,
+          "column": 148
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-source",
+          "family": "knowledge",
+          "path": "GENIE MAKER x AES_討論-1.md",
+          "line": 7452,
+          "column": 53
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-source",
+          "family": "knowledge",
+          "path": "GENIE MAKER x AES_討論-1.md",
+          "line": 7531,
+          "column": 29
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-source",
+          "family": "knowledge",
+          "path": "GENIE MAKER x AES_討論-1.md",
+          "line": 7537,
+          "column": 92
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-source",
+          "family": "knowledge",
+          "path": "GENIE MAKER x AES_討論-1.md",
+          "line": 7834,
+          "column": 3
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-source",
+          "family": "knowledge",
+          "path": "GENIE MAKER x AES_討論-1.md",
+          "line": 7930,
+          "column": 25
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-source",
+          "family": "knowledge",
+          "path": "GENIE MAKER x AES_討論-1.md",
+          "line": 8146,
+          "column": 25
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-source",
+          "family": "knowledge",
+          "path": "GENIE MAKER x AES_討論-1.md",
+          "line": 8158,
+          "column": 21
+        },
+        {
+          "kind": "directory",
+          "root_id": "genie-maker-source",
+          "family": "knowledge",
+          "path": "GENIE MAKER x AES_討論-1.md",
+          "line": 8167,
+          "column": 28
+        }
+      ],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 30,
+      "locators_truncated": true
+    },
+    {
+      "root_id": "genie-maker-research",
+      "family": "knowledge",
+      "owner": "owner-authorized",
+      "scope": "GENIE MAKER 12-12 research index and reconciliation baseline",
+      "evidence_ref": "Owner-2026-12-29-expansion-ticket",
+      "kind": "directory",
+      "enabled": true,
+      "authorized": true,
+      "query": "配額",
+      "attempted": true,
+      "outcome": "NO_MATCH",
+      "result_count": 0,
+      "locators": [],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 0,
+      "locators_truncated": false
+    },
+    {
+      "root_id": "genie-maker-ambp",
+      "family": "knowledge",
+      "owner": "owner-authorized",
+      "scope": "AMBP-FULL current errata target, read-only",
+      "evidence_ref": "Owner-2026-12-29-expansion-ticket",
+      "kind": "directory",
+      "enabled": true,
+      "authorized": true,
+      "query": "配額",
+      "attempted": true,
+      "outcome": "NO_MATCH",
+      "result_count": 0,
+      "locators": [],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 0,
+      "locators_truncated": false
+    },
+    {
+      "root_id": "track3-baseline",
+      "family": "knowledge",
+      "owner": "owner-authorized",
+      "scope": "baseline-v1.1 design baseline, read-only",
+      "evidence_ref": "Owner-2026-12-29-expansion-ticket",
+      "kind": "directory",
+      "enabled": true,
+      "authorized": true,
+      "query": "配額",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 32,
+      "locators": [
+        {
+          "kind": "directory",
+          "root_id": "track3-baseline",
+          "family": "knowledge",
+          "path": "conflicts-v1.1.tsv",
+          "line": 18,
+          "column": 96
+        },
+        {
+          "kind": "directory",
+          "root_id": "track3-baseline",
+          "family": "knowledge",
+          "path": "traceability-matrix-v1.1.tsv",
+          "line": 278,
+          "column": 29
+        },
+        {
+          "kind": "directory",
+          "root_id": "track3-baseline",
+          "family": "knowledge",
+          "path": "threshold-table-v1.1.tsv",
+          "line": 2,
+          "column": 90
+        },
+        {
+          "kind": "directory",
+          "root_id": "track3-baseline",
+          "family": "knowledge",
+          "path": "threshold-table-v1.1.tsv",
+          "line": 3,
+          "column": 212
+        },
+        {
+          "kind": "directory",
+          "root_id": "track3-baseline",
+          "family": "knowledge",
+          "path": "threshold-table-v1.1.tsv",
+          "line": 5,
+          "column": 154
+        },
+        {
+          "kind": "directory",
+          "root_id": "track3-baseline",
+          "family": "knowledge",
+          "path": "threshold-table-v1.1.tsv",
+          "line": 6,
+          "column": 134
+        },
+        {
+          "kind": "directory",
+          "root_id": "track3-baseline",
+          "family": "knowledge",
+          "path": "threshold-table-v1.1.tsv",
+          "line": 7,
+          "column": 183
+        },
+        {
+          "kind": "directory",
+          "root_id": "track3-baseline",
+          "family": "knowledge",
+          "path": "threshold-table-v1.1.tsv",
+          "line": 9,
+          "column": 192
+        },
+        {
+          "kind": "directory",
+          "root_id": "track3-baseline",
+          "family": "knowledge",
+          "path": "threshold-table-v1.1.tsv",
+          "line": 10,
+          "column": 78
+        },
+        {
+          "kind": "directory",
+          "root_id": "track3-baseline",
+          "family": "knowledge",
+          "path": "threshold-table-v1.1.tsv",
+          "line": 11,
+          "column": 120
+        },
+        {
+          "kind": "directory",
+          "root_id": "track3-baseline",
+          "family": "knowledge",
+          "path": "threshold-table-v1.1.tsv",
+          "line": 13,
+          "column": 145
+        },
+        {
+          "kind": "directory",
+          "root_id": "track3-baseline",
+          "family": "knowledge",
+          "path": "threshold-table-v1.1.tsv",
+          "line": 14,
+          "column": 247
+        },
+        {
+          "kind": "directory",
+          "root_id": "track3-baseline",
+          "family": "knowledge",
+          "path": "conflict-regression-v1.1.json",
+          "line": 432,
+          "column": 43
+        },
+        {
+          "kind": "directory",
+          "root_id": "track3-baseline",
+          "family": "knowledge",
+          "path": "BASELINE-V1.1.md",
+          "line": 11,
+          "column": 21
+        },
+        {
+          "kind": "directory",
+          "root_id": "track3-baseline",
+          "family": "knowledge",
+          "path": "BASELINE-V1.1.md",
+          "line": 27,
+          "column": 79
+        },
+        {
+          "kind": "directory",
+          "root_id": "track3-baseline",
+          "family": "knowledge",
+          "path": "BASELINE-V1.1.md",
+          "line": 30,
+          "column": 62
+        },
+        {
+          "kind": "directory",
+          "root_id": "track3-baseline",
+          "family": "knowledge",
+          "path": "BASELINE-V1.1.md",
+          "line": 337,
+          "column": 93
+        },
+        {
+          "kind": "directory",
+          "root_id": "track3-baseline",
+          "family": "knowledge",
+          "path": "BASELINE-V1.1.md",
+          "line": 357,
+          "column": 78
+        },
+        {
+          "kind": "directory",
+          "root_id": "track3-baseline",
+          "family": "knowledge",
+          "path": "BASELINE-V1.1.md",
+          "line": 367,
+          "column": 29
+        },
+        {
+          "kind": "directory",
+          "root_id": "track3-baseline",
+          "family": "knowledge",
+          "path": "BASELINE-V1.1.md",
+          "line": 371,
+          "column": 35
+        }
+      ],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 32,
+      "locators_truncated": true
+    },
+    {
+      "root_id": "card21-maker-queue",
+      "family": "knowledge",
+      "owner": "owner-authorized",
+      "scope": "CARD21 MAKER input queue and carrier metadata, read-only",
+      "evidence_ref": "Owner-2026-12-29-expansion-ticket",
+      "kind": "directory",
+      "enabled": true,
+      "authorized": true,
+      "query": "配額",
+      "attempted": true,
+      "outcome": "NO_MATCH",
+      "result_count": 0,
+      "locators": [],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 0,
+      "locators_truncated": false
+    }
+  ]
+}

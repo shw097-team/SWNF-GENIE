@@ -1,0 +1,14 @@
+{
+  "approach": "workorder runtime simulates missing metrics/segment stream",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "digest": "sha256:f92a6cc5cd8a967a7a7c203e6e6d6ab2dc5848dcd35f6054b5b86e82937d63b8",
+  "generated_at_utc": "2026-12-29T13:17:31Z",
+  "guardrail_id": "C5-G10",
+  "kind": "natural",
+  "mode_after": "SHADOW",
+  "observed": [
+    "C5-G10"
+  ],
+  "ok": true,
+  "schema": "CARD5_ROW_NATURAL/1"
+}

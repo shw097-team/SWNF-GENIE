@@ -1,0 +1,99 @@
+{
+  "bytes_total": 52934,
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "digest": "sha256:84fd0cc523f869057692b8ffe27bc95da745d18cb759911706c02f56d1c7ca56",
+  "excluded": [
+    "seal/**"
+  ],
+  "file_count": 17,
+  "files": [
+    {
+      "bytes": 6788,
+      "path": "ACCEPTANCE-CARD.md",
+      "sha256": "830853e19d94c2bbe052dcc5f22ae441c87574c1d65a0e60e0f97e6d094d3f5e"
+    },
+    {
+      "bytes": 1018,
+      "path": "COST-LEDGER.json",
+      "sha256": "e386bdd1d32e60b95791bcf66719279fe4b7a5b044baea8308fbc28108f75132"
+    },
+    {
+      "bytes": 4887,
+      "path": "EXIT-GATE.json",
+      "sha256": "ffccb76a9c44e1f3105694a9437fe786829969dbed245e98713323afa21f9c40"
+    },
+    {
+      "bytes": 4882,
+      "path": "FINAL-REPORT.md",
+      "sha256": "1603570ce17504d50cfa8e710370863c550d91807e73e40c8644eb4b1433f27f"
+    },
+    {
+      "bytes": 2483,
+      "path": "GOAL.md",
+      "sha256": "2bb30dacdc80957a6b9dc09637d090bd3fb2f5afc48a48e788d329538d62d58a"
+    },
+    {
+      "bytes": 5716,
+      "path": "HANDOFF.md",
+      "sha256": "2dd8b702d0e411922990965b281110df68d60072999bc26b0af5e882c36df204"
+    },
+    {
+      "bytes": 4266,
+      "path": "MUST-PASS-FREEZE.json",
+      "sha256": "1a0eb5f5e7a3e33f285b848ff5c928a4c61187fa586986dbc4884e023f121a89"
+    },
+    {
+      "bytes": 3514,
+      "path": "PLAN.md",
+      "sha256": "eee465948504eca07025c36b369df6ba3625169bccd34c078928c6b51872b48b"
+    },
+    {
+      "bytes": 1960,
+      "path": "READ-ONLY-BOUNDARY-CHECK.json",
+      "sha256": "e6e7c134085ea09a99b97a1ccd3dc8c3fe34b0b7d51291afd2300e55739c2263"
+    },
+    {
+      "bytes": 913,
+      "path": "README.md",
+      "sha256": "a510e40e6aa5bf82f93c463be0c128256502c6e27a6c40d851da3d623e883caa"
+    },
+    {
+      "bytes": 3046,
+      "path": "SCOPE-RECONCILIATION.md",
+      "sha256": "b21758106cd4958f16cb3072fbc62066356d3fa78566a25550bab694db3e8edd"
+    },
+    {
+      "bytes": 2571,
+      "path": "TASKS.tsv",
+      "sha256": "bda27d57a42cac9bf927c42bd721a4e857df9fd8f2876dec3d353191d91116f4"
+    },
+    {
+      "bytes": 2176,
+      "path": "TASK_LIST.md",
+      "sha256": "cc907feb1ea8e372c2b983c0ab69389e5c4cd3e0d88dd6f0ad34a60524c1b465"
+    },
+    {
+      "bytes": 3244,
+      "path": "UNKNOWN-DISCLOSURE.md",
+      "sha256": "2e1e53108536cab93b1867ab6a9bca4b375a0cf34cde1eb6e257320635129cf1"
+    },
+    {
+      "bytes": 992,
+      "path": "state/shared-receipt/closing-append.json",
+      "sha256": "7b8b7e4d736dca4d25b57bd3fd788a848056757cf1f9b6a1ca4e44d35a0d0cd5"
+    },
+    {
+      "bytes": 3501,
+      "path": "state/shared-receipt/closing-payload.json",
+      "sha256": "e954c5a8d7f78f45c24771037b42d670b7672f47f9bcd1bae2dd4733c2c18982"
+    },
+    {
+      "bytes": 977,
+      "path": "state/shared-receipt/opening-append.json",
+      "sha256": "ad8cc56bad54c52d8b87efdfdfa6ca2618e00beb0b8a2c3369adcc59dbe8017f"
+    }
+  ],
+  "generated_at_utc": "2026-12-29T14:49:55Z",
+  "schema": "T3BA-SEAL-CONTENT-MANIFEST/ADDENDUM/1",
+  "seal_mode": "addendum"
+}

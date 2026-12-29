@@ -1,0 +1,18 @@
+{
+  "archive_sha256_matches": true,
+  "archive_sha256_recomputed": "de278ded190ec8eaf594d178bc311e688bad40780663bf93b11ad29047f5e62b",
+  "current_tree_verification": {
+    "checked": 234,
+    "mismatched": [],
+    "missing": [],
+    "ok": true
+  },
+  "extra": [],
+  "generated_at_utc": "2026-12-29T16:11:29.233Z",
+  "manifest_digest_ok": true,
+  "mismatched": [],
+  "missing": [],
+  "ok": true,
+  "readback_dir": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK1-DAEMON-SHADOW-2026-12-29\\segment2\\seal\\readback-20261229T161127Z",
+  "schema": "TRACK1-S2-SEAL-READBACK/1"
+}

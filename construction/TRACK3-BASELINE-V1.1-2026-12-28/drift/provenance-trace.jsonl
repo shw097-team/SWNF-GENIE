@@ -1,0 +1,1 @@
+{"schema": "SWNF-T3-V11-PROVENANCE-TRACE/1", "claim_ceiling": "TEST_ENV_ONLY", "trace_id": "TR-T3V11-0001", "subject_digest": "sha256:a644e8a5592f5db3ac5490c8b3f518a46b949d4804c8bf8a9fabe989892f7c60", "source_locator": "provenance-channel:TR-T3V11-0001", "ts_utc": "2026-12-28T17:02:47Z", "text_sha256": "a644e8a5592f5db3ac5490c8b3f518a46b949d4804c8bf8a9fabe989892f7c60"}

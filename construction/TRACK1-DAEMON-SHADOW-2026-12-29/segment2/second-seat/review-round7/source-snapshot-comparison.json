@@ -1,0 +1,27 @@
+{
+  "added": [],
+  "after_digest": "96faa740e973971db73f280a3dacb5c3332d6e15c41dddf23dba44e1fbb4175a",
+  "after_file_count": 753,
+  "after_ref": "second-seat/review-round7/source-snapshot-after.json",
+  "before_digest": "96faa740e973971db73f280a3dacb5c3332d6e15c41dddf23dba44e1fbb4175a",
+  "before_file_count": 753,
+  "before_ref": "second-seat/review-round7/source-snapshot-before.json",
+  "changed": [],
+  "exclusions": {
+    "excluded_any": [
+      "__pycache__"
+    ],
+    "excluded_top": [
+      ".pytest_cache",
+      "second-seat",
+      "tmp"
+    ],
+    "note": "second-seat/** (reviewer-owned), tmp/**, .pytest_cache/**, __pycache__/**"
+  },
+  "identical": true,
+  "journal_sidecars_in_snapshot_after": [],
+  "removed": [],
+  "schema": "second-seat.review-round7.source-snapshot-comparison.v1",
+  "state_journal_sha256_after": "3ae41a45fc3ce76f92b1c8e8145ed7ab6e39ef3471c6090594287d3cb945e597",
+  "state_journal_sha256_before": "3ae41a45fc3ce76f92b1c8e8145ed7ab6e39ef3471c6090594287d3cb945e597"
+}

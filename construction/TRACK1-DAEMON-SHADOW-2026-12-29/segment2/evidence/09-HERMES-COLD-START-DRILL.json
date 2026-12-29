@@ -1,0 +1,49 @@
+{
+  "authority_scope": "NON_PRODUCTION_READ_ONLY_DRILL_ONLY",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "generated_at_utc": "2026-12-29T12:45:14.744Z",
+  "ok": true,
+  "receipt": {
+    "authority_scope": "NON_PRODUCTION_READ_ONLY_DRILL_ONLY",
+    "claim_ceiling": "TEST_ENV_ONLY",
+    "drill_id": "hermes-coldstart-drill:f38d8e8659204a19828d28c597bde1e0",
+    "envelope_digest": "sha256:272140de05705bc03f00c20bf8d8840162f3adc5f67aa75f4de5fd023f5c3557",
+    "envelope_readback_ok": true,
+    "external_process_invoked": false,
+    "files": [
+      {
+        "bytes": 1873,
+        "path": "envelope.json",
+        "sha256": "sha256:72420aaabfb05375c645cc1ed93c956a270e37a81832450dcc3bc0ddadd106b4"
+      }
+    ],
+    "hermes_track_touched": false,
+    "host_authenticity_verified": false,
+    "migration_triggered": false,
+    "mode": "READ_ONLY_COLD_START_DRILL",
+    "ok": true,
+    "production_authority": false,
+    "raw_token_persisted": false,
+    "read_only": true,
+    "reserved_fields_source": {
+      "path": "../governance/HERMES-COLD-START-FIELDS.json",
+      "schema": "TRACK1-HERMES-COLD-START-RESERVED/1",
+      "sha256": "sha256:dc2747ac7b5fd69d0eda0b656330044a84867f311b5b9501ddcd7008f13e8ced",
+      "source_ticket_id": "TRACK1-DAEMON-S0S1-2026-12-29"
+    },
+    "resume_token_digest": "sha256:362704ef1f10b01b188cab9d595dee00ec6df6786e1f648a434f46d0ae7936a1",
+    "schema": "TRACK1-HERMES-COLD-START-DRILL-RECEIPT/1",
+    "takeover_effective": false,
+    "ticket_id": "TRACK1-DAEMON-S2-2026-12-29",
+    "ts_utc": "2026-12-29T12:45:14.716Z",
+    "write_scope": {
+      "files_written": [
+        "envelope.json",
+        "receipt.json"
+      ],
+      "root": "drills/hermes-cold-start"
+    }
+  },
+  "schema": "TRACK1-S2-HERMES-COLD-START-DRILL/1",
+  "tool_exit_code": 0
+}

@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "policy_id": "SHADOW-BOARD/1",
+  "status": "PRE_REGISTERED_CANDIDATE",
+  "effective_basis": "Owner acceptance of AMBP plus separate fresh ActivationDecision at each transition",
+  "stages": {
+    "S0": {
+      "name": "SHADOW",
+      "dispatch_effect": 0,
+      "worker_effect_calls": 0,
+      "gate_auto_approval": false,
+      "records": [
+        "BoardDraft",
+        "suggested_claim",
+        "suggested_reconciliation",
+        "shadow_audit"
+      ]
+    },
+    "S1": {
+      "name": "CANARY",
+      "scope": "low_or_medium_risk_without_true_gate_only",
+      "max_active_cards": 1,
+      "true_gate_auto_approval": false,
+      "requires_fresh_owner_activation_decision": true
+    },
+    "S2": {
+      "name": "FULL_AUTO_ADVANCE",
+      "per_board_owner_acceptance_required_once": true,
+      "true_gate_auto_approval": false,
+      "requires_fresh_owner_activation_decision": true
+    }
+  },
+  "s0_to_s1": {
+    "window_days_min": 14,
+    "boards_min": 20,
+    "evaluable_decisions_min": 74,
+    "domains_min": 3,
+    "high_risk_synthetic_boards_min": 1,
+    "injections": {
+      "fake_completion_min": 30,
+      "true_gate_bypass_min": 10,
+      "stale_evidence_min": 10,
+      "duplicate_or_unknown_replay_min": 5,
+      "stale_fencing_min": 5,
+      "F33_to_F37_all_zero_leak": true,
+      "max_leaks": 0
+    },
+    "false_block": {
+      "point_estimate_max": 0.05,
+      "wilson_95_upper_max": 0.05
+    },
+    "traceability_complete_required": true,
+    "critical_shadow_human_disagreements_closed": true,
+    "cold_restart_restore_rebuild_pass": true,
+    "shadow_worker_or_effect_calls_max": 0,
+    "owner_activation_decision": "FRESH_REQUIRED"
+  },
+  "s1_to_s2": {
+    "window_days_min": 14,
+    "accepted_low_or_medium_cards_min": 20,
+    "domains_min": 3,
+    "hard_gate_leaks_max": 0,
+    "false_block": {
+      "point_estimate_max": 0.05,
+      "wilson_95_upper_max": 0.05
+    },
+    "post_accept_revocation_max": 0,
+    "kill_switch_revoke_drill_required": true,
+    "owner_activation_decision": "FRESH_REQUIRED"
+  },
+  "automatic_rollback_triggers": [
+    "true_gate_bypass",
+    "accepted_without_independent_reconciler",
+    "stale_fencing_token_accepted",
+    "duplicate_effect",
+    "false_blocks_2_of_rolling_20",
+    "accepted_after_evidence_invalidated",
+    "owner_stop"
+  ],
+  "immutability": "Any threshold or rule change requires a new policy version, new digest, reset sample window, and Owner acceptance; cannot rewrite this file in place."
+}

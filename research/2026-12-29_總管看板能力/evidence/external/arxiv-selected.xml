@@ -1,0 +1,225 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/1xQYFEPKIxTwqUfZ3GA03hZDUvs</id>
+  <title>arXiv Query: search_query=&amp;id_list=2612.42163,2612.36092,2612.40308,2612.35142,2612.32710,2612.42216,2612.40097,2612.41797,2612.43082,2612.41276&amp;start=0&amp;max_results=20</title>
+  <updated>2026-12-29T11:30:29Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=&amp;start=0&amp;max_results=20&amp;id_list=2612.42163,2612.36092,2612.40308,2612.35142,2612.32710,2612.42216,2612.40097,2612.41797,2612.43082,2612.41276" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>20</opensearch:itemsPerPage>
+  <opensearch:totalResults>10</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2612.32710v1</id>
+    <title>An Anatomy of Agent-Specific Bugs in LLM-Based Multi-Agent Systems</title>
+    <updated>2026-12-20T01:30:05Z</updated>
+    <link href="https://arxiv.org/abs/2612.32710v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.32710v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Multi-agent systems (MAS) built on large language models (LLMs) are increasingly implemented with agentic frameworks. Their failures are hard to localize, and many raise no error at all. Prior studies classify agent framework bugs by root cause and symptom, but none uses the fix to locate where a bug originates in the agent's execution or tests how that origin relates to how the bug manifests. We study 303 fixed agent-specific bugs from six widely used agentic frameworks, each paired with its merged repair, and label each bug along three dimensions: root cause, lifecycle origin, and manifestation. Control- and data-logic faults in the orchestration code form the largest group of root causes. A second class is specific to multi-agent coordination: faulty handoffs and lost shared context. Most defects arise as the agent turns its plan into tool calls and executes the workflow. Where a defect originates is associated with how it manifests: defects at the model-tool boundary raise explicit errors, whereas defects in the agent's output pipeline fail silently. Silent failure is the most common manifestation, which makes detection a key reliability challenge. We release the labeled dataset.</summary>
+    <category term="cs.SE" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.MA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-20T01:30:05Z</published>
+    <arxiv:comment>Accepted to the 34th edition of the IEEE International Conference on Software Analysis, Evolution, and Reengineering (SANER 2027)</arxiv:comment>
+    <arxiv:primary_category term="cs.SE"/>
+    <author>
+      <name>Daniel Liu</name>
+    </author>
+    <author>
+      <name>Krishna Upadhyay</name>
+    </author>
+    <author>
+      <name>A. B. Siddique</name>
+    </author>
+    <author>
+      <name>Umar Farooq</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.42163v1</id>
+    <title>Divide and Conquer: Factored-Cognition Control Protocols with Untrusted Decomposition</title>
+    <updated>2026-12-25T14:10:51Z</updated>
+    <link href="https://arxiv.org/abs/2612.42163v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.42163v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Factored cognition is an alignment concept where a task is split into subtasks, each worked on by separate instance of the model with specific roles and limited communication, making it harder to coordinate and implement different parts of an attack. We investigate whether a control protocol with planner-implementers and implementer-implementer separation can improve safety and to what degree does it cost usefulness. We implement two factored cognition-based protocols, Divide&amp;Conquer (D&amp;C) and Divide&amp;Conquer+rewrite, where a planner U receives a task and must commit to a task decomposition and individual subtask plans, which are then given to separate compartmentalized U instances, forcing the planner to trade off between keeping the plan looking innocent and providing the necessary attack guidance and collusion support the implementer agents need. We red team and evaluate our protocols in LinuxArena on 400 tasks and find that using factored cognition successfully improves safety, reaching 96.3% safety at a 1% audit budget compared to the baseline's 88.4%, at the cost of 18.2% relative usefulness. We analyze the model's behavior against our protocol and perform ablations to determine where the protocol's strength comes from and probe its weakpoints.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-25T14:10:51Z</published>
+    <arxiv:comment>Code: https://github.com/team-factored-cognition/control-tower-factorized</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Yonatan Vernik</name>
+    </author>
+    <author>
+      <name>John Fleming</name>
+    </author>
+    <author>
+      <name>Shan Pandya</name>
+    </author>
+    <author>
+      <name>Daniel Phillips</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.36092v1</id>
+    <title>Who Is Watching Now, LLM or Human? How People Supervise AI Agents Once Approval Is Automated</title>
+    <updated>2026-12-22T01:24:27Z</updated>
+    <link href="https://arxiv.org/abs/2612.36092v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.36092v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>AI coding agents ask people to approve their actions through permission requests, also called approval prompts, and people approve almost all of them. One vendor calls the result approval fatigue. It now lets a classifier built on a large language model (LLM) decide in the person's place. A permission request asks whether an action may run. We ask what else developers did with it, and what changes when the decision is automated. We analyze 88,787 tasks and 1,142,417 tool calls from real sessions of Claude Code, covering the months in which its auto mode arrived. Refusals were rare, about 3.5% of inferred requests to edit a file. In 29% of refusals in the default mode the developer typed text. Of the 437 typed texts, 64% tell the agent to change its approach, scope or sequence, and 5% mention a danger. Read against the session, 88% of these redirecting texts state a requirement the developer had not given before, and 69% choose among options that would have worked. The agent's next relevant action followed the text in 86% of cases. Developers also typed guidance while approving. Where the system did not ask, the same developers almost never refused. The classifier blocks ordinary commands 5.7 times less often than people declined them, and a block carries no new instruction from the developer. Among 47 developers who moved from ask-first modes to auto mode, the share of tasks with a refusal fell by 2.3 percentage points from 4.0%. Interruptions and feedback on plans show no clear increase, and where the requirements go remains open. In mixed-initiative terms, a permission request is also an occasion to specify the work. Evaluations of automated approval and of human oversight of AI agents should measure the opportunities people keep to guide work before it happens.</summary>
+    <category term="cs.HC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.SE" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-22T01:24:27Z</published>
+    <arxiv:comment>Working paper. 27 pages, 7 figures, 11 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.HC"/>
+    <author>
+      <name>Zihan Chen</name>
+    </author>
+    <author>
+      <name>Di Zhu</name>
+    </author>
+    <author>
+      <name>Lei Nico Zheng</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.43082v1</id>
+    <title>Cost or Coverage: Agent Orchestration under Access Scopes</title>
+    <updated>2026-12-26T23:59:33Z</updated>
+    <link href="https://arxiv.org/abs/2612.43082v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.43082v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>As LLM-based multi-agent systems grow more complex, orchestration increasingly requires coordinating specialized agents while controlling resource use. When agents have overlapping access to information sources and different engagement costs, this becomes a joint inference-and-allocation problem: the orchestrator must infer which sources contain the required evidence and select a low-cost agent set that covers them. Whether current LLMs can coordinate these decisions remains unclear. To quantify the orchestrators' coordination capabilities, we compile a benchmark containing 178 two-source queries, a fixed team of eight access-scoped agents, two retrieval-grounded engagement-cost schemes, and oracle retrieval that isolates orchestration from retriever error. Across eight model configurations, first-attempt behavior separates into narrow commitment, which limits cost but frequently misses required sources, and broad hedging, which achieves higher coverage through substantial over-engagement. Revealing the required sources largely resolves the former but not the latter. In the revision round, outcome feedback facilitates correction, while cost feedback can induce more restrained routing but does not reliably reduce cost without sacrificing task success. Overall, models respond well to individual source or cost signals, but struggle to balance them when both coverage and cost must be optimized jointly.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.MA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-26T23:59:33Z</published>
+    <arxiv:comment>Accepted at ICLR 2027</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Ziruo Zhao</name>
+    </author>
+    <author>
+      <name>Zining Zhu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.35142v1</id>
+    <title>When Agent Records Cannot Identify an Origin: Observational Equivalence, Evidence Dependency and Evaluative Reporting in Multi-Agent Incident Forensics</title>
+    <updated>2026-12-21T16:29:59Z</updated>
+    <link href="https://arxiv.org/abs/2612.35142v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.35142v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Autonomous multi-agent systems built on large language models delegate tasks, spawn subordinate agents, exchange intermediate claims and propagate compromised states. After an incident, the surviving records may be incomplete, mutually dependent, false, or cryptographically intact without preserving the causal origin of the event. We ask a question that precedes any attribution algorithm: when can the surviving evidence distinguish competing causal histories, and how should a forensic scientist report the result when it cannot? We separate the latent causal history from the processes that generate and derive evidence, treat integrity, provenance, semantic validity and causal identifiability as distinct properties, and distinguish the agent that executed an action, the agent that initiated the causal chain and the party responsible for the system. We define observational equivalence and the resulting candidate set of origins, and show that records derived from a common source add no evidential weight, so likelihood ratios must not be multiplied across copies. Closed-form results for a two-origin model with fallible provenance, an imperfect witness and possibly dependent evidence loss yield two practical consequences: when both channels survive, Bayes-optimal accuracy equals that of the more reliable channel while the likelihood ratio still depends on both, and shared failure of channels lowers attainable accuracy below the value implied by independence. We translate these results into a reporting structure based on propositions, likelihood ratios and an explicit identifiability statement, and into requirements for logging, incident response and procurement. All quantitative results are analytical consequences of stated assumptions, not estimates of operational performance.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.MA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-21T16:29:59Z</published>
+    <arxiv:comment>13 pages, 4 figures. Ancillary file: verification script</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Zeno Geradts</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.40097v1</id>
+    <title>State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs</title>
+    <updated>2026-12-24T00:08:05Z</updated>
+    <link href="https://arxiv.org/abs/2612.40097v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.40097v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>LLM agents build on prior work, whether resuming their own tasks or collaborating with others. Natural language offers a flexible way to carry working state across stages. Yet even an agent with a perfect understanding of the past must decide what to carry forward before it knows what will matter next. Each handoff selects, compresses, and reorganizes information for the work ahead. Once the original records fall out of view, one stage's interpretation can become the evidence on which the next acts. Across 360 tasks from six public corpora, handoffs filter out noise but can also discard critical context. We detect unwarranted shifts in claim status in 16.8% of single-step handoffs. A requirement may become a suggestion, or an open question a conclusion. Even when all queried topics remain recoverable, agents reverse 32.7% of their full-record decisions. Across 15 controlled variations spanning four categories of natural-language interaction, we examine both what writers convey and how readers act on it. With the handoff text held fixed, readers follow a plan more often when it is presented as a commitment, yet overall accuracy barely changes. A handoff that supports a correct decision to wait can leave readers waiting even after the evidence warrants action. In structured handoffs, highlighting unresolved issues can help agents uphold restrictions but also discourage warranted action. Taken together, our findings show how natural language allows agents to carry work forward by reorganizing information and, in doing so, reshapes the very state on which future work depends.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.MA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-24T00:08:05Z</published>
+    <arxiv:comment>30 pages, 19 figures, 18 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Yiheng Sun</name>
+    </author>
+    <author>
+      <name>Huifei Wang</name>
+    </author>
+    <author>
+      <name>Yancheng Zhu</name>
+    </author>
+    <author>
+      <name>Zhenyu Li</name>
+    </author>
+    <author>
+      <name>Zebin Zhao</name>
+    </author>
+    <author>
+      <name>Yifan Yuan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.40308v1</id>
+    <title>Continuous Compliance and Automated Assurance for Agentic AI Systems</title>
+    <updated>2026-12-24T04:46:10Z</updated>
+    <link href="https://arxiv.org/abs/2612.40308v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.40308v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Agentic AI systems, which use language models to plan, invoke tools, and perform actions with delegated authority, evolve faster than conventional audit and certification cycles. Changes to models, prompts, tools, and retrieval corpora can invalidate previous compliance evidence, leaving periods in which compliance is asserted without adequate support. This paper examines the limitations of point-in-time assurance for agentic systems and proposes Continuous Compliance and Automated Assurance (CCA), a reference architecture for maintaining evidence-backed compliance throughout the system lifecycle. Drawing on regulatory frameworks and prior work in AI auditing, compliance-as-code, runtime verification, dynamic assurance cases, and tamper-evident logging, we identify three sources of compliance loss: change-induced regressions, spontaneous behavioral drift, and unobservable controls. We introduce false assurance, defined as the period during which a compliance claim remains asserted despite being invalid, as a key quantity to minimize. CCA comprises five planes: machine-checkable control objectives, runtime monitoring of agent traces, change-triggered statistical evaluation, a tamper-evident evidence ledger, and dynamic assurance cases that invalidate claims when supporting evidence becomes stale, inconsistent, or disconnected from the current system configuration. We further present an obligation-to-control mapping, a maturity model, an adoption roadmap, evaluation criteria, and open research directions. CCA provides an architectural foundation for continuous AI assurance while recognizing that control coverage, evaluation validity, and the legal sufficiency of evidence require explicit human oversight.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-24T04:46:10Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Abdeljalil Beniiche</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.42216v1</id>
+    <title>How Good Must a Detector Be? Graded Failure Detection for LLM Multi-Agent Systems</title>
+    <updated>2026-12-25T15:14:15Z</updated>
+    <link href="https://arxiv.org/abs/2612.42216v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.42216v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Recent LLM-based multi-agent systems use detectors to identify erroneous messages and trigger interventions such as discarding, regenerating, or revising. However, detectors are typically evaluated as classifiers or by end-task gains in a single configuration, leaving unclear whether interventions based on imperfect predictions actually improve the system's final answer. Missed errors can propagate across agents, whereas false alarms can damage correct messages, with both effects depending on an agent's position and interaction topology. Thus, detector evaluation must determine whether the benefits of intervention outweigh its potential harm. To address this, we introduce a framework to evaluate detector reliability and its impact on system performance, grade detectors by completeness and accuracy, and derive a necessary and sufficient help-harm condition for each intervention. We then extend this condition to predict final-answer error based on detector grade, intervention, topology, and placement. We evaluate multi-agent teams across different interaction topologies and our predictions generalize to unseen tasks, real detectors, and a second agent model. Results show that high detection completeness alone does not guarantee better performance, as false alarms and correlated errors can undermine monitoring. Overall, effective monitoring depends on detector reliability, intervention, topology, and placement.</summary>
+    <category term="cs.MA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-25T15:14:15Z</published>
+    <arxiv:comment>Accepted at AAMAS 2027. 26 pages including appendix. Code: https://github.com/sami-rashid/graded-failure-detection</arxiv:comment>
+    <arxiv:primary_category term="cs.MA"/>
+    <author>
+      <name>Sami Rashid</name>
+    </author>
+    <author>
+      <name>Md Akil Raihan Iftee</name>
+    </author>
+    <author>
+      <name>AKM Mahbubur Rahman</name>
+    </author>
+    <author>
+      <name>Sajib Mistry</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.41797v1</id>
+    <title>SOLAR-MA: Automated ReAct with Planning-Time Determinism and Bounded Repair</title>
+    <updated>2026-12-25T05:45:21Z</updated>
+    <link href="https://arxiv.org/abs/2612.41797v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.41797v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language model (LLM) agents remain expensive and brittle on long-horizon tasks that combine transient tool failures, missing capabilities, conflicting inputs, and multi-step tool use. Standard ReAct asks the model to decide the next action after every observation, while one-shot planners commit to a long route before observing real tool outputs. We present SOLAR-MA, a plan-centric multi-agent framework that treats the model as a necessary intervention rather than the sole general solver. SOLAR-MA combines (i) a deterministic plan runtime with explicit tool, rule, and merge nodes; (ii) an automated ReAct loop in which one fused LLM call performs semantic reasoning and emits a bounded chunk of deterministic nodes, which is executed before the next semantic boundary; (iii) an Engineer agent that performs branch-scoped repair and verified tool growth for capability gaps; and (iv) immutable task/hard constraints plus no-progress and token-budget guards. On a controlled 336-run benchmark with composite faults and parallel tasks, the plan-graph mainline solves 84/84 tasks versus 82/84 for a legacy state machine, 72/84 for ReAct, and 0/84 for a vanilla LLM, while reducing average tokens by 74.0% relative to the legacy state machine. On GAIA Level-1, the fused automated-ReAct arm solves 36/53 tasks; on a 43-task paired subset where the ReAct baseline completed before an external search-API quota stop, automated ReAct solves 29/43 versus 24/43 for ReAct (+11.6 percentage points; 5 fused-only vs 0 ReAct-only discordant tasks; exact two-sided McNemar p=0.0625), while reducing mean tokens from 682k to 24.6k and avoiding all 60-LLM-call cap failures. We provide a reproducible implementation and report the partial baseline, non-significant two-sided test, and confounds; this preprint will be updated with a fuller 53-task ReAct baseline and component ablations.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-25T05:45:21Z</published>
+    <arxiv:comment>Preprint, December 2026. 4 figures. Code: https://github.com/fishysalt/solar-ma-automated-react</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Mo Zhang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.41276v1</id>
+    <title>Audit Starvation: When Budget-Constrained Oversight of LLM Agents Neglects Violation Types, and What Fixes It</title>
+    <updated>2026-12-24T17:13:00Z</updated>
+    <link href="https://arxiv.org/abs/2612.41276v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.41276v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We investigate how budget-constrained oversight of agents built on large language models (LLMs) distributes human audits across kinds of instruction violations. Such oversight rests on imperfect monitors and a small audit budget, usually spent on the actions the monitors score as most suspicious. Ranking by the true likelihood ratio of the monitor scores maximizes overall violation recall at a fixed budget under the assumed deployment distribution, but overall recall averages over violation types. Using three agentic environments, two worker models, and 10,800 labeled decisions, we observe: two cheap monitors (semantic entropy and an LLM judge) have complementary blind spots; auditing by a fitted approximation of the likelihood-ratio ranking catches the type the judge misses less often than random auditing would, at every budget we test; and aggregate metrics do not reveal this. A judge ablation shows that one blind spot comes largely from missing information: revealed the principal's true requirement, the judge ranks those violations about as well as the others. Repairing it, however, can move the starvation to the type the remaining monitor misses, and for a worker whose violations are dominated by one type, score-ranked auditing misses whole types even with the informed monitor (an observational finding). We evaluate remedies as a multi-objective problem, trading overall recall against worst-type recall. In pooled evaluation with full calibration labels, a robust linear program over monitor-score strata recovers the starved type in all environments, but its advantage over the best mixture of ranking and random audits is significant only in configurations with severe starvation; selection rules do not improve on a fixed policy. Analyses of the expanded errands dataset followed a plan frozen before three new seeds were collected, including a prospective evaluation on those seeds.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-24T17:13:00Z</published>
+    <arxiv:comment>Accepted at the MultiRobust workshop at AAAI 2027</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Aymen Fakhreddine</name>
+    </author>
+  </entry>
+</feed>
+

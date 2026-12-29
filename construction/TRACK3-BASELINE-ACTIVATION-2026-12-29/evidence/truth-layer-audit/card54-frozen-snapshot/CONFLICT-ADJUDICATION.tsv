@@ -1,0 +1,21 @@
+conflict_id	topic	old_side	current_winner	basis	status	delta_clause	residual_ref
+CFX-01	MAKER 定位	薄編譯腳手架／semantic product build plane	MAKER＝製造領域 GENIE agent-OS 的全自動工廠	Owner 2026-12-29 18:23/18:24	RESOLVED	D-01/D-04	
+CFX-02	MAKER 對外上限	CANDIDATE_ONLY	全工廠可產出可運作領域 GENIE；外部真門另分欄	Owner 18:24；AMBP-FULL C-15	RESOLVED	D-04	
+CFX-03	終態	HANDED_OFF	內部 handoff 保留，不作外部終態；factory 終態為領域 GENIE 成品待真門	Owner 18:24；AMBP-FULL C-16	RESOLVED	D-04	
+CFX-04	驗收形狀	腳手架過驗拆除／單元綠即過	呼叫面＋真任務收據＋故障注入＋五級宣稱＋三態結案；分級表凍結	Owner §授權(2)	RESOLVED	D-07	
+CFX-05	人格模型	真多人格／user-facing 多 Agent	單一 GENIE 總管＋ARTIFICIAL opt-in；角色分離≠真人數	Owner §superseded、§現行政策錨點	RESOLVED	D-13	
+CFX-06	資源配額	AMBP-FULL C-19 daily 55／checker 20／trial 15／reserve 10、QUOTA_EXHAUSTED_429	無配額、無百分比分配、無 elapsed 上限；成本只記錄；品質門保留	baseline CF-17/18/TH-09/16；Owner 無配額定案	RESOLVED（AMBP 本體不改，delta 懸置）	D-03	
+CFX-07	宿主序	Hermes-first	Muse 初期 L1；Hermes 後續軌	Owner §superseded	RESOLVED	D-13	
+CFX-08	C-17 正式退回率	退回率作終態／單一成功門檻	保留為內部品質指標；不替代 domain GENIE 成果驗收	Owner 18:24；AMBP C-17	RESOLVED	D-05	
+CFX-09	baseline MAKER 概念	產出 Artifact Candidate	編譯語意保留；範圍上限由 18:24 擴為 full factory＋operating domain GENIE	Owner 18:24；baseline C11-4b1e…	RESOLVED（bytes 不改）	D-04/D-16	
+CFX-10	12-26 AES 重構方案	薄型語意產品建造面	AES 控制面重用邊界保留；丟棄薄定位	Owner 18:24；source AES 討論:604-663	RESOLVED	D-02/D-04	
+CFX-11	九維基線狀態	Muse 0/5/4	本票原礦抽取建立九維 v1 草案；未定版前不宣稱完成	Owner 常設規則；本票 baseline v1	RESOLVED	D-02	R-01
+CFX-12	源礦引用	AMBP 不直引源礦 vs 基線需 source 錨點	兩層分開：基線研究可引 source；AMBP/delta 只引基線 ID	AMBP §0；baseline §13	RESOLVED	D-02	
+CFX-13	外部輪子	12-12 舊選型直接繼承	逐槽重對帳；成熟共識＋近三周訊號；未驗熱度不排名	Owner §授權(5)；local source/AES 討論	RESOLVED（資料限制照帳）	D-14	R-03
+CFX-14	封存舊礦	source＝正式規格	source＝ORE 只作證據；public spec 用 baseline-v1.1／delta	baseline CF-21、討論稿無施工位	RESOLVED	D-02	
+CFX-15	LAFE seats vs 人格	SEAT1/2/3 被誤讀真多人格	席位是執行／檢查／接手角色，不是人格或真人數	AMBP C-18；baseline 單人格總管	RESOLVED	D-13	
+CFX-16	VT-11..15 精確標籤	Muse 初步報告未檢得	以本票 §授權(2) 五項順序暫綁 VT-11..15；內容以本票明文為準	Owner 本票；Muse UNLOCATED	UNRESOLVED_RESIDUAL		R-02
+CFX-17	近三周外部熱門排名	要求近三周熱門＋成熟共識	本地訊號可列；無 U1 流量資料，不造排名	CKRS web NOT_CONFIGURED；source 自述	UNRESOLVED_RESIDUAL		R-03
+CFX-18	ND-R7-001 歸屬錨點	20:29 總管開發規劃	20:33 歸 MAKER、21:06 接受生效；查核門由 MAKER 執行、總管派工端持合卡判準表	Owner 21:06 補充；ND-R7-001 更正	RESOLVED	D-17	
+CFX-19	卡44看板能力與 MAKER 重疊	看板為 MAKER 待新建／第二任務 DB	看板核心以卡44／卡38 AMBP v1.0 為準；MAKER 流程以 delta 為準；只做介面增補，不複製 schema	Owner 21:03 補充；卡44原件 §0/§4/§5/§6/§13	RESOLVED（gen2 manifest 未落盤列 R-07）	D-18	R-07
+CFX-20	排程房數／席位假設	固定房數／席位上限	無固定房數上限；排程只以寫入衝突／真門窗／審查塞車為準	Owner 21:06 補充	RESOLVED	D-09	

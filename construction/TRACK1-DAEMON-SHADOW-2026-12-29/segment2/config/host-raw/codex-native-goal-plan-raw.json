@@ -1,0 +1,19 @@
+{
+  "exported_at": "2026-12-29T10:09:23Z",
+  "host_family": "codex",
+  "host_version": "local-codex-export-1",
+  "kind": "CODEX_NATIVE_GOAL_PLAN_RAW_EXPORT",
+  "observed_at": "2026-12-29T10:09:23Z",
+  "raw_payload": {
+    "goal": {
+      "goal_digest": "99d5610c5983a3023e9af4378a13632bdb17afa32eaf4d5de1bc30ff02ec00bf",
+      "ref": "G-TRACK1-DAEMON-S2-2026-12-29"
+    },
+    "plan": {
+      "plan_digest": "2315a877f5af659755b607f4a372c2c4724b249c58092d864a01395d866128a6",
+      "ref": "track1-daemon-s2-plan-r1"
+    }
+  },
+  "schema_version": 1,
+  "source_interface": "codex.native.goal_plan.export.v1"
+}

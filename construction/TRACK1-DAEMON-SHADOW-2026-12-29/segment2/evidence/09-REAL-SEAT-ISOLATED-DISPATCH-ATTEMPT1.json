@@ -1,0 +1,272 @@
+{
+  "authorization": {
+    "category": "CONTROLLED_ISOLATED_DRILL",
+    "directory": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK1-DAEMON-SHADOW-2026-12-29\\segment2\\drills\\real-isolated-seat",
+    "exception": "Card31 controlled isolated work order exception before activation gate",
+    "external_write_id": "EW-05-CONTROLLED-ISOLATED-ORCA-DISPATCH",
+    "partition": "segment2/drills/real-isolated-seat",
+    "revoked_after_drill": true,
+    "seat_type": "REAL_ISOLATED",
+    "target_seat": "seat_track1_s2_isolated"
+  },
+  "category": "CONTROLLED_ISOLATED_DRILL",
+  "checks": {
+    "ack_marker_received": false,
+    "broker_dispatched": true,
+    "evidence_validation_ok": true,
+    "journal_chain_ok": true,
+    "orch_dispatch_response_ok": true,
+    "real_dispatch_evidence_flag": true,
+    "seat_ready_file_present": true,
+    "seat_type_real_isolated": true,
+    "second_dispatcher_not_called": true,
+    "second_submit_rejected_already_consumed": true,
+    "task_cancelled_rollback": false,
+    "terminal_closed_rollback": true,
+    "terminal_output_has_ack": false
+  },
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "dispatch_id": "ctx_ea8ff9ba2617",
+  "dispatch_result": {
+    "action_id": "dispatch:WO-S2-ISOLATED-2026-12-29-001:a1",
+    "activation_gate_used": false,
+    "auto_reexecuted": false,
+    "category": "CONTROLLED_ISOLATED_DRILL",
+    "claim_ceiling": "TEST_ENV_ONLY",
+    "code": null,
+    "dispatch_id": "ctx_ea8ff9ba2617",
+    "dispatched_event_id": "evt_503e14b05ca5489d954e029339ef4ddc",
+    "dispatcher_called": true,
+    "evidence_digest": "sha256:c0ffd1f4a8bf9270a6dce4381445f30d72609965fff69248f4630bd21fb68ca0",
+    "evidence_kind": "CONTROLLED_ISOLATED_REAL_DISPATCH_DRILL_ONLY",
+    "evidence_label": "CONTROLLED_ISOLATED_REAL_DISPATCH_DRILL_ONLY",
+    "evidence_schema": "TRACK1-S2-DISPATCH-EVIDENCE/1",
+    "idempotency_key": "idem_3fb79a62bb3f57e3dc13772ab35867da",
+    "indeterminate": false,
+    "journal_event_id": "evt_4d97aaf22e9c49f9b4a198ec3002a432",
+    "ok": true,
+    "partition": "segment2/drills/real-isolated-seat",
+    "real_dispatch_evidence": true,
+    "reason": null,
+    "rejected": false,
+    "requires_l1_review": false,
+    "retryable": false,
+    "seat_type": "REAL_ISOLATED",
+    "spec_hash": "sha256:087013b5a28f01fe2450f79bfabde5bebead4eec0127225db222d1650abadc0e",
+    "spec_kind": "ISOLATED_ACK_ONLY",
+    "status": "DISPATCHED",
+    "target_seat": "seat_track1_s2_isolated",
+    "ticket_id": "TRACK1-DAEMON-S2-2026-12-29",
+    "work_order_id": "WO-S2-ISOLATED-2026-12-29-001"
+  },
+  "evidence_validation": {
+    "errors": [],
+    "evidence_kind": "CONTROLLED_ISOLATED_REAL_DISPATCH_DRILL_ONLY",
+    "ok": true,
+    "real_dispatch_evidence": true,
+    "seat_type": "REAL_ISOLATED"
+  },
+  "execution_class": "CONTROLLED_ISOLATED_REAL_DISPATCH_DRILL",
+  "generated_at_utc": "2026-12-29T10:46:20.233Z",
+  "host_authenticity_verified": false,
+  "idempotency_check": {
+    "journal_events_for_key": 3,
+    "second_dispatcher_calls": 0,
+    "second_submit": {
+      "action_id": null,
+      "activation_gate_used": false,
+      "auto_reexecuted": false,
+      "category": "CONTROLLED_ISOLATED_DRILL",
+      "claim_ceiling": "TEST_ENV_ONLY",
+      "code": "ALREADY_CONSUMED",
+      "consumed_idempotency_key": true,
+      "dispatch_id": null,
+      "dispatcher_called": false,
+      "evidence_kind": null,
+      "evidence_label": null,
+      "idempotency_key": "idem_3fb79a62bb3f57e3dc13772ab35867da",
+      "indeterminate": false,
+      "ok": false,
+      "partition": "segment2/drills/real-isolated-seat",
+      "real_dispatch_evidence": false,
+      "reason": "PRIOR_DISPATCH_DISPATCHED",
+      "rejected": true,
+      "requires_l1_review": false,
+      "retryable": false,
+      "seat_type": null,
+      "spec_hash": "sha256:087013b5a28f01fe2450f79bfabde5bebead4eec0127225db222d1650abadc0e",
+      "spec_kind": "ISOLATED_ACK_ONLY",
+      "status": "REJECTED_ALREADY_CONSUMED",
+      "target_seat": "seat_track1_s2_isolated",
+      "ticket_id": "TRACK1-DAEMON-S2-2026-12-29",
+      "work_order_id": "WO-S2-ISOLATED-2026-12-29-001"
+    }
+  },
+  "idempotency_key": "idem_3fb79a62bb3f57e3dc13772ab35867da",
+  "isolated_seat": {
+    "ack": null,
+    "ready": {
+      "authority_scope": "CONTROLLED_ISOLATED_REAL_DISPATCH_DRILL_ONLY",
+      "claim_ceiling": "TEST_ENV_ONLY",
+      "mode": "ISOLATED_STDIN_SINK_NO_EXEC",
+      "pid": 32524,
+      "ready_at_utc": "2026-12-29T10:45:59.088Z"
+    },
+    "seat_receipts": [],
+    "stdin_sink_no_exec": true
+  },
+  "note": "This is a real Orca dispatch to a controlled isolated stdin-sink seat; it is separate from the FAKE seat daemon-logic crash drill.",
+  "ok": false,
+  "orca": {
+    "dispatch_response": {
+      "ok": true,
+      "result": {
+        "dispatch": {
+          "acts_for": null,
+          "assignee_handle": "term_e78e259b-4d88-4f3e-a126-0146c325a10d",
+          "assignee_orca_session_id": null,
+          "assignee_pane_key": "92e84ac4-8e50-40e6-bf35-67c68ac9bddc:2bca9683-a160-40d0-98cc-afe8892eb63a",
+          "brief_context": null,
+          "brief_fetched_at": null,
+          "capability_hash": null,
+          "capability_revoked_at": null,
+          "chat_lineage": null,
+          "completed_at": null,
+          "consumer_generation": 0,
+          "contract_version": 1,
+          "created_at": "2026-12-29 10:45:59",
+          "creator_answer_delivery_id": null,
+          "creator_dispatch_id": null,
+          "creator_handle": "term_e78e259b-4d88-4f3e-a126-0146c325a10d",
+          "creator_orca_session_id": null,
+          "creator_pane_key": "92e84ac4-8e50-40e6-bf35-67c68ac9bddc:2bca9683-a160-40d0-98cc-afe8892eb63a",
+          "creator_turn_source": null,
+          "depth": 1,
+          "dispatched_at": "2026-12-29 10:45:59",
+          "failure_count": 0,
+          "follow_up_mail_at": null,
+          "follow_up_of_dispatch_id": null,
+          "for_message_id": null,
+          "host_scope": null,
+          "id": "ctx_ea8ff9ba2617",
+          "last_failure": null,
+          "last_heartbeat_at": null,
+          "launch_token_hash": null,
+          "origin_ref": null,
+          "process_incarnation": "a5aea923-a672-4daa-b17d-f49de4a18f61::C:\\Users\\user\\orca\\projects\\Home@@8bdf04ff:ed945b00-63d3-491e-86fa-78154fd5ce18",
+          "progress_note": null,
+          "progress_updated_at": null,
+          "retry_of_dispatch_id": null,
+          "run_id": "run_7ec5b003dfd2",
+          "starter_person": "owner",
+          "status": "dispatched",
+          "task_id": "task_791312e3eacb",
+          "termination_reason": null
+        },
+        "injected": false,
+        "mutation": {
+          "replayed": false,
+          "requestId": "415e62b7-e74a-4565-92a4-fb998c31736c"
+        }
+      }
+    },
+    "run_create_response": {
+      "ok": true,
+      "result": {
+        "objective": "AES Card31 controlled isolated dispatch drill (no agent, stdin sink only)",
+        "runId": "run_7ec5b003dfd2"
+      }
+    },
+    "run_id": "run_7ec5b003dfd2",
+    "task_create_response": {
+      "ok": true,
+      "result": {
+        "status": "ready",
+        "taskId": "task_791312e3eacb"
+      }
+    },
+    "task_id": "task_791312e3eacb",
+    "terminal_handle": "term_e78e259b-4d88-4f3e-a126-0146c325a10d",
+    "terminal_read": {
+      "_meta": {
+        "runtimeId": "5c25122f-c707-43da-8218-2821580afe70"
+      },
+      "id": "afa011d3-ba3d-4c40-a6f0-63fb7d06df9e",
+      "ok": true,
+      "result": {
+        "terminal": {
+          "handle": "term_e78e259b-4d88-4f3e-a126-0146c325a10d",
+          "latestCursor": "1",
+          "limited": false,
+          "nextCursor": "1",
+          "oldestCursor": "0",
+          "returnedLineCount": 1,
+          "source": "screen",
+          "status": "running",
+          "tail": [
+            "ISOLATED_SEAT_READY"
+          ],
+          "tailRows": [
+            {
+              "trailingSpaces": 0,
+              "wrapped": false
+            }
+          ],
+          "truncated": false
+        }
+      }
+    }
+  },
+  "partition": "segment2/drills/real-isolated-seat",
+  "rollback": {
+    "audit_records_retained": true,
+    "note": "Orca audit history is append-only and was not deleted.",
+    "rollback_ok": false,
+    "task_update_cancelled": {
+      "error": {
+        "code": "stable_pane_required",
+        "data": {
+          "orchestrationRequestId": "55af03ac-d066-4325-a72c-e06d84bf0802",
+          "originalCommand": [
+            "orca",
+            "orchestration",
+            "task-update",
+            "--id",
+            "task_791312e3eacb",
+            "--run",
+            "run_7ec5b003dfd2",
+            "--status",
+            "failed",
+            "--result",
+            "cancelled_after_controlled_isolated_drill_success",
+            "--json",
+            "--from",
+            "term_e78e259b-4d88-4f3e-a126-0146c325a10d"
+          ]
+        },
+        "message": "The coordinator terminal has no stable pane identity. Orchestration mutation request ID: 55af03ac-d066-4325-a72c-e06d84bf0802."
+      },
+      "ok": false
+    },
+    "terminal_close": {
+      "_meta": {
+        "runtimeId": "5c25122f-c707-43da-8218-2821580afe70"
+      },
+      "id": "691823cf-78f6-4a72-8f22-5f936de75f58",
+      "ok": true,
+      "result": {
+        "close": {
+          "handle": "term_e78e259b-4d88-4f3e-a126-0146c325a10d",
+          "ptyKilled": true,
+          "tabId": "92e84ac4-8e50-40e6-bf35-67c68ac9bddc"
+        }
+      }
+    }
+  },
+  "runner": "tools/run_real_isolated_dispatch.py",
+  "schema": "TRACK1-S2-REAL-SEAT-ISOLATED-DISPATCH/1",
+  "spec_hash": "sha256:087013b5a28f01fe2450f79bfabde5bebead4eec0127225db222d1650abadc0e",
+  "target_seat": "seat_track1_s2_isolated",
+  "ticket_id": "TRACK1-DAEMON-S2-2026-12-29",
+  "work_order_id": "WO-S2-ISOLATED-2026-12-29-001"
+}

@@ -1,0 +1,139 @@
+{
+  "schema_version": 1,
+  "kind": "DeliveryManifest",
+  "created_at": "2026-12-29T14:07:21.352545+00:00",
+  "root_ref": ".",
+  "canonical_report": "research-report.md",
+  "file_count": 21,
+  "total_bytes": 355786,
+  "files": [
+    {
+      "path": "brief.json",
+      "role": "artifact",
+      "bytes": 13672,
+      "sha256": "879b2f19cacb599e8595ddd220919775700f338431e78bec61fc7539e23d0718"
+    },
+    {
+      "path": "jit-state.json",
+      "role": "artifact",
+      "bytes": 14435,
+      "sha256": "354a1cf4434ef20633e772b590118f9e9372f07d9a4a8d5d045338c48cd51c03"
+    },
+    {
+      "path": "query-summary.json",
+      "role": "artifact",
+      "bytes": 2871,
+      "sha256": "026dba583b7960d775b821c30a7bdff5a133e97b335608dd6d92175b1972609e"
+    },
+    {
+      "path": "registry.json",
+      "role": "artifact",
+      "bytes": 2206,
+      "sha256": "cd02a9c70248dde4bf4d4e7684d1c8bbb6714271817b152d17ab5873bbdd0701"
+    },
+    {
+      "path": "report-audit.json",
+      "role": "artifact",
+      "bytes": 4222,
+      "sha256": "321d6f5391490b1c962b385e930fc59b58b197baedda6362a57aac681daacfe0"
+    },
+    {
+      "path": "research-report.md",
+      "role": "canonical_report",
+      "bytes": 17967,
+      "sha256": "18383dbbb3c907e30725b02cc17a72c304837c24b88675155e02ebe12ef11044"
+    },
+    {
+      "path": "searches/automation/findings-full.json",
+      "role": "artifact",
+      "bytes": 2000,
+      "sha256": "762b377cc43633d1a7f44c441dc4cc7e0699885aaf4fdd340ff6d91f575d001f"
+    },
+    {
+      "path": "searches/automation/query-ledger.json",
+      "role": "evidence",
+      "bytes": 13300,
+      "sha256": "0f92de7537462bb118e4a32744ab22ba0ceee2c0d4171fb671d08e77b4135dc9"
+    },
+    {
+      "path": "searches/automation/roots-snapshot.json",
+      "role": "artifact",
+      "bytes": 4240,
+      "sha256": "e76fe58f639e9a89a1e443d9e66574923e0f5b3b15786e510383948c2a939445"
+    },
+    {
+      "path": "searches/candidate-only/findings-full.json",
+      "role": "artifact",
+      "bytes": 31034,
+      "sha256": "1459283f9cb77da29011d6b67863a9230e983c9275941ac1e8469912d2918c1e"
+    },
+    {
+      "path": "searches/candidate-only/query-ledger.json",
+      "role": "evidence",
+      "bytes": 42135,
+      "sha256": "96dd845e207dfbd6f7631dec267458c5961566ddd9c0e38b14f43592e64cf6d8"
+    },
+    {
+      "path": "searches/candidate-only/roots-snapshot.json",
+      "role": "artifact",
+      "bytes": 10434,
+      "sha256": "61df06dd7521b04d9ec8cafefa8500fabfe17cbb2a035eaf19408afe0e2344b5"
+    },
+    {
+      "path": "searches/factory-positioning/query-ledger.json",
+      "role": "evidence",
+      "bytes": 8529,
+      "sha256": "a21e9533490f151a2565419637a01d769fcd078ef3b411642b76df55641e6b7d"
+    },
+    {
+      "path": "searches/factory-positioning/roots-snapshot.json",
+      "role": "artifact",
+      "bytes": 3428,
+      "sha256": "1b469292ed150f099073bd1179520064e8e20fe1c2f548c2a006fdbc74a9a08e"
+    },
+    {
+      "path": "searches/maker/query-ledger.json",
+      "role": "evidence",
+      "bytes": 62480,
+      "sha256": "19c9cf6653a666013841a64c1e2a7ea0030a77d62d472f6b95db3522d18869e2"
+    },
+    {
+      "path": "searches/maker/roots-snapshot.json",
+      "role": "artifact",
+      "bytes": 26311,
+      "sha256": "7127bef5cb00add5cf91cb8c625d6e1197dde93a946e9d1fbc91a1675053a261"
+    },
+    {
+      "path": "searches/nine-dimensions/query-ledger.json",
+      "role": "evidence",
+      "bytes": 9183,
+      "sha256": "330b15f44b309017627ae57c05a0d0a6ab9352c2d59e9db6dc5652235de92cef"
+    },
+    {
+      "path": "searches/nine-dimensions/roots-snapshot.json",
+      "role": "artifact",
+      "bytes": 3516,
+      "sha256": "95731b07d64290cd7a4751069670ed824e98927f21f5c2b564a7608dd12fbfcc"
+    },
+    {
+      "path": "searches/quota/findings-full.json",
+      "role": "artifact",
+      "bytes": 32030,
+      "sha256": "941d37f1a12ef503fac32fa4eeb2bd69bed295b937e7b736c927464a0f3aa18f"
+    },
+    {
+      "path": "searches/quota/query-ledger.json",
+      "role": "evidence",
+      "bytes": 39702,
+      "sha256": "7504e8173dbe927afa0e3014c97855fce3e371fe0ee59470a7dd0d5ab4fd7def"
+    },
+    {
+      "path": "searches/quota/roots-snapshot.json",
+      "role": "artifact",
+      "bytes": 12091,
+      "sha256": "477145c8c6b96430a339da04bb36c284f7f950e73a5a6108f98ce87cc7c3b850"
+    }
+  ],
+  "issues": [],
+  "ok": true
+}

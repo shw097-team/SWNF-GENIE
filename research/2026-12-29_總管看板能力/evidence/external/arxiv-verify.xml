@@ -1,0 +1,353 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/CyE4i/5IwTF4Qze/D2Qq35P6E80</id>
+  <title>arXiv Query: search_query=all:"agent" AND all:"verification" AND all:"reliability" AND submittedDate:"202612010000 TO 202612292359"&amp;id_list=&amp;start=0&amp;max_results=10</title>
+  <updated>2026-12-29T11:29:33Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22agent%22+AND+(all:%22verification%22+AND+(all:%22reliability%22+AND+submittedDate:%22202612010000+TO+202612292359%22))&amp;start=0&amp;max_results=10&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>61</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2612.44822v1</id>
+    <title>Privacy-Preserving Edge-Cloud Agent Collaboration through Commitment-Boundary Verification</title>
+    <updated>2026-12-28T13:13:29Z</updated>
+    <link href="https://arxiv.org/abs/2612.44822v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.44822v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Tool-augmented agents acting on private user records under complex policies face a sharp tension between cloud privacy exposure and standalone edge policy errors. Existing privacy-preserving frameworks adopt redacted cloud planning, inducing a structural deadlock. Removing sensitive entities and temporal cues blinds remote planners to relational semantics, whereas maintaining multi-turn coherence requires persistent aliases that expose linkable entity graphs to an honest-but-curious provider. Keeping plaintext local also defeats uncertainty routing because compact edge models exhibit silent overconfidence, yet routine read-only queries execute reliably while policy violations concentrate at commitment boundaries. Exploiting unidirectional privacy asymmetry, we propose Privacy-Preserving Control Offloading, a control-to-local paradigm where the edge retains plaintext execution authority while a stateless cloud critic audits only committal drafts over per-call randomized aliases, relation-preserving abstractions, and a fail-closed barrier, downlinking compact conditional branches resolved locally after rolling back polluted draft reasoning. Across diverse policy domains and external tool suites without domain engineering, our framework markedly surpasses redacted cloud planning, matches plaintext cloud reliability with far fewer remote calls, eliminates direct literal disclosure and cross-call alias linkability without a privacy utility tax, resists frontier inference attacks, and substantially accelerates edge execution.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-28T13:13:29Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Tao Huang</name>
+    </author>
+    <author>
+      <name>Guosen Wu</name>
+    </author>
+    <author>
+      <name>Yibo Liu</name>
+    </author>
+    <author>
+      <name>Xu Yang</name>
+    </author>
+    <author>
+      <name>Guolong Zheng</name>
+    </author>
+    <author>
+      <name>Chen Hou</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.41881v1</id>
+    <title>Scaling Physical Intelligence through Verifiable Experience</title>
+    <updated>2026-12-25T07:31:37Z</updated>
+    <link href="https://arxiv.org/abs/2612.41881v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.41881v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Deploying physical intelligence in the real world faces a practical dilemma. End-to-end policies demand massive demonstration data whenever tasks change, whereas running frontier models live in the control loop introduces latency and recurring API bills that are untenable for customers. We address both bottlenecks by front-loading frontier-model exploration into parallel simulation. By scaling verifiable experience offline, our system turns open-ended model reasoning into reliable local policies that run on-device with lightweight perception models, requiring zero cloud inference at deployment. To ensure this simulated experience transfers to the real world, we introduce a closed-loop Recursive Self-Improvement (RSI) pipeline. It first reconstructs physics-calibrated simulation scenes from real captures. Within these scenes, an agent evolves policies using only hardware-available sensors under injected noise, blocking privileged simulator shortcuts. Converged policies then deploy zero-shot onto physical hardware without rewrites. In turn, real-world rollouts form a closed experience loop that enables the agent to continuously self-improve the system. What generalizes in this paradigm is the self-improving loop itself, not a single universal policy: given any verifiable environment, the same RSI engine rapidly discovers high-performing controllers without demonstrations. It reaches 100.0% on LIBERO (87.7% on LIBERO-Plus, 87.6% on LIBERO-PRO 1.0, and 79.3% on Pro 2.0), 80.08% on NVIDIA RoboLab-120, 86.6% on RoboDojo, and 94.80% on RoboTwin 2.0, and extends directly beyond robotics to autonomous driving, scoring 95.84 PDMS on NAVSIM v1 and 56.98 Combined EPDMS on NAVSIM v2. In this report, we detail the complete RSI architecture, verification protocols, and empirical insights behind these evolved policies.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-25T07:31:37Z</published>
+    <arxiv:comment>40 pages, 24 figures. Technical Report by Synthoid.ai Physical Intelligence Research Team. Project Page: https://synthoid.cn/verifiable-experience-rsi</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Wei Chen</name>
+    </author>
+    <author>
+      <name>Ruihao Xiao</name>
+    </author>
+    <author>
+      <name>Rufeng Xiao</name>
+    </author>
+    <author>
+      <name>Zihan Yang</name>
+    </author>
+    <author>
+      <name>Aoxiang Gong</name>
+    </author>
+    <author>
+      <name>Boran Zhang</name>
+    </author>
+    <author>
+      <name>Jae Kyu Choi</name>
+    </author>
+    <author>
+      <name>Jiayu Wu</name>
+    </author>
+    <author>
+      <name>Jieqi Chen</name>
+    </author>
+    <author>
+      <name>Xinhai Sun</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.41017v1</id>
+    <title>GCL-MAD: Graph-Guided Conflict Localization for LLM Multi-Agent Debate</title>
+    <updated>2026-12-24T14:06:39Z</updated>
+    <link href="https://arxiv.org/abs/2612.41017v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.41017v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Multi-agent debate (MAD) has emerged as a promising paradigm for improving the reasoning capabilities of large language models. However, final decisions in existing MAD may be influenced by arguments presented with greater fluency or confidence rather than the actual correctness of reasoning. Moreover, intermediate reasoning errors are often embedded within plausible complete reasoning trajectories, making it difficult to identify which specific steps are responsible for an incorrect conclusion. To address these limitations, we propose \method{}, a structured multi-agent debate framework that shifts debate from exchanging complete reasoning trajectories to reasoning about verifiable epistemic components. Specifically, outputs from agents with complementary roles are organized into structured fields, such as an answer, assumptions, or skeptical points or boundary conditions, with each populated field represented as one epistemic component node. Based on these components, a graph-construction agent organizes potential relationships among these components into an Epistemic Conflict Graph, where conflict edges are associated with explicit rationales describing their underlying causes. Guided by this graph, \method{} identifies conflict-related edges and their associated components, enabling targeted verification only within these regions rather than re-verifying complete reasoning trajectories. Experiments across six reasoning benchmarks and two backbone models show that \method{} consistently improves reasoning performance and supports more reliable answer correction through localized verification.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-24T14:06:39Z</published>
+    <arxiv:comment>25 pages</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Qiqi Wan</name>
+    </author>
+    <author>
+      <name>Jingyun Zhang</name>
+    </author>
+    <author>
+      <name>Hao Peng</name>
+    </author>
+    <author>
+      <name>Li Sun</name>
+    </author>
+    <author>
+      <name>Zhenhao Huang</name>
+    </author>
+    <author>
+      <name>Na Han</name>
+    </author>
+    <author>
+      <name>Cunli Mao</name>
+    </author>
+    <author>
+      <name>Min He</name>
+    </author>
+    <author>
+      <name>Hui Lin</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.40269v2</id>
+    <title>TraceCraft: Synthesizing and Verifying Agent Trajectories in Executable Environments</title>
+    <updated>2026-12-28T02:24:08Z</updated>
+    <link href="https://arxiv.org/abs/2612.40269v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.40269v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Training reliable tool-using agents requires interaction data that reflects realistic user behavior, executable actions, and verifiable outcomes. Synthesizing such data is challenging because task feasibility depends on environment state and domain policies, while successful completion alone does not establish the correctness of intermediate actions. We introduce TraceCraft, a modular framework for synthesizing and verifying multi-turn agent trajectories in executable environments. The framework composes scenarios from available capabilities, user profiles, and environment profiles, and jointly generates tasks and success specifications grounded in the initial state. An adaptive user simulator interacts with an assistant that uses an interchangeable agent backbone to act in the executable environment. Quality control combines general rule-based checks, model-based assessment, and policy- and observation-derived invariants. Across four environment sources, the pipeline retains over 8k trajectories containing over 90k trainable assistant turns after quality control. Supervised fine-tuning improves the average score across four representative benchmarks for both Qwen3-4B and Qwen3-8B, achieving competitive results compared to existing datasets. These results support combining executable interaction, adaptive user simulation, and fine-grained verification to produce useful supervision for agent post-training. The code is publicly available.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-24T03:58:12Z</published>
+    <arxiv:comment>A technical report</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Xingshan Zeng</name>
+    </author>
+    <author>
+      <name>Haiwei Xue</name>
+    </author>
+    <author>
+      <name>Jinbin Fu</name>
+    </author>
+    <author>
+      <name>Dingsheng Li</name>
+    </author>
+    <author>
+      <name>Lideng Feng</name>
+    </author>
+    <author>
+      <name>Peng Xiao</name>
+    </author>
+    <author>
+      <name>Zisen Lin</name>
+    </author>
+    <author>
+      <name>Yanjie Duan</name>
+    </author>
+    <author>
+      <name>Xin Jiang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.39541v1</id>
+    <title>NextDuplex: A Three-Tier Benchmark for Real-World Chinese Contact-Center Voice Agents</title>
+    <updated>2026-12-23T17:16:22Z</updated>
+    <link href="https://arxiv.org/abs/2612.39541v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.39541v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Telephone customer-service agents operate over narrowband channels with background bystander speech, mid-utterance pauses, overlapping turns, and strict real-time latency budgets. Isolated module tests miss real-time cross-module interactions, while adaptive multi-turn simulations diverge once two agents respond differently, preventing matched turn-level comparisons. We present NextDuplex, a three-tier benchmark for Chinese contact-center voice agents. Tier P1 benchmarks nine standalone tasks spanning target-speaker voice activity detection (VAD), automatic speech recognition (ASR), causal stereo turn control, audio and reference-text knowledge-base (KB) retrieval, text-based tool calling, and post-call form extraction and disposition classification. Tier P2 uses 300 fixed-prefix, two-track audio probes across Pause &amp; Turn-End, Overlap &amp; Barge-In, and Tool &amp; KB Grounding suites under a unified 1.5 s real-time telephony budget to compare live decisions under identical context. Tier P3 evaluates 120 multi-turn episodes (five domains x six archetypes x four controlled stress variants) in a three-view sandbox pairing an empirical caller simulator, a virtual user phone, and four-gate verification (State, Safety, Stream, and Speech gates) across cascaded (P1-P3), end-to-end speech (P2-P3), and specialized full-duplex voice agents. Across 30+ P1 models and 3,240 live P2/P3 trials, we release de-identified P1 splits and standardized, oracle-verified P2/P3 suites that expose the telephony latency-reliability-duplex trade-off.</summary>
+    <category term="cs.SD" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-23T17:16:22Z</published>
+    <arxiv:comment>15 pages, 6 figures, 10 tables. Code: https://github.com/zhivita/NextDuplex ; Dataset: https://huggingface.co/datasets/ZhiVita/NextDuplex</arxiv:comment>
+    <arxiv:primary_category term="cs.SD"/>
+    <author>
+      <name> NextDuplex Team</name>
+    </author>
+    <author>
+      <name>Zheqian Chen</name>
+    </author>
+    <author>
+      <name>Jiaqiang Hong</name>
+    </author>
+    <author>
+      <name>Zhicheng Huang</name>
+    </author>
+    <author>
+      <name>Xinghua Jiang</name>
+    </author>
+    <author>
+      <name>Yuanyang Jin</name>
+    </author>
+    <author>
+      <name>Dongsen Liu</name>
+    </author>
+    <author>
+      <name>Qing Sun</name>
+    </author>
+    <author>
+      <name>Sitao Tan</name>
+    </author>
+    <author>
+      <name>Chenye Wang</name>
+    </author>
+    <author>
+      <name>Zetian Wang</name>
+    </author>
+    <author>
+      <name>Xi Wu</name>
+    </author>
+    <author>
+      <name>Luyao Yin</name>
+    </author>
+    <author>
+      <name>Yue Yuan</name>
+    </author>
+    <author>
+      <name>Zheyu Zhang</name>
+    </author>
+    <author>
+      <name>Wangda Zhu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.38553v1</id>
+    <title>ComAgent3D: An Agentic System for Point Cloud Completion in the Wild</title>
+    <updated>2026-12-23T08:20:48Z</updated>
+    <link href="https://arxiv.org/abs/2612.38553v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.38553v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Point cloud completion aims to recover complete object geometry from partial observations, yet reliable completion of real-world scans remains challenging. Existing methods rely on learned mappings or predefined reconstruction pipelines, without explicitly reasoning about the observed object's structure to determine how it should be completed. We introduce ComAgent3D, an agentic system for zero-shot point cloud completion that uses a multimodal large language model (MLLM) to interpret partial observations, direct reconstruction tools, and iteratively verify and correct the resulting shapes. ComAgent3D translates its understanding of partial observations into completion instructions and coordinates image completion and image-to-3D generation to infer complete object structures. The completed image supports both structural verification and global shape alignment with the input in pose and scale. To recover instance-specific geometry, a refinement agent distinguishes shape errors from missing observations and selects geometric corrections that fit observed surfaces while preserving plausible unobserved structures. Feedback from intermediate results allows the agents to revise generation instructions and correction decisions. We further extend the system to single-image scene reconstruction. Extensive experiments demonstrate that ComAgent3D substantially outperforms existing methods on real-world point cloud completion benchmarks and achieves state-of-the-art performance in both tasks. Our code is available at https://github.com/Tumb1eweed/ComAgent3d.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-23T08:20:48Z</published>
+    <arxiv:comment>17 pages, 14 figures, 6 tables. Extended version of GenPC (CVPR 2025, arXiv:2502.19896)</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Rui Chen</name>
+    </author>
+    <author>
+      <name>Zhe Zhu</name>
+    </author>
+    <author>
+      <name>An Li</name>
+    </author>
+    <author>
+      <name>Piaopiao Yu</name>
+    </author>
+    <author>
+      <name>Song Wang</name>
+    </author>
+    <author>
+      <name>Mingqiang Wei</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.36176v1</id>
+    <title>Human-Grounded User Dynamics for Evaluating and Training Tool-Calling Agents</title>
+    <updated>2026-12-22T03:07:30Z</updated>
+    <link href="https://arxiv.org/abs/2612.36176v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.36176v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Tool-calling benchmarks evaluate agents with LLM simulators that homogenize user behavior into uniformly cooperative dialogues and judge mainly by final outcomes. In practice, real users raise concerns, withhold approval, revise constraints, and request verification during dialogue. Agents degrade sharply under these shifts, so homogenized simulators mask real failures. Prior non-collaborative benchmarks test only fixed traits such as impatience rather than modeling how users react across turns. Meanwhile, final outcomes alone miss intermediate failures that degrade interaction quality. Grounded in real human-agent conversations, we formalize a six-dimensional user interaction state unifying dynamic user simulation and turn-level evaluation. Adding seven fixed-goal user dynamics to $τ^3$-bench reduces task success across five agents by 7.97-14.95 percentage points. Turn-level evaluation exposes an illusion of task success: 71.0-91.8% of successful dynamics runs contain at least one local failure, showing that final outcomes alone are insufficient. Finally, fine-tuning solely on homogenized ordinary dialogues does not reliably improve dynamic performance and can even degrade it. By contrast, supervised fine-tuning (SFT) on dynamics trajectories raises single-trial dynamics success ($pass^1$) by 6.49-8.80 points and reduces local failures by 23.5-33.9% (relative). A 4B model then surpasses a base 27B model and outperforms ordinary SFT even on ordinary tasks.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.HC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-22T03:07:30Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Yike Shi</name>
+    </author>
+    <author>
+      <name>Lyuxin Xue</name>
+    </author>
+    <author>
+      <name>Jiangming Yang</name>
+    </author>
+    <author>
+      <name>Wei Wu</name>
+    </author>
+    <author>
+      <name>Hua Shen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.35410v1</id>
+    <title>BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout</title>
+    <updated>2026-12-21T18:23:37Z</updated>
+    <link href="https://arxiv.org/abs/2612.35410v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.35410v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Passing basic verification covering DRC, LVS, parasitic extraction, and post-layout SPICE simulation is the standard success criterion for LLM-generated analog IC layouts. Yet "verified" agent layouts can still fail or degrade severely under layout-dependent and reliability effects. Existing benchmarks miss this gap: they lack open same-verifier human references and grade visible specs, area, or geometric heuristics rather than stress-induced circuit degradation. We introduce BeyondDRC, an open benchmark of 30 SkyWater SKY130A analog circuits anchored by 248 hours of full-custom human-expert reference layouts. BeyondDRC scores verified layouts with Stress-Win%, a strict Pareto win rate built on five representative, deterministic first-order physical stress tests: via redundancy, electromigration, resistive substrate coupling, process gradient, and well proximity effect. Across 270 runs of nine LLM agents, frontier models pass basic verification on 86.7%--100% of circuits, whereas all six non-frontier models fail every large circuit (&gt;60 devices). Under held-out stress evaluation, however, 94.5% of passing agent layouts fall behind human experts on at least one stress test. Omission of via redundancy is near-universal, and even beyond vias, 45.9% still trail on at least one of the other four physical stress tests. Overall, human experts lead the strongest agent by a significant 15.0 percentage points on Stress-Win%. Finally, we evaluate test-time interventions to close this gap. Visual feedback alone fails to reduce stress-test losses, while in-loop stress diagnostics face high solver runtimes and tend toward reactive local patches. By contrast, concise layout guidelines sharply cut these losses at zero stress-solver cost.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-21T18:23:37Z</published>
+    <arxiv:comment>19 pages, 9 figures, 11 tables. Code and benchmark: https://github.com/LiixTT/BeyondDRC</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Xintian Li</name>
+    </author>
+    <author>
+      <name>Zhishuai Zhang</name>
+    </author>
+    <author>
+      <name>Lu Jie</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.35142v1</id>
+    <title>When Agent Records Cannot Identify an Origin: Observational Equivalence, Evidence Dependency and Evaluative Reporting in Multi-Agent Incident Forensics</title>
+    <updated>2026-12-21T16:29:59Z</updated>
+    <link href="https://arxiv.org/abs/2612.35142v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.35142v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Autonomous multi-agent systems built on large language models delegate tasks, spawn subordinate agents, exchange intermediate claims and propagate compromised states. After an incident, the surviving records may be incomplete, mutually dependent, false, or cryptographically intact without preserving the causal origin of the event. We ask a question that precedes any attribution algorithm: when can the surviving evidence distinguish competing causal histories, and how should a forensic scientist report the result when it cannot? We separate the latent causal history from the processes that generate and derive evidence, treat integrity, provenance, semantic validity and causal identifiability as distinct properties, and distinguish the agent that executed an action, the agent that initiated the causal chain and the party responsible for the system. We define observational equivalence and the resulting candidate set of origins, and show that records derived from a common source add no evidential weight, so likelihood ratios must not be multiplied across copies. Closed-form results for a two-origin model with fallible provenance, an imperfect witness and possibly dependent evidence loss yield two practical consequences: when both channels survive, Bayes-optimal accuracy equals that of the more reliable channel while the likelihood ratio still depends on both, and shared failure of channels lowers attainable accuracy below the value implied by independence. We translate these results into a reporting structure based on propositions, likelihood ratios and an explicit identifiability statement, and into requirements for logging, incident response and procurement. All quantitative results are analytical consequences of stated assumptions, not estimates of operational performance.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.MA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-21T16:29:59Z</published>
+    <arxiv:comment>13 pages, 4 figures. Ancillary file: verification script</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Zeno Geradts</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.35119v1</id>
+    <title>Senior SWE-bench: Evaluating Coding Agents as Senior Software Engineers</title>
+    <updated>2026-12-21T16:21:22Z</updated>
+    <link href="https://arxiv.org/abs/2612.35119v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.35119v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Coding agents are expected to perform like senior engineers: they are tasked with building features from underspecified requirements, investigating and fixing bugs from user-reported symptoms, and writing high-quality code that meets broader codebase standards. However, popular benchmarks evaluate agents like "junior" software engineers, with highly specified instructions and a focus on behavioral correctness alone. This gap is a consequence of standard grading approaches: pre-written verifiers require full interface specification while LLM-as-a-judge approaches give up the reliability of executing code. Neither can reliably grade senior-level work, which admits many valid solutions that differ in quality. We close the gap with two mechanisms: a verification agent that writes verifier tests adapted to each solution, and a taste judge that assesses code quality in a grounded manner. Using these techniques, we built Senior SWE-bench, a benchmark of 100 tasks (50 public and 50 held-out to resist contamination) drawn from real senior engineering work. Tasks are "design-and-build" (e.g., new features addressing user stories) or "investigate-and-fix" (e.g., diagnosing and solving complex bugs), and instructions are naturally underspecified (on average, 26% of the median length of those in SWE-Bench Pro). Evaluating 46 frontier agent configurations with these grading mechanisms, we find that the best behavioral-correctness avg@3 is 60.7%, while the best overall avg@3 (which also considers taste) is only 34.6%. More broadly, we show that for frontier agents, correctness and taste rankings often diverge, and that Senior SWE-bench tasks can reveal trends in model behavior.</summary>
+    <category term="cs.SE" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-21T16:21:22Z</published>
+    <arxiv:comment>Published as a conference paper at ICLR 2027. Project page: https://senior-swe-bench.snorkel.ai</arxiv:comment>
+    <arxiv:primary_category term="cs.SE"/>
+    <author>
+      <name>Henry R. Ehrenberg</name>
+    </author>
+    <author>
+      <name>Vincent Sunn Chen</name>
+    </author>
+    <author>
+      <name>Austin W. Hanjie</name>
+    </author>
+    <author>
+      <name>Gabriel Orlanski</name>
+    </author>
+    <author>
+      <name>Devjeet Raj Roy</name>
+    </author>
+    <author>
+      <name>Frederic Sala</name>
+    </author>
+    <author>
+      <name>Karthik R. Narasimhan</name>
+    </author>
+  </entry>
+</feed>
+

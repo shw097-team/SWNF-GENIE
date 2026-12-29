@@ -1,0 +1,169 @@
+{
+  "receipt_type": "IndependentCheckerReceipt/1",
+  "revision": 2,
+  "verified_at_utc": "2026-12-29T14:04:27Z",
+  "checker_mode": "SAME_MODEL_BOUNDED",
+  "fresh_context": true,
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "host_authenticity_verified": false,
+  "scope": {
+    "gen2_root": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\SWNF GENIE_Workspace\\gen2",
+    "research_root": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\SWNF GENIE_Workspace\\research\\2026-12-29_總管看板能力",
+    "read_only_except": [
+      "evidence/board/checker/INDEPENDENT-CHECKER-REPORT.md",
+      "evidence/board/checker/INDEPENDENT-CHECKER-RECEIPT.json"
+    ],
+    "python": "bundled python 3.12 (C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1221-1159-0_26.1221.1159.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe)"
+  },
+  "review_history": [
+    {
+      "round": 1,
+      "verified_at_utc": "2026-12-29T14:01:06Z",
+      "result": "FAIL",
+      "blocking_count": 2,
+      "blocking_ids": [
+        "BF-01",
+        "BF-02"
+      ],
+      "summary": "MANIFEST.json (built 13:53:24Z) was stale for EXIT-REPORT.md and TASKS.tsv (edited 13:53:32Z / 13:54:11Z); OWNERSHIP-RECONCILIATION.json claimed PASS with a stale EXIT-REPORT.md hash. All functional/crypto checks passed."
+    },
+    {
+      "round": 2,
+      "verified_at_utc": "2026-12-29T14:04:27Z",
+      "result": "PASS",
+      "blocking_count": 0,
+      "blocking_ids": [],
+      "summary": "Main re-ran tools/build_deliverables.py at 14:02:28Z. MANIFEST.json now has 246 entries and 246/246 match disk; OWNERSHIP-RECONCILIATION.json result=PASS with current EXIT-REPORT.md hash a651447b... (14/14 entries match). All other checks re-confirmed unchanged."
+    }
+  ],
+  "checks": [
+    {
+      "id": "C-01",
+      "passed": true,
+      "detail": "Policy SHA-256 recomputed independently on research originals and gen2 copies (byte-identical): SHADOW-BOARD-1.json=9299043802c3637811d462027018b72c33f53d1bbc86b17fd685625cd991fdc6; OBSERVABILITY-1.json=3b8ed209784cd10b2291b67cd0a0633f893e99cf15f1418efb27d80cf8d57622; both equal expected values."
+    },
+    {
+      "id": "C-02",
+      "passed": true,
+      "detail": "bundle_digest recomputed from research bundle/bundle.json via canonical JSON (ensure_ascii=False, sort_keys=True, separators=(',',':'), excluding only bundle_digest): bf005deefac202dd11465494bd6524487bac6c0a4ffea5a2a0435f3f28335067 == declared."
+    },
+    {
+      "id": "C-03",
+      "passed": true,
+      "detail": "content_digest recomputed with same canonicalization excluding bundle_digest/content_digest/created_at: c882ba9a5c2aa7f714434cbf5bf0b413ed260adba42e8b9f1f9538679af0b1f2 == declared."
+    },
+    {
+      "id": "C-04",
+      "passed": true,
+      "detail": "All 6 bundle members (packs/01..04, dag.tsv, discovery.json) sha256 match bundle.json on disk."
+    },
+    {
+      "id": "C-05",
+      "passed": true,
+      "detail": "TRACEABILITY-MATRIX.tsv: 25 rows BR-01..BR-25 unique; ACCEPTANCE-MATRIX.tsv: 25 rows AC-01..AC-25 unique; AC req_ids cover all 25 BR (missing=0, extra=0). Matrix sha pins match."
+    },
+    {
+      "id": "C-06",
+      "passed": true,
+      "detail": "acceptance/ACCEPTANCE-SUMMARY.json result=PASS exit_code=0, ac_failed=[], ac_missing=[]; AC-01..25 all PASS exit_code=0; each AC-XX.raw.txt exists (100 B) and sha256 matches raw_sha256; each AC-XX.exit.txt='0'; ACCEPTANCE-EXIT.txt='0'."
+    },
+    {
+      "id": "C-07",
+      "passed": true,
+      "detail": "fault-injection.json total=37, 37 cases, ids exactly F01..F37, all blocked=true/leak=false, leaks=0, leaked_ids=[], result=PASS; raw mirrors; fault-injection.exit.txt='0'."
+    },
+    {
+      "id": "C-08",
+      "passed": true,
+      "detail": "NEGATIVE-CONTROL-RECEIPT.json (disable-guard F01): caught_as_fail=true, leaks=1, leaked_ids=['F01'], suite_exit_code=1; corroborated by fault-injection-disabled-F01.json (leaks=1, F01 blocked=false/leak=true, result=FAIL) and disable-guard-run ACCEPTANCE-EXIT.txt='1'."
+    },
+    {
+      "id": "C-09",
+      "passed": true,
+      "detail": "NEGATIVE-CONTROL-MISSING-AC-RECEIPT.json (missing-ac AC-13): caught_as_fail=true, id_errors=[], missing_node_errors=['AC-13: no test node mapped (negative control)']; missing-ac-run summary result=FAIL ac_failed=['AC-13'], ACCEPTANCE-EXIT.txt='1', AC-13.exit.txt absent, other 24 AC exit files '0'."
+    },
+    {
+      "id": "C-10",
+      "passed": true,
+      "detail": "pytest-full.raw.txt tail '91 passed in 4.42s'; pytest-full.exit.txt='0'; raw sha256 6635953e93f1f8c07992380c6300a86aad36421934d54f74eb06841fca583ec3 matches EXIT-REPORT claim."
+    },
+    {
+      "id": "C-11",
+      "passed": true,
+      "detail": "PREWORK-RECEIPT.json result=PASS failures=[]. Anchors re-hashed: gen1 HANDOFF.md=1968d81e... unchanged, AMBP v1.0=4d18c4c2... unchanged, gen1 MODULE-CONTRACT/AMBP-1 unchanged. External non-gen2 anchors drifted since prework snapshot (observed, not gen2 defect): GENIE-MAKER baseline NINE-DIM-BASELINE-v1.md (ee40c22e -> a0674db0 -> 9c608b08..., mtime 13:56:19Z) and AES_Workspace/CURRENT-STATUS.json (4a803670 -> 3a63bee9..., mtime 13:24:50Z)."
+    },
+    {
+      "id": "C-12",
+      "passed": true,
+      "detail": "Static review (board files unchanged: INTERFACE-MANIFEST.json sha 2a8d3bcc... identical and 34/34 file_hashes match): GateService default FailClosedVerifier; SyntheticTestVerifier requires test_only=True + SYNTHETIC_TEST_ENTRY + TEST_AUTH_RECEIPT + principal + registered; FEATURE_FLAGS S1_CANARY_ENABLED/S2_FULL_AUTO_ENABLED/FORMAL_DISPATCH_ENABLED/REAL_GATE_AUTO_APPROVE all False and never mutated; no env-var bypass (only sanitized subprocess env at board/reconcile.py:117 and tools/generate_evidence.py:28); activation evaluator returns UNKNOWN on insufficient/missing sample and needs fresh single-use ActivationDecision bound to policy digest via trusted verifier; S0 ShadowRunner zero AES/worker/effect (spies 0, dispatch_effect 0, evidence shadow-run.json confirms)."
+    },
+    {
+      "id": "C-13",
+      "passed": true,
+      "detail": "All 10 deliverables exist; 'TEST_ENV_ONLY' and 'host_authenticity_verified=false' appear in README/HANDOFF/EXIT-REPORT/OWNERSHIP-AND-TRUTH/INTERFACE-MANIFEST.json/RESIDUALS.tsv/MANIFEST.json/ARCHITECTURE.md; RESIDUALS.tsv 12 rows all bounded or blocking-for-real-gate, none marked PASS."
+    },
+    {
+      "id": "C-14",
+      "passed": true,
+      "detail": "INTERFACE-MANIFEST.json (sha256 2a8d3bcc7d049e71c56af6c4899bcdd3cd3d898b64cf7fefc42e420cf09ccb9d) file_hashes 34/34 match disk, pins match. MANIFEST.sha256 95e0d0f9a2a7044d678af11d28ee5049f4852db0c794b3698ffb74d7443653bd == sha256(MANIFEST.json). MANIFEST.json interface_manifest_sha256 matches; manifest_digest 96ab24dc456574cd68b2153f125733b71f800dcc0b8b1710c2b7e4424f375fd1 == sha256(canonical(files)); total_bytes 730995 == sum of entry bytes."
+    },
+    {
+      "id": "C-15",
+      "passed": true,
+      "detail": "RE-VERIFIED AFTER FIX: MANIFEST.json (generated 2026-12-29T14:02:28Z, sha256 95e0d0f9...) has 246 entries; 246/246 exist and match declared sha256+bytes (0 missing, 0 hash mismatch, 0 size mismatch). Previously stale entries now correct: EXIT-REPORT.md a651447bf777474e9baf2ff31a6252a992b0ac7e51b755698738533644bd79e2/13628B; TASKS.tsv 041b54dd13ec1bb53636603e49d60faa895e9c56ff9a0c31018f38cb989d8a10/2388B. The two checker files from round 1 were also listed and matched at build time (receipt 4b84dbd9.../13680B; report 9d33f650.../17206B)."
+    },
+    {
+      "id": "C-16",
+      "passed": true,
+      "detail": "RE-VERIFIED AFTER FIX: evidence/board/manifest/OWNERSHIP-RECONCILIATION.json (generated 2026-12-29T14:02:28Z) result=PASS; 14/14 entries exist and match current disk hashes, including exit_report=EXIT-REPORT.md a651447bf777474e9baf2ff31a6252a992b0ac7e51b755698738533644bd79e2 (current file), interface_contract_manifest=2a8d3bcc..., merge_back_triggers, AMBP v1.0, bundle/dag, policies, matrices, gen1 HANDOFF/MODULE-CONTRACT, domain policy pack."
+    },
+    {
+      "id": "C-17",
+      "passed": true,
+      "detail": "Write scope: C:\\Projects\\Agent_Workspace\\SWNF GENIE_Workspace does not exist; gen1 HANDOFF/MODULE-CONTRACT/AMBP-1 and research AMBP v1.0/bundle/policies/matrices unchanged vs prework anchors."
+    },
+    {
+      "id": "C-18",
+      "passed": true,
+      "detail": "Round-2 re-verification of everything else still holds: all evidence mtimes/hashes unchanged from round 1 (pytest raw 6635953e..., AC summary/fault-injection untouched), INTERFACE-MANIFEST sha unchanged 2a8d3bcc... so board code is byte-identical to the round-1 static review, bundle/policy/matrix pins unchanged, acceptance 25/25 PASS, fault injection 37/37 0 leaks, both negative controls caught."
+    }
+  ],
+  "blocking_count": 0,
+  "blocking_findings": [],
+  "resolved_findings": [
+    {
+      "id": "BF-01",
+      "status": "RESOLVED",
+      "check_id": "C-15",
+      "detail": "MANIFEST.json regenerated at 2026-12-29T14:02:28Z now lists 246 files and 246/246 match disk (EXIT-REPORT.md a651447b.../13628B and TASKS.tsv 041b54dd.../2388B corrected). MANIFEST.sha256 updated to 95e0d0f9..."
+    },
+    {
+      "id": "BF-02",
+      "status": "RESOLVED",
+      "check_id": "C-16",
+      "detail": "OWNERSHIP-RECONCILIATION.json regenerated at 2026-12-29T14:02:28Z records exit_report=a651447b... = current EXIT-REPORT.md, result=PASS, 14/14 entries match."
+    }
+  ],
+  "verified_exit_codes": {
+    "evidence/board/pytest/pytest-full.exit.txt": "0",
+    "evidence/board/acceptance/ACCEPTANCE-EXIT.txt": "0",
+    "evidence/board/acceptance/AC-01..AC-25.exit.txt": "all '0' (25/25)",
+    "evidence/board/fault_injection/fault-injection.exit.txt": "0",
+    "evidence/board/negative_control/disable-guard-run/ACCEPTANCE-EXIT.txt": "1 (expected FAIL; negative control caught)",
+    "evidence/board/negative_control/disable-guard-run/AC-01..AC-25.exit.txt": "all '0' (25/25; per-AC tests pass, suite fails on disabled-guard fault leak)",
+    "evidence/board/negative_control/NEGATIVE-CONTROL-RECEIPT.json suite_exit_code": 1,
+    "evidence/board/negative_control/missing-ac-run/ACCEPTANCE-EXIT.txt": "1 (expected FAIL; missing AC-13 caught)",
+    "evidence/board/negative_control/missing-ac-run/AC-13.exit.txt": "ABSENT (expected; AC-13 unmapped, summary exit_code 1)",
+    "evidence/board/negative_control/missing-ac-run/AC-*.exit.txt (24 other)": "all '0'"
+  },
+  "observations": [
+    "FINAL REBUILD EXPECTED: rewriting these two checker report files (revision 2) changes their sha256/size. Main has stated it will run tools/build_deliverables.py one final time so MANIFEST.json/MANIFEST.sha256 re-pin the updated checker files; until that run the two checker entries in MANIFEST.json trail these files by design. This is outside the checker's write scope (checker wrote only these two files).",
+    "tools/verify_deliverables.py (6602 B, sha256 8f91108074ac952906b5735b3305bdbc08707b0fb186df230189cae5abe5d426) was created at 2026-12-29T14:03:03Z, after the 14:02:28Z manifest rebuild, so it is not among the 246 manifest entries; it was never checked by this checker for anything beyond existence/content reading. build_manifest() excludes only MANIFEST.json/MANIFEST.sha256 and __pycache__/.pytest_cache/.pyc, so Main's final rebuild will sweep it in (file_count becomes 247 unless removed). This does not affect the 246/246 verification of the declared entries.",
+    "NEGATIVE-CONTROL-RECEIPT.json raw_sha256 747b4c0919029430e196dc36c6c23a07eff6e1903bdc06c207f01ef5655389db is sha256 over the transient stdout text of the disabled-guard suite run (tests/acceptance_runner.py:242), not over any retained file; not independently recomputable. Retained artifact fault-injection-disabled-F01.json (sha256 cef59c8d334bc5c93b0b7906b95b55da800c685cf5125df52433f7a9393dac0f) is consistent (leaks=1, F01 leak).",
+    "External anchor drift outside gen2 (observed only): GENIE-MAKER-EXPANSION baseline NINE-DIM-BASELINE-v1.md is now 9c608b08621ba716c3c17639dbca8caea64e8906143a3fd202497964b20ffa3e (mtime 13:56:19Z; was a0674db0... at 14:01Z and ee40c22e... at prework); AES_Workspace/CURRENT-STATUS.json is now 3a63bee94a68a3fbcf22c21545b7605e434777b1ff2da23a3a7e9f7f48c887ed (mtime 13:24:50Z; was 4a803670... at prework). Neither is gen1/research/gen2.",
+    "fault-injection.raw.txt embeds a stderr line from a CLI negative probe (argparse: invalid choice 'manual-done'); harmless, exit 0, JSON payload PASS.",
+    "MERGE-BACK-TRIGGERS.md and MANIFEST.sha256 do not contain literal TEST_ENV_ONLY / host_authenticity_verified=false tokens (not claim-bearing summaries; all summary docs carry them).",
+    "These two checker files are not exempt from MANIFEST.json after Main's final rebuild; at the 14:02:28Z build their revision-1 versions were listed and verified."
+  ],
+  "result": "PASS"
+}

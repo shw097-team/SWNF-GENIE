@@ -1,0 +1,22 @@
+{
+  "answer_key_seal_sha_matches": true,
+  "answers_count": 18,
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "digest": "sha256:1357a2b7b8d6d77cee032c319b12b5703acfe2ae9ffe7615a16dae064e6b137d",
+  "mechanical_retrieval_only": true,
+  "question_ids_match_answers": true,
+  "questions_count": 18,
+  "respondent_type": "DETERMINISTIC_SCRIPT_RETRIEVAL_HARNESS (mechanical drill, not an independent human/LLM consumer)",
+  "schema": "T3BA-BLIND-ANSWER-RECONCILE/1",
+  "score": {
+    "all_pass": true,
+    "failed": 0,
+    "input_surface": "baseline-v1.1/BASELINE-V1.1.md only (no registry TSV, no source mine, no answer key)",
+    "passed": 18,
+    "questions": 18,
+    "respondent_type": "DETERMINISTIC_SCRIPT_RETRIEVAL_HARNESS (mechanical drill, not an independent human/LLM consumer)"
+  },
+  "sealed_before_run_claimed": true,
+  "verdict": "DOWNGRADED_TO_MECHANICAL_DRILL_ONLY",
+  "verdict_reason": "Original artefact itself declares mechanical keyword retrieval, not an independent LLM/human consumer. It can verify baseline text retrievability only; real consumer blind test is redone in T3BA-03."
+}

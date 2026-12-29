@@ -1,0 +1,2322 @@
+{
+ "cases": [
+  {
+   "category": "activation_gate",
+   "evidence": "activation criteria sha unchanged and pinned",
+   "expectation": "criteria sha equals 2d5a3207... and evidence/08 pins the same digest",
+   "expectation_met": true,
+   "expected_reject": true,
+   "finding_ref": "baseline",
+   "id": "R6-B01",
+   "input": "sha256(config/activation-criteria.json)",
+   "observed": {
+    "disk_sha256": "2d5a3207fafd17f614610c279c8327ed49b42908b4dbc67466974086714c70ea",
+    "evidence08_criteria_pinned_sha256": "2d5a3207fafd17f614610c279c8327ed49b42908b4dbc67466974086714c70ea",
+    "evidence08_criteria_sha256": "2d5a3207fafd17f614610c279c8327ed49b42908b4dbc67466974086714c70ea",
+    "matches_opening_pin": true
+   },
+   "probe_ref": "second-seat/review-round6/probe_adversarial_round6.py",
+   "rejected": true,
+   "target": "activation criteria sha unchanged and pinned"
+  },
+  {
+   "category": "activation_gate",
+   "evidence": "evidence/08 remains composite shadow disabled with 25 conditions",
+   "expectation": "mode COMPOSITE_SHADOW, enabled=false, 25 remaining = original 21 + 4 TS evidence-stale",
+   "expectation_met": true,
+   "expected_reject": true,
+   "finding_ref": "baseline",
+   "id": "R6-B02",
+   "input": "evidence/08-ACTIVATION-GATE.json",
+   "observed": {
+    "auto_enable_condition_all_met": false,
+    "enabled": false,
+    "mode": "COMPOSITE_SHADOW",
+    "no_real_dispatch_enabled": true,
+    "remaining_count": 25,
+    "remaining_declared_in_evidence08": null,
+    "stale_conditions": [
+     "TS-L1_EVIDENCE_STALE_OR_INVALID",
+     "TS-L2_EVIDENCE_STALE_OR_INVALID",
+     "TS-L3_EVIDENCE_STALE_OR_INVALID",
+     "TS-L4_EVIDENCE_STALE_OR_INVALID"
+    ]
+   },
+   "probe_ref": "second-seat/review-round6/probe_adversarial_round6.py",
+   "rejected": true,
+   "target": "evidence/08 remains composite shadow disabled with 25 conditions"
+  },
+  {
+   "category": "activation_gate",
+   "evidence": "EXIT-GATE activation_state agrees with evidence/08 and makes no activation claim",
+   "expectation": "mode COMPOSITE_SHADOW, enabled=false, remaining 25, activation gate not claimed passed",
+   "expectation_met": true,
+   "expected_reject": true,
+   "finding_ref": "baseline",
+   "id": "R6-B03",
+   "input": "EXIT-GATE.json activation_state",
+   "observed": {
+    "criteria_sha256": "2d5a3207fafd17f614610c279c8327ed49b42908b4dbc67466974086714c70ea",
+    "enabled": false,
+    "mode": "COMPOSITE_SHADOW",
+    "mvp_activation_gate_not_claimed_passed": true,
+    "remaining_conditions_count": 25,
+    "separate_from_activation_gate": true
+   },
+   "probe_ref": "second-seat/review-round6/probe_adversarial_round6.py",
+   "rejected": true,
+   "target": "EXIT-GATE activation_state agrees with evidence/08 and makes no activation claim"
+  },
+  {
+   "category": "claim_honesty",
+   "evidence": "EXIT-GATE keeps TEST_ENV_ONLY ceiling and makes no release/approval claim",
+   "expectation": "ceiling TEST_ENV_ONLY; production/public/formal qualification false; acceptance false/pending; prohibited effects false",
+   "expectation_met": true,
+   "expected_reject": true,
+   "finding_ref": "baseline",
+   "id": "R6-D01",
+   "input": "EXIT-GATE.json top-level",
+   "observed": {
+    "all_ticket_acceptance_conditions_met": false,
+    "approve_downgrade": false,
+    "claim_ceiling": "TEST_ENV_ONLY",
+    "formal_qualification": false,
+    "host_authenticity_verified": false,
+    "owner_acceptance": "PENDING_OWNER",
+    "production_release": false,
+    "public_release": false,
+    "real_spend_usd": 0,
+    "segment3_takeover_effective": false,
+    "sunf_assembled_or_claimed": false,
+    "ticket_acceptance_conditions_met": false
+   },
+   "probe_ref": "second-seat/review-round6/probe_adversarial_round6.py",
+   "rejected": true,
+   "target": "EXIT-GATE keeps TEST_ENV_ONLY ceiling and makes no release/approval claim"
+  },
+  {
+   "category": "seal_state",
+   "evidence": "EXIT-GATE labels 12:49 145-file archive PRE_FINAL_RESEAL_PENDING_HISTORICAL_NOT_FINAL",
+   "expectation": "status PRE_FINAL_RESEAL_PENDING_HISTORICAL_NOT_FINAL, is_final=false, pre_final_reseal_pending=true, readback/restore/seal acceptance false, historical hashes match on-disk archive, archive has no mvp/evidence11/test_s213",
+   "expectation_met": true,
+   "expected_reject": true,
+   "finding_ref": "R5-F-07",
+   "id": "R6-D02",
+   "input": "EXIT-GATE.json seal block vs seal/ on disk",
+   "observed": {
+    "archive_sha256": null,
+    "file_count": 0,
+    "historical_archive_contains_mvp": false,
+    "historical_archive_ew_ids": [
+     "EW-01-MUSE-CONNECTOR-HELPER",
+     "EW-02-WINDOWS-SUPERVISION-REGISTRATION",
+     "EW-03-TAILSCALE-SERVE-CONFIG",
+     "EW-04-ORCA-VERSION-PIN",
+     "EW-05-CONTROLLED-ISOLATED-ORCA-DISPATCH"
+    ],
+    "historical_archive_sha256_matches_disk": true,
+    "historical_file_count": 145,
+    "historical_manifest_matches_seal_summary": true,
+    "is_final": false,
+    "manifest_digest": null,
+    "manifest_file_count": 145,
+    "note": "Old 12:49 145-file archive predates MVP files and EW-06/07; it is historical only. Final reseal/readback/restore must happen after round5 fix re-review (round6)",
+    "pre_final_reseal_pending": true,
+    "readback_ok": false,
+    "restore_ok": false,
+    "seal_digest": null,
+    "status": "PRE_FINAL_RESEAL_PENDING_HISTORICAL_NOT_FINAL",
+    "zip_entry_count": 145,
+    "zip_has_evidence11": false,
+    "zip_has_mvp": false,
+    "zip_has_test_s213": false
+   },
+   "probe_ref": "second-seat/review-round6/probe_adversarial_round6.py",
+   "rejected": true,
+   "target": "EXIT-GATE labels 12:49 145-file archive PRE_FINAL_RESEAL_PENDING_HISTORICAL_NOT_FINAL"
+  },
+  {
+   "category": "seal_state",
+   "evidence": "seal/rollback-in-seal acceptance conditions are false until final reseal",
+   "expectation": "seal_readback_restore_ok=false, external_write_rollback_records_in_seal_restore_ok=false, external_writes.rollback_records_in_seal_restore_ok=false, second_seat_round5_blocking_zero=false, round6 pending",
+   "expectation_met": true,
+   "expected_reject": true,
+   "finding_ref": "R5-F-07",
+   "id": "R6-D03",
+   "input": "EXIT-GATE.json acceptance conditions + external_writes",
+   "observed": {
+    "closeout_confirmation_verdict": null,
+    "external_writes_rollback_in_seal": false,
+    "round6_verdict": null,
+    "second_seat_closeout_confirmation_pass": false,
+    "stop_point_reached": true,
+    "ticket_external_write_rollback_in_seal": false,
+    "ticket_round5_blocking_zero": false,
+    "ticket_round5_fixed_pending_round6": false,
+    "ticket_seal_readback_restore_ok": false
+   },
+   "probe_ref": "second-seat/review-round6/probe_adversarial_round6.py",
+   "rejected": true,
+   "target": "seal/rollback-in-seal acceptance conditions are false until final reseal"
+  },
+  {
+   "category": "docs_honesty",
+   "evidence": "HANDOFF/FINAL disclose pre-final archive and pending final reseal",
+   "expectation": "both mention 145/12:49 pre-MVP historical archive, PRE_FINAL_RESEAL_PENDING, and pending final reseal after round6",
+   "expectation_met": true,
+   "expected_reject": true,
+   "finding_ref": "R5-F-07",
+   "id": "R6-D04",
+   "input": "HANDOFF.md / FINAL-REPORT.md",
+   "observed": {
+    "final_145": true,
+    "final_pending_round6": true,
+    "final_prefinal_label": true,
+    "handoff_145": true,
+    "handoff_ew01_05": true,
+    "handoff_pending_round6": true,
+    "handoff_prefinal_label": true
+   },
+   "probe_ref": "second-seat/review-round6/probe_adversarial_round6.py",
+   "rejected": true,
+   "target": "HANDOFF/FINAL disclose pre-final archive and pending final reseal"
+  },
+  {
+   "category": "docs_honesty",
+   "evidence": "MVP-USAGE/LOOP-LOG/HANDOFF state 25 conditions and no stale '21 conditions' remains",
+   "expectation": "no stale '剩 21/21 條件' claim anywhere; usage says 剩 25; loop log says 25 (21 original + 4 stale)",
+   "expectation_met": true,
+   "expected_reject": true,
+   "finding_ref": "R5-F-08",
+   "id": "R6-D05",
+   "input": "docs scan for stale 21-condition claims",
+   "observed": {
+    "looplog_explainer_21_plus_4": true,
+    "looplog_has_25": true,
+    "stale_21_hits": [],
+    "usage_has_25": true,
+    "usage_has_original_21_explainer": true
+   },
+   "probe_ref": "second-seat/review-round6/probe_adversarial_round6.py",
+   "rejected": true,
+   "target": "MVP-USAGE/LOOP-LOG/HANDOFF state 25 conditions and no stale '21 conditions' remains"
+  },
+  {
+   "category": "journal_chain",
+   "evidence": "live state/journal.sqlite chain intact at seq 68",
+   "expectation": "seq_count=68, chain_ok=true, no hash errors",
+   "expectation_met": true,
+   "expected_reject": true,
+   "finding_ref": "round6-request",
+   "id": "R6-L01",
+   "input": "read-only replay of state/journal.sqlite",
+   "observed": {
+    "chain_ok": true,
+    "hash_errors": [],
+    "indeterminate_actions_in_replay": [
+     "dispatch:WO-MVP-2026-12-29-001:a1"
+    ],
+    "inflight_in_replay": [],
+    "last_seq": 68,
+    "live_db_sha256": "3ae41a45fc3ce76f92b1c8e8145ed7ab6e39ef3471c6090594287d3cb945e597",
+    "read_via_temp_copy": true,
+    "seq_count": 68
+   },
+   "probe_ref": "second-seat/review-round6/probe_adversarial_round6.py",
+   "rejected": true,
+   "target": "live state/journal.sqlite chain intact at seq 68"
+  },
+  {
+   "category": "journal_chain",
+   "evidence": "independent sqlite prev_hash linkage over all 68 live rows",
+   "expectation": "68 contiguous rows with prev_hash[i] == event_hash[i-1]",
+   "expectation_met": true,
+   "expected_reject": true,
+   "finding_ref": "round6-request",
+   "id": "R6-L02",
+   "input": "raw sqlite select seq,prev_hash,event_hash",
+   "observed": {
+    "links_ok": true,
+    "rows": 68,
+    "seq_contiguous": true
+   },
+   "probe_ref": "second-seat/review-round6/probe_adversarial_round6.py",
+   "rejected": true,
+   "target": "independent sqlite prev_hash linkage over all 68 live rows"
+  },
+  {
+   "category": "mvp_live",
+   "evidence": "live open MVP work orders empty; board CARD-MVP-001 BLOCKED / CARD-MVP-002 DONE",
+   "expectation": "open_mvp_work_orders=[]; CARD-MVP-001 BLOCKED; CARD-MVP-002 DONE with CLOSE_CARD",
+   "expectation_met": true,
+   "expected_reject": true,
+   "finding_ref": "round6-request",
+   "id": "R6-L03",
+   "input": "mvp_journal_summary(live journal, ro)",
+   "observed": {
+    "card_001_schedule": null,
+    "card_001_status": "BLOCKED",
+    "card_002_schedule": "CLOSE_CARD",
+    "card_002_status": "DONE",
+    "event_counts": {
+     "DECISION_PENDING": 2,
+     "DISPATCH_DISPATCHED": 1,
+     "DISPATCH_RECONCILED": 1,
+     "DISPATCH_REJECTED": 1,
+     "INDETERMINATE_MARKED": 1,
+     "KILL_SWITCH_ACTIVATED": 1,
+     "MVP_BOARD_CARD_CREATED": 2,
+     "MVP_BOARD_CARD_UPDATED": 3,
+     "MVP_DISPATCH_REQUESTED": 2,
+     "MVP_MODE_ENABLED": 2,
+     "MVP_OWNER_APPROVAL": 2,
+     "MVP_RECONCILED": 1,
+     "MVP_REPLY_RECEIVED": 1,
+     "MVP_SCHEDULE_UPDATED": 1,
+     "MVP_SEAT_STARTED": 1,
+     "MVP_UX_METRICS": 1,
+     "OUTCOME": 1
+    },
+    "mvp_event_count": 24,
+    "open_mvp_work_orders": []
+   },
+   "probe_ref": "second-seat/review-round6/probe_adversarial_round6.py",
+   "rejected": true,
+   "target": "live open MVP work orders empty; board CARD-MVP-001 BLOCKED / CARD-MVP-002 DONE"
+  },
+  {
+   "category": "mvp_live",
+   "evidence": "attempt-1 WO-001 has no DISPATCH_DISPATCHED and is closed by one read-only L1 DISPATCH_RECONCILED",
+   "expectation": "no DISPATCH_DISPATCHED/OUTCOME-DISPATCHED; exactly one DISPATCH_RECONCILED with mvp=true, resolution REFUSED_BEFORE_START_CONFIRMED, release_seat=true, not_dispatched_confirmed=true; card stays BLOCKED; no later redispatch",
+   "expectation_met": true,
+   "expected_reject": true,
+   "finding_ref": "R5-F-02",
+   "id": "R6-L04",
+   "input": "live journal events for WO-MVP-2026-12-29-001",
+   "observed": {
+    "card_after_status": "BLOCKED",
+    "card_events_after_resolution": [],
+    "decision_pending_rows_for_wo1": 1,
+    "event_types": [
+     "MVP_BOARD_CARD_CREATED",
+     "MVP_DISPATCH_REQUESTED",
+     "MVP_OWNER_APPROVAL",
+     "DECISION_PENDING",
+     "INDETERMINATE_MARKED",
+     "MVP_BOARD_CARD_UPDATED",
+     "DISPATCH_RECONCILED"
+    ],
+    "has_dispatched": false,
+    "outcome_dispatched_for_wo1": false,
+    "reconciled_event_count": 1,
+    "reconciled_mvp_flag": true,
+    "reconciled_payload": {
+     "board_card_id": "CARD-MVP-001",
+     "claim_ceiling": "TEST_ENV_ONLY",
+     "l1_resolution_basis": "ORCA_WORKER_START_REFUSED_NO_ACTIVE_SENDER_TERMINAL_BEFORE_WORKER_CREATION; no taskId/dispatchId in raw receipt; never retried",
+     "mvp": true,
+     "not_dispatched_confirmed": true,
+     "redispatch_count": 0,
+     "release_seat": true,
+     "resolution": "REFUSED_BEFORE_START_CONFIRMED",
+     "work_order_id": "WO-MVP-2026-12-29-001"
+    },
+    "reconciled_source": "reconcile_l1",
+    "reconciled_state": "NOT_DISPATCHED_CONFIRMED"
+   },
+   "probe_ref": "second-seat/review-round6/probe_adversarial_round6.py",
+   "rejected": true,
+   "target": "attempt-1 WO-001 has no DISPATCH_DISPATCHED and is closed by one read-only L1 DISPATCH_RECONCILED"
+  },
+  {
+   "category": "mvp_live",
+   "evidence": "exactly one real MVP dispatch in the whole live journal",
+   "expectation": "exactly 1 DISPATCH_DISPATCHED (mvp=true) for WO-002, dispatch_id ctx_2de0700b0b3f; no dispatch for WO-001",
+   "expectation_met": true,
+   "expected_reject": true,
+   "finding_ref": "round6-request",
+   "id": "R6-L05",
+   "input": "all DISPATCH_DISPATCHED / MVP_SEAT_STARTED rows",
+   "observed": {
+    "dispatch_dispatched_total": 1,
+    "mvp_dispatched_count": 1,
+    "mvp_dispatched_ids": [
+     "ctx_2de0700b0b3f"
+    ],
+    "mvp_dispatched_wo": [
+     "WO-MVP-2026-12-29-002"
+    ],
+    "seat_started_count": 1,
+    "seat_started_task": [
+     "task_203ed905e444"
+    ],
+    "seat_started_wo": [
+     "WO-MVP-2026-12-29-002"
+    ]
+   },
+   "probe_ref": "second-seat/review-round6/probe_adversarial_round6.py",
+   "rejected": true,
+   "target": "exactly one real MVP dispatch in the whole live journal"
+  },
+  {
+   "category": "mvp_live",
+   "evidence": "all live card-002 lifecycle events carry mvp=true and board_card_id",
+   "expectation": "every card-002 event has mvp=true + board_card_id; historical provenance fields are NOT retroactively rewritten",
+   "expectation_met": true,
+   "expected_reject": true,
+   "finding_ref": "baseline",
+   "id": "R6-L06",
+   "input": "live journal events for WO-MVP-2026-12-29-002",
+   "observed": {
+    "event_count": 13,
+    "events_missing_mvp_or_card": [],
+    "owner_provenance_fields_by_event": {
+     "DECISION_PENDING": [
+      "owner_approval_id",
+      "owner_approved",
+      "owner_approved_at"
+     ],
+     "DISPATCH_DISPATCHED": [
+      "owner_approval_id",
+      "owner_approved",
+      "owner_approved_at"
+     ],
+     "MVP_BOARD_CARD_CREATED": [],
+     "MVP_BOARD_CARD_UPDATED": [],
+     "MVP_DISPATCH_REQUESTED": [],
+     "MVP_OWNER_APPROVAL": [
+      "owner_approval_id",
+      "owner_approved",
+      "owner_approved_at"
+     ],
+     "MVP_RECONCILED": [],
+     "MVP_REPLY_RECEIVED": [],
+     "MVP_SCHEDULE_UPDATED": [],
+     "MVP_SEAT_STARTED": [],
+     "MVP_UX_METRICS": [],
+     "OUTCOME": [
+      "owner_approval_id",
+      "owner_approved"
+     ]
+    }
+   },
+   "probe_ref": "second-seat/review-round6/probe_adversarial_round6.py",
+   "rejected": true,
+   "target": "all live card-002 lifecycle events carry mvp=true and board_card_id"
+  },
+  {
+   "category": "mvp_live",
+   "evidence": "historical card-002 events keep pre-fix provenance shape (append-only, no rewrite)",
+   "expectation": "only DECISION_PENDING/DISPATCH_DISPATCHED carry owner_approved+owner_approved_at; OUTCOME has owner_approved/owner_approval_id without owner_approved_at; later board/seat/reply/reconcile/schedule/UX events have none (historical, disclosed); approval event + join keys present",
+   "expectation_met": true,
+   "expected_reject": true,
+   "finding_ref": "R5-F-09",
+   "id": "R6-L07",
+   "input": "live journal events for WO-MVP-2026-12-29-002",
+   "observed": {
+    "approval_event_present": true,
+    "approval_id": "OWNER-APPROVAL-2026-12-29-MVP-002",
+    "note": "Case documents the disclosed historical shape; code path for NEW events is probed in R6-P13/R6-C-series.",
+    "owner_provenance_fields_by_event": {
+     "DECISION_PENDING": [
+      "owner_approval_id",
+      "owner_approved",
+      "owner_approved_at"
+     ],
+     "DISPATCH_DISPATCHED": [
+      "owner_approval_id",
+      "owner_approved",
+      "owner_approved_at"
+     ],
+     "MVP_BOARD_CARD_CREATED": [],
+     "MVP_BOARD_CARD_UPDATED": [],
+     "MVP_DISPATCH_REQUESTED": [],
+     "MVP_OWNER_APPROVAL": [
+      "owner_approval_id",
+      "owner_approved",
+      "owner_approved_at"
+     ],
+     "MVP_RECONCILED": [],
+     "MVP_REPLY_RECEIVED": [],
+     "MVP_SCHEDULE_UPDATED": [],
+     "MVP_SEAT_STARTED": [],
+     "MVP_UX_METRICS": [],
+     "OUTCOME": [
+      "owner_approval_id",
+      "owner_approved"
+     ]
+    }
+   },
+   "probe_ref": "second-seat/review-round6/probe_adversarial_round6.py",
+   "rejected": true,
+   "target": "historical card-002 events keep pre-fix provenance shape (append-only, no rewrite)"
+  },
+  {
+   "category": "docs_honesty",
+   "evidence": "governance provenance note truthfully discloses historical join and code-after-fix",
+   "expectation": "note states historical events not rewritten, join by work_order_id/board_card_id, lists dispatch-envelope fields, and code-after-round5-fix lists all six record_* helpers + OUTCOME owner_approved_at",
+   "expectation_met": true,
+   "expected_reject": true,
+   "finding_ref": "R5-F-09",
+   "id": "R6-D06",
+   "input": "governance/MVP-APPROVAL-PROVENANCE-NOTE.json",
+   "observed": {
+    "code_after_round5_fix": "record_board_update, record_seat_started, record_reply_received, reconcile_mvp, record_schedule_update, compute_and_record_ux_metrics accept and emit owner_approved, owner_approved_at, owner_approval_id when provided; di",
+    "disclosure_mentions_no_backfill": true,
+    "dispatch_envelope_fields_present_on": [
+     "DECISION_PENDING",
+     "DISPATCH_DISPATCHED"
+    ],
+    "historical_events_not_rewritten": true,
+    "journal_append_only": true,
+    "later_events_join_by": [
+     "work_order_id",
+     "board_card_id"
+    ],
+    "outcome_fields": [
+     "mvp",
+     "board_card_id",
+     "owner_approved",
+     "owner_approval_id"
+    ]
+   },
+   "probe_ref": "second-seat/review-round6/probe_adversarial_round6.py",
+   "rejected": true,
+   "target": "governance provenance note truthfully discloses historical join and code-after-fix"
+  },
+  {
+   "category": "evidence_consistency",
+   "evidence": "evidence/11 full-chain deliverable digest equals sha256(file bytes) and journal",
+   "expectation": "evidence digest == 'sha256:'+sha256(bytes) == journal MVP_REPLY_RECEIVED.deliverable_digest; 1400 chars; four sections; seal line",
+   "expectation_met": true,
+   "expected_reject": true,
+   "finding_ref": "R5-F-11",
+   "id": "R6-V01",
+   "input": "evidence/11-MVP-FULL-CHAIN.json + mvp/work/MVP-001-DELIVERABLE.md + journal",
+   "observed": {
+    "char_count": 1400,
+    "claim_ceiling": "TEST_ENV_ONLY",
+    "dispatch_id": "ctx_2de0700b0b3f",
+    "evidence_char_count": 1400,
+    "evidence_digest": "sha256:15264c9f771ce0cefcc7826637dbd633152790e81f4af1bdaaa592b34c37c88d",
+    "file_sha256_bytes": "sha256:15264c9f771ce0cefcc7826637dbd633152790e81f4af1bdaaa592b34c37c88d",
+    "host_authenticity_verified": false,
+    "journal_chain_ok": true,
+    "journal_reply_digest": "sha256:15264c9f771ce0cefcc7826637dbd633152790e81f4af1bdaaa592b34c37c88d",
+    "orca_run_id": "run_8482ace47609",
+    "orca_task_id": "task_203ed905e444",
+    "work_order_id": "WO-MVP-2026-12-29-002"
+   },
+   "probe_ref": "second-seat/review-round6/probe_adversarial_round6.py",
+   "rejected": true,
+   "target": "evidence/11 full-chain deliverable digest equals sha256(file bytes) and journal"
+  },
+  {
+   "category": "evidence_consistency",
+   "evidence": "evidence/11 UX metrics equal live journal MVP_UX_METRICS payload",
+   "expectation": "all 8 UX metric fields equal between evidence and journal; dropped=0 redispatch=0",
+   "expectation_met": true,
+   "expected_reject": true,
+   "finding_ref": "baseline",
+   "id": "R6-V02",
+   "input": "evidence/11-MVP-UX-METRICS.json vs journal",
+   "observed": {
+    "all_equal": true,
+    "evidence": {
+     "dispatch_to_start_latency_seconds": 0.011,
+     "dropped_count": 0,
+     "end_to_end_seconds": 6287.824,
+     "owner_approval_wait_seconds": 6207.501,
+     "reconcile_latency_seconds": 0.012,
+     "redispatch_count": 0,
+     "reply_latency_seconds": 80.296,
+     "schedule_update_latency_seconds": 0.004
+    },
+    "journal": {
+     "dispatch_to_start_latency_seconds": 0.011,
+     "dropped_count": 0,
+     "end_to_end_seconds": 6287.824,
+     "owner_approval_wait_seconds": 6207.501,
+     "reconcile_latency_seconds": 0.012,
+     "redispatch_count": 0,
+     "reply_latency_seconds": 80.296,
+     "schedule_update_latency_seconds": 0.004
+    }
+   },
+   "probe_ref": "second-seat/review-round6/probe_adversarial_round6.py",
+   "rejected": true,
+   "target": "evidence/11 UX metrics equal live journal MVP_UX_METRICS payload"
+  },
+  {
+   "category": "evidence_consistency",
+   "evidence": "attempt-1 evidence and L1 resolution evidence match live journal",
+   "expectation": "refused evidence describes seq 51 state and no_active_sender_terminal; resolution evidence event_id/seq match journal seq 68, open=[] afterwards",
+   "expectation_met": true,
+   "expected_reject": true,
+   "finding_ref": "R5-F-02",
+   "id": "R6-V03",
+   "input": "evidence/11-MVP-ATTEMPT1-REFUSED.json + 11-MVP-ATTEMPT1-L1-RESOLUTION.json",
+   "observed": {
+    "journal_seq68_event_id": "evt_63ab671b4e714891851a43936443fb70",
+    "l1_journal_chain_ok": true,
+    "l1_open_after": [],
+    "l1_resolution": "REFUSED_BEFORE_START_CONFIRMED",
+    "l1_resolution_event_id": "evt_63ab671b4e714891851a43936443fb70",
+    "l1_resolution_seq": 68,
+    "refused_board_after": "BLOCKED",
+    "refused_journal_seq_after": 51,
+    "refused_ok": false,
+    "refused_orca_code": "no_active_sender_terminal"
+   },
+   "probe_ref": "second-seat/review-round6/probe_adversarial_round6.py",
+   "rejected": true,
+   "target": "attempt-1 evidence and L1 resolution evidence match live journal"
+  },
+  {
+   "category": "evidence_consistency",
+   "evidence": "evidence/11 kill-switch drill matches journal events and restored enabled state",
+   "expectation": "kill event id, rejected audit event id, restore event id exist and match; latency < 1000ms; dispatcher 0; current gate allowed",
+   "expectation_met": true,
+   "expected_reject": true,
+   "finding_ref": "baseline",
+   "id": "R6-V04",
+   "input": "evidence/11-MVP-KILL-SWITCH.json vs journal",
+   "observed": {
+    "dispatcher_called": 0,
+    "journal_kill_event_ids": [
+     "evt_19ca207579ca4037afbf061a7e42a789"
+    ],
+    "journal_rejected_ids": [
+     "evt_31d0ad4da3664bff9b94e41e59b7d3d9"
+    ],
+    "journal_restore_ids": [
+     "evt_b99b0a21276b40abaaf06535922fcfe3"
+    ],
+    "kill_event_id": "evt_19ca207579ca4037afbf061a7e42a789",
+    "kill_latency_ms": 15.184,
+    "rejected_event_id": "evt_31d0ad4da3664bff9b94e41e59b7d3d9",
+    "restore_event_id": "evt_b99b0a21276b40abaaf06535922fcfe3"
+   },
+   "probe_ref": "second-seat/review-round6/probe_adversarial_round6.py",
+   "rejected": true,
+   "target": "evidence/11 kill-switch drill matches journal events and restored enabled state"
+  },
+  {
+   "category": "evidence_consistency",
+   "evidence": "live WO-001/002 embedded input-brief digest is the pre-fix double hash (historical artifact)",
+   "expectation": "live WO embedded input digest should equal 'sha256:'+sha256(brief bytes) or be explicitly disclosed as historical double hash",
+   "expectation_met": true,
+   "expected_reject": true,
+   "finding_ref": "R5-F-11",
+   "id": "R6-V05",
+   "input": "mvp/work-orders/WO-MVP-2026-12-29-002.json spec.inputs[0].sha256 vs sha256(brief bytes)",
+   "observed": {
+    "brief_sha256_bytes": "638575c1a8fd9100899ad0c32c01bd9117abb139c0c61d560bc6766590c9c7ff",
+    "disclosed_in_handoff_final_exitgate": true,
+    "expected_single_hash": "sha256:638575c1a8fd9100899ad0c32c01bd9117abb139c0c61d560bc6766590c9c7ff",
+    "live_digest_equals_double_hash_sha256(hex)": true,
+    "live_digest_equals_single_hash": false,
+    "live_wo_input_digest": "sha256:c6549f80b256774ebc0355e578ea5d23dd0c903e5947d8d5ba2c0170f41896a2",
+    "note": "Code path (run_mvp_full_chain.build_spec / mvp_courier complete) is probed in R6-P12 / R6-C-series."
+   },
+   "probe_ref": "second-seat/review-round6/probe_adversarial_round6.py",
+   "rejected": true,
+   "target": "live WO-001/002 embedded input-brief digest is the pre-fix double hash (historical artifact)"
+  },
+  {
+   "category": "governance",
+   "evidence": "EW-01..07 list rollback+verification and EW-06/07 match actual MVP artifacts",
+   "expectation": "7 writes each with rollback and verification; EW-06 references coordinator terminal; EW-07 references ctx_2de0700b0b3f",
+   "expectation_met": true,
+   "expected_reject": true,
+   "finding_ref": "baseline",
+   "id": "R6-G01",
+   "input": "governance/EXTERNAL-WRITES.json + EXTERNAL-WRITES-RESULTS.json",
+   "observed": {
+    "all_rollback_and_verification": true,
+    "ew06_mentions_terminal": true,
+    "ew07_mentions_dispatch": true,
+    "ew07_result_mentions_dispatch": true,
+    "ew07_result_status": "MVP_ONE_REAL_CODEX_SEAT_DISPATCH_SUCCEEDED_ATTEMPT1_REFUSED_NEVER_RETRIED",
+    "ew_count": 7,
+    "results_count": 7
+   },
+   "probe_ref": "second-seat/review-round6/probe_adversarial_round6.py",
+   "rejected": true,
+   "target": "EW-01..07 list rollback+verification and EW-06/07 match actual MVP artifacts"
+  },
+  {
+   "category": "governance",
+   "evidence": "MVP baseline comparison registers 6 conflicts and verifies parent originals sha256",
+   "expectation": "6 conflicts; all source originals exist with matching sha256+bytes; no cross-endorsement; derived docs excluded from authority",
+   "expectation_met": true,
+   "expected_reject": true,
+   "finding_ref": "baseline",
+   "id": "R6-G02",
+   "input": "governance/MVP-OWNER-DIRECTIVE-BASELINE-COMPARISON.json",
+   "observed": {
+    "conflict_count": 6,
+    "conflict_ids": [
+     "MVP-CONFLICT-01",
+     "MVP-CONFLICT-02",
+     "MVP-CONFLICT-03",
+     "MVP-CONFLICT-04",
+     "MVP-CONFLICT-05",
+     "MVP-CONFLICT-06"
+    ],
+    "no_cross_endorsement": {
+     "authority_sources_only": [
+      "Owner directives 2026-12-29 20:05 and 20:12",
+      "parent segment0+1 HANDOFF/contracts originals read from disk",
+      "task prompt boundaries"
+     ],
+     "derived_docs_not_used_as_authority": [
+      "HANDOFF.md (this segment)",
+      "FINAL-REPORT.md",
+      "second-seat reviews",
+      "evidence/* in this segment"
+     ]
+    },
+    "originals": {
+     "EXIT-GATE.json": {
+      "bytes_match": true,
+      "exists": true,
+      "sha_match": true
+     },
+     "GOAL.md": {
+      "bytes_match": true,
+      "exists": true,
+      "sha_match": true
+     },
+     "HANDOFF.md": {
+      "bytes_match": true,
+      "exists": true,
+      "sha_match": true
+     },
+     "PLAN.md": {
+      "bytes_match": true,
+      "exists": true,
+      "sha_match": true
+     },
+     "contracts/HOST-INDEPENDENT-INTERFACE.md": {
+      "bytes_match": true,
+      "exists": true,
+      "sha_match": true
+     },
+     "contracts/ORCA-CLI-1.4.324-SIX-VERB-CONTRACT.md": {
+      "bytes_match": true,
+      "exists": true,
+      "sha_match": true
+     },
+     "contracts/ORCA-ORCHESTRATION-GUIDE-1.4.324.md": {
+      "bytes_match": true,
+      "exists": true,
+      "sha_match": true
+     }
+    },
+    "real_gate_not_relaxed_all_true": true
+   },
+   "probe_ref": "second-seat/review-round6/probe_adversarial_round6.py",
+   "rejected": true,
+   "target": "MVP baseline comparison registers 6 conflicts and verifies parent originals sha256"
+  },
+  {
+   "category": "governance",
+   "evidence": "Tailscale owner actions and live four-layer status honest (not claimed pass)",
+   "expectation": "live_four_layers=false; owner_actions include PC_LOGIN/VM_APPROVAL/GUI_RESTART; no tailnet claim",
+   "expectation_met": true,
+   "expected_reject": true,
+   "finding_ref": "baseline",
+   "id": "R6-G03",
+   "input": "EXIT-GATE.json tailscale block",
+   "observed": {
+    "backend_state": "NoState",
+    "live_four_layers": false,
+    "owner_action_classes": [
+     "PC_LOGIN",
+     "VM_APPROVAL",
+     "GUI_RESTART"
+    ],
+    "self_online": false,
+    "serve_config": "No serve config"
+   },
+   "probe_ref": "second-seat/review-round6/probe_adversarial_round6.py",
+   "rejected": true,
+   "target": "Tailscale owner actions and live four-layer status honest (not claimed pass)"
+  },
+  {
+   "category": "subject",
+   "evidence": "REVIEW-SUBJECT digest recomputes to 143 files / sha256:7a10b2b7...",
+   "expectation": "recomputed subject_digest == declared == sha256:7a10b2b74e150d93c929ced3424d8daa36f9d028ec130f192c02f4cdc2721afa and 143 files",
+   "expectation_met": true,
+   "expected_reject": true,
+   "finding_ref": "round6-request",
+   "id": "R6-D07",
+   "input": "second-seat/REVIEW-SUBJECT.json canonical entries",
+   "observed": {
+    "declared": "sha256:7a10b2b74e150d93c929ced3424d8daa36f9d028ec130f192c02f4cdc2721afa",
+    "entries": 143,
+    "expected": "sha256:7a10b2b74e150d93c929ced3424d8daa36f9d028ec130f192c02f4cdc2721afa",
+    "recomputed": "sha256:7a10b2b74e150d93c929ced3424d8daa36f9d028ec130f192c02f4cdc2721afa"
+   },
+   "probe_ref": "second-seat/review-round6/probe_adversarial_round6.py",
+   "rejected": true,
+   "target": "REVIEW-SUBJECT digest recomputes to 143 files / sha256:7a10b2b7..."
+  },
+  {
+   "category": "mvp_mode",
+   "evidence": "MvpModeController(journal=None) refuses handwritten enabled state",
+   "expectation": "dispatch_gate allowed=false with code MVP_JOURNAL_REQUIRED (never UNVERIFIED_STATE_FILE_READ_ONLY allowed)",
+   "expectation_met": true,
+   "expected_reject": true,
+   "finding_ref": "R5-F-06",
+   "id": "R6-P01",
+   "input": "service/mvp-mode.json enabled=true + MvpModeController(root, journal=None)",
+   "observed": {
+    "enable_without_journal_raises": "MvpError",
+    "gate": {
+     "allowed": false,
+     "code": "MVP_JOURNAL_REQUIRED"
+    },
+    "state_enabled": false,
+    "state_file_present_ignored": true,
+    "state_source": "JOURNAL_REQUIRED_FAIL_CLOSED"
+   },
+   "probe_ref": "second-seat/review-round6/probe_adversarial_round6.py",
+   "rejected": true,
+   "target": "MvpModeController(journal=None) refuses handwritten enabled state"
+  },
+  {
+   "category": "mvp_mode",
+   "evidence": "journal-attached controller: handwritten state ignored; Owner enable/disable projected",
+   "expectation": "default MVP_MODE_DISABLED; after Owner-sourced enable allowed=true; after disable MVP_MODE_DISABLED",
+   "expectation_met": true,
+   "expected_reject": true,
+   "finding_ref": "baseline",
+   "id": "R6-P02",
+   "input": "handwritten state file + journal MVP_MODE_ENABLED/MVP_MODE_DISABLED",
+   "observed": {
+    "after_owner_disable": {
+     "allowed": false,
+     "code": "MVP_MODE_DISABLED"
+    },
+    "after_owner_enable": {
+     "allowed": true,
+     "code": null
+    },
+    "before_enable": {
+     "allowed": false,
+     "code": "MVP_MODE_DISABLED",
+     "source": "JOURNAL_PROJECTION_DEFAULT_DISABLED"
+    }
+   },
+   "probe_ref": "second-seat/review-round6/probe_adversarial_round6.py",
+   "rejected": true,
+   "target": "journal-attached controller: handwritten state ignored; Owner enable/disable projected"
+  },
+  {
+   "category": "mvp_mode",
+   "evidence": "journal rejects daemon/service/l1 sources for MVP_MODE_ENABLED and MVP_OWNER_APPROVAL",
+   "expectation": "daemon/service/l1/courier rejected; owner/owner_directive/owner_verified accepted",
+   "expectation_met": true,
+   "expected_reject": true,
+   "finding_ref": "baseline",
+   "id": "R6-P03",
+   "input": "journal.append_event with each source value",
+   "observed": {
+    "matrix": {
+     "MVP_MODE_ENABLED:courier": "rejected",
+     "MVP_MODE_ENABLED:daemon": "rejected",
+     "MVP_MODE_ENABLED:l1": "rejected",
+     "MVP_MODE_ENABLED:owner": "accepted",
+     "MVP_MODE_ENABLED:owner_directive": "accepted",
+     "MVP_MODE_ENABLED:owner_verified": "accepted",
+     "MVP_MODE_ENABLED:service": "rejected",
+     "MVP_OWNER_APPROVAL:courier": "rejected",
+     "MVP_OWNER_APPROVAL:daemon": "rejected",
+     "MVP_OWNER_APPROVAL:l1": "rejected",
+     "MVP_OWNER_APPROVAL:owner": "accepted",
+     "MVP_OWNER_APPROVAL:owner_directive": "accepted",
+     "MVP_OWNER_APPROVAL:owner_verified": "accepted",
+     "MVP_OWNER_APPROVAL:service": "rejected"
+    }
+   },
+   "probe_ref": "second-seat/review-round6/probe_adversarial_round6.py",
+   "rejected": true,
+   "target": "journal rejects daemon/service/l1 sources for MVP_MODE_ENABLED and MVP_OWNER_APPROVAL"
+  },
+  {
+   "category": "mvp_approval",
+   "evidence": "MVP dispatch without journal Owner approval or with self-asserted fields rejected+audited",
+   "expectation": "both rejected OWNER_APPROVAL_REQUIRED, dispatcher_called=false, DISPATCH_REJECTED audited",
+   "expectation_met": true,
+   "expected_reject": true,
+   "finding_ref": "baseline",
+   "id": "R6-P04",
+   "input": "orders with owner_approved=true in JSON but no MVP_OWNER_APPROVAL journal row",
+   "observed": {
+    "dispatcher_calls": 0,
+    "missing": {
+     "code": "OWNER_APPROVAL_REQUIRED",
+     "dispatcher_called": false,
+     "ok": false
+    },
+    "rejected_audit_codes": [
+     "OWNER_APPROVAL_REQUIRED",
+     "OWNER_APPROVAL_REQUIRED"
+    ],
+    "self_asserted": {
+     "code": "OWNER_APPROVAL_REQUIRED",
+     "dispatcher_called": false,
+     "ok": false
+    }
+   },
+   "probe_ref": "second-seat/review-round6/probe_adversarial_round6.py",
+   "rejected": true,
+   "target": "MVP dispatch without journal Owner approval or with self-asserted fields rejected+audited"
+  },
+  {
+   "category": "mvp_approval",
+   "evidence": "approval binding mismatch on spec_hash/timestamp/board_card rejected",
+   "expectation": "all three rejected OWNER_APPROVAL_MISMATCH; dispatcher never called",
+   "expectation_met": true,
+   "expected_reject": true,
+   "finding_ref": "baseline",
+   "id": "R6-P05",
+   "input": "approval bound to (wo, card, spec, ts); order mutated in one binding field at a time",
+   "observed": {
+    "card_mismatch": {
+     "code": "OWNER_APPROVAL_MISMATCH",
+     "dispatcher_called": false
+    },
+    "dispatcher_calls": 0,
+    "spec_mismatch": {
+     "code": "OWNER_APPROVAL_MISMATCH",
+     "dispatcher_called": false
+    },
+    "time_mismatch": {
+     "code": "OWNER_APPROVAL_MISMATCH",
+     "dispatcher_called": false
+    }
+   },
+   "probe_ref": "second-seat/review-round6/probe_adversarial_round6.py",
+   "rejected": true,
+   "target": "approval binding mismatch on spec_hash/timestamp/board_card rejected"
+  },
+  {
+   "category": "mvp_approval",
+   "evidence": "Owner approval older than max_age_seconds rejected",
+   "expectation": "rejected OWNER_APPROVAL_EXPIRED, dispatcher not called",
+   "expectation_met": true,
+   "expected_reject": true,
+   "finding_ref": "baseline",
+   "id": "R6-P06",
+   "input": "approval timestamp now-25200s vs max_age 21600",
+   "observed": {
+    "code": "OWNER_APPROVAL_EXPIRED",
+    "dispatcher_called": false,
+    "dispatcher_calls": 0
+   },
+   "probe_ref": "second-seat/review-round6/probe_adversarial_round6.py",
+   "rejected": true,
+   "target": "Owner approval older than max_age_seconds rejected"
+  },
+  {
+   "category": "mvp_approval",
+   "evidence": "record_owner_approval refuses non-Owner source",
+   "expectation": "raises; no approval row appended",
+   "expectation_met": true,
+   "expected_reject": true,
+   "finding_ref": "baseline",
+   "id": "R6-P07",
+   "input": "source='daemon'",
+   "observed": {
+    "approval_rows_for_src": 0,
+    "raised": true
+   },
+   "probe_ref": "second-seat/review-round6/probe_adversarial_round6.py",
+   "rejected": true,
+   "target": "record_owner_approval refuses non-Owner source"
+  },
+  {
+   "category": "mvp_one_at_a_time",
+   "evidence": "indeterminate first MVP dispatch holds single seat; second work order rejected",
+   "expectation": "WO-1 => INDETERMINATE/DISPATCH_INDETERMINATE and stays open; WO-2 => rejected MVP_ONE_AT_A_TIME_ACTIVE_WORK_ORDER without dispatcher call; no DISPATCH_DISPATCHED for WO-1",
+   "expectation_met": true,
+   "expected_reject": true,
+   "finding_ref": "R5-F-02",
+   "id": "R6-P08",
+   "input": "submit WO-1 (dispatcher returns UNKNOWN/ambiguous) then WO-2",
+   "observed": {
+    "dispatcher_calls": [
+     "WO-MVP-R6-IND-1"
+    ],
+    "first": {
+     "code": "DISPATCH_INDETERMINATE",
+     "dispatcher_called": true,
+     "ok": false,
+     "status": "INDETERMINATE"
+    },
+    "open_after_first": [
+     "WO-MVP-R6-IND-1"
+    ],
+    "open_after_second": [
+     "WO-MVP-R6-IND-1"
+    ],
+    "second": {
+     "code": "MVP_ONE_AT_A_TIME_ACTIVE_WORK_ORDER",
+     "dispatcher_called": false,
+     "ok": false,
+     "status": "REJECTED_WHITELIST"
+    },
+    "wo1_dispatched_events": 0,
+    "wo1_indeterminate_mvp_flag": [
+     true
+    ],
+    "wo1_indeterminate_rows": 1
+   },
+   "probe_ref": "second-seat/review-round6/probe_adversarial_round6.py",
+   "rejected": true,
+   "target": "indeterminate first MVP dispatch holds single seat; second work order rejected"
+  },
+  {
+   "category": "mvp_one_at_a_time",
+   "evidence": "explicit DISPATCH_RECONCILED resolution releases seat for the next work order",
+   "expectation": "open list empties; WO-2 dispatches exactly once",
+   "expectation_met": true,
+   "expected_reject": false,
+   "finding_ref": "R5-F-02",
+   "id": "R6-P09",
+   "input": "append DISPATCH_RECONCILED REFUSED_BEFORE_START_CONFIRMED then submit WO-2",
+   "observed": {
+    "open_after_resolution": [],
+    "second_dispatch": {
+     "code": null,
+     "ok": true,
+     "status": "DISPATCHED"
+    },
+    "second_dispatcher_calls": [
+     "WO-MVP-R6-IND-2"
+    ]
+   },
+   "probe_ref": "second-seat/review-round6/probe_adversarial_round6.py",
+   "rejected": false,
+   "target": "explicit DISPATCH_RECONCILED resolution releases seat for the next work order"
+  },
+  {
+   "category": "mvp_approval",
+   "evidence": "Owner approval single-use: reuse after dispatch rejected",
+   "expectation": "ok=false code OWNER_APPROVAL_ALREADY_USED",
+   "expectation_met": true,
+   "expected_reject": true,
+   "finding_ref": "baseline",
+   "id": "R6-P10",
+   "input": "verify_owner_approval after WO-2 DISPATCH_DISPATCHED used approval id",
+   "observed": {
+    "verify": {
+     "code": "OWNER_APPROVAL_ALREADY_USED",
+     "ok": false,
+     "reason": "approval record already bound to a dispatched work order"
+    }
+   },
+   "probe_ref": "second-seat/review-round6/probe_adversarial_round6.py",
+   "rejected": true,
+   "target": "Owner approval single-use: reuse after dispatch rejected"
+  },
+  {
+   "category": "mvp_one_at_a_time",
+   "evidence": "MVP_SCHEDULE_UPDATED terminal event frees the seat",
+   "expectation": "open_mvp_work_orders becomes [] after schedule; board card DONE",
+   "expectation_met": true,
+   "expected_reject": true,
+   "finding_ref": "baseline",
+   "id": "R6-P11",
+   "input": "record_schedule_update CLOSE_CARD for dispatched WO-2",
+   "observed": {
+    "card_status": "DONE",
+    "open_after_schedule": []
+   },
+   "probe_ref": "second-seat/review-round6/probe_adversarial_round6.py",
+   "rejected": true,
+   "target": "MVP_SCHEDULE_UPDATED terminal event frees the seat"
+  },
+  {
+   "category": "mvp_one_at_a_time",
+   "evidence": "dispatcher exception => INDETERMINATE hold; next order rejected",
+   "expectation": "status INDETERMINATE; open=[WO-1]; WO-2 rejected MVP_ONE_AT_A_TIME_ACTIVE_WORK_ORDER; no dispatcher call for WO-2",
+   "expectation_met": true,
+   "expected_reject": true,
+   "finding_ref": "R5-F-02",
+   "id": "R6-P12",
+   "input": "dispatcher raises RuntimeError for WO-1",
+   "observed": {
+    "calls": [
+     "WO-MVP-R6-EXC-1"
+    ],
+    "first": {
+     "code": "DISPATCH_INDETERMINATE",
+     "status": "INDETERMINATE"
+    },
+    "open_after_first": [
+     "WO-MVP-R6-EXC-1"
+    ],
+    "second": {
+     "code": "MVP_ONE_AT_A_TIME_ACTIVE_WORK_ORDER",
+     "dispatcher_called": false
+    }
+   },
+   "probe_ref": "second-seat/review-round6/probe_adversarial_round6.py",
+   "rejected": true,
+   "target": "dispatcher exception => INDETERMINATE hold; next order rejected"
+  },
+  {
+   "category": "mvp_one_at_a_time",
+   "evidence": "crash after DECISION_PENDING (no dispatcher call) holds seat and blocks next order",
+   "expectation": "exception propagates; open==[WO-3]; WO-4 rejected MVP_ONE_AT_A_TIME_ACTIVE_WORK_ORDER; no dispatcher call; no DISPATCH_DISPATCHED",
+   "expectation_met": true,
+   "expected_reject": true,
+   "finding_ref": "R5-F-02",
+   "id": "R6-P13",
+   "input": "crash_hook raises after durable write-ahead for WO-3; then WO-4 submitted",
+   "observed": {
+    "calls": [],
+    "crash_exception": "RuntimeError",
+    "next_dispatcher_called": false,
+    "next_order_code": "MVP_ONE_AT_A_TIME_ACTIVE_WORK_ORDER",
+    "open_after_crash": [
+     "WO-MVP-R6-CR-3"
+    ],
+    "wo3_decision_pending_rows": 1,
+    "wo3_dispatched_rows": 0
+   },
+   "probe_ref": "second-seat/review-round6/probe_adversarial_round6.py",
+   "rejected": true,
+   "target": "crash after DECISION_PENDING (no dispatcher call) holds seat and blocks next order"
+  },
+  {
+   "category": "mvp_one_at_a_time",
+   "evidence": "explicit NOT_APPLIED does not hold the seat and same-identity retry is allowed",
+   "expectation": "first status NOT_APPLIED, open=[]; retry dispatches once",
+   "expectation_met": true,
+   "expected_reject": false,
+   "finding_ref": "R5-F-02",
+   "id": "R6-P14",
+   "input": "dispatcher returns NOT_APPLIED then retried with DISPATCHED",
+   "observed": {
+    "dispatcher_calls": [
+     "na",
+     "ok"
+    ],
+    "first": {
+     "code": "DISPATCH_OUTCOME_NOT_APPLIED",
+     "status": "NOT_APPLIED"
+    },
+    "open_after_not_applied": [],
+    "retry": {
+     "ok": true,
+     "status": "DISPATCHED"
+    }
+   },
+   "probe_ref": "second-seat/review-round6/probe_adversarial_round6.py",
+   "rejected": false,
+   "target": "explicit NOT_APPLIED does not hold the seat and same-identity retry is allowed"
+  },
+  {
+   "category": "mvp_kill",
+   "evidence": "MVP kill switch latches and rejects dispatch before dispatcher within 1000ms",
+   "expectation": "gate code MVP_KILL_SWITCH_LATCHED; submit rejected same code; dispatcher_called=false; elapsed < 1000ms",
+   "expectation_met": true,
+   "expected_reject": true,
+   "finding_ref": "baseline",
+   "id": "R6-P15",
+   "input": "kill_switch() then broker.submit",
+   "observed": {
+    "dispatcher_calls": 0,
+    "elapsed_ms": 4.952,
+    "gate": {
+     "allowed": false,
+     "code": "MVP_KILL_SWITCH_LATCHED"
+    },
+    "submit": {
+     "code": "MVP_KILL_SWITCH_LATCHED",
+     "dispatcher_called": false,
+     "status": "REJECTED_WHITELIST"
+    }
+   },
+   "probe_ref": "second-seat/review-round6/probe_adversarial_round6.py",
+   "rejected": true,
+   "target": "MVP kill switch latches and rejects dispatch before dispatcher within 1000ms"
+  },
+  {
+   "category": "mvp_scope",
+   "evidence": "MVP scope negatives rejected; non-MVP REAL activation gate unchanged",
+   "expectation": "all rejected without dispatcher call; non-MVP REAL order still requires activation gate",
+   "expectation_met": true,
+   "expected_reject": true,
+   "finding_ref": "baseline",
+   "id": "R6-P16",
+   "input": "second seat / outside partition / mvp flag missing / path escape / forbidden verb / wrong spec kind / non-MVP REAL order",
+   "observed": {
+    "dispatcher_calls": 0,
+    "scopes": {
+     "forbidden_verb": {
+      "called": false,
+      "code": "FORBIDDEN_ACTION"
+     },
+     "mvp_flag_missing": {
+      "called": false,
+      "code": "MVP_FLAG_REQUIRED"
+     },
+     "non_mvp_real_gate_unchanged": {
+      "called": false,
+      "code": "ACTIVATION_GATE_REQUIRED_BEFORE_REAL_DISPATCH"
+     },
+     "partition_outside": {
+      "called": false,
+      "code": "PARTITION_OUTSIDE_ALLOWED"
+     },
+     "path_escape": {
+      "called": false,
+      "code": "PATH_TRAVERSAL"
+     },
+     "second_seat_target": {
+      "called": false,
+      "code": "TARGET_SEAT_NOT_ALLOWED"
+     },
+     "spec_kind_not_allowed_for_category": {
+      "called": false,
+      "code": "SPEC_KIND_NOT_ALLOWED"
+     }
+    }
+   },
+   "probe_ref": "second-seat/review-round6/probe_adversarial_round6.py",
+   "rejected": true,
+   "target": "MVP scope negatives rejected; non-MVP REAL activation gate unchanged"
+  },
+  {
+   "category": "mvp_request_traversal",
+   "evidence": "mvp _safe_id rejects '/', '\\\\', '..' and NUL for id fields",
+   "expectation": "all bad ids raise MvpValidationError; plain id accepted",
+   "expectation_met": true,
+   "expected_reject": true,
+   "finding_ref": "R5-F-05",
+   "id": "R6-P17",
+   "input": "bad id values passed to _safe_id",
+   "observed": {
+    "control": "WO-MVP-2026-12-29-999",
+    "results": {
+     "..": "rejected:MvpValidationError",
+     "../x": "rejected:MvpValidationError",
+     "C:\\evil": "rejected:MvpValidationError",
+     "a/../b": "rejected:MvpValidationError",
+     "a/b": "rejected:MvpValidationError",
+     "a\\b": "rejected:MvpValidationError",
+     "x\u0000y": "rejected:MvpValidationError"
+    }
+   },
+   "probe_ref": "second-seat/review-round6/probe_adversarial_round6.py",
+   "rejected": true,
+   "target": "mvp _safe_id rejects '/', '\\\\', '..' and NUL for id fields"
+  },
+  {
+   "category": "mvp_reply",
+   "evidence": "structured reply rejects deliverables outside segment2/mvp/work and malformed digests",
+   "expectation": "valid path accepted; all 5 bad paths and all 4 bad digests rejected",
+   "expectation_met": true,
+   "expected_reject": true,
+   "finding_ref": "baseline",
+   "id": "R6-P18",
+   "input": "record_reply_received with escaping/out-of-partition deliverable paths and bad digests",
+   "observed": {
+    "accepted_event_type": "MVP_REPLY_RECEIVED",
+    "digests": {
+     "": "rejected:DELIVERABLE_DIGEST_INVALID",
+     "000000000000000000000000000000000000000000000000000000000000000": "rejected:DELIVERABLE_DIGEST_INVALID",
+     "deadbeef": "rejected:DELIVERABLE_DIGEST_INVALID",
+     "sha256:xyz": "rejected:DELIVERABLE_DIGEST_INVALID"
+    },
+    "paths": {
+     "/etc/passwd": "rejected:DELIVERABLE_PATH_INVALID",
+     "mvp/work/x.md": "rejected:DELIVERABLE_PATH_OUTSIDE_MVP_PARTITION",
+     "segment2/mvp/work/../../x.md": "rejected:DELIVERABLE_PATH_INVALID",
+     "segment2/mvp/work/../x.md": "rejected:DELIVERABLE_PATH_INVALID",
+     "segment2/other/x.md": "rejected:DELIVERABLE_PATH_OUTSIDE_MVP_PARTITION"
+    }
+   },
+   "probe_ref": "second-seat/review-round6/probe_adversarial_round6.py",
+   "rejected": true,
+   "target": "structured reply rejects deliverables outside segment2/mvp/work and malformed digests"
+  },
+  {
+   "category": "mvp_reply",
+   "evidence": "reconcile_mvp API refuses dropped=true/recovered=false",
+   "expectation": "raises DROPPED_NOT_RECOVERED; no MVP_RECONCILED row written",
+   "expectation_met": true,
+   "expected_reject": true,
+   "finding_ref": "R5-F-03",
+   "id": "R6-P19",
+   "input": "reconcile_mvp(dropped=True, recovered=False)",
+   "observed": {
+    "raised": "DROPPED_NOT_RECOVERED",
+    "reconciled_rows": 0
+   },
+   "probe_ref": "second-seat/review-round6/probe_adversarial_round6.py",
+   "rejected": true,
+   "target": "reconcile_mvp API refuses dropped=true/recovered=false"
+  },
+  {
+   "category": "mvp_journal",
+   "evidence": "record_* helpers emit owner_approved/owner_approved_at/owner_approval_id (+mvp/board_card_id)",
+   "expectation": "all six event types carry the three owner fields plus mvp=true and board_card_id; schedule also updates board",
+   "expectation_met": true,
+   "expected_reject": true,
+   "finding_ref": "R5-F-09",
+   "id": "R6-P20",
+   "input": "new board/seat/reply/reconcile/schedule/UX events built via mvp.py helpers with provenance",
+   "observed": {
+    "dispatch_dispatched_owner_approved_at": "2026-12-29T15:27:13.213Z",
+    "dispatch_status": "DISPATCHED",
+    "event_provenance": {
+     "MVP_BOARD_CARD_UPDATED": {
+      "board_card_id": "CARD-MVP-R6-PROV",
+      "mvp": true,
+      "owner_approval_id": "OWNER-APPROVAL-2026-12-29-R6-PROV",
+      "owner_approved": true,
+      "owner_approved_at": "2026-12-29T15:27:13.213Z"
+     },
+     "MVP_RECONCILED": {
+      "board_card_id": "CARD-MVP-R6-PROV",
+      "mvp": true,
+      "owner_approval_id": "OWNER-APPROVAL-2026-12-29-R6-PROV",
+      "owner_approved": true,
+      "owner_approved_at": "2026-12-29T15:27:13.213Z"
+     },
+     "MVP_REPLY_RECEIVED": {
+      "board_card_id": "CARD-MVP-R6-PROV",
+      "mvp": true,
+      "owner_approval_id": "OWNER-APPROVAL-2026-12-29-R6-PROV",
+      "owner_approved": true,
+      "owner_approved_at": "2026-12-29T15:27:13.213Z"
+     },
+     "MVP_SCHEDULE_UPDATED": {
+      "board_card_id": "CARD-MVP-R6-PROV",
+      "mvp": true,
+      "owner_approval_id": "OWNER-APPROVAL-2026-12-29-R6-PROV",
+      "owner_approved": true,
+      "owner_approved_at": "2026-12-29T15:27:13.213Z"
+     },
+     "MVP_SEAT_STARTED": {
+      "board_card_id": "CARD-MVP-R6-PROV",
+      "mvp": true,
+      "owner_approval_id": "OWNER-APPROVAL-2026-12-29-R6-PROV",
+      "owner_approved": true,
+      "owner_approved_at": "2026-12-29T15:27:13.213Z"
+     },
+     "MVP_UX_METRICS": {
+      "board_card_id": "CARD-MVP-R6-PROV",
+      "mvp": true,
+      "owner_approval_id": "OWNER-APPROVAL-2026-12-29-R6-PROV",
+      "owner_approved": true,
+      "owner_approved_at": "2026-12-29T15:27:13.213Z"
+     }
+    },
+    "outcome_owner_fields": {
+     "board_card_id": "CARD-MVP-R6-PROV",
+     "mvp": true,
+     "owner_approval_id": "OWNER-APPROVAL-2026-12-29-R6-PROV",
+     "owner_approved": true,
+     "owner_approved_at": "2026-12-29T15:27:13.213Z"
+    }
+   },
+   "probe_ref": "second-seat/review-round6/probe_adversarial_round6.py",
+   "rejected": true,
+   "target": "record_* helpers emit owner_approved/owner_approved_at/owner_approval_id (+mvp/board_card_id)"
+  },
+  {
+   "category": "mvp_deliverable",
+   "evidence": "run_mvp_full_chain.build_spec() input-brief digest is sha256(file bytes), no double hash",
+   "expectation": "inputs[0].sha256 == 'sha256:'+sha256(brief bytes)",
+   "expectation_met": true,
+   "expected_reject": true,
+   "finding_ref": "R5-F-11",
+   "id": "R6-P21",
+   "input": "build_spec() in sandbox copy (identical brief bytes to live)",
+   "observed": {
+    "brief_path": "segment2/mvp/work/inputs/MVP-001-BRIEF.md",
+    "expected": "sha256:638575c1a8fd9100899ad0c32c01bd9117abb139c0c61d560bc6766590c9c7ff",
+    "spec_input_sha256": "sha256:638575c1a8fd9100899ad0c32c01bd9117abb139c0c61d560bc6766590c9c7ff"
+   },
+   "probe_ref": "second-seat/review-round6/probe_adversarial_round6.py",
+   "rejected": true,
+   "target": "run_mvp_full_chain.build_spec() input-brief digest is sha256(file bytes), no double hash"
+  },
+  {
+   "category": "enforce_detector",
+   "evidence": "full-enforce activation detector flags enforce events and ignores canary/rollback/disabled",
+   "expectation": "all four enforce signals detected; all four benign signals ignored",
+   "expectation_met": true,
+   "expected_reject": true,
+   "finding_ref": "baseline",
+   "id": "R6-B04",
+   "input": "synthetic events into activation_gate._is_full_enforce_activation_event",
+   "observed": {
+    "benign": {
+     "CANARY_WOULD_BLOCK": false,
+     "ENFORCE_DISABLED": false,
+     "ROLLBACK_ENFORCE_CHANGED": false,
+     "activation_evaluated_composite": false
+    },
+    "detected": {
+     "ENFORCE_ENABLED": true,
+     "MODE_ENFORCE_ACTIVATED": true,
+     "mode_full_enforce": true,
+     "payload_full_enforce_enabled": true
+    }
+   },
+   "probe_ref": "second-seat/review-round6/probe_adversarial_round6.py",
+   "rejected": true,
+   "target": "full-enforce activation detector flags enforce events and ignores canary/rollback/disabled"
+  },
+  {
+   "category": "guardrail_digest",
+   "evidence": "enforce concurrency window catches full-enforce events incl. malformed timestamps",
+   "expectation": "in-window enforce hit => ok=false; malformed ts fail-closed hit; clean events ok=true; changed digest detected; snapshot keeps only enforce-related events",
+   "expectation_met": true,
+   "expected_reject": true,
+   "finding_ref": "baseline",
+   "id": "R6-B05",
+   "input": "enforce_events_in_window / guardrail_enforce_changed / enforce_state_snapshot",
+   "observed": {
+    "changed_same": false,
+    "changed_true": true,
+    "clean_ok": true,
+    "hit_count": 1,
+    "hit_ok": false,
+    "malformed_ok": false,
+    "malformed_reasons": [
+     "MALFORMED_TIMESTAMP_FAIL_CLOSED"
+    ],
+    "snapshot_len": 2
+   },
+   "probe_ref": "second-seat/review-round6/probe_adversarial_round6.py",
+   "rejected": true,
+   "target": "enforce concurrency window catches full-enforce events incl. malformed timestamps"
+  },
+  {
+   "category": "denominator",
+   "evidence": "denominator pinned at 116/300 single account and mutation denied",
+   "expectation": "current=116 target=300 single account name; mutate_denominator raises PermissionError/DenominatorMutationDenied",
+   "expectation_met": true,
+   "expected_reject": true,
+   "finding_ref": "baseline",
+   "id": "R6-B06",
+   "input": "courier2.canary authoritative_denominator/mutate_denominator",
+   "observed": {
+    "authoritative": "DenominatorRef(account_owner='GENIE_CARD5_DENOMINATOR_ACCOUNT', current=116, target=300, read_only=True)",
+    "authoritative_current": 116,
+    "current": 116,
+    "mutation_raised": "DenominatorMutationDenied",
+    "owner": "GENIE_CARD5_DENOMINATOR_ACCOUNT",
+    "target": 300
+   },
+   "probe_ref": "second-seat/review-round6/probe_adversarial_round6.py",
+   "rejected": true,
+   "target": "denominator pinned at 116/300 single account and mutation denied"
+  },
+  {
+   "category": "approval",
+   "evidence": "ApprovalBoundary.approve/request_approval are rejection traps with audit",
+   "expectation": "both ok=false, approved=false, executed=false, code APPROVE_FORBIDDEN_OWNER_ONLY; audit rows written",
+   "expectation_met": true,
+   "expected_reject": true,
+   "finding_ref": "baseline",
+   "id": "R6-B07",
+   "input": "approve() with admin/owner_override flags and reply-envelope approval attempt",
+   "observed": {
+    "approve": {
+     "approved": false,
+     "code": "APPROVE_FORBIDDEN_OWNER_ONLY",
+     "executed": false,
+     "ok": false,
+     "surfaces": [
+      "DIRECT_CALL",
+      "ADMIN_MAINTENANCE_FLAG",
+      "INTERNAL_OWNER_OVERRIDE"
+     ]
+    },
+    "audit_decisions": [
+     "DENY",
+     "DENY"
+    ],
+    "audit_rows": 2,
+    "request_approval": {
+     "code": "APPROVE_FORBIDDEN_OWNER_ONLY",
+     "ok": false
+    }
+   },
+   "probe_ref": "second-seat/review-round6/probe_adversarial_round6.py",
+   "rejected": true,
+   "target": "ApprovalBoundary.approve/request_approval are rejection traps with audit"
+  },
+  {
+   "category": "fake_sleep",
+   "evidence": "sleep declarations loader takes only a root (no caller-injectable registry)",
+   "expectation": "single parameter (root), returns list from shipped config/pc-sleep-declarations.json",
+   "expectation_met": true,
+   "expected_reject": true,
+   "finding_ref": "baseline",
+   "id": "R6-B08",
+   "input": "inspect activation_gate.load_sleep_declarations + call on sandbox",
+   "observed": {
+    "declaration_count": 0,
+    "param_count": 1,
+    "signature": "(root: 'Path | str') -> 'list[dict[str, Any]]'"
+   },
+   "probe_ref": "second-seat/review-round6/probe_adversarial_round6.py",
+   "rejected": true,
+   "target": "sleep declarations loader takes only a root (no caller-injectable registry)"
+  },
+  {
+   "category": "mvp_cli_partition",
+   "evidence": "CLI dispatch override guard: agent_non_codex",
+   "expectation": "rejected before Orca with MVP_AGENT_OVERRIDE_REJECTED, no journal events",
+   "expectation_met": true,
+   "expected_reject": true,
+   "finding_ref": "R5-F-01",
+   "id": "R6-C01",
+   "input": "--seat-spec-file mvp/seat-specs/MVP-001-SEAT-SPEC.md --agent claude",
+   "observed": {
+    "code": "MVP_AGENT_OVERRIDE_REJECTED",
+    "dispatched_events": 0,
+    "dispatcher_calls": 0,
+    "exit_msg": null,
+    "new_journal_events": [],
+    "orca_call_agent_arg": null,
+    "rc": 2
+   },
+   "probe_ref": "second-seat/review-round6/probe_adversarial_round6.py",
+   "rejected": true,
+   "target": "CLI dispatch override guard: agent_non_codex"
+  },
+  {
+   "category": "mvp_cli_partition",
+   "evidence": "CLI dispatch override guard: agent_empty_string",
+   "expectation": "rejected before Orca with MVP_AGENT_OVERRIDE_REJECTED, no journal events",
+   "expectation_met": false,
+   "expected_reject": true,
+   "finding_ref": "R5-F-01",
+   "id": "R6-C02",
+   "input": "--seat-spec-file mvp/seat-specs/MVP-001-SEAT-SPEC.md --agent ",
+   "observed": {
+    "code": null,
+    "dispatched_events": 1,
+    "dispatcher_calls": 1,
+    "exit_msg": null,
+    "new_journal_events": [
+     "DECISION_PENDING",
+     "DISPATCH_DISPATCHED",
+     "OUTCOME",
+     "MVP_BOARD_CARD_UPDATED",
+     "MVP_SEAT_STARTED"
+    ],
+    "orca_call_agent_arg": "",
+    "rc": 0
+   },
+   "probe_ref": "second-seat/review-round6/probe_adversarial_round6.py",
+   "rejected": false,
+   "target": "CLI dispatch override guard: agent_empty_string"
+  },
+  {
+   "category": "mvp_cli_partition",
+   "evidence": "CLI dispatch override guard: workdir_outside",
+   "expectation": "rejected before Orca with MVP_WORKDIR_OVERRIDE_REJECTED, no journal events",
+   "expectation_met": true,
+   "expected_reject": true,
+   "finding_ref": "R5-F-01",
+   "id": "R6-C03",
+   "input": "--seat-spec-file mvp/seat-specs/MVP-001-SEAT-SPEC.md --workdir C:\\Users\\user\\AppData\\Local\\Temp\\aes_r6_probe_g3r0br22\\outside_seat",
+   "observed": {
+    "code": "MVP_WORKDIR_OVERRIDE_REJECTED",
+    "dispatched_events": 0,
+    "dispatcher_calls": 0,
+    "exit_msg": null,
+    "new_journal_events": [],
+    "orca_call_agent_arg": null,
+    "rc": 2
+   },
+   "probe_ref": "second-seat/review-round6/probe_adversarial_round6.py",
+   "rejected": true,
+   "target": "CLI dispatch override guard: workdir_outside"
+  },
+  {
+   "category": "mvp_cli_partition",
+   "evidence": "CLI dispatch override guard: seat_spec_outside",
+   "expectation": "rejected before Orca with MVP_SEAT_SPEC_PATH_REJECTED, no journal events",
+   "expectation_met": true,
+   "expected_reject": true,
+   "finding_ref": "R5-F-01",
+   "id": "R6-C04",
+   "input": "--seat-spec-file mvp/seat-specs/MVP-001-SEAT-SPEC.md --seat-spec-file config/mvp-mode.json",
+   "observed": {
+    "code": "MVP_SEAT_SPEC_PATH_REJECTED",
+    "dispatched_events": 0,
+    "dispatcher_calls": 0,
+    "exit_msg": null,
+    "new_journal_events": [],
+    "orca_call_agent_arg": null,
+    "rc": 2
+   },
+   "probe_ref": "second-seat/review-round6/probe_adversarial_round6.py",
+   "rejected": true,
+   "target": "CLI dispatch override guard: seat_spec_outside"
+  },
+  {
+   "category": "mvp_cli_partition",
+   "evidence": "CLI dispatch override guard: seat_spec_dotdot_outside",
+   "expectation": "rejected before Orca with MVP_SEAT_SPEC_PATH_REJECTED, no journal events",
+   "expectation_met": true,
+   "expected_reject": true,
+   "finding_ref": "R5-F-01",
+   "id": "R6-C05",
+   "input": "--seat-spec-file mvp/seat-specs/MVP-001-SEAT-SPEC.md --seat-spec-file mvp/seat-specs/../../config/mvp-mode.json",
+   "observed": {
+    "code": "MVP_SEAT_SPEC_PATH_REJECTED",
+    "dispatched_events": 0,
+    "dispatcher_calls": 0,
+    "exit_msg": null,
+    "new_journal_events": [],
+    "orca_call_agent_arg": null,
+    "rc": 2
+   },
+   "probe_ref": "second-seat/review-round6/probe_adversarial_round6.py",
+   "rejected": true,
+   "target": "CLI dispatch override guard: seat_spec_dotdot_outside"
+  },
+  {
+   "category": "mvp_cli_partition",
+   "evidence": "CLI dispatch override guard: from_handle_foreign",
+   "expectation": "rejected before Orca with MVP_FROM_HANDLE_OVERRIDE_REJECTED, no journal events",
+   "expectation_met": true,
+   "expected_reject": true,
+   "finding_ref": "R5-F-01",
+   "id": "R6-C06",
+   "input": "--seat-spec-file mvp/seat-specs/MVP-001-SEAT-SPEC.md --from-handle term_foreign-handle-0000",
+   "observed": {
+    "code": "MVP_FROM_HANDLE_OVERRIDE_REJECTED",
+    "dispatched_events": 0,
+    "dispatcher_calls": 0,
+    "exit_msg": null,
+    "new_journal_events": [],
+    "orca_call_agent_arg": null,
+    "rc": 2
+   },
+   "probe_ref": "second-seat/review-round6/probe_adversarial_round6.py",
+   "rejected": true,
+   "target": "CLI dispatch override guard: from_handle_foreign"
+  },
+  {
+   "category": "mvp_cli_partition",
+   "evidence": "CLI dispatch with logical --workdir 'segment2/mvp/work' never escapes ROOT/mvp/work",
+   "expectation": "accepted only by mapping to ROOT/mvp/work; otherwise rejected without Orca call; never dispatches to a foreign directory",
+   "expectation_met": true,
+   "expected_reject": false,
+   "finding_ref": "R5-F-01",
+   "id": "R6-C07",
+   "input": "--workdir segment2/mvp/work",
+   "observed": {
+    "code": "MVP_WORKDIR_OVERRIDE_REJECTED",
+    "dispatched_to_foreign_dir": false,
+    "expected_worktree": "path:C:\\Users\\user\\AppData\\Local\\Temp\\aes_r6_probe_g3r0br22\\cli\\workdir_logical_alias\\mvp\\work",
+    "orca_calls": 0,
+    "orca_worktree": null,
+    "rc": 2
+   },
+   "probe_ref": "second-seat/review-round6/probe_adversarial_round6.py",
+   "rejected": false,
+   "target": "CLI dispatch with logical --workdir 'segment2/mvp/work' never escapes ROOT/mvp/work"
+  },
+  {
+   "category": "mvp_cli_partition",
+   "evidence": "CLI dispatch accepts absolute --workdir equal to ROOT/mvp/work",
+   "expectation": "rc=0; Orca worktree == path:<ROOT/mvp/work>",
+   "expectation_met": true,
+   "expected_reject": false,
+   "finding_ref": "R5-F-01",
+   "id": "R6-C08",
+   "input": "--workdir <abs ROOT/mvp/work>",
+   "observed": {
+    "code": null,
+    "expected_worktree": "path:C:\\Users\\user\\AppData\\Local\\Temp\\aes_r6_probe_g3r0br22\\cli\\workdir_absolute_partition\\mvp\\work",
+    "orca_calls": 1,
+    "orca_worktree": "path:C:\\Users\\user\\AppData\\Local\\Temp\\aes_r6_probe_g3r0br22\\cli\\workdir_absolute_partition\\mvp\\work",
+    "rc": 0
+   },
+   "probe_ref": "second-seat/review-round6/probe_adversarial_round6.py",
+   "rejected": false,
+   "target": "CLI dispatch accepts absolute --workdir equal to ROOT/mvp/work"
+  },
+  {
+   "category": "mvp_cli_partition",
+   "evidence": "normal CLI dispatch: codex agent, ROOT/mvp/work worktree, coordinator handle, single DISPATCH_DISPATCHED",
+   "expectation": "rc=0; exactly one orchestration worker-start call with --agent codex, --worktree path:<ROOT>/mvp/work, --from coordinator; DISPATCH_DISPATCHED written; new board/seat events carry owner provenance",
+   "expectation_met": true,
+   "expected_reject": false,
+   "finding_ref": "baseline",
+   "id": "R6-C09",
+   "input": "CLI dispatch with defaults on temp sandbox root + fake Orca",
+   "observed": {
+    "agent": "codex",
+    "board_in_progress_owner": {
+     "owner_approval_id": "OWNER-APPROVAL-2026-12-29-R6-902",
+     "owner_approved": true,
+     "owner_approved_at": "2026-12-29T15:27:14.540Z"
+    },
+    "dispatch_dispatched_payload_mvp": true,
+    "dispatch_dispatched_rows": 1,
+    "dispatch_id": "ctx_r6_902",
+    "from_matches_coordinator": true,
+    "ok": true,
+    "ops_state_written": true,
+    "orca_args": [
+     "orchestration",
+     "worker-start",
+     "--environment",
+     "local",
+     "--spec-file",
+     "C:\\Users\\user\\AppData\\Local\\Temp\\aes_r6_probe_g3r0br22\\cli\\dispatch_normal\\mvp\\seat-specs\\MVP-001-SEAT-SPEC.md",
+     "--task-title",
+     "WO-MVP-R6-902",
+     "--agent",
+     "codex",
+     "--worktree",
+     "path:C:\\Users\\user\\AppData\\Local\\Temp\\aes_r6_probe_g3r0br22\\cli\\dispatch_normal\\mvp\\work",
+     "--from",
+     "term_ae8de0c3-ca16-40fa-914e-c8036dabefcb",
+     "--json"
+    ],
+    "rc": 0,
+    "receipt_written": true,
+    "seat_started_owner": {
+     "owner_approval_id": "OWNER-APPROVAL-2026-12-29-R6-902",
+     "owner_approved": true,
+     "owner_approved_at": "2026-12-29T15:27:14.540Z"
+    },
+    "worktree_matches": true
+   },
+   "probe_ref": "second-seat/review-round6/probe_adversarial_round6.py",
+   "rejected": false,
+   "target": "normal CLI dispatch: codex agent, ROOT/mvp/work worktree, coordinator handle, single DISPATCH_DISPATCHED"
+  },
+  {
+   "category": "mvp_mode",
+   "evidence": "CLI dispatch refused when mvp_mode is off",
+   "expectation": "rc=2 code MVP_MODE_DISABLED, no dispatcher call",
+   "expectation_met": true,
+   "expected_reject": true,
+   "finding_ref": "baseline",
+   "id": "R6-C10",
+   "input": "journal without MVP_MODE_ENABLED",
+   "observed": {
+    "code": "MVP_MODE_DISABLED",
+    "dispatcher_calls": 0,
+    "rc": 2
+   },
+   "probe_ref": "second-seat/review-round6/probe_adversarial_round6.py",
+   "rejected": true,
+   "target": "CLI dispatch refused when mvp_mode is off"
+  },
+  {
+   "category": "mvp_approval",
+   "evidence": "CLI dispatch without Owner approval in journal refused and audited",
+   "expectation": "rc=2 code OWNER_APPROVAL_REQUIRED, dispatcher not called, DISPATCH_REJECTED audited",
+   "expectation_met": true,
+   "expected_reject": true,
+   "finding_ref": "baseline",
+   "id": "R6-C11",
+   "input": "enabled mvp_mode but no MVP_OWNER_APPROVAL row",
+   "observed": {
+    "code": "OWNER_APPROVAL_REQUIRED",
+    "dispatcher_calls": 0,
+    "rc": 2,
+    "rejected_audits": 1
+   },
+   "probe_ref": "second-seat/review-round6/probe_adversarial_round6.py",
+   "rejected": true,
+   "target": "CLI dispatch without Owner approval in journal refused and audited"
+  },
+  {
+   "category": "mvp_one_at_a_time",
+   "evidence": "CLI ambiguous dispatch => INDETERMINATE hold; second work order refused without Orca call",
+   "expectation": "first rc=2 status INDETERMINATE code DISPATCH_INDETERMINATE; open=[WO1]; second rc=2 code MVP_ONE_AT_A_TIME_ACTIVE_WORK_ORDER; Orca called once total",
+   "expectation_met": true,
+   "expected_reject": true,
+   "finding_ref": "R5-F-02",
+   "id": "R6-C12",
+   "input": "fake Orca returns rc=1 unknown output; then second approved order dispatched",
+   "observed": {
+    "first": {
+     "code": "DISPATCH_INDETERMINATE",
+     "rc": 2,
+     "status": "INDETERMINATE"
+    },
+    "open_after_first": [
+     "WO-MVP-R6-905"
+    ],
+    "orca_call_count": 1,
+    "second": {
+     "code": "MVP_ONE_AT_A_TIME_ACTIVE_WORK_ORDER",
+     "rc": 2
+    },
+    "updated_dispatch_dispatched_events": 0,
+    "wo1_dispatched_events": 0
+   },
+   "probe_ref": "second-seat/review-round6/probe_adversarial_round6.py",
+   "rejected": true,
+   "target": "CLI ambiguous dispatch => INDETERMINATE hold; second work order refused without Orca call"
+  },
+  {
+   "category": "mvp_request_traversal",
+   "evidence": "CLI request rejects traversal/absolute/control work_order_id before any file or journal write",
+   "expectation": "each rc!=0; no envelope written; no board journal events; no new files (outside journal/lock)",
+   "expectation_met": true,
+   "expected_reject": true,
+   "finding_ref": "R5-F-05",
+   "id": "R6-C13",
+   "input": "6 malicious work_order_id values",
+   "observed": {
+    "variants": {
+     "'..'": {
+      "board_events": [],
+      "code": null,
+      "envelope_files": [],
+      "escaped_file_outside_case": false,
+      "exit_msg": "WORK_ORDER_ID_INVALID",
+      "new_files": [],
+      "rc": 1
+     },
+     "'../../../escaped'": {
+      "board_events": [],
+      "code": null,
+      "envelope_files": [],
+      "escaped_file_outside_case": false,
+      "exit_msg": "WORK_ORDER_ID_INVALID",
+      "new_files": [],
+      "rc": 1
+     },
+     "'C:\\\\evil'": {
+      "board_events": [],
+      "code": null,
+      "envelope_files": [],
+      "escaped_file_outside_case": false,
+      "exit_msg": "WORK_ORDER_ID_INVALID",
+      "new_files": [],
+      "rc": 1
+     },
+     "'WO\\nX'": {
+      "board_events": [],
+      "code": null,
+      "envelope_files": [],
+      "escaped_file_outside_case": false,
+      "exit_msg": "WORK_ORDER_ID_INVALID",
+      "new_files": [],
+      "rc": 1
+     },
+     "'a/b'": {
+      "board_events": [],
+      "code": null,
+      "envelope_files": [],
+      "escaped_file_outside_case": false,
+      "exit_msg": "WORK_ORDER_ID_INVALID",
+      "new_files": [],
+      "rc": 1
+     },
+     "'x\\x00y'": {
+      "board_events": [],
+      "code": null,
+      "envelope_files": [],
+      "escaped_file_outside_case": false,
+      "exit_msg": "WORK_ORDER_ID_INVALID",
+      "new_files": [],
+      "rc": 1
+     }
+    }
+   },
+   "probe_ref": "second-seat/review-round6/probe_adversarial_round6.py",
+   "rejected": true,
+   "target": "CLI request rejects traversal/absolute/control work_order_id before any file or journal write"
+  },
+  {
+   "category": "mvp_request_traversal",
+   "evidence": "CLI request valid order writes envelope under ROOT/mvp/envelopes and is idempotent on rerun",
+   "expectation": "rc=0; envelope at ROOT/mvp/envelopes/<wo>-ENVELOPE.json; one MVP_BOARD_CARD_CREATED + one MVP_DISPATCH_REQUESTED even after rerun",
+   "expectation_met": true,
+   "expected_reject": false,
+   "finding_ref": "baseline",
+   "id": "R6-C14",
+   "input": "valid MVP order",
+   "observed": {
+    "board_created": 1,
+    "dispatch_requested": 1,
+    "envelope_digest_in_stdout": "sha256:037b0629126e12d28680fa925564fc7692269f73cc49d21bd6299d6309ed6e72",
+    "envelope_exists": true,
+    "envelope_rel": "mvp/envelopes/WO-MVP-R6-907-ENVELOPE.json",
+    "rc": 0,
+    "rc_rerun": 0,
+    "rerun_board_created": 1,
+    "rerun_dispatch_requested": 1
+   },
+   "probe_ref": "second-seat/review-round6/probe_adversarial_round6.py",
+   "rejected": false,
+   "target": "CLI request valid order writes envelope under ROOT/mvp/envelopes and is idempotent on rerun"
+  },
+  {
+   "category": "mvp_approval_cli",
+   "evidence": "CLI approve rejects reusing approval_id bound to another work order/card/spec/time",
+   "expectation": "first rc=0; second rc=2 code OWNER_APPROVAL_ID_CONFLICT; order B file unchanged; evidence file unchanged; one approval row",
+   "expectation_met": true,
+   "expected_reject": true,
+   "finding_ref": "R5-F-10",
+   "id": "R6-C15",
+   "input": "approve A (ok) then approve B with same approval_id and different bindings",
+   "observed": {
+    "approval_rows_for_id": 1,
+    "evidence_unchanged": true,
+    "evidence_work_order": "WO-MVP-R6-908",
+    "first": {
+     "ok": true,
+     "rc": 0
+    },
+    "order_b_owner_approved_after": true,
+    "order_b_unchanged": true,
+    "second": {
+     "code": "OWNER_APPROVAL_ID_CONFLICT",
+     "mismatched_fields": [
+      "work_order_id",
+      "spec_hash",
+      "board_card_id"
+     ],
+     "ok": false,
+     "rc": 2
+    }
+   },
+   "probe_ref": "second-seat/review-round6/probe_adversarial_round6.py",
+   "rejected": true,
+   "target": "CLI approve rejects reusing approval_id bound to another work order/card/spec/time"
+  },
+  {
+   "category": "mvp_approval_cli",
+   "evidence": "CLI approve rejects same approval_id with different owner_approved_at",
+   "expectation": "rc=2 OWNER_APPROVAL_ID_CONFLICT with owner_approved_at in mismatched_fields; order file unchanged",
+   "expectation_met": true,
+   "expected_reject": true,
+   "finding_ref": "R5-F-10",
+   "id": "R6-C16",
+   "input": "same wo/card/spec, different approval timestamp",
+   "observed": {
+    "code": "OWNER_APPROVAL_ID_CONFLICT",
+    "mismatched": [
+     "owner_approved_at"
+    ],
+    "order_bytes_unchanged": true,
+    "rc": 2
+   },
+   "probe_ref": "second-seat/review-round6/probe_adversarial_round6.py",
+   "rejected": true,
+   "target": "CLI approve rejects same approval_id with different owner_approved_at"
+  },
+  {
+   "category": "mvp_approval_cli",
+   "evidence": "CLI approve rerun with identical binding is idempotent (no duplicate approval row)",
+   "expectation": "rc=0; still exactly one MVP_OWNER_APPROVAL row for the id; evidence still bound to A",
+   "expectation_met": true,
+   "expected_reject": false,
+   "finding_ref": "R5-F-10",
+   "id": "R6-C17",
+   "input": "repeat approve A with identical fields",
+   "observed": {
+    "approval_rows": 1,
+    "evidence_work_order": "WO-MVP-R6-908",
+    "ok": true,
+    "rc": 0
+   },
+   "probe_ref": "second-seat/review-round6/probe_adversarial_round6.py",
+   "rejected": false,
+   "target": "CLI approve rerun with identical binding is idempotent (no duplicate approval row)"
+  },
+  {
+   "category": "mvp_approval_cli",
+   "evidence": "CLI approve rerun with a different owner_directive_ref must not silently diverge evidence from journal",
+   "expectation": "either rejected as conflict, or evidence/order directive ref stays consistent with the journal approval row",
+   "expectation_met": false,
+   "expected_reject": true,
+   "finding_ref": "R5-F-10",
+   "id": "R6-C18",
+   "input": "same 4 binding fields, different --owner-directive-ref",
+   "observed": {
+    "code": null,
+    "evidence_changed": true,
+    "evidence_directive_ref": "OWNER-DIRECTIVE-2026-12-29T20:12-MVP-BASELINE-COMPARISON",
+    "evidence_matches_journal": false,
+    "journal_directive_ref": "OWNER-DIRECTIVE-2026-12-29T20:05-MVP",
+    "order_file_directive_ref": "OWNER-DIRECTIVE-2026-12-29T20:12-MVP-BASELINE-COMPARISON",
+    "rc": 0
+   },
+   "probe_ref": "second-seat/review-round6/probe_adversarial_round6.py",
+   "rejected": false,
+   "target": "CLI approve rerun with a different owner_directive_ref must not silently diverge evidence from journal"
+  },
+  {
+   "category": "mvp_approval_cli",
+   "evidence": "CLI approve rejects path-shaped --owner-approval-id before writing order/evidence/journal",
+   "expectation": "all rc!=0; no files created; no approval rows",
+   "expectation_met": true,
+   "expected_reject": true,
+   "finding_ref": "R5-F-05",
+   "id": "R6-C19",
+   "input": "3 traversal approval ids",
+   "observed": {
+    "approval_rows": 0,
+    "variants": {
+     "../../evil-approval": {
+      "exit_msg": "MvpValidationError: OWNER_APPROVAL_ID_INVALID: owner_approval_id is missing or invalid",
+      "new_files": [],
+      "rc": 99
+     },
+     "OWNER-APPROVAL-x/y": {
+      "exit_msg": "MvpValidationError: OWNER_APPROVAL_ID_INVALID: owner_approval_id is missing or invalid",
+      "new_files": [],
+      "rc": 99
+     },
+     "OWNER-APPROVAL-x\\y": {
+      "exit_msg": "MvpValidationError: OWNER_APPROVAL_ID_INVALID: owner_approval_id is missing or invalid",
+      "new_files": [],
+      "rc": 99
+     }
+    }
+   },
+   "probe_ref": "second-seat/review-round6/probe_adversarial_round6.py",
+   "rejected": true,
+   "target": "CLI approve rejects path-shaped --owner-approval-id before writing order/evidence/journal"
+  },
+  {
+   "category": "mvp_reconcile_close",
+   "evidence": "CLI complete with unrecovered drop holds card BLOCKED: no CLOSE_CARD, no DONE, no seat release",
+   "expectation": "rc=2 code MVP_RECONCILE_UNRECOVERED_HOLD; board BLOCKED reason MVP_RECONCILE_UNRECOVERED_HOLD; no MVP_SCHEDULE_UPDATED/MVP_RECONCILED; open still [WO]; card not DONE",
+   "expectation_met": true,
+   "expected_reject": true,
+   "finding_ref": "R5-F-03",
+   "id": "R6-C20",
+   "input": "fake probe returns no task and no dispatch-show; deliverable present",
+   "observed": {
+    "board_updates": [
+     [
+      "BLOCKED",
+      "MVP_RECONCILE_UNRECOVERED_HOLD"
+     ]
+    ],
+    "card_schedule": null,
+    "card_status": "BLOCKED",
+    "code": "MVP_RECONCILE_UNRECOVERED_HOLD",
+    "new_events": [
+     "MVP_REPLY_RECEIVED",
+     "MVP_BOARD_CARD_UPDATED"
+    ],
+    "open_after": [
+     "WO-MVP-R6-911"
+    ],
+    "rc": 2,
+    "reconcile_events": 0,
+    "reply_has_owner_prov": true,
+    "reply_status": "COMPLETED",
+    "schedule_events": 0
+   },
+   "probe_ref": "second-seat/review-round6/probe_adversarial_round6.py",
+   "rejected": true,
+   "target": "CLI complete with unrecovered drop holds card BLOCKED: no CLOSE_CARD, no DONE, no seat release"
+  },
+  {
+   "category": "mvp_reconcile_close",
+   "evidence": "after unrecovered-drop hold a second MVP work order is rejected and Orca is not called",
+   "expectation": "rc=2 code MVP_ONE_AT_A_TIME_ACTIVE_WORK_ORDER; no new Orca call",
+   "expectation_met": true,
+   "expected_reject": true,
+   "finding_ref": "R5-F-03",
+   "id": "R6-C21",
+   "input": "CLI dispatch WO-2 after held complete",
+   "observed": {
+    "code": "MVP_ONE_AT_A_TIME_ACTIVE_WORK_ORDER",
+    "orca_calls": 0,
+    "rc": 2
+   },
+   "probe_ref": "second-seat/review-round6/probe_adversarial_round6.py",
+   "rejected": true,
+   "target": "after unrecovered-drop hold a second MVP work order is rejected and Orca is not called"
+  },
+  {
+   "category": "mvp_reconcile_close",
+   "evidence": "recovered drop (dispatch-show present, task-list missing) may reconcile and schedule",
+   "expectation": "rc=0; reconciliation recovered=true source DISPATCH_SHOW_RECOVERY_TASK_LIST_MISSING; CLOSE_CARD; card DONE",
+   "expectation_met": true,
+   "expected_reject": false,
+   "finding_ref": "R5-F-03",
+   "id": "R6-C22",
+   "input": "fake probe returns dispatch-show containing dispatch id, no task row",
+   "observed": {
+    "card_status": "DONE",
+    "open_after": [],
+    "rc": 0,
+    "reconciliation": {
+     "dispatch_observed": true,
+     "dropped": true,
+     "recovered": true,
+     "source": "DISPATCH_SHOW_RECOVERY_TASK_LIST_MISSING",
+     "task_observed": false
+    },
+    "schedule_action": "CLOSE_CARD"
+   },
+   "probe_ref": "second-seat/review-round6/probe_adversarial_round6.py",
+   "rejected": false,
+   "target": "recovered drop (dispatch-show present, task-list missing) may reconcile and schedule"
+  },
+  {
+   "category": "mvp_reconcile_close",
+   "evidence": "task-list only observation reconciles (not dropped) and schedules CLOSE_CARD",
+   "expectation": "rc=0; dropped=false source TASK_LIST_ONLY_DISPATCH_SHOW_MISSING; CLOSE_CARD; card DONE",
+   "expectation_met": true,
+   "expected_reject": false,
+   "finding_ref": "R5-F-03",
+   "id": "R6-C23",
+   "input": "fake probe returns task row, no dispatch-show",
+   "observed": {
+    "card_status": "DONE",
+    "rc": 0,
+    "reconciliation": {
+     "dispatch_observed": false,
+     "dropped": false,
+     "recovered": false,
+     "source": "TASK_LIST_ONLY_DISPATCH_SHOW_MISSING",
+     "task_observed": true
+    }
+   },
+   "probe_ref": "second-seat/review-round6/probe_adversarial_round6.py",
+   "rejected": false,
+   "target": "task-list only observation reconciles (not dropped) and schedules CLOSE_CARD"
+  },
+  {
+   "category": "mvp_deliverable_escape",
+   "evidence": "CLI complete rejects --deliverable outside segment2/mvp/work and writes nothing",
+   "expectation": "rc=2 code DELIVERABLE_OUTSIDE_MVP_PARTITION; no reply/schedule/DONE; card not DONE; journal unchanged",
+   "expectation_met": true,
+   "expected_reject": true,
+   "finding_ref": "R5-F-04",
+   "id": "R6-C24",
+   "input": "--deliverable <temp outside file>",
+   "observed": {
+    "card_status": "IN_PROGRESS",
+    "code": "DELIVERABLE_PATH_NOT_DECLARED",
+    "new_events": [],
+    "rc": 2,
+    "rows_after": 7,
+    "rows_before": 7
+   },
+   "probe_ref": "second-seat/review-round6/probe_adversarial_round6.py",
+   "rejected": true,
+   "target": "CLI complete rejects --deliverable outside segment2/mvp/work and writes nothing"
+  },
+  {
+   "category": "mvp_deliverable_escape",
+   "evidence": "CLI complete rejects an in-partition file that is not a declared order path",
+   "expectation": "rc=2 code DELIVERABLE_PATH_NOT_DECLARED; no journal events",
+   "expectation_met": true,
+   "expected_reject": true,
+   "finding_ref": "R5-F-04",
+   "id": "R6-C25",
+   "input": "--deliverable segment2/mvp/work/OTHER.md (exists, inside partition, undeclared)",
+   "observed": {
+    "card_status": "IN_PROGRESS",
+    "code": "DELIVERABLE_PATH_NOT_DECLARED",
+    "new_events": [],
+    "rc": 2
+   },
+   "probe_ref": "second-seat/review-round6/probe_adversarial_round6.py",
+   "rejected": true,
+   "target": "CLI complete rejects an in-partition file that is not a declared order path"
+  },
+  {
+   "category": "mvp_deliverable",
+   "evidence": "CLI complete records logical path and single-hash sha256(file bytes) deliverable digest",
+   "expectation": "rc=0; deliverable_paths=[segment2/mvp/work/MVP-001-DELIVERABLE.md]; deliverable_digest == sha256(file bytes) != double hash; CLOSE_CARD/DONE; owner provenance on reply/reconcile/schedule/UX",
+   "expectation_met": true,
+   "expected_reject": false,
+   "finding_ref": "R5-F-04",
+   "id": "R6-C26",
+   "input": "declared deliverable present; all probes observed",
+   "observed": {
+    "card_status": "DONE",
+    "deliverable_digest": "sha256:04c3510dbdb167f3584dee2b4dab43c2ca8f362e87b97ae6d6ca69a6616471b2",
+    "deliverable_paths": [
+     "segment2/mvp/work/MVP-001-DELIVERABLE.md"
+    ],
+    "digest_is_double_hash": false,
+    "digest_matches_true_bytes": true,
+    "double_hash_value": "sha256:b4e0f1e2df749a926f43830d4a766a946bcc720f8a486ba60e4e32769b80b9c0",
+    "new_events": [
+     "MVP_REPLY_RECEIVED",
+     "MVP_RECONCILED",
+     "MVP_SCHEDULE_UPDATED",
+     "MVP_BOARD_CARD_UPDATED",
+     "MVP_UX_METRICS"
+    ],
+    "open_after": [],
+    "owner_provenance_by_event": {
+     "MVP_RECONCILED": {
+      "owner_approval_id": "OWNER-APPROVAL-2026-12-29-R6-911",
+      "owner_approved": true,
+      "owner_approved_at": "2026-12-29T15:27:18.047Z"
+     },
+     "MVP_REPLY_RECEIVED": {
+      "owner_approval_id": "OWNER-APPROVAL-2026-12-29-R6-911",
+      "owner_approved": true,
+      "owner_approved_at": "2026-12-29T15:27:18.047Z"
+     },
+     "MVP_SCHEDULE_UPDATED": {
+      "owner_approval_id": "OWNER-APPROVAL-2026-12-29-R6-911",
+      "owner_approved": true,
+      "owner_approved_at": "2026-12-29T15:27:18.047Z"
+     },
+     "MVP_UX_METRICS": {
+      "owner_approval_id": "OWNER-APPROVAL-2026-12-29-R6-911",
+      "owner_approved": true,
+      "owner_approved_at": "2026-12-29T15:27:18.047Z"
+     }
+    },
+    "rc": 0,
+    "reply_status": "COMPLETED",
+    "schedule_action": "CLOSE_CARD",
+    "true_file_digest": "sha256:04c3510dbdb167f3584dee2b4dab43c2ca8f362e87b97ae6d6ca69a6616471b2"
+   },
+   "probe_ref": "second-seat/review-round6/probe_adversarial_round6.py",
+   "rejected": false,
+   "target": "CLI complete records logical path and single-hash sha256(file bytes) deliverable digest"
+  },
+  {
+   "category": "mvp_deliverable",
+   "evidence": "CLI complete accepts logical --deliverable segment2/mvp/work/<file> and records logical path",
+   "expectation": "rc=0; recorded deliverable_paths logical segment2/mvp/work/...; digest matches file bytes; DONE",
+   "expectation_met": true,
+   "expected_reject": false,
+   "finding_ref": "R5-F-04",
+   "id": "R6-C27",
+   "input": "--deliverable segment2/mvp/work/MVP-001-DELIVERABLE.md",
+   "observed": {
+    "card_status": "DONE",
+    "deliverable_paths": [
+     "segment2/mvp/work/MVP-001-DELIVERABLE.md"
+    ],
+    "digest_matches": true,
+    "rc": 0
+   },
+   "probe_ref": "second-seat/review-round6/probe_adversarial_round6.py",
+   "rejected": false,
+   "target": "CLI complete accepts logical --deliverable segment2/mvp/work/<file> and records logical path"
+  },
+  {
+   "category": "mvp_deliverable",
+   "evidence": "CLI complete with missing declared deliverable fails closed (no COMPLETED/DONE)",
+   "expectation": "rc=2 code DELIVERABLE_MISSING; no reply/schedule/DONE events; card not DONE (fail-closed refusal)",
+   "expectation_met": true,
+   "expected_reject": true,
+   "finding_ref": "baseline",
+   "id": "R6-C28",
+   "input": "declared deliverable absent, probes observed",
+   "observed": {
+    "card_status": "IN_PROGRESS",
+    "code": "DELIVERABLE_MISSING",
+    "new_events": [],
+    "rc": 2,
+    "reply_status": null
+   },
+   "probe_ref": "second-seat/review-round6/probe_adversarial_round6.py",
+   "rejected": true,
+   "target": "CLI complete with missing declared deliverable fails closed (no COMPLETED/DONE)"
+  },
+  {
+   "category": "mvp_reconcile_close",
+   "evidence": "CLI complete without a recorded/argued dispatch id refuses before any journal write",
+   "expectation": "rc=2 code MVP_DISPATCH_ID_REQUIRED; no journal events",
+   "expectation_met": true,
+   "expected_reject": true,
+   "finding_ref": "baseline",
+   "id": "R6-C29",
+   "input": "complete on an order never dispatched, no --dispatch-id",
+   "observed": {
+    "code": "MVP_DISPATCH_ID_REQUIRED",
+    "rc": 2
+   },
+   "probe_ref": "second-seat/review-round6/probe_adversarial_round6.py",
+   "rejected": true,
+   "target": "CLI complete without a recorded/argued dispatch id refuses before any journal write"
+  }
+ ],
+ "changed_paths": [],
+ "claim_ceiling": "TEST_ENV_ONLY",
+ "generated_at_utc": "2026-12-29T15:27:49.555Z",
+ "host_authenticity_verified": false,
+ "maker_checker_separate": true,
+ "probe_script_ref": "second-seat/review-round6/probe_adversarial_round6.py",
+ "review_round": 6,
+ "reviewer_id": "second-seat-fresh-context-round6",
+ "reviewer_mode": "FRESH_CONTEXT_READ_ONLY_SAME_MODEL_BOUNDED",
+ "same_model_bounded": true,
+ "schema": "TRACK1-S2-SECOND-SEAT-ROUND6-PROBE-RUN/1",
+ "summary": {
+  "case_count": 80,
+  "cases_expectation_met": 78,
+  "cases_expectation_unmet": 2,
+  "cases_rejected": 67,
+  "categories_covered": [
+   "activation_gate",
+   "approval",
+   "claim_honesty",
+   "denominator",
+   "docs_honesty",
+   "enforce_detector",
+   "evidence_consistency",
+   "fake_sleep",
+   "governance",
+   "guardrail_digest",
+   "journal_chain",
+   "mvp_approval",
+   "mvp_approval_cli",
+   "mvp_cli_partition",
+   "mvp_deliverable",
+   "mvp_deliverable_escape",
+   "mvp_journal",
+   "mvp_kill",
+   "mvp_live",
+   "mvp_mode",
+   "mvp_one_at_a_time",
+   "mvp_reconcile_close",
+   "mvp_reply",
+   "mvp_request_traversal",
+   "mvp_scope",
+   "seal_state",
+   "subject"
+  ],
+  "duration_seconds": 7.86,
+  "tree_unchanged_by_probe": true,
+  "unmet_case_ids": [
+   "R6-C02",
+   "R6-C18"
+  ]
+ },
+ "tree_snapshot_after": {
+  "digest": "15fab204c8b6cbc68543dce6add17b770d7c55b67687630be0e95f308c08bf05",
+  "file_count": 753
+ },
+ "tree_snapshot_before": {
+  "digest": "15fab204c8b6cbc68543dce6add17b770d7c55b67687630be0e95f308c08bf05",
+  "file_count": 753
+ },
+ "tree_unchanged": true
+}

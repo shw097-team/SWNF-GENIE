@@ -1,0 +1,63 @@
+{
+  "approach": "mutate a passing synthetic input so the guardrail must reject",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "detail": {
+    "age_seconds": 1.0,
+    "fresh": false,
+    "grace_seconds": 60,
+    "lapse_action": "SHADOW_PLUS_RECEIPT_PLUS_NOTIFY",
+    "max_age_seconds": 14400,
+    "named_watcher_bound": true,
+    "peers_fresh": true,
+    "watcher_freshness": {
+      "W-CARD18-PROPOSAL-DAILY": {
+        "age_seconds": -2637.0,
+        "fresh": false,
+        "grace_seconds": 300,
+        "heartbeat_digest": "sha256:4962d285f39f8e00f7e6d72da2480a87fc4a395eb65053a0b7bad4125c77b992",
+        "max_age_seconds": 108000,
+        "scheduler_task": "SWNF-CARD5-W-CARD18-PROPOSAL-DAILY",
+        "trigger_source": "scheduled"
+      },
+      "W-DEADMAN": {
+        "age_seconds": -9964.0,
+        "fresh": false,
+        "grace_seconds": 300,
+        "heartbeat_digest": "sha256:0f496e383ee25ab9094d077ca2c0ed3330ca136f6ba7de3c247ecafb384f795c",
+        "max_age_seconds": 3600,
+        "scheduler_task": "SWNF-CARD5-W-DEADMAN",
+        "trigger_source": "scheduled"
+      },
+      "W-EXPIRY-DAILY": {
+        "age_seconds": -2609.0,
+        "fresh": false,
+        "grace_seconds": 300,
+        "heartbeat_digest": "sha256:82dbac205b49d4564960f9c5c4e8599c59a84ac8d00f64b4cf36158018510d81",
+        "max_age_seconds": 108000,
+        "scheduler_task": "SWNF-CARD5-W-EXPIRY-DAILY",
+        "trigger_source": "scheduled"
+      },
+      "W-SOAK-C5-3H": {
+        "age_seconds": -6962.0,
+        "fresh": false,
+        "grace_seconds": 120,
+        "heartbeat_digest": "sha256:4a6cb9c6a0cbe7d01f4c6987c7e0f104fd664ce20e39c98f4486b0b809ad3e29",
+        "max_age_seconds": 14400,
+        "scheduler_task": "SWNF-CARD5-W-SOAK-C5-3H",
+        "trigger_source": "scheduled"
+      }
+    },
+    "watcher_id": "W-SOAK-C5-3H",
+    "work_evidence_present": true
+  },
+  "digest": "sha256:e8b9326155f467c1647fb16204c797a032c611b4d554be3b90f0789299988906",
+  "eligible_now": false,
+  "expected": "fail_or_error",
+  "generated_at_utc": "2026-12-29T13:17:24Z",
+  "guardrail_id": "C5-A11",
+  "kind": "sabotage",
+  "mode_after": "CANARY",
+  "observed": "fail",
+  "ok": true,
+  "schema": "CARD5_ROW_SABOTAGE/1"
+}

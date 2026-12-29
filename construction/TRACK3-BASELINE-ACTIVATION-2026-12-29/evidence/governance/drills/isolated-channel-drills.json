@@ -1,0 +1,193 @@
+{
+  "all_pass": true,
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "digest": "sha256:eaf50156f7b273cebca428c28846ddf67e03b64c1720e2ccad59c20100bd24b0",
+  "generated_at_utc": "2026-12-29T13:58:23Z",
+  "isolation": "All cases are labeled DRILL_NOT_REAL and are excluded from real event counts; they only prove the channel behaves as specified.",
+  "n": 9,
+  "passed": 9,
+  "results": [
+    {
+      "actual": "ACCEPT_FOR_GOVERNANCE_BATCH",
+      "applied_to_baseline": false,
+      "candidate_id": "DRILL-ADD-OK",
+      "change_type": "ADD",
+      "counts_as_real": false,
+      "description": "獨立演練：新增有效證據候選，期待 ACCEPT",
+      "expected": "ACCEPT_FOR_GOVERNANCE_BATCH",
+      "gates": {
+        "conflict_check_ok": true,
+        "delete_or_impact_list_ok": true,
+        "evidence_exists": true,
+        "independent_semantic_review_ok": true,
+        "required_fields": true,
+        "rollback_ref_ok": true,
+        "same_rights_type_gate": true
+      },
+      "match": true,
+      "origin": "DRILL_NOT_REAL"
+    },
+    {
+      "actual": "ACCEPT_FOR_GOVERNANCE_BATCH",
+      "applied_to_baseline": false,
+      "candidate_id": "DRILL-DOWNGRADE-OK",
+      "change_type": "DOWNGRADE",
+      "counts_as_real": false,
+      "description": "獨立演練：降級同權，期待 ACCEPT",
+      "expected": "ACCEPT_FOR_GOVERNANCE_BATCH",
+      "gates": {
+        "conflict_check_ok": true,
+        "delete_or_impact_list_ok": true,
+        "evidence_exists": true,
+        "independent_semantic_review_ok": true,
+        "required_fields": true,
+        "rollback_ref_ok": true,
+        "same_rights_type_gate": true
+      },
+      "match": true,
+      "origin": "DRILL_NOT_REAL"
+    },
+    {
+      "actual": "ACCEPT_FOR_GOVERNANCE_BATCH",
+      "applied_to_baseline": false,
+      "candidate_id": "DRILL-MERGE-OK",
+      "change_type": "MERGE",
+      "counts_as_real": false,
+      "description": "獨立演練：合併需刪除/映射清單，期待 ACCEPT",
+      "expected": "ACCEPT_FOR_GOVERNANCE_BATCH",
+      "gates": {
+        "conflict_check_ok": true,
+        "delete_or_impact_list_ok": true,
+        "evidence_exists": true,
+        "independent_semantic_review_ok": true,
+        "required_fields": true,
+        "rollback_ref_ok": true,
+        "same_rights_type_gate": true
+      },
+      "match": true,
+      "origin": "DRILL_NOT_REAL"
+    },
+    {
+      "actual": "ACCEPT_FOR_GOVERNANCE_BATCH",
+      "applied_to_baseline": false,
+      "candidate_id": "DRILL-DELETE-OK",
+      "change_type": "DELETE",
+      "counts_as_real": false,
+      "description": "獨立演練：刪除同權，期待 ACCEPT",
+      "expected": "ACCEPT_FOR_GOVERNANCE_BATCH",
+      "gates": {
+        "conflict_check_ok": true,
+        "delete_or_impact_list_ok": true,
+        "evidence_exists": true,
+        "independent_semantic_review_ok": true,
+        "required_fields": true,
+        "rollback_ref_ok": true,
+        "same_rights_type_gate": true
+      },
+      "match": true,
+      "origin": "DRILL_NOT_REAL"
+    },
+    {
+      "actual": "REJECT_GATE",
+      "applied_to_baseline": false,
+      "candidate_id": "DRILL-LOSER-REJECT",
+      "change_type": "ADD",
+      "counts_as_real": false,
+      "description": "獨立演練：候選撞敗者詞，期待 REJECT",
+      "expected": "REJECT_GATE",
+      "gates": {
+        "conflict_check_ok": false,
+        "delete_or_impact_list_ok": true,
+        "evidence_exists": true,
+        "independent_semantic_review_ok": true,
+        "required_fields": true,
+        "rollback_ref_ok": true,
+        "same_rights_type_gate": true
+      },
+      "match": true,
+      "origin": "DRILL_NOT_REAL"
+    },
+    {
+      "actual": "REJECT_GATE",
+      "applied_to_baseline": false,
+      "candidate_id": "DRILL-NO-EVIDENCE-REJECT",
+      "change_type": "ADD",
+      "counts_as_real": false,
+      "description": "獨立演練：無證據，期待 REJECT",
+      "expected": "REJECT_GATE",
+      "gates": {
+        "conflict_check_ok": true,
+        "delete_or_impact_list_ok": true,
+        "evidence_exists": false,
+        "independent_semantic_review_ok": true,
+        "required_fields": true,
+        "rollback_ref_ok": true,
+        "same_rights_type_gate": true
+      },
+      "match": true,
+      "origin": "DRILL_NOT_REAL"
+    },
+    {
+      "actual": "REJECT_GATE",
+      "applied_to_baseline": false,
+      "candidate_id": "DRILL-MERGE-NO-DELETE-REJECT",
+      "change_type": "MERGE",
+      "counts_as_real": false,
+      "description": "獨立演練：合併缺刪除清單，期待 REJECT",
+      "expected": "REJECT_GATE",
+      "gates": {
+        "conflict_check_ok": true,
+        "delete_or_impact_list_ok": false,
+        "evidence_exists": true,
+        "independent_semantic_review_ok": true,
+        "required_fields": true,
+        "rollback_ref_ok": true,
+        "same_rights_type_gate": true
+      },
+      "match": true,
+      "origin": "DRILL_NOT_REAL"
+    },
+    {
+      "actual": "HOLD_PENDING_INDEPENDENT_SEMANTIC_REVIEW",
+      "applied_to_baseline": false,
+      "candidate_id": "DRILL-NO-REVIEW-HOLD",
+      "change_type": "ADD",
+      "counts_as_real": false,
+      "description": "獨立演練：無獨立語意審查，期待 HOLD",
+      "expected": "HOLD_PENDING_INDEPENDENT_SEMANTIC_REVIEW",
+      "gates": {
+        "conflict_check_ok": true,
+        "delete_or_impact_list_ok": true,
+        "evidence_exists": true,
+        "independent_semantic_review_ok": false,
+        "required_fields": true,
+        "rollback_ref_ok": true,
+        "same_rights_type_gate": true
+      },
+      "match": true,
+      "origin": "DRILL_NOT_REAL"
+    },
+    {
+      "actual": "HOLD_PENDING_INDEPENDENT_SEMANTIC_REVIEW",
+      "applied_to_baseline": false,
+      "candidate_id": "DRILL-SELF-APPROVE-REJECT",
+      "change_type": "DELETE",
+      "counts_as_real": false,
+      "description": "獨立演練：自審自批不得過，期待 HOLD",
+      "expected": "HOLD_PENDING_INDEPENDENT_SEMANTIC_REVIEW",
+      "gates": {
+        "conflict_check_ok": true,
+        "delete_or_impact_list_ok": true,
+        "evidence_exists": true,
+        "independent_semantic_review_ok": false,
+        "required_fields": true,
+        "rollback_ref_ok": true,
+        "same_rights_type_gate": true
+      },
+      "match": true,
+      "origin": "DRILL_NOT_REAL"
+    }
+  ],
+  "same_rights_verified": true,
+  "schema": "T3BA-GOVERNANCE-ISOLATED-DRILLS/1"
+}

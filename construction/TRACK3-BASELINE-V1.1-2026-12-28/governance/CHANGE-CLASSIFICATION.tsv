@@ -1,0 +1,11 @@
+change_id	change_surface	class	version_bump	required_process	forbidden
+CHG-MAJOR-INTERFACE	接口契約/五件分工/kernel 對位	大版本	baseline-vN.0	AMBP＋獨立審查＋Owner 接受；additive；回滾參照	不可由小版本偷改
+CHG-MAJOR-THRESHOLD	門檻表/品質門/量測規則	大版本	baseline-vN.0	AMBP＋獨立審查＋Owner 接受；四欄可證偽	不得把品質門改配額或反向
+CHG-MAJOR-LEDGER	帳本語意/schema/hash chain/claim ceiling	大版本	baseline-vN.0	AMBP＋獨立審查＋Owner 接受；append-only migration	不得第二權威根
+CHG-MINOR-ADD	概念新增	小版本	baseline-v1.x	checker 過門＋repair receipt；consumer/定位/定義齊	不得未過門寫規格
+CHG-MINOR-DELETE	概念刪除/退役	小版本	baseline-v1.x	附刪除清單＋舊ID映射＋影響面；checker	進退同權
+CHG-MINOR-FLIP	處置翻轉/consumer 對位/衝突反轉	小版本	baseline-v1.x	checker 抽查≤5%；conflict regression 必過	逐條保留 old→new
+CHG-PATCH	錯字/格式/locator 修訂	修訂版	baseline-v1.x.y	semantic_empty 證據＋定位驗證＋receipt	禁改定義/consumer/門檻
+CHG-EMERGENCY	意圖矛盾/不可逆/安全必要之緊急修訂	大版本或指定版本	baseline-vN.M	Owner 指示＋獨立 checker＋封存讀回	不得擴權或繞帳本
+CHG-DISCUSSION	討論稿內容	不得進版	N/A	只在 provenance 或 deep-extraction 定案/被推翻層	無施工位
+CHG-RESIDUAL	殘餘到期/補償失效	不直接改版	N/A	既有入口自動 REOPENED；另開小/大版本	不得靜默續期

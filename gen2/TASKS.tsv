@@ -1,0 +1,11 @@
+id	wp	title	depends_on	status	write_scope	acceptance
+G2-00	P0	開工查核：九維基線／指紋釘死／gen2盤點	-	DONE	gen2/evidence/board/prework/**, gen2/evidence/board/baseline/**	PREWORK-RECEIPT PASS；NINE-DIM-BASELINE-CHECK 9維對位；digest/policy/matrix SHA 全符
+G2-01	WP-01	契約/schema/trigger receipt/基線契約/adapters/單測	-	DONE	gen2/board/contracts/**, gen2/board/schema/**, gen2/tests/test_board_contracts.py	AC-06 全綠；缺欄/status/cycle 負測拒收
+G2-02	WP-02	trigger BT/1＋research-first BoardCompiler＋九維退回負測	G2-01	DONE	gen2/board/trigger.py, gen2/board/compiler.py, gen2/tests/test_board_trigger_compiler.py	AC-01..03 全綠；無基線→結構化退回零 dispatch
+G2-03	WP-03	event store／graph reducer／projection replay	G2-01	DONE	gen2/board/events.py, gen2/board/graph.py, gen2/board/projection.py, gen2/tests/test_board_graph_projection.py	AC-05 全綠；刪除重建 digest 一致；手改投影無效
+G2-04	WP-05	TRUE_GATE service／policy core6／GateAddendum／EvidenceBinding	G2-01	DONE	gen2/board/gates.py, gen2/policies/**, gen2/tests/test_board_gates.py	AC-11..14 全綠；未知風險 fail-closed；真門 fail-closed
+G2-05	WP-07	SPFR 唯讀 BoardView／CLI／pyproject	G2-03	DONE	gen2/board/view.py, gen2/cli/**, gen2/pyproject.toml, gen2/tests/test_board_view_cli.py	AC-15 全綠；無 manual-done/percent；Owner 動作限
+G2-06	WP-04	READY set／two-step claim／lease fencing／dispatcher／egress	G2-03	DONE	gen2/board/claim.py, gen2/board/dispatch.py, gen2/tests/test_board_claim_dispatch.py	AC-09/10 全綠；恰一 winner；stale/UNKNOWN/revoke 拒
+G2-07	WP-06	independent reconciler＋37+ fault injection	G2-06,G2-04	DONE	gen2/board/reconcile.py, gen2/tests/test_board_reconcile.py, gen2/tests/fault_injection/**	AC-07/08/14/19 全綠；F01..F37 0 漏；負控抓到 FAIL
+G2-08	WP-08	S0 shadow runner＋activation evaluator	G2-02,G2-06,G2-07	DONE	gen2/board/shadow.py, gen2/board/activation.py, gen2/tests/test_board_shadow_activation.py	AC-16..18 全綠；shadow 零 effect；S1/S2 off
+G2-09	WP-09	E2E／restore／revoke／trace／acceptance_runner／docs/evidence/manifest	G2-07,G2-05,G2-08	DONE	gen2/tests/test_board_e2e.py, gen2/tests/acceptance_runner.py, gen2/docs/board/**, gen2/evidence/board/**	AC-01..25 全綠；AC-19 37/37；AC-20 trace；AC-21..25 全綠；EXIT-REPORT/MANIFEST

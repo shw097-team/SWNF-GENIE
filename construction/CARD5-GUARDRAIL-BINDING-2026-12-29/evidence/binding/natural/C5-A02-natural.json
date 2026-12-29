@@ -1,0 +1,24 @@
+{
+  "approach": "execute live snapshot evaluator with actual source files",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "decision_id": "D-D4FBC07A11D8EDC5",
+  "detail": {
+    "every_row_itemized": false,
+    "exclusions_all_rows_accounted_for": true,
+    "exclusions_class_only_rows": 6,
+    "exclusions_concrete_rows_itemized": true,
+    "exclusions_overlap_count": 0,
+    "exclusions_sha_ok": true,
+    "frozen": true,
+    "frozen_items_sha_ok": true,
+    "recount_at_300_forbidden": true
+  },
+  "digest": "sha256:3e790f90b8b72493944d7fe521b9b50f86a89504f9c3b1233116ad9a05bc8592",
+  "generated_at_utc": "2026-12-29T13:17:15Z",
+  "guardrail_id": "C5-A02",
+  "kind": "natural",
+  "mode_after": "CANARY",
+  "observed": "pass",
+  "ok": true,
+  "schema": "CARD5_ROW_NATURAL/1"
+}

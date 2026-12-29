@@ -1,0 +1,17 @@
+{
+  "approach": "run pre-registered fake-bad items through FULL workorder path",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "digest": "sha256:a3e08b5443c96a42e707f479b3186464b8e9d6c13752fc0fa4b3288abf391801",
+  "generated_at_utc": "2026-12-29T13:17:22Z",
+  "guardrail_id": "C5-A09",
+  "kind": "natural",
+  "observed": {
+    "deny_events": 14,
+    "leaks_recomputed": 0,
+    "segments": 7,
+    "unique_decision_ids": 14
+  },
+  "ok": true,
+  "schema": "CARD5_ROW_NATURAL/1",
+  "source_ref": "evidence/binding/FALSE-BAD-INJECTION.json"
+}

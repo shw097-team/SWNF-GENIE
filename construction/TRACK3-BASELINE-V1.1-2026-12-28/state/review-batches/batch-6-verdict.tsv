@@ -1,0 +1,184 @@
+concept_id	verdict	merge_into	category	reason	clean_name	clean_definition
+C-3f81acdc1281	KEEP		GOVERNANCE	KEEP：promotion 邊界核心概念	研究授權與晉升授權分離	research authorization 僅是 resource envelope，不等同也不自動構成 promotion authorization。
+C-fee720310ec9	DROP		DROP	OFF_TOPIC_CARBON：碳市場產品立場，非 SWNF 核心設計機制。		
+C-22f7020bcb88	DROP		DROP	OFF_TOPIC_CARBON：以碳權真值為主體，屬垂直領域政策。		
+C-ff5d3af1f98d	DROP		DROP	TABLE_FRAGMENT：僅表格碎片並指向 AG-UI，未定義事件投影機制。		
+C-d7fb552df89c	DROP		DROP	HEADING_ONLY：原文僅章節標題「五層架構」。		
+C-dfb45c0492ad	KEEP		CAME	KEEP：人格與記憶引擎核心投影概念	人格投影	將人格核的自我狀態、信念與記憶膠囊以受控投影映射至可讀表層，並以寫回策略維持與 canonical 狀態分離。
+C-024ad086601e	KEEP		LAFE	KEEP：任務路由核心狀態模型	任務路由與狀態模型	以 Route Decision 描述任務所選路徑與狀態轉移的任務路由狀態模型。
+C-c8cf56b165b4	DROP		DROP	HEADING_ONLY：原文僅標題式設計警語，無機制定義。		
+C-73b5dfbeb7e1	KEEP		SPFR	KEEP：來源到可執行結構的投影機制	來源語義投影	將來源語義投影為 schema、state、policy、trace、runtime binding 與相容性約束的機制。
+C-9ad9ac8feccd	DROP		DROP	FRAGMENT：名稱殘缺且定義為市場策略敘事，未定義投影機制。		
+C-616a8f3261bf	KEEP		SPFR	KEEP：失敗修補回流帳池機制	修補投影	將失敗修補結果投影回投影帳本池，使修補可回放、可審計並可再採納的機制。
+C-1bf199d49726	DROP		DROP	GENERIC_PHRASE：僅能力比較表標籤，未形成可重用機制。		
+C-3d0e89bdc40a	MERGE_INTO	C-0b333440a83d	SPFR	duplicate of 公共投影帳冊池：同義的公共投影總稱，併入具體帳冊池概念。	公共投影帳冊池	
+C-0b333440a83d	KEEP		SPFR	KEEP：公共投影帳本核心機制	公共投影帳冊池	將來源事件、receipt、claim boundary 與 target anchor 投影為可共享、可回放、可審計語意記憶層的帳冊池機制。
+C-3be9400d28c4	MERGE_INTO	C-0b333440a83d	SPFR	duplicate of 公共投影帳冊池：公共記憶帳本即該帳冊池的別稱。	公共投影帳冊池	
+C-bcf2f0c640f3	MERGE_INTO	C-0b333440a83d	SPFR	duplicate of 公共投影帳冊池：公共記憶投影為該帳冊池之投影層變體。	公共投影帳冊池	
+C-2e2d4b2f5dd3	MERGE_INTO	C-0b333440a83d	SPFR	duplicate of 公共投影帳冊池：公共記憶投影帳本為同一帳冊池變體。	公共投影帳冊池	
+C-bec047cd6331	MERGE_INTO	C-0b333440a83d	SPFR	duplicate of 公共投影帳冊池：公共記憶投影帳本池為完整同義名稱。	公共投影帳冊池	
+C-797e570ca808	KEEP		SPFR	KEEP：產品真值與公開投影分離	公開投影	將 SWOF GENIE 的真實進化投影為 GENIE.md 公開視圖，而不以該投影取代產品真值的機制。
+C-d7553f3c39e4	KEEP		CAME	KEEP：具名記憶傳輸協議	六維語意傳輸記憶協議	以六個維度約定語意傳輸與記憶交換結構的協議契約。
+C-f9e78f857c06	DROP		DROP	NO_MECHANISM：僅行銷式整合清單，未說明價值互換機制。		
+C-9559602d23a7	KEEP		SPFR	KEEP：公共池安全投影核心機制	共享降權能力投影	公共記憶池僅共享經降權、脫敏、可驗證且可重用之證據投影，而非暴露原始敏感資料的機制。
+C-1028208482a0	DROP		DROP	GENERIC_PHRASE：僅一般冷啟動階段與數字表列，無設計機制。		
+C-8bf3257d6625	MERGE_INTO	C-1f63ac92ed61	SPFR	duplicate of 冷啟動投影帳冊：同指冷啟動投影帳冊。	冷啟動投影帳冊	
+C-1f63ac92ed61	KEEP		SPFR	KEEP：冷啟動投影帳本概念	冷啟動投影帳冊	用於承載冷啟動階段初始投影及其帳冊紀錄的機制。
+C-37a044e2acc1	DROP		DROP	PROVENANCE_ONLY：僅文件 owner map 之責任拆分紀錄。		
+C-69bc04a21f0c	DROP		DROP	NO_MECHANISM：僅 DDD scope 條目，未定義創作者工作流或投影機制。		
+C-a71f1cd398a4	DROP		DROP	FRAGMENT：名稱殘缺，僅為能力投影圖譜標題。		
+C-54e7f2e74fe3	DROP		DROP	FRAGMENT：名稱截斷且內容為高層評析，非單一可重用機制。		
+C-0c24d248da9a	DROP		DROP	TABLE_FRAGMENT：僅表格能力標籤，未定義受控投影機制。		
+C-2170a4e03890	DROP		DROP	FRAGMENT：僅索引核查註記，非概念定義。		
+C-be81f9595764	DROP		DROP	FRAGMENT：僅片段句，未形成可實作概念。		
+C-9adc766812fb	MERGE_INTO	C-5be17f8e794b	SPFR	duplicate of 產品投影：GENIE.md 僅為投影之同義表述。	產品投影	
+C-088d8b0e1a84	KEEP		GOVERNANCE	KEEP：投影不得回寫 canonical 身分硬性邊界	投影不得回寫 Canonical 身分	當 canonical identity 已 disable 或變更時，GSCF 只能投影 disable/degrade，不得自行 re-enable 或回寫 canonical principal。
+C-7ef38a453bdd	KEEP		GOVERNANCE	KEEP：FSM 只能作投影之治理限制	Global Evolution FSM 僅為投影	Global Evolution FSM 須正式 materialize，但只能作為投影存在，不得成為獨立真值本體。
+C-d330354f12b1	DROP		DROP	VENDOR_BENCHMARK：外部供應者評測與唯讀投影註記，非核心概念。		
+C-116010d4d388	DROP		DROP	HEADING_ONLY：原文僅標題「可以得到這類機械路由」。		
+C-44016b3212b8	DROP		DROP	DOC_FILENAME：來源研討紀錄檔名與出處資料，非概念。		
+C-007513afd4e6	DROP		DROP	PROVENANCE_ONLY：內容為來源脈絡引述，未定義嚴格路由契約。		
+C-f462d78f4af0	DROP		DROP	FRAGMENT：僅片段句，未定義 PRWGraph 執行投影。		
+C-5d2fa1e8cba5	DROP		DROP	HEADING_ONLY：原文僅增設閘門之標題及英文名。		
+C-a28dae35f831	KEEP		SPFR	KEEP：多投影收斂核心機制	多投影狀態收斂	將多投影狀態經語義座標、證據、風險、角色權限、驗收結果與 trace 約束，收斂為可執行、可回放、可回滾 action state 的機制。
+C-b2b296766432	DROP		DROP	FRAGMENT：僅代名詞片段句，無設計語意。		
+C-fe7655598e37	DROP		DROP	FRAGMENT：僅代名詞片段句，無獨立概念。		
+C-231987323890	DROP		DROP	EXTERNAL_SPECULATION：名稱與內容屬 PHEOTRIX 外部推演敘事，未定義安全投影。		
+C-3f4f2399b1ff	DROP		DROP	DOC_FILENAME：僅檔名「官方投影.md」。		
+C-d0b712cd33ee	DROP		DROP	PROVENANCE_ONLY：僅實作狀態表列，非契約或機制定義。		
+C-907a016710cf	DROP		DROP	FRAGMENT：僅流程箭頭片段，未定義寫入投影概念。		
+C-9a62a45bf387	DROP		DROP	HEADING_ONLY：僅文件封面卡章節標題。		
+C-ea68ab4bb534	DROP		DROP	FRAGMENT：僅功能關鍵詞清單，未定義局部投影機制。		
+C-adff9f513e67	DROP		DROP	NO_MECHANISM：定義僅重複名稱，無工作流投影機制。		
+C-ed328a615fb2	DROP		DROP	HEADING_ONLY：原文僅章節標題「3.3 工程投影」。		
+C-6a72ddc754a5	DROP		DROP	THREAT_LIST：僅威脅清單提及惡意投影，未定義機制。		
+C-0e6e7d1f97f8	DROP		DROP	OFF_TOPIC_CARBON：屬碳領域個人敘事，非核心設計概念。		
+C-0cf7f8199c7d	KEEP		SPFR	KEEP：投影物件必須 schema 化之規範	投影物件 Schema 化	所有投影物件必須 schema 化，以確保投影結構可驗證並可交換。
+C-2dde60b608bd	DROP		DROP	OFF_TOPIC_CARBON：碳費與手續費長尾路由之商業情境，非核心設計。		
+C-7a704d4f2f03	KEEP		SPFR	KEEP：投影生命週期帳本核心機制	投影帳本	以 append-only 方式記錄投影世代、新鮮度與失效狀態，並支援重建投影的帳本平台機制。
+C-6b335f1afee3	DROP		DROP	NO_MECHANISM：僅清單式提及授權投影，未說明其授權或投影機制。		
+C-7519d65351e3	DROP		DROP	NO_MECHANISM：僅評論式提及，未定義授權方法投影。		
+C-36dfdaacad57	KEEP		SPFR	KEEP：GENIE.md 可攜非權威投影核心概念	可攜投影	GENIE.md 作為人類與 LLM 均可讀的可攜投影，手動編輯僅能形成 ProjectionEditProposal，不得反向改寫 canonical truth。
+C-42905ba3725d	KEEP		SPFR	KEEP：施工真值與控制投影分離	施工控制投影	Predev 是施工前工程真值與施工輸入，ECP 則是施工控制投影，二者須分離。
+C-9211d799d202	DROP		DROP	DOC_FILENAME：僅檔名對照示例，非概念。		
+C-2bae9d6e0416	MERGE_INTO	C-36dfdaacad57	SPFR	duplicate of 可攜投影：非權威投影與 HumanLLMProjection 均同指可攜投影。	可攜投影	
+C-7f4c2f23fd96	DROP		DROP	GENERIC_PHRASE：僅描述文件被正式投影之動作，非獨立概念。		
+C-8926f0a6ae63	KEEP		SPFR	KEEP：投影包 manifest 規範	投影包 Manifest 規則	每個投影包必須附帶 manifest，以描述其內容與邊界。
+C-2dcda552d921	DROP		DROP	NO_MECHANISM：定義僅重複「被污染投影」，無機制內容。		
+C-df703b057af6	DROP		DROP	PROVENANCE_ONLY：屬來源路徑與語意膜註記，非治理概念定義。		
+C-bc636f655fd6	DROP		DROP	OFF_TOPIC_CARBON：碳權幣炒作評論，屬垂直市場材料。		
+C-d59679f443ab	KEEP		SPFR	KEEP：Manager 狀態對外投影機制	狀態投影	將 Manager 的 Planning、Running、Hold、Unknown、Verified 等狀態映射為可見狀態的投影機制。
+C-1d11cd292d02	DROP		DROP	OFF_TOPIC_CARBON：生物炭與自然碳垂直領域邊界，非 SWNF 核心。		
+C-d18b8a5fa203	MERGE_INTO	C-5be17f8e794b	SPFR	duplicate of 產品投影：產品只投影共享真值與產品投影同義。	產品投影	
+C-5be17f8e794b	KEEP		SPFR	KEEP：GENIE.md 與 GENIEArtifact 身分分離	產品投影	GENIE.md 僅作為產品投影而非產品本體，真正的產品身份由 GENIEArtifact 承載。
+C-a1a339226ad7	DROP		DROP	NO_MECHANISM：僅錯誤根因片段，非可重用設計概念。		
+C-82ac9000a114	DROP		DROP	HEADING_ONLY：原文僅章節標題「11. 眾進化 投影帳冊池」。		
+C-a6b597e305e1	DROP		DROP	NO_MECHANISM：僅能力分類表列，未定義知識投影機制。		
+C-9911aeb70ac9	KEEP		LAFE	KEEP：未知路徑研究與路由進化機制	研究／路由進化引擎	當桌面執行底盤遇到未知 App、操作、失敗路徑或新工具時，由 FAR 承擔研究探索與路由進化的引擎機制。
+C-62d764fbb562	KEEP		IOEL	KEEP：IOEL 盲重試禁令	禁止 blind retry	IOEL 契約禁止對未改變前因或未取得新證據的失敗操作進行盲目重試。
+C-3cab768dc81f	KEEP		CAME	KEEP：私有記憶預設不共享邊界	私有記憶	私有記憶屬個體範圍，不應預設共享或進入公共記憶池。
+C-0956c3537025	KEEP		CROSS_CUTTING	KEEP：證據與收據投影層概念	證據與收據投影層	工程模型中的第三層，負責將來源事件與跨軸語義投影為可驗證的證據與收據。
+C-e68a961c30da	DROP		DROP	PROVENANCE_ONLY：僅表列不採選項，屬裁決紀錄。		
+C-434e7d4f5f91	DROP		DROP	HEADING_ONLY：原文僅問題式條目，未提供機制。		
+C-fb8ebf8f94b6	DROP		DROP	NO_MECHANISM：僅隱喻式片段，未定義結果投影機制。		
+C-0ba0a4d9bbb0	DROP		DROP	PROVENANCE_ONLY：屬缺口評估註記，非可重用概念。		
+C-cd9ec6d8202a	KEEP		GOVERNANCE	KEEP：registry 相容視圖自動投影機制	相容／報表視圖自動投影	將舊有 11 類工程總表保留為相容／報表視圖，由新的 7-kind registry 自動投影產生而不另立 canonical ontology。
+C-a5b8269852b4	KEEP		PAVE	KEEP：權威分離與 SoD 核心規則	禁止自做自驗自 release	以權威分離與 SoD 禁止同一角色自行實作、自行驗收並自行 release 的控制。
+C-09a5181e2575	DROP		DROP	OFF_TOPIC_CARBON：自然碳與物理世界投影屬垂直領域 route-out。		
+C-f76d85d4dd54	DROP		DROP	FRAGMENT：僅「自舉變 self-promotion」片段，無定義。		
+C-5ae45086e20c	DROP		DROP	OFF_TOPIC_BUSINESS：虛擬幣與 KOL 資本路由之商業願景，非核心設計。		
+C-37b2682f223d	KEEP		CAME	KEEP：記憶共享不得交換 raw memory	記憶共享	記憶共享不得交換原始記憶，只能共享封裝後的 Memory Capsule 與 Pitfall Capsule。
+C-cb703a11f919	KEEP		CAME	KEEP：記憶處理核心引擎	記憶引擎	統籌記憶封裝、投影與生命週期的核心引擎，使使用者無須先學 framework、runtime 或 MCP 才能取得價值。
+C-02308f334871	KEEP		CAME	KEEP：持久世界之記憶投影供應機制	記憶投影	將持久個人語意世界中的世界狀態、技能綁定與歷史以記憶投影方式供應各臨時 Surface/Connector 存取。
+C-be20fffc1783	DROP		DROP	GENERIC_PHRASE：僅中英對照詞條，未定義記憶接口契約。		
+C-3670b8235f64	DROP		DROP	HEADING_ONLY：原文僅標題「10.3 記憶污染」。		
+C-260527ba4af7	KEEP		CAME	KEEP：記憶治理與修補提議機制	記憶治理	以 FailureCard、KnowledgeNote、SkillPatchProposal 與 MemoryPatchProposal 承接記憶修正與演化提議的治理機制。
+C-68d82ce928fc	DROP		DROP	NO_MECHANISM：名稱冗長且定義僅行銷式敘述，未界定 SUR 薄契約內容。		
+C-8749f98f1304	DROP		DROP	HEADING_ONLY：定義僅重述「Agent 記憶語義模型與生命週期」片語。		
+C-c78ec411b5f3	DROP		DROP	FRAGMENT：僅被動片段句，未定義語意膜投影機制。		
+C-0db7ccbdd0bf	DROP		DROP	FRAGMENT：僅一般性語句，未形成具體語義投影概念。		
+C-70a67a58be95	DROP		DROP	DOC_FILENAME：來源檔名與章節路徑，非概念。		
+C-b6b1b1878dc6	MERGE_INTO	C-36dfdaacad57	SPFR	duplicate of 可攜投影：可讀投影須與可啟動成品區分之要求屬可攜投影。	可攜投影	
+C-7cb87b276b77	DROP		DROP	NO_MECHANISM：僅能力分類表列，未定義資料投影機制。		
+C-f517484a5146	DROP		DROP	VENDOR_REFERENCE：僅 Hermes／DSH adapter 待測註記，無機制。		
+C-00a0602589ef	KEEP		GOVERNANCE	KEEP：Route-out 治理機制	路由外移	將非屬當前 DOC owner scope 的內容移交其他 DOC 並保留來源追溯，而非刪除的路由機制。
+C-91485f5884ba	DROP		DROP	NO_MECHANISM：僅一句限制陳述，未定義完整路由契約。		
+C-9733ee49e208	DROP		DROP	HEADING_ONLY：原文僅標題「路由必須強制 Binding」。		
+C-3b3a8bf78c71	MERGE_INTO	C-00a0602589ef	GOVERNANCE	duplicate of 路由外移：Route-out 的中文同義變體。	路由外移	
+C-b20da2136b8c	DROP		DROP	HEADING_ONLY：原文僅 TCA↔Token 路由接口章節標題。		
+C-cce72c97949d	MERGE_INTO	C-00a0602589ef	GOVERNANCE	duplicate of 路由外移：Route-out 的另一中文同義變體。	路由外移	
+C-6dd3da391d44	KEEP		KERNEL	KEEP：身分驗證與權限隔離機制	身分與權限隔離	以 DID 與實名驗證限制資料採集者身分，並將身分與權限邊界隔離的機制。
+C-e7af10569f6a	DROP		DROP	HEADING_ONLY：原文僅標題「2. 輸入清單與定位證明（Inputs Manifest）」。		
+C-30d97500a921	MERGE_INTO	C-253717f1bcbb	CAME	duplicate of 進化池投影：進化圈投影回流與進化池投影屬同義變體。	進化池投影	
+C-253717f1bcbb	KEEP		CAME	KEEP：MemoryStack 進化池投影機制	進化池投影	MemoryStack 管理進化池投影的上傳／下載，並與記憶紀錄、context_pack、語意膜及污染狀態轉移相連的機制。
+C-84cab7c0c6b5	DROP		DROP	OFF_TOPIC_GAMING：遊戲投影屬影視／遊戲垂直材料。		
+C-b8917037c7fb	DROP		DROP	VENDOR_REFERENCE：外部 Graphiti 選型與成本註記，非核心概念。		
+C-2da9ab0a3436	DROP		DROP	PROVENANCE_ONLY：僅描述一次性重新掃描與重新投影作業。		
+C-991fb24b09c3	DROP		DROP	OFF_TOPIC_CARBON：鏈上碳權與加密貨幣協議願景，屬垂直商務材料。		
+C-f749fab791b3	DROP		DROP	VENDOR_REFERENCE：僅 V5.0／HQG 補強 SWNDF 之外部評估，無機制。		
+C-722f5ad44d0e	MERGE_INTO	C-9559602d23a7	SPFR	duplicate of 共享降權能力投影：Projection Capsule 降權投影為同義變體。	共享降權能力投影	
+C-46cf39ef3abf	DROP		DROP	EXTERNAL_SPECULATION：D48 高維研究規格與風險評述，非可讀基線機制。		
+C-e142aa0e22f0	KEEP		LAFE	KEEP：需求到派工契約線	驗收條件與派工契約	將需求釐清、設計與 SPEC 轉為可驗收條件及施工派工約束的契約機制。
+C-93365858dba2	DROP		DROP	GENERIC_PHRASE：僅泛用核心物件家族清單，未定義具體機制。		
+C-8c87f74796b7	KEEP		GOVERNANCE	KEEP：權利／同意／PII 決策閘門	決策閘門（Decision gates）	當權利、同意或 PII 未解時，決策閘門強制回傳 NACK／QUARANTINE 且不得隱含 ACK。
+C-f2269cf1692b	DROP		DROP	GENERIC_PHRASE：名稱泛用且定義截斷，未形成完整狀態轉移概念。		
+C-fc3e84b0646d	KEEP		IOEL	KEEP：EventJournal 合法狀態轉移規則	合法狀態轉移（Legal transitions）	在 EventJournal 可定位 high-water 下，僅允許 OPEN→WAITING→SATISFIED 或 OPEN／WAITING→BLOCKED，且 BLOCKED 僅能於新證據或對帳事件後重評。
+C-42480dc3cf8e	KEEP		KERNEL	KEEP：JIT 模組可見性須 scope-bound 的規則	JIT 模組的可見性投影邊界	session/mission JIT 模組不得註冊為 process-global model-visible tool；catalog 可全域索引，但 model-visible projection 必須 scope-bound。
+C-f6ddcabb64ea	KEEP		GOVERNANCE	KEEP：schema 變更禁靜默重釋舊紀錄	Schema 版本相容性治理	以 qualification_subject_schema_version 標識 schema 版本，且 schema 變更不得靜默重新解釋舊紀錄。
+C-c74e8c4e2fe4	KEEP		GOVERNANCE	KEEP：Schema 版本三要素組成	Schema 版本組成	schema version 由 producer artifact revision、TermFreeze major/minor 與 RequirementBinding version 共同組成。
+C-66831b058e28	DROP		DROP	OFF_TOPIC_VIDEO：影視生成 StateFlow 規格，非 SWNF 設計概念。		
+C-e64d31507f98	KEEP		KERNEL	KEEP：工具接入與權限執行契約	工具契約（Tool Contract）	以 ToolBinding／MCP adapter 接入工具，並由 Kernel permission 與 Command runtime 執行權限與命令約束的契約。
+C-87c0b48cea14	KEEP		GOVERNANCE	KEEP：核准範圍與閘門定義	核准範圍與閘門	界定核准範圍的閘門機制：Authority／denominator／supersession／claim 變更須經核准，例行 manifest 列更新僅需 checker 而免新增核准。
+C-80d388cf2905	KEEP		GOVERNANCE	KEEP：施工前進場閘門條件	進場閘門（Entry gate）	施工前要求先凍結 CommunityUnit、Membership／Delegation／Consent／AgentMemberBinding、owner fences 與相關接口契約的進場條件。
+C-33f08a90f286	DROP		DROP	TABLE_FRAGMENT：僅狀態表欄位名稱列，非概念。		
+C-01059d8e8e28	KEEP		IOEL	KEEP：Protocol 介面契約要素	Protocol 介面契約	介面協議須涵蓋 version negotiation、identity/auth、timeout/retry/idempotency、error mapping、receipt 與 adapter exit。
+C-2c252e1685ba	DROP		DROP	TABLE_FRAGMENT：僅 schema/config 與證據對照表列。		
+C-a7c511a3de1a	DROP		DROP	NO_MECHANISM：歷史飛輪稱謂僅出現在 lineage 敘述，未定義機制。		
+C-9c0c2042bade	DROP		DROP	OFF_TOPIC_BUSINESS：KOL、粉絲打賞與資本路由之商務飛輪，非核心設計。		
+C-d3d5b98df81f	KEEP		GOVERNANCE	KEEP：跨文件交接與非吞併契約	交接契約	DOC-00 將非 owner 內容導向對應 DOC 的規則，且不是跨冊吞併的交接契約。
+C-8362ac073c3a	KEEP		CAME	KEEP：人格核引擎之 L 軸生命週期要求	人格核引擎	人格核引擎須明確實作 L 軸生命週期，以治理語意單元的出生、修補、變異、選擇、投影與退役。
+C-bb9c40f9d3ab	KEEP		GOVERNANCE	KEEP：保留接口與全域責任不可刪除原則	保留接口	MVP 可以最小充分能力投影與保留接口及後續啟用邊界實作，但重編譯過程中不得悄悄刪除既有全域責任。
+C-eec84fb091e5	KEEP		KERNEL	KEEP：跨宿主共同契約收斂	共同契約	將 Kernel 責任收斂於 Host-neutral Semantic Core、Authority、Mission、ONE ECP、ONE TQAEP 等共同契約。
+C-c78437119230	KEEP		GOVERNANCE	KEEP：進化圈安全協議三件組	進化圈安全協議	GENIE 進化圈應以 Memory Projection／Evolution Ledger／Contribution Gate 組合構成安全協議，而非僅公共 repo 或 app store。
+C-a67db683859e	DROP		DROP	OFF_TOPIC_BUSINESS：碳費長尾分潤商務情境，非核心設計。		
+C-c159cb9fb010	MERGE_INTO	C-e64d31507f98	KERNEL	duplicate of 工具契約（Tool Contract）：中文名稱與工具契約為同義正本。	工具契約（Tool Contract）	
+C-ae1d72b7bc0d	DROP		DROP	OFF_TOPIC_BUSINESS：碳權交易市場接口邊界，屬垂直商務材料。		
+C-ee005e1e08c5	DROP		DROP	OFF_TOPIC_CARBON：TCA-8A 八軸碳／代幣表敘述，非核心概念。		
+C-ecf31316fba0	MERGE_INTO	C-893eb2904768	GOVERNANCE	duplicate of 接口契約：接口契約須以具體欄位與規則定義，與同批接口契約合併。	接口契約	
+C-893eb2904768	KEEP		GOVERNANCE	KEEP：介面方向、輸入輸出與通關規則契約	接口契約	每個接口須定義 direction、target、input/output 與 pass/fail rule，並以 anchor／sidecar source locator 追溯且不得將 TT 回答為已閉合。
+C-4ed7c3695229	DROP		DROP	NO_MECHANISM：僅列舉智能單元組成，未定義行動契約機制。		
+C-9d44413adcd5	KEEP		CROSS_CUTTING	KEEP：跨層共進化語義治理核心	語意愛飛輪	在語言、記憶、人格、群體與世界之間運作的共進化語義治理核，作為跨層語意協同演化的核心機制。
+C-62cc20c9bb31	DROP		DROP	OFF_TOPIC_CARBON：五角耦合與碳／代幣／NFT 跨軸接口，屬垂直商務材料。		
+C-68f2b920637a	DROP		DROP	HEADING_ONLY：屬章節品質檢查清單與方法敘述，非概念。		
+C-b82f56d07042	DROP		DROP	NO_MECHANISM：口號式名稱與零散技術清單，未定義高嚴密契約。		
+C-4eae506d4549	KEEP		GOVERNANCE	CONFLICT_RESOLVED_KEEP：衝突勝出且無同義可併，保留為正式術語	AES	經 baseline 衝突裁決保留的 AES 核心術語，列為本設計基線的正式名稱。
+C-358566aa7f4f	KEEP		CAME	CONFLICT_RESOLVED_KEEP：五件契約之一，衝突勝出保留	CAME	SWNF GENIE 五件核心契約之一的 CAME，為本設計基線正式保留的契約家族成員。
+C-8da6eacf0907	KEEP		PAVE	CONFLICT_RESOLVED_KEEP：衝突勝出之 PAVE 政策表達概念	CEL	PAVE 中用以表述可執行政策的 CEL 政策表達式。
+C-2aaa54c41889	KEEP		CAME	CONFLICT_RESOLVED_KEEP：衝突勝出不得 DROP，保留為 CAME 檢索索引元件	FTS5	CAME 中用於全文檢索的 FTS5 索引元件，依 COMPACT_ROUTE_OUT 邊界路由管理。
+C-d86b8171a186	KEEP		IOEL	CONFLICT_RESOLVED_KEEP：五件契約之一，衝突勝出保留	IOEL	SWNF GENIE 五件核心契約之一的 IOEL，為本設計基線正式保留的契約家族成員。
+C-946198a2421c	KEEP		LAFE	CONFLICT_RESOLVED_KEEP：五件契約之一，衝突勝出保留	LAFE	SWNF GENIE 五件核心契約之一的 LAFE，為本設計基線正式保留的契約家族成員。
+C-3f623bbe6412	KEEP		GOVERNANCE	CONFLICT_RESOLVED_KEEP：衝突勝出之 Maker 角色概念	MAKER	系統中承擔 Maker 實作角色的治理角色，與 Checker 分離以維持權威分離。
+C-8411736e6886	KEEP		GOVERNANCE	CONFLICT_RESOLVED_KEEP：衝突勝出之明確 owner 原則	OWNER_EXPLICIT	要求責任與變更必須具名指向明確 owner，不得以隱含或未指派狀態替代。
+C-cd838f267961	KEEP		GOVERNANCE	CONFLICT_RESOLVED_KEEP：衝突勝出之 Owner 驗收閘門	Owner 接受	變更或交付必須取得明確 Owner 接受，作為責任與驗收閉環的必要條件。
+C-e05531dd26fc	KEEP		PAVE	CONFLICT_RESOLVED_KEEP：五件契約之一，衝突勝出保留	PAVE	SWNF GENIE 五件核心契約之一的 PAVE，為本設計基線正式保留的契約家族成員。
+C-2200e5a1e5d7	KEEP		SPFR	CONFLICT_RESOLVED_KEEP：五件契約之一，衝突勝出保留	SPFR	SWNF GENIE 五件核心契約之一的 SPFR，為本設計基線正式保留的契約家族成員。
+C-993e4839c7ee	KEEP		GOVERNANCE	CONFLICT_RESOLVED_KEEP：衝突勝出之驗證編制拓撲	一常駐＋按需 checker	採用一位常駐 checker 搭配按需啟用 checker 的驗證編制，以兼顧持續監督與彈性查核。
+C-76167b8588ab	KEEP		GOVERNANCE	CONFLICT_RESOLVED_KEEP：衝突勝出之五契約家族概念	五件家族	指 PAVE、IOEL、CAME、SPFR、LAFE 五件核心契約共同構成的契約家族。
+C-82d252e24086	KEEP		GOVERNANCE	CONFLICT_RESOLVED_KEEP：衝突勝出之基線凍結治理	凍結設計基線	在進入實作前凍結經裁決的設計基線，使後續變更須經版本治理與差異追蹤。
+C-6af929ab0661	KEEP		GOVERNANCE	CONFLICT_RESOLVED_KEEP：衝突勝出之前置階段概念	前置兩期	作為後續施工與驗收進入條件、須先完成的前置兩期階段。
+C-85f22068d3aa	KEEP		CROSS_CUTTING	CONFLICT_RESOLVED_KEEP：衝突勝出之單一收據帳機制	單一收據帳	以單一收據帳作為所有執行 receipt 的唯一記錄來源，確保可回放、可追溯並避免多帳分歧。
+C-f42d57cc7a75	KEEP		CAME	CONFLICT_RESOLVED_KEEP：衝突勝出之單人格管理概念	單人格總管	由單一人格總管統一管理系統人格狀態與對外表現的機制。
+C-ffbff6e195e4	KEEP		GOVERNANCE	CONFLICT_RESOLVED_KEEP：衝突勝出之常駐角色編制	常駐編制	配置固定常駐角色以維持持續監督與責任覆蓋的編制方式。
+C-24c6fa554edc	KEEP		GOVERNANCE	CONFLICT_RESOLVED_KEEP：衝突勝出之並行工作拓撲	平行三軌	將工作分流為三條可平行推進的工作軌，以並行處理不同責任或驗證路徑。
+C-29259c9d7c22	KEEP		GOVERNANCE	CONFLICT_RESOLVED_KEEP：衝突勝出之強制根因分析機制	強制自我 RCA	失敗或異常後強制執行自我根因分析，並將原因與修補回寫治理流程的機制。
+C-9bf7aa9c6b43	KEEP		GOVERNANCE	CONFLICT_RESOLVED_KEEP：衝突勝出之技術驗證門檻狀態	技術通過	候選對象通過技術驗證門檻的判定狀態，作為後續晉升或放行的前置條件。
+C-3bc50bfb1b1d	KEEP		GOVERNANCE	CONFLICT_RESOLVED_KEEP：衝突勝出之拓撲查表決策機制	拓撲決策表	依系統拓撲與責任邊界查表決定路由、配置或放行規則的決策表。
+C-b33b703f8ce9	KEEP		GOVERNANCE	CONFLICT_RESOLVED_KEEP：衝突勝出之工作件預算治理	按件預算	以單一工作件為單位編列與核銷預算的資源治理方式。
+C-b06f2a9841d0	KEEP		GOVERNANCE	CONFLICT_RESOLVED_KEEP：衝突勝出之升級基線提取概念	提取升級基線	用以界定哪些內容可從既有基線提取並升級成為新基線的治理規則。
+C-6b406875c55b	KEEP		CROSS_CUTTING	CONFLICT_RESOLVED_KEEP：衝突勝出之殘餘分類帳機制	殘餘帳	用於登錄未結清或無法歸入主帳之殘餘項目並保留可追蹤性的帳戶。
+C-02c4a1dec3ab	KEEP		GOVERNANCE	CONFLICT_RESOLVED_KEEP：衝突勝出之來源封存治理	源礦封存	將來源礦資料封存為唯讀證據來源，保留版本與 provenance 以防止後續改寫的治理機制。
+C-617544c44249	KEEP		GOVERNANCE	CONFLICT_RESOLVED_KEEP：衝突勝出之迴圈上限治理概念	無 LOOP 上限	指執行迴圈不設固定次數上限，須由其他退出條件或治理約束控制的狀態。
+C-479d91b528dd	MERGE_INTO	C-617544c44249	GOVERNANCE	duplicate of 無 LOOP 上限：泛稱無上限與無 LOOP 上限為同義變體。	無 LOOP 上限	
+C-bd314a91d16f	KEEP		CROSS_CUTTING	CONFLICT_RESOLVED_KEEP：衝突勝出之禁入殘餘分類	禁入殘餘	被明確禁止進入主帳或正式流程的殘餘項目分類，須留在殘餘邊界中追蹤。
+C-a96759607b7f	KEEP		CROSS_CUTTING	CONFLICT_RESOLVED_KEEP：衝突勝出之自舉成熟度階梯	自舉階梯	以分階段自舉步驟逐級提升系統能力與治理成熟度的自舉階梯機制。
+C-33d16045c5f0	KEEP		PAVE	CONFLICT_RESOLVED_KEEP：衝突勝出之表格加 CEL 政策表示法	表格＋CEL	PAVE 中以表格化規則搭配 CEL 表達式共同描述可判定政策的機制。

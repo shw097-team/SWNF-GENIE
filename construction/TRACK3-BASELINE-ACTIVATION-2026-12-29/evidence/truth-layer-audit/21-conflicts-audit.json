@@ -1,0 +1,1437 @@
+{
+  "all_pass": false,
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "digest": "sha256:e42f3b16ff197f90b20b57b2473c923998169817220ce376f49ec8c57428852f",
+  "failed": 1,
+  "failed_ids": [
+    "CF-04"
+  ],
+  "gate_version": "STRICT_V2_WINNER_TERMS_LOSER_MAPPING_REGRESSION",
+  "generated_at_utc": "2026-12-29T14:38:57Z",
+  "results": [
+    {
+      "adjudication_basis": "LATER_OWNER_DECISION_39_40",
+      "all_winners_verified": true,
+      "conflict_id": "CF-01",
+      "duplicate_resolved_winners_after_map": [],
+      "full_semantic_adjudication_verified": false,
+      "loser_concept_count": 2,
+      "loser_concept_refs": [
+        {
+          "map_action": "RETAIN_AS_SUPERSEDED_BY",
+          "maps_in_v1_to_v11": true,
+          "ref": "C-9982aa2e7772",
+          "resolved_concept_id": null,
+          "target_ok": true
+        },
+        {
+          "map_action": "RETAIN_AS_SUPERSEDED_BY",
+          "maps_in_v1_to_v11": true,
+          "ref": "C-b9395bbf70ef",
+          "resolved_concept_id": null,
+          "target_ok": true
+        }
+      ],
+      "loser_mapping_ok": true,
+      "loser_term_canonical_collisions": [],
+      "loser_terms": [
+        "Cedar",
+        "OPA"
+      ],
+      "loser_terms_absent_from_canonical_names": true,
+      "new_in_v11": "false",
+      "regression_expected_answer_present": true,
+      "regression_pass_flag_true": true,
+      "regression_question_present": true,
+      "status": "RESOLVED",
+      "topic": "policy_engine",
+      "verification_scope": "RESOLVED + winner_anchor + winner_terms_in_doc + loser_mapping + normalized loser-term collision + regression answer row",
+      "verified": true,
+      "winner_checks": [
+        {
+          "anchor_layer": "research_pack",
+          "anchor_reason": "file_sha256_and_stored_snippet_substring_verified",
+          "anchor_verified": true,
+          "exists_in_registry": true,
+          "primary_item_id": "PACK40",
+          "primary_line": "127",
+          "primary_path": "research/2026-12-27_五SESSION_SUNF-VNMCE整合研究包/40_升級新版總規劃CKRS/CKRS_E12-SUNF-VNMCE_SWNF-GENIE-MAKER_升級新版總規劃_2026-12-28.md",
+          "primary_sha256": "0766d4d6790fa5e42639879f1e2a833cd3c7c99d92406ea7133e65e5c1ac7487",
+          "ref": "C-33d16045c5f0",
+          "resolved_concept_id": "C11-6f09fdbc3749",
+          "stored_snippet_truncated": true
+        },
+        {
+          "anchor_layer": "research_pack",
+          "anchor_reason": "file_sha256_and_stored_snippet_substring_verified",
+          "anchor_verified": true,
+          "exists_in_registry": true,
+          "primary_item_id": "PACK40",
+          "primary_line": "133",
+          "primary_path": "research/2026-12-27_五SESSION_SUNF-VNMCE整合研究包/40_升級新版總規劃CKRS/CKRS_E12-SUNF-VNMCE_SWNF-GENIE-MAKER_升級新版總規劃_2026-12-28.md",
+          "primary_sha256": "0766d4d6790fa5e42639879f1e2a833cd3c7c99d92406ea7133e65e5c1ac7487",
+          "ref": "C-8da6eacf0907",
+          "resolved_concept_id": "C11-d822c6819c39",
+          "stored_snippet_truncated": false
+        }
+      ],
+      "winner_count": 2,
+      "winner_terms_all_present_in_doc": true,
+      "winner_terms_missing_from_baseline_doc": [],
+      "winner_terms_present_in_baseline_doc": [
+        "CEL",
+        "表格+CEL",
+        "表格＋CEL"
+      ]
+    },
+    {
+      "adjudication_basis": "REVIEW_SCORE_WINS_39_40",
+      "all_winners_verified": true,
+      "conflict_id": "CF-02",
+      "duplicate_resolved_winners_after_map": [],
+      "full_semantic_adjudication_verified": false,
+      "loser_concept_count": 1,
+      "loser_concept_refs": [
+        {
+          "map_action": "RETAIN_AS_SUPERSEDED_BY",
+          "maps_in_v1_to_v11": true,
+          "ref": "C-3717675bbf4e",
+          "resolved_concept_id": null,
+          "target_ok": true
+        }
+      ],
+      "loser_mapping_ok": true,
+      "loser_term_canonical_collisions": [],
+      "loser_terms": [
+        "Hindsight"
+      ],
+      "loser_terms_absent_from_canonical_names": true,
+      "new_in_v11": "false",
+      "regression_expected_answer_present": true,
+      "regression_pass_flag_true": true,
+      "regression_question_present": true,
+      "status": "RESOLVED",
+      "topic": "memory_engine",
+      "verification_scope": "RESOLVED + winner_anchor + winner_terms_in_doc + loser_mapping + normalized loser-term collision + regression answer row",
+      "verified": true,
+      "winner_checks": [
+        {
+          "anchor_layer": "source_mine",
+          "anchor_reason": "file_sha256_and_stored_snippet_substring_verified",
+          "anchor_verified": true,
+          "exists_in_registry": true,
+          "primary_item_id": "L0-000275",
+          "primary_line": "542",
+          "primary_path": "SWNF資料庫/SWNF/SWNF VAGF／QSRF/SWNF VAGF／QSRF_討論.md",
+          "primary_sha256": "37695bd95c7254504ba256c42e49da53aeaf65efa834bfb3c4c5329d0c64ddcb",
+          "ref": "C-2aaa54c41889",
+          "resolved_concept_id": "C11-176ca5789d9a",
+          "stored_snippet_truncated": false
+        },
+        {
+          "anchor_layer": "research_pack",
+          "anchor_reason": "file_sha256_and_stored_snippet_substring_verified",
+          "anchor_verified": true,
+          "exists_in_registry": true,
+          "primary_item_id": "PACK40",
+          "primary_line": "119-123",
+          "primary_path": "research/2026-12-27_五SESSION_SUNF-VNMCE整合研究包/40_升級新版總規劃CKRS/CKRS_E12-SUNF-VNMCE_SWNF-GENIE-MAKER_升級新版總規劃_2026-12-28.md",
+          "primary_sha256": "0766d4d6790fa5e42639879f1e2a833cd3c7c99d92406ea7133e65e5c1ac7487",
+          "ref": "C-358566aa7f4f",
+          "resolved_concept_id": "C11-cdb87f897d9b",
+          "stored_snippet_truncated": true
+        }
+      ],
+      "winner_count": 2,
+      "winner_terms_all_present_in_doc": true,
+      "winner_terms_missing_from_baseline_doc": [],
+      "winner_terms_present_in_baseline_doc": [
+        "CAME",
+        "FTS5"
+      ]
+    },
+    {
+      "adjudication_basis": "REVIEW_SCORE_WINS_39",
+      "all_winners_verified": true,
+      "conflict_id": "CF-03",
+      "duplicate_resolved_winners_after_map": [],
+      "full_semantic_adjudication_verified": false,
+      "loser_concept_count": 2,
+      "loser_concept_refs": [
+        {
+          "map_action": "RETAIN_AS_SUPERSEDED_BY",
+          "maps_in_v1_to_v11": true,
+          "ref": "C-1de71866ac49",
+          "resolved_concept_id": null,
+          "target_ok": true
+        },
+        {
+          "map_action": "RETAIN_AS_SUPERSEDED_BY",
+          "maps_in_v1_to_v11": true,
+          "ref": "C-6501e8e8ebb4",
+          "resolved_concept_id": null,
+          "target_ok": true
+        }
+      ],
+      "loser_mapping_ok": true,
+      "loser_term_canonical_collisions": [],
+      "loser_terms": [
+        "拓撲編譯",
+        "拓撲編譯器"
+      ],
+      "loser_terms_absent_from_canonical_names": true,
+      "new_in_v11": "false",
+      "regression_expected_answer_present": true,
+      "regression_pass_flag_true": true,
+      "regression_question_present": true,
+      "status": "RESOLVED",
+      "topic": "topology",
+      "verification_scope": "RESOLVED + winner_anchor + winner_terms_in_doc + loser_mapping + normalized loser-term collision + regression answer row",
+      "verified": true,
+      "winner_checks": [
+        {
+          "anchor_layer": "research_pack",
+          "anchor_reason": "file_sha256_and_stored_snippet_substring_verified",
+          "anchor_verified": true,
+          "exists_in_registry": true,
+          "primary_item_id": "PACK40",
+          "primary_line": "139",
+          "primary_path": "research/2026-12-27_五SESSION_SUNF-VNMCE整合研究包/40_升級新版總規劃CKRS/CKRS_E12-SUNF-VNMCE_SWNF-GENIE-MAKER_升級新版總規劃_2026-12-28.md",
+          "primary_sha256": "0766d4d6790fa5e42639879f1e2a833cd3c7c99d92406ea7133e65e5c1ac7487",
+          "ref": "C-3bc50bfb1b1d",
+          "resolved_concept_id": "C11-7e0cad7753a8",
+          "stored_snippet_truncated": false
+        },
+        {
+          "anchor_layer": "research_pack",
+          "anchor_reason": "file_sha256_and_stored_snippet_substring_verified",
+          "anchor_verified": true,
+          "exists_in_registry": true,
+          "primary_item_id": "PACK40",
+          "primary_line": "251",
+          "primary_path": "research/2026-12-27_五SESSION_SUNF-VNMCE整合研究包/40_升級新版總規劃CKRS/CKRS_E12-SUNF-VNMCE_SWNF-GENIE-MAKER_升級新版總規劃_2026-12-28.md",
+          "primary_sha256": "0766d4d6790fa5e42639879f1e2a833cd3c7c99d92406ea7133e65e5c1ac7487",
+          "ref": "C-ffbff6e195e4",
+          "resolved_concept_id": "C11-8fec6f3afae4",
+          "stored_snippet_truncated": false
+        }
+      ],
+      "winner_count": 2,
+      "winner_terms_all_present_in_doc": true,
+      "winner_terms_missing_from_baseline_doc": [],
+      "winner_terms_present_in_baseline_doc": [
+        "常駐編制",
+        "拓撲決策表"
+      ]
+    },
+    {
+      "adjudication_basis": "OWNER_CORRECTION_40_14",
+      "all_winners_verified": true,
+      "conflict_id": "CF-04",
+      "duplicate_resolved_winners_after_map": [
+        "C11-5a1e29b2fb96"
+      ],
+      "full_semantic_adjudication_verified": false,
+      "loser_concept_count": 2,
+      "loser_concept_refs": [
+        {
+          "map_action": "RETAIN_AS_SUPERSEDED_BY",
+          "maps_in_v1_to_v11": true,
+          "ref": "C-77750bc10806",
+          "resolved_concept_id": null,
+          "target_ok": true
+        },
+        {
+          "map_action": "RETAIN_AS_SUPERSEDED_BY",
+          "maps_in_v1_to_v11": true,
+          "ref": "C-99dfb5f013df",
+          "resolved_concept_id": null,
+          "target_ok": true
+        }
+      ],
+      "loser_mapping_ok": true,
+      "loser_term_canonical_collisions": [],
+      "loser_terms": [
+        "輪次上限",
+        "有界輪次"
+      ],
+      "loser_terms_absent_from_canonical_names": true,
+      "new_in_v11": "false",
+      "regression_expected_answer_present": true,
+      "regression_pass_flag_true": true,
+      "regression_question_present": true,
+      "status": "RESOLVED",
+      "topic": "loop_rounds",
+      "verification_scope": "RESOLVED + winner_anchor + winner_terms_in_doc + loser_mapping + normalized loser-term collision + regression answer row",
+      "verified": false,
+      "winner_checks": [
+        {
+          "anchor_layer": "research_pack",
+          "anchor_reason": "file_sha256_and_stored_snippet_substring_verified",
+          "anchor_verified": true,
+          "exists_in_registry": true,
+          "primary_item_id": "PACK40",
+          "primary_line": "38",
+          "primary_path": "research/2026-12-27_五SESSION_SUNF-VNMCE整合研究包/40_升級新版總規劃CKRS/CKRS_E12-SUNF-VNMCE_SWNF-GENIE-MAKER_升級新版總規劃_2026-12-28.md",
+          "primary_sha256": "0766d4d6790fa5e42639879f1e2a833cd3c7c99d92406ea7133e65e5c1ac7487",
+          "ref": "C-29259c9d7c22",
+          "resolved_concept_id": "C11-1be51cfa7669",
+          "stored_snippet_truncated": false
+        },
+        {
+          "anchor_layer": "research_pack",
+          "anchor_reason": "file_sha256_and_stored_snippet_substring_verified",
+          "anchor_verified": true,
+          "exists_in_registry": true,
+          "primary_item_id": "PACK40",
+          "primary_line": "38",
+          "primary_path": "research/2026-12-27_五SESSION_SUNF-VNMCE整合研究包/40_升級新版總規劃CKRS/CKRS_E12-SUNF-VNMCE_SWNF-GENIE-MAKER_升級新版總規劃_2026-12-28.md",
+          "primary_sha256": "0766d4d6790fa5e42639879f1e2a833cd3c7c99d92406ea7133e65e5c1ac7487",
+          "ref": "C-479d91b528dd",
+          "resolved_concept_id": "C11-5a1e29b2fb96",
+          "stored_snippet_truncated": false
+        },
+        {
+          "anchor_layer": "research_pack",
+          "anchor_reason": "file_sha256_and_stored_snippet_substring_verified",
+          "anchor_verified": true,
+          "exists_in_registry": true,
+          "primary_item_id": "PACK40",
+          "primary_line": "38",
+          "primary_path": "research/2026-12-27_五SESSION_SUNF-VNMCE整合研究包/40_升級新版總規劃CKRS/CKRS_E12-SUNF-VNMCE_SWNF-GENIE-MAKER_升級新版總規劃_2026-12-28.md",
+          "primary_sha256": "0766d4d6790fa5e42639879f1e2a833cd3c7c99d92406ea7133e65e5c1ac7487",
+          "ref": "C-617544c44249",
+          "resolved_concept_id": "C11-5a1e29b2fb96",
+          "stored_snippet_truncated": false
+        }
+      ],
+      "winner_count": 3,
+      "winner_terms_all_present_in_doc": false,
+      "winner_terms_missing_from_baseline_doc": [
+        "無上限"
+      ],
+      "winner_terms_present_in_baseline_doc": [
+        "強制自我 RCA",
+        "無 LOOP 上限"
+      ]
+    },
+    {
+      "adjudication_basis": "OWNER_CORRECTION_2026-12-28_40_14",
+      "all_winners_verified": true,
+      "conflict_id": "CF-05",
+      "duplicate_resolved_winners_after_map": [],
+      "full_semantic_adjudication_verified": false,
+      "loser_concept_count": 2,
+      "loser_concept_refs": [
+        {
+          "map_action": "RETAIN_AS_SUPERSEDED_BY",
+          "maps_in_v1_to_v11": true,
+          "ref": "C-c08c6276e74e",
+          "resolved_concept_id": null,
+          "target_ok": true
+        },
+        {
+          "map_action": "RETAIN_AS_SUPERSEDED_BY",
+          "maps_in_v1_to_v11": true,
+          "ref": "C-ef9c1d10036d",
+          "resolved_concept_id": null,
+          "target_ok": true
+        }
+      ],
+      "loser_mapping_ok": true,
+      "loser_term_canonical_collisions": [],
+      "loser_terms": [
+        "錨點五件凍結",
+        "B 凍結座標"
+      ],
+      "loser_terms_absent_from_canonical_names": true,
+      "new_in_v11": "false",
+      "regression_expected_answer_present": true,
+      "regression_pass_flag_true": true,
+      "regression_question_present": true,
+      "status": "RESOLVED",
+      "topic": "freeze_object",
+      "verification_scope": "RESOLVED + winner_anchor + winner_terms_in_doc + loser_mapping + normalized loser-term collision + regression answer row",
+      "verified": true,
+      "winner_checks": [
+        {
+          "anchor_layer": "research_pack",
+          "anchor_reason": "file_sha256_and_stored_snippet_substring_verified",
+          "anchor_verified": true,
+          "exists_in_registry": true,
+          "primary_item_id": "PACK40",
+          "primary_line": "18",
+          "primary_path": "research/2026-12-27_五SESSION_SUNF-VNMCE整合研究包/40_升級新版總規劃CKRS/CKRS_E12-SUNF-VNMCE_SWNF-GENIE-MAKER_升級新版總規劃_2026-12-28.md",
+          "primary_sha256": "0766d4d6790fa5e42639879f1e2a833cd3c7c99d92406ea7133e65e5c1ac7487",
+          "ref": "C-02c4a1dec3ab",
+          "resolved_concept_id": "C11-4fb8f89f58cc",
+          "stored_snippet_truncated": false
+        },
+        {
+          "anchor_layer": "research_pack",
+          "anchor_reason": "file_sha256_and_stored_snippet_substring_verified",
+          "anchor_verified": true,
+          "exists_in_registry": true,
+          "primary_item_id": "PACK40",
+          "primary_line": "61",
+          "primary_path": "research/2026-12-27_五SESSION_SUNF-VNMCE整合研究包/40_升級新版總規劃CKRS/CKRS_E12-SUNF-VNMCE_SWNF-GENIE-MAKER_升級新版總規劃_2026-12-28.md",
+          "primary_sha256": "0766d4d6790fa5e42639879f1e2a833cd3c7c99d92406ea7133e65e5c1ac7487",
+          "ref": "C-82d252e24086",
+          "resolved_concept_id": "C11-7d50c20a9ff0",
+          "stored_snippet_truncated": false
+        },
+        {
+          "anchor_layer": "research_pack",
+          "anchor_reason": "file_sha256_and_stored_snippet_substring_verified",
+          "anchor_verified": true,
+          "exists_in_registry": true,
+          "primary_item_id": "PACK40",
+          "primary_line": "61-64",
+          "primary_path": "research/2026-12-27_五SESSION_SUNF-VNMCE整合研究包/40_升級新版總規劃CKRS/CKRS_E12-SUNF-VNMCE_SWNF-GENIE-MAKER_升級新版總規劃_2026-12-28.md",
+          "primary_sha256": "0766d4d6790fa5e42639879f1e2a833cd3c7c99d92406ea7133e65e5c1ac7487",
+          "ref": "C-b06f2a9841d0",
+          "resolved_concept_id": "C11-a487023b4890",
+          "stored_snippet_truncated": true
+        }
+      ],
+      "winner_count": 3,
+      "winner_terms_all_present_in_doc": true,
+      "winner_terms_missing_from_baseline_doc": [],
+      "winner_terms_present_in_baseline_doc": [
+        "凍結設計基線",
+        "提取升級基線",
+        "源礦封存"
+      ]
+    },
+    {
+      "adjudication_basis": "LATER_VERSION_WINS_39_40",
+      "all_winners_verified": true,
+      "conflict_id": "CF-06",
+      "duplicate_resolved_winners_after_map": [],
+      "full_semantic_adjudication_verified": false,
+      "loser_concept_count": 1,
+      "loser_concept_refs": [
+        {
+          "map_action": "RETAIN_AS_SUPERSEDED_BY",
+          "maps_in_v1_to_v11": true,
+          "ref": "C-c603fcb9e5a2",
+          "resolved_concept_id": null,
+          "target_ok": true
+        }
+      ],
+      "loser_mapping_ok": true,
+      "loser_term_canonical_collisions": [],
+      "loser_terms": [
+        "三層架構"
+      ],
+      "loser_terms_absent_from_canonical_names": true,
+      "new_in_v11": "false",
+      "regression_expected_answer_present": true,
+      "regression_pass_flag_true": true,
+      "regression_question_present": true,
+      "status": "RESOLVED",
+      "topic": "freeze_object_old",
+      "verification_scope": "RESOLVED + winner_anchor + winner_terms_in_doc + loser_mapping + normalized loser-term collision + regression answer row",
+      "verified": true,
+      "winner_checks": [
+        {
+          "anchor_layer": "research_pack",
+          "anchor_reason": "file_sha256_and_stored_snippet_substring_verified",
+          "anchor_verified": true,
+          "exists_in_registry": true,
+          "primary_item_id": "PACK40",
+          "primary_line": "119-123",
+          "primary_path": "research/2026-12-27_五SESSION_SUNF-VNMCE整合研究包/40_升級新版總規劃CKRS/CKRS_E12-SUNF-VNMCE_SWNF-GENIE-MAKER_升級新版總規劃_2026-12-28.md",
+          "primary_sha256": "0766d4d6790fa5e42639879f1e2a833cd3c7c99d92406ea7133e65e5c1ac7487",
+          "ref": "C-2200e5a1e5d7",
+          "resolved_concept_id": "C11-f48f5a897b01",
+          "stored_snippet_truncated": true
+        },
+        {
+          "anchor_layer": "research_pack",
+          "anchor_reason": "file_sha256_and_stored_snippet_substring_verified",
+          "anchor_verified": true,
+          "exists_in_registry": true,
+          "primary_item_id": "PACK40",
+          "primary_line": "119-123",
+          "primary_path": "research/2026-12-27_五SESSION_SUNF-VNMCE整合研究包/40_升級新版總規劃CKRS/CKRS_E12-SUNF-VNMCE_SWNF-GENIE-MAKER_升級新版總規劃_2026-12-28.md",
+          "primary_sha256": "0766d4d6790fa5e42639879f1e2a833cd3c7c99d92406ea7133e65e5c1ac7487",
+          "ref": "C-358566aa7f4f",
+          "resolved_concept_id": "C11-cdb87f897d9b",
+          "stored_snippet_truncated": true
+        },
+        {
+          "anchor_layer": "research_pack",
+          "anchor_reason": "file_sha256_and_stored_snippet_substring_verified",
+          "anchor_verified": true,
+          "exists_in_registry": true,
+          "primary_item_id": "PACK40",
+          "primary_line": "119-123",
+          "primary_path": "research/2026-12-27_五SESSION_SUNF-VNMCE整合研究包/40_升級新版總規劃CKRS/CKRS_E12-SUNF-VNMCE_SWNF-GENIE-MAKER_升級新版總規劃_2026-12-28.md",
+          "primary_sha256": "0766d4d6790fa5e42639879f1e2a833cd3c7c99d92406ea7133e65e5c1ac7487",
+          "ref": "C-76167b8588ab",
+          "resolved_concept_id": "C11-749cbd945dd1",
+          "stored_snippet_truncated": true
+        },
+        {
+          "anchor_layer": "research_pack",
+          "anchor_reason": "file_sha256_and_stored_snippet_substring_verified",
+          "anchor_verified": true,
+          "exists_in_registry": true,
+          "primary_item_id": "PACK40",
+          "primary_line": "119-123",
+          "primary_path": "research/2026-12-27_五SESSION_SUNF-VNMCE整合研究包/40_升級新版總規劃CKRS/CKRS_E12-SUNF-VNMCE_SWNF-GENIE-MAKER_升級新版總規劃_2026-12-28.md",
+          "primary_sha256": "0766d4d6790fa5e42639879f1e2a833cd3c7c99d92406ea7133e65e5c1ac7487",
+          "ref": "C-946198a2421c",
+          "resolved_concept_id": "C11-f9480ff32d1b",
+          "stored_snippet_truncated": true
+        },
+        {
+          "anchor_layer": "research_pack",
+          "anchor_reason": "file_sha256_and_stored_snippet_substring_verified",
+          "anchor_verified": true,
+          "exists_in_registry": true,
+          "primary_item_id": "PACK40",
+          "primary_line": "119-123",
+          "primary_path": "research/2026-12-27_五SESSION_SUNF-VNMCE整合研究包/40_升級新版總規劃CKRS/CKRS_E12-SUNF-VNMCE_SWNF-GENIE-MAKER_升級新版總規劃_2026-12-28.md",
+          "primary_sha256": "0766d4d6790fa5e42639879f1e2a833cd3c7c99d92406ea7133e65e5c1ac7487",
+          "ref": "C-d86b8171a186",
+          "resolved_concept_id": "C11-a4bede565bd1",
+          "stored_snippet_truncated": true
+        },
+        {
+          "anchor_layer": "research_pack",
+          "anchor_reason": "file_sha256_and_stored_snippet_substring_verified",
+          "anchor_verified": true,
+          "exists_in_registry": true,
+          "primary_item_id": "PACK40",
+          "primary_line": "119-123",
+          "primary_path": "research/2026-12-27_五SESSION_SUNF-VNMCE整合研究包/40_升級新版總規劃CKRS/CKRS_E12-SUNF-VNMCE_SWNF-GENIE-MAKER_升級新版總規劃_2026-12-28.md",
+          "primary_sha256": "0766d4d6790fa5e42639879f1e2a833cd3c7c99d92406ea7133e65e5c1ac7487",
+          "ref": "C-e05531dd26fc",
+          "resolved_concept_id": "C11-6240fe406d42",
+          "stored_snippet_truncated": true
+        }
+      ],
+      "winner_count": 6,
+      "winner_terms_all_present_in_doc": true,
+      "winner_terms_missing_from_baseline_doc": [],
+      "winner_terms_present_in_baseline_doc": [
+        "CAME",
+        "IOEL",
+        "LAFE",
+        "PAVE",
+        "SPFR",
+        "五件家族"
+      ]
+    },
+    {
+      "adjudication_basis": "LATER_VERSION_WINS_39",
+      "all_winners_verified": true,
+      "conflict_id": "CF-07",
+      "duplicate_resolved_winners_after_map": [],
+      "full_semantic_adjudication_verified": false,
+      "loser_concept_count": 2,
+      "loser_concept_refs": [
+        {
+          "map_action": "RETAIN_AS_SUPERSEDED_BY",
+          "maps_in_v1_to_v11": true,
+          "ref": "C-7a9a9e43f608",
+          "resolved_concept_id": null,
+          "target_ok": true
+        },
+        {
+          "map_action": "RETAIN_AS_SUPERSEDED_BY",
+          "maps_in_v1_to_v11": true,
+          "ref": "C-ef6ff03140b1",
+          "resolved_concept_id": null,
+          "target_ok": true
+        }
+      ],
+      "loser_mapping_ok": true,
+      "loser_term_canonical_collisions": [],
+      "loser_terms": [
+        "八期串聯",
+        "部件全記 LAFE"
+      ],
+      "loser_terms_absent_from_canonical_names": true,
+      "new_in_v11": "false",
+      "regression_expected_answer_present": true,
+      "regression_pass_flag_true": true,
+      "regression_question_present": true,
+      "status": "RESOLVED",
+      "topic": "family_budget",
+      "verification_scope": "RESOLVED + winner_anchor + winner_terms_in_doc + loser_mapping + normalized loser-term collision + regression answer row",
+      "verified": true,
+      "winner_checks": [
+        {
+          "anchor_layer": "research_pack",
+          "anchor_reason": "file_sha256_and_stored_snippet_substring_verified",
+          "anchor_verified": true,
+          "exists_in_registry": true,
+          "primary_item_id": "PACK40",
+          "primary_line": "214",
+          "primary_path": "research/2026-12-27_五SESSION_SUNF-VNMCE整合研究包/40_升級新版總規劃CKRS/CKRS_E12-SUNF-VNMCE_SWNF-GENIE-MAKER_升級新版總規劃_2026-12-28.md",
+          "primary_sha256": "0766d4d6790fa5e42639879f1e2a833cd3c7c99d92406ea7133e65e5c1ac7487",
+          "ref": "C-24c6fa554edc",
+          "resolved_concept_id": "C11-5792160ec02b",
+          "stored_snippet_truncated": false
+        },
+        {
+          "anchor_layer": "research_pack",
+          "anchor_reason": "file_sha256_and_stored_snippet_substring_verified",
+          "anchor_verified": true,
+          "exists_in_registry": true,
+          "primary_item_id": "PACK39",
+          "primary_line": "78",
+          "primary_path": "research/2026-12-27_五SESSION_SUNF-VNMCE整合研究包/39_LAFE收斂修訂版五件分工協作CKRS/CKRS_LAFE收斂修訂版_五件分工協作_部件按件預算_2026-12-28.md",
+          "primary_sha256": "2ddc5eae4759f2c795cb52f845737d4104aba778eca6c6ed6271632c639eb70b",
+          "ref": "C-6af929ab0661",
+          "resolved_concept_id": "C11-441faf8f5cf2",
+          "stored_snippet_truncated": false
+        },
+        {
+          "anchor_layer": "research_pack",
+          "anchor_reason": "file_sha256_and_stored_snippet_substring_verified",
+          "anchor_verified": true,
+          "exists_in_registry": true,
+          "primary_item_id": "PACK40",
+          "primary_line": "129-137",
+          "primary_path": "research/2026-12-27_五SESSION_SUNF-VNMCE整合研究包/40_升級新版總規劃CKRS/CKRS_E12-SUNF-VNMCE_SWNF-GENIE-MAKER_升級新版總規劃_2026-12-28.md",
+          "primary_sha256": "0766d4d6790fa5e42639879f1e2a833cd3c7c99d92406ea7133e65e5c1ac7487",
+          "ref": "C-b33b703f8ce9",
+          "resolved_concept_id": "C11-50403b96a2f3",
+          "stored_snippet_truncated": true
+        }
+      ],
+      "winner_count": 3,
+      "winner_terms_all_present_in_doc": true,
+      "winner_terms_missing_from_baseline_doc": [],
+      "winner_terms_present_in_baseline_doc": [
+        "前置兩期",
+        "平行三軌",
+        "按件預算"
+      ]
+    },
+    {
+      "adjudication_basis": "LATER_VERSION_WINS_40",
+      "all_winners_verified": true,
+      "conflict_id": "CF-08",
+      "duplicate_resolved_winners_after_map": [],
+      "full_semantic_adjudication_verified": false,
+      "loser_concept_count": 2,
+      "loser_concept_refs": [
+        {
+          "map_action": "RETAIN_AS_SUPERSEDED_BY",
+          "maps_in_v1_to_v11": true,
+          "ref": "C-939192e10cb4",
+          "resolved_concept_id": null,
+          "target_ok": true
+        },
+        {
+          "map_action": "RETAIN_AS_SUPERSEDED_BY",
+          "maps_in_v1_to_v11": true,
+          "ref": "C-eba0fc79f9b0",
+          "resolved_concept_id": null,
+          "target_ok": true
+        }
+      ],
+      "loser_mapping_ok": true,
+      "loser_term_canonical_collisions": [],
+      "loser_terms": [
+        "雙腳手架並行",
+        "A 骨架＋E12"
+      ],
+      "loser_terms_absent_from_canonical_names": true,
+      "new_in_v11": "false",
+      "regression_expected_answer_present": true,
+      "regression_pass_flag_true": true,
+      "regression_question_present": true,
+      "status": "RESOLVED",
+      "topic": "bootstrap",
+      "verification_scope": "RESOLVED + winner_anchor + winner_terms_in_doc + loser_mapping + normalized loser-term collision + regression answer row",
+      "verified": true,
+      "winner_checks": [
+        {
+          "anchor_layer": "research_pack",
+          "anchor_reason": "file_sha256_and_stored_snippet_substring_verified",
+          "anchor_verified": true,
+          "exists_in_registry": true,
+          "primary_item_id": "PACK40",
+          "primary_line": "145-152",
+          "primary_path": "research/2026-12-27_五SESSION_SUNF-VNMCE整合研究包/40_升級新版總規劃CKRS/CKRS_E12-SUNF-VNMCE_SWNF-GENIE-MAKER_升級新版總規劃_2026-12-28.md",
+          "primary_sha256": "0766d4d6790fa5e42639879f1e2a833cd3c7c99d92406ea7133e65e5c1ac7487",
+          "ref": "C-a96759607b7f",
+          "resolved_concept_id": "C11-e02fb8857a9d",
+          "stored_snippet_truncated": true
+        }
+      ],
+      "winner_count": 1,
+      "winner_terms_all_present_in_doc": true,
+      "winner_terms_missing_from_baseline_doc": [],
+      "winner_terms_present_in_baseline_doc": [
+        "自舉階梯"
+      ]
+    },
+    {
+      "adjudication_basis": "LATER_VERSION_WINS_40",
+      "all_winners_verified": true,
+      "conflict_id": "CF-09",
+      "duplicate_resolved_winners_after_map": [],
+      "full_semantic_adjudication_verified": false,
+      "loser_concept_count": 1,
+      "loser_concept_refs": [
+        {
+          "map_action": "RETAIN_AS_SUPERSEDED_BY",
+          "maps_in_v1_to_v11": true,
+          "ref": "C-709bbc3f1129",
+          "resolved_concept_id": null,
+          "target_ok": true
+        }
+      ],
+      "loser_mapping_ok": true,
+      "loser_term_canonical_collisions": [],
+      "loser_terms": [
+        "Hermes 主房"
+      ],
+      "loser_terms_absent_from_canonical_names": true,
+      "new_in_v11": "false",
+      "regression_expected_answer_present": true,
+      "regression_pass_flag_true": true,
+      "regression_question_present": true,
+      "status": "RESOLVED",
+      "topic": "single_entry",
+      "verification_scope": "RESOLVED + winner_anchor + winner_terms_in_doc + loser_mapping + normalized loser-term collision + regression answer row",
+      "verified": true,
+      "winner_checks": [
+        {
+          "anchor_layer": "research_pack",
+          "anchor_reason": "file_sha256_and_stored_snippet_substring_verified",
+          "anchor_verified": true,
+          "exists_in_registry": true,
+          "primary_item_id": "PACK40",
+          "primary_line": "119-123",
+          "primary_path": "research/2026-12-27_五SESSION_SUNF-VNMCE整合研究包/40_升級新版總規劃CKRS/CKRS_E12-SUNF-VNMCE_SWNF-GENIE-MAKER_升級新版總規劃_2026-12-28.md",
+          "primary_sha256": "0766d4d6790fa5e42639879f1e2a833cd3c7c99d92406ea7133e65e5c1ac7487",
+          "ref": "C-2200e5a1e5d7",
+          "resolved_concept_id": "C11-f48f5a897b01",
+          "stored_snippet_truncated": true
+        },
+        {
+          "anchor_layer": "research_pack",
+          "anchor_reason": "file_sha256_and_stored_snippet_substring_verified",
+          "anchor_verified": true,
+          "exists_in_registry": true,
+          "primary_item_id": "PACK40",
+          "primary_line": "42",
+          "primary_path": "research/2026-12-27_五SESSION_SUNF-VNMCE整合研究包/40_升級新版總規劃CKRS/CKRS_E12-SUNF-VNMCE_SWNF-GENIE-MAKER_升級新版總規劃_2026-12-28.md",
+          "primary_sha256": "0766d4d6790fa5e42639879f1e2a833cd3c7c99d92406ea7133e65e5c1ac7487",
+          "ref": "C-f42d57cc7a75",
+          "resolved_concept_id": "C11-dcdaa8efd9e7",
+          "stored_snippet_truncated": false
+        }
+      ],
+      "winner_count": 2,
+      "winner_terms_all_present_in_doc": true,
+      "winner_terms_missing_from_baseline_doc": [],
+      "winner_terms_present_in_baseline_doc": [
+        "SPFR",
+        "單人格總管"
+      ]
+    },
+    {
+      "adjudication_basis": "LATER_VERSION_WINS_40",
+      "all_winners_verified": true,
+      "conflict_id": "CF-10",
+      "duplicate_resolved_winners_after_map": [],
+      "full_semantic_adjudication_verified": false,
+      "loser_concept_count": 1,
+      "loser_concept_refs": [
+        {
+          "map_action": "RETAIN_AS_SUPERSEDED_BY",
+          "maps_in_v1_to_v11": true,
+          "ref": "C-37c53daefa4e",
+          "resolved_concept_id": null,
+          "target_ok": true
+        }
+      ],
+      "loser_mapping_ok": true,
+      "loser_term_canonical_collisions": [],
+      "loser_terms": [
+        "MAKER＝薄契約層"
+      ],
+      "loser_terms_absent_from_canonical_names": true,
+      "new_in_v11": "false",
+      "regression_expected_answer_present": true,
+      "regression_pass_flag_true": true,
+      "regression_question_present": true,
+      "status": "RESOLVED",
+      "topic": "maker_scope",
+      "verification_scope": "RESOLVED + winner_anchor + winner_terms_in_doc + loser_mapping + normalized loser-term collision + regression answer row",
+      "verified": true,
+      "winner_checks": [
+        {
+          "anchor_layer": "research_pack",
+          "anchor_reason": "file_sha256_and_stored_snippet_substring_verified",
+          "anchor_verified": true,
+          "exists_in_registry": true,
+          "primary_item_id": "PACK40",
+          "primary_line": "106",
+          "primary_path": "research/2026-12-27_五SESSION_SUNF-VNMCE整合研究包/40_升級新版總規劃CKRS/CKRS_E12-SUNF-VNMCE_SWNF-GENIE-MAKER_升級新版總規劃_2026-12-28.md",
+          "primary_sha256": "0766d4d6790fa5e42639879f1e2a833cd3c7c99d92406ea7133e65e5c1ac7487",
+          "ref": "C-3f623bbe6412",
+          "resolved_concept_id": "C11-4b1e4d3d9685",
+          "stored_snippet_truncated": true
+        }
+      ],
+      "winner_count": 1,
+      "winner_terms_all_present_in_doc": true,
+      "winner_terms_missing_from_baseline_doc": [],
+      "winner_terms_present_in_baseline_doc": [
+        "MAKER"
+      ]
+    },
+    {
+      "adjudication_basis": "LATER_VERSION_WINS_40",
+      "all_winners_verified": true,
+      "conflict_id": "CF-11",
+      "duplicate_resolved_winners_after_map": [],
+      "full_semantic_adjudication_verified": false,
+      "loser_concept_count": 1,
+      "loser_concept_refs": [
+        {
+          "map_action": "RETAIN_AS_SUPERSEDED_BY",
+          "maps_in_v1_to_v11": true,
+          "ref": "C-69ef5cff7af4",
+          "resolved_concept_id": null,
+          "target_ok": true
+        }
+      ],
+      "loser_mapping_ok": true,
+      "loser_term_canonical_collisions": [],
+      "loser_terms": [
+        "並發寫死 15–25 全速"
+      ],
+      "loser_terms_absent_from_canonical_names": true,
+      "new_in_v11": "false",
+      "regression_expected_answer_present": true,
+      "regression_pass_flag_true": true,
+      "regression_question_present": true,
+      "status": "RESOLVED",
+      "topic": "fleet_size",
+      "verification_scope": "RESOLVED + winner_anchor + winner_terms_in_doc + loser_mapping + normalized loser-term collision + regression answer row",
+      "verified": true,
+      "winner_checks": [
+        {
+          "anchor_layer": "research_pack",
+          "anchor_reason": "file_sha256_and_stored_snippet_substring_verified",
+          "anchor_verified": true,
+          "exists_in_registry": true,
+          "primary_item_id": "PACK40",
+          "primary_line": "119-123",
+          "primary_path": "research/2026-12-27_五SESSION_SUNF-VNMCE整合研究包/40_升級新版總規劃CKRS/CKRS_E12-SUNF-VNMCE_SWNF-GENIE-MAKER_升級新版總規劃_2026-12-28.md",
+          "primary_sha256": "0766d4d6790fa5e42639879f1e2a833cd3c7c99d92406ea7133e65e5c1ac7487",
+          "ref": "C-946198a2421c",
+          "resolved_concept_id": "C11-f9480ff32d1b",
+          "stored_snippet_truncated": true
+        },
+        {
+          "anchor_layer": "research_pack",
+          "anchor_reason": "file_sha256_and_stored_snippet_substring_verified",
+          "anchor_verified": true,
+          "exists_in_registry": true,
+          "primary_item_id": "PACK40",
+          "primary_line": "221",
+          "primary_path": "research/2026-12-27_五SESSION_SUNF-VNMCE整合研究包/40_升級新版總規劃CKRS/CKRS_E12-SUNF-VNMCE_SWNF-GENIE-MAKER_升級新版總規劃_2026-12-28.md",
+          "primary_sha256": "0766d4d6790fa5e42639879f1e2a833cd3c7c99d92406ea7133e65e5c1ac7487",
+          "ref": "C-993e4839c7ee",
+          "resolved_concept_id": "C11-670144599eec",
+          "stored_snippet_truncated": false
+        }
+      ],
+      "winner_count": 2,
+      "winner_terms_all_present_in_doc": true,
+      "winner_terms_missing_from_baseline_doc": [],
+      "winner_terms_present_in_baseline_doc": [
+        "LAFE",
+        "一常駐＋按需 checker"
+      ]
+    },
+    {
+      "adjudication_basis": "OWNER_RETRACTION_40",
+      "all_winners_verified": true,
+      "conflict_id": "CF-12",
+      "duplicate_resolved_winners_after_map": [],
+      "full_semantic_adjudication_verified": false,
+      "loser_concept_count": 2,
+      "loser_concept_refs": [
+        {
+          "map_action": "RETAIN_AS_SUPERSEDED_BY",
+          "maps_in_v1_to_v11": true,
+          "ref": "C-50c0810f78e1",
+          "resolved_concept_id": null,
+          "target_ok": true
+        },
+        {
+          "map_action": "RETAIN_AS_SUPERSEDED_BY",
+          "maps_in_v1_to_v11": true,
+          "ref": "C-a71109a8b999",
+          "resolved_concept_id": null,
+          "target_ok": true
+        }
+      ],
+      "loser_mapping_ok": true,
+      "loser_term_canonical_collisions": [],
+      "loser_terms": [
+        "同步點發 B v2",
+        "B 原地升級"
+      ],
+      "loser_terms_absent_from_canonical_names": true,
+      "new_in_v11": "false",
+      "regression_expected_answer_present": true,
+      "regression_pass_flag_true": true,
+      "regression_question_present": true,
+      "status": "RESOLVED",
+      "topic": "b_v2",
+      "verification_scope": "RESOLVED + winner_anchor + winner_terms_in_doc + loser_mapping + normalized loser-term collision + regression answer row",
+      "verified": true,
+      "winner_checks": [
+        {
+          "anchor_layer": "research_pack",
+          "anchor_reason": "file_sha256_and_stored_snippet_substring_verified",
+          "anchor_verified": true,
+          "exists_in_registry": true,
+          "primary_item_id": "PACK40",
+          "primary_line": "61",
+          "primary_path": "research/2026-12-27_五SESSION_SUNF-VNMCE整合研究包/40_升級新版總規劃CKRS/CKRS_E12-SUNF-VNMCE_SWNF-GENIE-MAKER_升級新版總規劃_2026-12-28.md",
+          "primary_sha256": "0766d4d6790fa5e42639879f1e2a833cd3c7c99d92406ea7133e65e5c1ac7487",
+          "ref": "C11-7d50c20a9ff0",
+          "resolved_concept_id": "C11-7d50c20a9ff0",
+          "stored_snippet_truncated": false
+        }
+      ],
+      "winner_count": 1,
+      "winner_terms_all_present_in_doc": true,
+      "winner_terms_missing_from_baseline_doc": [],
+      "winner_terms_present_in_baseline_doc": [
+        "凍結設計基線"
+      ]
+    },
+    {
+      "adjudication_basis": "POLICY_V3_STRICTER_WINS",
+      "all_winners_verified": true,
+      "conflict_id": "CF-13",
+      "duplicate_resolved_winners_after_map": [],
+      "full_semantic_adjudication_verified": false,
+      "loser_concept_count": 1,
+      "loser_concept_refs": [
+        {
+          "map_action": "RETAIN_AS_SUPERSEDED_BY",
+          "maps_in_v1_to_v11": true,
+          "ref": "C-667cb1f934f7",
+          "resolved_concept_id": null,
+          "target_ok": true
+        }
+      ],
+      "loser_mapping_ok": true,
+      "loser_term_canonical_collisions": [],
+      "loser_terms": [
+        "AI 提案＝OWNER_EXPLICIT"
+      ],
+      "loser_terms_absent_from_canonical_names": true,
+      "new_in_v11": "false",
+      "regression_expected_answer_present": true,
+      "regression_pass_flag_true": true,
+      "regression_question_present": true,
+      "status": "RESOLVED",
+      "topic": "release_gate",
+      "verification_scope": "RESOLVED + winner_anchor + winner_terms_in_doc + loser_mapping + normalized loser-term collision + regression answer row",
+      "verified": true,
+      "winner_checks": [
+        {
+          "anchor_layer": "aes_policy",
+          "anchor_reason": "file_sha256_and_stored_snippet_substring_verified",
+          "anchor_verified": true,
+          "exists_in_registry": true,
+          "primary_item_id": "V3-STANDARD",
+          "primary_line": "122",
+          "primary_path": "AES/AMBP/governance/PRIVATE-ENOUGH-STANDARD-v3.md",
+          "primary_sha256": "3f1abb48267978863c60d8bc82511255822b2cd17b4cc55744a7969e9941d05e",
+          "ref": "C-8411736e6886",
+          "resolved_concept_id": "C11-6f8f1d7e92be",
+          "stored_snippet_truncated": false
+        },
+        {
+          "anchor_layer": "research_pack",
+          "anchor_reason": "file_sha256_and_stored_snippet_substring_verified",
+          "anchor_verified": true,
+          "exists_in_registry": true,
+          "primary_item_id": "PACK40",
+          "primary_line": "119-123",
+          "primary_path": "research/2026-12-27_五SESSION_SUNF-VNMCE整合研究包/40_升級新版總規劃CKRS/CKRS_E12-SUNF-VNMCE_SWNF-GENIE-MAKER_升級新版總規劃_2026-12-28.md",
+          "primary_sha256": "0766d4d6790fa5e42639879f1e2a833cd3c7c99d92406ea7133e65e5c1ac7487",
+          "ref": "C-e05531dd26fc",
+          "resolved_concept_id": "C11-6240fe406d42",
+          "stored_snippet_truncated": true
+        }
+      ],
+      "winner_count": 2,
+      "winner_terms_all_present_in_doc": true,
+      "winner_terms_missing_from_baseline_doc": [],
+      "winner_terms_present_in_baseline_doc": [
+        "OWNER_EXPLICIT",
+        "PAVE"
+      ]
+    },
+    {
+      "adjudication_basis": "POLICY_V3_STRICTER_WINS",
+      "all_winners_verified": true,
+      "conflict_id": "CF-14",
+      "duplicate_resolved_winners_after_map": [],
+      "full_semantic_adjudication_verified": false,
+      "loser_concept_count": 1,
+      "loser_concept_refs": [
+        {
+          "map_action": "RETAIN_AS_SUPERSEDED_BY",
+          "maps_in_v1_to_v11": true,
+          "ref": "C-dde8af4322e0",
+          "resolved_concept_id": null,
+          "target_ok": true
+        }
+      ],
+      "loser_mapping_ok": true,
+      "loser_term_canonical_collisions": [],
+      "loser_terms": [
+        "殘餘帳承接 blocking"
+      ],
+      "loser_terms_absent_from_canonical_names": true,
+      "new_in_v11": "false",
+      "regression_expected_answer_present": true,
+      "regression_pass_flag_true": true,
+      "regression_question_present": true,
+      "status": "RESOLVED",
+      "topic": "residual_escape",
+      "verification_scope": "RESOLVED + winner_anchor + winner_terms_in_doc + loser_mapping + normalized loser-term collision + regression answer row",
+      "verified": true,
+      "winner_checks": [
+        {
+          "anchor_layer": "aes_policy",
+          "anchor_reason": "file_sha256_and_stored_snippet_substring_verified",
+          "anchor_verified": true,
+          "exists_in_registry": true,
+          "primary_item_id": "V3-STANDARD",
+          "primary_line": "155-161",
+          "primary_path": "AES/AMBP/governance/PRIVATE-ENOUGH-STANDARD-v3.md",
+          "primary_sha256": "3f1abb48267978863c60d8bc82511255822b2cd17b4cc55744a7969e9941d05e",
+          "ref": "C-6b406875c55b",
+          "resolved_concept_id": "C11-c0b22b8b333f",
+          "stored_snippet_truncated": true
+        },
+        {
+          "anchor_layer": "aes_policy",
+          "anchor_reason": "file_sha256_and_stored_snippet_substring_verified",
+          "anchor_verified": true,
+          "exists_in_registry": true,
+          "primary_item_id": "V3-STANDARD",
+          "primary_line": "176",
+          "primary_path": "AES/AMBP/governance/PRIVATE-ENOUGH-STANDARD-v3.md",
+          "primary_sha256": "3f1abb48267978863c60d8bc82511255822b2cd17b4cc55744a7969e9941d05e",
+          "ref": "C-bd314a91d16f",
+          "resolved_concept_id": "C11-213d98a289ae",
+          "stored_snippet_truncated": false
+        }
+      ],
+      "winner_count": 2,
+      "winner_terms_all_present_in_doc": true,
+      "winner_terms_missing_from_baseline_doc": [],
+      "winner_terms_present_in_baseline_doc": [
+        "殘餘帳",
+        "禁入殘餘"
+      ]
+    },
+    {
+      "adjudication_basis": "POLICY_V3_STRICTER_WINS",
+      "all_winners_verified": true,
+      "conflict_id": "CF-15",
+      "duplicate_resolved_winners_after_map": [],
+      "full_semantic_adjudication_verified": false,
+      "loser_concept_count": 1,
+      "loser_concept_refs": [
+        {
+          "map_action": "RETAIN_AS_SUPERSEDED_BY",
+          "maps_in_v1_to_v11": true,
+          "ref": "C-8eed091feadd",
+          "resolved_concept_id": null,
+          "target_ok": true
+        }
+      ],
+      "loser_mapping_ok": true,
+      "loser_term_canonical_collisions": [],
+      "loser_terms": [
+        "技術通過＝Owner 接受"
+      ],
+      "loser_terms_absent_from_canonical_names": true,
+      "new_in_v11": "false",
+      "regression_expected_answer_present": true,
+      "regression_pass_flag_true": true,
+      "regression_question_present": true,
+      "status": "RESOLVED",
+      "topic": "split_owner",
+      "verification_scope": "RESOLVED + winner_anchor + winner_terms_in_doc + loser_mapping + normalized loser-term collision + regression answer row",
+      "verified": true,
+      "winner_checks": [
+        {
+          "anchor_layer": "aes_policy",
+          "anchor_reason": "file_sha256_and_stored_snippet_substring_verified",
+          "anchor_verified": true,
+          "exists_in_registry": true,
+          "primary_item_id": "V3-STANDARD",
+          "primary_line": "152",
+          "primary_path": "AES/AMBP/governance/PRIVATE-ENOUGH-STANDARD-v3.md",
+          "primary_sha256": "3f1abb48267978863c60d8bc82511255822b2cd17b4cc55744a7969e9941d05e",
+          "ref": "C-9bf7aa9c6b43",
+          "resolved_concept_id": "C11-4ebfaab79436",
+          "stored_snippet_truncated": false
+        },
+        {
+          "anchor_layer": "aes_policy",
+          "anchor_reason": "file_sha256_and_stored_snippet_substring_verified",
+          "anchor_verified": true,
+          "exists_in_registry": true,
+          "primary_item_id": "V3-STANDARD",
+          "primary_line": "152",
+          "primary_path": "AES/AMBP/governance/PRIVATE-ENOUGH-STANDARD-v3.md",
+          "primary_sha256": "3f1abb48267978863c60d8bc82511255822b2cd17b4cc55744a7969e9941d05e",
+          "ref": "C-cd838f267961",
+          "resolved_concept_id": "C11-390b33e7a0b5",
+          "stored_snippet_truncated": false
+        }
+      ],
+      "winner_count": 2,
+      "winner_terms_all_present_in_doc": true,
+      "winner_terms_missing_from_baseline_doc": [],
+      "winner_terms_present_in_baseline_doc": [
+        "Owner 接受",
+        "技術通過"
+      ]
+    },
+    {
+      "adjudication_basis": "LATER_VERSION_WINS_39",
+      "all_winners_verified": true,
+      "conflict_id": "CF-16",
+      "duplicate_resolved_winners_after_map": [],
+      "full_semantic_adjudication_verified": false,
+      "loser_concept_count": 2,
+      "loser_concept_refs": [
+        {
+          "map_action": "RETAIN_AS_SUPERSEDED_BY",
+          "maps_in_v1_to_v11": true,
+          "ref": "C-cfa584f1f754",
+          "resolved_concept_id": null,
+          "target_ok": true
+        },
+        {
+          "map_action": "RETAIN_AS_SUPERSEDED_BY",
+          "maps_in_v1_to_v11": true,
+          "ref": "C-f1d35354adbd",
+          "resolved_concept_id": null,
+          "target_ok": true
+        }
+      ],
+      "loser_mapping_ok": true,
+      "loser_term_canonical_collisions": [],
+      "loser_terms": [
+        "雙收據帳",
+        "第二權威根"
+      ],
+      "loser_terms_absent_from_canonical_names": true,
+      "new_in_v11": "false",
+      "regression_expected_answer_present": true,
+      "regression_pass_flag_true": true,
+      "regression_question_present": true,
+      "status": "RESOLVED",
+      "topic": "graph_governance",
+      "verification_scope": "RESOLVED + winner_anchor + winner_terms_in_doc + loser_mapping + normalized loser-term collision + regression answer row",
+      "verified": true,
+      "winner_checks": [
+        {
+          "anchor_layer": "research_pack",
+          "anchor_reason": "file_sha256_and_stored_snippet_substring_verified",
+          "anchor_verified": true,
+          "exists_in_registry": true,
+          "primary_item_id": "PACK40",
+          "primary_line": "125",
+          "primary_path": "research/2026-12-27_五SESSION_SUNF-VNMCE整合研究包/40_升級新版總規劃CKRS/CKRS_E12-SUNF-VNMCE_SWNF-GENIE-MAKER_升級新版總規劃_2026-12-28.md",
+          "primary_sha256": "0766d4d6790fa5e42639879f1e2a833cd3c7c99d92406ea7133e65e5c1ac7487",
+          "ref": "C-4eae506d4549",
+          "resolved_concept_id": "C11-49b678d6cee2",
+          "stored_snippet_truncated": false
+        },
+        {
+          "anchor_layer": "research_pack",
+          "anchor_reason": "file_sha256_and_stored_snippet_substring_verified",
+          "anchor_verified": true,
+          "exists_in_registry": true,
+          "primary_item_id": "PACK40",
+          "primary_line": "125",
+          "primary_path": "research/2026-12-27_五SESSION_SUNF-VNMCE整合研究包/40_升級新版總規劃CKRS/CKRS_E12-SUNF-VNMCE_SWNF-GENIE-MAKER_升級新版總規劃_2026-12-28.md",
+          "primary_sha256": "0766d4d6790fa5e42639879f1e2a833cd3c7c99d92406ea7133e65e5c1ac7487",
+          "ref": "C-85f22068d3aa",
+          "resolved_concept_id": "C11-f8ed5c4e15ba",
+          "stored_snippet_truncated": false
+        }
+      ],
+      "winner_count": 2,
+      "winner_terms_all_present_in_doc": true,
+      "winner_terms_missing_from_baseline_doc": [],
+      "winner_terms_present_in_baseline_doc": [
+        "AES",
+        "單一收據帳"
+      ]
+    },
+    {
+      "adjudication_basis": "OWNER_SUPERSEDE_2026-12-28_T3V11",
+      "all_winners_verified": true,
+      "conflict_id": "CF-17",
+      "duplicate_resolved_winners_after_map": [],
+      "full_semantic_adjudication_verified": false,
+      "loser_concept_count": 0,
+      "loser_concept_refs": [],
+      "loser_mapping_ok": true,
+      "loser_term_canonical_collisions": [],
+      "loser_terms": [
+        "週池",
+        "額度池",
+        "量測額度 ≤30%",
+        "軌三 20%"
+      ],
+      "loser_terms_absent_from_canonical_names": true,
+      "new_in_v11": "true",
+      "regression_expected_answer_present": true,
+      "regression_pass_flag_true": true,
+      "regression_question_present": true,
+      "status": "RESOLVED",
+      "topic": "resource_quota_allocation",
+      "verification_scope": "RESOLVED + winner_anchor + winner_terms_in_doc + loser_mapping + normalized loser-term collision + regression answer row",
+      "verified": true,
+      "winner_checks": [
+        {
+          "anchor_layer": "t3_state",
+          "anchor_reason": "file_sha256_and_stored_snippet_substring_verified",
+          "anchor_verified": true,
+          "exists_in_registry": true,
+          "primary_item_id": "OWNER-INSTRUCTION-2026-12-28",
+          "primary_line": "7-8",
+          "primary_path": "state/OWNER-INSTRUCTION-2026-12-28.md",
+          "primary_sha256": "3c342e837200e20713f5c8ab3183fa357f4c5ecc777209e039d2840fb1dab750",
+          "ref": "C11-8f38cb2c2410",
+          "resolved_concept_id": "C11-8f38cb2c2410",
+          "stored_snippet_truncated": false
+        }
+      ],
+      "winner_count": 1,
+      "winner_terms_all_present_in_doc": true,
+      "winner_terms_missing_from_baseline_doc": [],
+      "winner_terms_present_in_baseline_doc": [
+        "無配額分配（成本只記錄）"
+      ]
+    },
+    {
+      "adjudication_basis": "OWNER_SUPERSEDE_2026-12-28_T3V11",
+      "all_winners_verified": true,
+      "conflict_id": "CF-18",
+      "duplicate_resolved_winners_after_map": [],
+      "full_semantic_adjudication_verified": false,
+      "loser_concept_count": 0,
+      "loser_concept_refs": [],
+      "loser_mapping_ok": true,
+      "loser_term_canonical_collisions": [],
+      "loser_terms": [
+        "elapsed 上限",
+        "超限降級"
+      ],
+      "loser_terms_absent_from_canonical_names": true,
+      "new_in_v11": "true",
+      "regression_expected_answer_present": true,
+      "regression_pass_flag_true": true,
+      "regression_question_present": true,
+      "status": "RESOLVED",
+      "topic": "elapsed_limit",
+      "verification_scope": "RESOLVED + winner_anchor + winner_terms_in_doc + loser_mapping + normalized loser-term collision + regression answer row",
+      "verified": true,
+      "winner_checks": [
+        {
+          "anchor_layer": "t3_state",
+          "anchor_reason": "file_sha256_and_stored_snippet_substring_verified",
+          "anchor_verified": true,
+          "exists_in_registry": true,
+          "primary_item_id": "OWNER-INSTRUCTION-2026-12-28",
+          "primary_line": "7-8",
+          "primary_path": "state/OWNER-INSTRUCTION-2026-12-28.md",
+          "primary_sha256": "3c342e837200e20713f5c8ab3183fa357f4c5ecc777209e039d2840fb1dab750",
+          "ref": "C11-2a8afa51777a",
+          "resolved_concept_id": "C11-2a8afa51777a",
+          "stored_snippet_truncated": false
+        }
+      ],
+      "winner_count": 1,
+      "winner_terms_all_present_in_doc": true,
+      "winner_terms_missing_from_baseline_doc": [],
+      "winner_terms_present_in_baseline_doc": [
+        "無 elapsed 停工上限（成本只記錄）"
+      ]
+    },
+    {
+      "adjudication_basis": "POLICY_V3_STRICTER_AND_OWNER_SUPERSEDE",
+      "all_winners_verified": true,
+      "conflict_id": "CF-19",
+      "duplicate_resolved_winners_after_map": [],
+      "full_semantic_adjudication_verified": false,
+      "loser_concept_count": 0,
+      "loser_concept_refs": [],
+      "loser_mapping_ok": true,
+      "loser_term_canonical_collisions": [],
+      "loser_terms": [
+        "修補≤3輪",
+        "審查輪次上限"
+      ],
+      "loser_terms_absent_from_canonical_names": true,
+      "new_in_v11": "true",
+      "regression_expected_answer_present": true,
+      "regression_pass_flag_true": true,
+      "regression_question_present": true,
+      "status": "RESOLVED",
+      "topic": "review_round_cap",
+      "verification_scope": "RESOLVED + winner_anchor + winner_terms_in_doc + loser_mapping + normalized loser-term collision + regression answer row",
+      "verified": true,
+      "winner_checks": [
+        {
+          "anchor_layer": "research_pack",
+          "anchor_reason": "file_sha256_and_stored_snippet_substring_verified",
+          "anchor_verified": true,
+          "exists_in_registry": true,
+          "primary_item_id": "PACK40",
+          "primary_line": "38",
+          "primary_path": "research/2026-12-27_五SESSION_SUNF-VNMCE整合研究包/40_升級新版總規劃CKRS/CKRS_E12-SUNF-VNMCE_SWNF-GENIE-MAKER_升級新版總規劃_2026-12-28.md",
+          "primary_sha256": "0766d4d6790fa5e42639879f1e2a833cd3c7c99d92406ea7133e65e5c1ac7487",
+          "ref": "C11-5a1e29b2fb96",
+          "resolved_concept_id": "C11-5a1e29b2fb96",
+          "stored_snippet_truncated": false
+        },
+        {
+          "anchor_layer": "research_pack",
+          "anchor_reason": "file_sha256_and_stored_snippet_substring_verified",
+          "anchor_verified": true,
+          "exists_in_registry": true,
+          "primary_item_id": "PACK40",
+          "primary_line": "38",
+          "primary_path": "research/2026-12-27_五SESSION_SUNF-VNMCE整合研究包/40_升級新版總規劃CKRS/CKRS_E12-SUNF-VNMCE_SWNF-GENIE-MAKER_升級新版總規劃_2026-12-28.md",
+          "primary_sha256": "0766d4d6790fa5e42639879f1e2a833cd3c7c99d92406ea7133e65e5c1ac7487",
+          "ref": "C11-1be51cfa7669",
+          "resolved_concept_id": "C11-1be51cfa7669",
+          "stored_snippet_truncated": false
+        }
+      ],
+      "winner_count": 2,
+      "winner_terms_all_present_in_doc": true,
+      "winner_terms_missing_from_baseline_doc": [],
+      "winner_terms_present_in_baseline_doc": [
+        "強制自我 RCA",
+        "無 LOOP 上限"
+      ]
+    },
+    {
+      "adjudication_basis": "OWNER_SUPERSEDE_2026-12-28_T3V11",
+      "all_winners_verified": true,
+      "conflict_id": "CF-20",
+      "duplicate_resolved_winners_after_map": [],
+      "full_semantic_adjudication_verified": false,
+      "loser_concept_count": 0,
+      "loser_concept_refs": [],
+      "loser_mapping_ok": true,
+      "loser_term_canonical_collisions": [],
+      "loser_terms": [
+        "逐段 E0→E4 授權",
+        "E0/E4 各一次 Owner 接受"
+      ],
+      "loser_terms_absent_from_canonical_names": true,
+      "new_in_v11": "true",
+      "regression_expected_answer_present": true,
+      "regression_pass_flag_true": true,
+      "regression_question_present": true,
+      "status": "RESOLVED",
+      "topic": "stage_owner_acceptance",
+      "verification_scope": "RESOLVED + winner_anchor + winner_terms_in_doc + loser_mapping + normalized loser-term collision + regression answer row",
+      "verified": true,
+      "winner_checks": [
+        {
+          "anchor_layer": "t3_state",
+          "anchor_reason": "file_sha256_and_stored_snippet_substring_verified",
+          "anchor_verified": true,
+          "exists_in_registry": true,
+          "primary_item_id": "OWNER-INSTRUCTION-2026-12-28",
+          "primary_line": "21",
+          "primary_path": "state/OWNER-INSTRUCTION-2026-12-28.md",
+          "primary_sha256": "3c342e837200e20713f5c8ab3183fa357f4c5ecc777209e039d2840fb1dab750",
+          "ref": "C11-58cb9c1f6cb2",
+          "resolved_concept_id": "C11-58cb9c1f6cb2",
+          "stored_snippet_truncated": false
+        }
+      ],
+      "winner_count": 1,
+      "winner_terms_all_present_in_doc": true,
+      "winner_terms_missing_from_baseline_doc": [],
+      "winner_terms_present_in_baseline_doc": [
+        "單一最終 Owner 接受"
+      ]
+    },
+    {
+      "adjudication_basis": "OWNER_AUTHORIZED_ACL_2026-12-28_T3V11",
+      "all_winners_verified": true,
+      "conflict_id": "CF-21",
+      "duplicate_resolved_winners_after_map": [],
+      "full_semantic_adjudication_verified": false,
+      "loser_concept_count": 0,
+      "loser_concept_refs": [],
+      "loser_mapping_ok": true,
+      "loser_term_canonical_collisions": [],
+      "loser_terms": [
+        "唯讀僅雜湊紀律",
+        "無 ACL"
+      ],
+      "loser_terms_absent_from_canonical_names": true,
+      "new_in_v11": "true",
+      "regression_expected_answer_present": true,
+      "regression_pass_flag_true": true,
+      "regression_question_present": true,
+      "status": "RESOLVED",
+      "topic": "source_readonly_mode",
+      "verification_scope": "RESOLVED + winner_anchor + winner_terms_in_doc + loser_mapping + normalized loser-term collision + regression answer row",
+      "verified": true,
+      "winner_checks": [
+        {
+          "anchor_layer": "t3_state",
+          "anchor_reason": "file_sha256_and_stored_snippet_substring_verified",
+          "anchor_verified": true,
+          "exists_in_registry": true,
+          "primary_item_id": "OWNER-INSTRUCTION-2026-12-28",
+          "primary_line": "20",
+          "primary_path": "state/OWNER-INSTRUCTION-2026-12-28.md",
+          "primary_sha256": "3c342e837200e20713f5c8ab3183fa357f4c5ecc777209e039d2840fb1dab750",
+          "ref": "C11-55a4853ba6bf",
+          "resolved_concept_id": "C11-55a4853ba6bf",
+          "stored_snippet_truncated": false
+        }
+      ],
+      "winner_count": 1,
+      "winner_terms_all_present_in_doc": true,
+      "winner_terms_missing_from_baseline_doc": [],
+      "winner_terms_present_in_baseline_doc": [
+        "源礦唯讀 ACL 強制"
+      ]
+    }
+  ],
+  "schema": "T3BA-21-CONFLICTS-AUDIT/1",
+  "total": 21,
+  "verified": 20
+}

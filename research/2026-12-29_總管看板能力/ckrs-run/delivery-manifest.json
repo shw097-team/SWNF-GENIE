@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "kind": "DeliveryManifest",
+  "created_at": "2026-12-29T12:20:25.822267+00:00",
+  "root_ref": ".",
+  "canonical_report": "research-report.md",
+  "file_count": 6,
+  "total_bytes": 51799,
+  "files": [
+    {
+      "path": "brief.json",
+      "role": "artifact",
+      "bytes": 12648,
+      "sha256": "f47a412ff0ae4e94949d3666fc51b9e8aad0bb1dda5b9d4c59aba2f615f43f75"
+    },
+    {
+      "path": "jit-state.json",
+      "role": "artifact",
+      "bytes": 10988,
+      "sha256": "445ab88847aa072b1d3d9781a33980d2923937c782d554805ad8da6093858037"
+    },
+    {
+      "path": "query-summary.json",
+      "role": "artifact",
+      "bytes": 306,
+      "sha256": "5fe7d6b8bf8ebb98e0dc062d306e1e093b9f7c6061730568a6486b7a885241f8"
+    },
+    {
+      "path": "report-audit.json",
+      "role": "artifact",
+      "bytes": 4516,
+      "sha256": "e4be220d06648e9dafd49942dfad30e0f96911a9e732e7fe277501bbe5f82516"
+    },
+    {
+      "path": "research-report.md",
+      "role": "canonical_report",
+      "bytes": 22079,
+      "sha256": "d63b7dc174c43652f4bb7a21ac7cd718923d8dcac30afae895a926e1224a670e"
+    },
+    {
+      "path": "scope.json",
+      "role": "artifact",
+      "bytes": 1262,
+      "sha256": "0dc24f19ce42d99ee2b1cef5050eef73aa249a19255e07754fbc8e86e1a33c5e"
+    }
+  ],
+  "issues": [],
+  "ok": true
+}

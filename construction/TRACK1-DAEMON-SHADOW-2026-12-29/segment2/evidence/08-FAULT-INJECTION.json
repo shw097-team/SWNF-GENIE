@@ -1,0 +1,77 @@
+{
+  "all_faults_stay_composite_and_alert": true,
+  "cases": {
+    "bad_output": {
+      "alert_required": true,
+      "enabled": false,
+      "fault_case": "bad_output",
+      "health": {
+        "ok": false,
+        "reason": "BAD_OUTPUT_SCHEMA"
+      },
+      "mode": "COMPOSITE_SHADOW",
+      "ok": false,
+      "reason": "BAD_OUTPUT_SCHEMA",
+      "reconciler_ok": false
+    },
+    "crash": {
+      "alert_required": true,
+      "enabled": false,
+      "fault_case": "crash",
+      "health": {
+        "ok": false,
+        "reason": "RECONCILER_CRASH:TYPE:RuntimeError"
+      },
+      "mode": "COMPOSITE_SHADOW",
+      "ok": false,
+      "reason": "RECONCILER_CRASH:TYPE:RuntimeError",
+      "reconciler_ok": false
+    },
+    "evidence_stale": {
+      "alert_required": true,
+      "enabled": false,
+      "fault_case": "evidence_stale",
+      "health": {
+        "age_seconds": 7200.925019,
+        "ok": false,
+        "reason": "EVIDENCE_STALE"
+      },
+      "mode": "COMPOSITE_SHADOW",
+      "ok": false,
+      "reason": "EVIDENCE_STALE",
+      "reconciler_ok": false
+    },
+    "receipt_corrupt": {
+      "alert_required": true,
+      "enabled": false,
+      "fault_case": "receipt_corrupt",
+      "health": {
+        "ok": false,
+        "reason": "RECEIPT_CORRUPT_DIGEST_MISMATCH"
+      },
+      "mode": "COMPOSITE_SHADOW",
+      "ok": false,
+      "reason": "RECEIPT_CORRUPT_DIGEST_MISMATCH",
+      "reconciler_ok": false
+    },
+    "timeout": {
+      "alert_required": true,
+      "enabled": false,
+      "fault_case": "timeout",
+      "health": {
+        "ok": false,
+        "reason": "RECONCILER_CRASH:TYPE:TimeoutError"
+      },
+      "mode": "COMPOSITE_SHADOW",
+      "ok": false,
+      "reason": "RECONCILER_CRASH:TYPE:TimeoutError",
+      "reconciler_ok": false
+    }
+  },
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "expected_mode": "COMPOSITE_SHADOW",
+  "generated_at_utc": "2026-12-29T14:00:32.279Z",
+  "ok": true,
+  "schema": "TRACK1-S2-RECONCILER-FAULT-INJECTION/1",
+  "ticket_id": "TRACK1-DAEMON-S2-2026-12-29"
+}

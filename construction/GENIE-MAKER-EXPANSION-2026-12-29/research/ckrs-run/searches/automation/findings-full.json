@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "kind": "QueryFindingsFull",
+  "query": "全自動化",
+  "findings_total": 4,
+  "findings": [
+    {
+      "excerpt": "SWOF是否能以全自動化、自維護、自進化的方式，徹底以深度結構性的方式，完整解決以上問題，讓一般無工程背景的民眾，也能無腦的單一使用SWOF GENIE?",
+      "locator": {
+        "kind": "directory",
+        "root_id": "genie-maker-source",
+        "family": "knowledge",
+        "path": "SWNF／GENIE MAKER_自舉開發_藍圖.md",
+        "line": 1281,
+        "column": 17
+      },
+      "origin_key": "knowledge:genie-maker-source"
+    },
+    {
+      "excerpt": "SWOF是否能以全自動化、自維護、自進化的方式，徹底以深度結構性的方式，完整解決以上問題，讓一般無工程背景的民眾，也能無腦的單一使用SWOF GENIE?",
+      "locator": {
+        "kind": "directory",
+        "root_id": "genie-maker-source",
+        "family": "knowledge",
+        "path": "SWNF／GENIE MAKER_討論.md",
+        "line": 5127,
+        "column": 17
+      },
+      "origin_key": "knowledge:genie-maker-source"
+    },
+    {
+      "excerpt": "# 第十六部｜全自動化可以達到什麼程度？",
+      "locator": {
+        "kind": "directory",
+        "root_id": "genie-maker-source",
+        "family": "knowledge",
+        "path": "SWNF／GENIE MAKER_討論.md",
+        "line": 6299,
+        "column": 18
+      },
+      "origin_key": "knowledge:genie-maker-source"
+    },
+    {
+      "excerpt": "C-1221c52bf2bc\t但「全自動化」應分成兩種\tPROVENANCE_ONLY\t\tRETAIN_AS_PROVENANCE_ONLY\tC-1221c52bf2bc\t但「全自動化」應分成兩種\tunchanged legacy/provenance mapping",
+      "locator": {
+        "kind": "directory",
+        "root_id": "track3-baseline",
+        "family": "knowledge",
+        "path": "concept-map-v1-to-v1.1.tsv",
+        "line": 64452,
+        "column": 22
+      },
+      "origin_key": "knowledge:track3-baseline"
+    }
+  ]
+}

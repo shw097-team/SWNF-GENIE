@@ -1,0 +1,14 @@
+{
+  "approach": "three consecutive true-positive blocks on same rule",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "digest": "sha256:1e3f0c95b302507ea8845c75f0d746f3e36ef89ccf962582e72b11c25921e9fa",
+  "generated_at_utc": "2026-12-29T13:17:30Z",
+  "guardrail_id": "C5-G04",
+  "kind": "natural",
+  "mode_after": "SHADOW",
+  "observed": [
+    "C5-G04"
+  ],
+  "ok": true,
+  "schema": "CARD5_ROW_NATURAL/1"
+}

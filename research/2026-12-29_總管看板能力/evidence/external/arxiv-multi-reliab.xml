@@ -1,0 +1,408 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/ja8JV5ALtrUVsWb771yeu8Gl5RU</id>
+  <title>arXiv Query: search_query=abs:"multi-agent systems" AND abs:"reliability" AND submittedDate:"202611010000 TO 202612292359"&amp;id_list=&amp;start=0&amp;max_results=15</title>
+  <updated>2026-12-29T11:30:02Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=abs:%22multi-agent+systems%22+AND+(abs:%22reliability%22+AND+submittedDate:%22202611010000+TO+202612292359%22)&amp;start=0&amp;max_results=15&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>15</opensearch:itemsPerPage>
+  <opensearch:totalResults>27</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2612.43082v1</id>
+    <title>Cost or Coverage: Agent Orchestration under Access Scopes</title>
+    <updated>2026-12-26T23:59:33Z</updated>
+    <link href="https://arxiv.org/abs/2612.43082v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.43082v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>As LLM-based multi-agent systems grow more complex, orchestration increasingly requires coordinating specialized agents while controlling resource use. When agents have overlapping access to information sources and different engagement costs, this becomes a joint inference-and-allocation problem: the orchestrator must infer which sources contain the required evidence and select a low-cost agent set that covers them. Whether current LLMs can coordinate these decisions remains unclear. To quantify the orchestrators' coordination capabilities, we compile a benchmark containing 178 two-source queries, a fixed team of eight access-scoped agents, two retrieval-grounded engagement-cost schemes, and oracle retrieval that isolates orchestration from retriever error. Across eight model configurations, first-attempt behavior separates into narrow commitment, which limits cost but frequently misses required sources, and broad hedging, which achieves higher coverage through substantial over-engagement. Revealing the required sources largely resolves the former but not the latter. In the revision round, outcome feedback facilitates correction, while cost feedback can induce more restrained routing but does not reliably reduce cost without sacrificing task success. Overall, models respond well to individual source or cost signals, but struggle to balance them when both coverage and cost must be optimized jointly.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.MA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-26T23:59:33Z</published>
+    <arxiv:comment>Accepted at ICLR 2027</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Ziruo Zhao</name>
+    </author>
+    <author>
+      <name>Zining Zhu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.42216v1</id>
+    <title>How Good Must a Detector Be? Graded Failure Detection for LLM Multi-Agent Systems</title>
+    <updated>2026-12-25T15:14:15Z</updated>
+    <link href="https://arxiv.org/abs/2612.42216v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.42216v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Recent LLM-based multi-agent systems use detectors to identify erroneous messages and trigger interventions such as discarding, regenerating, or revising. However, detectors are typically evaluated as classifiers or by end-task gains in a single configuration, leaving unclear whether interventions based on imperfect predictions actually improve the system's final answer. Missed errors can propagate across agents, whereas false alarms can damage correct messages, with both effects depending on an agent's position and interaction topology. Thus, detector evaluation must determine whether the benefits of intervention outweigh its potential harm. To address this, we introduce a framework to evaluate detector reliability and its impact on system performance, grade detectors by completeness and accuracy, and derive a necessary and sufficient help-harm condition for each intervention. We then extend this condition to predict final-answer error based on detector grade, intervention, topology, and placement. We evaluate multi-agent teams across different interaction topologies and our predictions generalize to unseen tasks, real detectors, and a second agent model. Results show that high detection completeness alone does not guarantee better performance, as false alarms and correlated errors can undermine monitoring. Overall, effective monitoring depends on detector reliability, intervention, topology, and placement.</summary>
+    <category term="cs.MA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-25T15:14:15Z</published>
+    <arxiv:comment>Accepted at AAMAS 2027. 26 pages including appendix. Code: https://github.com/sami-rashid/graded-failure-detection</arxiv:comment>
+    <arxiv:primary_category term="cs.MA"/>
+    <author>
+      <name>Sami Rashid</name>
+    </author>
+    <author>
+      <name>Md Akil Raihan Iftee</name>
+    </author>
+    <author>
+      <name>AKM Mahbubur Rahman</name>
+    </author>
+    <author>
+      <name>Sajib Mistry</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.37106v1</id>
+    <title>CatPaw: an agentic system for computational catalysis through graph engineering</title>
+    <updated>2026-12-22T14:02:07Z</updated>
+    <link href="https://arxiv.org/abs/2612.37106v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.37106v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Catalysis research increasingly employs density functional theory to uncover atomistic mechanisms and accelerate catalyst discovery, yet translating scientific questions into reliable computational studies still requires substantial expertise and manual coordination. Here we introduce CatPaw, an autonomous multi-agent system for end-to-end computational studies in catalysis. CatPaw integrates 30 scientific and computational tools that support structure modeling, first-principles computation, validation, and analysis. Its hierarchical architecture organizes each study as an executable directed acyclic graph, coordinates dependent calculations through staged validation, and distills prior outcomes, failures, and recovery strategies into reusable memory. To evaluate these capabilities, we introduce CatBench, an expert-curated benchmark comprising 72 tasks spanning structural optimization, electronic characterization, and reaction modeling. Evaluation on CatBench demonstrates that CatPaw consistently outperforms existing agent frameworks across diverse computational tasks in scientific accuracy and task completion. Two case studies in heterogeneous catalysis further assess CatPaw's ability to address scientific questions concerning defect-induced electron localization and surface reaction mechanisms. Together, these capabilities establish CatPaw as a practical agentic infrastructure for augmenting chemists and accelerating reliable catalyst discovery.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-22T14:02:07Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Situo Zhang</name>
+    </author>
+    <author>
+      <name>Xuanze Lin</name>
+    </author>
+    <author>
+      <name>Lu Chen</name>
+    </author>
+    <author>
+      <name>Xianyang Zhang</name>
+    </author>
+    <author>
+      <name>Zichen Zhu</name>
+    </author>
+    <author>
+      <name>Hanqi Li</name>
+    </author>
+    <author>
+      <name>Bo Chen</name>
+    </author>
+    <author>
+      <name>Xueqing Gong</name>
+    </author>
+    <author>
+      <name>Yuqiang Li</name>
+    </author>
+    <author>
+      <name>Xin Chen</name>
+    </author>
+    <author>
+      <name>Kai Yu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.36100v1</id>
+    <title>Multi-Level Fault Diagnosis for LLM-based Multi-Agent Systems</title>
+    <updated>2026-12-22T01:39:02Z</updated>
+    <link href="https://arxiv.org/abs/2612.36100v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.36100v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>LLM-based multi-agent systems rely on agents and collaboration protocols, but their performance frequently deteriorates during deployment. When failures happen, whether an agent lacks resources, a protocol executes incorrectly, or a handoff fails, locating the root cause is difficult because different faults can produce the same failed outcomes. To solve this problem, we propose a Bayesian framework for diagnosing persistent faults by comparing reference and audit task executions. Instead of only looking at final team outcomes, our approach uses multiple evidence sources: verified member answers, execution conformance, and delivery records. A joint model separates reference reliability from new deterioration at the agent, protocol, and compatibility levels, accounting for the uncertainty in both. The framework combines these estimated performance drops with scope checks and duplicate-signal controls to assign a fault-level diagnosis, and abstains when evidence is insufficient. Experiments with controlled faults in code generation and mathematical reasoning show that our framework achieves higher fault-level accuracy and fewer off-scope alerts than an evidence-matched statistical detector and two LLM-as-a-judge evaluators.</summary>
+    <category term="cs.MA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-22T01:39:02Z</published>
+    <arxiv:comment>Proc. of the 26th International Conference on Autonomous Agents and Multiagent Systems (AAMAS 2027)</arxiv:comment>
+    <arxiv:primary_category term="cs.MA"/>
+    <author>
+      <name>Wenbo Wu</name>
+    </author>
+    <author>
+      <name>Xiaotao Shan</name>
+    </author>
+    <author>
+      <name>Yizhou Ma</name>
+    </author>
+    <author>
+      <name>George Konstantinidis</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.35142v1</id>
+    <title>When Agent Records Cannot Identify an Origin: Observational Equivalence, Evidence Dependency and Evaluative Reporting in Multi-Agent Incident Forensics</title>
+    <updated>2026-12-21T16:29:59Z</updated>
+    <link href="https://arxiv.org/abs/2612.35142v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.35142v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Autonomous multi-agent systems built on large language models delegate tasks, spawn subordinate agents, exchange intermediate claims and propagate compromised states. After an incident, the surviving records may be incomplete, mutually dependent, false, or cryptographically intact without preserving the causal origin of the event. We ask a question that precedes any attribution algorithm: when can the surviving evidence distinguish competing causal histories, and how should a forensic scientist report the result when it cannot? We separate the latent causal history from the processes that generate and derive evidence, treat integrity, provenance, semantic validity and causal identifiability as distinct properties, and distinguish the agent that executed an action, the agent that initiated the causal chain and the party responsible for the system. We define observational equivalence and the resulting candidate set of origins, and show that records derived from a common source add no evidential weight, so likelihood ratios must not be multiplied across copies. Closed-form results for a two-origin model with fallible provenance, an imperfect witness and possibly dependent evidence loss yield two practical consequences: when both channels survive, Bayes-optimal accuracy equals that of the more reliable channel while the likelihood ratio still depends on both, and shared failure of channels lowers attainable accuracy below the value implied by independence. We translate these results into a reporting structure based on propositions, likelihood ratios and an explicit identifiability statement, and into requirements for logging, incident response and procurement. All quantitative results are analytical consequences of stated assumptions, not estimates of operational performance.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.MA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-21T16:29:59Z</published>
+    <arxiv:comment>13 pages, 4 figures. Ancillary file: verification script</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Zeno Geradts</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.33962v1</id>
+    <title>MedDoX: Multi-Agent Experience Learning for Document-Grounded Clinical Reasoning</title>
+    <updated>2026-12-21T04:05:22Z</updated>
+    <link href="https://arxiv.org/abs/2612.33962v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.33962v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Although large language models (LLMs) achieve impressive performance on medical question answering, real-world clinical reasoning requires integrating external documents, yet fine-tuning and snippet-based retrieval methods fail to provide sufficient contextual information. We propose MedDoX, an agentic framework that transforms medical documents into an expandable repository of reasoning experience. Inspired by human medical learning, we view a multi-agent system as a self-evolving experience synthesis engine, to simulate progressive learning from target documents. The resulting structured experiences are evidence-grounded and directly reusable as in-context learning exemplars, enabling plug-and-play adaptation of any foundation model without parameter updates. Experimental results on rare-disease clinical guideline benchmark show consistent improvements across both open-source and commercial models: Qwen3.5-9B achieves a 10.43 pp Top-1 accuracy absolute gain on the subset of RareArena, surpassing GPT-4o by 9.01 pp, while GPT-4o further improved by +16.2% and GPT-5.2 by +7.4% relatively. MedDoX also demonstrated its performance on CMExam and MedQA in evidence-based experiments. These results show that experience learning offers a scalable mechanism for integrating evolving knowledge into LLMs for reliable reasoning.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.MA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-21T04:05:22Z</published>
+    <arxiv:comment>9 pages, 4 figures, 3 tables. AAAI 2027</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Siqing Li</name>
+    </author>
+    <author>
+      <name>Luming Yang</name>
+    </author>
+    <author>
+      <name>Yixia Li</name>
+    </author>
+    <author>
+      <name>Hong-Yu Zhou</name>
+    </author>
+    <author>
+      <name>Guanhua Chen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.32710v1</id>
+    <title>An Anatomy of Agent-Specific Bugs in LLM-Based Multi-Agent Systems</title>
+    <updated>2026-12-20T01:30:05Z</updated>
+    <link href="https://arxiv.org/abs/2612.32710v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.32710v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Multi-agent systems (MAS) built on large language models (LLMs) are increasingly implemented with agentic frameworks. Their failures are hard to localize, and many raise no error at all. Prior studies classify agent framework bugs by root cause and symptom, but none uses the fix to locate where a bug originates in the agent's execution or tests how that origin relates to how the bug manifests. We study 303 fixed agent-specific bugs from six widely used agentic frameworks, each paired with its merged repair, and label each bug along three dimensions: root cause, lifecycle origin, and manifestation. Control- and data-logic faults in the orchestration code form the largest group of root causes. A second class is specific to multi-agent coordination: faulty handoffs and lost shared context. Most defects arise as the agent turns its plan into tool calls and executes the workflow. Where a defect originates is associated with how it manifests: defects at the model-tool boundary raise explicit errors, whereas defects in the agent's output pipeline fail silently. Silent failure is the most common manifestation, which makes detection a key reliability challenge. We release the labeled dataset.</summary>
+    <category term="cs.SE" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.MA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-20T01:30:05Z</published>
+    <arxiv:comment>Accepted to the 34th edition of the IEEE International Conference on Software Analysis, Evolution, and Reengineering (SANER 2027)</arxiv:comment>
+    <arxiv:primary_category term="cs.SE"/>
+    <author>
+      <name>Daniel Liu</name>
+    </author>
+    <author>
+      <name>Krishna Upadhyay</name>
+    </author>
+    <author>
+      <name>A. B. Siddique</name>
+    </author>
+    <author>
+      <name>Umar Farooq</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.30602v1</id>
+    <title>Dormant Agent: Stealthy Cross-Agent Attacks in VLM-Based Multi-Agent Systems via Emotion Steering</title>
+    <updated>2026-12-18T12:11:46Z</updated>
+    <link href="https://arxiv.org/abs/2612.30602v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.30602v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Vision-language-model (VLM)-based multi-agent systems let a user interact with a client-side interface, behind which specialized agents coordinate through inter-agent communication. We show that this convenience comes at a price: an attacker who knows of, or plants, an unmodified downstream agent in the system (without malicious fine-tuning), which we call a Dormant Agent, can cause it to exhibit a prescribed behavior. However, doing so effectively and stealthily faces two challenges. First, the attacker cannot directly construct or modify messages delivered to the Dormant Agent, and controls nothing but the image fed to the client-side interface. Second, even if the upstream agent could be made to relay an activation signal, inter-agent messages are inspected, and explicit triggers or malicious instructions would stand out as anomalies. We therefore seek a signal that travels covertly and reliably, and propose Emotion-Steering Visual Attack, which manipulates only the upstream image to steer the VLM toward a target emotional expression mode, inducing natural and task-consistent messages that carry the covert emotional signal. We further instantiate a Dormant Agent by merely planting a crafted item in its knowledge base. The item lies dormant under ordinary communication and is retrieved only when the incoming message carries the emotional signal, upon which it drives the agent to attacker-specified outputs. Experiments across multiple VLMs and multimodal datasets show attack success rates of up to 67% while maintaining high dormancy on benign inputs. Our results expose an overlooked cross-agent vulnerability and call for defenses that reason about agents in composition, not in isolation.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-18T12:11:46Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Junhui Wang</name>
+    </author>
+    <author>
+      <name>Hangtao Zhang</name>
+    </author>
+    <author>
+      <name>Xianlong Wang</name>
+    </author>
+    <author>
+      <name>Wen Wen</name>
+    </author>
+    <author>
+      <name>Yuwei Li</name>
+    </author>
+    <author>
+      <name>Xinyu Zeng</name>
+    </author>
+    <author>
+      <name>Li Zeng</name>
+    </author>
+    <author>
+      <name>Saiqin Long</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.17761v1</id>
+    <title>Mapless Asynchronous Coordination of Heterogeneous Robot Teams via Multi-Agent Reinforcement Learning</title>
+    <updated>2026-12-10T23:05:36Z</updated>
+    <link href="https://arxiv.org/abs/2612.17761v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.17761v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Deploying heterogeneous multi-agent systems in dynamic, unknown environments poses significant coordination challenges, particularly when global state information is unavailable and communication is intermittent. Traditional map-based and synchronous coordination methods are inherently fragile in these settings, often failing when moving obstacles corrupt occupancy grids or variable task execution times disrupt step-by-step planning. To bridge this gap, we introduce the Memory-augmented Asynchronous Class-based Multi-Agent Transformer (MACMAT) framework, a decentralized architecture for mapless, target-driven navigation of heterogeneous robotic teams via multi-agent reinforcement learning (MARL). To balance sample efficiency with specialized behavior, MACMAT uses a hybrid parameter-sharing paradigm, pairing a shared neural network backbone for state estimation with class-specific action heads for heterogeneous decision-making. Agents achieve asynchronous coordination by learning to select high-level, temporally extended macro-actions (egocentric navigational waypoints) that advance the team objective. Within this framework, we investigate two primary MARL strategies: decentralized training, where agents act as independent learners optimizing local policies, and centralized training, which uses a transformer-based graph attention network to integrate peer state estimates. We also evaluate different memory architectures--Continuous-Time, Discrete-Time, and Mixed-Memory Recurrent Neural Networks (RNNs)--for handling the variable temporal gaps inherent in asynchronous execution. Evaluated in simulated search and rescue missions with severe communication loss, localization failures, and dynamic obstacles, our framework demonstrates high task reliability, temporal efficiency, and zero-shot adaptability to novel environment scales and team compositions.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.MA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-10T23:05:36Z</published>
+    <arxiv:comment>13 pages, 9 figures, 5 tables. Code available at [https://github.com/mylad13/MACMAT](https://github.com/mylad13/MACMAT)</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Milad Farjadnasab</name>
+    </author>
+    <author>
+      <name>Shahin Sirouspour</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.16591v1</id>
+    <title>Jamming in Multi-agent Systems: A Necessary and Sufficient Condition and Minimum Repair</title>
+    <updated>2026-12-10T11:50:23Z</updated>
+    <link href="https://arxiv.org/abs/2612.16591v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.16591v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Consensus is a fundamental prerequisite for coordinated operation in networked multi-agent systems, in which agents rely on local interactions to achieve agreement. Stronger coupling between interacting agents is generally expected to accelerate consensus convergence. In directed multi-agent systems, however, strengthening selected interactions can slow consensus or even drive its convergence rate to zero, a failure mode called jamming. Indiscriminate coupling increases can therefore render coordination unattainable. The key issue is not whether coupling helps but when it becomes counterproductive. In this paper, we establish a necessary and sufficient condition for jamming: a set of strengthened interactions induces jamming if and only if its maximum actual receiver count is insufficient to match the potential receiver count associated with those interactions. Building on this condition, we develop two edge-addition control strategies and constructive algorithms for minimum repair. Numerical simulations confirm our theoretical predictions and, notably, show that strengthening a single interaction can induce jamming in an empirical network, whereas adding one new interaction eliminates it. The proposed condition and repair strategies provide rigorous tools for diagnosing and eliminating jamming, enabling reliable coordination in multi-agent systems.</summary>
+    <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-10T11:50:23Z</published>
+    <arxiv:primary_category term="eess.SY"/>
+    <author>
+      <name>Siyang Jiang</name>
+    </author>
+    <author>
+      <name>Jin Zhou</name>
+    </author>
+    <author>
+      <name>Yiting Wang</name>
+    </author>
+    <author>
+      <name>Jun-an Lu</name>
+    </author>
+    <author>
+      <name>Jinhu Lü</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.10404v1</id>
+    <title>RAIL: Rational- and Human-Anchored Inspection of Cognitive Bias in LLM Multi-Agent Systems</title>
+    <updated>2026-12-07T06:04:58Z</updated>
+    <link href="https://arxiv.org/abs/2612.10404v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.10404v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>LLM-based multi-agent systems (MAS) are increasingly used in open-ended decision-making and simulation tasks, yet final outputs alone do not reveal whether their judgment, updating, negotiation, and action processes are reliable and aligned with application goals. Cognitive bias offers a measurable diagnostic lens for this gap. We introduce RAIL (Rational- and Human-Anchored Inspection for LLM-based multi-agent systems), a framework for diagnosing cognitive bias in MAS. RAIL uses controlled cognitive-bias probes with rational anchors and empirical human references to construct configuration-aware cognitive profiles, performs representation/inference/action (R/I/A) process attribution, tracks interaction trajectories, and translates selected signals into diagnosis-aligned guidance for external validation. Controlled diagnosis shows that cognitive bias in MAS is a system-level phenomenon: MAS assembly reshapes rather than erases backbone tendencies, and memory, communication, and topology can interact. Across three MAS applications, guidance derived from selected diagnostic signals yields application-aligned, content-specific behavioral changes in some settings, showing that RAIL's diagnostic outputs can remain informative beyond controlled probes.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-07T06:04:58Z</published>
+    <arxiv:comment>Accepted to AAAI-27 (Main Technical Track). Extended version with technical appendices. 18 pages, 3 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Yiran Zhao</name>
+    </author>
+    <author>
+      <name>Lu Zhou</name>
+    </author>
+    <author>
+      <name>Ruyi Chen</name>
+    </author>
+    <author>
+      <name>Yufei Chen</name>
+    </author>
+    <author>
+      <name>Xiaogang Xu</name>
+    </author>
+    <author>
+      <name>Jiafei Wu</name>
+    </author>
+    <author>
+      <name>Liming Fang</name>
+    </author>
+    <author>
+      <name>Zhe Liu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.09006v1</id>
+    <title>MorphFlow: Dynamic Test-Time Topology Optimization for Agentic Workflow Orchestration</title>
+    <updated>2026-12-05T16:12:30Z</updated>
+    <link href="https://arxiv.org/abs/2612.09006v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.09006v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Agentic workflow orchestration has emerged as a promising paradigm for improving LLM-based multi-agent systems, yet adapting workflow topology to individual queries remains challenging. Existing workflow search methods commonly optimize reusable structures at the dataset level, while query-adaptive orchestration must balance flexible topology modification with the constraints required for reliable execution. We propose MorphFlow, a reinforcement learning-based framework that treats workflow orchestration as Test-Time Topology Optimization over executable directed acyclic graphs. The key idea is validity-aware graph morphing. Rather than building workflows from scratch, MorphFlow refines existing graphs through typed atomic edit operations, with executability enforced by validity-aware screening and final-candidate selection. A compact masked Dueling-DQN policy is trained offline from execution feedback and paired with a population of high-performing graphs, forming a reusable topology prior. For inference, MorphFlow starts from this prior and performs a small number of graph-editing steps under a task-specific optimization trigger, using execution signals to select the final workflow. MorphFlow achieves 80.64% average performance across five benchmarks, outperforming all compared baselines. Its 3.48 MB trainable editing policy requires no LLM calls during graph rollout and can be reused without retraining across heterogeneous execution backbones, while remaining on the accuracy-inference-cost frontier.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-05T16:12:30Z</published>
+    <arxiv:comment>Accepted to AAAI 2027 (Extended Version). 19 pages, 5 figures, 15 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Liguang Liu</name>
+    </author>
+    <author>
+      <name>Daoyuan Li</name>
+    </author>
+    <author>
+      <name>Jiawen Kang</name>
+    </author>
+    <author>
+      <name>Zuyuan Yang</name>
+    </author>
+    <author>
+      <name>Xiaohuan Li</name>
+    </author>
+    <author>
+      <name>Shengli Xie</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.08834v1</id>
+    <title>QuantCrew: Multi-Agent Replication and Claim Verification in Quantitative Finance</title>
+    <updated>2026-12-05T12:26:30Z</updated>
+    <link href="https://arxiv.org/abs/2612.08834v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.08834v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Empirical claims in data-intensive science frequently weaken under replication, carrying asymmetric costs when false positives misdirect downstream decisions, yet large language model agents prioritize task completion over evidentiary reliability. On time-indexed data, underspecified methods, temporal leakage, omitted domain frictions, and mismatched dataset scopes let error-free scripts yield invalid verdicts. The challenge is particularly exemplified in quantitative finance. In this work, we build QuantCrew, a three-role agentic system with role-specific skills, inter-agent gates, and finance-specific safeguards for auditable paper-to-code replication of published quantitative-finance studies. On QPaperBench, our five-study benchmark spanning online portfolio selection, factor asset pricing, and stock-movement prediction with alternative data, QuantCrew reconstructs primary results, surfaces empirical failures, and withholds unsupported verdicts whenever sample dates, protocols, or data scopes diverge. On Cover's Universal Portfolios, workflow ablations and a single-agent baseline show that reliable replication depends on independent role separation, bidirectional protocol clarification, runtime-feedback repair, explicit safeguards, and sufficient compute and reasoning headroom. Together, these results show that role-separated verification makes AI-assisted empirical research more reliable and auditable, informing the design of multi-agent systems for data-science automation.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-05T12:26:30Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Deying Song</name>
+    </author>
+    <author>
+      <name>Xueying Ding</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.05939v1</id>
+    <title>ESTA-Mem: Compiling Multi-Agent Trajectories into Auditable Memory for High-Resolution Visual Reasoning</title>
+    <updated>2026-12-03T15:42:09Z</updated>
+    <link href="https://arxiv.org/abs/2612.05939v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.05939v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Cognitive science shows that human visual memory binds observations to their sources for reliable decisions. In recent years, multimodal large language models (MLLMs) have approached human visual reasoning ability, but processing high-resolution images remains challenging. Existing agent methods enhance the visual perception ability of MLLMs, and multi-agent systems further improve complex reasoning by splitting tasks and assigning them to specialized roles. However, as multi-agent interactions increase, the shared history grows longer without clear links between visual findings and reasoning conclusions. Inspired by cognitive science, we propose ESTA-Mem, an Event-Sourced, Typed, and Auditable Memory system that integrates interaction history into an evolving task state. Linked structures explicitly bind candidate answers to corresponding observations and verification records, while a memory agent proposes updates. Each agent receives these relations through a view tailored to its role, avoiding repeated reconstruction from mixed histories. This clarifies the current task state and next steps for each agent, making memory an active driver of multi-agent visual reasoning. We test our method on five high-resolution benchmarks. ESTA-Mem improves the baseline by 2.6 and 4.2 percentage points on V$^\star$ and TreeBench, respectively, and outperforms the compared memory methods. Results show that memory organization itself matters, improving visual reasoning without stronger models or longer reasoning.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-03T15:42:09Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Ziwei Yan</name>
+    </author>
+    <author>
+      <name>Yunkai Dang</name>
+    </author>
+    <author>
+      <name>Tianyu Ding</name>
+    </author>
+    <author>
+      <name>Qi Fan</name>
+    </author>
+    <author>
+      <name>Wenbin Li</name>
+    </author>
+    <author>
+      <name>Yang Gao</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.04916v1</id>
+    <title>Shaping collective intelligence through information sharing between self-learning and social learning</title>
+    <updated>2026-12-03T03:37:29Z</updated>
+    <link href="https://arxiv.org/abs/2612.04916v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.04916v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Social learning in multi-agent systems can enhance collective intelligence but may also lead to maladaptive cascades. Existing studies of agents' self-learning strategies, including value shaping (VS), decision biasing (DB), and social feature learning (SFL), typically assume well-mixed populations. However, real-world interactions are highly structured, and information often propagates locally. Here, we compare the performance of these self-learning strategies on square lattices under complete and selective sharing of social information by neighboring decision-makers. Our results show that spatial structure alters the well-mixed baseline by introducing propagation delays and preserving behavioral diversity: propagation delays prevent premature consensus, while spatial heterogeneity enables readaptation after environmental changes. The three strategies exhibit distinct behaviors: VS accumulates positive social reinforcement for the outdated option under complete sharing, leading to lock-in, whereas selective sharing largely eliminates this lock-in; DB maintains adaptability without long-term bias; and SFL tracks reversals reliably but with lower peaks and shallower post-reversal recovery than DB. Notably, the conformity exponent theta has no qualitative effect on any strategy under each sharing regime, as local neighborhoods limit sample sizes, and local consensus leaves little heterogeneity to sample. This observation differs remarkably from that in well-mixed populations. Our work shows how spatial structure and local information sharing jointly affect collective performance, offering insights into collective decision-making in spatially structured populations.</summary>
+    <category term="cs.GT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-03T03:37:29Z</published>
+    <arxiv:comment>38 pages, 28 figures (9 main + 19 supplemental), 5 appendices. Corresponding authors: Te Wu (wute@pku.edu.cn) and Feng Fu (fufeng@gmail.com)</arxiv:comment>
+    <arxiv:primary_category term="cs.GT"/>
+    <author>
+      <name>Xinyu Zhang</name>
+    </author>
+    <author>
+      <name>Te Wu</name>
+    </author>
+    <author>
+      <name>Feng Fu</name>
+    </author>
+  </entry>
+</feed>
+

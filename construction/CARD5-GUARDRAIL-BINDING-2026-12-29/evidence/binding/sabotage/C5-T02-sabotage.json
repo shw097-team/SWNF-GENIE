@@ -1,0 +1,12 @@
+{
+  "approach": "remove clock input at 90-day lapse boundary",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "digest": "sha256:c1713c9fa7382ccd13209d39a9a0a7202506bd1f45a42b9099eb4bf1a274279f",
+  "generated_at_utc": "2026-12-29T13:17:36Z",
+  "guardrail_id": "C5-T02",
+  "kind": "sabotage",
+  "mode_after": "LAPSED",
+  "observed": "error",
+  "ok": true,
+  "schema": "CARD5_ROW_SABOTAGE/1"
+}

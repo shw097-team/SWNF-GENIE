@@ -1,0 +1,65 @@
+{
+  "criteria_pin_matches_restored_code": true,
+  "external_write_rollback_records_ok": true,
+  "extract_verify": {
+    "extra": [],
+    "manifest_digest_ok": true,
+    "mismatched": [],
+    "missing": [],
+    "ok": true
+  },
+  "generated_at_utc": "2026-12-29T16:11:40.990Z",
+  "journal_snapshots": {
+    "journal-snapshot.sqlite": {
+      "append_only_trigger_ok": true,
+      "chain_ok": true,
+      "counts": {
+        "ACTIVATION_DENIED": 24,
+        "DECISION_PENDING": 2,
+        "DISPATCH_DISPATCHED": 1,
+        "DISPATCH_RECONCILED": 1,
+        "DISPATCH_REJECTED": 1,
+        "INDETERMINATE_MARKED": 1,
+        "KILL_SWITCH_ACTIVATED": 1,
+        "MVP_BOARD_CARD_CREATED": 2,
+        "MVP_BOARD_CARD_UPDATED": 3,
+        "MVP_DISPATCH_REQUESTED": 2,
+        "MVP_MODE_ENABLED": 2,
+        "MVP_OWNER_APPROVAL": 2,
+        "MVP_RECONCILED": 1,
+        "MVP_REPLY_RECEIVED": 1,
+        "MVP_SCHEDULE_UPDATED": 1,
+        "MVP_SEAT_STARTED": 1,
+        "MVP_UX_METRICS": 1,
+        "OUTCOME": 1,
+        "SHADOW_WINDOW_OBSERVATION": 14,
+        "SUPERVISION_STARTUP": 6
+      },
+      "exists": true,
+      "ok": true,
+      "seq_count": 68
+    },
+    "real-isolated-dispatch-snapshot.sqlite": {
+      "append_only_trigger_ok": true,
+      "chain_ok": true,
+      "counts": {
+        "DECISION_PENDING": 3,
+        "DISPATCH_DISPATCHED": 2,
+        "DISPATCH_RECONCILED": 1,
+        "DISPATCH_REJECTED": 1,
+        "INDETERMINATE_MARKED": 1,
+        "OUTCOME": 2
+      },
+      "exists": true,
+      "ok": true,
+      "seq_count": 10
+    }
+  },
+  "ok": true,
+  "real_isolated_dispatch_evidence_ok": true,
+  "restore_dir": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK1-DAEMON-SHADOW-2026-12-29\\segment2\\seal\\restore-drill-20261229T161127Z\\restored",
+  "schema": "TRACK1-S2-RESTORE-DRILL/1",
+  "unit_tests_exit_code": 0,
+  "unit_tests_ok": true,
+  "unit_tests_tail": ".......................... [ 10%]\n........................................................................ [ 39%]\n....................................... [ 54%]\n............................................ [ 72%]\n................................................................... [ 99%]\n..                                                                       [100%]\n250 passed, 112 subtests passed in 9.88s\n"
+}

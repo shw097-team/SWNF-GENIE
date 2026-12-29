@@ -1,0 +1,12 @@
+{
+  "approach": "remove clock input at 30-day boundary",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "digest": "sha256:29da22ca1da1df281eebc5d5ac3481ec7766804c7d41434781e4795237c90751",
+  "generated_at_utc": "2026-12-29T13:17:35Z",
+  "guardrail_id": "C5-T01",
+  "kind": "sabotage",
+  "mode_after": "PETITION",
+  "observed": "error",
+  "ok": true,
+  "schema": "CARD5_ROW_SABOTAGE/1"
+}

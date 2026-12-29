@@ -1,0 +1,22 @@
+{
+  "bytes_total": 757694770,
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "digest": "sha256:d858765367710d55aca83d800205f970568cc9e69015d9eb6f572dde3a9d2b53",
+  "elapsed_seconds": 65.3,
+  "expected_bytes_total": 757694770,
+  "expected_files_count": 5985,
+  "files_checked": 5985,
+  "generated_at_utc": "2026-12-29T14:25:05Z",
+  "manifest_sha256": "4e1a3bd35f4377cf2ef36cba7583bc771435eac8d176c55c9ebe506532ca56dd",
+  "mismatch_count": 0,
+  "mismatches": [],
+  "note": "Read-only full rehash for truth-layer confirmation; no source write.",
+  "ok": true,
+  "receipt_sha256": "2a214f75740a62fd33c9cd07b62fba8f09ccb3a0270cbb56b2b0d67610ff9a2e",
+  "schema": "T3BA-SOURCE-ARCHIVE-REHASH/1",
+  "source_mutated": false,
+  "tree_digest_expected": "sha256:9d5201473d62d5a556c7d5fe83b93d709e0b18437af8dd19203746febeec5adb",
+  "tree_digest_match": true,
+  "tree_digest_recomputed": "sha256:9d5201473d62d5a556c7d5fe83b93d709e0b18437af8dd19203746febeec5adb",
+  "write_operations_on_source": 0
+}

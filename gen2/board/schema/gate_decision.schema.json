@@ -1,0 +1,67 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "board/gate_decision/v1",
+  "title": "GateDecision v1",
+  "type": "object",
+  "required": [
+    "gate_id",
+    "gate_version",
+    "board_id",
+    "action_digest",
+    "decision",
+    "decided_by",
+    "decided_at",
+    "nonce",
+    "auth_receipt"
+  ],
+  "properties": {
+    "gate_id": {
+      "type": "string"
+    },
+    "gate_version": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "board_id": {
+      "type": "string"
+    },
+    "action_digest": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "decision": {
+      "enum": [
+        "ACCEPT",
+        "REJECT"
+      ]
+    },
+    "decided_by": {
+      "const": "OWNER_PRINCIPAL"
+    },
+    "decided_at": {
+      "type": "string"
+    },
+    "nonce": {
+      "type": "string",
+      "minLength": 1
+    },
+    "auth_receipt": {
+      "type": "object",
+      "required": [
+        "receipt_type",
+        "trusted_entry"
+      ],
+      "properties": {
+        "receipt_type": {
+          "type": "string"
+        },
+        "trusted_entry": {
+          "type": "string"
+        },
+        "test_only": {
+          "type": "boolean"
+        }
+      }
+    }
+  }
+}

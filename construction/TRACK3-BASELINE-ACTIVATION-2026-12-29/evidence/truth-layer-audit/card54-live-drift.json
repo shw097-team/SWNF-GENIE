@@ -1,0 +1,156 @@
+{
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "digest": "sha256:cfaea3ccaa10d4ff32def57e381eaea7535e4cf74b5d4221b6723bcf74012fa4",
+  "drift_detected": true,
+  "drifted_live_count": 6,
+  "entries": [
+    {
+      "frozen_copy_matches_recorded": true,
+      "frozen_sha256": "b7bbc771852639836cbf706c85aa7922d43c7051c0e62c7ad6cc288cf3c1fb51",
+      "live_bytes": 6911,
+      "live_matches_frozen": false,
+      "live_mtime_utc": "2026-12-29T13:56:19Z",
+      "live_sha256": "8c1a7fac019f1d43bd30dd1c1a0ec9f7809ff9d9b55127e9c6e8a9397a637550",
+      "recorded_sha256": "b7bbc771852639836cbf706c85aa7922d43c7051c0e62c7ad6cc288cf3c1fb51",
+      "relative_path": "AMBP-FULL-ERRATA.md"
+    },
+    {
+      "frozen_copy_matches_recorded": true,
+      "frozen_sha256": "6a32b7f719760442a7745e218fef5c38fa6286012a759f3737626ede03a12d1a",
+      "live_bytes": 9036,
+      "live_matches_frozen": false,
+      "live_mtime_utc": "2026-12-29T14:10:44Z",
+      "live_sha256": "cd2ba78971413657a684508cec198041c81c59834b04bd455864ecb4c10cbbba",
+      "recorded_sha256": "6a32b7f719760442a7745e218fef5c38fa6286012a759f3737626ede03a12d1a",
+      "relative_path": "BASELINE-CLAIM-RECONCILIATION.tsv"
+    },
+    {
+      "frozen_copy_matches_recorded": true,
+      "frozen_sha256": "12cc206d10f7a64346b5071a94840eeb05bab66f64677531e675a78dd999dfdf",
+      "live_bytes": 7949,
+      "live_matches_frozen": true,
+      "live_mtime_utc": "2026-12-29T13:25:56Z",
+      "live_sha256": "12cc206d10f7a64346b5071a94840eeb05bab66f64677531e675a78dd999dfdf",
+      "recorded_sha256": "12cc206d10f7a64346b5071a94840eeb05bab66f64677531e675a78dd999dfdf",
+      "relative_path": "CLAIM-EXTRACTION-SUMMARY.json"
+    },
+    {
+      "frozen_copy_matches_recorded": true,
+      "frozen_sha256": "1f7c62bdd241cf59d02c790a537d981b702bac91b455d9b8462e230a424a2b2c",
+      "live_bytes": 804482,
+      "live_matches_frozen": true,
+      "live_mtime_utc": "2026-12-29T13:25:56Z",
+      "live_sha256": "1f7c62bdd241cf59d02c790a537d981b702bac91b455d9b8462e230a424a2b2c",
+      "recorded_sha256": "1f7c62bdd241cf59d02c790a537d981b702bac91b455d9b8462e230a424a2b2c",
+      "relative_path": "CLAIM-LEDGER.tsv"
+    },
+    {
+      "frozen_copy_matches_recorded": true,
+      "frozen_sha256": "a19e41629832f06e9a439e51ca2850c0673fbfefb1fe1c47e244ebd91504979a",
+      "live_bytes": 6440,
+      "live_matches_frozen": false,
+      "live_mtime_utc": "2026-12-29T13:56:19Z",
+      "live_sha256": "11613e005423c4ae2c6bac76df8ddcc2a06ba4f74a632a1883e589d5f86cfb7e",
+      "recorded_sha256": "a19e41629832f06e9a439e51ca2850c0673fbfefb1fe1c47e244ebd91504979a",
+      "relative_path": "CONFLICT-ADJUDICATION.md"
+    },
+    {
+      "frozen_copy_matches_recorded": true,
+      "frozen_sha256": "469b3fe1fde1f863aeb71a728ef9e7b1df8056bdcdbac35c21753e63a78a38a4",
+      "live_bytes": 3908,
+      "live_matches_frozen": false,
+      "live_mtime_utc": "2026-12-29T13:53:53Z",
+      "live_sha256": "db008270511e2c741cda6db006af49725dea716a10083cca4778f844d7693f26",
+      "recorded_sha256": "469b3fe1fde1f863aeb71a728ef9e7b1df8056bdcdbac35c21753e63a78a38a4",
+      "relative_path": "CONFLICT-ADJUDICATION.tsv"
+    },
+    {
+      "frozen_copy_matches_recorded": true,
+      "frozen_sha256": "6711181ab76f7f1904573d1268bcb6aecc71706a9fbd5580b8cf757ec51c7666",
+      "live_bytes": 2778,
+      "live_matches_frozen": true,
+      "live_mtime_utc": "2026-12-29T13:25:56Z",
+      "live_sha256": "6711181ab76f7f1904573d1268bcb6aecc71706a9fbd5580b8cf757ec51c7666",
+      "recorded_sha256": "6711181ab76f7f1904573d1268bcb6aecc71706a9fbd5580b8cf757ec51c7666",
+      "relative_path": "EXTRACTION-COVERAGE.tsv"
+    },
+    {
+      "frozen_copy_matches_recorded": true,
+      "frozen_sha256": "3739d73d205366ebeb2957d17277dff1f54681e29d79c6de31a14052ed5e2fae",
+      "live_bytes": 1983,
+      "live_matches_frozen": true,
+      "live_mtime_utc": "2026-12-29T13:03:13Z",
+      "live_sha256": "3739d73d205366ebeb2957d17277dff1f54681e29d79c6de31a14052ed5e2fae",
+      "recorded_sha256": "3739d73d205366ebeb2957d17277dff1f54681e29d79c6de31a14052ed5e2fae",
+      "relative_path": "MUSE-APPENDIX-RECONCILIATION.md"
+    },
+    {
+      "frozen_copy_matches_recorded": true,
+      "frozen_sha256": "dc4bc52d687a03955b186b495b44311b2566e802fa6fc875cd8e9f54148ab670",
+      "live_bytes": 47940,
+      "live_matches_frozen": false,
+      "live_mtime_utc": "2026-12-29T13:56:19Z",
+      "live_sha256": "6f96df472a1e6f3a62970711174c1def65782ee2f9f66ddff42784b622dd1240",
+      "recorded_sha256": "dc4bc52d687a03955b186b495b44311b2566e802fa6fc875cd8e9f54148ab670",
+      "relative_path": "NINE-DIM-BASELINE-v1.json"
+    },
+    {
+      "frozen_copy_matches_recorded": true,
+      "frozen_sha256": "ee40c22ed6f0b0bf4b11c48192ad19844d2ea107644e845a97ddb9999eb49646",
+      "live_bytes": 41018,
+      "live_matches_frozen": false,
+      "live_mtime_utc": "2026-12-29T13:56:19Z",
+      "live_sha256": "9c608b08621ba716c3c17639dbca8caea64e8906143a3fd202497964b20ffa3e",
+      "recorded_sha256": "ee40c22ed6f0b0bf4b11c48192ad19844d2ea107644e845a97ddb9999eb49646",
+      "relative_path": "NINE-DIM-BASELINE-v1.md"
+    },
+    {
+      "frozen_copy_matches_recorded": true,
+      "frozen_sha256": "713cb36d81a9121a01f3249376e07e83e70a6d61d88a3b3b420f3399c8037185",
+      "live_bytes": 308,
+      "live_matches_frozen": true,
+      "live_mtime_utc": "2026-12-29T13:25:56Z",
+      "live_sha256": "713cb36d81a9121a01f3249376e07e83e70a6d61d88a3b3b420f3399c8037185",
+      "recorded_sha256": "713cb36d81a9121a01f3249376e07e83e70a6d61d88a3b3b420f3399c8037185",
+      "relative_path": "OLD-MINE-DISPOSITION-SUMMARY.json"
+    },
+    {
+      "frozen_copy_matches_recorded": true,
+      "frozen_sha256": "c2487620f6bbe615b5002b1373c6f188a22112d8b3f337e013e877efea9aa804",
+      "live_bytes": 14273,
+      "live_matches_frozen": true,
+      "live_mtime_utc": "2026-12-29T13:25:56Z",
+      "live_sha256": "c2487620f6bbe615b5002b1373c6f188a22112d8b3f337e013e877efea9aa804",
+      "recorded_sha256": "c2487620f6bbe615b5002b1373c6f188a22112d8b3f337e013e877efea9aa804",
+      "relative_path": "OLD-MINE-DISPOSITION.tsv"
+    },
+    {
+      "frozen_copy_matches_recorded": true,
+      "frozen_sha256": "67ac952321455b7f0085b8a5560bee8feebcf41f691723e4a548d0e3d2c82e5d",
+      "live_bytes": 3237,
+      "live_matches_frozen": true,
+      "live_mtime_utc": "2026-12-29T13:25:56Z",
+      "live_sha256": "67ac952321455b7f0085b8a5560bee8feebcf41f691723e4a548d0e3d2c82e5d",
+      "recorded_sha256": "67ac952321455b7f0085b8a5560bee8feebcf41f691723e4a548d0e3d2c82e5d",
+      "relative_path": "SATURATION-LOG.json"
+    },
+    {
+      "frozen_copy_matches_recorded": true,
+      "frozen_sha256": "217fae2c6fd73ef9f21d77365cc4efafa930c58f78103119c30a45d583cf95ca",
+      "live_bytes": 1223,
+      "live_matches_frozen": true,
+      "live_mtime_utc": "2026-12-29T13:25:56Z",
+      "live_sha256": "217fae2c6fd73ef9f21d77365cc4efafa930c58f78103119c30a45d583cf95ca",
+      "recorded_sha256": "217fae2c6fd73ef9f21d77365cc4efafa930c58f78103119c30a45d583cf95ca",
+      "relative_path": "SATURATION-LOG.md"
+    }
+  ],
+  "entry_count": 14,
+  "frozen_at_utc": "2026-12-29T13:35:26Z",
+  "frozen_copy_matches_recorded": 14,
+  "frozen_snapshot_digest": "sha256:f4c6e2935664dfc420ff20d8b51a47f2b7dd27ee4d530fa8d220e9a22625d4a8",
+  "generated_at_utc": "2026-12-29T14:38:58Z",
+  "live_still_matches_frozen": 8,
+  "note": "Original source drifted during/after freeze; frozen copy remains authoritative and original was read-only. This proves why snapshot freeze was required.",
+  "schema": "T3BA-CARD54-LIVE-DRIFT/1"
+}

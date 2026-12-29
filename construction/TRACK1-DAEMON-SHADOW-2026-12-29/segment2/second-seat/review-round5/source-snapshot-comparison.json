@@ -1,0 +1,17 @@
+{
+  "captured_at_utc": "2026-12-29T14:44:30Z",
+  "before": {
+    "file_count": 1061,
+    "total_bytes": 15278952,
+    "canonical_manifest_digest": "sha256:103c71986de9eea75ba15021b0c5c688850c0e8353eb181516a7200b3ebaf096"
+  },
+  "after": {
+    "file_count": 1061,
+    "total_bytes": 15278952,
+    "canonical_manifest_digest": "sha256:103c71986de9eea75ba15021b0c5c688850c0e8353eb181516a7200b3ebaf096"
+  },
+  "unchanged": true,
+  "added": [],
+  "removed": [],
+  "changed": []
+}

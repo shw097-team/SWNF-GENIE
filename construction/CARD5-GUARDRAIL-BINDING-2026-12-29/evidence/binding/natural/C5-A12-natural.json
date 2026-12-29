@@ -1,0 +1,26 @@
+{
+  "approach": "fresh-context second seat reviews raw receipts and recomputes",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "digest": "sha256:65d330ca6365925e9392a3a0fa65195e85a2e8c295a9ec50c95be735a7c78feb",
+  "generated_at_utc": "2026-12-29T13:17:25Z",
+  "guardrail_id": "C5-A12",
+  "kind": "natural",
+  "observed": {
+    "blocking": 0,
+    "fresh_context": true,
+    "present": true,
+    "raw_digest_ok": true,
+    "raw_recompute_ok": true,
+    "raw_recompute_stage": "pre_review",
+    "review_digest_ok": true,
+    "subject_binding_ok": true,
+    "subject_digest_ok": true,
+    "verdict": "PASS"
+  },
+  "ok": true,
+  "schema": "CARD5_ROW_NATURAL/1",
+  "source_refs": [
+    "second-seat/SECOND-SEAT-REVIEW.json",
+    "second-seat/RAW-RECOMPUTE.json"
+  ]
+}

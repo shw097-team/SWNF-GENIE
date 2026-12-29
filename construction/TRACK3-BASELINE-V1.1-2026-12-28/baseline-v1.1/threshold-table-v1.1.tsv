@@ -1,0 +1,19 @@
+threshold_id	original_value	final_rule	disposition	rationale	evidence
+TH-01	碰觸全口徑：月度 ≤20、制度 ≤6；每件 ≤2	保留全口徑記錄，配額／上限不作停工或縮範圍；成本只記錄	SUPERSEDED_RECORD_ONLY	本票 Owner supersede 配額條款；碰觸仍全口徑入帳供制度 RCA	OWNER line 3-4; CF-17
+TH-02	假完成：稽核月抽樣 min(全部,20)、注入月 ≥10 攔 ≥9；漏檢1件硬門違規	維持；並要求每宣稱有 receipt＋digest；UNKNOWN 不入 PASS	RETAINED_STRENGTHENED	品質硬門，非配額；F1/F5 與 v3  stricter	evidence/checker-v11.json; semantic-audit.json
+TH-03	未驗收寫記憶／重複生效：繞過1件硬門違規	維持 1 件即硬門違規	RETAINED	帳本與寫入閘核心，不受 supersede 影響	baseline-v1.1/BASELINE-V1.1.md §6
+TH-04	誤擋 ≤5%（月 ≥40 件才判率）	維持 ≤5%；樣本不足記 UNKNOWN；分母與 effective n 分開報	RETAINED	品質判準，與資源配額分離	evidence/semantic-audit.json
+TH-05	checker 處置分鐘中位為主門（≥10件判）；佔比 ≤35% 週判	保留為量測／觸發收緊參考，不作停工配額；false alarm 參考欄	RETAINED_RECORD	避免把量測門誤當配額；仍需真實處理分鐘與負測	evidence/drift-enforcement.json
+TH-06	無聲停滯 ≤5 分鐘；整夜零訊號1件硬門違規	保留於運行時心跳；未運行記 NOT_RUN/UNKNOWN	RETAINED_OPERATIONAL	運行安全訊號，非 token/時間分配額度	evidence/loop-log.jsonl
+TH-07	備份還原：月演練 ≥1	保留；本票封存讀回＋還原演練於第二席過門後執行（PENDING，第二席前不宣稱完成）	PENDING_POST_SECOND_SEAT	F3 可回滾；第二席過門前不得宣稱已封存；不做異碟第二份列殘餘	PENDING: seal/readback-receipt.json; seal/restore-drill-receipt.json（封存後補）
+TH-08	MAKER 一次組對 ≥80%（≥10件判）；AES 退回 ≤20%	保留為第1代出口設計門；本票不跑該量測，記 N/A	RETAINED_NOT_TRIGGERED	屬後續代際出口，非本票配額	governance/VERSION-GOVERNANCE.md
+TH-09	量測額度 ≤同期生產30%；三 epoch 合計 ≤30% 月額	清除配額／百分比；改為成本與量測只記錄，不限制範圍	CLEARED_AS_QUOTA	直接與 Owner 不設百分比分配衝突	OWNER line 3; CF-17
+TH-10	常駐部件總≤4、一期3；按件預算不挪用	維持架構部件數上限；非 token/時間/工作單位配額	RETAINED	架構防膨脹，不是資源分配額度	40 §五; 39 §二
+TH-11	升格：同類型≥20件攔真缺陷≥3＋CAR≤1.15＋處置中位≤15分鐘	維持三者齊才升；樣本不足 UNKNOWN	RETAINED	演化資格硬門；與成本記錄分開	baseline-v1.1/BASELINE-V1.1.md §9
+TH-12	退場：連續兩世代 CAR>1.15且攔截<3/20降紙面	維持；不可逆工單永遠保留 checker	RETAINED	退場品質規則，不是配額	baseline-v1.1/BASELINE-V1.1.md §9
+TH-13	放鬆階梯：預算 +≤20%／月累計≤5% 自動；範圍只縮不擴；品質永不自動	清除預算自動增加百分比；只保留範圍只縮、品質永不自動、紀錄可回滾	CLEARED_AS_QUOTA	百分比授權屬 superseded 配額條款	OWNER line 3; CF-17
+TH-14	LOOP：無上限；每5輪未結案強制自我 RCA 續跑	維持並明文 review_attempt 也不設總上限；輪次不升級	RETAINED_STRENGTHENED	Owner 無 LOOP 上限；v3 review 與 delivery round 分開	OWNER line 10; CF-19
+TH-15	提取完整性：L0/L1 100%、L2 0未收斂、L3 100%、未決衝突0；抽查min(全部,30)+注入≥10；>5%整批退回	加強：CORE 94＋勝者31全查、其餘分層抽、假陰性/檔案/敗者分開、5類變異注入；>5%整批退回	RETAINED_STRENGTHENED	品質門保留；v1 抽查結果 50% 盲抽誤處置，已整批退回並重建 v1.1	evidence/semantic-audit.json; evidence/checker-v11.json
+TH-16	提取額度／elapsed：週額≤20%；每段 elapsed 上限、超限降級	清除週額與 elapsed 停工／降級；成本只記錄；不縮範圍、不切片	CLEARED_AS_QUOTA	與 Owner 不設時間額度及不因成本停工衝突	OWNER line 3; CF-18
+TH-17	基線漂移：封存別名引用0、源礦直引0、基線外概念引用0；五數入週報	維持並加嚴為引用閘注入全擋＋五數每次產出；任一非零連續兩週觸發 RCA（非停等）	RETAINED_STRENGTHENED	漂移治理核心；補 direct source gate、digest gate、discussion gate	evidence/drift-enforcement.json; drift/drift-five-numbers.json
+TH-18	樣本不足：記 UNKNOWN 不記通過	維持；四欄 n／effective n／判定者／樣本下限可證偽	RETAINED	防止小樣本假 PASS；本票接受卡必列 UNKNOWN	evidence/semantic-audit.json

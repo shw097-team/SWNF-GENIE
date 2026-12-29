@@ -1,0 +1,12 @@
+{
+  "schema": "SWNF-TRACK3-VERSION/1.1",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "baseline_version": "baseline-v1.1",
+  "version_digest": "sha256:80472a081d961ea1f811ca2cc6c3e2aa1e59f8737e355a82b20b812dbc343a89",
+  "source_version_digest": "v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5",
+  "manifest_sha256": "dcc90b0d2624438b9245ff48e3c693f6bca6550d0d0e27a016f1ed9fc6eadf1a",
+  "owner_acceptance": "PENDING_OWNER",
+  "technical_status": "TECHNICAL_PASS_AWAITING_OWNER_ACCEPTANCE",
+  "second_seat_review": "second-seat/VERDICT.json",
+  "legacy_bytes_modified": false
+}

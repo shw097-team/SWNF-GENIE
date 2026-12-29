@@ -1,0 +1,25 @@
+{
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "details": {
+    "blind_answer": "sha256:1357a2b7b8d6d77cee032c319b12b5703acfe2ae9ffe7615a16dae064e6b137d",
+    "citation_gate": "sha256:38a50aa799f665aaea4f8277d02798f9ae7fa2faa48733ed5c8ba5417a0d7db5",
+    "conflict_round2_deep_review": "sha256:50a4fbcfea62796ab4366f46524307547a15a697b7e082c26692258b6c135817",
+    "consumer_pack": "sha256:8596263b931ec8a3b02ba69cab3b7b27926128c67094092211f075c2138a917e",
+    "drift_five": "sha256:e743e49375db12938b4aa875f115f58b610f10eb83261151f7f362e7b38c80ab",
+    "false_negative_deep_review": "sha256:62b1dc30b9c2de6b146557874dab6ac5f5915eef13fd598ef210719c3fc71b0f"
+  },
+  "digest": "sha256:649c43f19e043be726330c9003e3378de3a8e491c6458733aa0dd8bd2c3e9679",
+  "generated_at_utc": "2026-12-29T13:48:58Z",
+  "overall": "PARTIAL_WITH_TWO_DOWNGRADES",
+  "overall_reason": "Consumer pack, citation gate, drift numbers and S3 cell snapshot reconcile to originals. Mechanical blind answer is downgraded to drill-only. False-negative batch2 is downgraded as tautological self-confirmation. Conflict round2 is downgraded as template-only false green. Real consumer blind test and governance/repair items are added in T3BA-03/05/04.",
+  "schema": "T3BA-ACTIVATION-ITEM-VERDICTS/1",
+  "verdicts": {
+    "blind_answer": "DOWNGRADED_TO_MECHANICAL_DRILL_ONLY",
+    "citation_gate": "VERIFIED_WITH_ONE_MISS_FIXED_LATER",
+    "conflict_round2": "DOWNGRADED_TO_TEMPLATE_ONLY",
+    "consumer_support_pack": "VERIFIED",
+    "drift_five_numbers": "VERIFIED_AS_REPORTED_LIMITED_SCOPE",
+    "false_negative_batch2": "DOWNGRADED_TAUTOLOGICAL_SELF_CONFIRMATION",
+    "s3_track3_cell": "VERIFIED_AS_SNAPSHOT_ONLY_REFRESHED_IN_T3BA_06"
+  }
+}

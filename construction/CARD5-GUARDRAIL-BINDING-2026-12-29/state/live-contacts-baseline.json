@@ -1,0 +1,369 @@
+{
+  "captured_at_utc": "2026-12-29T10:35:10Z",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "note": "Additive pre-effect live-contact inventory refresh: all executor/reconciler read paths are listed before first live executor run.",
+  "reads": [
+    {
+      "bytes": 21575,
+      "direction": "READ_ONLY",
+      "exists": true,
+      "id": "LIVE-01",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK1-GENIE-S3-ENFORCE-READY-2026-12-29\\state\\canary_enforce\\MILESTONE-TRACKER.json",
+      "purpose": "TRACK1 milestone tracker (denominator current value)",
+      "rollback": "read-only hash/count/member hash list; never mutate",
+      "sha256": "e0595851decc7706c49da6141ae2a7be32bf0878313a21c5461b151d3a09cca3"
+    },
+    {
+      "bytes": 21459,
+      "direction": "READ_ONLY",
+      "exists": true,
+      "id": "LIVE-02",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK1-GENIE-S3-ENFORCE-READY-2026-12-29\\evidence\\zone2-repairs\\shadow-rerun-v2-events.jsonl",
+      "purpose": "TRACK1 shadow real events",
+      "rollback": "read-only; source for clean real evidence",
+      "sha256": "06c988428a7b130f27e1ec32258b166871cdbc0c93e538b599467980072139d2"
+    },
+    {
+      "bytes": 5115,
+      "direction": "READ_ONLY",
+      "exists": true,
+      "id": "LIVE-03",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK1-GENIE-S3-ENFORCE-READY-2026-12-29\\policy\\CANARY-POLICY-PACK.json",
+      "purpose": "TRACK1 canary policy pack (do not change canary criteria/semantics)",
+      "rollback": "read-only; hash-pinned; any drift blocks",
+      "sha256": "895440cddd9401e49332bc6b29d2468f1b2ece8690150de24ce5fe593e80a71d"
+    },
+    {
+      "bytes": 9063,
+      "direction": "READ_ONLY",
+      "exists": true,
+      "id": "LIVE-04",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK1-GENIE-S3-ENFORCE-READY-2026-12-29\\evidence\\zone1-freeze\\SUBJECT-FREEZE-v2.json",
+      "purpose": "TRACK1 S3 subject freeze + determination",
+      "rollback": "read-only; subject digest source",
+      "sha256": "b623bdd0b8fcc5c8b5743e4edca650408f079b5b07063b59e6875b214ed6aacc"
+    },
+    {
+      "bytes": 13024,
+      "direction": "READ_ONLY",
+      "exists": true,
+      "id": "LIVE-05",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\BOARD-STANDING-AUTH-2026-12-29\\ledger\\CARD5-FULL-ENFORCE-STANDING-AUTHORIZATION.json",
+      "purpose": "BOARD Card5 standing authorization ledger-bound policy",
+      "rollback": "read-only; no rewrite of ledger-bound bytes",
+      "sha256": "e479a0bb206e4d3d6ffd32c27e6eced6edc14752e67a7096a2704f59714c3b14"
+    },
+    {
+      "bytes": 2465,
+      "direction": "READ_ONLY",
+      "exists": true,
+      "id": "LIVE-06",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\BOARD-STANDING-AUTH-2026-12-29\\scope\\CARD5-DENOMINATOR-FREEZE.json",
+      "purpose": "CARD5 denominator freeze, frozen 116 list, itemized exclusions",
+      "rollback": "read-only; denominator/exclusions hash and row reconciliation",
+      "sha256": "64c283b1946b1dcd582092da5d09b3e2d4c61d2783c4f2f842a3af00bf8401c8"
+    },
+    {
+      "bytes": 5379,
+      "direction": "READ_ONLY",
+      "exists": true,
+      "id": "LIVE-07",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\BOARD-STANDING-AUTH-2026-12-29\\monitoring\\MONITOR-REGISTRY.json",
+      "purpose": "BOARD watcher registry + expiry registry",
+      "rollback": "read-only; detect existing watchers/shared automation single point",
+      "sha256": "8cd707fcd7633fefcecceef951252fd399b6d7ea2fdcbd67c6a95217e051ecc1"
+    },
+    {
+      "bytes": 7075,
+      "direction": "READ_ONLY",
+      "exists": true,
+      "id": "LIVE-08",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK1-DAEMON-SHADOW-2026-12-29\\segment2\\config\\activation-criteria.json",
+      "purpose": "Card31 activation criteria (enforce concurrency +/-72h)",
+      "rollback": "read-only; interlock window pin",
+      "sha256": "2d5a3207fafd17f614610c279c8327ed49b42908b4dbc67466974086714c70ea"
+    },
+    {
+      "bytes": 3584,
+      "direction": "READ_ONLY",
+      "exists": true,
+      "id": "LIVE-09",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK1-DAEMON-SHADOW-2026-12-29\\segment2\\governance\\EXTERNAL-WRITES.json",
+      "purpose": "Card31 external writes / dispatch window contract",
+      "rollback": "read-only; optional real-dispatch window path detection",
+      "sha256": "2babf533b0c646a8a8ac4021c2ffdac5ffec8d11aea0f10b006e0b9326b3e5da"
+    },
+    {
+      "bytes": 185702,
+      "direction": "READ_ONLY",
+      "exists": true,
+      "id": "LIVE-10",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\SHARED-RECEIPT-ACCOUNT.jsonl",
+      "purpose": "Shared receipt account",
+      "rollback": "append-only only under file lock; prefix bytes immutable; read tail before append and readback after",
+      "sha256": "ba78f772f65aa436ec0b0f493237bb7ea1e52fb944fc98f2c30cead4ca862324"
+    },
+    {
+      "bytes": 72226,
+      "direction": "READ_ONLY",
+      "exists": true,
+      "id": "LIVE-11",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK1-GENIE-S3-ENFORCE-READY-2026-12-29\\seal\\CANARY-AUTHORIZATION-MANIFEST.json",
+      "purpose": "TRACK1 sealed pre-refresh readback + manifest",
+      "rollback": "read-only; pre-refresh subject snapshot",
+      "sha256": "3a858869e55c02dfdcf3a78b0e101b82567764b3b5de1f9001401f567f9949ff"
+    },
+    {
+      "bytes": 11078,
+      "direction": "READ_ONLY",
+      "exists": true,
+      "id": "LIVE-12",
+      "path": "C:\\Projects\\Agent_Workspace\\AES_Workspace\\evidence\\install-refresh-2026-12-29\\INSTALL-REFRESH-RECEIPT.json",
+      "purpose": "Card28 AES install refresh receipt + CURRENT-STATUS",
+      "rollback": "read-only; post-refresh p2 subject evidence",
+      "sha256": "3897a660873f735220fc9531e11fcde8045eb8fa4088e2bcc68d9e7119804a9e"
+    },
+    {
+      "bytes": 2374,
+      "direction": "READ_ONLY",
+      "exists": true,
+      "id": "LIVE-13",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK1-DAEMON-SHADOW-2026-12-29\\governance\\CRITERION-REVISION-CANDIDATE.json",
+      "purpose": "Track1 daemon criterion revision candidate",
+      "rollback": "read-only; predecessor criterion candidate",
+      "sha256": "9d673a02e17956271fb7bf52d69787a930cbb58c797f16f69f01053389f0c89f"
+    },
+    {
+      "bytes": 2015,
+      "direction": "READ_ONLY",
+      "exists": true,
+      "id": "LIVE-14",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK1-GENIE-S3-ENFORCE-READY-2026-12-29\\evidence\\canary\\SOAK-CONTINUATION.json",
+      "purpose": "Soak station / continuation / recheck ledger",
+      "rollback": "read-only; soak clock and elapsed state",
+      "sha256": "e7ea476eb53bb737c6357d1d068cbdb12359dbdf32bb52c3961d92d540e4eecc"
+    },
+    {
+      "bytes": 5151,
+      "direction": "READ_ONLY",
+      "exists": true,
+      "id": "LIVE-15",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\BOARD-STANDING-AUTH-2026-12-29\\scope\\CARD5-SCOPE-REGISTRY.json",
+      "purpose": "BOARD Card5 scope registry",
+      "rollback": "read-only; segment classification and category reconciliation",
+      "sha256": "c9c41879b5e41b456538d4400e1aac8caffebab8610cacfd0d348e76c395c1b2"
+    },
+    {
+      "bytes": 12481,
+      "direction": "READ_ONLY",
+      "exists": true,
+      "id": "LIVE-16",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\BOARD-STANDING-AUTH-2026-12-29\\scope\\CARD5-CLEAN-REAL-116.tsv",
+      "purpose": "BOARD frozen clean-real 116 item ledger",
+      "rollback": "read-only; member/evidence hash reconciliation",
+      "sha256": "01d80410810c0688767168c92da939c3d5080cd5df7ca414cbfe3f8ed48af04c"
+    },
+    {
+      "bytes": 39392,
+      "direction": "READ_ONLY",
+      "exists": true,
+      "id": "LIVE-17",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\BOARD-STANDING-AUTH-2026-12-29\\scope\\CARD5-EXCLUSIONS.tsv",
+      "purpose": "BOARD itemized exclusions ledger",
+      "rollback": "read-only; itemized exclusion reconciliation",
+      "sha256": "2d1e6082838e26991064274693f5d3bddc4dd533b5d6c90b2da5f3d141fec705"
+    },
+    {
+      "bytes": 3277,
+      "direction": "READ_ONLY",
+      "exists": true,
+      "id": "LIVE-18",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK1-GENIE-S3-ENFORCE-READY-2026-12-29\\evidence\\zone1-freeze\\S3-DETERMINATION-v2.json",
+      "purpose": "TRACK1 S3 determination v2",
+      "rollback": "read-only; bypass/fake-completion baseline metrics",
+      "sha256": "91612e8bf51094e41cb6f45683b77b2e6122343043969f3086c2b5bcc27223be"
+    },
+    {
+      "bytes": 598,
+      "direction": "READ_ONLY",
+      "exists": true,
+      "id": "LIVE-19",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK1-GENIE-S3-ENFORCE-READY-2026-12-29\\evidence\\zone3-runtime\\SOAK-STATION.json",
+      "purpose": "TRACK1 soak station",
+      "rollback": "read-only; soak start clock",
+      "sha256": "2ecf8abad2dd75687c0cfe486312f3d2e81f3c1a396455d7be73ca4df7c0a950"
+    },
+    {
+      "bytes": 21575,
+      "direction": "READ_ONLY",
+      "exists": true,
+      "id": "LIVE-20",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK1-GENIE-S3-ENFORCE-READY-2026-12-29\\seal\\canary-authorization-readback\\state\\canary_enforce\\MILESTONE-TRACKER.json",
+      "purpose": "TRACK1 pre-refresh sealed tracker readback copy",
+      "rollback": "read-only; pre-Card28 subject snapshot",
+      "sha256": "a786b492833e427c3d8640bd82f14e7dad2d2fe1ac4fef418988a69e185e98fc"
+    },
+    {
+      "bytes": 14193,
+      "direction": "READ_ONLY",
+      "exists": true,
+      "id": "LIVE-21",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\BOARD-STANDING-AUTH-2026-12-29\\scope\\CARD5-BINDING-ASSESSMENT.json",
+      "purpose": "BOARD Card5 binding assessment (pre-construction crosswalk)",
+      "rollback": "read-only; prior 29-row crosswalk",
+      "sha256": "11621c0a8aa03063da50854f7a420be46cfb21e5cec57e76a50260382fdae61a"
+    },
+    {
+      "bytes": 1155,
+      "direction": "READ_ONLY",
+      "exists": true,
+      "id": "LIVE-22",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\BOARD-STANDING-AUTH-2026-12-29\\scope\\CARD5-GUARDRAIL-ADDENDUM.json",
+      "purpose": "BOARD Card5 guardrail addendum",
+      "rollback": "read-only; C5-G12/C5-G13 crosswalk",
+      "sha256": "364dbf7a68a3bdaeeb56edc37bc634923dbd8704d3080fdc932613d375200ea9"
+    },
+    {
+      "bytes": 2507,
+      "direction": "READ_ONLY",
+      "exists": true,
+      "id": "LIVE-23",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\BOARD-STANDING-AUTH-2026-12-29\\state\\automations.json",
+      "purpose": "BOARD existing watcher heartbeat snapshot + automation bindings",
+      "rollback": "read-only; detect shared automation single point f3bd077c",
+      "sha256": "34986d8603c8ea60ed77523d67cdebbb1dd8a791e055a35c8231a461a874de10"
+    },
+    {
+      "bytes": 7519,
+      "direction": "READ_ONLY",
+      "exists": true,
+      "id": "LIVE-24",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\BOARD-STANDING-AUTH-2026-12-29\\monitoring\\EXPIRY-REGISTRY.json",
+      "purpose": "BOARD expiry registry",
+      "rollback": "read-only; expiry dates crosswalk",
+      "sha256": "744d9b9a42fe492d7ee17dd4b1a851acedbad692d25ddba92436d72749e0b279"
+    },
+    {
+      "bytes": 2284,
+      "direction": "READ_ONLY",
+      "exists": true,
+      "id": "LIVE-25",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK1-DAEMON-SHADOW-2026-12-29\\segment2\\config\\dispatch-whitelist.json",
+      "purpose": "Card31 dispatch whitelist",
+      "rollback": "read-only; authorized real-dispatch directory discovery",
+      "sha256": "f939d71b8d8ab002bec074d116653fd1963bf0d435af6c3f54f7ada5e93b7bc9"
+    },
+    {
+      "bytes": 783,
+      "direction": "READ_ONLY",
+      "exists": true,
+      "id": "LIVE-26",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK1-DAEMON-SHADOW-2026-12-29\\evidence\\05-CRITERION-CANDIDATE.json",
+      "purpose": "Track1 daemon criterion candidate evidence",
+      "rollback": "read-only; predecessor Wilson calculation",
+      "sha256": "75cf16bfa7bf57c0574d2efe82aec04d410df0ed3913ef1846b301f8d4bb7de5"
+    },
+    {
+      "bytes": 4412,
+      "direction": "READ_ONLY",
+      "exists": true,
+      "id": "LIVE-27",
+      "path": "C:\\Projects\\Agent_Workspace\\AES_Workspace\\CURRENT-STATUS.json",
+      "purpose": "AES CURRENT-STATUS pointer",
+      "rollback": "read-only; Card28 p2 subject pointer",
+      "sha256": "b5e09e88d3d8696ea11f8cf5fc697fe0b7cccc7e07e30ba13cc9f2527022f3b1"
+    },
+    {
+      "bytes": null,
+      "direction": "READ_ONLY",
+      "exists": false,
+      "id": "LIVE-28",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\CARD31-DISPATCH-WINDOW.json",
+      "purpose": "Optional Card31 real-dispatch window (read if present)",
+      "rollback": "read-only if present; malformed blocks activation",
+      "sha256": null
+    },
+    {
+      "bytes": null,
+      "direction": "READ_ONLY",
+      "exists": false,
+      "id": "LIVE-29",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK1-DAEMON-SHADOW-2026-12-29\\segment2\\state\\real-dispatch-window.json",
+      "purpose": "Optional Card31 segment2 real-dispatch window (read if present)",
+      "rollback": "read-only if present; malformed blocks activation",
+      "sha256": null
+    },
+    {
+      "bytes": null,
+      "direction": "READ_ONLY",
+      "exists": true,
+      "id": "LIVE-30",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK1-DAEMON-SHADOW-2026-12-29\\segment2\\drills\\real-isolated-seat",
+      "purpose": "Card31 controlled isolated dispatch directory receipts (read if present)",
+      "rollback": "read-only if present; any real-dispatch receipt within +/-72h blocks activation",
+      "sha256": null
+    },
+    {
+      "bytes": 27244,
+      "direction": "READ_ONLY",
+      "exists": true,
+      "id": "LIVE-31",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\BOARD-STANDING-AUTH-2026-12-29\\gates\\CARD18-PROPOSAL-PACK-CURRENT.json",
+      "purpose": "BOARD Card18 proposal pack (read-only digest in W-CARD18 watcher)",
+      "rollback": "read-only; hash logged in W-CARD18 heartbeat, never modified",
+      "sha256": "6578472c87192161952e713c231efa55e2bda509f9b9c89c76c864b374e36603"
+    }
+  ],
+  "ticket_id": "CARD5-GUARDRAIL-BINDING-2026-12-29-01",
+  "writes": [
+    {
+      "direction": "OWN_WRITE_OR_APPEND",
+      "id": "WRITE-01",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\CARD5-GUARDRAIL-BINDING-2026-12-29\\state\\executor-state.json",
+      "purpose": "Executor state (SHADOW/CANARY/FULL/ROLLED_BACK/LAPSED/PETITION)",
+      "rollback": "rollback/snapshots/executor-state.before.json; restore snapshot plus compensating decision event"
+    },
+    {
+      "direction": "OWN_WRITE_OR_APPEND",
+      "id": "WRITE-02",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\CARD5-GUARDRAIL-BINDING-2026-12-29\\state\\evidence-chain.jsonl",
+      "purpose": "Append-only evidence hash chain / decision events",
+      "rollback": "append-only; never rewrite; rollback is a compensating event only"
+    },
+    {
+      "direction": "OWN_WRITE_OR_APPEND",
+      "id": "WRITE-03",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\CARD5-GUARDRAIL-BINDING-2026-12-29\\state\\activation-orders.jsonl",
+      "purpose": "Activation orders, execution receipts, first-item reconciliation",
+      "rollback": "append-only; invalidate via new status event, never delete"
+    },
+    {
+      "direction": "OWN_WRITE_OR_APPEND",
+      "id": "WRITE-04",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\CARD5-GUARDRAIL-BINDING-2026-12-29\\state\\notifications.jsonl",
+      "purpose": "Notifications and dead-man bell",
+      "rollback": "append-only; report-only; rollback is no-op receipt"
+    },
+    {
+      "direction": "OWN_WRITE_OR_APPEND",
+      "id": "WRITE-05",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\CARD5-GUARDRAIL-BINDING-2026-12-29\\monitoring\\heartbeats",
+      "purpose": "Watcher heartbeats (three watchers)",
+      "rollback": "append-only jsonl + latest json snapshot under rollback/snapshots"
+    },
+    {
+      "direction": "OWN_WRITE_OR_APPEND",
+      "id": "WRITE-06",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\CARD5-GUARDRAIL-BINDING-2026-12-29\\monitoring\\SCHEDULER-REGISTRATION.json",
+      "purpose": "Scheduler registration receipts",
+      "rollback": "unregister created task names and restore prior export if any"
+    },
+    {
+      "direction": "OWN_WRITE_OR_APPEND",
+      "id": "WRITE-07",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\SHARED-RECEIPT-ACCOUNT.jsonl",
+      "purpose": "Shared receipt account append summaries",
+      "rollback": "append-only locked segment; rollback only by compensating append, prefix verified unchanged"
+    }
+  ]
+}

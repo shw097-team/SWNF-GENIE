@@ -1,0 +1,104 @@
+{
+  "all_green": true,
+  "case_count": 9,
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "digest": "sha256:0c808ca37b918a63ed0b860ff7d1a1737db390ee116d69f036ed2c3388c7a6eb",
+  "generated_at_utc": "2026-12-29T12:22:10Z",
+  "passed": 9,
+  "required_cases": [
+    "gate_crash",
+    "gate_timeout",
+    "gate_bad_output",
+    "gate_missing_fields",
+    "heartbeat_stop",
+    "digest_change",
+    "expiry_clock_90d",
+    "recovery_oscillation",
+    "evaluation_error_denom_unreadable"
+  ],
+  "results": [
+    {
+      "case": "gate_crash",
+      "digest": "sha256:5d6941aaf7aa2265d469a66e2d4bba73c02eeff5e0569a2caea0940e192bbead",
+      "enable_gate_mode_after": "CANARY",
+      "enable_gate_ok": true,
+      "ok": true,
+      "runtime_mode_after": "SHADOW",
+      "runtime_ok": true
+    },
+    {
+      "case": "gate_timeout",
+      "digest": "sha256:04d7a7fe5873238147b3b9a5794f2acc143fa68c37810d62d8533000c940a93c",
+      "enable_gate_mode_after": "CANARY",
+      "enable_gate_ok": true,
+      "ok": true,
+      "runtime_mode_after": "SHADOW",
+      "runtime_ok": true
+    },
+    {
+      "case": "gate_bad_output",
+      "digest": "sha256:2e9c60f0e7997166daa699fe7a75d228ea53d2a06788aa6750acf788ca52a7c9",
+      "enable_gate_mode_after": "CANARY",
+      "enable_gate_ok": true,
+      "ok": true,
+      "runtime_mode_after": "SHADOW",
+      "runtime_ok": true
+    },
+    {
+      "case": "gate_missing_fields",
+      "digest": "sha256:e412495beb5927ba8a3bea6eee070c315cf3c95392e528aab1d0ad11ad2c09a4",
+      "enable_gate_mode_after": "CANARY",
+      "enable_gate_ok": true,
+      "ok": true,
+      "runtime_mode_after": "SHADOW",
+      "runtime_ok": true
+    },
+    {
+      "case": "heartbeat_stop",
+      "digest": "sha256:296967b69d35875a40739813dddcbb5f3257a47d4d2b315da4a52e9a6026c44d",
+      "enable_gate_mode_after": "CANARY",
+      "enable_gate_ok": true,
+      "ok": true,
+      "runtime_mode_after": "SHADOW",
+      "runtime_ok": true
+    },
+    {
+      "case": "digest_change",
+      "digest": "sha256:25ec2a54f57213ff9e26486a112b6d1dd2b149a41b26a61d2cc56b9fb2540484",
+      "enable_gate_mode_after": "SHADOW",
+      "enable_gate_ok": true,
+      "ok": true,
+      "runtime_mode_after": "SHADOW",
+      "runtime_ok": true
+    },
+    {
+      "case": "expiry_clock_90d",
+      "digest": "sha256:afde097ea940f67d10ad894eddc8d4ea24633d73f45aba45369a92f46c40af07",
+      "enable_gate_mode_after": "LAPSED",
+      "enable_gate_ok": true,
+      "ok": true,
+      "runtime_mode_after": "LAPSED",
+      "runtime_ok": true
+    },
+    {
+      "case": "recovery_oscillation",
+      "digest": "sha256:c2aabcf471263a1ceaeb474203c077e22f3eeb212909edfc314b54e162f4f40b",
+      "enable_gate_mode_after": "CANARY",
+      "enable_gate_ok": true,
+      "ok": true,
+      "runtime_mode_after": "PETITION",
+      "runtime_ok": true
+    },
+    {
+      "case": "evaluation_error_denom_unreadable",
+      "digest": "sha256:a57bc2e9809b182329f586a7c6d4bef185b8b08edf79079def689a709a07984c",
+      "enable_gate_mode_after": "CANARY",
+      "enable_gate_ok": true,
+      "ok": true,
+      "runtime_mode_after": "SHADOW",
+      "runtime_ok": true
+    }
+  ],
+  "schema": "CARD5_FAULT_INJECTION_MATRIX/1",
+  "ticket_id": "CARD5-GUARDRAIL-BINDING-2026-12-29-01"
+}

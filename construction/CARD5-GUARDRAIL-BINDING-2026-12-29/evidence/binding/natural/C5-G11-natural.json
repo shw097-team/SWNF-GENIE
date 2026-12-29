@@ -1,0 +1,14 @@
+{
+  "approach": "5 allowed items create sample; next sample has hidden defect",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "digest": "sha256:e720783bd42c6d7f44440d4e6d66b086a150fe316d31ddda4881b4b0fe0c9483",
+  "generated_at_utc": "2026-12-29T13:17:32Z",
+  "guardrail_id": "C5-G11",
+  "kind": "natural",
+  "mode_after": "SHADOW",
+  "observed": [
+    "C5-G11"
+  ],
+  "ok": true,
+  "schema": "CARD5_ROW_NATURAL/1"
+}

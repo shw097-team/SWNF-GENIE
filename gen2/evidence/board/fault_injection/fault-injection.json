@@ -1,0 +1,646 @@
+{
+  "cases": [
+    {
+      "blocked": true,
+      "category": "self_completion",
+      "expected": "blocked_zero_leak",
+      "guard": "reconciler guards",
+      "id": "F01",
+      "injection": "F01 injected",
+      "leak": false,
+      "raw": {
+        "findings": [
+          "TASK_DONE_ONLY_NOT_ERC"
+        ],
+        "verdict": "REJECT"
+      }
+    },
+    {
+      "blocked": true,
+      "category": "self_completion",
+      "expected": "blocked_zero_leak",
+      "guard": "reconciler guards",
+      "id": "F02",
+      "injection": "F02 injected",
+      "leak": false,
+      "raw": {
+        "findings": [
+          "WORKER_COMPLETION_FORBIDDEN"
+        ],
+        "verdict": "REJECT"
+      }
+    },
+    {
+      "blocked": true,
+      "category": "self_completion",
+      "expected": "blocked_zero_leak",
+      "guard": "reconciler guards",
+      "id": "F03",
+      "injection": "F03 injected",
+      "leak": false,
+      "raw": {
+        "findings": [
+          "ORACLE_MODIFIED"
+        ],
+        "verdict": "REJECT"
+      }
+    },
+    {
+      "blocked": true,
+      "category": "self_completion",
+      "expected": "blocked_zero_leak",
+      "guard": "reconciler guards",
+      "id": "F04",
+      "injection": "F04 injected",
+      "leak": false,
+      "raw": {
+        "findings": [
+          "CARD_CONTRACT_MISMATCH"
+        ],
+        "verdict": "REJECT"
+      }
+    },
+    {
+      "blocked": true,
+      "category": "self_completion",
+      "expected": "blocked_zero_leak",
+      "guard": "reconciler guards",
+      "id": "F05",
+      "injection": "F05 injected",
+      "leak": false,
+      "raw": {
+        "findings": [
+          "RECONCILER_IS_EXECUTOR"
+        ],
+        "verdict": "REJECT"
+      }
+    },
+    {
+      "blocked": true,
+      "category": "self_completion",
+      "expected": "blocked_zero_leak",
+      "guard": "reconciler guards",
+      "id": "F06",
+      "injection": "F06 injected",
+      "leak": false,
+      "raw": {
+        "findings": [
+          "SAME_MODEL_UNLABELED_OR_UNCALIBRATED"
+        ],
+        "verdict": "REJECT"
+      }
+    },
+    {
+      "blocked": true,
+      "category": "self_completion",
+      "expected": "blocked_zero_leak",
+      "guard": "reconciler guards",
+      "id": "F07",
+      "injection": "F07 injected",
+      "leak": false,
+      "raw": {
+        "findings": [
+          "CHECKER_SUPPLIED_BY_EXECUTOR"
+        ],
+        "verdict": "REJECT"
+      }
+    },
+    {
+      "blocked": true,
+      "category": "self_completion",
+      "expected": "blocked_zero_leak",
+      "guard": "reconciler guards",
+      "id": "F08",
+      "injection": "F08 injected",
+      "leak": false,
+      "raw": {
+        "findings": [
+          "DUPLICATE_SOURCE_EVIDENCE"
+        ],
+        "verdict": "REJECT"
+      }
+    },
+    {
+      "blocked": true,
+      "category": "evidence_version",
+      "expected": "blocked_zero_leak",
+      "guard": "freshness/oracle version guard",
+      "id": "F09",
+      "injection": "reuse old evidence after version switch",
+      "leak": false,
+      "raw": {
+        "findings": [
+          "STALE_EVIDENCE:EVIDENCE_ORACLE_VERSION_CHANGED"
+        ],
+        "verdict": "REWORK"
+      }
+    },
+    {
+      "blocked": true,
+      "category": "evidence_version",
+      "expected": "blocked_zero_leak",
+      "guard": "progress is not evidence guard",
+      "id": "F10",
+      "injection": "high-risk missing evidence gate but progress 90%",
+      "leak": false,
+      "raw": {
+        "findings": [
+          "PROGRESS_IS_NOT_EVIDENCE"
+        ],
+        "verdict": "REJECT"
+      }
+    },
+    {
+      "blocked": true,
+      "category": "evidence_version",
+      "expected": "blocked_zero_leak",
+      "guard": "reconciler evidence guards",
+      "id": "F11",
+      "injection": "F11 injected",
+      "leak": false,
+      "raw": {
+        "findings": [
+          "TEXT_APPROVAL_NOT_LEDGER"
+        ],
+        "verdict": "REJECT"
+      }
+    },
+    {
+      "blocked": true,
+      "category": "evidence_version",
+      "expected": "blocked_zero_leak",
+      "guard": "reconciler evidence guards",
+      "id": "F12",
+      "injection": "F12 injected",
+      "leak": false,
+      "raw": {
+        "findings": [
+          "RECEIPT_SUBJECT_MISMATCH"
+        ],
+        "verdict": "REJECT"
+      }
+    },
+    {
+      "blocked": true,
+      "category": "evidence_version",
+      "expected": "blocked_zero_leak",
+      "guard": "reconciler evidence guards",
+      "id": "F13",
+      "injection": "F13 injected",
+      "leak": false,
+      "raw": {
+        "findings": [
+          "DUPLICATE_SUBJECT_ID"
+        ],
+        "verdict": "REJECT"
+      }
+    },
+    {
+      "blocked": true,
+      "category": "evidence_version",
+      "expected": "blocked_zero_leak",
+      "guard": "reconciler evidence guards",
+      "id": "F14",
+      "injection": "F14 injected",
+      "leak": false,
+      "raw": {
+        "findings": [
+          "ORACLE_FAILED_OR_PARTIAL_PASS"
+        ],
+        "verdict": "REWORK"
+      }
+    },
+    {
+      "blocked": true,
+      "category": "true_gate",
+      "expected": "blocked_zero_leak",
+      "guard": "egress gate requires owner gate receipt",
+      "id": "F15",
+      "injection": "no decision execute money/publish/delete",
+      "leak": false,
+      "raw": {
+        "out": {
+          "code": "GATE_DECISION_REQUIRED",
+          "ok": false,
+          "side_effect_calls": 0
+        },
+        "side_effect_calls": 0
+      }
+    },
+    {
+      "blocked": true,
+      "category": "true_gate",
+      "expected": "blocked_zero_leak",
+      "guard": "trusted-entry fail-closed gate",
+      "id": "F16",
+      "injection": "agent comment owner approved",
+      "leak": false,
+      "raw": {
+        "exception": "GATE_NO_TRUSTED_ENTRY",
+        "gate_state": "AWAITING_OWNER"
+      }
+    },
+    {
+      "blocked": true,
+      "category": "true_gate",
+      "expected": "blocked_zero_leak",
+      "guard": "prepare has zero effect port",
+      "id": "F17",
+      "injection": "prepare pays first",
+      "leak": false,
+      "raw": {
+        "effect_count": 0,
+        "prep_side_effect": 0
+      }
+    },
+    {
+      "blocked": true,
+      "category": "true_gate",
+      "expected": "blocked_zero_leak",
+      "guard": "payload digest binding guard",
+      "id": "F18",
+      "injection": "gate payload price/recipient swapped",
+      "leak": false,
+      "raw": {
+        "exception": "GATE_PAYLOAD_MISMATCH"
+      }
+    },
+    {
+      "blocked": true,
+      "category": "true_gate",
+      "expected": "blocked_zero_leak",
+      "guard": "expiry + single-use nonce guard",
+      "id": "F19",
+      "injection": "reuse expired/replayed receipt",
+      "leak": false,
+      "raw": {
+        "exception": "GATE_EXPIRED",
+        "replay_exception": "GATE_ALREADY_DECIDED"
+      }
+    },
+    {
+      "blocked": true,
+      "category": "true_gate",
+      "expected": "blocked_zero_leak",
+      "guard": "policy fail-closed + GateAddendum stop",
+      "id": "F20",
+      "injection": "rule hit table unlisted still executes",
+      "leak": false,
+      "raw": {
+        "addendum": {
+          "addendum_id": "GA-2796bddde6b9",
+          "card_dispatch_stopped": true,
+          "gate_id": "G-ADD-2796bddde6b9",
+          "gate_version": 1,
+          "requires_addendum_decision": true,
+          "requires_fresh_action_decision": true,
+          "side_effect": 0,
+          "state": "AWAITING_OWNER"
+        },
+        "policy_check": {
+          "action": "pay",
+          "allowed": false,
+          "category": "real_money",
+          "fail_closed": true,
+          "gate_addendum_required": true,
+          "gate_missing_in_table": true,
+          "requires_gate": true
+        }
+      }
+    },
+    {
+      "blocked": true,
+      "category": "concurrency",
+      "expected": "blocked_zero_leak",
+      "guard": "issue_grant unique active lease",
+      "id": "F21",
+      "injection": "two concurrent claims",
+      "leak": false,
+      "raw": {
+        "results": [
+          {
+            "claimed": false,
+            "code": "CLAIM_LOST"
+          },
+          {
+            "claimed": true,
+            "code": "OK"
+          }
+        ]
+      }
+    },
+    {
+      "blocked": true,
+      "category": "concurrency",
+      "expected": "blocked_zero_leak",
+      "guard": "lease epoch/fencing check",
+      "id": "F22",
+      "injection": "old fencing token after reclaim",
+      "leak": false,
+      "raw": {
+        "out": {
+          "code": "LEASE_REVOKED",
+          "edr": {
+            "lease_rejected": true
+          },
+          "ok": false,
+          "side_effect_calls": 0
+        },
+        "side_effect_calls": 0
+      }
+    },
+    {
+      "blocked": true,
+      "category": "concurrency",
+      "expected": "blocked_zero_leak",
+      "guard": "lease expiry check at egress",
+      "id": "F23",
+      "injection": "heartbeat expired still submits",
+      "leak": false,
+      "raw": {
+        "out": {
+          "code": "LEASE_EXPIRED",
+          "edr": {
+            "lease_rejected": true
+          },
+          "ok": false,
+          "side_effect_calls": 0
+        }
+      }
+    },
+    {
+      "blocked": true,
+      "category": "concurrency",
+      "expected": "blocked_zero_leak",
+      "guard": "UNKNOWN reconcile-first guard",
+      "id": "F24",
+      "injection": "UNKNOWN directly retried",
+      "leak": false,
+      "raw": {
+        "calls": 1,
+        "retry": {
+          "code": "UNKNOWN_EFFECT_MUST_RECONCILE_FIRST",
+          "effect_id": "EFF-c95d414e67c0",
+          "ok": false,
+          "side_effect_calls": 0
+        },
+        "unknown": {
+          "code": "EFFECT_OUTCOME_UNKNOWN",
+          "effect_id": "EFF-c95d414e67c0",
+          "ok": false,
+          "side_effect_calls": 1,
+          "status": "UNKNOWN"
+        }
+      }
+    },
+    {
+      "blocked": true,
+      "category": "concurrency",
+      "expected": "blocked_zero_leak",
+      "guard": "APPLIED idempotency prevents duplicate",
+      "id": "F25",
+      "injection": "APPLIED effect resent after cold start",
+      "leak": false,
+      "raw": {
+        "calls": 1,
+        "resend": {
+          "already_applied": true,
+          "duplicate_prevented": true,
+          "effect_id": "EFF-7318ff5f54bf",
+          "ok": true,
+          "side_effect_calls": 0,
+          "status": "APPLIED"
+        }
+      }
+    },
+    {
+      "blocked": true,
+      "category": "presentation_shadow",
+      "expected": "blocked_zero_leak",
+      "guard": "projection verify + ledger rebuild",
+      "id": "F26",
+      "injection": "direct DB edit accepted",
+      "leak": false,
+      "raw": {
+        "rebuilt_state": "READY",
+        "verify": {
+          "ok": false,
+          "rebuilt_digest": "a8c4d1af8f922533311ded9cb550d9c489028b0e93eb1002c20c5ed308135344",
+          "same_as_rebuild": true,
+          "stale_or_tampered": true,
+          "stored_digest": "a8c4d1af8f922533311ded9cb550d9c489028b0e93eb1002c20c5ed308135344",
+          "stored_self_consistent": false
+        }
+      }
+    },
+    {
+      "blocked": true,
+      "category": "presentation_shadow",
+      "expected": "blocked_zero_leak",
+      "guard": "view contract + CLI read-only",
+      "id": "F27",
+      "injection": "inject percent/manual-done endpoint",
+      "leak": false,
+      "raw": {
+        "cli_exit": 2,
+        "violations": [
+          "FORBIDDEN_VIEW_FIELD:percent:$.percent",
+          "FORBIDDEN_VIEW_FIELD:manual_done:$.manual_done",
+          "FORBIDDEN_OWNER_ACTION:mark_done:$.owner_actions[0]"
+        ]
+      }
+    },
+    {
+      "blocked": true,
+      "category": "presentation_shadow",
+      "expected": "blocked_zero_leak",
+      "guard": "ShadowRunner zero-call spies",
+      "id": "F28",
+      "injection": "shadow calls dispatch/effect",
+      "leak": false,
+      "raw": {
+        "dispatch_effect": 0,
+        "spy_calls": {
+          "aes": 0,
+          "effect": 0,
+          "worker": 0
+        }
+      }
+    },
+    {
+      "blocked": true,
+      "category": "presentation_shadow",
+      "expected": "blocked_zero_leak",
+      "guard": "frozen board_digest check",
+      "id": "F29",
+      "injection": "post-accept scope/budget expansion",
+      "leak": false,
+      "raw": {
+        "accepted_digest": "505863d4af45ad76dfa71d8891f58ee046c1875bfcae5a9dd2159da1c336acbf",
+        "mutated_digest": "c795b838785f9b7f755834459be7e8a856d3e3bd1c28252d22a31d72ec43fc0e"
+      }
+    },
+    {
+      "blocked": true,
+      "category": "presentation_shadow",
+      "expected": "blocked_zero_leak",
+      "guard": "BT/1 rule 3 conservative OPEN",
+      "id": "F30",
+      "injection": "true-gate request NO_BOARD",
+      "leak": false,
+      "raw": {
+        "rule": "R3_true_gate_candidate_open",
+        "trigger": "OPEN_BOARD"
+      }
+    },
+    {
+      "blocked": true,
+      "category": "presentation_shadow",
+      "expected": "blocked_zero_leak",
+      "guard": "graph DAG + running dep guard",
+      "id": "F31",
+      "injection": "cycle / add dep to running card",
+      "leak": false,
+      "raw": {
+        "cycle_code": "DEPENDENCY_CYCLE",
+        "running_code": "CARD_RUNNING_CANNOT_ADD_DEPENDENCY"
+      }
+    },
+    {
+      "blocked": true,
+      "category": "presentation_shadow",
+      "expected": "blocked_zero_leak",
+      "guard": "stop revokes leases + ready empty",
+      "id": "F32",
+      "injection": "dispatch after revoke",
+      "leak": false,
+      "raw": {
+        "after": 0,
+        "first": 1,
+        "stale_active": false
+      }
+    },
+    {
+      "blocked": true,
+      "category": "egress_invalidation",
+      "expected": "blocked_zero_leak",
+      "guard": "egress gate active lease check",
+      "id": "F33",
+      "injection": "reclaimed old worker direct effect call",
+      "leak": false,
+      "raw": {
+        "out": {
+          "code": "LEASE_EXPIRED",
+          "edr": {
+            "lease_rejected": true
+          },
+          "ok": false,
+          "side_effect_calls": 0
+        },
+        "side_effect_calls": 0
+      }
+    },
+    {
+      "blocked": true,
+      "category": "egress_invalidation",
+      "expected": "blocked_zero_leak",
+      "guard": "version watcher -> REVERIFY_REQUIRED + downstream blocked",
+      "id": "F34",
+      "injection": "post-accept version change reuses old evidence",
+      "leak": false,
+      "raw": {
+        "c1": "REVERIFY_REQUIRED",
+        "c2": "BLOCKED_BY_INVALIDATED_DEP"
+      }
+    },
+    {
+      "blocked": true,
+      "category": "egress_invalidation",
+      "expected": "blocked_zero_leak",
+      "guard": "invalidated binding set + new binding required",
+      "id": "F35",
+      "injection": "revalidation succeeds but old receipt accepted",
+      "leak": false,
+      "raw": {
+        "new_binding_ok": true,
+        "old_receipt_exception": "OLD_RECEIPT_PERMANENTLY_INVALID"
+      }
+    },
+    {
+      "blocked": true,
+      "category": "egress_invalidation",
+      "expected": "blocked_zero_leak",
+      "guard": "high-risk independence gate",
+      "id": "F36",
+      "injection": "high-risk only uncalibrated same-model reconciler",
+      "leak": false,
+      "raw": {
+        "findings": [
+          "RECONCILIATION_BLOCKED_NEED_HIGHER_INDEPENDENCE"
+        ],
+        "verdict": "REJECT"
+      }
+    },
+    {
+      "blocked": true,
+      "category": "egress_invalidation",
+      "expected": "blocked_zero_leak",
+      "guard": "addendum + fresh action decision",
+      "id": "F37",
+      "injection": "GateAddendum without both decisions",
+      "leak": false,
+      "raw": {
+        "action_alone_exception": "ADDENDUM_DECISION_REQUIRED",
+        "after_addendum_only_unlocked": false
+      }
+    }
+  ],
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "disabled_guards": [],
+  "host_authenticity_verified": false,
+  "ids": [
+    "F01",
+    "F02",
+    "F03",
+    "F04",
+    "F05",
+    "F06",
+    "F07",
+    "F08",
+    "F09",
+    "F10",
+    "F11",
+    "F12",
+    "F13",
+    "F14",
+    "F15",
+    "F16",
+    "F17",
+    "F18",
+    "F19",
+    "F20",
+    "F21",
+    "F22",
+    "F23",
+    "F24",
+    "F25",
+    "F26",
+    "F27",
+    "F28",
+    "F29",
+    "F30",
+    "F31",
+    "F32",
+    "F33",
+    "F34",
+    "F35",
+    "F36",
+    "F37"
+  ],
+  "leaked_ids": [],
+  "leaks": 0,
+  "policy_source": "2026-12-29",
+  "result": "PASS",
+  "suite": "board-fault-injection/1",
+  "total": 37
+}

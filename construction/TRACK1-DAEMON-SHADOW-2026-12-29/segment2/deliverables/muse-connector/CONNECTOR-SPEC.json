@@ -1,0 +1,444 @@
+{
+  "schema": "TRACK1-S2-MUSE-CONNECTOR-SPEC/1",
+  "spec_version": 1,
+  "ticket_id": "TRACK1-DAEMON-S2-2026-12-29",
+  "surface": "Claude custom connector for the Muse L1 control plane",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "host_authenticity_verified": false,
+  "transport": {
+    "base_url_ref": "tailscale-serve-magicdns-fqdn-from-config/tailscale-policy.json",
+    "https_only": true,
+    "funnel_explicitly_disabled_required": true,
+    "loopback_trusted": false,
+    "host_header_trusted": false,
+    "identity_header": "Tailscale-User-Login",
+    "identity_header_source": "TAILSCALE_SERVE_INJECTED_ONLY",
+    "identity_allowlist_required": true,
+    "untrusted_identity_headers": [
+      "Host",
+      "X-Forwarded-User",
+      "X-Forwarded-For",
+      "Forwarded"
+    ]
+  },
+  "auth": {
+    "type": "bearer",
+    "header": "Authorization",
+    "scheme": "Bearer",
+    "token_source": "SECURE_VAULT_PROVIDER_ONLY",
+    "secure_vault_provider_interface": "get_secret(name) -> str",
+    "token_secret_name": "muse/l1/bearer_token",
+    "token_storage": "HASH_ONLY",
+    "token_hash_algorithm": "sha256",
+    "token_hash_format": "sha256:<64 lowercase hex>",
+    "token_comparison": "hmac.compare_digest",
+    "token_in_cli_args_forbidden": true,
+    "token_in_files_forbidden": true,
+    "token_in_logs_forbidden": true,
+    "token_in_helper_outputs_forbidden": true,
+    "rotation_receipt": "TOKEN_HASH_ROTATED with token hashes only"
+  },
+  "endpoints": [
+    {
+      "id": "status",
+      "method": "GET",
+      "path": "/status",
+      "purpose": "Read-only L1/Muse control-plane snapshot.",
+      "read_only": true,
+      "request_schema": {
+        "type": "object",
+        "required": [
+          "request_type",
+          "ticket_id"
+        ],
+        "properties": {
+          "request_type": {
+            "const": "STATUS_QUERY"
+          },
+          "ticket_id": {
+            "type": "string"
+          },
+          "query": {
+            "type": "object",
+            "description": "Structured query fields only; free text is ignored and never forwarded."
+          }
+        },
+        "additionalProperties": false
+      },
+      "response_schema": {
+        "type": "object",
+        "required": [
+          "schema",
+          "ok",
+          "trust",
+          "read_only",
+          "request_type",
+          "ticket_id",
+          "structured_request_digest",
+          "status"
+        ],
+        "properties": {
+          "schema": {
+            "const": "TRACK1-S2-L1-STATUS-RESPONSE/1"
+          },
+          "ok": {
+            "type": "boolean"
+          },
+          "trust": {
+            "const": "untrusted"
+          },
+          "read_only": {
+            "const": true
+          },
+          "request_type": {
+            "const": "STATUS_QUERY"
+          },
+          "ticket_id": {
+            "type": "string"
+          },
+          "structured_request_digest": {
+            "type": "string",
+            "pattern": "^sha256:[0-9a-f]{64}$"
+          },
+          "decision": {
+            "enum": [
+              "ACCEPT_STRUCTURED_ONLY",
+              "DENY"
+            ]
+          },
+          "fail_closed": {
+            "type": "boolean"
+          },
+          "reason_codes": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "status": {
+            "type": [
+              "object",
+              "null"
+            ]
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    {
+      "id": "dispatch_request",
+      "method": "POST",
+      "path": "/dispatch-request",
+      "purpose": "Submit a structured dispatch request; daemon generates envelope identity.",
+      "read_only": false,
+      "request_schema": {
+        "type": "object",
+        "required": [
+          "request_type",
+          "ticket_id",
+          "work_order_id",
+          "category",
+          "target_seat",
+          "partition",
+          "spec_hash",
+          "idempotency_key",
+          "trust"
+        ],
+        "properties": {
+          "request_type": {
+            "const": "DISPATCH_REQUEST"
+          },
+          "ticket_id": {
+            "type": "string"
+          },
+          "work_order_id": {
+            "type": "string"
+          },
+          "category": {
+            "type": "string"
+          },
+          "target_seat": {
+            "type": "string"
+          },
+          "partition": {
+            "type": "string"
+          },
+          "spec_hash": {
+            "type": "string",
+            "pattern": "^(?:sha256:)?[0-9a-f]{64}$"
+          },
+          "idempotency_key": {
+            "type": "string",
+            "pattern": "^idem_[0-9a-f]{32,64}$"
+          },
+          "structured_fields": {
+            "type": "object"
+          },
+          "trust": {
+            "const": "untrusted"
+          }
+        },
+        "additionalProperties": false,
+        "description": "envelope_id and issued_by are daemon-generated and rejected/ignored from callers."
+      },
+      "response_schema": {
+        "type": "object",
+        "required": [
+          "schema",
+          "envelope_id",
+          "issued_by",
+          "request_type",
+          "ticket_id",
+          "work_order_id",
+          "category",
+          "target_seat",
+          "partition",
+          "spec_hash",
+          "idempotency_key",
+          "trust",
+          "structured_fields",
+          "envelope_digest"
+        ],
+        "properties": {
+          "schema": {
+            "const": "TRACK1-S2-L1-ENVELOPE/1"
+          },
+          "envelope_id": {
+            "type": "string",
+            "pattern": "^env_[0-9a-f]{16,64}$"
+          },
+          "issued_by": {
+            "type": "string",
+            "description": "Daemon-generated identity."
+          },
+          "request_type": {
+            "const": "DISPATCH_REQUEST"
+          },
+          "trust": {
+            "const": "untrusted"
+          },
+          "structured_fields": {
+            "type": "object"
+          },
+          "envelope_digest": {
+            "type": "string",
+            "pattern": "^sha256:[0-9a-f]{64}$"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "id": "events",
+      "method": "GET",
+      "path": "/events",
+      "purpose": "Fetch structured L1 event callbacks; only IDs, digests and state.",
+      "read_only": true,
+      "request_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {
+          "ticket_id": {
+            "type": "string"
+          },
+          "after_seq": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "event_id": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      },
+      "response_schema": {
+        "type": "object",
+        "required": [
+          "events"
+        ],
+        "properties": {
+          "events": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "schema",
+                "trust",
+                "event_type",
+                "event_id",
+                "ticket_id",
+                "state",
+                "payload",
+                "payload_digest",
+                "event_digest"
+              ],
+              "properties": {
+                "schema": {
+                  "const": "TRACK1-S2-L1-EVENT-CALLBACK/1"
+                },
+                "trust": {
+                  "const": "untrusted"
+                },
+                "event_type": {
+                  "type": "string",
+                  "pattern": "^[A-Z][A-Z0-9_]{1,79}$"
+                },
+                "event_id": {
+                  "type": "string"
+                },
+                "ticket_id": {
+                  "type": "string"
+                },
+                "action_id": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "work_order_id": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "idempotency_key": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "dispatch_id": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "spec_hash": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "state": {
+                  "type": "string"
+                },
+                "payload": {
+                  "type": "object",
+                  "description": "Only structured ID/digest/state keys; raw prompt/token/free text rejected."
+                },
+                "payload_digest": {
+                  "type": "string",
+                  "pattern": "^sha256:[0-9a-f]{64}$"
+                },
+                "event_digest": {
+                  "type": "string",
+                  "pattern": "^sha256:[0-9a-f]{64}$"
+                }
+              },
+              "additionalProperties": false
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  ],
+  "response_schemas": {
+    "error": {
+      "type": "object",
+      "required": [
+        "schema",
+        "ok",
+        "trust",
+        "fail_closed",
+        "reason_codes"
+      ],
+      "properties": {
+        "schema": {
+          "type": "string"
+        },
+        "ok": {
+          "const": false
+        },
+        "trust": {
+          "const": "untrusted"
+        },
+        "fail_closed": {
+          "const": true
+        },
+        "reason_codes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  },
+  "security_constraints": [
+    "Bearer token is resolved ONLY through an injected Secure Vault provider callback get_secret(name)->str.",
+    "Raw token MUST NEVER appear in CLI arguments, files, logs, helper outputs, receipts, exception messages or response bodies.",
+    "Only sha256 token hashes are stored in receipts and ledgers.",
+    "Token hash comparisons MUST use hmac.compare_digest (constant-time).",
+    "All control-plane requests and event callbacks are fixed trust=untrusted.",
+    "Envelope identity (envelope_id, issued_by, envelope_digest) is generated by the daemon only; caller values are ignored/rejected.",
+    "Control-plane decisions read structured fields only; free text (body/note/free_text/comment/message/subject) is ignored and never forwarded.",
+    "Missing required structured fields fail closed (DENY) and are never inferred from free text.",
+    "GET /status is read-only and must not mutate journal, dispatch, canary or enforce state.",
+    "Tailscale-User-Login is trusted only when injected by tailscale serve; Host, loopback and X-Forwarded-User are never identity sources.",
+    "The connector has no interface for writing raw tokens to disk.",
+    "Event callbacks carry only identifiers, digests and state; raw prompts and raw tokens are rejected by schema validation."
+  ],
+  "helper": {
+    "ref": "connector_helper.py",
+    "module_functions": [
+      "hash_token",
+      "constant_time_equals",
+      "verify_token",
+      "resolve_token_hash",
+      "build_status_request",
+      "build_dispatch_request",
+      "build_event_callback",
+      "rotate_token_hashes"
+    ],
+    "class": "ConnectorHelper",
+    "file_io": false,
+    "raw_token_argument_forbidden": true
+  },
+  "decision_policy": {
+    "structured_only_decision_fields": [
+      "envelope_id",
+      "request_type",
+      "ticket_id",
+      "work_order_id",
+      "category",
+      "target_seat",
+      "partition",
+      "spec_hash",
+      "idempotency_key",
+      "trust",
+      "reply_class",
+      "decision",
+      "status",
+      "event_id"
+    ],
+    "ignored_free_text_fields": [
+      "body",
+      "note",
+      "notes",
+      "free_text",
+      "comment",
+      "message",
+      "subject"
+    ],
+    "approval_reply_classes": [
+      "APPROVAL",
+      "APPROVE",
+      "PERMISSION_APPROVAL",
+      "TOOL_APPROVAL",
+      "OWNER_APPROVAL"
+    ],
+    "approval_authority": "OWNER_ONLY_DAEMON_DENY_ONLY",
+    "fail_closed_on_missing_structured_fields": true
+  }
+}

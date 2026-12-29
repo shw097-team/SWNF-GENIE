@@ -1,0 +1,203 @@
+{
+  "activation_gate_not_claimed_passed": true,
+  "activation_gate_untouched": true,
+  "board_card_id": "CARD-MVP-002",
+  "board_projection": {
+    "board_card_id": "CARD-MVP-002",
+    "board_update_reason": "SCHEDULE_CLOSE_CARD",
+    "card_status": "DONE",
+    "category": "MVP_CODEX_RESEARCH_DOC",
+    "deliverable_digest": "sha256:15264c9f771ce0cefcc7826637dbd633152790e81f4af1bdaaa592b34c37c88d",
+    "deliverable_paths": [
+      "segment2/mvp/work/MVP-001-DELIVERABLE.md"
+    ],
+    "dispatch_id": "ctx_2de0700b0b3f",
+    "dropped": false,
+    "events": [
+      "MVP_BOARD_CARD_CREATED",
+      "MVP_DISPATCH_REQUESTED",
+      "MVP_OWNER_APPROVAL",
+      "DECISION_PENDING",
+      "DISPATCH_DISPATCHED",
+      "OUTCOME",
+      "MVP_BOARD_CARD_UPDATED",
+      "MVP_SEAT_STARTED",
+      "MVP_REPLY_RECEIVED",
+      "MVP_RECONCILED",
+      "MVP_SCHEDULE_UPDATED",
+      "MVP_BOARD_CARD_UPDATED",
+      "MVP_UX_METRICS"
+    ],
+    "owner_approval_id": "OWNER-APPROVAL-2026-12-29-MVP-002",
+    "owner_approved": true,
+    "owner_approved_at": "2026-12-29T20:05:00+08:00",
+    "reconciled": true,
+    "recovered": false,
+    "reply_status": "COMPLETED",
+    "schedule_action": "CLOSE_CARD",
+    "spec_hash": "sha256:4864959c2e8b596644e1c2d078cd984c648f227cf829f73b9e1fe463416cea01",
+    "work_order_id": "WO-MVP-2026-12-29-002"
+  },
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "deliverable": {
+    "char_count": 1400,
+    "exists": true,
+    "has_seal_line": true,
+    "missing_sections": [],
+    "path": "segment2/mvp/work/MVP-001-DELIVERABLE.md",
+    "sha256": "sha256:15264c9f771ce0cefcc7826637dbd633152790e81f4af1bdaaa592b34c37c88d",
+    "valid": true
+  },
+  "dispatch_id": "ctx_2de0700b0b3f",
+  "generated_at_utc": "2026-12-29T13:49:47.844Z",
+  "host_authenticity_verified": false,
+  "journal_chain_ok": true,
+  "llm_agent_started": true,
+  "mvp_journal_summary": {
+    "board_card_count": 2,
+    "board_projection": {
+      "cards": {
+        "CARD-MVP-001": {
+          "board_card_id": "CARD-MVP-001",
+          "board_update_reason": "ORCA_WORKER_START_REFUSED_NO_ACTIVE_SENDER_TERMINAL",
+          "card_status": "BLOCKED",
+          "category": "MVP_CODEX_RESEARCH_DOC",
+          "dispatch_id": null,
+          "events": [
+            "MVP_BOARD_CARD_CREATED",
+            "MVP_DISPATCH_REQUESTED",
+            "MVP_OWNER_APPROVAL",
+            "DECISION_PENDING",
+            "INDETERMINATE_MARKED",
+            "MVP_BOARD_CARD_UPDATED"
+          ],
+          "owner_approval_id": "OWNER-APPROVAL-2026-12-29-MVP-001",
+          "owner_approved": true,
+          "owner_approved_at": "2026-12-29T20:05:00+08:00",
+          "reply_status": null,
+          "schedule_action": null,
+          "spec_hash": "sha256:4864959c2e8b596644e1c2d078cd984c648f227cf829f73b9e1fe463416cea01",
+          "work_order_id": "WO-MVP-2026-12-29-001"
+        },
+        "CARD-MVP-002": {
+          "board_card_id": "CARD-MVP-002",
+          "board_update_reason": "SCHEDULE_CLOSE_CARD",
+          "card_status": "DONE",
+          "category": "MVP_CODEX_RESEARCH_DOC",
+          "deliverable_digest": "sha256:15264c9f771ce0cefcc7826637dbd633152790e81f4af1bdaaa592b34c37c88d",
+          "deliverable_paths": [
+            "segment2/mvp/work/MVP-001-DELIVERABLE.md"
+          ],
+          "dispatch_id": "ctx_2de0700b0b3f",
+          "dropped": false,
+          "events": [
+            "MVP_BOARD_CARD_CREATED",
+            "MVP_DISPATCH_REQUESTED",
+            "MVP_OWNER_APPROVAL",
+            "DECISION_PENDING",
+            "DISPATCH_DISPATCHED",
+            "OUTCOME",
+            "MVP_BOARD_CARD_UPDATED",
+            "MVP_SEAT_STARTED",
+            "MVP_REPLY_RECEIVED",
+            "MVP_RECONCILED",
+            "MVP_SCHEDULE_UPDATED",
+            "MVP_BOARD_CARD_UPDATED",
+            "MVP_UX_METRICS"
+          ],
+          "owner_approval_id": "OWNER-APPROVAL-2026-12-29-MVP-002",
+          "owner_approved": true,
+          "owner_approved_at": "2026-12-29T20:05:00+08:00",
+          "reconciled": true,
+          "recovered": false,
+          "reply_status": "COMPLETED",
+          "schedule_action": "CLOSE_CARD",
+          "spec_hash": "sha256:4864959c2e8b596644e1c2d078cd984c648f227cf829f73b9e1fe463416cea01",
+          "work_order_id": "WO-MVP-2026-12-29-002"
+        }
+      },
+      "schema": "TRACK1-S2-MVP-BOARD-PROJECTION/1"
+    },
+    "event_counts": {
+      "DECISION_PENDING": 2,
+      "DISPATCH_DISPATCHED": 1,
+      "INDETERMINATE_MARKED": 1,
+      "MVP_BOARD_CARD_CREATED": 2,
+      "MVP_BOARD_CARD_UPDATED": 3,
+      "MVP_DISPATCH_REQUESTED": 2,
+      "MVP_MODE_ENABLED": 1,
+      "MVP_OWNER_APPROVAL": 2,
+      "MVP_RECONCILED": 1,
+      "MVP_REPLY_RECEIVED": 1,
+      "MVP_SCHEDULE_UPDATED": 1,
+      "MVP_SEAT_STARTED": 1,
+      "MVP_UX_METRICS": 1,
+      "OUTCOME": 1
+    },
+    "mvp_event_count": 20,
+    "open_mvp_work_orders": [],
+    "schema": "TRACK1-S2-MVP-JOURNAL-SUMMARY/1"
+  },
+  "ok": true,
+  "orca_run_id": "run_8482ace47609",
+  "orca_task_id": "task_203ed905e444",
+  "owner_approval_id": "OWNER-APPROVAL-2026-12-29-MVP-002",
+  "owner_directive_ref": "OWNER-DIRECTIVE-2026-12-29T20:05-MVP",
+  "phase": "FINISHED",
+  "poll_count": 9,
+  "prohibited_effects": {
+    "aes_cache_modified": false,
+    "approve_downgraded": false,
+    "credential_access": false,
+    "enforce_changed": false,
+    "file_delete": false,
+    "multi_seat_or_parallel": false,
+    "public_push": false,
+    "real_spend_usd": 0,
+    "segment3_takeover": false
+  },
+  "real_spend_usd": 0,
+  "reconciliation": {
+    "dispatch_show_observed": true,
+    "dropped": false,
+    "event_id": "evt_04b9fb6e4d834e10b0305d5fc9a71556",
+    "recovered": false,
+    "redispatch_count": 0,
+    "requery_source": "TASK_LIST_AND_DISPATCH_SHOW",
+    "task_list_observed": true
+  },
+  "reply": {
+    "event_id": "evt_3dbccc363146401c8f183c5c7ba81cb9",
+    "reply_envelope_id": "mvpreply_1c5048f6e47d4c5c90f7fa44191f3cd8",
+    "reply_status": "COMPLETED",
+    "result_code": "MVP_DELIVERABLE_WRITTEN",
+    "seat_completed_at_utc": "2026-12-29T13:49:47.808Z",
+    "seat_started_at_utc": "2026-12-29T13:48:27.512Z"
+  },
+  "schedule": {
+    "action": "CLOSE_CARD",
+    "board_update_event_id": "evt_20f47d91b33346d5b759dae4997bc307",
+    "schedule_event_id": "evt_65162b57a705414b885255028582d718"
+  },
+  "schema": "TRACK1-S2-MVP-FULL-CHAIN/1",
+  "seat_id": "seat_mvp_codex_01",
+  "seat_type": "REAL_MVP_CODEX_SEAT",
+  "separate_denominator_created": false,
+  "ticket_id": "TRACK1-DAEMON-S2-2026-12-29",
+  "ux_event_id": "evt_982fec1d2e4f413998b22e54b1c870db",
+  "ux_metrics": {
+    "dispatch_to_start_latency_seconds": 0.011,
+    "dropped_count": 0,
+    "end_to_end_seconds": 6287.824,
+    "owner_approval_wait_seconds": 6207.501,
+    "reconcile_latency_seconds": 0.012,
+    "redispatch_count": 0,
+    "reply_latency_seconds": 80.296,
+    "schedule_update_latency_seconds": 0.004
+  },
+  "work_order_id": "WO-MVP-2026-12-29-002",
+  "worker_probe": {
+    "task_status": "completed",
+    "worker_state": "succeeded"
+  }
+}

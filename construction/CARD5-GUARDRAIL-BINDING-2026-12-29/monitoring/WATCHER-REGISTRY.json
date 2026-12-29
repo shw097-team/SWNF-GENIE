@@ -1,0 +1,131 @@
+{
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "created_at_utc": "2026-12-29T10:34:22Z",
+  "digest": "sha256:3c7f57bef8b91cd0bc3de100ce3fefc62551b515d1b02491b06cdd93104fd69e",
+  "independent_scheduler_jobs_required": 3,
+  "peer_deadman": {
+    "checks_all_three": true,
+    "max_deadman_heartbeat_age_seconds": 3600,
+    "on_failure": "bell + notification + fail-closed activation block; rollback FULL to SHADOW",
+    "scheduler_task_name": "SWNF-CARD5-W-DEADMAN",
+    "watcher_id": "W-DEADMAN"
+  },
+  "schema": "CARD5_WATCHER_REGISTRY/1",
+  "shared_automation_single_point_disposition": {
+    "card30_jobs_are_distinct": true,
+    "card30_uses_existing_shared_id": false,
+    "disposition": "Card30 does not reuse the BOARD shared automation ID. Its three logical watcher IDs bind to three distinct Windows Scheduled Tasks; W-CARD18 and W-EXPIRY therefore no longer share a single scheduler job in Card30. BOARD ticket artifacts are untouched.",
+    "existing_board_shared_automation_id": "f3bd077c-51ed-4500-b5f9-3f976afbe4b1",
+    "existing_board_watchers_using_it": [
+      "W-CARD18-PROPOSAL-DAILY",
+      "W-EXPIRY-DAILY"
+    ]
+  },
+  "ticket_id": "CARD5-GUARDRAIL-BINDING-2026-12-29-01",
+  "updated_at_utc": "2026-12-29T10:43:48Z",
+  "watchers": [
+    {
+      "cadence": "every 3 hours",
+      "failure_action": "fail-closed: activation blocked; if FULL then auto rollback to SHADOW + bell + receipt",
+      "grace_seconds": 120,
+      "heartbeat_evidence": "monitoring/heartbeats/W-SOAK-C5-3H.jsonl",
+      "heartbeat_latest": "monitoring/heartbeats/W-SOAK-C5-3H.latest.json",
+      "heartbeat_work_evidence_required": [
+        "denominator_current",
+        "denominator_target",
+        "subject_digest",
+        "criterion_digest",
+        "input_snapshot_hash",
+        "checks"
+      ],
+      "max_age_semantics": "3h cadence + 1h tolerance + 120s grace",
+      "max_heartbeat_age_seconds": 14400,
+      "name": "Card30 Soak + Card5 Milestone 3h Watcher",
+      "rrule": "FREQ=HOURLY;INTERVAL=3",
+      "runner": "harness/watcher_runner.py --watcher W-SOAK-C5-3H --trigger-source scheduled --scheduler-task SWNF-CARD5-W-SOAK-C5-3H",
+      "scheduler_binding": {
+        "consecutive_scheduled_tick_count": 5,
+        "first_scheduled_heartbeat_observed": true,
+        "last_run_time": "2026-12-29T10:42:52Z",
+        "last_task_result": 0,
+        "restart_persistence_ok": true,
+        "restart_scope": "WATCHER_PROCESS_RESTART_PER_SCHEDULED_TICK + SCHEDULER_REGISTRATION_READBACK; OS_REBOOT_NOT_PERFORMED",
+        "scheduler": "WINDOWS_TASK_SCHEDULER",
+        "status": "BOUND_WINDOWS_SCHEDULED_TASK",
+        "task_name": "SWNF-CARD5-W-SOAK-C5-3H",
+        "task_xml_sha256": "29450d00ea242838735d3e9c209d7f15ec6734a3f49a562bb34e4341ad80050c"
+      },
+      "scheduler_task_name": "SWNF-CARD5-W-SOAK-C5-3H",
+      "watcher_id": "W-SOAK-C5-3H"
+    },
+    {
+      "cadence": "daily",
+      "failure_action": "fail-closed: activation blocked; proposal/state marked stale; bell + receipt",
+      "grace_seconds": 300,
+      "heartbeat_evidence": "monitoring/heartbeats/W-CARD18-PROPOSAL-DAILY.jsonl",
+      "heartbeat_latest": "monitoring/heartbeats/W-CARD18-PROPOSAL-DAILY.latest.json",
+      "heartbeat_work_evidence_required": [
+        "denominator_current",
+        "subject_digest",
+        "criterion_digest",
+        "card31_interlock",
+        "card18_pack_digest",
+        "checks"
+      ],
+      "max_age_semantics": "24h cadence + 6h tolerance + 300s grace",
+      "max_heartbeat_age_seconds": 108000,
+      "name": "Card30 Card18 Proposal / Card5 State Daily Watcher",
+      "rrule": "FREQ=DAILY;INTERVAL=1",
+      "runner": "harness/watcher_runner.py --watcher W-CARD18-PROPOSAL-DAILY --trigger-source scheduled --scheduler-task SWNF-CARD5-W-CARD18-PROPOSAL-DAILY",
+      "scheduler_binding": {
+        "consecutive_scheduled_tick_count": 4,
+        "first_scheduled_heartbeat_observed": true,
+        "last_run_time": "2026-12-29T10:42:57Z",
+        "last_task_result": 0,
+        "restart_persistence_ok": true,
+        "restart_scope": "WATCHER_PROCESS_RESTART_PER_SCHEDULED_TICK + SCHEDULER_REGISTRATION_READBACK; OS_REBOOT_NOT_PERFORMED",
+        "scheduler": "WINDOWS_TASK_SCHEDULER",
+        "status": "BOUND_WINDOWS_SCHEDULED_TASK",
+        "task_name": "SWNF-CARD5-W-CARD18-PROPOSAL-DAILY",
+        "task_xml_sha256": "6a74e28afb02b4623a60f1f2b554c18e9f487ca605531e1eb34584fa8729fbf8"
+      },
+      "scheduler_task_name": "SWNF-CARD5-W-CARD18-PROPOSAL-DAILY",
+      "watcher_id": "W-CARD18-PROPOSAL-DAILY"
+    },
+    {
+      "cadence": "daily",
+      "failure_action": "fail-closed: due expiry alert + peer heartbeat gap bell + receipt",
+      "grace_seconds": 300,
+      "heartbeat_evidence": "monitoring/heartbeats/W-EXPIRY-DAILY.jsonl",
+      "heartbeat_latest": "monitoring/heartbeats/W-EXPIRY-DAILY.latest.json",
+      "heartbeat_work_evidence_required": [
+        "denominator_current",
+        "subject_digest",
+        "criterion_digest",
+        "expiry_due_flags",
+        "peer_heartbeat_checks",
+        "checks"
+      ],
+      "max_age_semantics": "24h cadence + 6h tolerance + 300s grace",
+      "max_heartbeat_age_seconds": 108000,
+      "name": "Card30 Expiry Registry & Peer Dead-man Daily Watcher",
+      "rrule": "FREQ=DAILY;INTERVAL=1",
+      "runner": "harness/watcher_runner.py --watcher W-EXPIRY-DAILY --trigger-source scheduled --scheduler-task SWNF-CARD5-W-EXPIRY-DAILY",
+      "scheduler_binding": {
+        "consecutive_scheduled_tick_count": 4,
+        "first_scheduled_heartbeat_observed": true,
+        "last_run_time": "2026-12-29T10:43:27Z",
+        "last_task_result": 0,
+        "restart_persistence_ok": true,
+        "restart_scope": "WATCHER_PROCESS_RESTART_PER_SCHEDULED_TICK + SCHEDULER_REGISTRATION_READBACK; OS_REBOOT_NOT_PERFORMED",
+        "scheduler": "WINDOWS_TASK_SCHEDULER",
+        "status": "BOUND_WINDOWS_SCHEDULED_TASK",
+        "task_name": "SWNF-CARD5-W-EXPIRY-DAILY",
+        "task_xml_sha256": "2bb12ff6cd222d4e514d698ced2dee6fb20dfe69aa2647523c83fbbb07d9b4c5"
+      },
+      "scheduler_task_name": "SWNF-CARD5-W-EXPIRY-DAILY",
+      "watcher_id": "W-EXPIRY-DAILY"
+    }
+  ],
+  "writable_root": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\CARD5-GUARDRAIL-BINDING-2026-12-29\\monitoring"
+}

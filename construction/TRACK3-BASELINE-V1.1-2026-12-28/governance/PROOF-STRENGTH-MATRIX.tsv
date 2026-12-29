@@ -1,0 +1,21 @@
+item_id	item	grade	basis	proof_required	evidence
+a	checker 變異鑑別力	S	unknown→S；檢查器/Oracle 本身為 S	5類語意變異逐類注入，全抓；positive/negative controls	evidence/checker-v11.json
+b	分層誤處置率	S	驗收/品質閘為 S	v1 盲抽分層 n/effective n FAIL→整批退回；v1.1 全表 0 違規＋二席複核	evidence/semantic-audit.json
+c	變體殘留抽查	S	概念登記是基線主體；改變規格屬 S	同義/大小寫/符號/中英聚簇；alias 無多目標；殘留抽查	baseline-v1.1/concept-aliases-v1.1.tsv
+d	基線追溯覆蓋	S	基線本體/驗收依據	每收養概念入文；16+5衝突、20格全覆蓋；每主張 C11+locator+digest	baseline-v1.1/traceability-matrix-v1.1.tsv
+e	矛盾掃描＋盲答	S	驗收可用性	矛盾掃描＋新讀者只靠 v1.1 盲答；不足 UNKNOWN	evidence/blind-answer.json
+f	漂移執法注入	S	閘門/分類器本身為 S	direct source/alias/old wording/out-of-baseline/digest/discussion/workorder 注入全擋	evidence/drift-enforcement.json
+g	D 三查＋規則＋定位	S	封存/驗收/證據機制	法位、分母、邊界雜湊；全表規則掃描；定位回歸	evidence/d-selfchecks-v11.json; evidence/locator-regression.json
+h	第二席複核	S	terminal acceptance 前獨立複核	fresh 第二席讀 v1.1 本體與證據，不過不得呈報 Owner	second-seat/SECOND-SEAT-REVIEW.md
+T01	v1 唯讀核實	S	受保護歷史/sealed evidence	pack digest/16檔/pins/源礦全量重算	evidence/v1-integrity.json
+T04	深度分級補提取	M	一般資料轉換/研究；不直接改政策	2,309 正本＋76 near-dup 掃描；定案/被推翻分層	evidence/deep-extraction.json
+T05	概念合併/映射	M	資料轉換；但受 checker/版本治理約束	全 173554 ID 映射；306 有效收養；0 規則違規	evidence/curation-summary.json
+T06	衝突搜尋	M	研究/裁決資料	2,765 同名候選掃描；28 對立詞命中；CF-17..21 入表	evidence/conflict-search.json
+T07	可讀基線 v1.1	M	設計文件；引用 policy/gate 需 S 證據	每主張引用；盲答；追溯 306/306	baseline-v1.1/BASELINE-V1.1.md
+T08	漂移執法面	S	閘門/分類器/validator	注入 101/101 過；五數 0	evidence/drift-enforcement.json
+T09	版本治理	S	policy/standard/schema	不可變、分級、緊急通道、討論稿無位、飛輪接口	governance/VERSION-GOVERNANCE.md
+T10	門檻＋ACL	S	policy/permission/trust boundary	18條裁對；源礦 ACL 落地；封印證據	evidence/source-acl.json
+T11	接口清單	M	跨軌引用規則；發佈邊界另 S	軌一/軌二/S3/飛輪消費者與引用口徑	interfaces/INTERFACE-REGISTER.md
+T12	殘餘＋收據	S	ledger/append-only/residual	R-T3-01/02/04/05 逐筆；共用收據 append	evidence/residual-ledger-v1.1.json
+T13	第二席複核	S	terminal acceptance 控制	fresh read-only 複核；未過不得呈報	second-seat/VERDICT.json
+T14	封存推送/讀回/還原	S	sealed evidence/rollback	本地 bare push＋hash readback＋隔離 restore drill	seal/readback-receipt.json

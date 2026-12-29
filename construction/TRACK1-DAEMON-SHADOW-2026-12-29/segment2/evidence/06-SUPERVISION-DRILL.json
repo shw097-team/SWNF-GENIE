@@ -1,0 +1,537 @@
+{
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "generated_at_utc": "2026-12-29T12:45:15.788Z",
+  "heartbeat_l1_alerting": {
+    "fresh": {
+      "age_seconds": 10.0,
+      "alert": null,
+      "alert_required": false,
+      "daemon_self_report_trusted": false,
+      "detected_by": "L1_SIDE",
+      "heartbeat_path": "C:\\Users\\user\\AppData\\Local\\Temp\\tmpni_bvndw\\heartbeat.json",
+      "heartbeat_ts": "2026-12-29T12:45:15.761859Z",
+      "loopback_trusted": false,
+      "notified": false,
+      "notify_error": null,
+      "observed_daemon_state": "RUNNING",
+      "observed_pid": 99999,
+      "ok": true,
+      "reason": "HEARTBEAT_FRESH_L1_VERIFIED",
+      "schema": "TRACK1-S2-L1-HEARTBEAT-ALERT/1",
+      "self_certification_accepted": false,
+      "stale_after_seconds": 180.0,
+      "state": "HEARTBEAT_FRESH",
+      "ts_utc": "2026-12-29T12:45:15.768Z"
+    },
+    "malformed": {
+      "age_seconds": null,
+      "alert": {
+        "age_seconds": null,
+        "alert": "L1_HEARTBEAT_STALE_OR_MISSING",
+        "daemon_self_report_trusted": false,
+        "detected_by": "L1_SIDE",
+        "heartbeat_path": "C:\\Users\\user\\AppData\\Local\\Temp\\tmpni_bvndw\\heartbeat.json",
+        "loopback_trusted": false,
+        "reason": "HEARTBEAT_MISSING_REQUIRED_FIELDS",
+        "schema": "TRACK1-S2-L1-HEARTBEAT-ALERT/1",
+        "stale_after_seconds": 180.0,
+        "state": "DAEMON_CRASHED_OR_HOST_ASLEEP",
+        "ts_utc": "2026-12-29T12:45:15.788Z"
+      },
+      "alert_required": true,
+      "daemon_self_report_trusted": false,
+      "detail": "pid,state,ts_utc",
+      "detected_by": "L1_SIDE",
+      "heartbeat_path": "C:\\Users\\user\\AppData\\Local\\Temp\\tmpni_bvndw\\heartbeat.json",
+      "heartbeat_ts": null,
+      "loopback_trusted": false,
+      "notified": true,
+      "notify_error": null,
+      "observed_daemon_state": null,
+      "observed_pid": null,
+      "ok": false,
+      "reason": "HEARTBEAT_MISSING_REQUIRED_FIELDS",
+      "schema": "TRACK1-S2-L1-HEARTBEAT-ALERT/1",
+      "self_certification_accepted": false,
+      "stale_after_seconds": 180.0,
+      "state": "DAEMON_CRASHED_OR_HOST_ASLEEP",
+      "ts_utc": "2026-12-29T12:45:15.782Z"
+    },
+    "notify_count": 2,
+    "ok": true,
+    "stale": {
+      "age_seconds": 500.0,
+      "alert": {
+        "age_seconds": 500.0,
+        "alert": "L1_HEARTBEAT_STALE_OR_MISSING",
+        "daemon_self_report_trusted": false,
+        "detected_by": "L1_SIDE",
+        "heartbeat_path": "C:\\Users\\user\\AppData\\Local\\Temp\\tmpni_bvndw\\heartbeat.json",
+        "loopback_trusted": false,
+        "reason": "HEARTBEAT_STALE",
+        "schema": "TRACK1-S2-L1-HEARTBEAT-ALERT/1",
+        "stale_after_seconds": 180.0,
+        "state": "DAEMON_CRASHED_OR_HOST_ASLEEP",
+        "ts_utc": "2026-12-29T12:45:15.778Z"
+      },
+      "alert_required": true,
+      "daemon_self_report_trusted": false,
+      "detected_by": "L1_SIDE",
+      "heartbeat_path": "C:\\Users\\user\\AppData\\Local\\Temp\\tmpni_bvndw\\heartbeat.json",
+      "heartbeat_ts": "2026-12-29T12:45:15.761859Z",
+      "loopback_trusted": false,
+      "notified": true,
+      "notify_error": null,
+      "observed_daemon_state": "RUNNING",
+      "observed_pid": 99999,
+      "ok": false,
+      "reason": "HEARTBEAT_STALE",
+      "schema": "TRACK1-S2-L1-HEARTBEAT-ALERT/1",
+      "self_certification_accepted": false,
+      "stale_after_seconds": 180.0,
+      "state": "DAEMON_CRASHED_OR_HOST_ASLEEP",
+      "ts_utc": "2026-12-29T12:45:15.777Z"
+    }
+  },
+  "host_authenticity_verified": false,
+  "journal_archive_only": {
+    "archive_result": {
+      "archive_digest": "sha256:55aa248e189e8dab0cebf7380386e7daeae5689c36761589298c307e81862ef1",
+      "archive_json_path": "C:\\Users\\user\\AppData\\Local\\Temp\\tmppx1gcnbf\\archives\\startup-drill-archive.json",
+      "archive_jsonl_path": "C:\\Users\\user\\AppData\\Local\\Temp\\tmppx1gcnbf\\archives\\startup-drill-archive.jsonl",
+      "archive_only": true,
+      "chain_ok_after": true,
+      "chain_ok_before": true,
+      "checks": {
+        "archive_readback_verified": true,
+        "chain_ok_before": true,
+        "journal_non_empty": true,
+        "journal_readable": true,
+        "journal_unchanged_seq_count_and_tail": true,
+        "replay_count_matches_events": true,
+        "rows_digest_chain_ok": true
+      },
+      "counts": {
+        "DECISION_PENDING": 1,
+        "INDETERMINATE_MARKED": 1,
+        "SUPERVISION_STARTUP": 1
+      },
+      "delete_performed": false,
+      "digest": "sha256:55aa248e189e8dab0cebf7380386e7daeae5689c36761589298c307e81862ef1",
+      "errors": [],
+      "events_digest": "sha256:bd642ebd8d51768c1be06a4a13a9b152603e26e446ae1c87b13fd45484d0f4fb",
+      "first_hash": "76e66804b5d893f72ad620ab561676a6e34e24a95798fd1bf85a7aa5d4ec652c",
+      "journal_seq_count_after": 3,
+      "journal_seq_count_before": 3,
+      "last_hash": "250dddbb579a10403ee7691530d599b944e8f32935871036abd8395612080fef",
+      "ok": true,
+      "seq_count": 3,
+      "seq_first": 1,
+      "seq_last": 3,
+      "seq_range": {
+        "first": 1,
+        "last": 3
+      },
+      "update_performed": false,
+      "verification": {
+        "archive_digest": "sha256:55aa248e189e8dab0cebf7380386e7daeae5689c36761589298c307e81862ef1",
+        "checks": {
+          "archive_digest_matches": true,
+          "archive_readable": true,
+          "archived_digest_chain_ok": true,
+          "events_digest_matches": true,
+          "first_hash_matches": true,
+          "last_hash_matches": true,
+          "manifest_is_object": true,
+          "seq_count_matches": true
+        },
+        "errors": [],
+        "events_digest": "sha256:bd642ebd8d51768c1be06a4a13a9b152603e26e446ae1c87b13fd45484d0f4fb",
+        "ok": true,
+        "seq_count": 3
+      }
+    },
+    "archive_verify": {
+      "archive_digest": "sha256:55aa248e189e8dab0cebf7380386e7daeae5689c36761589298c307e81862ef1",
+      "checks": {
+        "archive_digest_matches": true,
+        "archive_readable": true,
+        "archived_digest_chain_ok": true,
+        "events_digest_matches": true,
+        "first_hash_matches": true,
+        "last_hash_matches": true,
+        "manifest_is_object": true,
+        "seq_count_matches": true
+      },
+      "errors": [],
+      "events_digest": "sha256:bd642ebd8d51768c1be06a4a13a9b152603e26e446ae1c87b13fd45484d0f4fb",
+      "ok": true,
+      "seq_count": 3
+    },
+    "delete_performed": false,
+    "ok": true,
+    "seq_count_unchanged": true,
+    "update_performed": false
+  },
+  "ok": true,
+  "orca_update_fail_closed_selfcheck": {
+    "flags_summary": {
+      "deny_prompt": {
+        "flags": [
+          "--dispatch",
+          "--environment",
+          "--from",
+          "--full",
+          "--help",
+          "--include-wsl",
+          "--json",
+          "--pairing-code",
+          "--prompt",
+          "--reason",
+          "--retry-request"
+        ],
+        "flags_count": 11,
+        "ok": true,
+        "present": true,
+        "usage_digest": "sha256:aeccbf733d11c37f1420209bba6597f9a76364ef7f82ffdb71b466d91f78fda7",
+        "usage_excerpt": "Usage: orca orchestration deny --dispatch <dispatch_id> --prompt <approval_id> --reason <text> [--from <handle>] [--retry-request <id>] [--json] [--full]",
+        "usage_present": true
+      },
+      "dispatch": {
+        "flags": [
+          "--dry-run",
+          "--environment",
+          "--from",
+          "--full",
+          "--help",
+          "--include-wsl",
+          "--inject",
+          "--json",
+          "--pairing-code",
+          "--retry-request",
+          "--return-preamble",
+          "--run",
+          "--task",
+          "--to"
+        ],
+        "flags_count": 14,
+        "ok": true,
+        "present": true,
+        "usage_digest": "sha256:70db70ef8998b1c6419ea8811f506f7f86933a7240a51f75b9a1165974836c21",
+        "usage_excerpt": "Usage: orca orchestration dispatch --task <task_id> --to <handle> [--from <handle>] [--run <run_id>] [--inject] [--dry-run] [--return-preamble] [--retry-request <id>] [--json] [--full]",
+        "usage_present": true
+      },
+      "reply": {
+        "flags": [
+          "--body",
+          "--body-file",
+          "--environment",
+          "--from",
+          "--full",
+          "--help",
+          "--id",
+          "--include-wsl",
+          "--json",
+          "--note",
+          "--note-file",
+          "--on",
+          "--pairing-code",
+          "--question",
+          "--retry-request",
+          "--run",
+          "--subject"
+        ],
+        "flags_count": 17,
+        "ok": true,
+        "present": true,
+        "usage_digest": "sha256:d74216faeaa57f6d74f181d1608323748180e35cd9f6219e591cd6f2be775ad3",
+        "usage_excerpt": "Usage: orca orchestration reply --id <msg_id> (--body <text> | --body-file <path|->) [--run <run_id>] [--from <handle>] [--retry-request <id>] [--json] [--full]",
+        "usage_present": true
+      },
+      "status": {
+        "flags": [
+          "--environment",
+          "--help",
+          "--include-wsl",
+          "--json",
+          "--pairing-code"
+        ],
+        "flags_count": 5,
+        "ok": true,
+        "present": true,
+        "usage_digest": "sha256:2a4fa07bf00a6690dfc5aa5eefe6aa374d3321c78d2114ff41c77478fd5c6908",
+        "usage_excerpt": "Usage: orca status [--json]",
+        "usage_present": true
+      },
+      "stop": {
+        "flags": [
+          "--dispatch",
+          "--environment",
+          "--full",
+          "--help",
+          "--include-wsl",
+          "--json",
+          "--keep-open",
+          "--pairing-code",
+          "--retry-request",
+          "--terminal"
+        ],
+        "flags_count": 10,
+        "ok": true,
+        "present": true,
+        "usage_digest": "sha256:a13117a594dedb2b65f9c1eace7e2aa3c83fb4d6b91c7d6c87d1cd97435c607a",
+        "usage_excerpt": "Usage: orca orchestration worker-stop --dispatch <dispatch_id> [--retry-request <id>] [--json] [--full]",
+        "usage_present": true
+      },
+      "wait_events": {
+        "flags": [
+          "--brief",
+          "--cursor",
+          "--environment",
+          "--from",
+          "--full",
+          "--help",
+          "--include-remote",
+          "--include-wsl",
+          "--json",
+          "--keep-open",
+          "--limit",
+          "--on",
+          "--pairing-code",
+          "--pending-questions",
+          "--ready",
+          "--run",
+          "--status",
+          "--terminal",
+          "--terminal-state"
+        ],
+        "flags_count": 19,
+        "mapped_commands": [
+          "task-list",
+          "worker-list",
+          "inbox"
+        ],
+        "ok": true,
+        "present": true,
+        "read_only": true,
+        "read_only_mapping_ok": true,
+        "usage_digest": "sha256:54b5d4f1e1b6d6155612abe6d14116bf61d12c69806efe7fd5068228b1661731",
+        "usage_excerpt": "Usage: orca orchestration task-list [--status <status>] [--ready] [--brief] [--run <run_id>] [--from <handle>] [--json] [--full]",
+        "usage_present": true
+      }
+    },
+    "guide_sha256": "sha256:cf0dcb49e03b5943f71d444b980a53a128374b2b25d4472092b8e473bc8b83be",
+    "mutation_commands_executed": false,
+    "never_guess_flags": true,
+    "observed_version": "1.4.324",
+    "ok": true,
+    "pinned_version": "1.4.324",
+    "refusal_code": null
+  },
+  "schema": "TRACK1-S2-SUPERVISION-DRILL/1",
+  "service_shape": {
+    "note": "WinSW XML/recovery shape verified. Real SCM service registration requires an elevated administrator step and is listed as an external-write Owner action; not falsely claimed registered.",
+    "nssm_forbidden": true,
+    "ok": true,
+    "recovery_delays_ms": [
+      5000,
+      15000,
+      30000
+    ],
+    "reset_failure_seconds": 86400,
+    "scm_probe": {
+      "detail": "SERVICE_DOES_NOT_EXIST",
+      "exit_code": 1060,
+      "mutation_performed": false,
+      "output_digest": "sha256:f913c4abc06f4007666c550f8e14ac1f732b23cae6ac67ce3df3f852376e7356",
+      "output_excerpt": "[SC] EnumQueryServicesStatus:OpenService FAILED 1060:\n\nThe specified service does not exist as an installed service.",
+      "owner_action_required": true,
+      "probe_command": [
+        "sc.exe",
+        "query",
+        "AES-Track1-CourierDaemon-S2"
+      ],
+      "probed_at": "2026-12-29T12:45:14.851Z",
+      "reason": "ACCESS_DENIED_OR_NOT_REGISTERED",
+      "registered": false,
+      "sc_exe": "sc.exe",
+      "schema": "TRACK1-S2-SCM-PROBE/1",
+      "service_id": "AES-Track1-CourierDaemon-S2"
+    },
+    "scm_registration_owner_action_required": true,
+    "scm_registration_performed": false,
+    "shape_selftest": {
+      "checks": {
+        "nssm_absent": true,
+        "recovery_config_ok": true,
+        "startup_sequence_ok": true,
+        "wrapper_winsw": true,
+        "xml_validation_ok": true
+      },
+      "errors": [],
+      "nssm_used": false,
+      "ok": true,
+      "recovery": {
+        "checks": {
+          "nssm_forbidden": true,
+          "recovery_action_on_non_crash_failure": true,
+          "recovery_actions_well_formed": true,
+          "reset_failure_86400_seconds": true,
+          "restart_delays_5_15_30_seconds": true,
+          "start_mode_automatic": true,
+          "stop_timeout_20_seconds": true,
+          "wrapper_winsw": true
+        },
+        "delays_ms": [
+          5000,
+          15000,
+          30000
+        ],
+        "errors": [],
+        "ok": true,
+        "recovery_action_on_non_crash_failure": true,
+        "reset_failure_time_seconds": 86400
+      },
+      "registered_claim": false,
+      "scm_probe_required_for_registration": true,
+      "service_id": "AES-Track1-CourierDaemon-S2",
+      "startup_sequence": {
+        "checks": {
+          "accept_orders_last": true,
+          "indeterminate_before_reconcile": true,
+          "lock_acquired_first": true,
+          "reconcile_before_selfcheck": true,
+          "selfcheck_before_accept": true,
+          "singleton_lock_path_present": true,
+          "startup_sequence_exact": true,
+          "startup_sequence_is_list": true
+        },
+        "errors": [],
+        "ok": true
+      },
+      "validation": {
+        "checks": {
+          "arguments": true,
+          "description": true,
+          "display_name": true,
+          "env_parameters_present": true,
+          "env_pythonpath_present": true,
+          "env_singleton_lock_matches_config": true,
+          "env_ticket_id_matches_config": true,
+          "executable": true,
+          "log_keep_files": true,
+          "log_roll_by_size": true,
+          "log_size_threshold": true,
+          "no_nssm_in_xml": true,
+          "no_unresolved_placeholders": true,
+          "non_crash_failure_recovery": true,
+          "nssm_forbidden_in_config": true,
+          "recovery_actions_all_restart": true,
+          "recovery_actions_match_all": true,
+          "recovery_delays_are_5_15_30_seconds": true,
+          "reset_failure_86400sec": true,
+          "root_is_service": true,
+          "service_id": true,
+          "start_mode_automatic": true,
+          "stop_timeout_20sec": true,
+          "working_directory": true,
+          "wrapper_is_winsw": true,
+          "xml_parse": true
+        },
+        "errors": [],
+        "ok": true,
+        "recovery_actions": [
+          {
+            "action": "restart",
+            "delay": "5sec"
+          },
+          {
+            "action": "restart",
+            "delay": "15sec"
+          },
+          {
+            "action": "restart",
+            "delay": "30sec"
+          }
+        ],
+        "service_id": "AES-Track1-CourierDaemon-S2",
+        "xml_digest": "sha256:16450142f38f3fafca832f81750ab47e51bf53222d81cf38827f4ad1639519ea"
+      },
+      "wrapper": "WINSW",
+      "xml_digest": "sha256:16450142f38f3fafca832f81750ab47e51bf53222d81cf38827f4ad1639519ea"
+    },
+    "wrapper_choice": "WINSW",
+    "xml_matches_builder": true,
+    "xml_ok": true,
+    "xml_path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK1-DAEMON-SHADOW-2026-12-29\\segment2\\deliverables\\winsw\\AES-Track1-CourierDaemon-S2.xml"
+  },
+  "singleton_and_startup": {
+    "journal_chain_ok": true,
+    "marked_indeterminate_count": 1,
+    "ok": true,
+    "order_accepted_after_startup": {
+      "accept_orders": true,
+      "accepted": true,
+      "ok": true,
+      "order": {
+        "work_order_id": "WO-POST-STARTUP"
+      },
+      "order_accepted": true,
+      "reason": "ACCEPTED_BY_SUPERVISOR"
+    },
+    "order_rejected_before_startup": {
+      "accept_orders": false,
+      "accepted": false,
+      "ok": false,
+      "order_accepted": false,
+      "reason": "STARTUP_RECONCILE_NOT_COMPLETE"
+    },
+    "second_instance": {
+      "accept_orders": false,
+      "accepted": false,
+      "error": "JournalWriterLockedError: DAEMON_SINGLE_WRITER_VIOLATION",
+      "failed_step": "acquire_single_instance_lock",
+      "journal_event_id": null,
+      "marked_indeterminate_count": 0,
+      "ok": false,
+      "owner_action_required": false,
+      "reason": "SINGLETON_LOCK_HELD",
+      "reconcile_result": null,
+      "schema": "TRACK1-S2-SUPERVISOR-STARTUP/1",
+      "selfcheck_result": null,
+      "singleton_lock_held": false,
+      "singleton_lock_path": "C:\\Users\\user\\AppData\\Local\\Temp\\tmppx1gcnbf\\daemon.lock",
+      "steps": [],
+      "ts_utc": "2026-12-29T12:45:15.716Z"
+    },
+    "startup": {
+      "accept_orders": true,
+      "accepted": true,
+      "failed_step": null,
+      "journal_event_id": "evt_5f1801d66b114d609612ab65c49ba0fc",
+      "marked_indeterminate_count": 1,
+      "ok": true,
+      "reason": null,
+      "reconcile_result": {
+        "accepted": true,
+        "ok": true
+      },
+      "schema": "TRACK1-S2-SUPERVISOR-STARTUP/1",
+      "selfcheck_result": {
+        "ok": true,
+        "reason": "DRILL_SELFCHECK"
+      },
+      "singleton_lock_held": true,
+      "singleton_lock_path": "C:\\Users\\user\\AppData\\Local\\Temp\\tmppx1gcnbf\\daemon.lock",
+      "steps": [
+        "acquire_single_instance_lock",
+        "open_journal_writer",
+        "mark_interrupted_indeterminate_to_L1_queue",
+        "replay_and_reconcile_before_accepting_orders",
+        "orca_selfcheck_pin_and_guide",
+        "accept_orders"
+      ],
+      "ts_utc": "2026-12-29T12:45:15.691Z"
+    }
+  }
+}

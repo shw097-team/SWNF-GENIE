@@ -1,0 +1,38 @@
+{
+  "seed": "SWNF-T3-V11-BLIND-2026-12-28|sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5",
+  "adoption_population": {
+    "total": 1098,
+    "core_lexicon": 94,
+    "conflict_winners": 31,
+    "other_adopt_upgraded": 973
+  },
+  "adoption_sample": {
+    "n": 325,
+    "core_full": 94,
+    "winners_full": 31,
+    "stratified_other_n": 200,
+    "other_alloc_by_type": {
+      "CONTRACT": 10,
+      "INVARIANT": 1,
+      "MECHANISM": 7,
+      "METRIC": 0,
+      "POLICY": 2,
+      "STATE_MACHINE": 4,
+      "TERM": 176
+    }
+  },
+  "provenance_false_negative_sample": {
+    "n": 120,
+    "population": 172414
+  },
+  "file_disposition_sample": {
+    "n": 110,
+    "by_stratum": {
+      "ADOPT_UPGRADED": 24,
+      "MERGE_INTO": 24,
+      "PROVENANCE_ONLY": 24,
+      "REJECT_ARCHIVE": 14,
+      "SUPERSEDED_BY": 24
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "covered_components": [
+    "model_version",
+    "baseline_version",
+    "baseline_pack_digest",
+    "rules_digest",
+    "canary_policy_digest",
+    "s3_subject_digest",
+    "measurement_tools",
+    "denominator_membership",
+    "evidence_hash_map",
+    "criterion_revision"
+  ],
+  "freeze_before_reconciliation": true,
+  "frozen_at_utc": "2026-12-29T12:21:56Z",
+  "mechanical_digest_rule": "sha256(canonical_json(projection)) prefixed sha256:",
+  "no_assumption_of_unchanged": true,
+  "projection": {
+    "baseline_pack_digest": "sha256:80472a081d961ea1f811ca2cc6c3e2aa1e59f8737e355a82b20b812dbc343a89",
+    "baseline_version": "baseline-v1.1",
+    "canary_policy_digest": "sha256:69d44287fc83c4f7df113b36a4bcdd9726e4bb2ae270e0330b4726805149b434",
+    "canary_policy_file_sha256": "895440cddd9401e49332bc6b29d2468f1b2ece8690150de24ce5fe593e80a71d",
+    "criterion_digest": "sha256:1726e63dadeba6e75823f75317bda81d24a0575775cb4c6f33a9b4bfeee16507",
+    "criterion_id": "CARD5-FULL-ENFORCE-GATE-FINAL-2026-12-29",
+    "criterion_revision": "CARD5-GATE-v2.0-FINAL-2026-12-29T17:38+08",
+    "denominator_membership_evidence_map_digest": "sha256:b91c420aa3498bb6b7859a08f255fa10263525e3a0065ee5402d8430031c4c21",
+    "denominator_membership_member_set_digest": "sha256:ff74611abcb59c0a002ea4c744e2d813cd21e80b7e862db6d1fd7d183ec0ef7e",
+    "frozen_tsv_count": 116,
+    "frozen_tsv_evidence_map_digest": "sha256:b91c420aa3498bb6b7859a08f255fa10263525e3a0065ee5402d8430031c4c21",
+    "frozen_tsv_member_set_digest": "sha256:ff74611abcb59c0a002ea4c744e2d813cd21e80b7e862db6d1fd7d183ec0ef7e",
+    "measurement_tools": {
+      "IMPLEMENTATION/canary_enforce.py": "131c2dcc1f65ac98e12686748e1978b1bd2c67acd915c6bb0d75bc8310985888",
+      "harness/policy_runtime.py": "5d09bc4e5cd8a7a21b461958223554c2c4c1e7a1cd5312c5af4b36cc770d104c",
+      "policy/CANARY-POLICY-PACK.json": "895440cddd9401e49332bc6b29d2468f1b2ece8690150de24ce5fe593e80a71d"
+    },
+    "model_version": "deepseek-v4.1-flash",
+    "rules_digest": "sha256:a7dba854152dad5334d4d67a9a159e4a79071a9fe2f2cc1b1dd19dd975e78f7b",
+    "s3_subject_digest": "sha256:37233aae0b213ad91e09aa24cdb4b20d9fac7f0255d724632fecc915b9bcb974",
+    "track2_manifest_sha256": "92db40b087a211d2bd62c2fd205212c8785fd89461c58aa0290e7f739d81ed53",
+    "tracker_item_count": 116
+  },
+  "schema": "CARD5_SUBJECT_IDENTITY_FREEZE/1",
+  "subject_digest": "sha256:8ac7523580a7201a72c79c9095ba105ae9e8ca4eeaf1cee2e343c202684c6f0e",
+  "ticket_id": "CARD5-GUARDRAIL-BINDING-2026-12-29-01"
+}

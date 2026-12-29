@@ -1,0 +1,19 @@
+{
+  "exported_at": "2026-12-29T10:18:36Z",
+  "host_family": "codex",
+  "host_version": "local-codex-export-1",
+  "kind": "CODEX_NATIVE_GOAL_PLAN_RAW_EXPORT",
+  "observed_at": "2026-12-29T10:18:36Z",
+  "raw_payload": {
+    "goal": {
+      "goal_digest": "2c6151bf69686045c8b2bb2d545d3949db0863bdda9e955996942cea53eedc0f",
+      "ref": "G-CARD5-GUARDRAIL-BINDING-2026-12-29"
+    },
+    "plan": {
+      "plan_digest": "aa4e00b278ad3e7bb9ea9421a091def5244181a467685a4d7608c4b977dcc4be",
+      "ref": "P-CARD5-GUARDRAIL-BINDING-R1"
+    }
+  },
+  "schema_version": 1,
+  "source_interface": "codex.native.goal_plan.export.v1"
+}

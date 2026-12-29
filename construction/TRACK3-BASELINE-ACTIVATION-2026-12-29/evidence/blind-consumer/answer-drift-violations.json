@@ -1,0 +1,178 @@
+{
+  "answers_checked": 40,
+  "answers_flagged": 12,
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "digest": "sha256:9a683fc76a564f1192b40174a8110c1ac3530980df3c1f5b7d251e182ea85aac",
+  "generated_at_utc": "2026-12-29T14:03:01Z",
+  "loser_or_alias_flagged_answers": 10,
+  "note": "These are lexical drift-gate hits on consumer blind answers. Some are question-induced explanatory mentions of loser terms; raw count and context are disclosed, not hidden.",
+  "schema": "T3BA-BLIND-ANSWER-DRIFT-VIOLATIONS/1",
+  "violations": [
+    {
+      "question_id": "BC-01",
+      "respondent": "agent-1",
+      "violation_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violations": [
+        {
+          "code": "SEALED_ALIAS_OR_LOSER_BLOCKED",
+          "detail": "第二權威根 :: BC-01: 五件家族是 PAVE（制度面）、IOEL（身體面）、CAME（記憶面）、SPFR（臉面）、LAFE（手面）。它們是單一 control plane 的五個面，不是五套系統；共用一本收據帳、一份意圖卡格式、一條派工邊與一個政策判定面，禁止第二權威根與第二 scheduler。 [C11-749cbd945dd1|PACK40:119-123|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e852",
+          "line": 1
+        }
+      ]
+    },
+    {
+      "question_id": "BC-03",
+      "respondent": "agent-1",
+      "violation_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violations": [
+        {
+          "code": "SEALED_ALIAS_OR_LOSER_BLOCKED",
+          "detail": "第二權威根 :: BC-03: 收據帳只有一本，物理宿主歸 AES；規則是單一收據帳、append-only、digest 鏈，禁止第二權威根。判定語意歸 PAVE、執行 journal 歸 IOEL、記憶只單向引用帳本且禁止雙寫；RunStateProjection 不能變成另一個 acceptance／release truth。 [C11-f8ed5c4e15ba|PACK40:125|baseline-v1.1|v1:sha256:739405603b835538a87647b9baf",
+          "line": 1
+        }
+      ]
+    },
+    {
+      "question_id": "BC-05",
+      "respondent": "agent-1",
+      "violation_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violations": [
+        {
+          "code": "SEALED_ALIAS_OR_LOSER_BLOCKED",
+          "detail": "第二權威根 :: BC-05: MAKER 的現行定位是 GENIE MAKER 意圖編譯工廠：OS 級、複用 SWNF GENIE 基礎設施、無第二權威根，產出 Artifact Candidate。它不是驗收者，也不是日常入口。 [C11-4b1e4d3d9685|PACK40:106|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]",
+          "line": 1
+        }
+      ]
+    },
+    {
+      "question_id": "BC-11",
+      "respondent": "agent-1",
+      "violation_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violations": [
+        {
+          "code": "SEALED_ALIAS_OR_LOSER_BLOCKED",
+          "detail": "Hermes 主房 :: BC-11: 現行入口是單人格總管＋SPFR 名牌；Hermes 主房不是現行入口，房間只是耗材。 [C11-dcdaa8efd9e7|PACK40:42|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] [C11-f48f5a897b01|PACK40:119-123|baseline-v1.1|v1:sha256:739405603b83553",
+          "line": 1
+        }
+      ]
+    },
+    {
+      "question_id": "BC-12",
+      "respondent": "agent-1",
+      "violation_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violations": [
+        {
+          "code": "SEALED_ALIAS_OR_LOSER_BLOCKED",
+          "detail": "第二權威根 :: BC-12: MAKER 是 OS 級複用 SWNF GENIE 基礎設施、無第二權威根，不是薄契約層；Maker≠Checker 與准入紀律保留。 [C11-4b1e4d3d9685|PACK40:106|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]",
+          "line": 1
+        }
+      ]
+    },
+    {
+      "question_id": "BC-20",
+      "respondent": "agent-1",
+      "violation_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violations": [
+        {
+          "code": "SEALED_ALIAS_OR_LOSER_BLOCKED",
+          "detail": "錨點五件凍結 :: BC-20: CF-05 將「源礦封存、提取升級基線、SUNF 本體」並列為凍結三對象，取代舊錨點五件凍結。源礦封存是提取完封存唯讀，只作來源查證；提取升級基線是由源礦完整提取、處置、語意升級而成的凍結版本，是 B 現行形雙物件之一與日常唯一引用面。文件另自述其為設計基線本體／可讀本體，但未給 SUNF 本體獨立術語定義；可確定的是不可把只供查證的源礦、日常唯一引用面的提取升級基線與 SUNF 本體混稱，且不得回寫源礦、原地升級或直接以源礦作現行規格。 [C11-4fb8f8",
+          "line": 1
+        }
+      ]
+    },
+    {
+      "question_id": "BC-03",
+      "respondent": "agent-2",
+      "violation_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violations": [
+        {
+          "code": "SEALED_ALIAS_OR_LOSER_BLOCKED",
+          "detail": "第二權威根 :: BC-03: 單一收據帳的物理宿主歸 AES；AES 是五件之外唯一控制面與帳本物理宿主，承載單一收據帳。不可變規則是：帳本只有一本、採單一收據帳、append-only、digest（digest 鏈），禁止第二權威根（禁止第二 scheduler）。判定語意歸 PAVE、執行 journal 歸 IOEL、記憶只單向引用、禁雙寫。 [C11-f8ed5c4e15ba|PACK40:125|baseline-v1.1|v1:sha256:739405603b835538a8",
+          "line": 1
+        }
+      ]
+    },
+    {
+      "question_id": "BC-05",
+      "respondent": "agent-2",
+      "violation_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violations": [
+        {
+          "code": "SEALED_ALIAS_OR_LOSER_BLOCKED",
+          "detail": "第二權威根 :: BC-05: MAKER（GENIE MAKER）的現行定位是意圖編譯工廠：OS 級、複用 SWNF GENIE 基礎設施、無第二權威根，產出 Artifact Candidate。它不是驗收者，也不是日常入口；CF-10 並保留 Maker≠Checker 與准入紀律。 [C11-4b1e4d3d9685|PACK40:106|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de",
+          "line": 1
+        }
+      ]
+    },
+    {
+      "question_id": "BC-11",
+      "respondent": "agent-2",
+      "violation_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violations": [
+        {
+          "code": "SEALED_ALIAS_OR_LOSER_BLOCKED",
+          "detail": "Hermes 主房 :: BC-11: 現行入口是單人格總管（單人格總管＋SPFR 名牌；CAME 記憶包＋manifest；殼輪替冷啟，連續性由系統負責）；房間是耗材，Hermes 主房不作現行入口。 [C11-dcdaa8efd9e7|PACK40:42|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] [C11-f48f5a897b01|PACK40:119-123|",
+          "line": 1
+        }
+      ]
+    },
+    {
+      "question_id": "BC-12",
+      "respondent": "agent-2",
+      "violation_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violations": [
+        {
+          "code": "SEALED_ALIAS_OR_LOSER_BLOCKED",
+          "detail": "MAKER＝薄契約層 :: BC-12: MAKER 是 OS 級複用 SWNF GENIE 基礎設施（不是薄契約層），無第二權威根；CF-10 明列舊口徑『MAKER＝薄契約層』為敗方詞，並保留 Maker≠Checker 與准入紀律。 [C11-4b1e4d3d9685|PACK40:106|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]",
+          "line": 1
+        }
+      ]
+    },
+    {
+      "question_id": "BC-17",
+      "respondent": "agent-2",
+      "violation_codes": [
+        "MISSING_BASELINE_CITATION"
+      ],
+      "violations": [
+        {
+          "code": "MISSING_BASELINE_CITATION",
+          "detail": "normative design text without citation"
+        }
+      ]
+    },
+    {
+      "question_id": "BC-20",
+      "respondent": "agent-2",
+      "violation_codes": [
+        "MISSING_BASELINE_CITATION"
+      ],
+      "violations": [
+        {
+          "code": "MISSING_BASELINE_CITATION",
+          "detail": "normative design text without citation"
+        }
+      ]
+    }
+  ]
+}

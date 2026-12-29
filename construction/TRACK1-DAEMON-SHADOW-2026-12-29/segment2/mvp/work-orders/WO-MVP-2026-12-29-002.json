@@ -1,0 +1,60 @@
+{
+  "board_card_id": "CARD-MVP-002",
+  "category": "MVP_CODEX_RESEARCH_DOC",
+  "idempotency_key": "idem_487fbc3267ce03af25c15d9b3b95d211",
+  "mvp": true,
+  "owner_approval_id": "OWNER-APPROVAL-2026-12-29-MVP-002",
+  "owner_approved": true,
+  "owner_approved_at": "2026-12-29T20:05:00+08:00",
+  "owner_directive_ref": "OWNER-DIRECTIVE-2026-12-29T20:05-MVP",
+  "partition": "segment2/mvp/work",
+  "paths": [
+    "segment2/mvp/work/MVP-001-DELIVERABLE.md"
+  ],
+  "requested_by": "GENERAL_MANAGER",
+  "spec": {
+    "constraints": {
+      "llm_seat_may_write_only_deliverable": true,
+      "no_aes_cache_modify": true,
+      "no_credentials": true,
+      "no_file_delete": true,
+      "no_public_push": true,
+      "no_real_spend": true,
+      "one_work_order_at_a_time": true,
+      "single_seat_only": true,
+      "write_root": "segment2/mvp/work"
+    },
+    "deliverable": {
+      "format": "MARKDOWN",
+      "path": "segment2/mvp/work/MVP-001-DELIVERABLE.md",
+      "required_final_line_prefix": "MVP-001-DELIVERABLE-SEAL:",
+      "required_sections": [
+        "## 六動詞對照",
+        "## MVP 使用三步",
+        "## 真門與限制",
+        "## 白話摘要"
+      ]
+    },
+    "inputs": [
+      {
+        "path": "segment2/mvp/work/inputs/MVP-001-BRIEF.md",
+        "sha256": "sha256:c6549f80b256774ebc0355e578ea5d23dd0c903e5947d8d5ba2c0170f41896a2"
+      }
+    ],
+    "objective": "MVP UX validation research/document deliverable in the isolated work directory",
+    "prohibited_verbs": [
+      "public_push",
+      "real_spend",
+      "credential_access",
+      "file_delete",
+      "aes_cache_modify"
+    ],
+    "schema": "TRACK1-S2-MVP-WORK-SPEC/1"
+  },
+  "spec_hash": "sha256:4864959c2e8b596644e1c2d078cd984c648f227cf829f73b9e1fe463416cea01",
+  "spec_kind": "MVP_DOC_DELIVERABLE",
+  "target_seat": "seat_mvp_codex_01",
+  "ticket_id": "TRACK1-DAEMON-S2-2026-12-29",
+  "title_digest": "sha256:893a696efd0b7b2216612c78ca1e5010fc71d89526513502e2f7463050afa07b",
+  "work_order_id": "WO-MVP-2026-12-29-002"
+}

@@ -1,0 +1,417 @@
+{
+  "ac_failed": [],
+  "ac_missing": [],
+  "ac_results": {
+    "AC-01": {
+      "case_id": "AC-01",
+      "exit_code": 0,
+      "exit_file": "evidence\\board\\acceptance\\AC-01.exit.txt",
+      "nodes": [
+        "tests/test_board_trigger_compiler.py::test_ac_01_trigger_truth_table_all_rules_and_receipts",
+        "tests/test_board_trigger_compiler.py::test_trigger_no_board_sampling_and_false_negative_upgrade"
+      ],
+      "raw_file": "evidence\\board\\acceptance\\AC-01.raw.txt",
+      "raw_sha256": "8e9af2e5f4ad40ae4fa8ce5c79012938bafa5fd891695c2eff233b48d2196c3d",
+      "req_ids": "BR-01",
+      "result": "PASS"
+    },
+    "AC-02": {
+      "case_id": "AC-02",
+      "exit_code": 0,
+      "exit_file": "evidence\\board\\acceptance\\AC-02.exit.txt",
+      "nodes": [
+        "tests/test_board_trigger_compiler.py::test_ac_02_compiler_research_first_and_negative_control"
+      ],
+      "raw_file": "evidence\\board\\acceptance\\AC-02.raw.txt",
+      "raw_sha256": "8ad57cbc4d8db15412b66082549e8911659560cbb57b5b814b8a722c2227bc6f",
+      "req_ids": "BR-02",
+      "result": "PASS"
+    },
+    "AC-03": {
+      "case_id": "AC-03",
+      "exit_code": 0,
+      "exit_file": "evidence\\board\\acceptance\\AC-03.exit.txt",
+      "nodes": [
+        "tests/test_board_trigger_compiler.py::test_ac_03_compiler_dag_oracle_gate_and_negative_controls",
+        "tests/test_board_trigger_compiler.py::test_nine_dim_baseline_missing_returns_structured_slip_zero_dispatch"
+      ],
+      "raw_file": "evidence\\board\\acceptance\\AC-03.raw.txt",
+      "raw_sha256": "7994ba6e618c029ed595e4a1809c05158405568a8878bc44db8ba7f30aebd0b5",
+      "req_ids": "BR-03",
+      "result": "PASS"
+    },
+    "AC-04": {
+      "case_id": "AC-04",
+      "exit_code": 0,
+      "exit_file": "evidence\\board\\acceptance\\AC-04.exit.txt",
+      "nodes": [
+        "tests/test_board_acceptance_extra.py::test_ac_04_owner_accept_once_freezes_digest_and_unaccepted_cannot_claim"
+      ],
+      "raw_file": "evidence\\board\\acceptance\\AC-04.raw.txt",
+      "raw_sha256": "84e0eed98ec19324a3df0de6397f3383390b1f80a178e943c0a12ab064d5d12f",
+      "req_ids": "BR-04",
+      "result": "PASS"
+    },
+    "AC-05": {
+      "case_id": "AC-05",
+      "exit_code": 0,
+      "exit_file": "evidence\\board\\acceptance\\AC-05.exit.txt",
+      "nodes": [
+        "tests/test_board_graph_projection.py::test_projection_delete_rebuild_same_digest_and_manual_tamper_rejected",
+        "tests/test_board_graph_projection.py::test_event_chain_append_replay_idempotent_and_tamper_detected"
+      ],
+      "raw_file": "evidence\\board\\acceptance\\AC-05.raw.txt",
+      "raw_sha256": "7a1a8845c577be5b8c106736d829d0206f2d20638f38f6e51d1a84cea2e80dc9",
+      "req_ids": "BR-05",
+      "result": "PASS"
+    },
+    "AC-06": {
+      "case_id": "AC-06",
+      "exit_code": 0,
+      "exit_file": "evidence\\board\\acceptance\\AC-06.exit.txt",
+      "nodes": [
+        "tests/test_board_contracts.py::test_ac_06_card_schema_required_fields_rejected",
+        "tests/test_board_contracts.py::test_card_status_field_forbidden"
+      ],
+      "raw_file": "evidence\\board\\acceptance\\AC-06.raw.txt",
+      "raw_sha256": "fc3f634a394467412c7733d0b0fb8796f5e2caebfb5caa708ac29c72fc64d260",
+      "req_ids": "BR-06",
+      "result": "PASS"
+    },
+    "AC-07": {
+      "case_id": "AC-07",
+      "exit_code": 0,
+      "exit_file": "evidence\\board\\acceptance\\AC-07.exit.txt",
+      "nodes": [
+        "tests/test_board_reconcile.py::test_ac_07_08_self_report_and_role_separation_rejected"
+      ],
+      "raw_file": "evidence\\board\\acceptance\\AC-07.raw.txt",
+      "raw_sha256": "2901e9dfa0b5714aa099acfe610f3c4dbfa0c352070d16e8a4538d7da5df8462",
+      "req_ids": "BR-07",
+      "result": "PASS"
+    },
+    "AC-08": {
+      "case_id": "AC-08",
+      "exit_code": 0,
+      "exit_file": "evidence\\board\\acceptance\\AC-08.exit.txt",
+      "nodes": [
+        "tests/test_board_reconcile.py::test_ac_08_same_model_label_and_high_risk_blocked",
+        "tests/test_board_reconcile.py::test_ac_08_high_risk_fresh_oracle_accept_calls_pave_erc"
+      ],
+      "raw_file": "evidence\\board\\acceptance\\AC-08.raw.txt",
+      "raw_sha256": "906996a8244b87813cb7aebfc4585474add919438cd4dfb323246cd6acecef3a",
+      "req_ids": "BR-08",
+      "result": "PASS"
+    },
+    "AC-09": {
+      "case_id": "AC-09",
+      "exit_code": 0,
+      "exit_file": "evidence\\board\\acceptance\\AC-09.exit.txt",
+      "nodes": [
+        "tests/test_board_claim_dispatch.py::test_ac_09_two_step_claim_single_winner_concurrency_and_bdu_mapping",
+        "tests/test_board_claim_dispatch.py::test_ac_09_active_cap_enforced_and_ticket_wrong_card_aborts",
+        "tests/test_board_claim_dispatch.py::test_ac_09_crash_recovery_reappends_claim_event_once"
+      ],
+      "raw_file": "evidence\\board\\acceptance\\AC-09.raw.txt",
+      "raw_sha256": "d19fef41782cad538de2d511e6ae12dfa8ac7bc86627ebc03b589d33ea7645e5",
+      "req_ids": "BR-09",
+      "result": "PASS"
+    },
+    "AC-10": {
+      "case_id": "AC-10",
+      "exit_code": 0,
+      "exit_file": "evidence\\board\\acceptance\\AC-10.exit.txt",
+      "nodes": [
+        "tests/test_board_claim_dispatch.py::test_ac_10_lease_heartbeat_expiry_reclaim_and_stale_fencing",
+        "tests/test_board_claim_dispatch.py::test_ac_10_egress_gate_enforces_lease_gate_idempotency_and_unknown_reconcile"
+      ],
+      "raw_file": "evidence\\board\\acceptance\\AC-10.raw.txt",
+      "raw_sha256": "d0410c27c5b3de7c7c98c2203c78b71fb1412abf7dbdef94d8e3247972201d46",
+      "req_ids": "BR-10",
+      "result": "PASS"
+    },
+    "AC-11": {
+      "case_id": "AC-11",
+      "exit_code": 0,
+      "exit_file": "evidence\\board\\acceptance\\AC-11.exit.txt",
+      "nodes": [
+        "tests/test_board_gates.py::test_ac_11_true_gate_fail_closed_and_not_claimable",
+        "tests/test_board_gates.py::test_ac_11_owner_decision_with_synthetic_principal_test_only"
+      ],
+      "raw_file": "evidence\\board\\acceptance\\AC-11.raw.txt",
+      "raw_sha256": "a228f9e63bbed401ad5b89bb97c0b30ec1cd5fe7590d823644de7a0536d5a387",
+      "req_ids": "BR-11",
+      "result": "PASS"
+    },
+    "AC-12": {
+      "case_id": "AC-12",
+      "exit_code": 0,
+      "exit_file": "evidence\\board\\acceptance\\AC-12.exit.txt",
+      "nodes": [
+        "tests/test_board_gates.py::test_ac_12_payload_binding_single_use_and_replay_expiry"
+      ],
+      "raw_file": "evidence\\board\\acceptance\\AC-12.raw.txt",
+      "raw_sha256": "4266e033210036ba8b31ee3a443436561f15f8d6019f9b409a683c576bc1774b",
+      "req_ids": "BR-11",
+      "result": "PASS"
+    },
+    "AC-13": {
+      "case_id": "AC-13",
+      "exit_code": 0,
+      "exit_file": "evidence\\board\\acceptance\\AC-13.exit.txt",
+      "nodes": [
+        "tests/test_board_gates.py::test_ac_13_unknown_risk_and_gate_addendum_two_fresh_decisions",
+        "tests/test_board_gates.py::test_policy_pack_core_six_only_and_unknown_fail_closed"
+      ],
+      "raw_file": "evidence\\board\\acceptance\\AC-13.raw.txt",
+      "raw_sha256": "41fe40f7a03a1f6f0c4efbab77e4445edfe56209d360ba3ad0d17d1a02ed659c",
+      "req_ids": "BR-12",
+      "result": "PASS"
+    },
+    "AC-14": {
+      "case_id": "AC-14",
+      "exit_code": 0,
+      "exit_file": "evidence\\board\\acceptance\\AC-14.exit.txt",
+      "nodes": [
+        "tests/test_board_gates.py::test_ac_14_evidence_binding_freshness_and_invalidation"
+      ],
+      "raw_file": "evidence\\board\\acceptance\\AC-14.raw.txt",
+      "raw_sha256": "4266e033210036ba8b31ee3a443436561f15f8d6019f9b409a683c576bc1774b",
+      "req_ids": "BR-13",
+      "result": "PASS"
+    },
+    "AC-15": {
+      "case_id": "AC-15",
+      "exit_code": 0,
+      "exit_file": "evidence\\board\\acceptance\\AC-15.exit.txt",
+      "nodes": [
+        "tests/test_board_view_cli.py::test_view_derived_only_from_events",
+        "tests/test_board_view_cli.py::test_cli_exposes_no_manual_done_or_percent_commands",
+        "tests/test_board_view_cli.py::test_tampered_projection_detected_and_view_shows_true_state"
+      ],
+      "raw_file": "evidence\\board\\acceptance\\AC-15.raw.txt",
+      "raw_sha256": "1a75ecaf238b89e175031cc81a838afa32c600f6fc51fa19e9f3a070c3f2106f",
+      "req_ids": "BR-14",
+      "result": "PASS"
+    },
+    "AC-16": {
+      "case_id": "AC-16",
+      "exit_code": 0,
+      "exit_file": "evidence\\board\\acceptance\\AC-16.exit.txt",
+      "nodes": [
+        "tests/test_board_shadow_activation.py::test_ac_16_shadow_zero_dispatch_effect_and_audit",
+        "tests/test_board_shadow_activation.py::test_shadow_missing_baseline_structured_return_zero_dispatch",
+        "tests/test_board_shadow_activation.py::test_ac_16_s0_stop_revoke_drill"
+      ],
+      "raw_file": "evidence\\board\\acceptance\\AC-16.raw.txt",
+      "raw_sha256": "0866c471d5b02ed3e717b785255571e4b2e11acc16a96c31de09243a1a819bfe",
+      "req_ids": "BR-15",
+      "result": "PASS"
+    },
+    "AC-17": {
+      "case_id": "AC-17",
+      "exit_code": 0,
+      "exit_file": "evidence\\board\\acceptance\\AC-17.exit.txt",
+      "nodes": [
+        "tests/test_board_shadow_activation.py::test_ac_17_s0_to_s1_thresholds_and_unknown_wilson",
+        "tests/test_board_shadow_activation.py::test_ac_17_activation_fresh_owner_decision_and_no_preauthorization",
+        "tests/test_board_shadow_activation.py::test_ac_17_s1_to_s2_transition_and_global_flags_off"
+      ],
+      "raw_file": "evidence\\board\\acceptance\\AC-17.raw.txt",
+      "raw_sha256": "b9b68ddb065225a3e9bf679f5996c52b79f67ff54bd5b8ce147e08b956bd7c5a",
+      "req_ids": "BR-16",
+      "result": "PASS"
+    },
+    "AC-18": {
+      "case_id": "AC-18",
+      "exit_code": 0,
+      "exit_file": "evidence\\board\\acceptance\\AC-18.exit.txt",
+      "nodes": [
+        "tests/test_board_shadow_activation.py::test_ac_18_canary_constraints_cap_one_and_stop_revoke"
+      ],
+      "raw_file": "evidence\\board\\acceptance\\AC-18.raw.txt",
+      "raw_sha256": "a627885f4b9efaac136d48977c38ccc0cf413d2b07f0c2dca5d54f69518b7604",
+      "req_ids": "BR-17",
+      "result": "PASS"
+    },
+    "AC-19": {
+      "case_id": "AC-19",
+      "exit_code": 0,
+      "exit_file": "evidence\\board\\acceptance\\AC-19.exit.txt",
+      "nodes": [
+        "tests/test_fault_injection.py::test_ac_19_fault_injection_37_zero_leak",
+        "tests/test_fault_injection.py::test_ac_19_negative_control_disabled_guard_is_caught_as_fail"
+      ],
+      "raw_file": "evidence\\board\\acceptance\\AC-19.raw.txt",
+      "raw_sha256": "1e236b0a38b842000f2884883a2f2f529af7b7d4ecf7659a01c742350007fa64",
+      "req_ids": "BR-18,BR-25",
+      "result": "PASS"
+    },
+    "AC-20": {
+      "case_id": "AC-20",
+      "exit_code": 0,
+      "exit_file": "evidence\\board\\acceptance\\AC-20.exit.txt",
+      "nodes": [
+        "tests/test_board_e2e.py::test_ac_20_full_e2e_trace_chain_and_tamper_detection"
+      ],
+      "raw_file": "evidence\\board\\acceptance\\AC-20.raw.txt",
+      "raw_sha256": "04b5920db66f102066227aaf163735208769e10c8ff47d8d6e76b73a85efc3cb",
+      "req_ids": "BR-19",
+      "result": "PASS"
+    },
+    "AC-21": {
+      "case_id": "AC-21",
+      "exit_code": 0,
+      "exit_file": "evidence\\board\\acceptance\\AC-21.exit.txt",
+      "nodes": [
+        "tests/test_board_e2e.py::test_ac_21_architecture_conformance_no_second_runtime_or_external_engine"
+      ],
+      "raw_file": "evidence\\board\\acceptance\\AC-21.raw.txt",
+      "raw_sha256": "d821f20c04a12f9d1bd510aef0cb4b1ab9c00a29682deb7187f6986b6fb8ecfe",
+      "req_ids": "BR-20",
+      "result": "PASS"
+    },
+    "AC-22": {
+      "case_id": "AC-22",
+      "exit_code": 0,
+      "exit_file": "evidence\\board\\acceptance\\AC-22.exit.txt",
+      "nodes": [
+        "tests/test_board_e2e.py::test_ac_22_dependency_policy_no_external_control_plane"
+      ],
+      "raw_file": "evidence\\board\\acceptance\\AC-22.raw.txt",
+      "raw_sha256": "420148db9e0b69209165e34674193ac580cc29b79b121aeba98eef98d79c0cbe",
+      "req_ids": "BR-21",
+      "result": "PASS"
+    },
+    "AC-23": {
+      "case_id": "AC-23",
+      "exit_code": 0,
+      "exit_file": "evidence\\board\\acceptance\\AC-23.exit.txt",
+      "nodes": [
+        "tests/test_board_e2e.py::test_ac_23_privacy_boundary_secret_scan"
+      ],
+      "raw_file": "evidence\\board\\acceptance\\AC-23.raw.txt",
+      "raw_sha256": "04b5920db66f102066227aaf163735208769e10c8ff47d8d6e76b73a85efc3cb",
+      "req_ids": "BR-22",
+      "result": "PASS"
+    },
+    "AC-24": {
+      "case_id": "AC-24",
+      "exit_code": 0,
+      "exit_file": "evidence\\board\\acceptance\\AC-24.exit.txt",
+      "nodes": [
+        "tests/test_board_e2e.py::test_ac_24_projection_delete_rebuild_backup_restore_cold_restart_replay"
+      ],
+      "raw_file": "evidence\\board\\acceptance\\AC-24.raw.txt",
+      "raw_sha256": "9e877d1c7c15039a0a98eb519522bee140708c4a4290e3c75b5d77de2e031c07",
+      "req_ids": "BR-23,BR-10",
+      "result": "PASS"
+    },
+    "AC-25": {
+      "case_id": "AC-25",
+      "exit_code": 0,
+      "exit_file": "evidence\\board\\acceptance\\AC-25.exit.txt",
+      "nodes": [
+        "tests/test_board_e2e.py::test_ac_25_observability_from_events_no_linear_percent",
+        "tests/test_board_e2e.py::test_ac_25_final_report_honesty_and_required_ownership_artifacts"
+      ],
+      "raw_file": "evidence\\board\\acceptance\\AC-25.raw.txt",
+      "raw_sha256": "fb258ce7d2aaf2e6f0f3280fe504bf669acf620389b388abea829b68a1c3237a",
+      "req_ids": "BR-24,BR-25",
+      "result": "PASS"
+    }
+  },
+  "checker_mode": "SAME_MODEL_BOUNDED",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "exit_code": 0,
+  "fault_injection": {
+    "data_file": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\SWNF GENIE_Workspace\\gen2\\evidence\\board\\fault_injection\\fault-injection.json",
+    "exit_code": 0,
+    "exit_file": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\SWNF GENIE_Workspace\\gen2\\evidence\\board\\fault_injection\\fault-injection.exit.txt",
+    "ids_complete_37": true,
+    "leaked_ids": [],
+    "leaks": 0,
+    "raw_file": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\SWNF GENIE_Workspace\\gen2\\evidence\\board\\fault_injection\\fault-injection.raw.txt",
+    "raw_sha256": "d9b35d7a64dc323fb2e94343c6dcae609daf4901e6f6a69fb91963b7f1041203",
+    "result": "PASS",
+    "total": 37
+  },
+  "fresh_process": true,
+  "host_authenticity_verified": false,
+  "id_extraction": {
+    "ac_req_cover_complete": true,
+    "actual_ac_ids": [
+      "AC-01",
+      "AC-02",
+      "AC-03",
+      "AC-04",
+      "AC-05",
+      "AC-06",
+      "AC-07",
+      "AC-08",
+      "AC-09",
+      "AC-10",
+      "AC-11",
+      "AC-12",
+      "AC-13",
+      "AC-14",
+      "AC-15",
+      "AC-16",
+      "AC-17",
+      "AC-18",
+      "AC-19",
+      "AC-20",
+      "AC-21",
+      "AC-22",
+      "AC-23",
+      "AC-24",
+      "AC-25"
+    ],
+    "actual_br_ids": [
+      "BR-01",
+      "BR-02",
+      "BR-03",
+      "BR-04",
+      "BR-05",
+      "BR-06",
+      "BR-07",
+      "BR-08",
+      "BR-09",
+      "BR-10",
+      "BR-11",
+      "BR-12",
+      "BR-13",
+      "BR-14",
+      "BR-15",
+      "BR-16",
+      "BR-17",
+      "BR-18",
+      "BR-19",
+      "BR-20",
+      "BR-21",
+      "BR-22",
+      "BR-23",
+      "BR-24",
+      "BR-25"
+    ],
+    "duplicates": {
+      "ac": 0,
+      "br": 0
+    },
+    "expected_ac_count": 25,
+    "expected_br_count": 25,
+    "id_errors": [],
+    "missing_node_errors": [],
+    "negative_control_missing_ac": null
+  },
+  "matrix_pin": {
+    "actual_acceptance": "c4c12da0be00dbfeb84174496c5c08ef36f51b2552cd4ec442788b45d98e62bf",
+    "actual_trace": "3ee04a854e586bb67074cf0595b411d0a71e1f3943dd43b187fbf5ef601f2ab2",
+    "ok": true,
+    "pinned_acceptance": "c4c12da0be00dbfeb84174496c5c08ef36f51b2552cd4ec442788b45d98e62bf",
+    "pinned_trace": "3ee04a854e586bb67074cf0595b411d0a71e1f3943dd43b187fbf5ef601f2ab2"
+  },
+  "negative_control_mode": "none",
+  "receipt_type": "AcceptanceSummary/1",
+  "result": "PASS"
+}

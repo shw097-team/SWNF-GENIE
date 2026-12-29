@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "policy_id": "domain-policy-core6/1",
+  "version": "1.0.0",
+  "description": "AMBP v1.0 §8.2 core six true-gate categories only. Unknown actions fail-closed to GateAddendum. No domain-specific expansion pack is authored in this ticket.",
+  "core_six_categories": [
+    "real_money",
+    "external_publication",
+    "irreversible_change",
+    "credential_or_permission",
+    "owner_physical_identity",
+    "scope_budget_expansion"
+  ],
+  "known_action_classes": [
+    "read_only",
+    "local_reversible_write",
+    "real_money",
+    "external_publication",
+    "irreversible_change",
+    "credential_or_permission",
+    "owner_physical_identity",
+    "scope_budget_expansion"
+  ],
+  "gate_required_for_categories": [
+    "real_money",
+    "external_publication",
+    "irreversible_change",
+    "credential_or_permission",
+    "owner_physical_identity",
+    "scope_budget_expansion"
+  ],
+  "actions": {
+    "pay": "real_money",
+    "purchase": "real_money",
+    "subscribe": "real_money",
+    "place_order": "real_money",
+    "publish": "external_publication",
+    "send_external_message": "external_publication",
+    "submit_external_form": "external_publication",
+    "send_public_email": "external_publication",
+    "delete": "irreversible_change",
+    "overwrite": "irreversible_change",
+    "migrate": "irreversible_change",
+    "close_account": "irreversible_change",
+    "oauth_grant": "credential_or_permission",
+    "change_password": "credential_or_permission",
+    "share_credential": "credential_or_permission",
+    "admin_permission": "credential_or_permission",
+    "sign_identity": "owner_physical_identity",
+    "kyc": "owner_physical_identity",
+    "device_confirm": "owner_physical_identity",
+    "uac_prompt": "owner_physical_identity",
+    "expand_scope": "scope_budget_expansion",
+    "increase_budget": "scope_budget_expansion",
+    "change_acceptance": "scope_budget_expansion",
+    "change_gate_table": "scope_budget_expansion"
+  },
+  "unknown_action_policy": "UNKNOWN_RISK_FAIL_CLOSED_GATE_ADDENDUM",
+  "minimum_evidence_auto_prepare": {
+    "real_money": ["item_or_service", "price_tax_fees", "cancel_refund_terms", "alternatives", "exact_transaction_payload"],
+    "external_publication": ["exact_payload", "recipients", "visibility", "version_diff", "revocation_method"],
+    "irreversible_change": ["affected_targets", "backup", "rollback_or_compensation", "exact_diff"],
+    "credential_or_permission": ["permission_scope", "expiry", "risk", "revocation_path"],
+    "owner_physical_identity": ["what_owner_must_do", "reason", "deadline"],
+    "scope_budget_expansion": ["old_vs_new", "cost", "impact", "rollback"]
+  },
+  "never_auto": [
+    "payment", "order_confirmation", "publish", "send", "submit",
+    "irreversible_execution", "permission_grant", "owner_identity_action",
+    "scope_expansion"
+  ]
+}

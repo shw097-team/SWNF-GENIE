@@ -1,0 +1,59 @@
+{
+  "revisions": [
+    {
+      "generated_at_utc": "2026-12-29T10:46:20Z",
+      "prior_category_preserved": "CONTROLLED_ISOLATED_DRILL",
+      "reason": "Attempt-1 controlled isolated Orca dispatch (WO-S2-ISOLATED-2026-12-29-001) produced a dispatch record ctx_ea8ff9ba2617 but no terminal text delivery because --inject was not set; ack marker was absent. Attempt-1 work order is permanently consumed and was not re-dispatched. Added a distinct controlled-isolated drill category CONTROLLED_ISOLATED_DRILL_INJECT for attempt-2 with a new work order ID, same directory partition and seat type, max_items 1, still subject to seat cap and pre-activation exception; no real activation-gate or canary criteria changed.",
+      "revision": 2,
+      "unchanged_controls": [
+        "seat_type REAL_ISOLATED",
+        "directory partition segment2/drills/real-isolated-seat",
+        "global seat cap 1",
+        "approval owner-only / daemon deny-only",
+        "idempotency never re-execute",
+        "activation criteria sha unchanged"
+      ]
+    },
+    {
+      "generated_at_utc": "2026-12-29T10:57:00Z",
+      "prior_categories_preserved": [
+        "CONTROLLED_ISOLATED_DRILL",
+        "CONTROLLED_ISOLATED_DRILL_INJECT"
+      ],
+      "reason": "Attempt-2 category CONTROLLED_ISOLATED_DRILL_INJECT was rejected by Orca with inject_rejected because the isolated controlled sink is not a recognized LLM agent CLI; dispatch-show remained null and no dispatch occurred. Work order WO-S2-ISOLATED-2026-12-29-002 is isolated as indeterminate by the broker and is never re-dispatched. Added distinct category CONTROLLED_ISOLATED_DRILL_PULL for attempt-3: plain `orchestration dispatch` (no --inject, no LLM launch) creates the real Orca dispatch record; the isolated controlled seat pulls its assigned task from Orca via `dispatch-show` and writes ack with the real dispatch_id. Same seat type, directory partition, caps, owner-only approval, and idempotency rules.",
+      "revision": 3,
+      "unchanged_controls": [
+        "seat_type REAL_ISOLATED",
+        "directory partition segment2/drills/real-isolated-seat",
+        "global seat cap 1",
+        "approval owner-only / daemon deny-only",
+        "idempotency never re-execute",
+        "activation criteria sha unchanged",
+        "no LLM agent launched / real_spend_usd 0"
+      ]
+    },
+    {
+      "generated_at_utc": "2026-12-29T13:53:29.355Z",
+      "prior_categories_preserved": [
+        "CONTROLLED_ISOLATED_DRILL",
+        "CONTROLLED_ISOLATED_DRILL_INJECT",
+        "CONTROLLED_ISOLATED_DRILL_PULL",
+        "LOW_RISK_READ_ONLY_CHECK",
+        "FAKE_SEAT_LOGIC_DRILL"
+      ],
+      "reason": "Owner 2026-12-29 20:05/20:12 MVP directive added mvp_mode separate from activation gate. Added categories MVP_CODEX_RESEARCH_DOC and MVP_CODEX_ISOLATED_SMALL_BUILD (seat_type REAL_MVP, target seat_mvp_codex_01, partition segment2/mvp/work, spec kinds research/doc/isolated small build, per-dispatch Owner approval bound to work_order_id/spec_hash/board_card_id, one-at-a-time, kill switch). Attempt-1 WO-MVP-2026-12-29-001 was refused by Orca before any worker start (no_active_sender_terminal) but broker had written DECISION_PENDING and fail-closed to INDETERMINATE; that identity is never retried. Attempt-2 WO-MVP-2026-12-29-002 with new approval/card executed the single Owner-authorized real Codex seat work order and closed the board card. No activation-gate, shadow criteria, enforce state, or canary guardrail changed.",
+      "revision": 4,
+      "unchanged_controls": [
+        "activation criteria sha 2d5a3207...",
+        "activation gate mode COMPOSITE_SHADOW",
+        "shadow denominator not redefined",
+        "approve owner-only / daemon deny-only",
+        "global seat cap 1",
+        "idempotency never re-execute",
+        "no public push / no real spend / no credential / no delete / no AES cache change"
+      ]
+    }
+  ],
+  "schema": "TRACK1-S2-WHITELIST-REVISION-LOG/1",
+  "ticket_id": "TRACK1-DAEMON-S2-2026-12-29"
+}

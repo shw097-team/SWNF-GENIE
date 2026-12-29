@@ -1,0 +1,30 @@
+{
+  "goal_id": "G-TRACK1-DAEMON-S2-2026-12-29",
+  "mission_id": "track1-daemon-s2-2026-12-29",
+  "objective": "Execute Card 31 courier daemon segment 2 maximum scope in TEST_ENV_ONLY: S2-01 dispatch partition and approval boundary, S2-02 L1 control plane and Hermes cold-start drill, S2-03 canary bucket attribution, S2-04 reconciliation/retry/compensation, S2-05 Tailscale four-layer acceptance, standing supervision, segment 3 wait_events prebuild, pre-registered automatic activation gate with fault injection, independent second-seat review, seal/readback/restore, and handoff.",
+  "constraints": [
+    "claim ceiling TEST_ENV_ONLY; host_authenticity_verified=false; formal_qualification=false; production_release=false",
+    "write only within segment2/**; shared receipt account append-only summary only, prefix unchanged",
+    "do not modify parent segment 0/1 sealed bytes, AES install cache, track 2 supply, canary guardrails/criteria/denominator, or enforce state",
+    "no real-seat dispatch before automatic activation gate is fully satisfied except explicitly listed controlled isolated work order",
+    "approval always Owner; daemon deny-only; approve always rejected and journaled",
+    "no SUNF assembly/claim, no external push, no dual promotion, no fleet expansion, no real money, no credential leakage"
+  ],
+  "verification": [
+    "unit and adversarial tests all green",
+    "S2-01..S2-05 drills including crash zero-redispatch and drop recovery",
+    "Tailscale four-layer evaluator positive/negative including live honest NoState disclosure",
+    "activation gate fault injection remains composite and alerts",
+    "second-seat independent review blocking zero with same-model bounded marker",
+    "seal readback and restore drill including external write rollback records"
+  ],
+  "stop_conditions": [
+    "construction, drills, and activation gate including fault injection all green",
+    "second-seat blocking zero",
+    "seal readback/restore ok",
+    "real dispatch remains gated until criteria are all satisfied and automatic narrow-slice first enable triggers; segment 3 takeover awaits Owner authorization"
+  ],
+  "acceptance_ref": "EXIT-GATE.json",
+  "scope_ref": "scope:TRACK1-DAEMON-S2-2026-12-29",
+  "source": "HOST_NATIVE_GOAL"
+}

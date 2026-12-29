@@ -1,0 +1,488 @@
+{
+  "schema": "SWNF-T3-V11-KERNEL-ALIGNMENT-INDEPENDENT-REVIEW/1",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "review_mode": "fresh_read_only_from_request_only",
+  "request_sha256": "b38d90da9531423438432313c2f5ba9f7f8c6d345b0478224a507e733d0218dd",
+  "judgments": [
+    {
+      "sample_id": "KR-04f9570765e2",
+      "aligns": true,
+      "rationale": "Defines currentness as insufficient by itself and prescribes the qualification, pinning, binding, drift/requalification, and exit path; directly governs evolution eligibility."
+    },
+    {
+      "sample_id": "KR-070ab0b893c6",
+      "aligns": false,
+      "rationale": "Memory scope/TTL/recall/withdraw governance; the promotion-request boundary is incidental and the definition does not specify qualification or evolution-eligibility rules."
+    },
+    {
+      "sample_id": "KR-08dceb9a7329",
+      "aligns": false,
+      "rationale": "Schema validity rule for two TQAEP campaign encodings; it does not describe permit interception or denial."
+    },
+    {
+      "sample_id": "KR-09ceff455c59",
+      "aligns": true,
+      "rationale": "Defines independent DEV/OPS qualification paths, directly specifying eligibility routes."
+    },
+    {
+      "sample_id": "KR-0a3e3cb478c7",
+      "aligns": true,
+      "rationale": "Telemetry-triggered drift invalidates qualification and starts requalification; core evolution-eligibility mechanism."
+    },
+    {
+      "sample_id": "KR-0d0a0abf7d5b",
+      "aligns": true,
+      "rationale": "Projects an eligible ResearchPromotionRequest only after eligibility gates pass for canonical intake; part of the promotion/eligibility pipeline."
+    },
+    {
+      "sample_id": "KR-0f35d27bd7cb",
+      "aligns": true,
+      "rationale": "Explicitly rejects automatic self-promotion, a core eligibility and promotion-boundary rule."
+    },
+    {
+      "sample_id": "KR-0ff4d0038e64",
+      "aligns": true,
+      "rationale": "Qualification planner role explicitly builds suites and plans candidate qualification; directly part of the eligibility mechanism."
+    },
+    {
+      "sample_id": "KR-121d8fb6e389",
+      "aligns": true,
+      "rationale": "Specifies qualification thresholds required for products, E2E, checkers, and release; directly defines eligibility requirements."
+    },
+    {
+      "sample_id": "KR-139ca76a94f0",
+      "aligns": true,
+      "rationale": "Defines binding-governance states for qualification-not-run, runtime-not-active, and blocked-until-qualified conditions, which are eligibility gates for binding."
+    },
+    {
+      "sample_id": "KR-13be7f5f9434",
+      "aligns": true,
+      "rationale": "Defines an idempotency key tied to logical effect, generation, account, and operation and the conditions for true retry; directly supports effect deduplication and reconciliation."
+    },
+    {
+      "sample_id": "KR-15ef1c3fa16a",
+      "aligns": true,
+      "rationale": "Release fails closed without independent TQAEP/DOC-44 and is gated by a subject-bound verdict; direct fail-closed permit interception."
+    },
+    {
+      "sample_id": "KR-1666479d777d",
+      "aligns": false,
+      "rationale": "Evidence/qualification integration fabric and handoff; no interception, denial, or permit-enforcement behavior."
+    },
+    {
+      "sample_id": "KR-1b2fb174b8fa",
+      "aligns": true,
+      "rationale": "Required qualification reference that must point to DOC04 and match the subject version; directly preserves eligibility evidence identity/freshness."
+    },
+    {
+      "sample_id": "KR-1da234562bbb",
+      "aligns": true,
+      "rationale": "Protocol contract requiring retry, idempotency, receipts, and adapter exit semantics; directly governs effect-reconciliation interoperability."
+    },
+    {
+      "sample_id": "KR-1e99e09d4ccc",
+      "aligns": true,
+      "rationale": "Defines UNKNOWN_EFFECT handling as hold, observe, reconcile, with no blind retry; core effect-reconciliation mechanism."
+    },
+    {
+      "sample_id": "KR-2013cfddb334",
+      "aligns": false,
+      "rationale": "MSC output projection and anti-second-authority rule; it addresses output authority boundaries, not delegation decay or binding invalidation."
+    },
+    {
+      "sample_id": "KR-2224c7c1752b",
+      "aligns": true,
+      "rationale": "Specifies remote-id/generation deduplication, replay reconstruction, race provenance, and cancel-ack semantics; direct effect/replay reconciliation."
+    },
+    {
+      "sample_id": "KR-2313093d34b8",
+      "aligns": false,
+      "rationale": "Ownership rule for decision-support projections and hard vetoes; qualification is only one enumerated veto example, not the eligibility mechanism."
+    },
+    {
+      "sample_id": "KR-2376c0137377",
+      "aligns": false,
+      "rationale": "Packages delivery obligations, identity, hashes, and limitations; an attestation/bundle rule, not permit interception."
+    },
+    {
+      "sample_id": "KR-258e712cb757",
+      "aligns": false,
+      "rationale": "Declares the single qualification pipeline/lane; this is eligibility infrastructure, not interception of permits or actions."
+    },
+    {
+      "sample_id": "KR-2871d85e26f9",
+      "aligns": true,
+      "rationale": "Separates research resource authorization from promotion authorization, directly defining a promotion-eligibility boundary."
+    },
+    {
+      "sample_id": "KR-2dfb837301ae",
+      "aligns": true,
+      "rationale": "Defines append invariants, rejection on stale generation/digest mismatch, and replay-only projection reconstruction; direct replay/reconciliation semantics."
+    },
+    {
+      "sample_id": "KR-2f9bc90d9128",
+      "aligns": false,
+      "rationale": "Broad kernel-responsibility convergence on shared contracts; no concrete interception or permit-enforcement rule."
+    },
+    {
+      "sample_id": "KR-305c74effeb0",
+      "aligns": true,
+      "rationale": "Restricts retries to metadata/probe reads and forbids using probe retries to bypass the effect fence; direct effect-fence reconciliation."
+    },
+    {
+      "sample_id": "KR-32df35d5b880",
+      "aligns": false,
+      "rationale": "Router rule for resolving ambiguous applicability; it is classification/routing logic and states no interception, permit, or denial outcome."
+    },
+    {
+      "sample_id": "KR-34149f6c04b6",
+      "aligns": false,
+      "rationale": "Defines an efficiency-qualification route; qualification eligibility, not permit interception."
+    },
+    {
+      "sample_id": "KR-346ffccf486b",
+      "aligns": true,
+      "rationale": "Explicitly requires rejecting authority or permission escalation; direct privilege-escalation interception."
+    },
+    {
+      "sample_id": "KR-3baf4635e8de",
+      "aligns": true,
+      "rationale": "Requires bounded observable retries and receipt/idempotency on side effects; directly governs effect retry safety."
+    },
+    {
+      "sample_id": "KR-3bc35f3f62cb",
+      "aligns": true,
+      "rationale": "Defines drift-triggered loss of qualification and fresh regression evidence before requalification; direct evolution-eligibility mechanism."
+    },
+    {
+      "sample_id": "KR-3be9d85834b7",
+      "aligns": true,
+      "rationale": "Defines an efficiency-qualification mechanism using TQAEP A/B or existing roles; directly about qualification eligibility."
+    },
+    {
+      "sample_id": "KR-3d281088a465",
+      "aligns": true,
+      "rationale": "Defines core A/B qualification via ONE TQAEP/GRP-06 receipts and clarifies it is not final PASS; directly qualification eligibility."
+    },
+    {
+      "sample_id": "KR-3e12e2122be0",
+      "aligns": true,
+      "rationale": "Defines binding-governance lifecycle states, including runtime-inactive and blocked-until-qualified states; relevant to binding validity/decay lifecycle."
+    },
+    {
+      "sample_id": "KR-3f8a852f3f0b",
+      "aligns": true,
+      "rationale": "A shadow qualification-verification fixture exercising stale generation and PEP bypass; directly relevant to qualification eligibility verification."
+    },
+    {
+      "sample_id": "KR-412a3b6f5ea2",
+      "aligns": false,
+      "rationale": "Construction-entry freeze across multiple governance objects; membership/delegation bindings are only precondition objects, not a delegation-decay rule."
+    },
+    {
+      "sample_id": "KR-41ce12d488c4",
+      "aligns": false,
+      "rationale": "States only that product projects shared infrastructure, with no evolution, qualification, or promotion-eligibility semantics."
+    },
+    {
+      "sample_id": "KR-460555ee99f6",
+      "aligns": false,
+      "rationale": "Validates Skill wiring correctness; it contains no delegation lifecycle, binding decay, or invalidation behavior."
+    },
+    {
+      "sample_id": "KR-462b4398a1d3",
+      "aligns": true,
+      "rationale": "Defines blind retry before unknown-effect reconciliation as critical and requires reconciliation; direct effect-reconciliation rule."
+    },
+    {
+      "sample_id": "KR-47b3ff947c73",
+      "aligns": false,
+      "rationale": "Memory projection of persistent world state, skill bindings, and history to temporary surfaces; projection mechanism, not delegation decay."
+    },
+    {
+      "sample_id": "KR-48703499fdad",
+      "aligns": false,
+      "rationale": "Only records a retained runtime-binding design; it specifies no binding lifecycle, invalidation, currentness, or decay behavior."
+    },
+    {
+      "sample_id": "KR-4f31c32075dd",
+      "aligns": false,
+      "rationale": "Chooses the minimal sufficient owner for overlapping Skills; ownership/delegation selection, not permit interception."
+    },
+    {
+      "sample_id": "KR-5bf2ebb69bae",
+      "aligns": false,
+      "rationale": "Untrusted remote descriptor and credential/issuer checks; local qualification is only one verification step, not evolution-eligibility governance."
+    },
+    {
+      "sample_id": "KR-5cf50c83a6c6",
+      "aligns": false,
+      "rationale": "Limits Campaign A exit to granting eligibility; it does not describe intercepting, denying, or enforcing a permit."
+    },
+    {
+      "sample_id": "KR-5fe69e1ffd33",
+      "aligns": false,
+      "rationale": "Memory-poisoning threat and mitigations; candidate promotion is only one control, not the evolution-eligibility mechanism itself."
+    },
+    {
+      "sample_id": "KR-608d2f46e675",
+      "aligns": false,
+      "rationale": "Composes a schema version from artifact, term-freeze, and requirement-binding versions; no delegation or binding decay."
+    },
+    {
+      "sample_id": "KR-6aab03dd707b",
+      "aligns": false,
+      "rationale": "States only the distinction that developer tests are not TQAEP; no interception or permit-enforcement semantics."
+    },
+    {
+      "sample_id": "KR-6d5d407a606e",
+      "aligns": false,
+      "rationale": "Schema-version compatibility governance preventing silent reinterpretation; the qualification schema field name does not make it an eligibility mechanism."
+    },
+    {
+      "sample_id": "KR-6d9a263253a4",
+      "aligns": true,
+      "rationale": "Requires TQAEP to be completed and frozen before DEV/OPS execution; a direct pre-execution gate/interception precondition."
+    },
+    {
+      "sample_id": "KR-7307e4ce0be2",
+      "aligns": false,
+      "rationale": "Defines independent qualification paths for DEV/OPS; qualification eligibility, not permit interception."
+    },
+    {
+      "sample_id": "KR-74c2d6c4ca6d",
+      "aligns": true,
+      "rationale": "Defines reconciliation of effect-state consistency across tools and requires adapter support; direct effect reconciliation."
+    },
+    {
+      "sample_id": "KR-7e7040063cad",
+      "aligns": true,
+      "rationale": "Defines the explicit authority receipt that changes capability promotion lifecycle; core promotion-eligibility authority."
+    },
+    {
+      "sample_id": "KR-7e98882e7dae",
+      "aligns": true,
+      "rationale": "Warns that retrying unknown non-idempotent effects can duplicate side effects and requires no-retry plus rollback/human; direct effect reconciliation."
+    },
+    {
+      "sample_id": "KR-816291e55c59",
+      "aligns": true,
+      "rationale": "Defines the technical/eval qualification state machine from research candidate to qualified/rejected/quarantined; direct eligibility states."
+    },
+    {
+      "sample_id": "KR-8297ff0f265b",
+      "aligns": true,
+      "rationale": "Session-lineage binding whose generation changes on recovery/rebind/fork to invalidate in-flight writers/tokens; direct binding-decay semantics."
+    },
+    {
+      "sample_id": "KR-85979453a71e",
+      "aligns": true,
+      "rationale": "Qualification-verification fixture explicitly exercising stale generation and PEP bypass; relevant to policy-enforcement interception testing."
+    },
+    {
+      "sample_id": "KR-8860b7e92eb5",
+      "aligns": true,
+      "rationale": "Defines the qualification workload and required evidence dimensions; directly part of the qualification-eligibility mechanism."
+    },
+    {
+      "sample_id": "KR-886fd5cd7e4d",
+      "aligns": true,
+      "rationale": "Defines the external provider-binding lifecycle state set including unbound, qualified, disabled, and exited; direct binding lifecycle/decay state model."
+    },
+    {
+      "sample_id": "KR-8afe4f87ce47",
+      "aligns": false,
+      "rationale": "Independent acceptance mechanism and evaluator non-release separation; qualification/acceptance governance, not runtime permit interception."
+    },
+    {
+      "sample_id": "KR-8b1683d25016",
+      "aligns": true,
+      "rationale": "Makes an unreadable host binding BLOCKED_EXTERNAL at bootstrap and forbids a persistent-bound claim; direct binding-validity decay guard."
+    },
+    {
+      "sample_id": "KR-8e2c71639995",
+      "aligns": false,
+      "rationale": "Binding lifecycle state machine whose BINDABLE condition merely includes qualification among several prerequisites; the mechanism is binding state/delegation decay, not evolution eligibility."
+    },
+    {
+      "sample_id": "KR-9206fc66fe78",
+      "aligns": false,
+      "rationale": "Requires freshness/raw backing of Campaign A evidence edges; evidence coverage, not interception."
+    },
+    {
+      "sample_id": "KR-92c88a946dbe",
+      "aligns": false,
+      "rationale": "Defines root-cause repair and fresh regression evidence before requalification; eligibility lifecycle, not interception."
+    },
+    {
+      "sample_id": "KR-99861e10a841",
+      "aligns": true,
+      "rationale": "Old host bindings become unusable on plugin/profile/policy drift and must be invalidated and remounted; direct binding decay/invalidation."
+    },
+    {
+      "sample_id": "KR-9a282b82ce8a",
+      "aligns": false,
+      "rationale": "States only that unrelated tasks do not trigger the router; scope/routing boundary, not interception or denial."
+    },
+    {
+      "sample_id": "KR-9ad4eb55c7b2",
+      "aligns": false,
+      "rationale": "Asserts a single formal construction and qualification system; architectural uniqueness, not permit interception."
+    },
+    {
+      "sample_id": "KR-9e36d4f524e3",
+      "aligns": false,
+      "rationale": "General projection of source semantics into schemas, policies, traces, and compatibility constraints; not delegation decay."
+    },
+    {
+      "sample_id": "KR-a0de2f7c5222",
+      "aligns": false,
+      "rationale": "Router POS rule that explicit triggers call only the necessary pipeline; invocation minimization, not interception or denial."
+    },
+    {
+      "sample_id": "KR-a50c399e7ccb",
+      "aligns": true,
+      "rationale": "Defines the SOURCE_NATIVE qualification status values including active, pilot, degraded, quarantined, and disabled; direct eligibility status model."
+    },
+    {
+      "sample_id": "KR-a5b81becc7e1",
+      "aligns": true,
+      "rationale": "Requires idempotency, stop, checkpoint, and reconciliation and forbids retry of unknown effects; direct effect recovery/reconciliation."
+    },
+    {
+      "sample_id": "KR-a74e9ccfbab2",
+      "aligns": false,
+      "rationale": "Binds a scored run to a tuple digest; evidence freeze/integrity, not interception."
+    },
+    {
+      "sample_id": "KR-a8d0dadb4d2e",
+      "aligns": true,
+      "rationale": "Defines promotion authority for release/rollback and extension approval with explicit non-self-approval constraints; core promotion eligibility."
+    },
+    {
+      "sample_id": "KR-b44084f47278",
+      "aligns": false,
+      "rationale": "Read-only anti-downgrade rule preserving canonical writer identity/current truth; no delegation lifecycle or binding decay."
+    },
+    {
+      "sample_id": "KR-ba33b567f8ab",
+      "aligns": false,
+      "rationale": "Tool integration via ToolBinding/MCP plus permission and command constraints; not delegation decay or binding invalidation."
+    },
+    {
+      "sample_id": "KR-ba65acc6441e",
+      "aligns": true,
+      "rationale": "Separates evidence/qualification documents and aggregates them under DOC-08 while preserving separation of duties; core qualification evidence governance."
+    },
+    {
+      "sample_id": "KR-bce906273564",
+      "aligns": true,
+      "rationale": "Explicitly executes candidate-promotion eligibility determination; direct evolution-eligibility mechanism."
+    },
+    {
+      "sample_id": "KR-bd6f0b5efdbd",
+      "aligns": true,
+      "rationale": "Defines the provider-binding reference used by runtime/session/ops and makes ungated automatic runtime binding fail; direct binding validity/authorization rule."
+    },
+    {
+      "sample_id": "KR-bd80f37a784d",
+      "aligns": true,
+      "rationale": "Bars compile, test, or popularity from directly starting production; core no-auto-promotion eligibility rule."
+    },
+    {
+      "sample_id": "KR-c446433100db",
+      "aligns": true,
+      "rationale": "Requires local requalification so remote success cannot contaminate local qualification truth; direct eligibility mechanism."
+    },
+    {
+      "sample_id": "KR-c6ffc69a30ed",
+      "aligns": true,
+      "rationale": "Defines binding lifecycle states from unbound to degraded/migrating/unbound/retired and requires current generation and qualification; direct binding decay/state semantics."
+    },
+    {
+      "sample_id": "KR-cc513c09acfa",
+      "aligns": true,
+      "rationale": "Routes forbidden/non-trigger cases away; direct blocking and denial behavior in an interception router."
+    },
+    {
+      "sample_id": "KR-d6ac398c5501",
+      "aligns": false,
+      "rationale": "Core A/B qualification via TQAEP is a qualification-eligibility mechanism, not permit interception."
+    },
+    {
+      "sample_id": "KR-d9c711ac58aa",
+      "aligns": false,
+      "rationale": "Static mapping of native capabilities to SWNF semantics; no delegation lifecycle, binding validity, or decay semantics."
+    },
+    {
+      "sample_id": "KR-dadfb477e4db",
+      "aligns": true,
+      "rationale": "Defines the sole TQAEP qualification pipeline/lane; directly part of evolution and qualification eligibility infrastructure."
+    },
+    {
+      "sample_id": "KR-ddd98de31f5f",
+      "aligns": false,
+      "rationale": "Requires fresh/raw-backed Campaign B evidence edges; evidence coverage, not interception."
+    },
+    {
+      "sample_id": "KR-df26cd333faf",
+      "aligns": false,
+      "rationale": "Independent evidence/oracle checker and builder-independence rule; acceptance governance, not runtime interception."
+    },
+    {
+      "sample_id": "KR-e3b64caf927e",
+      "aligns": true,
+      "rationale": "Defines the execution-binding contract including qualified runtime adapter, workspace, lease, sandbox policy, and cancel/checkpoint channels; relevant to binding lifecycle/teardown."
+    },
+    {
+      "sample_id": "KR-e61e945719bf",
+      "aligns": true,
+      "rationale": "Induces lost or ambiguous receipts to test UNKNOWN_EFFECT handling; direct effect-reconciliation verification."
+    },
+    {
+      "sample_id": "KR-e6c1c13ce0d6",
+      "aligns": false,
+      "rationale": "Binds specifications to exact document clauses; static requirements traceability, not delegation decay."
+    },
+    {
+      "sample_id": "KR-e7efbff75c47",
+      "aligns": true,
+      "rationale": "Defines the evidence/TQAEP fabric linking qualification and evidence with IA handoff; directly supports qualification-eligibility governance."
+    },
+    {
+      "sample_id": "KR-f3ebc1152884",
+      "aligns": true,
+      "rationale": "Defines dynamic selection of a suitable implementation-provider binding based on current conditions; relevant to binding selection and rebinding."
+    },
+    {
+      "sample_id": "KR-f8f772f3ca15",
+      "aligns": false,
+      "rationale": "Hard-limit uniqueness rule prohibiting a second TQAEP; architectural constraint, not interception behavior."
+    },
+    {
+      "sample_id": "KR-f9a2f6a06b60",
+      "aligns": true,
+      "rationale": "Limits specific product versions to qualification inputs and denies them FABRIC authority; direct eligibility and authority boundary."
+    },
+    {
+      "sample_id": "KR-fa072dd795b0",
+      "aligns": true,
+      "rationale": "Records an attempted external action and requires readback/reconciliation against TCA/evidence; direct effect tracking and reconciliation."
+    },
+    {
+      "sample_id": "KR-fa491879b5d1",
+      "aligns": true,
+      "rationale": "Recovery performs explicit account selection/rebind and cleans stale bindings; direct binding decay cleanup/rebinding."
+    },
+    {
+      "sample_id": "KR-fa9ddeee9e6d",
+      "aligns": true,
+      "rationale": "Asserts the sole formal construction and qualification system; directly concerns qualification-system uniqueness and eligibility governance."
+    },
+    {
+      "sample_id": "KR-fbb05ddb27f7",
+      "aligns": true,
+      "rationale": "Defines runtime scope-binding resolution with ACTIVE_SCOPE-to-TEARDOWN lifecycle and fail-closed handling of scope leaks; direct binding lifecycle decay/termination."
+    }
+  ]
+}

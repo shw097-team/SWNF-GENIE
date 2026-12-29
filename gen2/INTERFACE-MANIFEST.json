@@ -1,0 +1,241 @@
+{
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "created_date": "2026-12-29",
+  "file_hashes": {
+    "board/activation.py": "24bca95faf016f3e5ac3cb7ed75faec8a95c38abc78ca2f48cdd7652bad4360a",
+    "board/claim.py": "45619ade878200f588c6d8a20e1594f5b9b7d632bc241b1193cb2126e6908606",
+    "board/compiler.py": "483d35b1d1341f6422b55ccd68c8827f8d66eb09aa8ddaeccd48b52aeb20d137",
+    "board/contracts/adapters/aes_adapter.py": "4ebbe1f18488587c9f972d75570e6bb8666ca820e32d0e8994617ec970dee4f4",
+    "board/contracts/adapters/gen1_adapter.py": "a2b292901065b26f36497064136341f35f0b084a62719d6db328f3945d3cc0e0",
+    "board/contracts/baseline.py": "d4735de461b39f2de0830006924bdfc18f6528abb12d4494966ca2647af2e1d8",
+    "board/contracts/common.py": "f05aaa72afd2e6c6665e7f787259a32d3f2da0741a6da869e5fba64f560f84a3",
+    "board/contracts/models.py": "958e22b5b30189c21aa92bb87ba4af751ecd49e6258ef61da8f1a2ecfba78a4f",
+    "board/contracts/observability.py": "37821104ae3ecc89263c80bcba72b75026fdbe8790ba8d3168259ecf6cc29485",
+    "board/contracts/schema_validate.py": "e40c18a8f11d095ac0e09fcc5cb25bd2d64dc22c126008a93481f066d9e796ea",
+    "board/dispatch.py": "6caf5aa0a76649087793c7fdfa5d2d399bf0c10a57816da2223c5efd8a8750a1",
+    "board/events.py": "e808f7511f0175d922943955e85d40fff7942a6c535de531b8a06fec4bd547d5",
+    "board/gates.py": "bd7a081e9e733b8c2f9b54e161964db79156e850e10698cbb2363b2a2ab81cf4",
+    "board/graph.py": "fdab3abc836ce7e8b52ab7c197673276388af0e9cde6aefdfdf962ce9e704174",
+    "board/projection.py": "fef647434e6f14282dd069ccec28809231f3d146cead10348c86ccdeb86d3bed",
+    "board/reconcile.py": "e57d064704d6efc32613d576e4226d9969ec8f76de14d26ef6e177ff13a26b93",
+    "board/schema/activation_decision.schema.json": "a68c624cecb9646f680fafdae6b4f2e9d401c60ff8e40f191fc3b3d9d925184a",
+    "board/schema/board_event.schema.json": "9fc1c0e3ed8de9db0f629d3f32246845ed781ee797d784ac1a55621319146629",
+    "board/schema/board_manifest.schema.json": "0b3a6c6b80c528592f4f446085691f1c5cce7abe3bd75db7d74b5e03b3309d46",
+    "board/schema/card_contract.schema.json": "991bc6e55febb1b2f2276a80e3241b4c1d351985edaeb5bcf4d16b6bf411f1f0",
+    "board/schema/evidence_binding.schema.json": "9daf94d377639c9f9cdc35629bd31e88aec6f4f620c1eac39b69ef617fbcdfbe",
+    "board/schema/gate_decision.schema.json": "83a66454e59add5d6aead40a6bfb26703f830e7f76edd4a91ac563b9273cd378",
+    "board/schema/gate_prepared.schema.json": "bdf3bad2eda7db5bcc22081267e5c739bf08a35e7809bc930dda29b3ea7b5750",
+    "board/schema/nine_dim_baseline.schema.json": "fd1c078d556ff615d8ecfe98cd2b58548bde5de10f67e9cfc9dc553e0b262089",
+    "board/schema/reconciliation_receipt.schema.json": "94777d649d85d9fec5f3a44eaac1d0a6a45f4ebc963986e0d6cee1933af234bd",
+    "board/schema/research_bundle.schema.json": "df7d12e97f1dd953521633226ba78c6ce1f0664d06e0b9bd1175b598859d511e",
+    "board/shadow.py": "73074d436b09be736ac3b73b974eacee9708c8c7ba8224431f3e810a54db135e",
+    "board/trigger.py": "c32a8f657d3e838ccbcc2a0614baa8f064b5e101334cd6ccf547d8e330a9e2d3",
+    "board/view.py": "efab66e64ec86147c36650271b6f39ceeb40a3379c681f77c6b10ce562e90b5e",
+    "cli/board_cli.py": "a99926d84c6bc89f143e90381e4ce141c5998bf74d5ba42fb15e19c14c114f88",
+    "policies/OBSERVABILITY-1.json": "3b8ed209784cd10b2291b67cd0a0633f893e99cf15f1418efb27d80cf8d57622",
+    "policies/POLICY-DIGESTS.json": "7a1799b6a503c2c771c9b3f8c2ae446dc52f3069caa7871ebc0fc34cee818670",
+    "policies/SHADOW-BOARD-1.json": "9299043802c3637811d462027018b72c33f53d1bbc86b17fd685625cd991fdc6",
+    "policies/domain-policy-core6-1.0.0.json": "285c51bde7136ae3476a5a0c6e1e21a3b130d11e9f4a8005c37e5b7888a1bcfa"
+  },
+  "frozen_boundaries": [
+    {
+      "entry": "board.compiler:BoardCompiler.compile(request, facts, research_bundles, draft_spec) -> BoardDraft|STRUCTURED_RETURN|NO_BOARD|BLOCKED|UNKNOWN_RISK_BLOCKED",
+      "files": [
+        "board/compiler.py",
+        "board/contracts/models.py",
+        "board/schema/card_contract.schema.json"
+      ],
+      "id": "board_compiler_input_v1",
+      "inputs": [
+        "request{request_id,raw_intent,non_goals}",
+        "facts{BoardTriggerFacts}",
+        "research_bundles[ResearchBundle]",
+        "draft_spec{board_id,cards,manifest,shadow_criteria,baseline_receipt}"
+      ],
+      "kind": "input_contract",
+      "outputs": [
+        "board_digest",
+        "status",
+        "manifest",
+        "cards",
+        "audit",
+        "dispatch_count=0"
+      ],
+      "version": "1.0.0"
+    },
+    {
+      "contract": "Nine-dimension baseline receipt (R1..R9) must be PASS with anchors/verdict before compile; missing -> STRUCTURED_RETURN, zero dispatch, only missing dimensions listed",
+      "entry": "board.contracts.baseline:validate_baseline, structured_return_slip",
+      "files": [
+        "board/contracts/baseline.py",
+        "board/schema/nine_dim_baseline.schema.json"
+      ],
+      "id": "nine_dim_baseline_check_contract_v1",
+      "kind": "gate_contract",
+      "policy_source": "2026-12-29",
+      "version": "1.0.0"
+    },
+    {
+      "entry": "board.contracts.models:validate_card_contract, compute_contract_digest",
+      "files": [
+        "board/schema/card_contract.schema.json",
+        "board/contracts/models.py"
+      ],
+      "forbidden_fields": [
+        "status"
+      ],
+      "id": "card_contract_v1",
+      "kind": "schema",
+      "version": "v1"
+    },
+    {
+      "entry": "board.events:EventStore.append",
+      "envelope": [
+        "event_id",
+        "board_id",
+        "seq",
+        "event_type",
+        "occurred_at",
+        "actor_role",
+        "actor_ref",
+        "card_id?",
+        "payload",
+        "prev_event_digest",
+        "event_digest",
+        "scope"
+      ],
+      "event_types_file": "board/contracts/models.py:EVENT_TYPES",
+      "files": [
+        "board/events.py",
+        "board/schema/board_event.schema.json",
+        "board/contracts/models.py"
+      ],
+      "id": "board_event_v1",
+      "kind": "event_envelope",
+      "version": "1.0.0"
+    },
+    {
+      "entry": "board.gates:GateService.prepare_gate / GateService.decide_gate / GateService.decide_addendum / GateService.decide_addendum_action",
+      "fail_closed": "Default FailClosedVerifier; synthetic principals TEST_ONLY only; payload-bound digest; single-use nonce",
+      "fields": [
+        "gate_id",
+        "gate_version",
+        "board_id",
+        "action_digest",
+        "decision",
+        "decided_by",
+        "decided_at",
+        "nonce",
+        "auth_receipt"
+      ],
+      "files": [
+        "board/gates.py",
+        "board/schema/gate_decision.schema.json",
+        "board/schema/gate_prepared.schema.json"
+      ],
+      "id": "gate_decision_v1",
+      "kind": "auth_contract",
+      "version": "1.0.0"
+    },
+    {
+      "bdu_mapping": "dispatch_unit_id=BDU-<H(board_id|card_id|contract_digest|attempt_no)[:24]>; mission=dispatch_unit; plan=PLAN-<H>; activation=ACT-<H>; task_id=card_id; lane=LANE-<H>[:20]",
+      "entry": "board.contracts.adapters.aes_adapter:aes_reconcile_record, aes_mapping, bdu_id",
+      "fields": [
+        "schema",
+        "scope",
+        "board_id",
+        "card_id",
+        "dispatch_unit_id",
+        "lease_id",
+        "fencing_token",
+        "epoch",
+        "effect_id",
+        "idempotency_key",
+        "action_digest",
+        "status",
+        "receipt_ref"
+      ],
+      "files": [
+        "board/contracts/adapters/aes_adapter.py"
+      ],
+      "id": "aes_reconcile_format_v1",
+      "kind": "ledger_reconcile_format",
+      "version": "AES-RECONCILE/1"
+    },
+    {
+      "entry": "board.contracts.adapters.gen1_adapter:gen1_available, pave_evaluate_erc, IoelJournal, validate_worker_payload, spfr_project_readonly",
+      "files": [
+        "board/contracts/adapters/gen1_adapter.py"
+      ],
+      "id": "gen1_adapter_boundary_v1",
+      "kind": "read_only_adapter_boundary",
+      "read_only": true,
+      "version": "1.0.0"
+    },
+    {
+      "entries": [
+        "board.compiler:BoardCompiler.compile",
+        "board.shadow:ShadowRunner.run_once",
+        "board.view:build_board_view",
+        "cli.board_cli:main"
+      ],
+      "files": [
+        "board/compiler.py",
+        "board/shadow.py",
+        "board/view.py",
+        "cli/board_cli.py"
+      ],
+      "id": "maker_call_entry_v1",
+      "kind": "call_entry",
+      "version": "1.0.0"
+    },
+    {
+      "entry": "board.reconcile:Reconciler.reconcile, trace_accepted_card",
+      "files": [
+        "board/reconcile.py",
+        "board/schema/reconciliation_receipt.schema.json"
+      ],
+      "id": "reconciliation_receipt_v1",
+      "kind": "acceptance_receipt",
+      "version": "1.0.0"
+    },
+    {
+      "entry": "board.gates:EvidenceService.bind_evidence / check_freshness / invalidate / watch_versions",
+      "files": [
+        "board/gates.py",
+        "board/schema/evidence_binding.schema.json"
+      ],
+      "id": "evidence_binding_v1",
+      "kind": "evidence_contract",
+      "version": "1.0.0"
+    },
+    {
+      "entry": "board.activation:StageController.request_activation, ActivationEvaluator",
+      "files": [
+        "board/activation.py",
+        "board/schema/activation_decision.schema.json"
+      ],
+      "id": "activation_decision_v1",
+      "kind": "owner_policy_gate",
+      "pin": {
+        "policy_id": "SHADOW-BOARD/1",
+        "sha256": "9299043802c3637811d462027018b72c33f53d1bbc86b17fd685625cd991fdc6"
+      },
+      "version": "1.0.0"
+    }
+  ],
+  "frozen_boundary_rule": "Boundaries listed here are frozen for consumers (card54 MAKER expansion may consume or formally replace+migrate). Internal implementation may evolve without manifest version bump while schemas/entry signatures remain compatible; any breaking boundary change requires new manifest version + migration note.",
+  "host_authenticity_verified": false,
+  "manifest_type": "INTERFACE-CONTRACT-MANIFEST/1",
+  "manifest_version": "1.0.0",
+  "pins": {
+    "ACCEPTANCE-MATRIX.tsv": "c4c12da0be00dbfeb84174496c5c08ef36f51b2552cd4ec442788b45d98e62bf",
+    "OBSERVABILITY-1.json": "3b8ed209784cd10b2291b67cd0a0633f893e99cf15f1418efb27d80cf8d57622",
+    "SHADOW-BOARD-1.json": "9299043802c3637811d462027018b72c33f53d1bbc86b17fd685625cd991fdc6",
+    "TRACEABILITY-MATRIX.tsv": "3ee04a854e586bb67074cf0595b411d0a71e1f3943dd43b187fbf5ef601f2ab2",
+    "bundle_digest": "bf005deefac202dd11465494bd6524487bac6c0a4ffea5a2a0435f3f28335067",
+    "content_digest": "c882ba9a5c2aa7f714434cbf5bf0b413ed260adba42e8b9f1f9538679af0b1f2"
+  },
+  "policy_source_date": "2026-12-29",
+  "product": "GENIE family L2 slice - General Manager Board Kernel (AMBP v1.0)"
+}

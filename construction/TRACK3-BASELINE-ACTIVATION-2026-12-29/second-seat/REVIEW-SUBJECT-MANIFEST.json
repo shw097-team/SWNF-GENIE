@@ -1,0 +1,671 @@
+{
+  "bytes_total": 6143496,
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "digest": "sha256:b224f067d4c862bf2a406cdd334fdcf5c29b21f93ca5a1a63565685da1095a82",
+  "excluded": [
+    "second-seat/**",
+    "seal/**",
+    "__pycache__/**"
+  ],
+  "file_count": 127,
+  "files": [
+    {
+      "bytes": 6786,
+      "path": "ACCEPTANCE-CARD.md",
+      "sha256": "644536d566bb5bba67c6b48d2dcd7a0e5f0b48c0643dc6aafab21e14cf14289c"
+    },
+    {
+      "bytes": 1017,
+      "path": "COST-LEDGER.json",
+      "sha256": "2d7a3b7fca2c8f9ba6f166c434ddea5e4c655cb8c594138ad11102a1af86a756"
+    },
+    {
+      "bytes": 4495,
+      "path": "EXIT-GATE.json",
+      "sha256": "4f0b1ba4c430f6e43f920a00631aceebe49a0487b2878e999cf68aca754602ba"
+    },
+    {
+      "bytes": 4900,
+      "path": "FINAL-REPORT.md",
+      "sha256": "3de01d2714cd09d870233cf9dfb7764f22118a173842f9d9ee54a2347816ab99"
+    },
+    {
+      "bytes": 2483,
+      "path": "GOAL.md",
+      "sha256": "2bb30dacdc80957a6b9dc09637d090bd3fb2f5afc48a48e788d329538d62d58a"
+    },
+    {
+      "bytes": 5714,
+      "path": "HANDOFF.md",
+      "sha256": "d02c602634c43626ffae9119c9d6fc2f778969c24813681613b5ec08dd88f830"
+    },
+    {
+      "bytes": 4266,
+      "path": "MUST-PASS-FREEZE.json",
+      "sha256": "1a0eb5f5e7a3e33f285b848ff5c928a4c61187fa586986dbc4884e023f121a89"
+    },
+    {
+      "bytes": 3514,
+      "path": "PLAN.md",
+      "sha256": "eee465948504eca07025c36b369df6ba3625169bccd34c078928c6b51872b48b"
+    },
+    {
+      "bytes": 891,
+      "path": "README.md",
+      "sha256": "f0b945a402dbabb9be39697b91a3722a704e29dc12c2156ac8c1b84e1dc3e1ba"
+    },
+    {
+      "bytes": 3046,
+      "path": "SCOPE-RECONCILIATION.md",
+      "sha256": "b21758106cd4958f16cb3072fbc62066356d3fa78566a25550bab694db3e8edd"
+    },
+    {
+      "bytes": 2581,
+      "path": "TASKS.tsv",
+      "sha256": "4b44b24803b917663de2f7961f6937d5fce21528c2de4e866d9df2ba6749ced4"
+    },
+    {
+      "bytes": 2091,
+      "path": "TASK_LIST.md",
+      "sha256": "704a4d72b69c4538ce41db40a7cc0c93b6e557e81e652e0fdefd3afc0af1af9e"
+    },
+    {
+      "bytes": 3244,
+      "path": "UNKNOWN-DISCLOSURE.md",
+      "sha256": "2e1e53108536cab93b1867ab6a9bca4b375a0cf34cde1eb6e257320635129cf1"
+    },
+    {
+      "bytes": 524,
+      "path": "control/goal-plan-setup.json",
+      "sha256": "1547519865b0cbfd85fd45f55ecfc9fe0752bcbfeba0cea3de0fdcdda580080d"
+    },
+    {
+      "bytes": 499,
+      "path": "control/jit-state.json",
+      "sha256": "3e5bd59e402cb467fc49efe7fd5ff83422c9643666f530cb91f23d7650694027"
+    },
+    {
+      "bytes": 2214,
+      "path": "control/loop-log.jsonl",
+      "sha256": "e0291b3be97596b88ab0801d5592d941bea769acdd2632f83136c6fc577a7448"
+    },
+    {
+      "bytes": 31845,
+      "path": "control/start-snapshot.json",
+      "sha256": "2d350f23d40537304cb577f50f1642db14560d370aa752e1bea4534525d0ebf9"
+    },
+    {
+      "bytes": 5538,
+      "path": "evidence/acceptance/ACCEPTANCE-STATUS-REGISTER.json",
+      "sha256": "909e4ab3737b230ebb828be69c8e41cd373209f7c195592bee74f8d2b1f3fcca"
+    },
+    {
+      "bytes": 1123,
+      "path": "evidence/acceptance/ACCEPTANCE-STATUS-REGISTER.md",
+      "sha256": "4f6d0ef84cf6f0aefda6bd724d7376110f2cc9e71637d61b78cf575dfc8cae3a"
+    },
+    {
+      "bytes": 2092,
+      "path": "evidence/acceptance/query_baseline_status.py",
+      "sha256": "3f066c4e126bc89e7d12b25a23979387f177117a8510c19f191b52758f64224f"
+    },
+    {
+      "bytes": 1726,
+      "path": "evidence/activation-reconcile/activation-item-verdicts-v1.json",
+      "sha256": "a85978a0141ae6bd9f68b119d01276128847f7aa026acf7518adf7c90144eb56"
+    },
+    {
+      "bytes": 9833,
+      "path": "evidence/activation-reconcile/activation-item-verdicts.json",
+      "sha256": "fd31c7771f5564cf6b52edeb018057b7f354f0c892cf0fcf02a9452af26cf4ee"
+    },
+    {
+      "bytes": 13306,
+      "path": "evidence/activation-reconcile/agent-activation-audit.json",
+      "sha256": "9d7104c78cea905a722558cf44ed025ec39fc6f97f339ba3fb6502464bf5215e"
+    },
+    {
+      "bytes": 1114,
+      "path": "evidence/activation-reconcile/blind-answer-reconcile.json",
+      "sha256": "f0a9fb7dd86fea58c071c2b1cdf55f88278770f7e45ed8e8dd5ddef3c1c01158"
+    },
+    {
+      "bytes": 4534,
+      "path": "evidence/activation-reconcile/citation-gate-rerun.json",
+      "sha256": "c385d6c14de2ba48ac8307e4f26d289a82b31813e871f76a31795fab445cd3cb"
+    },
+    {
+      "bytes": 3310,
+      "path": "evidence/activation-reconcile/conflict-round2-deep-review.json",
+      "sha256": "5dbdfb01c447cf23653221c5147353052c90b5a2b45529a60cd3d7ef60d84003"
+    },
+    {
+      "bytes": 56376,
+      "path": "evidence/activation-reconcile/conflict-round2-independent-sample.json",
+      "sha256": "feb4f49c585a3ab689c077d8c38a32ba88f50c89e255aa9ac624bfb799055453"
+    },
+    {
+      "bytes": 30194,
+      "path": "evidence/activation-reconcile/conflict-round2-second-check.json",
+      "sha256": "41b2608a4da3c5726f0daadffb330d04dd8aa4acc859aedfa8fd01efd672a136"
+    },
+    {
+      "bytes": 246,
+      "path": "evidence/activation-reconcile/conflict-round2-template-analysis.tsv",
+      "sha256": "2bf80ee37747ab8c55c347a590d91a5cfb4d1cecc3abf8a152f146cfe205d2bf"
+    },
+    {
+      "bytes": 3021,
+      "path": "evidence/activation-reconcile/consumer-pack-reconcile.json",
+      "sha256": "e8e19cfbcbe6c6b63726839e34adab2970b7f192b2d30c311e3e69a4cb8a48ce"
+    },
+    {
+      "bytes": 9847,
+      "path": "evidence/activation-reconcile/drift-five-recompute.json",
+      "sha256": "4e27764e0d0f08b81a8e602b5ef48bae022fa1bc69e17d5521645783d13c3bb1"
+    },
+    {
+      "bytes": 4476,
+      "path": "evidence/activation-reconcile/false-negative-deep-review.json",
+      "sha256": "c9be8c2ec1d765e37e7bad4448f678635702a2c08243feec9fe5ab135ccd6d6c"
+    },
+    {
+      "bytes": 267447,
+      "path": "evidence/activation-reconcile/false-negative-independent-retest.json",
+      "sha256": "864a5b006db227ea95d01559d11144ae720e7cb9b2ce72568bb06dfa9e01a362"
+    },
+    {
+      "bytes": 16251,
+      "path": "evidence/blind-consumer/ANSWER-KEY-SEALED.json",
+      "sha256": "8dcb0e21289346870422df1db803d3452597029b6630e10a0581c899a31f85e6"
+    },
+    {
+      "bytes": 447,
+      "path": "evidence/blind-consumer/README.md",
+      "sha256": "0c75be2e7434a4fac71296e58318f8dfb94fd77cf5b1c708a20584d6c85c41f1"
+    },
+    {
+      "bytes": 1896,
+      "path": "evidence/blind-consumer/SCORING-RUBRIC-ERRATA.json",
+      "sha256": "ba18c14cd2373ff6770bab78cfbc6140e2e9a540d9aa7c687502da670bbbc022"
+    },
+    {
+      "bytes": 8233,
+      "path": "evidence/blind-consumer/answer-drift-violations.json",
+      "sha256": "627fc0609b1c9b33c6757a95d344fb0a8b0580107e0a1f4311d13ec4bc4d35af"
+    },
+    {
+      "bytes": 22080,
+      "path": "evidence/blind-consumer/blind-answers-agent-1.json",
+      "sha256": "9a4f3a8104b7b7332d3a2a26b22459427f05a9826d1dafbf96d40f11c9a952a8"
+    },
+    {
+      "bytes": 18245,
+      "path": "evidence/blind-consumer/blind-answers-agent-2.json",
+      "sha256": "86c52823e5fd2883f9b62b075bd6bca057832661a94af7f566d8721c1f060bb4"
+    },
+    {
+      "bytes": 6434,
+      "path": "evidence/blind-consumer/questions-PUBLIC.json",
+      "sha256": "b3d92418e0e30a5abbccfbed3d8f1829642aa56e6ac69d2f53debe300ac6c7cb"
+    },
+    {
+      "bytes": 41726,
+      "path": "evidence/blind-consumer/score-agent-1-v2.json",
+      "sha256": "d34cddf512cbce05dc46d23304d2b5084912fb6c4eb41f912f819a919bf0bafa"
+    },
+    {
+      "bytes": 41782,
+      "path": "evidence/blind-consumer/score-agent-1.json",
+      "sha256": "758c7698b48fdefd23c8b1391ecb0c0a65503d3c82366b779713430fe17688d5"
+    },
+    {
+      "bytes": 38323,
+      "path": "evidence/blind-consumer/score-agent-2-v2.json",
+      "sha256": "2bbfb9709d3d895de9c4b8ce1e1fd6af19ebd27fe6218e4cb87e3a003a11aed1"
+    },
+    {
+      "bytes": 38394,
+      "path": "evidence/blind-consumer/score-agent-2.json",
+      "sha256": "87493dfc026f1077bdf3a6ed14c54f7b04ffa3e840b03d146410d57ecd842994"
+    },
+    {
+      "bytes": 10274,
+      "path": "evidence/blind-consumer/score-summary-v2.json",
+      "sha256": "56f10785771811f268c1aff7bf4126fc09c206f508dc94257e0882ae82218794"
+    },
+    {
+      "bytes": 7903,
+      "path": "evidence/blind-consumer/score-summary.json",
+      "sha256": "7e52cb40a5265eb1b87be89b4a4b6d77b5cd3d20bc2f6fc7f7f5dab1ab36fb87"
+    },
+    {
+      "bytes": 1189,
+      "path": "evidence/blind-consumer/seal-receipt.json",
+      "sha256": "69b591c75c8187f0ea41c9f4671d26adf963b175d326db25c4358eff3a8f57db"
+    },
+    {
+      "bytes": 6621,
+      "path": "evidence/governance/drills/isolated-channel-drills.json",
+      "sha256": "1a586e42b175361cbd3c85d984af881615630520fa4813b46923cb21e5ef3bb1"
+    },
+    {
+      "bytes": 19883,
+      "path": "evidence/governance/flywheel-real-vs-drill.json",
+      "sha256": "ee0de65944910f587921b6165ef2f457b9a863e3057dc9bea125d6221e1352c9"
+    },
+    {
+      "bytes": 9089,
+      "path": "evidence/governance/governance-batch-candidates.tsv",
+      "sha256": "c833fc31cae649eecb81c42b70dec91957bf751d18a84ca625ab3b842afdf00e"
+    },
+    {
+      "bytes": 45257,
+      "path": "evidence/governance/governance-batch-proposal.json",
+      "sha256": "9a2a39a61de9498d89c423e7ae37133cf2b0d34d3adb93d270ba964f80bc8205"
+    },
+    {
+      "bytes": 1959,
+      "path": "evidence/governance/provenance-upgrade/CHANNEL.json",
+      "sha256": "0bd281d6200bbf89a37e3376ee4344ae2f7d292b4819bb1c4ffbb224d141800b"
+    },
+    {
+      "bytes": 61635,
+      "path": "evidence/governance/provenance-upgrade/first-batch.json",
+      "sha256": "8eafda2b66e080a340446ac54bcd0dee78c0a95f0eb2c24b2fc35096dfa8c6ec"
+    },
+    {
+      "bytes": 7351,
+      "path": "evidence/governance/provenance-upgrade/first-batch.tsv",
+      "sha256": "0fcfc9179eac4c8c054314a924fcd525153169e7d306e1796f426a9f8a83ed36"
+    },
+    {
+      "bytes": 43191,
+      "path": "evidence/governance/provenance-upgrade/source-anchor-checks.json",
+      "sha256": "9004a0f89d15bf5b6d94eb0093d5257f820fc61de40f8ad61cc585281d2b7920"
+    },
+    {
+      "bytes": 17936,
+      "path": "evidence/residuals/CARD16-RESIDUAL-WRITEBACK.json",
+      "sha256": "758c544a40f1fccd7acbfaff65ff796bcd8670f2d78a85b70dd91da101b7119c"
+    },
+    {
+      "bytes": 1255,
+      "path": "evidence/residuals/R-T3-02-investigation.json",
+      "sha256": "f3e7fafd535ff3b42a8f25507ebdc1fa34644d0d71899058aee8ea8b38129342"
+    },
+    {
+      "bytes": 1558,
+      "path": "evidence/residuals/R-T3-04-bridge.json",
+      "sha256": "7ac45ccc07e955b751e5120c0299a7e3aadd8b5e6116a024bfa2116281d884df"
+    },
+    {
+      "bytes": 546,
+      "path": "evidence/residuals/R-T3-05B-OFFDISK-REQUEST-PACK.md",
+      "sha256": "228e246c3a7b0f0f89b8676a7887733116bc912a7f688e110f4fea1ddbdc9b02"
+    },
+    {
+      "bytes": 4749,
+      "path": "evidence/residuals/R-T3-05B-offdisk-request-pack.json",
+      "sha256": "30a18c7ef26b6f7f40525a9197b206126d6f3f024a627544e380d0d949279503"
+    },
+    {
+      "bytes": 493550,
+      "path": "evidence/residuals/R-T3-05B-portable-seal-kit.zip",
+      "sha256": "37c3deb0d3b413f1d8bd152a9ea2ae9b94650efb021bb2638c45089267e09110"
+    },
+    {
+      "bytes": 5538,
+      "path": "evidence/residuals/R-T3-05B-portable-seal-kit/ACCEPTANCE-STATUS-REGISTER.json",
+      "sha256": "909e4ab3737b230ebb828be69c8e41cd373209f7c195592bee74f8d2b1f3fcca"
+    },
+    {
+      "bytes": 3682,
+      "path": "evidence/residuals/R-T3-05B-portable-seal-kit/BASELINE-MANIFEST.json",
+      "sha256": "dcc90b0d2624438b9245ff48e3c693f6bca6550d0d0e27a016f1ed9fc6eadf1a"
+    },
+    {
+      "bytes": 776,
+      "path": "evidence/residuals/R-T3-05B-portable-seal-kit/COPY-INSTRUCTIONS.md",
+      "sha256": "9620ca15d11f5fd844d038be440e2403da9d674243c9bb50ff6973b8552cfc68"
+    },
+    {
+      "bytes": 5177,
+      "path": "evidence/residuals/R-T3-05B-portable-seal-kit/OWNER-ACCEPTANCE-RECEIPT.json",
+      "sha256": "ff169649277023a5556847bc13b2569289b67d8ee7c01dc33a07251209bbd8ad"
+    },
+    {
+      "bytes": 460,
+      "path": "evidence/residuals/R-T3-05B-portable-seal-kit/PACK-DIGEST.json",
+      "sha256": "d63d791f544eaf9a527db849736e4f6004d4cbe00fa1bd42170b63ebe3cd176f"
+    },
+    {
+      "bytes": 2505537,
+      "path": "evidence/residuals/R-T3-05B-portable-seal-kit/SOURCE-ARCHIVE-MANIFEST.json",
+      "sha256": "4e1a3bd35f4377cf2ef36cba7583bc771435eac8d176c55c9ebe506532ca56dd"
+    },
+    {
+      "bytes": 1063,
+      "path": "evidence/residuals/R-T3-05B-portable-seal-kit/SOURCE-ARCHIVE-RECEIPT.json",
+      "sha256": "2a214f75740a62fd33c9cd07b62fba8f09ccb3a0270cbb56b2b0d67610ff9a2e"
+    },
+    {
+      "bytes": 817,
+      "path": "evidence/residuals/R-T3-05B-portable-seal-kit/verify_source_archive.py",
+      "sha256": "e980181384c124a450412b8cf42f9257957011ccd3d874deddd0b267666ac7b6"
+    },
+    {
+      "bytes": 26557,
+      "path": "evidence/residuals/residual-ledger.json",
+      "sha256": "807ca919600e5c22f30cf313ce4bebbde42a4a6ba3a51716e35f539924e0d034"
+    },
+    {
+      "bytes": 7863,
+      "path": "evidence/s3/CARD18-NINE-GATE-WRITEBACK.json",
+      "sha256": "dd231e228ad3fc044224ed8af385937a506ad9577f10111c60aa0f000b93921f"
+    },
+    {
+      "bytes": 623,
+      "path": "evidence/s3/CARD18-NINE-GATE-WRITEBACK.md",
+      "sha256": "9a20b4d608d12883fb662f5e3c8796e0c7ca792906af843a8f55b74a99d03554"
+    },
+    {
+      "bytes": 5753,
+      "path": "evidence/s3/CARD25-FOUR-SOURCE-WRITEBACK.json",
+      "sha256": "dff0cc4ae5a49828cc39ee283d5c908511ae2d64395cb3882a99f2d78988380a"
+    },
+    {
+      "bytes": 7014,
+      "path": "evidence/s3/S3-TRACK3-CELL-REFRESH.json",
+      "sha256": "59a5dc1387ab511349a95b500c2b46338a93d1a76b9ef91b69484fffb060296c"
+    },
+    {
+      "bytes": 1199,
+      "path": "evidence/s3/S3-TRACK3-CELL-REFRESH.md",
+      "sha256": "72519d4d6f96d3eb5dbe6dfdf8173617bbd49d03f7e7f479e4d66390f764f4c1"
+    },
+    {
+      "bytes": 60313,
+      "path": "evidence/truth-layer-audit/21-conflicts-audit.json",
+      "sha256": "b2867be8c89372ce311b0c92b375d42812a3649dc75c06099a0a575e88964692"
+    },
+    {
+      "bytes": 2735,
+      "path": "evidence/truth-layer-audit/21-conflicts-audit.tsv",
+      "sha256": "7996d63e8d601b94e00ab6a82abada311dd4de4c7767a75d3eb61793eae755a6"
+    },
+    {
+      "bytes": 326470,
+      "path": "evidence/truth-layer-audit/306-full-anchor-audit.tsv",
+      "sha256": "e871daa57cf3d1019b4801ababdeea2654c08f7e17d8ce2c2c0419dbe6450036"
+    },
+    {
+      "bytes": 60222,
+      "path": "evidence/truth-layer-audit/306-sample-n60.tsv",
+      "sha256": "b45fa5f8dad71bf9aacbd3e10ef941830555d0005388fe74cf4dce40b665fdc7"
+    },
+    {
+      "bytes": 64394,
+      "path": "evidence/truth-layer-audit/306-source-anchor-audit.json",
+      "sha256": "471bc7c5ec8225fe741b5828bffaec203edca1720dd630a31bd473597c47b55e"
+    },
+    {
+      "bytes": 272694,
+      "path": "evidence/truth-layer-audit/agent-truth-audit-review.json",
+      "sha256": "665ab6621c4b3607d1abfc9c68b118386f7f721d16c6d9dcb7c6b26f3e9a3e59"
+    },
+    {
+      "bytes": 6769,
+      "path": "evidence/truth-layer-audit/card54-frozen-snapshot/AMBP-FULL-ERRATA.md",
+      "sha256": "b7bbc771852639836cbf706c85aa7922d43c7051c0e62c7ad6cc288cf3c1fb51"
+    },
+    {
+      "bytes": 9036,
+      "path": "evidence/truth-layer-audit/card54-frozen-snapshot/BASELINE-CLAIM-RECONCILIATION.tsv",
+      "sha256": "6a32b7f719760442a7745e218fef5c38fa6286012a759f3737626ede03a12d1a"
+    },
+    {
+      "bytes": 7949,
+      "path": "evidence/truth-layer-audit/card54-frozen-snapshot/CLAIM-EXTRACTION-SUMMARY.json",
+      "sha256": "12cc206d10f7a64346b5071a94840eeb05bab66f64677531e675a78dd999dfdf"
+    },
+    {
+      "bytes": 804482,
+      "path": "evidence/truth-layer-audit/card54-frozen-snapshot/CLAIM-LEDGER.tsv",
+      "sha256": "1f7c62bdd241cf59d02c790a537d981b702bac91b455d9b8462e230a424a2b2c"
+    },
+    {
+      "bytes": 6353,
+      "path": "evidence/truth-layer-audit/card54-frozen-snapshot/CONFLICT-ADJUDICATION.md",
+      "sha256": "a19e41629832f06e9a439e51ca2850c0673fbfefb1fe1c47e244ebd91504979a"
+    },
+    {
+      "bytes": 3861,
+      "path": "evidence/truth-layer-audit/card54-frozen-snapshot/CONFLICT-ADJUDICATION.tsv",
+      "sha256": "469b3fe1fde1f863aeb71a728ef9e7b1df8056bdcdbac35c21753e63a78a38a4"
+    },
+    {
+      "bytes": 2778,
+      "path": "evidence/truth-layer-audit/card54-frozen-snapshot/EXTRACTION-COVERAGE.tsv",
+      "sha256": "6711181ab76f7f1904573d1268bcb6aecc71706a9fbd5580b8cf757ec51c7666"
+    },
+    {
+      "bytes": 1983,
+      "path": "evidence/truth-layer-audit/card54-frozen-snapshot/MUSE-APPENDIX-RECONCILIATION.md",
+      "sha256": "3739d73d205366ebeb2957d17277dff1f54681e29d79c6de31a14052ed5e2fae"
+    },
+    {
+      "bytes": 47605,
+      "path": "evidence/truth-layer-audit/card54-frozen-snapshot/NINE-DIM-BASELINE-v1.json",
+      "sha256": "dc4bc52d687a03955b186b495b44311b2566e802fa6fc875cd8e9f54148ab670"
+    },
+    {
+      "bytes": 40683,
+      "path": "evidence/truth-layer-audit/card54-frozen-snapshot/NINE-DIM-BASELINE-v1.md",
+      "sha256": "ee40c22ed6f0b0bf4b11c48192ad19844d2ea107644e845a97ddb9999eb49646"
+    },
+    {
+      "bytes": 308,
+      "path": "evidence/truth-layer-audit/card54-frozen-snapshot/OLD-MINE-DISPOSITION-SUMMARY.json",
+      "sha256": "713cb36d81a9121a01f3249376e07e83e70a6d61d88a3b3b420f3399c8037185"
+    },
+    {
+      "bytes": 14273,
+      "path": "evidence/truth-layer-audit/card54-frozen-snapshot/OLD-MINE-DISPOSITION.tsv",
+      "sha256": "c2487620f6bbe615b5002b1373c6f188a22112d8b3f337e013e877efea9aa804"
+    },
+    {
+      "bytes": 3237,
+      "path": "evidence/truth-layer-audit/card54-frozen-snapshot/SATURATION-LOG.json",
+      "sha256": "67ac952321455b7f0085b8a5560bee8feebcf41f691723e4a548d0e3d2c82e5d"
+    },
+    {
+      "bytes": 1223,
+      "path": "evidence/truth-layer-audit/card54-frozen-snapshot/SATURATION-LOG.md",
+      "sha256": "217fae2c6fd73ef9f21d77365cc4efafa930c58f78103119c30a45d583cf95ca"
+    },
+    {
+      "bytes": 7706,
+      "path": "evidence/truth-layer-audit/card54-live-drift.json",
+      "sha256": "f51647a05be737f9940700b57d27d42400cb5812e431ac9dfd687d138cdb3eb0"
+    },
+    {
+      "bytes": 6741,
+      "path": "evidence/truth-layer-audit/card54-snapshot-freeze.json",
+      "sha256": "770ab99446d74d15958d297ee8e293fa0d734ce85f9da2cdeab312d5c2852420"
+    },
+    {
+      "bytes": 1362,
+      "path": "evidence/truth-layer-audit/governance-batch-candidates.json",
+      "sha256": "ad466f4a8993ababddf62a1b9d75fb21f8c69f044544c8f60c4032c98182e377"
+    },
+    {
+      "bytes": 998,
+      "path": "evidence/truth-layer-audit/source-archive-rehash.json",
+      "sha256": "2c0b7e8cce0386db45d0aecc3aa069b8f632fdbb7c73b83a69c03dfd016f60f2"
+    },
+    {
+      "bytes": 737,
+      "path": "evidence/workorders/DELTA-REVALIDATION-TRIGGER.md",
+      "sha256": "2b6cb6d1c7c05db88650e923340b007cc346949ebd77ea70f57de40109059474"
+    },
+    {
+      "bytes": 8598,
+      "path": "evidence/workorders/REPAIR-QUEUE.tsv",
+      "sha256": "67d5f9afe60e5bbf5c5960baa482486261334914791a8fe711f8d0a3ff771cfa"
+    },
+    {
+      "bytes": 3079,
+      "path": "evidence/workorders/delta-revalidation-trigger.json",
+      "sha256": "5d47742b5266f9300b9db34606f52047e97bb947eb83af0f2e82a61068980bda"
+    },
+    {
+      "bytes": 8140,
+      "path": "evidence/workorders/downstream-pin-register.json",
+      "sha256": "e749e20fdb1a69b6802d2690e87c60a8887827899610ee4d5627feb0f748d46a"
+    },
+    {
+      "bytes": 3455,
+      "path": "evidence/workorders/drift-five-numbers-real.json",
+      "sha256": "1d0266c01ac7b5132999d33b31aa523dd739b0d531d866c50fefb06d491a6137"
+    },
+    {
+      "bytes": 5108,
+      "path": "evidence/workorders/frozen-corpus-manifest.json",
+      "sha256": "a7a91cabf88c9e812d4103e088de74a24d9019116c00cb3d5735fb51fc8399c5"
+    },
+    {
+      "bytes": 3226,
+      "path": "evidence/workorders/workorder-compliance-replay.json",
+      "sha256": "08e5ac2f3e6c071ce6e52918e59c151ff29b2fde9904b95f1f50aad5f4ff6b84"
+    },
+    {
+      "bytes": 10387,
+      "path": "scripts/append_shared_receipt.py",
+      "sha256": "2da008ce922807907b889bfaeca0b58c981806b6a1e43f3a6a5f4fcaad4ce185"
+    },
+    {
+      "bytes": 4348,
+      "path": "scripts/common.py",
+      "sha256": "4b4831a16d29031739524df56ab965eacef5aeafa52ba3baf0551ee5133e9da4"
+    },
+    {
+      "bytes": 11979,
+      "path": "scripts/t3ba_00_start.py",
+      "sha256": "483d72506345f1810939d74605165eeaa7802cf133d51c1b2ffb327aed1019b4"
+    },
+    {
+      "bytes": 32505,
+      "path": "scripts/t3ba_01_truth_audit.py",
+      "sha256": "38fc81fe9192308e1dd38b6798e2cac0bd8b00c0e9f5ebb770ba551360878acd"
+    },
+    {
+      "bytes": 2973,
+      "path": "scripts/t3ba_01b_source_archive_rehash.py",
+      "sha256": "505232213829328c1ac939e01d8517c4eb4a58d5cfebef55090454faf299c7f4"
+    },
+    {
+      "bytes": 30850,
+      "path": "scripts/t3ba_02_activation_reconcile.py",
+      "sha256": "a0f35723c37166b1b97168f7456fefdcf91c1bab41bb698fd230e509ec7b4cd8"
+    },
+    {
+      "bytes": 17593,
+      "path": "scripts/t3ba_02b_integrate_reviews.py",
+      "sha256": "16da6d105c29ff5b4ecc4ad12f9db32f48e70211a4138ef527f0f0d251dbe450"
+    },
+    {
+      "bytes": 21883,
+      "path": "scripts/t3ba_03_score_blind.py",
+      "sha256": "fbec109db68667200bb2678df2a5dd66eafb5f34155d570cabd15ace4a774aa6"
+    },
+    {
+      "bytes": 16840,
+      "path": "scripts/t3ba_03_seal_questions.py",
+      "sha256": "da419a151e54f3f741c033274cd03a581c4dfe95ebf1b9e24b7829c9dce913e7"
+    },
+    {
+      "bytes": 26239,
+      "path": "scripts/t3ba_04_workorders_downstream.py",
+      "sha256": "0d2adc2e0b775280eb1e3d3d93ef61b142e57d967419c5d6efd3f0e4d03adf31"
+    },
+    {
+      "bytes": 1838,
+      "path": "scripts/t3ba_04b_fix_frozen_corpus.py",
+      "sha256": "815e5de70e4d78a5a906dee19feaeb5524a473cf9b8ecc978e46ef3f6eb7926d"
+    },
+    {
+      "bytes": 28331,
+      "path": "scripts/t3ba_05_governance_flywheel.py",
+      "sha256": "e0707c60613c0d431f8a38e52e833236943532e13c5d9823ce2e8aeff8af70a6"
+    },
+    {
+      "bytes": 19507,
+      "path": "scripts/t3ba_06_s3_card18.py",
+      "sha256": "c1aab635b287fa52216d29df2496d250f5e62df252545beb9c035e3e3da34e4c"
+    },
+    {
+      "bytes": 36193,
+      "path": "scripts/t3ba_07_residuals_registry.py",
+      "sha256": "1c4fb692510d257255a5a58b94509887c0e0b7a98ee1a7f314f88b3c5c2d9af0"
+    },
+    {
+      "bytes": 7903,
+      "path": "scripts/t3ba_08_prepare_review.py",
+      "sha256": "c929133d5d3eb169452eae39456c7b74cd765777c26d3e0df28ce48b602e760f"
+    },
+    {
+      "bytes": 33379,
+      "path": "scripts/t3ba_09_finalize_docs.py",
+      "sha256": "b2d2e343a93ca11bfd33dcb8c80d5fde8cce236c9ea646694e6648e4caa62ad7"
+    },
+    {
+      "bytes": 7183,
+      "path": "scripts/t3ba_10_seal_restore.py",
+      "sha256": "ed72280929ef68f356e68140e2c4143101975bf09ef0907ff79ede7c62951566"
+    },
+    {
+      "bytes": 8354,
+      "path": "scripts/t3ba_11_closeout.py",
+      "sha256": "f038ad37303dcd13469204086a8db35175adfc1643ab8bb8f999434f333560d3"
+    },
+    {
+      "bytes": 3606,
+      "path": "scripts/t3ba_12_boundary_check.py",
+      "sha256": "8dead9728bfc9063175ac7a8077a4af18845752f328abef23ef56c120cc06ead"
+    },
+    {
+      "bytes": 1,
+      "path": "state/shared-receipt/.shared-receipt.lock",
+      "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+    },
+    {
+      "bytes": 977,
+      "path": "state/shared-receipt/opening-append.json",
+      "sha256": "ad8cc56bad54c52d8b87efdfdfa6ca2618e00beb0b8a2c3369adcc59dbe8017f"
+    }
+  ],
+  "generated_at_utc": "2026-12-29T14:39:00Z",
+  "goal_id": "G-T3-BASELINE-ACTIVATION-2026-12-29",
+  "mandatory_review_questions": [
+    "Did all must-pass M01-M10 get evidence, and are downgraded/UNKNOWN items explicitly disclosed rather than passed?",
+    "Were forbidden writes avoided (baseline v1/v1.1 bytes unchanged, no AMBP/E12/enforce/SUNF, only new dir + shared append)?",
+    "Are independent review findings (truth audit MF-01..03, activation BF-01..03, conflict sample) integrated honestly?",
+    "Do blind test scoring errata preserve sealed key bytes and separate retrieval failures from misanswers?",
+    "Are provenance first batch and drills clearly separated with no drill counted as real backflow?",
+    "Does S3/Card18 writeback avoid claiming S3 pass or filling other tracks' evidence?",
+    "Are R-T3-02/04/05B and new residuals complete with four fields, and does authority registry avoid modifying stale baseline status bytes?",
+    "Is seal/readback/restore/shared-ledger append plan adequate and not yet claimed completed?"
+  ],
+  "must_pass_freeze_sha256": "1a0eb5f5e7a3e33f285b848ff5c928a4c61187fa586986dbc4884e023f121a89",
+  "plan_id": "P-T3-BASELINE-ACTIVATION-R1",
+  "review_round": 2,
+  "schema": "T3BA-SECOND-SEAT-REVIEW-SUBJECT-MANIFEST/1",
+  "ticket": "TRACK3-BASELINE-ACTIVATION-2026-12-29",
+  "truth_inputs_read_only": {
+    "baseline_v11": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK3-BASELINE-V1.1-2026-12-28",
+    "card54_frozen_snapshot": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK3-BASELINE-ACTIVATION-2026-12-29\\evidence\\truth-layer-audit\\card54-frozen-snapshot",
+    "owner_acceptance_receipt": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK3-BASELINE-V1.1-2026-12-28\\evidence\\post-acceptance\\OWNER-ACCEPTANCE-RECEIPT.json",
+    "source_mine": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\資料庫\\SWNF資料庫"
+  }
+}

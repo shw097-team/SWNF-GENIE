@@ -1,0 +1,9 @@
+namespace	v1_concept_rows	v11_adopted_rows	status	note
+SWNF	86231	186	RETAINED	v1 八個 namespace 沿用；不新增第九個
+SWOF-GENIE	34082	40	RETAINED	v1 八個 namespace 沿用；不新增第九個
+SWOF-TECH	23005	27	RETAINED	v1 八個 namespace 沿用；不新增第九個
+SWOF-PLAN	15207	6	RETAINED	v1 八個 namespace 沿用；不新增第九個
+SWOF-TCA	8682	4	RETAINED	v1 八個 namespace 沿用；不新增第九個
+SWOF-ASCE	6202	8	RETAINED	v1 八個 namespace 沿用；不新增第九個
+SWOF-SWNMF	3	0	RETAINED	v1 八個 namespace 沿用；不新增第九個
+BASELINE-ADJUDICATION	142	35	RETAINED	v1 八個 namespace 沿用；不新增第九個；BASELINE-ADJUDICATION 為研究裁決合成 namespace，非原始源礦

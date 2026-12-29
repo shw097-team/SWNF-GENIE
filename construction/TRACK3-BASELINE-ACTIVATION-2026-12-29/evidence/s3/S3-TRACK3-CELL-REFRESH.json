@@ -1,0 +1,140 @@
+{
+  "baseline_pack_digest": "sha256:80472a081d961ea1f811ca2cc6c3e2aa1e59f8737e355a82b20b812dbc343a89",
+  "baseline_v11_owner_acceptance": "ACCEPTED",
+  "baseline_version": "baseline-v1.1",
+  "cells": [
+    {
+      "cell_id": "T3_BASELINE_V11",
+      "class": "BASELINE",
+      "note": "Owner ACCEPTED; pack digest recomputed unchanged; baseline bytes not modified.",
+      "status": "PASS"
+    },
+    {
+      "cell_id": "T3_TRUTH_ANCHOR_306_N60",
+      "class": "EVIDENCE",
+      "note": "declared anchors 60/60 sample and 306/306 full; source-mine-backed 269/269 (sample 50/50), non-source declared layers 37/37; stored snippet truncated 84/306; card54 live drift detected=True.",
+      "status": "PASS_WITH_LAYER_SPLIT"
+    },
+    {
+      "cell_id": "T3_CONFLICTS_21",
+      "class": "BASELINE",
+      "note": "21 conflicts present; strict v2 audit 20/21 pass, failed=['CF-04']; activation conflict-round2 evidence DOWNGRADED template-only.",
+      "status": "PASS_WITH_CF04_METADATA_GAP"
+    },
+    {
+      "cell_id": "T3_CONSUMER_PACK",
+      "class": "EVIDENCE",
+      "note": "306 concepts / 21 conflicts / 36 loser terms match baseline source.",
+      "status": "PASS"
+    },
+    {
+      "cell_id": "T3_ACTIVATION_BLIND_MECHANICAL",
+      "class": "EVIDENCE",
+      "note": "Track1 blind-answer was deterministic keyword retrieval, not a real consumer.",
+      "status": "DOWNGRADED"
+    },
+    {
+      "cell_id": "T3_BLIND_INDEPENDENT_CONTEXT",
+      "class": "EVIDENCE",
+      "note": "2 independent contexts; 38/40 correct; 0 misanswers; 2 NOT_FOUND (BC-17 ERC detail, BC-20 SUNF本体 definition); card55 UNLOCATED.",
+      "status": "PASS_WITH_RETRIEVAL_GAPS"
+    },
+    {
+      "cell_id": "T3_CITATION_GATE",
+      "class": "EVIDENCE",
+      "note": "independent reviewer raw replay: 74/83 bad caught, 17/18 original GOOD controls blocked; clean 0/344 prefiltered 4 negation lines (4/348 unfiltered); migrated 2/2 under FixedGate only; original WOs queued.",
+      "status": "DOWNGRADED_REDO_REQUIRED"
+    },
+    {
+      "cell_id": "T3_DRIFT_FIVE",
+      "class": "EVIDENCE",
+      "note": "external track events 0 = NOBODY_USING_BASELINE_YET; external events hardcoded and 0/0 denominators; in-ticket consumer run 40 answers, 10/40 lexical loser hits; not external zero-drift proof.",
+      "status": "DOWNGRADED_LOCAL_SELF_MEASUREMENT_ONLY"
+    },
+    {
+      "cell_id": "T3_FALSE_NEGATIVE_BATCH2",
+      "class": "EVIDENCE",
+      "note": "Track1 0.0 FN rate is tautological self-confirmation (120/120 flagged by construction); independent sensitivity retest shows ~96.7% miss when normative keywords absent; governance repair queued.",
+      "status": "DOWNGRADED_REDO_REQUIRED"
+    },
+    {
+      "cell_id": "T3_CONFLICT_ROUND2",
+      "class": "EVIDENCE",
+      "note": "218/218 share 2 templates; 3 self-pairs; covered_pairs=0; hardcoded resolved=True; independent 30 sample found 0 conflicts but 218 claim remains false green.",
+      "status": "DOWNGRADED_REDO_REQUIRED"
+    },
+    {
+      "cell_id": "T3_GOVERNANCE_PROVENANCE",
+      "class": "EVIDENCE",
+      "note": "172,411 provenance channel built; first batch 24: {'HOLD_PENDING_SECOND_SEAT_SEMANTIC_REVIEW': 10, 'HOLD_QUALITY': 7, 'REJECT_QUALITY': 7}; no normative activation; isolated drills 9/9.",
+      "status": "PASS_AS_CHANNEL_ONLY"
+    },
+    {
+      "cell_id": "T3_TRACK2_CLOSURE_CONSUMED",
+      "class": "EVIDENCE",
+      "note": "Track2 closure docs/supply/fabric final present; status=TRACK2_CLOSURE_COMPLETE_ALL_EXIT_GATES_PASS_OWNER_REVIEW_PENDING; Owner acceptance remains pending in Track2, not filled here.",
+      "status": "PASS"
+    },
+    {
+      "cell_id": "T3_DOWNSTREAM_PINS",
+      "class": "EVIDENCE",
+      "note": "Track2 current interface all checks pass=True; repair queue 7 open; card44/54 unpinned; card55 unlocated.",
+      "status": "PARTIAL"
+    },
+    {
+      "cell_id": "EXTERNAL_CONSUMERS",
+      "class": "BOUNDARY",
+      "note": "External track baseline-v1.1 consumer events remain 0; in-ticket blind run does not close this boundary.",
+      "status": "BOUNDARY_ZERO_TRACK_EVENTS"
+    },
+    {
+      "cell_id": "CG19_S3_ASSEMBLY_AUTH",
+      "class": "TRUE_GATE",
+      "note": "S3 actual assembly / SUNF assembly authorization absent; this ticket does not assemble.",
+      "status": "GATE_OWNER_AUTHORIZATION_ABSENT"
+    },
+    {
+      "cell_id": "ACC2_ENFORCE_ENABLE",
+      "class": "TRUE_GATE",
+      "note": "No enforce enable in this ticket.",
+      "status": "GATE_OWNER_AUTHORIZATION_ABSENT"
+    },
+    {
+      "cell_id": "OWNER_ACCEPTANCE",
+      "class": "TRUE_GATE",
+      "note": "This ticket stops for one Owner ACCEPT/REJECT after completion.",
+      "status": "GATE_OWNER_DECISION_PENDING"
+    }
+  ],
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "digest": "sha256:5540eeca229e4a274ce6a6a3abeea71b53dec39da73956436f80e17bfda33a95",
+  "explicit_warning": "軌三格刷新只表示 baseline-v1.1 與本次增量證據的狀態；格 PASS 不等於 S3 三軌對帳過門，也不授權 S3/SUNF 組裝。",
+  "generated_at_utc": "2026-12-29T14:38:59Z",
+  "s3_global_blockers": [
+    "CG-19 Owner authorization absent; S3 actual assembly not executed",
+    "External track baseline-v1.1 consumer events = 0 (boundary remains)",
+    "Track2 owner acceptance pending; this ticket does not fill it",
+    "Activation citation gate, drift five numbers, false-negative batch2 and conflict round2 evidence downgraded; redo/repair queued",
+    "Truth strict v2: CF-04 winner term metadata gap; 37 non-source anchors; 84 truncated snippets; card54 live source drifted 6/14 after freeze",
+    "Card55 material unlocated; card44/card54 citation format migration queued",
+    "R-T3-02/04/05B residuals remain open; off-disk second copy not authorized"
+  ],
+  "s3_global_pass": false,
+  "s3_pass_from_this_pack": false,
+  "s3_status": "HOLD_S3_GLOBAL_NOT_RUN_CG19_ABSENT",
+  "schema": "T3BA-S3-TRACK3-CELL-REFRESH/1",
+  "ticket_owner_acceptance": "PENDING_OWNER",
+  "track2_closure": {
+    "closeout_sha256": "0a4eb276a35e806805aec4ce5b83cff71e5f57944ee1bad6905905a419912b8e",
+    "exit_gate_sha256": "1f858bacc0eac616e5e5047f91c05d597eeabbab5db37d6cc10a58a674291e13",
+    "final_documents_present": true,
+    "handoff_sha256": "da1ca8888bd4a1cfc17906aa542e6e535779eda30de43d9b553c562b3208dd1b",
+    "status": "TRACK2_CLOSURE_COMPLETE_ALL_EXIT_GATES_PASS_OWNER_REVIEW_PENDING",
+    "supply_manifest_sha256": "92db40b087a211d2bd62c2fd205212c8785fd89461c58aa0290e7f739d81ed53",
+    "track3_interface_sha256": "021d4cfffe860da4ad2b8d2de1fb676065e7cc001761c6d952a52cf911cb150c"
+  },
+  "track3_baseline_cell_pass": true,
+  "track3_cell_pass_does_not_imply_s3_pass": true,
+  "track3_consumption_closure_all_green": false,
+  "trigger": "Track2 closure finalization (card20 closed) + T3BA truth audit + independent consumer blind run + governance/provenance channel"
+}

@@ -1,0 +1,10 @@
+{
+  "receipt_type": "NegativeControlReceipt/1",
+  "mode": "missing-ac",
+  "simulated_missing_ac": "AC-13",
+  "caught_as_fail": true,
+  "id_errors": [],
+  "missing_node_errors": [
+    "AC-13: no test node mapped (negative control)"
+  ]
+}

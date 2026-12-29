@@ -1,0 +1,39 @@
+{
+  "captured_at_utc": "2026-12-29T13:48:27.501Z",
+  "command": [
+    "orchestration",
+    "worker-start",
+    "--environment",
+    "local",
+    "--spec-file",
+    "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK1-DAEMON-SHADOW-2026-12-29\\segment2\\mvp\\seat-specs\\MVP-001-SEAT-SPEC.md",
+    "--task-title",
+    "MVP-001 Codex seat research/doc deliverable",
+    "--agent",
+    "codex",
+    "--worktree",
+    "path:C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK1-DAEMON-SHADOW-2026-12-29\\segment2\\mvp\\work",
+    "--from",
+    "term_ae8de0c3-ca16-40fa-914e-c8036dabefcb",
+    "--json"
+  ],
+  "exit_code": 0,
+  "raw_stdout": "{\"ok\":true,\"result\":{\"dispatchId\":\"ctx_2de0700b0b3f\",\"taskId\":\"task_203ed905e444\",\"runId\":\"run_8482ace47609\",\"runCreated\":true,\"state\":\"ready\",\"agent\":\"codex\",\"mode\":\"terminal\",\"terminal\":\"term_8e9bbf0c-8db0-4763-b8e4-fc58c05cc6d8\",\"workspace\":\"6c636bb6-643d-4f6b-af6b-6aab0603e0ed::C:\\\\Projects\\\\Agent_Workspace\\\\E12 & SUNF-VNMCE_Workspace\\\\SWNF_Workspace\\\\TRACK1-DAEMON-SHADOW-2026-12-29\\\\segment2\\\\mvp\\\\work\",\"next\":\"Orca wakes you when workers report; end your turn when you're done.\"}}\n",
+  "schema": "TRACK1-S2-MVP-ORCA-WORKER-START-RAW/1",
+  "stderr": "",
+  "stdout_json": {
+    "ok": true,
+    "result": {
+      "agent": "codex",
+      "dispatchId": "ctx_2de0700b0b3f",
+      "mode": "terminal",
+      "next": "Orca wakes you when workers report; end your turn when you're done.",
+      "runCreated": true,
+      "runId": "run_8482ace47609",
+      "state": "ready",
+      "taskId": "task_203ed905e444",
+      "terminal": "term_8e9bbf0c-8db0-4763-b8e4-fc58c05cc6d8",
+      "workspace": "6c636bb6-643d-4f6b-af6b-6aab0603e0ed::C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK1-DAEMON-SHADOW-2026-12-29\\segment2\\mvp\\work"
+    }
+  }
+}

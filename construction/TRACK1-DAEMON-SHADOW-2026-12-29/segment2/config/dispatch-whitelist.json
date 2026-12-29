@@ -1,0 +1,106 @@
+{
+  "schema": "TRACK1-S2-DISPATCH-WHITELIST/1",
+  "ticket_id": "TRACK1-DAEMON-S2-2026-12-29",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "permission_mode_pin": {
+    "mode": "OWNER_ONLY_APPROVAL_DAEMON_DENY_ONLY",
+    "mode_id": "PM-OWNER-ONLY-DENY-v1",
+    "spec_hash_binding_required": true,
+    "approve_enabled": false,
+    "deny_enabled": true,
+    "frozen": true
+  },
+  "global_seat_cap": 1,
+  "categories": {
+    "CONTROLLED_ISOLATED_DRILL": {
+      "seat_type": "REAL_ISOLATED",
+      "allowed_before_activation": true,
+      "authorization_basis": "Card31 controlled isolated work order exception; explicitly listed in EXTERNAL-WRITES.json",
+      "seat_cap": 1,
+      "allowed_target_seats": ["seat_track1_s2_isolated"],
+      "directory_partition": "segment2/drills/real-isolated-seat",
+      "allowed_spec_kinds": ["ISOLATED_ACK_ONLY"],
+      "max_items": 1,
+      "requires_activation_gate": false
+    },
+    "CONTROLLED_ISOLATED_DRILL_INJECT": {
+      "seat_type": "REAL_ISOLATED",
+      "allowed_before_activation": true,
+      "authorization_basis": "Card31 controlled isolated work order exception, attempt-2 category after attempt-1 Orca dispatch recorded but delivered no terminal text without --inject; distinct work-order ID; never re-dispatch attempt-1",
+      "seat_cap": 1,
+      "allowed_target_seats": ["seat_track1_s2_isolated_02"],
+      "directory_partition": "segment2/drills/real-isolated-seat",
+      "allowed_spec_kinds": ["ISOLATED_ACK_ONLY"],
+      "max_items": 1,
+      "requires_activation_gate": false
+    },
+    "CONTROLLED_ISOLATED_DRILL_PULL": {
+      "seat_type": "REAL_ISOLATED",
+      "allowed_before_activation": true,
+      "authorization_basis": "Card31 controlled isolated work order exception, attempt-3 pull-mode seat: real Orca dispatch record created without LLM agent/inject; isolated controlled seat pulls its own dispatch via `orca orchestration dispatch-show`; distinct work-order ID; never re-dispatch attempt-1/2",
+      "seat_cap": 1,
+      "allowed_target_seats": ["seat_track1_s2_isolated_03"],
+      "directory_partition": "segment2/drills/real-isolated-seat",
+      "allowed_spec_kinds": ["ISOLATED_ACK_ONLY"],
+      "max_items": 1,
+      "requires_activation_gate": false
+    },
+    "LOW_RISK_READ_ONLY_CHECK": {
+      "seat_type": "REAL",
+      "allowed_before_activation": false,
+      "authorization_basis": "Automatic narrow-slice first enable only after all activation criteria pass",
+      "seat_cap": 1,
+      "allowed_target_seats": ["seat_track1_s2_narrow_01"],
+      "directory_partition": "segment2/drills/narrow-slice",
+      "allowed_spec_kinds": ["READ_ONLY_CHECK"],
+      "max_items": 30,
+      "requires_activation_gate": true
+    },
+    "FAKE_SEAT_LOGIC_DRILL": {
+      "seat_type": "FAKE",
+      "allowed_before_activation": true,
+      "authorization_basis": "Daemon logic validation only; never real dispatch evidence",
+      "seat_cap": 1,
+      "allowed_target_seats": ["seat_fake_logic"],
+      "directory_partition": "segment2/drills/fake-seat",
+      "allowed_spec_kinds": ["FAKE_ACK_ONLY"],
+      "max_items": 10,
+      "requires_activation_gate": false
+    },
+    "MVP_CODEX_RESEARCH_DOC": {
+      "seat_type": "REAL_MVP",
+      "allowed_before_activation": true,
+      "requires_mvp_mode": true,
+      "authorization_basis": "Owner 2026-12-29 20:05 MVP directive: mvp_mode is separate from the activation gate; every dispatch requires a current per-dispatch Owner approval record; single Codex seat; research/documentation UX validation scope only",
+      "seat_cap": 1,
+      "allowed_target_seats": ["seat_mvp_codex_01"],
+      "directory_partition": "segment2/mvp/work",
+      "allowed_spec_kinds": ["MVP_RESEARCH_BRIEF", "MVP_DOC_DELIVERABLE"],
+      "max_items": null,
+      "requires_activation_gate": false
+    },
+    "MVP_CODEX_ISOLATED_SMALL_BUILD": {
+      "seat_type": "REAL_MVP",
+      "allowed_before_activation": true,
+      "requires_mvp_mode": true,
+      "authorization_basis": "Owner 2026-12-29 20:05 MVP directive: mvp_mode is separate from the activation gate; every dispatch requires a current per-dispatch Owner approval record; single Codex seat; isolated-directory small build UX validation scope only",
+      "seat_cap": 1,
+      "allowed_target_seats": ["seat_mvp_codex_01"],
+      "directory_partition": "segment2/mvp/work",
+      "allowed_spec_kinds": ["MVP_ISOLATED_SMALL_BUILD"],
+      "max_items": null,
+      "requires_activation_gate": false
+    }
+  },
+  "forbidden_targets": [
+    "any seat not in allowed_target_seats",
+    "any directory outside directory_partition",
+    "approve","direct_terminal_send","external_publish","sunf_assembly","real_spend","credential_access"
+  ],
+  "seat_type_labels": {
+    "FAKE": "DAEMON_LOGIC_VALIDATION_ONLY_NOT_REAL_DISPATCH_EVIDENCE",
+    "REAL_ISOLATED": "CONTROLLED_ISOLATED_REAL_DISPATCH_DRILL_ONLY",
+    "REAL": "REAL_SEAT_SUBJECT_TO_AUTOMATIC_ACTIVATION_GATE",
+    "REAL_MVP": "REAL_MVP_CODEX_SEAT_OWNER_APPROVED_PER_DISPATCH"
+  }
+}

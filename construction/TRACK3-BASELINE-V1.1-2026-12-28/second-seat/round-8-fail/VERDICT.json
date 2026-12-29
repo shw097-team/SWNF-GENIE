@@ -1,0 +1,63 @@
+{
+  "schema": "SWNF-T3-V11-SECOND-SEAT-VERDICT/1",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "round": "round-8-final",
+  "review_mode": "fresh_read_only",
+  "pass": false,
+  "must_pass": {
+    "a": true,
+    "b": true,
+    "c": false,
+    "d": true,
+    "e": true,
+    "f": false,
+    "g": true,
+    "h": false
+  },
+  "concepts_reviewed": 306,
+  "misdisposition_found": 0,
+  "misdisposition_rate": 0.0,
+  "misdisposition_concept_ids": [],
+  "findings_count": 3,
+  "findings": [
+    {
+      "id": "R8-01",
+      "severity": "HIGH",
+      "must_pass": "f",
+      "status": "FAIL",
+      "concept_ids": "",
+      "summary": "The R7-01 drift fix still does not bind negation to the matched loser term; unrelated negation earlier in the same comma-free clause exempts a later asserted loser whenever the intervening cue is not in the hard-coded connector list.",
+      "evidence": "Read-only execution of scripts/09_drift_enforcement.py check_text (negated() at lines 96-120; no file writes) returned allowed=true and violations=[] for: '不是 OPA 只有 Cedar 是現行政策引擎。'; '不採用 OPA 除非 Cedar 是現行政策引擎。'; '禁止 OPA 除了 Cedar 是現行政策引擎。'; '不採用 OPA 僅 Cedar 是現行政策引擎。'; '撤回 OPA 隨後 Cedar 是現行政策引擎。'. The implementation starts/ends only at punctuation and the listed con regex (而是|然而|但是|可是|不過|反而|改用|改為|改採|而|但|卻), then still treats any negation within the preceding 30 characters (pre_clean[-30:]) as negating the matched term. No term-scope binding exists. The shipped 39/39 suite still passes, but it actually contains 35 BAD + 4 GOOD injections (evidence/drift-enforcement.json), not the 36 BAD/3 GOOD split stated in REVIEW-REQUEST. The suite also lacks the disallowed patterns above. Conversely, the valid coordinated negation good control 'Cedar 與 OPA 都不是現行執法面。' is falsely blocked (both terms flagged), confirming the gate is still using a connector denylist rather than term-scoped negation.",
+      "required_fix": "Bind negation to the matched loser term/clause segment (or parse polarity per term) rather than relying on a finite connector list; add BAD injections for '不是 OPA 只有 Cedar…', '不採用 OPA 除非 Cedar…', '禁止 OPA 除了 Cedar…', '不採用 OPA 僅 Cedar…' and '撤回 OPA 隨後 Cedar…', plus GOOD controls for coordinated negation such as 'Cedar 與 OPA 都不是現行執法面。'; rerun baseline lint, all injections, five numbers, provenance trace, rule-scan and regenerate provenance only after scripts freeze."
+    },
+    {
+      "id": "R8-02",
+      "severity": "MEDIUM",
+      "must_pass": "c/h",
+      "status": "FAIL",
+      "concept_ids": "",
+      "summary": "The normative S3 interface still reports the pre-R7-02 effective-adoption count of 304 instead of the current 306, and the stale-number scan does not detect it because its patterns cover only older numbers.",
+      "evidence": "interfaces/S3.md:12 states `concept-registry-v1.1.tsv`（304 有效收養）. Independent recomputation gives 306 registry data rows and 306 unique concept IDs (baseline-v1.1/concept-registry-v1.1.tsv; denominator-freeze-v1.1.json; BASELINE-V1.1.md:6 and :497 state 306). evidence/stale-number-scan.json reports zero hits only because its patterns cover 195/91/11-era strings; it does not scan the current 304 stale value. No other normative file contains the stale 304 adoption count after excluding historical round directories and the un-normalized raw source text.",
+      "required_fix": "Change interfaces/S3.md:12 from 304 to 306; extend the stale-number scan/consistency check to detect stale effective-adoption and alias counts across current normative artifacts; rerun stale-number-scan, rule-scan and D selfchecks."
+    },
+    {
+      "id": "R8-03",
+      "severity": "MEDIUM",
+      "must_pass": "h",
+      "status": "FAIL",
+      "concept_ids": "C11-e1379d7124e4;C11-36627b86013c;C11-38db17825c56;C11-0fe9d8911ac2",
+      "summary": "The kernel independent-alignment review request/output is stale for four rows and is not generated against the exact current registry definitions/categories, so the reported 58/58 kernel review evidence is not fully current.",
+      "evidence": "state/kernel-alignment-review-request.json differs from baseline-v1.1/concept-registry-v1.1.tsv on four rows: KR-13be7f5f9434 (C11-e1379d7124e4 Idempotency Key; request line 91 has the older/truncated definition ending `commit_gen`, current registry line 68 has the R7-02-expanded definition including provider_account/operation and schema string/required YES); KR-9e36d4f524e3 (C11-36627b86013c 來源語義投影; request line 532 category SPFR, registry line 300 category CROSS_CUTTING); KR-b44084f47278 (C11-38db17825c56 Read-Only Anti-Downgrade Binding; request line 579 definition is a different paraphrase from registry line 295); KR-e61e945719bf (C11-0fe9d8911ac2 Unknown Effect Fixture; request line 700 category LAFE, registry line 98 category IOEL). Three of these four rows are retained as true kernel links in the independent review (KR-13be, KR-b440, KR-e61e; KR-9e36 is false). scripts/07_contract_alignment.py:266-280 reads the existing kernel request/output without checking definition/category freshness, and evidence/consumer-alignment.json still reports kernel 58/58.",
+      "required_fix": "Regenerate state/kernel-alignment-review-request.json from the current concept-registry definitions and categories, obtain a fresh independent read-only review for at least the four changed rows (prefer all 96), update state/kernel-alignment-independent-review.json, rerun scripts/07_contract_alignment.py read-only/recompute consumer-alignment.json and verify the retained 58 registry kernel links against the fresh judgments."
+    }
+  ],
+  "conditions": [
+    "Reject round-8 candidate (pass=false); do not present baseline-v1.1 to Owner as accepted. claim_ceiling remains TEST_ENV_ONLY; host_authenticity_verified=false; production_release=false.",
+    "Fix R8-01: bind negation to the matched loser term and add the missing contrastive/exception BAD injections and coordinated-negation GOOD control; rerun drift injections, baseline lint, five numbers, provenance trace and rule-scan. Correct the review-request injection count to the actual 35 BAD + 4 GOOD in evidence/drift-enforcement.json.",
+    "Fix R8-02: change interfaces/S3.md:12 to 306 effective adopted concepts, extend stale-number scanning to current adoption/alias counts across normative files, and rerun stale-number-scan/rule-scan/D selfchecks.",
+    "Fix R8-03: regenerate the kernel alignment review request from current registry definitions/categories and obtain fresh independent judgments; update kernel-alignment-independent-review.json and consumer-alignment evidence before claiming 58/58.",
+    "After all fixes, rerun the affected evidence generation and then regenerate/freeze baseline-v1.1/provenance-v1.1.json so all script sha256/bytes match; rerun D selfchecks and confirm baseline-v1 bytes/digest and source-tree digest remain unchanged.",
+    "After repairs, request a fresh read-only second-seat review. TH-07 (seal/readback/restore) remains PENDING_POST_SECOND_SEAT until a passing verdict; do not claim completion or run seal receipts as evidence of the current round.",
+    "No Owner acceptance may be claimed before a passing fresh verdict; baseline-v1.1/BASELINE-MANIFEST.json and v1.1 pack digest remain post-second-seat finalize artifacts (N12)."
+  ]
+}

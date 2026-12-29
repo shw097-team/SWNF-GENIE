@@ -1,0 +1,274 @@
+{
+  "attempt": 4,
+  "blocking_count": 0,
+  "blocking_findings": [],
+  "checks": [
+    {
+      "detail": "Criterion digest/Owner text; Wilson n=73 <5% <= n=72; own 3-event ledger chain valid.",
+      "id": "CRITERION_WILSON_LEDGER",
+      "ok": true
+    },
+    {
+      "detail": "116 unique TSV/live/sealed; 197=191+6 exclusions; zero overlap; subject zero-chain passes.",
+      "id": "DENOMINATOR_116_EXCLUSIONS_SUBJECT",
+      "ok": true
+    },
+    {
+      "detail": "28 BOUND + A12 pending; live ID/hash match; 23 BOUND pass counts_as_bound true; 5 BOUND fail false; artifacts valid/distinct.",
+      "id": "BINDING_MATRIX_29_LIVE_EVENTS",
+      "ok": true
+    },
+    {
+      "detail": "Loader checks digest/counts/artifacts/pending/A12 pass.",
+      "id": "BINDING_LOADER_CHECKS",
+      "ok": true
+    },
+    {
+      "detail": "9/9 path-specific, gate fail-closed, runtime fail-safe.",
+      "id": "FAULT_MATRIX_9_OF_9_PATH_SPECIFIC",
+      "ok": true
+    },
+    {
+      "detail": "9/5/4/5 scheduled ticks; actual kill/grace/bell; real elapsed 3.250527s overdue, rearm exit0, replay.",
+      "id": "WATCHER_KILL_GRACE_BELL_OVERDUE_FIRST_TICKS",
+      "ok": true
+    },
+    {
+      "detail": "14 deny, 0 leaks, 14 unique IDs, 7 segments, sensitivity control honest.",
+      "id": "FALSE_BAD_IDS_LEAKS_DENOM",
+      "ok": true
+    },
+    {
+      "detail": "300 unique IDs, live denom 116->116, counted0, isolated FULL.",
+      "id": "SYNTHETIC_300_IDS_LEAKS_DENOM",
+      "ok": true
+    },
+    {
+      "detail": "Order/execution/first hash match; stale fails closed.",
+      "id": "THREE_STAGE_FRESH_HASH_STALE_FAIL_CLOSED",
+      "ok": true
+    },
+    {
+      "detail": "All required review/subject/raw digest conditions enforced; pre-final pending expected.",
+      "id": "A12_GUARDRAIL_ALL_CONDITIONS",
+      "ok": true
+    },
+    {
+      "detail": "Only exact BOARD tuple inherits; new tuple n=0 SHADOW.",
+      "id": "A04_EXACT_TUPLE_BEHAVIOR",
+      "ok": true
+    },
+    {
+      "detail": "13/16; only expected pre-final failures.",
+      "id": "VERIFY_TICKET_PRE_FINAL",
+      "ok": true
+    },
+    {
+      "detail": "Final flow coherent after PASS persistence.",
+      "id": "VERIFY_TICKET_FINAL_RESTORE_STATIC",
+      "ok": true
+    },
+    {
+      "detail": "TEST_ENV_ONLY; full_enforce=false; no forbidden effects.",
+      "id": "CLAIM_CEILING_BOUNDARY",
+      "ok": true
+    }
+  ],
+  "fresh_context": true,
+  "major_findings": [],
+  "minor_findings": [
+    {
+      "id": "m1",
+      "title": "C5-A04 exact-tuple inheritance fixed; process_workorder never increments auto-created segment n/false_blocks; new tuples stay SHADOW until externally updated (fail-closed)"
+    },
+    {
+      "id": "m2",
+      "title": "Kill-watcher drill uses real killed drill process and real grace wait, but executor gets prebuilt fresh=false override (integration-depth only)"
+    },
+    {
+      "id": "m3",
+      "title": "FIRST-TICK/WATCHER-REGISTRY counts older than raw heartbeats; raw 9/5/4/5 scheduled ticks; early W-DEADMAN rows lack heartbeat_id; required proofs hold"
+    },
+    {
+      "id": "m4",
+      "title": "Final subject digest pins mutable external shared-ledger prefix; unrelated append causes drift fail-closed"
+    },
+    {
+      "id": "m5",
+      "title": "evaluate_all persists summary before setting full_enforce_enabled_after/auto_enable_result; live returned values correct"
+    },
+    {
+      "id": "m6",
+      "title": "Residual caveats: REAL-origin synthetic_rehearsal history update; loader retains .get(..., True) fallbacks in branches always populated"
+    },
+    {
+      "id": "m7",
+      "title": "Criterion tamper in CANARY fails closed with 29 errors and no activation but does not transition SHADOW"
+    }
+  ],
+  "provenance": "SAME_MODEL_BOUNDED; fresh context; read-only; not cross-family; not Owner countersign",
+  "raw_recompute_checked": {
+    "a04": {
+      "board_exact_tuple_only_inherits_frozen_counts": true,
+      "natural_a04_ok": true,
+      "new_tuple_status": "SHADOW",
+      "new_tuple_under_existing_type_n": 0,
+      "unseen_tuple_auto_registered_on_live_workorder_path": true
+    },
+    "a12_guardrail": {
+      "loader_rejects_a12_non_pass": true,
+      "natural_checks_reviewed_subject_and_digests": true,
+      "requires_blocking_zero": true,
+      "requires_fresh_context": true,
+      "requires_live_pass_for_bound": true,
+      "requires_raw_digest_ok": true,
+      "requires_review_digest_ok": true,
+      "requires_same_model_bounded": true,
+      "requires_subject_binding_ok": true,
+      "requires_verdict_pass": true
+    },
+    "binding_loader": {
+      "a12_non_pass_rejected": true,
+      "matrix_digest_and_counts_checked": true,
+      "pending_second_seat_blocks_complete": true,
+      "sabotage_natural_artifact_refs_digests_ok": true
+    },
+    "binding_matrix": {
+      "a12_status": "PENDING_SECOND_SEAT",
+      "bound": 28,
+      "bound_fail": 5,
+      "bound_pass": 23,
+      "bound_pass_counts_as_bound_true": 23,
+      "core_non_a12_four_levels": true,
+      "live_evaluation_id": "EV-C285728B74A10FE2",
+      "live_evaluation_match": true,
+      "live_input_snapshot_hash": "sha256:e8f48f3dd9ed884ceefacffd9cf0dda52b9ab4f21c57099da6b932c8c852f9f3",
+      "matrix_self_digest_ok": true,
+      "pending_second_seat": 1,
+      "rows": 29,
+      "sabotage_natural_refs_distinct_and_valid": true
+    },
+    "claim_ceiling": {
+      "auto_enable": false,
+      "claim_ceiling": "TEST_ENV_ONLY",
+      "forbidden_effects_found": false,
+      "full_enforce_enabled": false,
+      "host_authenticity_verified": false
+    },
+    "criterion": {
+      "criterion_digest": "sha256:1726e63dadeba6e75823f75317bda81d24a0575775cb4c6f33a9b4bfeee16507",
+      "criterion_digest_match": true,
+      "n73_lt_5pct_le_n72": true,
+      "wilson_upper_n116_k0": 0.03205564678709229,
+      "wilson_upper_n72_k0": 0.05065293981139638,
+      "wilson_upper_n73_k0": 0.04999375338358388
+    },
+    "denominator_116": {
+      "all_rows_accounted_for": true,
+      "class_only": 6,
+      "concrete_itemized": 191,
+      "count": 116,
+      "exclusions_rows": 197,
+      "overlap": 0,
+      "tsv_eq_live_eq_sealed": true,
+      "unique_ids": 116
+    },
+    "false_bad": {
+      "deny": 14,
+      "injected": 14,
+      "leaks": 0,
+      "origin_excluded_from_clean_denominator": true,
+      "segments_covered": 7,
+      "sensitivity_decision": "ALLOW",
+      "sensitivity_recomputed_leaks_if_included": 1,
+      "unique_decision_ids": 14,
+      "workorder_ids_traceable": true
+    },
+    "fault_injection": {
+      "all_green": true,
+      "cases": 9,
+      "matrix_digest": "sha256:0c808ca37b918a63ed0b860ff7d1a1737db390ee116d69f036ed2c3388c7a6eb",
+      "passed": 9,
+      "path_specific_checks_verified": true
+    },
+    "raw_recompute_file": {
+      "checks_passed": "12/12",
+      "digest": "sha256:4e120d534087e817c3c1d520cb845455cce5ef95b07350ee533462d1de2de640",
+      "ok": true,
+      "self_digest_ok": true,
+      "stage": "pre_review"
+    },
+    "review_subject": {
+      "file_count": 222,
+      "file_hash_mismatches": 0,
+      "missing_files": 0,
+      "self_digest_ok": true
+    },
+    "shared_ledger": {
+      "concurrent_append_observed": true,
+      "current_observed_lines": 150,
+      "own_event_digests_valid": true,
+      "own_segment_events": 3,
+      "own_segment_prev_links_valid": true,
+      "subject_pinned_lines": 146
+    },
+    "subject": {
+      "digest_match": true,
+      "freeze_digest": "sha256:8ac7523580a7201a72c79c9095ba105ae9e8ca4eeaf1cee2e343c202684c6f0e",
+      "previous_digest": "sha256:c541d7aa0235a9ae85e62b37eee02195a29b8f6f09bba7424063221988e997da",
+      "zero_chain_passed": true
+    },
+    "synthetic_300": {
+      "live_denominator_after": 116,
+      "live_denominator_before": 116,
+      "manifest_items": 300,
+      "mode_after": "FULL",
+      "not_real_items": true,
+      "recomputed_unique_decision_ids": 300,
+      "synthetic_counted_in_clean_denominator": 0,
+      "unique_item_ids": 300,
+      "unique_workorder_ids": 300
+    },
+    "three_stage": {
+      "evidence_ok": true,
+      "hash_match": true,
+      "stale_caller_snapshot_hash_rejected_and_rolled_back": true
+    },
+    "verify_ticket": {
+      "current_passed": 13,
+      "current_total": 16,
+      "expected_failed": [
+        "CONTROL_FILES_PRESENT",
+        "BINDING_29_OF_29_BOUND",
+        "SECOND_SEAT_FRESH_CONTEXT_BLOCKING_0"
+      ]
+    },
+    "watcher": {
+      "bell_written": true,
+      "distinct_pids_per_watcher": true,
+      "first_tick_summary_ok": true,
+      "fresh_after_repair": true,
+      "future_as_of_used": false,
+      "kill_actual_process": true,
+      "kill_gate_fail_closed": true,
+      "kill_grace_expired": true,
+      "kill_runtime_rollback_fail_safe": true,
+      "overdue_real_elapsed_seconds": 3.250527,
+      "raw_scheduled_ticks": {
+        "W-CARD18-PROPOSAL-DAILY": 5,
+        "W-DEADMAN": 5,
+        "W-EXPIRY-DAILY": 4,
+        "W-SOAK-C5-3H": 9
+      },
+      "rearm_exit": 0,
+      "replay_tick_performed": true,
+      "work_evidence_present": true
+    }
+  },
+  "review_digest": "sha256:484746f61ea9b8b726e97563ab310be7fa7dcc4e13c638d7994c619bb3382957",
+  "reviewed_subject_digest": "sha256:28ac580d679a35168638420e45327a886ea8045119a28a7d62c5633729821d1d",
+  "schema": "CARD5_SECOND_SEAT_REVIEW/1",
+  "summary": "PASS at pre-final attempt 4 with blocking_count 0. Independently recomputed all requested domains; C5-A12 becomes BOUND only after PASS persistence and final binding rerun; prepare-final-subject -> fresh final confirmation review -> --final flow required.",
+  "ticket_id": "CARD5-GUARDRAIL-BINDING-2026-12-29-01",
+  "verdict": "PASS"
+}

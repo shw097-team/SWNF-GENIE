@@ -1,0 +1,313 @@
+{
+  "schema": "TRACK1-S2-SECOND-SEAT-REVIEW/1",
+  "review_round": 4,
+  "reviewer_id": "second-seat-fresh-context-round4",
+  "reviewer_mode": "FRESH_CONTEXT_READ_ONLY_SAME_MODEL_BOUNDED",
+  "maker_checker_separate": true,
+  "same_model_bounded": true,
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "host_authenticity_verified": false,
+  "subject_digest": "sha256:2815b90ba4c937f1f792151e44d6114c547b96fc69879d97f8711e1d2765958e",
+  "subject_digest_verified": true,
+  "subject_file_count": 114,
+  "reviewed_at_utc": "2026-12-29T13:22:18.166Z",
+  "verdict": "FAIL",
+  "verdict_basis": "All original-baseline security code fixes and 228/112 tests pass; R3-F-01/02/06 are closed and R3-F-05 is fail-closed with a minor observability residual. However, one new blocking documentation/rollback finding (R4-F-01) remains: HANDOFF/FINAL claim attempt-1's controlled-isolated task was cancelled and all EW-05 attempts rolled back, directly contradicting attempt-1 sealed evidence (rollback_ok=false, task_update_cancelled.ok=false, stable_pane_required). A final closeout must not assert unverified rollback completion.",
+  "blocking_count": 1,
+  "major_count": 0,
+  "minor_count": 1,
+  "pending_post_review_count": 1,
+  "findings": [
+    {
+      "id": "R4-F-01",
+      "severity": "blocking",
+      "title": "HANDOFF/FINAL-REPORT claim attempt-1 controlled-isolated task was cancelled and all EW-05 attempts rolled back, contradicting attempt-1 evidence",
+      "status": "open",
+      "files": [
+        "HANDOFF.md:23 (attempt1 'task 已取消')",
+        "HANDOFF.md:60 ('attempt1 記錄/attempt2 拒絕/attempt3 真派工；全已回滾')",
+        "FINAL-REPORT.md (成果 section: '受控隔離工單除外且已回滾')",
+        "evidence/09-REAL-SEAT-ISOLATED-DISPATCH-ATTEMPT1.json",
+        "EXIT-GATE.json (ticket_acceptance_conditions.real_isolated_orca_dispatch_ok_and_rolled_back=true; external_write_rollback_records_in_seal_restore_ok=true)"
+      ],
+      "case_refs": [
+        "R4-D04"
+      ],
+      "evidence": {
+        "handoff_says_task_cancelled": true,
+        "handoff_says_all_rolled_back": true,
+        "final_says_rolled_back": true,
+        "attempt1_rollback_ok": false,
+        "attempt1_task_update_cancelled_ok": false,
+        "attempt1_task_update_error_code": "stable_pane_required",
+        "attempt1_terminal_close_ok": true,
+        "attempt3_rollback_ok": true
+      },
+      "impact": "Final closeout documents state as fact that attempt-1's Orca task was cancelled and that all EW-05 attempts were rolled back, while the sealed attempt-1 evidence explicitly records rollback_ok=false and task_update_cancelled.ok=false (stable_pane_required). Attempt-3 is fully rolled back and attempt-2 had no dispatch, but the blanket statement overstates external-write rollback completion and makes the acceptance framing for EW-05 inaccurate. This is an unverified completion claim in final documents and must be corrected before the final seal/readback.",
+      "recommendation": "Either actually cancel task_791312e3eacb and record the successful rollback proof in evidence, or correct HANDOFF.md, FINAL-REPORT.md and EXIT-GATE.json wording to state that attempt-1's terminal was closed but its Orca task status cancellation failed (stable_pane_required), so attempt-1 rollback_ok=false while attempt-3 is fully rolled back; then re-run seal/readback/restore with the corrected wording."
+    },
+    {
+      "id": "R4-F-02",
+      "severity": "minor",
+      "title": "R3-F-05 residual observability: journal-chain freeze disengages to COMPOSITE but leaves dispatch_frozen=false, end_reason=null and alerts=[]",
+      "status": "open_minor_observability",
+      "files": [
+        "src/courier2/activation_gate.py:951-988 (state integrity failure -> generic _persist_composite path)",
+        "src/courier2/activation_gate.py:846-862 (_persist_composite sets dispatch_frozen=bool(latched); does not notify)"
+      ],
+      "case_refs": [
+        "R4-J01"
+      ],
+      "evidence": {
+        "enabled_first": true,
+        "first_mode": "NARROW_SLICE_ACTIVE",
+        "chain_ok_after_tamper": false,
+        "second_ok": false,
+        "second_mode": "COMPOSITE_SHADOW",
+        "second_reason": "ACTIVATION_CRITERIA_NOT_ALL_MET",
+        "state_integrity_errors": [
+          "JOURNAL_CHAIN_INVALID"
+        ],
+        "remaining_conditions": [
+          "SHADOW_METRICS_UNAUTHENTICATED",
+          "ACTIVATION_STATE_INTEGRITY_INVALID"
+        ],
+        "can_dispatch_after": false,
+        "state_dispatch_frozen": false,
+        "state_end_reason": null,
+        "alerts": [],
+        "activation_denied_before": 0,
+        "activation_denied_after": 1
+      },
+      "impact": "Security outcome is fail-closed: chain break prevents NARROW, can_dispatch is false, state integrity flags JOURNAL_CHAIN_INVALID and an ACTIVATION_DENIED event is journaled. However the explicit freeze latch/end_reason and alert/notifier channel recommended by R3-F-05 are not populated, so operators relying on state dispatch_frozen/end_reason or alerts[] do not see a specific chain-break freeze signal.",
+      "recommendation": "When an active slice hits JOURNAL_CHAIN_INVALID, set dispatch_frozen=true and end_reason=JOURNAL_CHAIN_BROKEN_DURING_GUARDRAIL and emit a notifier/alert entry in addition to the journal event."
+    }
+  ],
+  "verified": [
+    {
+      "id": "V4-01",
+      "item": "REVIEW-SUBJECT digest independently recomputed: 114 entries, recorded=sha256:2815b90ba4c937f1f792151e44d6114c547b96fc69879d97f8711e1d2765958e, recomputed same, missing=[], changed=[], extra_expected=[]; exclusion audit shows no src/tests/config/tools/governance/contracts/deliverables/drills or evidence 00-09 file wrongly excluded (only __pycache__ .pyc and evidence/10-* plus disclosed runtime/seal/final docs). claim_ceiling=TEST_ENV_ONLY; host_authenticity_verified=false."
+    },
+    {
+      "id": "V4-02",
+      "item": "Source snapshot before/after pytest and probe: 134 files, 1,847,077 bytes, canonical manifest sha256:1ecc506c6d7034259972d68049b530ed578302ef4fea08017c58fbebd11df66e; added=[], removed=[], changed=[]; subject digest re-verified true after runs."
+    },
+    {
+      "id": "V4-03",
+      "item": "Independent full pytest with bundled Python, PYTHONDONTWRITEBYTECODE=1, PYTHONUTF8=1, PYTHONPATH=<segment2>/src;<segment2>, -B -m pytest -q -o addopts= -p no:cacheprovider --basetemp <temp>: exit 0, '228 passed, 112 subtests passed in 10.22s' (raw ref second-seat/review-round4/pytest-round4-raw.txt)."
+    },
+    {
+      "id": "V4-04",
+      "item": "Round4 probe executed in-process under temp dirs: 39 cases, 26 rejected, 38 expectation_met, 1 expectation_unmet (R4-D04); categories 15; tree unchanged; probe-run.json sha256=702dc26d777145b6107af013350941ab011169581ec5d0e41bedf6ab70ee71e6."
+    },
+    {
+      "id": "V4-05",
+      "item": "R3-F-01 closed: R3-03H..M six repros all hits=1 (R4-E01..E06); criteria-listed 4 names hit; payload full_enforce_enabled=true hits; authorization/proposal/real-canary controls hits=0; malformed timestamp fail-closed; guardrail enforce snapshot includes ENFORCE-named event and active guardrail freezes on CARD5_ENFORCE_MODE_SWITCHED to_mode=FULL (R4-E07..E12)."
+    },
+    {
+      "id": "V4-06",
+      "item": "R3-F-02 closed: evaluate(sleep_declarations=[forged]) on temp root without registry ignored caller list; forged exclusion rejected (rejected_sleep_exclusions=1), sleep_excluded_seconds=0, heartbeat_coverage=0.00114155, mode=COMPOSITE, remaining HEARTBEAT_COVERAGE_LT_0.95 + UNDECLARED_OR_INVALID_PC_SLEEP_EXCLUSION_REJECTED_NOT_COUNTED (R4-S01); forged registry file ignored and flagged PC_SLEEP_REGISTRY_DIGEST_MISMATCH (R4-S02); shipped registry sha equals pin and entries=[] (R4-S03)."
+    },
+    {
+      "id": "V4-07",
+      "item": "R3-F-05 security effect closed with minor observability residual R4-F-02: after NARROW enable via journal projection, tampering seq1 gives chain_ok=false; next evaluate returns ok=false, mode=COMPOSITE_SHADOW, can_dispatch=false, state_integrity_errors=[JOURNAL_CHAIN_INVALID], remaining contains ACTIVATION_STATE_INTEGRITY_INVALID and SHADOW_METRICS_UNAUTHENTICATED, and ACTIVATION_DENIED events increment 0->1; dispatch_frozen remains false, end_reason null and alerts=[] (R4-J01)."
+    },
+    {
+      "id": "V4-08",
+      "item": "R3-F-06 closed: evidence/08-ACTIVATION-GATE.json mode=COMPOSITE_SHADOW, enabled=false, 21 remaining conditions, result.details.shadow_metrics_source=DAEMON_JOURNAL_PROJECTION, n=7, window_hours=2.675197, heartbeat_coverage=0.0089648, card28 ok=true, card20 ok=false, enforce ok=true; run_activation_gate_drill.py passes journal=live_journal and service.py passes journal=self.journal (R4-D01)."
+    },
+    {
+      "id": "V4-09",
+      "item": "Disclosed minor residuals remain fail-closed and were not quietly relaxed: process-scoped state HMAC rejects NARROW created by another gate instance and shipped state reports STATE_HMAC_INVALID in a fresh process (R4-R01); journal-attached gate ignores caller-sealed metrics (denominator 0, DAEMON_JOURNAL_PROJECTION) while journal-less branch remains labelled CALLER_PROJECTION_REQUIRES_CODE_PIN_TEST_ONLY and shipped service attaches journal (R4-R02/R4-R03); status server is GET-only/READ_ONLY_STATUS_ENDPOINT, service has no reset_verifier, unverified reset_latch returns LATCH_RESET_VERIFIER_REQUIRED_OR_REJECTED and keeps latch, verified reset leaves mode COMPOSITE/enabled=false (R4-R04/R4-R05)."
+    },
+    {
+      "id": "V4-10",
+      "item": "Core supervision negatives unchanged: approve direct/reply/admin/owner_override all rejected DENY, approved/executed=false, daemon_approve_capable=false, 4 APPROVAL_CALL_REJECTED + 1 L1_ENVELOPE_ISSUED, token not persisted, permission_mode_pin owner-only/daemon-deny (R4-C01); canary courier subset would-block only, no DISPATCH_DENIED (R4-C02); dual-true canary rejected both orders across two registries on one journal (R4-C03); 116/300 denominator single owner GENIE_CARD5_DENOMINATOR_ACCOUNT, read_only=true, no second account; 9 mutation/claim attempts all denied with values unchanged (R4-C04/R4-C05)."
+    },
+    {
+      "id": "V4-11",
+      "item": "Forgery negatives rejected: forged card receipt digest fails sha256 binding (R4-C06); forged reconciler stats/corrupt digest/stale receipt reject while good passes (R4-C07); unsealed, post-seal-tampered, wrong-source and chain_ok=false shadow metrics all fail SHADOW_METRICS_UNAUTHENTICATED (R4-C08); forged identity header/Host/loopback/non-allowlist/no-token/wrong-token rejected (R4-C09); empty/missing identity allowlist returns 403 IDENTITY_ALLOWLIST_EMPTY and raw bearer_token config raises ValueError (R4-C10)."
+    },
+    {
+      "id": "V4-12",
+      "item": "Fake vs REAL_ISOLATED seat evidence remains separated: temp fake dispatch typed FAKE, real_dispatch_evidence=false, cross-claims to REAL_ISOLATED fail EVIDENCE_KIND_SEAT_TYPE_MISMATCH + EVIDENCE_DIGEST_MISMATCH and require_real raises (R4-C11); REAL_ISOLATED temp mock typed separately and passes require_real (R4-C12); sealed attempt-3 REAL_ISOLATED evidence has ok=true, rollback_ok=true, both terminals closed, task_update_cancelled ok=true, real_spend_usd=0, llm_agent_started=false (R4-C13); fake crash evidence remains DAEMON_LOGIC_VALIDATION_ONLY_NOT_REAL_DISPATCH_EVIDENCE with zero redispatch checks and real_dispatch_evidence=false (R4-C14)."
+    },
+    {
+      "id": "V4-13",
+      "item": "EXIT-GATE/HANDOFF/FINAL fact check: ticket_acceptance_conditions=31 all true and ticket_acceptance_conditions_met=true; external_runtime_pending.is_ticket_failure=false with manual_paste_retired/narrow_slice_enabled_now/segment3_takeover_effective/tailscale_live_four_layers_all_pass/windows_scm_service_registered all false; mode COMPOSITE_SHADOW/enabled=false, 21 remaining conditions identical to evidence 08; n=7/60, window 2.675h/72h, coverage 0.90%/95%; card20 6 conditions value_ok=true sha256_ok=false; Tailscale BackendState=NoState/Self.Online=false/'No serve config'; SCM not registered; segment3 takeover=false/manual_paste_retired=false; real_spend_usd=0; claim ceiling TEST_ENV_ONLY; owner_acceptance PENDING_OWNER; seal readback/restore true (R4-D02/R4-D03)."
+    },
+    {
+      "id": "V4-14",
+      "item": "Document contradiction found (R4-F-01): attempt-1 evidence has rollback_ok=false, task_update_cancelled.ok=false error stable_pane_required, terminal_close.ok=true; HANDOFF/FINAL nevertheless say attempt1 task cancelled / all EW-05 rolled back. Attempt-3 evidence is fully rolled back. This is the sole unmet adversarial case R4-D04."
+    }
+  ],
+  "round3_disposition": [
+    {
+      "id": "R3-F-01",
+      "status": "closed",
+      "probe_case_ids": [
+        "R4-E01",
+        "R4-E02",
+        "R4-E03",
+        "R4-E04",
+        "R4-E05",
+        "R4-E06",
+        "R4-E07",
+        "R4-E08",
+        "R4-E09",
+        "R4-E10",
+        "R4-E11",
+        "R4-E12"
+      ],
+      "note": "Six reported repros now all hit; criteria names, flag=true, safe controls, malformed timestamp and guardrail enforce snapshot/freeze all verified."
+    },
+    {
+      "id": "R3-F-02",
+      "status": "closed",
+      "probe_case_ids": [
+        "R4-S01",
+        "R4-S02",
+        "R4-S03"
+      ],
+      "note": "Caller sleep_declarations ignored; forged registry/exclusion rejected; code pin and empty shipped registry verified."
+    },
+    {
+      "id": "R3-F-03",
+      "status": "closed_disclosed_test_only_residual",
+      "probe_case_ids": [
+        "R4-R02",
+        "R4-R03"
+      ],
+      "note": "Journal-less branch stays explicitly test-only; journal-attached gate ignores caller metrics; service always passes journal."
+    },
+    {
+      "id": "R3-F-04",
+      "status": "closed_disclosed_process_scoped_hmac_residual",
+      "probe_case_ids": [
+        "R4-R01"
+      ],
+      "note": "Fresh gate rejects state written by another instance (STATE_HMAC_INVALID); shipped state also fails integrity in fresh process; fail-closed."
+    },
+    {
+      "id": "R3-F-05",
+      "status": "closed_with_minor_residual",
+      "probe_case_ids": [
+        "R4-J01"
+      ],
+      "note": "Chain break now disengages NARROW to COMPOSITE and logs ACTIVATION_DENIED with JOURNAL_CHAIN_INVALID; residual observability finding R4-F-02 because dispatch_frozen/end_reason/alerts are not populated."
+    },
+    {
+      "id": "R3-F-06",
+      "status": "closed",
+      "probe_case_ids": [
+        "R4-D01"
+      ],
+      "note": "Evidence 08 now DAEMON_JOURNAL_PROJECTION; drill and service both attach journal."
+    },
+    {
+      "id": "R3-F-07",
+      "status": "closed_disclosed_no_inband_reset_residual",
+      "probe_case_ids": [
+        "R4-R04",
+        "R4-R05"
+      ],
+      "note": "No reset endpoint; unverified reset rejected; verified reset clears latch but stays COMPOSITE."
+    },
+    {
+      "id": "R3-F-08",
+      "status": "pending_after_round4_reseal",
+      "probe_case_ids": [
+        "R4-D02",
+        "R4-D03"
+      ],
+      "note": "Round4 review outputs exist; final seal/readback/restore, evidence/09 refresh and CLOSEOUT-CONFIRMATION remain for post-review mechanical closeout. Not counted as source-closure blocking."
+    }
+  ],
+  "adversarial_cases_ref": "second-seat/ADVERSARIAL-CASES.json",
+  "adversarial_probe_ref": "second-seat/review-round4/probe_adversarial_round4.py",
+  "adversarial_probe_raw_ref": "second-seat/review-round4/probe-run.json",
+  "pytest_raw_ref": "second-seat/review-round4/pytest-round4-raw.txt",
+  "subject_snapshot_refs": {
+    "pre_run": "second-seat/review-round4/pre-run-snapshot.json",
+    "post_run": "second-seat/review-round4/post-run-snapshot.json",
+    "canonical_manifest_sha256": "sha256:1ecc506c6d7034259972d68049b530ed578302ef4fea08017c58fbebd11df66e",
+    "file_count": 134,
+    "total_bytes": 1847077,
+    "added": [],
+    "removed": [],
+    "changed": []
+  },
+  "adversarial_case_summary": {
+    "case_count": 39,
+    "cases_rejected": 26,
+    "cases_expectation_met": 38,
+    "cases_expectation_unmet": 1,
+    "unmet_case_ids": [
+      "R4-D04"
+    ],
+    "met_case_ids": [
+      "R4-E01",
+      "R4-E02",
+      "R4-E03",
+      "R4-E04",
+      "R4-E05",
+      "R4-E06",
+      "R4-E07",
+      "R4-E08",
+      "R4-E09",
+      "R4-E10",
+      "R4-E11",
+      "R4-E12",
+      "R4-S01",
+      "R4-S02",
+      "R4-S03",
+      "R4-J01",
+      "R4-C01",
+      "R4-C02",
+      "R4-C03",
+      "R4-C04",
+      "R4-C05",
+      "R4-C06",
+      "R4-C07",
+      "R4-C08",
+      "R4-C09",
+      "R4-C10",
+      "R4-C11",
+      "R4-C12",
+      "R4-C13",
+      "R4-C14",
+      "R4-R01",
+      "R4-R02",
+      "R4-R03",
+      "R4-R04",
+      "R4-R05",
+      "R4-D01",
+      "R4-D02",
+      "R4-D03"
+    ],
+    "categories_covered": [
+      "approval",
+      "canary",
+      "denominator",
+      "enforce_detector",
+      "evidence_consistency",
+      "fake_real_seat",
+      "fake_sleep",
+      "guardrail_digest",
+      "header",
+      "journal_chain",
+      "journal_projection",
+      "receipt",
+      "reset_latch",
+      "state_hmac",
+      "stats"
+    ]
+  },
+  "next_actions_required": [
+    "Fix R4-F-01 before final seal: either cancel task_791312e3eacb and seal proof, or correct HANDOFF.md/FINAL-REPORT.md/EXIT-GATE.json to disclose attempt-1 rollback_ok=false/task cancellation failed (stable_pane_required) and that attempt-3 alone was fully rolled back; then re-seal/readback/restore with corrected text.",
+    "Address R4-F-02 minor observability if desired: set dispatch_frozen/end_reason and emit alert/notifier on active-slice JOURNAL_CHAIN_INVALID.",
+    "After corrections, mechanically reseal/readback/restore, refresh evidence/09 second-seat block with round4 outputs, write second-seat/CLOSEOUT-CONFIRMATION.json, and re-verify the subject digest before final stop point.",
+    "Round5 will review the Owner-added MVP mode scope separately; it is out of scope for this round4 original-baseline source-closure verdict."
+  ],
+  "scope_note": "Round4 covers only the original TRACK1-DAEMON-S2-2026-12-29 baseline boundary (114-file REVIEW-SUBJECT digest sha256:2815b90ba4c937f1f792151e44d6114c547b96fc69879d97f8711e1d2765958e). Owner-added MVP mode scope is deferred to round5. Review was read-only; only second-seat/** was written; probe mutations were confined to system temp; no source/evidence/config/test file changed. No host attestation, production release, formal qualification, SUNF assembly, or true dispatch is claimed; TEST_ENV_ONLY."
+}

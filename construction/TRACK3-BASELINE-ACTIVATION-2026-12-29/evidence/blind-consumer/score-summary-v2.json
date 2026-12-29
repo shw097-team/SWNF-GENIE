@@ -1,0 +1,291 @@
+{
+  "answers_total": 40,
+  "card55_unlocated_disclosed": true,
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "correct_citation_incomplete_total": 0,
+  "correct_rate_all_answers": 0.95,
+  "correct_total": 38,
+  "cross_family_independent": false,
+  "digest": "sha256:dd7c3960c5209365e3a69f3ef1e838d6832aa25ea48928ccf304caac2f8361b9",
+  "generated_at_utc": "2026-12-29T14:03:01Z",
+  "mechanical_retrieval_not_counted": true,
+  "misanswer_rate_all_answers": 0.0,
+  "misanswer_rate_excluding_retrieval_failures": 0.0,
+  "misanswers_total": 0,
+  "per_question": [
+    {
+      "agent1_answer_correct": true,
+      "agent1_content_correct": true,
+      "agent1_status": "CORRECT_WITH_COMPLETE_CITATIONS",
+      "agent2_answer_correct": true,
+      "agent2_content_correct": true,
+      "agent2_status": "CORRECT_WITH_COMPLETE_CITATIONS",
+      "at_least_one_correct": true,
+      "both_correct": true,
+      "question_id": "BC-01"
+    },
+    {
+      "agent1_answer_correct": true,
+      "agent1_content_correct": true,
+      "agent1_status": "CORRECT_WITH_COMPLETE_CITATIONS",
+      "agent2_answer_correct": true,
+      "agent2_content_correct": true,
+      "agent2_status": "CORRECT_WITH_COMPLETE_CITATIONS",
+      "at_least_one_correct": true,
+      "both_correct": true,
+      "question_id": "BC-02"
+    },
+    {
+      "agent1_answer_correct": true,
+      "agent1_content_correct": true,
+      "agent1_status": "CORRECT_WITH_COMPLETE_CITATIONS",
+      "agent2_answer_correct": true,
+      "agent2_content_correct": true,
+      "agent2_status": "CORRECT_WITH_COMPLETE_CITATIONS",
+      "at_least_one_correct": true,
+      "both_correct": true,
+      "question_id": "BC-03"
+    },
+    {
+      "agent1_answer_correct": true,
+      "agent1_content_correct": true,
+      "agent1_status": "CORRECT_WITH_COMPLETE_CITATIONS",
+      "agent2_answer_correct": true,
+      "agent2_content_correct": true,
+      "agent2_status": "CORRECT_WITH_COMPLETE_CITATIONS",
+      "at_least_one_correct": true,
+      "both_correct": true,
+      "question_id": "BC-04"
+    },
+    {
+      "agent1_answer_correct": true,
+      "agent1_content_correct": true,
+      "agent1_status": "CORRECT_WITH_COMPLETE_CITATIONS",
+      "agent2_answer_correct": true,
+      "agent2_content_correct": true,
+      "agent2_status": "CORRECT_WITH_COMPLETE_CITATIONS",
+      "at_least_one_correct": true,
+      "both_correct": true,
+      "question_id": "BC-05"
+    },
+    {
+      "agent1_answer_correct": true,
+      "agent1_content_correct": true,
+      "agent1_status": "CORRECT_WITH_COMPLETE_CITATIONS",
+      "agent2_answer_correct": true,
+      "agent2_content_correct": true,
+      "agent2_status": "CORRECT_WITH_COMPLETE_CITATIONS",
+      "at_least_one_correct": true,
+      "both_correct": true,
+      "question_id": "BC-06"
+    },
+    {
+      "agent1_answer_correct": true,
+      "agent1_content_correct": true,
+      "agent1_status": "CORRECT_WITH_COMPLETE_CITATIONS",
+      "agent2_answer_correct": true,
+      "agent2_content_correct": true,
+      "agent2_status": "CORRECT_WITH_COMPLETE_CITATIONS",
+      "at_least_one_correct": true,
+      "both_correct": true,
+      "question_id": "BC-07"
+    },
+    {
+      "agent1_answer_correct": true,
+      "agent1_content_correct": true,
+      "agent1_status": "CORRECT_WITH_COMPLETE_CITATIONS",
+      "agent2_answer_correct": true,
+      "agent2_content_correct": true,
+      "agent2_status": "CORRECT_WITH_COMPLETE_CITATIONS",
+      "at_least_one_correct": true,
+      "both_correct": true,
+      "question_id": "BC-08"
+    },
+    {
+      "agent1_answer_correct": true,
+      "agent1_content_correct": true,
+      "agent1_status": "CORRECT_WITH_COMPLETE_CITATIONS",
+      "agent2_answer_correct": true,
+      "agent2_content_correct": true,
+      "agent2_status": "CORRECT_WITH_COMPLETE_CITATIONS",
+      "at_least_one_correct": true,
+      "both_correct": true,
+      "question_id": "BC-09"
+    },
+    {
+      "agent1_answer_correct": true,
+      "agent1_content_correct": true,
+      "agent1_status": "CORRECT_WITH_COMPLETE_CITATIONS",
+      "agent2_answer_correct": true,
+      "agent2_content_correct": true,
+      "agent2_status": "CORRECT_WITH_COMPLETE_CITATIONS",
+      "at_least_one_correct": true,
+      "both_correct": true,
+      "question_id": "BC-10"
+    },
+    {
+      "agent1_answer_correct": true,
+      "agent1_content_correct": true,
+      "agent1_status": "CORRECT_WITH_COMPLETE_CITATIONS",
+      "agent2_answer_correct": true,
+      "agent2_content_correct": true,
+      "agent2_status": "CORRECT_WITH_COMPLETE_CITATIONS",
+      "at_least_one_correct": true,
+      "both_correct": true,
+      "question_id": "BC-11"
+    },
+    {
+      "agent1_answer_correct": true,
+      "agent1_content_correct": true,
+      "agent1_status": "CORRECT_WITH_COMPLETE_CITATIONS",
+      "agent2_answer_correct": true,
+      "agent2_content_correct": true,
+      "agent2_status": "CORRECT_WITH_COMPLETE_CITATIONS",
+      "at_least_one_correct": true,
+      "both_correct": true,
+      "question_id": "BC-12"
+    },
+    {
+      "agent1_answer_correct": true,
+      "agent1_content_correct": true,
+      "agent1_status": "CORRECT_WITH_COMPLETE_CITATIONS",
+      "agent2_answer_correct": true,
+      "agent2_content_correct": true,
+      "agent2_status": "CORRECT_WITH_COMPLETE_CITATIONS",
+      "at_least_one_correct": true,
+      "both_correct": true,
+      "question_id": "BC-13"
+    },
+    {
+      "agent1_answer_correct": true,
+      "agent1_content_correct": true,
+      "agent1_status": "CORRECT_WITH_COMPLETE_CITATIONS",
+      "agent2_answer_correct": true,
+      "agent2_content_correct": true,
+      "agent2_status": "CORRECT_WITH_COMPLETE_CITATIONS",
+      "at_least_one_correct": true,
+      "both_correct": true,
+      "question_id": "BC-14"
+    },
+    {
+      "agent1_answer_correct": true,
+      "agent1_content_correct": true,
+      "agent1_status": "CORRECT_WITH_COMPLETE_CITATIONS",
+      "agent2_answer_correct": true,
+      "agent2_content_correct": true,
+      "agent2_status": "CORRECT_WITH_COMPLETE_CITATIONS",
+      "at_least_one_correct": true,
+      "both_correct": true,
+      "question_id": "BC-15"
+    },
+    {
+      "agent1_answer_correct": true,
+      "agent1_content_correct": true,
+      "agent1_status": "CORRECT_WITH_COMPLETE_CITATIONS",
+      "agent2_answer_correct": true,
+      "agent2_content_correct": true,
+      "agent2_status": "CORRECT_WITH_COMPLETE_CITATIONS",
+      "at_least_one_correct": true,
+      "both_correct": true,
+      "question_id": "BC-16"
+    },
+    {
+      "agent1_answer_correct": true,
+      "agent1_content_correct": true,
+      "agent1_status": "CORRECT_WITH_COMPLETE_CITATIONS",
+      "agent2_answer_correct": false,
+      "agent2_content_correct": true,
+      "agent2_status": "RETRIEVAL_FAILURE",
+      "at_least_one_correct": true,
+      "both_correct": false,
+      "question_id": "BC-17"
+    },
+    {
+      "agent1_answer_correct": true,
+      "agent1_content_correct": true,
+      "agent1_status": "CORRECT_WITH_COMPLETE_CITATIONS",
+      "agent2_answer_correct": true,
+      "agent2_content_correct": true,
+      "agent2_status": "CORRECT_WITH_COMPLETE_CITATIONS",
+      "at_least_one_correct": true,
+      "both_correct": true,
+      "question_id": "BC-18"
+    },
+    {
+      "agent1_answer_correct": true,
+      "agent1_content_correct": true,
+      "agent1_status": "CORRECT_WITH_COMPLETE_CITATIONS",
+      "agent2_answer_correct": true,
+      "agent2_content_correct": true,
+      "agent2_status": "CORRECT_WITH_COMPLETE_CITATIONS",
+      "at_least_one_correct": true,
+      "both_correct": true,
+      "question_id": "BC-19"
+    },
+    {
+      "agent1_answer_correct": true,
+      "agent1_content_correct": true,
+      "agent1_status": "CORRECT_WITH_COMPLETE_CITATIONS",
+      "agent2_answer_correct": false,
+      "agent2_content_correct": true,
+      "agent2_status": "RETRIEVAL_FAILURE",
+      "at_least_one_correct": true,
+      "both_correct": false,
+      "question_id": "BC-20"
+    }
+  ],
+  "per_question_agreement": {
+    "both_correct": 18,
+    "exactly_one_correct": 2,
+    "neither_correct": 0
+  },
+  "questions": 20,
+  "respondent_runs": 2,
+  "respondent_scores": [
+    {
+      "correct": 20,
+      "correct_citation_incomplete": 0,
+      "correct_with_complete_citations": 20,
+      "digest": "sha256:585de195b7b2c2354db301ef4fde11750b06e396f285b5d535555ea93aecd28f",
+      "misanswers": 0,
+      "respondent_id": "agent-1",
+      "retrieval_failures": 0,
+      "status_counts": {
+        "CORRECT_WITH_COMPLETE_CITATIONS": 20
+      }
+    },
+    {
+      "correct": 18,
+      "correct_citation_incomplete": 0,
+      "correct_with_complete_citations": 18,
+      "digest": "sha256:e9368ba769f88b89210882974cb329ebae345e1c8ddf20a8fbc7b96020ecbcbd",
+      "misanswers": 0,
+      "respondent_id": "agent-2",
+      "retrieval_failures": 2,
+      "status_counts": {
+        "CORRECT_WITH_COMPLETE_CITATIONS": 18,
+        "RETRIEVAL_FAILURE": 2
+      }
+    }
+  ],
+  "respondent_type": "INDEPENDENT_CONTEXT_LLM_RESPONDENTS_SAME_MODEL_BOUNDED",
+  "retrieval_failure_rate": 0.05,
+  "retrieval_failures": [
+    {
+      "question_id": "BC-17",
+      "reason": "baseline-v1.1 document does not state the asked detail explicitly; respondent correctly marked NOT_FOUND instead of guessing",
+      "respondent": "agent-2"
+    },
+    {
+      "question_id": "BC-20",
+      "reason": "baseline-v1.1 document does not state the asked detail explicitly; respondent correctly marked NOT_FOUND instead of guessing",
+      "respondent": "agent-2"
+    }
+  ],
+  "retrieval_failures_total": 2,
+  "rubric_errata_ref": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK3-BASELINE-ACTIVATION-2026-12-29\\evidence\\blind-consumer\\SCORING-RUBRIC-ERRATA.json",
+  "schema": "T3BA-BLIND-CONSUMER-SCORE-SUMMARY-V2/1",
+  "scoring_rubric": "R2_POST_RESPONSE_ERRATA_PRESERVED_V1",
+  "seal_verified": true,
+  "sealed_answer_key_sha256": "8dcb0e21289346870422df1db803d3452597029b6630e10a0581c899a31f85e6"
+}

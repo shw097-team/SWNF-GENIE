@@ -1,0 +1,1 @@
+{"schema":"SWNF-T3-V11-ALIGNMENT-INDEPENDENT-REVIEW/1","claim_ceiling":"TEST_ENV_ONLY","judgments":[{"sample_id":"CSA-4f75c30205d51d","aligns":true,"rationale":"此概念以獨立案例為基礎、經 replay evaluator 驗證並在 CANDIDATE/MECHANISM_CHECKED/REJECTED 間受閘控晉升為 recipe，屬 CAME 記憶面的案例知識、可回放知識帳冊與寫入閘範疇。"}]}

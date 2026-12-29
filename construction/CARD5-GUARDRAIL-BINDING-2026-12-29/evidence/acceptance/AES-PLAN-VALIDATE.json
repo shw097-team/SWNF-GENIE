@@ -1,0 +1,34 @@
+{
+  "goal_id": "G-CARD5-GUARDRAIL-BINDING-2026-12-29",
+  "independent_slices": 1,
+  "lane_count": 9,
+  "lanes": [
+    "binding",
+    "closeout",
+    "criterion",
+    "executor",
+    "fault",
+    "injection",
+    "second-seat",
+    "subject",
+    "watcher"
+  ],
+  "leaf_slices": [],
+  "ok": true,
+  "plan_id": "P-CARD5-GUARDRAIL-BINDING-R1",
+  "plan_version": 1,
+  "task_count": 10,
+  "topological_order": [
+    "T00",
+    "T01",
+    "T02",
+    "T03",
+    "T04",
+    "T05",
+    "T06",
+    "T07",
+    "T08",
+    "T09"
+  ],
+  "warnings": []
+}

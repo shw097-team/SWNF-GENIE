@@ -1,0 +1,16 @@
+{
+  "approach": "two actual false-block workorder decisions in CANARY form rolling-50 history; switch FULL; next decision triggers G02",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "digest": "sha256:b975bdf12ca6daf51961c9c272672e3ea541e1e9a122ed5be756f51d7e1c447e",
+  "generated_at_utc": "2026-12-29T13:17:26Z",
+  "guardrail_id": "C5-G02",
+  "kind": "natural",
+  "mode_after": "SHADOW",
+  "observed": [
+    "C5-G01",
+    "C5-G02"
+  ],
+  "ok": true,
+  "schema": "CARD5_ROW_NATURAL/1",
+  "two_false_blocks_generated_through_workorder_path": true
+}

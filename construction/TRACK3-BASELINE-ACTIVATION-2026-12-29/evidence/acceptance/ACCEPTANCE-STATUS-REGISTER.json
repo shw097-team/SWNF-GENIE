@@ -1,0 +1,91 @@
+{
+  "acceptance_receipt_path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK3-BASELINE-V1.1-2026-12-28\\evidence\\post-acceptance\\OWNER-ACCEPTANCE-RECEIPT.json",
+  "acceptance_receipt_sha256": "ff169649277023a5556847bc13b2569289b67d8ee7c01dc33a07251209bbd8ad",
+  "accepted_at_local": "2026-12-29T08:47:57+08:00",
+  "accepted_by": "user",
+  "authority_scope": "Current acceptance-status lookup for baseline-v1.1; read-only derivative; does not modify baseline-v1.1 bytes and does not replace Owner acceptance receipt.",
+  "baseline_bytes_total": 27828147,
+  "baseline_file_count": 17,
+  "baseline_manifest_sha256": "dcc90b0d2624438b9245ff48e3c693f6bca6550d0d0e27a016f1ed9fc6eadf1a",
+  "baseline_manifest_sha256_matches": true,
+  "baseline_pack_digest": "sha256:80472a081d961ea1f811ca2cc6c3e2aa1e59f8737e355a82b20b812dbc343a89",
+  "baseline_pack_digest_matches": true,
+  "baseline_pack_digest_recomputed": "sha256:80472a081d961ea1f811ca2cc6c3e2aa1e59f8737e355a82b20b812dbc343a89",
+  "baseline_version": "baseline-v1.1",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "current_acceptance_status": "OWNER_ACCEPTED",
+  "current_citation_surface": {
+    "adopted_concepts": 306,
+    "canonical_baseline_doc": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK3-BASELINE-V1.1-2026-12-28\\baseline-v1.1\\BASELINE-V1.1.md",
+    "canonical_baseline_doc_sha256": "9a3a388113adaa6e6f1e89d70eb4ad3bb6518a9575a887426c434bb3ffec634c",
+    "canonical_conflicts": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK3-BASELINE-V1.1-2026-12-28\\baseline-v1.1\\conflicts-v1.1.tsv",
+    "canonical_conflicts_sha256": "bcea88785c17d912b7f8082bb132de560e8ddf1a7dcafcb7f1be0216f641ba42",
+    "canonical_registry": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK3-BASELINE-V1.1-2026-12-28\\baseline-v1.1\\concept-registry-v1.1.tsv",
+    "canonical_registry_sha256": "4bea6873aa4870ab9f5867581de646386a95cc99acd6c8fd446a861d903d8a9a",
+    "citation_format": "WO-CITATION-V1: baseline_version=baseline-v1.1; version_digest; concept_id=C11-xxxxxxxxxxxx; locator=<primary_item_id>:<primary_line>; claim_ceiling=TEST_ENV_ONLY",
+    "conflicts_resolved": 21,
+    "conflicts_total": 21,
+    "forbidden": [
+      "direct source mine as normative spec",
+      "discussion draft as normative",
+      "PROVENANCE_ONLY as normative spec",
+      "sealed aliases as canonical",
+      "loser terms"
+    ],
+    "inline_format": "[C11-xxxxxxxxxxxx|locator|baseline-v1.1|v1:sha256:739405...full...]",
+    "interfaces_dir": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK3-BASELINE-V1.1-2026-12-28\\interfaces",
+    "provenance_only_forbidden_as_spec": 172411,
+    "reference_spec_allowed": "306 adopted concepts only"
+  },
+  "digest": "sha256:c7dd742f7ee7c31a531d648c812e88a2458faa4bc312c1e6fe7b0182176b6b7a",
+  "downstream_query_entry": {
+    "examples": [
+      "python query_baseline_status.py status",
+      "python query_baseline_status.py concept C11-5d2720ce52e3",
+      "python query_baseline_status.py conflict CF-01"
+    ],
+    "human_doc": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK3-BASELINE-ACTIVATION-2026-12-29\\evidence\\acceptance\\ACCEPTANCE-STATUS-REGISTER.md",
+    "json_registry": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK3-BASELINE-ACTIVATION-2026-12-29\\evidence\\acceptance\\ACCEPTANCE-STATUS-REGISTER.json",
+    "query_script": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK3-BASELINE-ACTIVATION-2026-12-29\\evidence\\acceptance\\query_baseline_status.py"
+  },
+  "downstream_state": {
+    "card44": "UNPINNED_CITATION_FORMAT_REPAIR_QUEUE",
+    "card54": "NO_C11_CITATION_FORMAT_REPAIR_QUEUE",
+    "card55": "UNLOCATED",
+    "t3ba_repair_queue": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK3-BASELINE-ACTIVATION-2026-12-29\\evidence\\workorders\\REPAIR-QUEUE.tsv",
+    "track2_current_interface": "VERIFIED_V1.1"
+  },
+  "generated_at_utc": "2026-12-29T14:06:30Z",
+  "host_authenticity_verified": false,
+  "not_authorization_for": [
+    "Gen2",
+    "S3 對帳",
+    "SUNF 組裝",
+    "對外發布",
+    "花費",
+    "憑證存取"
+  ],
+  "owner_decision": "ACCEPT",
+  "owner_quote": "收尾定案（Owner 已 ACCEPT baseline-v1.1）：只做接受入帳與關閉，不做新提取／修補／驗證。",
+  "private_deliverable_accepted": true,
+  "schema": "T3BA-ACCEPTANCE-STATUS-AUTHORITY-REGISTER/1",
+  "stale_status_warning": {
+    "authority_resolution": "For acceptance-status queries, read this register + evidence/post-acceptance/OWNER-ACCEPTANCE-RECEIPT.json. Do not edit baseline-v1.1 bytes to normalize stale status strings.",
+    "cause": "These files were frozen before Owner acceptance and remain byte-identical per no-byte-change rule.",
+    "stale_files": {
+      "BASELINE-MANIFEST.json": {
+        "owner_acceptance": "PENDING_OWNER",
+        "status": "TECHNICAL_PASS_AWAITING_OWNER_ACCEPTANCE"
+      },
+      "PACK-DIGEST.json": {
+        "owner_acceptance_present": false,
+        "status": "TECHNICAL_PASS_AWAITING_OWNER_ACCEPTANCE"
+      },
+      "VERSION.json": {
+        "owner_acceptance": "PENDING_OWNER",
+        "technical_status": "TECHNICAL_PASS_AWAITING_OWNER_ACCEPTANCE"
+      }
+    },
+    "v11_bytes_modified": false
+  }
+}

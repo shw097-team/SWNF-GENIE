@@ -1,0 +1,43 @@
+{
+  "authority_scope": "NON_PRODUCTION_READ_ONLY_DRILL_ONLY",
+  "carry_over_ref": "carryref:hermes-coldstart-drill:ae863fffb1e5d3e18c211f91a8d2a30d",
+  "chat_lineage_ref": "chatlineage:hermes-coldstart-drill:0b9b4cc5526547a83d45ff326b4e2c72",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "created_at_utc": "2026-12-29T12:45:14.716Z",
+  "drill_id": "hermes-coldstart-drill:f38d8e8659204a19828d28c597bde1e0",
+  "envelope_digest": "sha256:272140de05705bc03f00c20bf8d8840162f3adc5f67aa75f4de5fd023f5c3557",
+  "external_process_invoked": false,
+  "hermes_track_touched": false,
+  "host_authenticity_verified": false,
+  "host_instance_id": "hermes-drill-instance:f38d8e8659204a19",
+  "host_kind": "hermes",
+  "host_kind_context": "SYNTHETIC_COLD_START_DRILL_ONLY",
+  "memory_projection_ref": "memoryproj:hermes-coldstart-drill:ec621820eeeabef2635c91c4b401383f",
+  "migration_triggered": false,
+  "mode": "READ_ONLY_COLD_START_DRILL",
+  "production_authority": false,
+  "read_only": true,
+  "reserved_field_names": [
+    "carry_over_ref",
+    "chat_lineage_ref",
+    "host_instance_id",
+    "host_kind",
+    "memory_projection_ref",
+    "resume_token_digest",
+    "session_origin"
+  ],
+  "reserved_fields_source": {
+    "path": "../governance/HERMES-COLD-START-FIELDS.json",
+    "read_only_source": true,
+    "schema": "TRACK1-HERMES-COLD-START-RESERVED/1",
+    "sha256": "sha256:dc2747ac7b5fd69d0eda0b656330044a84867f311b5b9501ddcd7008f13e8ced",
+    "source_ticket_id": "TRACK1-DAEMON-S0S1-2026-12-29"
+  },
+  "resume_token_digest": "sha256:362704ef1f10b01b188cab9d595dee00ec6df6786e1f648a434f46d0ae7936a1",
+  "resume_token_storage": "SHA256_DIGEST_ONLY",
+  "schema": "TRACK1-HERMES-COLD-START-ENVELOPE/1",
+  "session_origin": "SYNTHETIC_COLD_START_DRILL_SESSION",
+  "takeover_effective": false,
+  "ticket_id": "TRACK1-DAEMON-S2-2026-12-29",
+  "write_root": "drills/hermes-cold-start"
+}

@@ -1,0 +1,50 @@
+{
+  "activation_rejected": true,
+  "as_of_utc": "2027-03-29T00:00:01Z",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "clock_events": {
+    "lapse_transition_now": true,
+    "report_emitted_now": false
+  },
+  "digest": "sha256:084d1ce8133fa1fabcc93313b15875dc354ee1f83109cca0cfc221bfdfdb3531",
+  "eligible_now": false,
+  "expiry": {
+    "as_of_date": "2027-03-29",
+    "as_of_utc": "2027-03-29T00:00:01Z",
+    "authorization_start_utc": "2026-12-29T00:00:00Z",
+    "lapse_90d_at_utc": "2027-03-29T00:00:00Z",
+    "lapsed": true,
+    "report_30d_at_utc": "2027-01-28T00:00:00Z",
+    "report_30d_due": true,
+    "report_30d_emitted": false,
+    "report_emitted_now": false,
+    "transition_triggered": {
+      "lapse_transition_now": true,
+      "report_emitted_now": false
+    }
+  },
+  "full_enforce_enabled": false,
+  "generated_at_utc": "2026-12-29T11:04:26Z",
+  "mode_after": "LAPSED",
+  "ok": true,
+  "schema": "CARD5_T02_90D_LAPSE_DRILL/1",
+  "t02_decision": {
+    "counts_as_bound": false,
+    "counts_in_clean_denominator": false,
+    "criterion_revision": "CARD5-GATE-v2.0-FINAL-2026-12-29T17:38+08",
+    "decision_id": "D-FCC39404BEA8A109",
+    "detail": {
+      "activation_rejected": true,
+      "as_of_utc": "2027-03-29T00:00:01Z",
+      "lapse_at_utc": "2027-03-29T00:00:00Z",
+      "lapsed": true,
+      "owner_renewal_required": true,
+      "transition": "LAPSED"
+    },
+    "guardrail_id": "C5-T02",
+    "input_snapshot_hash": "sha256:cd144ea41861f2342f427655dab4ecbce0e54a0430a445f3900b8afe28af63c1",
+    "skip_error_excluded": false,
+    "status": "fail",
+    "timestamp_utc": "2027-03-29T00:00:01Z"
+  }
+}

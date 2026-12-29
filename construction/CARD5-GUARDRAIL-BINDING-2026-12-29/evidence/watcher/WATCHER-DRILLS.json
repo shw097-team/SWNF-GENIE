@@ -1,0 +1,86 @@
+{
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "digest": "sha256:bfd5c116389113265f30c90a68746870b3ff138528ff7e36544e594c77e09e0d",
+  "generated_at_utc": "2026-12-29T12:23:41Z",
+  "kill_watcher_drill": {
+    "actual_process_killed": true,
+    "bell_required": true,
+    "bell_witness_ref": "evidence/watcher/KILL-WATCHER-BELL.json",
+    "digest": "sha256:9da4d242730f4c370cb6c871d8eaaa7432334c690e18249326d6c0f86667d75f",
+    "drill_grace_seconds": 1,
+    "drill_max_age_seconds": 1,
+    "drill_process_pid": 39736,
+    "expired_checked_at_utc": "2026-12-29T12:23:41Z",
+    "gate_fail_closed": true,
+    "gate_receipt": {
+      "a11_status": "fail",
+      "eligible_now": false,
+      "g09_status": "fail",
+      "mode_after": "CANARY"
+    },
+    "grace_expired": true,
+    "heartbeat_before_kill": {
+      "criterion_digest": "sha256:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "denominator_current": 116,
+      "heartbeat_at_utc": "2026-12-29T12:23:38Z",
+      "pid": 39736,
+      "status": "OK",
+      "subject_digest": "sha256:dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+      "watcher_id": "W-DRILL-KILL-TEST",
+      "work_performed": true
+    },
+    "heartbeat_digest": "sha256:06e1111289d316c7d00c87068d61bd104893f83123294547d767e748cd7d9b05",
+    "kill_at_utc": "2026-12-29T12:23:38Z",
+    "note": "An actual local drill heartbeat process was killed; real wall-clock grace expired. Gate and FULL-runtime paths both failed closed with bell/receipt.",
+    "observed_heartbeat_age_seconds": 3.065906,
+    "ok": true,
+    "process_exit_code": 1,
+    "runtime_receipt": {
+      "bell_written": true,
+      "mode_after": "SHADOW",
+      "rollback_id": "RB-D3E914B3B985CCBE",
+      "triggered_guardrails": [
+        "C5-G09"
+      ]
+    },
+    "runtime_rollback_fail_safe": true,
+    "schema": "CARD5_KILL_WATCHER_DRILL/1"
+  },
+  "ok": true,
+  "overdue_rca_repair_drill": {
+    "artifact_exists": true,
+    "artifact_ref": "evidence/watcher/OVERDUE-RCA-REPAIR.json",
+    "continued_after_repair": true,
+    "fresh_after_repair": true,
+    "fresh_before_repair": {
+      "age_seconds": 3.250527,
+      "drill_threshold": true,
+      "evaluated_at_utc": "2026-12-29T11:54:00Z",
+      "fresh": false,
+      "future_as_of_used": false,
+      "grace_seconds": 1,
+      "heartbeat_at_utc": "2026-12-29T11:53:56Z",
+      "max_age_seconds": 2
+    },
+    "ok": true,
+    "overdue_detected": true,
+    "rca_written": true,
+    "rearm_command_exit": 0,
+    "rearm_performed": true,
+    "replay_heartbeat_digest": "sha256:8f373c3a57a0b07b9c29b95f3e5c592d5d4cb255eaf183cdc967739e7f765eb5",
+    "replay_tick_performed": true
+  },
+  "peer_deadman_disposition": "W-EXPIRY checks W-SOAK, W-CARD18 and W-DEADMAN peers; W-DEADMAN independently checks all three operational watchers and writes bell/notification; executor A11 checks all four heartbeat files.",
+  "schema": "CARD5_WATCHER_DRILLS/1",
+  "shared_automation_single_point_disposition": {
+    "card30_jobs_are_distinct": true,
+    "card30_uses_existing_shared_id": false,
+    "disposition": "Card30 does not reuse the BOARD shared automation ID. Its three logical watcher IDs bind to three distinct Windows Scheduled Tasks; W-CARD18 and W-EXPIRY therefore no longer share a single scheduler job in Card30. BOARD ticket artifacts are untouched.",
+    "existing_board_shared_automation_id": "f3bd077c-51ed-4500-b5f9-3f976afbe4b1",
+    "existing_board_watchers_using_it": [
+      "W-CARD18-PROPOSAL-DAILY",
+      "W-EXPIRY-DAILY"
+    ]
+  },
+  "ticket_id": "CARD5-GUARDRAIL-BINDING-2026-12-29-01"
+}

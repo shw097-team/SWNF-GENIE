@@ -1,0 +1,44 @@
+{
+  "goal_id": "G-TRACK1-DAEMON-S2-2026-12-29",
+  "independent_slices": 2,
+  "lane_count": 13,
+  "lanes": [
+    "activation-gate",
+    "adversarial",
+    "closeout",
+    "gate-prereg",
+    "real-seat-drill",
+    "s201-dispatch",
+    "s202-l1",
+    "s203-canary",
+    "s204-reconcile",
+    "s205-tailscale",
+    "s3-wait-events",
+    "second-seat",
+    "supervision"
+  ],
+  "leaf_slices": [
+    "S01"
+  ],
+  "ok": true,
+  "plan_id": "track1-daemon-s2-plan-r1",
+  "plan_version": 1,
+  "task_count": 14,
+  "topological_order": [
+    "S00",
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08",
+    "S09",
+    "S10",
+    "S11",
+    "S12",
+    "S13"
+  ],
+  "warnings": []
+}

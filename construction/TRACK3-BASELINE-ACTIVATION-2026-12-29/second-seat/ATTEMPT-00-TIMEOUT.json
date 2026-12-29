@@ -1,0 +1,11 @@
+{
+  "schema": "T3BA-SECOND-SEAT-ATTEMPT-RECORD/1",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "attempt": 0,
+  "reviewer_agent_id": "01a2c22a-4ea7-7bb3-9c79-ffcf69cc0398",
+  "status": "SHUTDOWN_TIMEOUT_NO_VERDICT",
+  "reason": "First fresh-context second-seat reviewer did not produce a verdict within the allotted review window and was closed; no verdict artifact was written.",
+  "disposition": "Spawned replacement fresh-context reviewer (attempt 1); no findings from closed attempt are used or invented.",
+  "counts_as_review_pass": false,
+  "applied_to_subject": false
+}

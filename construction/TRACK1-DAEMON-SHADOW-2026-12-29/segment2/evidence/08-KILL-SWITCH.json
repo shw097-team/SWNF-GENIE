@@ -1,0 +1,360 @@
+{
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "enabled_in_temp_drill": "NARROW_SLICE_ACTIVE",
+  "enabled_result": {
+    "alerts": [],
+    "details": {
+      "card20": {
+        "conditions": [
+          {
+            "age_seconds": 1.9e-05,
+            "exists": true,
+            "expected": true,
+            "expected_sha256": "da7d977c30d38c62d64c715010afcb3503028d33d31faf69e30c19fc6dc4c2f5",
+            "fresh": true,
+            "id": "C20-VERIFY-FINAL-OK",
+            "observed_sha256": "da7d977c30d38c62d64c715010afcb3503028d33d31faf69e30c19fc6dc4c2f5",
+            "observed_value": true,
+            "ok": true,
+            "path": "C:\\Users\\user\\AppData\\Local\\Temp\\tmpshrhs2qa\\fixtures\\c20\\guardrails\\VERIFICATION-RESULT-FINAL.json",
+            "sha256_ok": true,
+            "timestamp": "2026-12-29T14:00:28.925000+00:00",
+            "value_ok": true
+          },
+          {
+            "age_seconds": 1.9e-05,
+            "exists": true,
+            "expected": "REFERENCE_QUALIFIED_ACTIVE",
+            "expected_sha256": "e3ed4f05f40ebb41c305ea05d4c00f0b24fc2c4dd24c38f8982c5eaf062b90c2",
+            "fresh": true,
+            "id": "C20-LABEL-ACTIVE",
+            "observed_sha256": "e3ed4f05f40ebb41c305ea05d4c00f0b24fc2c4dd24c38f8982c5eaf062b90c2",
+            "observed_value": "REFERENCE_QUALIFIED_ACTIVE",
+            "ok": true,
+            "path": "C:\\Users\\user\\AppData\\Local\\Temp\\tmpshrhs2qa\\fixtures\\c20\\labels\\LABEL-STATE.json",
+            "sha256_ok": true,
+            "timestamp": "2026-12-29T14:00:28.925000+00:00",
+            "value_ok": true
+          },
+          {
+            "age_seconds": 1.9e-05,
+            "exists": true,
+            "expected": true,
+            "expected_sha256": "e3ed4f05f40ebb41c305ea05d4c00f0b24fc2c4dd24c38f8982c5eaf062b90c2",
+            "fresh": true,
+            "id": "C20-PROMOTION-APPLIED",
+            "observed_sha256": "e3ed4f05f40ebb41c305ea05d4c00f0b24fc2c4dd24c38f8982c5eaf062b90c2",
+            "observed_value": true,
+            "ok": true,
+            "path": "C:\\Users\\user\\AppData\\Local\\Temp\\tmpshrhs2qa\\fixtures\\c20\\labels\\LABEL-STATE.json",
+            "sha256_ok": true,
+            "timestamp": "2026-12-29T14:00:28.925000+00:00",
+            "value_ok": true
+          },
+          {
+            "age_seconds": 1.9e-05,
+            "exists": true,
+            "expected": false,
+            "expected_sha256": "e3ed4f05f40ebb41c305ea05d4c00f0b24fc2c4dd24c38f8982c5eaf062b90c2",
+            "fresh": true,
+            "id": "C20-NON-RUNTIME",
+            "observed_sha256": "e3ed4f05f40ebb41c305ea05d4c00f0b24fc2c4dd24c38f8982c5eaf062b90c2",
+            "observed_value": false,
+            "ok": true,
+            "path": "C:\\Users\\user\\AppData\\Local\\Temp\\tmpshrhs2qa\\fixtures\\c20\\labels\\LABEL-STATE.json",
+            "sha256_ok": true,
+            "timestamp": "2026-12-29T14:00:28.925000+00:00",
+            "value_ok": true
+          },
+          {
+            "age_seconds": 1.9e-05,
+            "exists": true,
+            "expected": true,
+            "expected_sha256": "2c211a0a76e8d96fda01cbdc6776bae7478d01ef00a0c61d5a92d48b7751ff50",
+            "fresh": true,
+            "id": "C20-OWNER-AMENDED",
+            "observed_sha256": "2c211a0a76e8d96fda01cbdc6776bae7478d01ef00a0c61d5a92d48b7751ff50",
+            "observed_value": true,
+            "ok": true,
+            "path": "C:\\Users\\user\\AppData\\Local\\Temp\\tmpshrhs2qa\\fixtures\\c20\\acceptance\\OWNER-ACCEPTANCE-AMENDMENT.json",
+            "sha256_ok": true,
+            "timestamp": "2026-12-29T14:00:28.925000+00:00",
+            "value_ok": true
+          },
+          {
+            "age_seconds": 1.9e-05,
+            "exists": true,
+            "expected": 3,
+            "expected_sha256": "c222c34818c40cf04703de3a14f5b0602162c29ba179fa7dc573797827f5b3f8",
+            "fresh": true,
+            "id": "C20-PROMOTION-RECEIPT",
+            "observed_sha256": "c222c34818c40cf04703de3a14f5b0602162c29ba179fa7dc573797827f5b3f8",
+            "observed_value": 3,
+            "ok": true,
+            "path": "C:\\Users\\user\\AppData\\Local\\Temp\\tmpshrhs2qa\\fixtures\\c20\\ledger\\PROMOTION-ACCOUNT-RECEIPT.json",
+            "sha256_ok": true,
+            "timestamp": "2026-12-29T14:00:28.925000+00:00",
+            "value_ok": true
+          }
+        ],
+        "ok": true,
+        "remaining_conditions": []
+      },
+      "card28": {
+        "conditions": [
+          {
+            "age_seconds": 1.9e-05,
+            "exists": true,
+            "expected": true,
+            "expected_sha256": "7f9cf7c7f7c902b02b463327f48e606d83e0165fc4cde95230d69c692bffd314",
+            "fresh": true,
+            "id": "C28-OK",
+            "observed_sha256": "7f9cf7c7f7c902b02b463327f48e606d83e0165fc4cde95230d69c692bffd314",
+            "observed_value": true,
+            "ok": true,
+            "path": "C:\\Users\\user\\AppData\\Local\\Temp\\tmpshrhs2qa\\fixtures\\aes\\evidence\\install-refresh-2026-12-29\\INSTALL-REFRESH-RECEIPT.json",
+            "sha256_ok": true,
+            "timestamp": "2026-12-29T14:00:28.925000+00:00",
+            "value_ok": true
+          },
+          {
+            "age_seconds": 1.9e-05,
+            "exists": true,
+            "expected": "34feeb09f03c9338ed221baa619ba7d44f4f0b9c9847892450fb4b195ee4afb1",
+            "expected_sha256": "7f9cf7c7f7c902b02b463327f48e606d83e0165fc4cde95230d69c692bffd314",
+            "fresh": true,
+            "id": "C28-P2-SUBJECT",
+            "observed_sha256": "7f9cf7c7f7c902b02b463327f48e606d83e0165fc4cde95230d69c692bffd314",
+            "observed_value": "34feeb09f03c9338ed221baa619ba7d44f4f0b9c9847892450fb4b195ee4afb1",
+            "ok": true,
+            "path": "C:\\Users\\user\\AppData\\Local\\Temp\\tmpshrhs2qa\\fixtures\\aes\\evidence\\install-refresh-2026-12-29\\INSTALL-REFRESH-RECEIPT.json",
+            "sha256_ok": true,
+            "timestamp": "2026-12-29T14:00:28.925000+00:00",
+            "value_ok": true
+          },
+          {
+            "age_seconds": 1.9e-05,
+            "exists": true,
+            "expected": true,
+            "expected_sha256": "6627a73d6a550a51e8d7c36c08006bf09b0c05966c6b4dfc3376135c281b9c18",
+            "fresh": true,
+            "id": "C28-CACHE-FP",
+            "observed_sha256": "6627a73d6a550a51e8d7c36c08006bf09b0c05966c6b4dfc3376135c281b9c18",
+            "observed_value": true,
+            "ok": true,
+            "path": "C:\\Users\\user\\AppData\\Local\\Temp\\tmpshrhs2qa\\fixtures\\aes\\evidence\\install-refresh-2026-12-29\\CACHE-FINGERPRINT-VERIFY.json",
+            "sha256_ok": true,
+            "timestamp": "2026-12-29T14:00:28.925000+00:00",
+            "value_ok": true
+          },
+          {
+            "age_seconds": 1.9e-05,
+            "exists": true,
+            "expected": true,
+            "expected_sha256": "7f9cf7c7f7c902b02b463327f48e606d83e0165fc4cde95230d69c692bffd314",
+            "fresh": true,
+            "id": "C28-FRESH-SMOKE",
+            "observed_sha256": "7f9cf7c7f7c902b02b463327f48e606d83e0165fc4cde95230d69c692bffd314",
+            "observed_value": true,
+            "ok": true,
+            "path": "C:\\Users\\user\\AppData\\Local\\Temp\\tmpshrhs2qa\\fixtures\\aes\\evidence\\install-refresh-2026-12-29\\INSTALL-REFRESH-RECEIPT.json",
+            "sha256_ok": true,
+            "timestamp": "2026-12-29T14:00:28.925000+00:00",
+            "value_ok": true
+          },
+          {
+            "age_seconds": 1.9e-05,
+            "exists": true,
+            "expected": true,
+            "expected_sha256": "6627a73d6a550a51e8d7c36c08006bf09b0c05966c6b4dfc3376135c281b9c18",
+            "fresh": true,
+            "id": "C28-SEAT2-MOUNT",
+            "observed_sha256": "6627a73d6a550a51e8d7c36c08006bf09b0c05966c6b4dfc3376135c281b9c18",
+            "observed_value": true,
+            "ok": true,
+            "path": "C:\\Users\\user\\AppData\\Local\\Temp\\tmpshrhs2qa\\fixtures\\aes\\evidence\\install-refresh-2026-12-29\\SEAT2-MOUNT-REFRESH.json",
+            "sha256_ok": true,
+            "timestamp": "2026-12-29T14:00:28.925000+00:00",
+            "value_ok": true
+          },
+          {
+            "age_seconds": 1.9e-05,
+            "exists": true,
+            "expected": true,
+            "expected_sha256": "7f9cf7c7f7c902b02b463327f48e606d83e0165fc4cde95230d69c692bffd314",
+            "fresh": true,
+            "id": "C28-ROLLBACK",
+            "observed_sha256": "7f9cf7c7f7c902b02b463327f48e606d83e0165fc4cde95230d69c692bffd314",
+            "observed_value": true,
+            "ok": true,
+            "path": "C:\\Users\\user\\AppData\\Local\\Temp\\tmpshrhs2qa\\fixtures\\aes\\evidence\\install-refresh-2026-12-29\\INSTALL-REFRESH-RECEIPT.json",
+            "sha256_ok": true,
+            "timestamp": "2026-12-29T14:00:28.925000+00:00",
+            "value_ok": true
+          }
+        ],
+        "ok": true,
+        "remaining_conditions": []
+      },
+      "criteria_immutability": {
+        "expected_sha256": "ab2e23915ff01dbba62f8921bf38ce7b30872c8e40aac5e5708d5ec24b648ab0",
+        "expected_source": "EXPLICIT_OR_CODE_PIN",
+        "observed_sha256": "ab2e23915ff01dbba62f8921bf38ce7b30872c8e40aac5e5708d5ec24b648ab0",
+        "ok": true,
+        "opening_pin_matches": true,
+        "opening_pin_sha256": "ab2e23915ff01dbba62f8921bf38ce7b30872c8e40aac5e5708d5ec24b648ab0",
+        "path": "C:\\Users\\user\\AppData\\Local\\Temp\\tmpshrhs2qa\\config\\activation-criteria.json"
+      },
+      "criteria_in_memory_binding": {
+        "immutability": {
+          "expected_sha256": "ab2e23915ff01dbba62f8921bf38ce7b30872c8e40aac5e5708d5ec24b648ab0",
+          "expected_source": "EXPLICIT_OR_CODE_PIN",
+          "observed_sha256": "ab2e23915ff01dbba62f8921bf38ce7b30872c8e40aac5e5708d5ec24b648ab0",
+          "ok": true,
+          "opening_pin_matches": true,
+          "opening_pin_sha256": "ab2e23915ff01dbba62f8921bf38ce7b30872c8e40aac5e5708d5ec24b648ab0",
+          "path": "C:\\Users\\user\\AppData\\Local\\Temp\\tmpshrhs2qa\\config\\activation-criteria.json"
+        },
+        "in_memory_matches_pinned_file": true,
+        "ok": true
+      },
+      "enforce_concurrency": {
+        "hits": [],
+        "ok": true,
+        "remaining_conditions": [],
+        "window_after_hours": 72.0,
+        "window_before_hours": 72.0
+      },
+      "reconciler": {
+        "age_seconds": 1.9e-05,
+        "ok": true,
+        "reason": "OK"
+      },
+      "shadow_metrics_source": "CALLER_PROJECTION_REQUIRES_CODE_PIN_TEST_ONLY",
+      "shadow_window": {
+        "active_seconds": 262800.000019,
+        "denominator_n": 60,
+        "dropped": [],
+        "dropped_count": 0,
+        "future_event_count": 0,
+        "heartbeat_coverage": 1.0,
+        "invalid_heartbeat_intervals": 0,
+        "max_unresolved_escalation_age_hours": 0.0,
+        "misclassification_count": 0,
+        "ok": true,
+        "rejected_sleep_exclusions": 0,
+        "remaining_conditions": [],
+        "sleep_excluded_seconds": 0,
+        "synthetic_excluded_count": 0,
+        "window_hours": 73.00000000527778
+      },
+      "state_integrity": {
+        "errors": [],
+        "ok": true
+      },
+      "tailscale": {
+        "layer_results": {
+          "TS-L1": {
+            "checks": {
+              "backend_state_running": true,
+              "evidence_fresh": true,
+              "self_online": true
+            },
+            "evidence_age_minutes": 3.1666666666666667e-07,
+            "layer": "TS-L1",
+            "ok": true,
+            "remaining_conditions": []
+          },
+          "TS-L2": {
+            "checks": {
+              "cert_ready": true,
+              "config_present": true,
+              "evidence_fresh": true,
+              "funnel_explicitly_disabled": true,
+              "target_matches": true
+            },
+            "evidence_age_minutes": 3.1666666666666667e-07,
+            "layer": "TS-L2",
+            "ok": true,
+            "remaining_conditions": []
+          },
+          "TS-L3": {
+            "checks": {
+              "checked_from_muse": true,
+              "evidence_fresh": true,
+              "https_ok": true,
+              "status_code_200": true,
+              "tls_verified": true,
+              "url_exact": true
+            },
+            "evidence_age_minutes": 3.1666666666666667e-07,
+            "layer": "TS-L3",
+            "ok": true,
+            "remaining_conditions": []
+          },
+          "TS-L4": {
+            "checks": {
+              "evidence_fresh": true,
+              "host_header_rejected": true,
+              "loopback_alone_rejected": true,
+              "negative_empty_allowlist_rejected": true,
+              "negative_forged_header_rejected": true,
+              "negative_no_token_rejected": true,
+              "negative_non_allowlist_rejected": true,
+              "negative_wrong_token_rejected": true,
+              "positive_allowlisted_identity_and_valid_token": true,
+              "serve_injected_header_used_only": true
+            },
+            "evidence_age_minutes": 3.1666666666666667e-07,
+            "layer": "TS-L4",
+            "ok": true,
+            "remaining_conditions": []
+          }
+        },
+        "ok": true,
+        "owner_actions": [],
+        "remaining_conditions": []
+      }
+    },
+    "mode": "NARROW_SLICE_ACTIVE",
+    "ok": true,
+    "reason": "ALL_CRITERIA_PASSED_AUTO_ENABLED_NARROW_SLICE",
+    "remaining_conditions": []
+  },
+  "generated_at_utc": "2026-12-29T14:00:32.535Z",
+  "kill_switch_latency_ms": 11.555199977010489,
+  "kill_switch_mode_after": "COMPOSITE_SHADOW",
+  "max_allowed_ms": 1000,
+  "ok": true,
+  "schema": "TRACK1-S2-KILL-SWITCH-DRILL/1",
+  "scope": "ISOLATED_TEMP_STATE_DRILL_NOT_REAL_ENABLE",
+  "state_after": {
+    "activation_evidence_digest": "sha256:0817246290bd349d58f1c8d14824e0a027f9b884544b3f36ccbc1bc04765e8d1",
+    "bypasses": 0,
+    "category": "LOW_RISK_READ_ONLY_CHECK",
+    "claim_ceiling": "TEST_ENV_ONLY",
+    "dispatch_frozen": true,
+    "enable_instant_recheck_ok": true,
+    "enabled": false,
+    "enabled_at_utc": "2026-12-29T14:00:32.511Z",
+    "end_reason": "KILL_SWITCH_ACTIVATED",
+    "enforce_state_sha256_at_enable": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "fake_completions": 0,
+    "false_blocks": 0,
+    "guardrail_hours": 72.0,
+    "guardrail_item_count": 0,
+    "kill_switch_armed": true,
+    "kill_switch_reason": "CARD31_KILL_SWITCH_DRILL",
+    "kill_switch_triggered": true,
+    "last_kill_switch_at_utc": "2026-12-29T14:00:32.523Z",
+    "max_items_before_review": 30,
+    "mode": "COMPOSITE_SHADOW",
+    "schema": "TRACK1-S2-ACTIVATION-STATE/1",
+    "seat_cap": 1,
+    "state_digest": "sha256:3e238d18ba6d62531232a34fd02f34b14f8af9882cda618eb3dd9a5df3940adf",
+    "state_hmac": "d442c606aad5cc0b9fb5e8473e1bdf45109d65c0617cf3149822de77558d6ab9",
+    "target_seats": [
+      "seat_track1_s2_narrow_01"
+    ]
+  }
+}

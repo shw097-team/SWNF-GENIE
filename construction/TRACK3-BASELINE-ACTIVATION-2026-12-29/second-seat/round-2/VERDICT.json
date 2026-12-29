@@ -1,0 +1,329 @@
+{
+  "blocking_count": 0,
+  "blocking_findings": [],
+  "checks": [
+    {
+      "detail": "REVIEW-SUBJECT-MANIFEST.json digest sha256:b224f067d4c862bf2a406cdd334fdcf5c29b21f93ca5a1a63565685da1095a82 recomputes exactly from canonical JSON without digest field. file_count=127, bytes_total=6143496; all 127 listed files match current bytes and sha256 (127/127); missing=0; non-excluded extras=0; only excluded on-disk files are second-seat/ATTEMPT-00-TIMEOUT.json, second-seat/REVIEW-SUBJECT-MANIFEST.json, second-seat/round-1/VERDICT.json; latest subject file mtime 14:38:59Z < manifest generated_at 14:39:00Z; state/shared-receipt/opening-append.json (14:18:49Z) is included in the manifest. Round-1 B-01 drift cleared.",
+      "id": "F-01_manifest_integrity",
+      "ok": true
+    },
+    {
+      "detail": "306-full-anchor-audit.tsv has 306 rows with primary_snippet non-empty 306/306 and full_anchor_text non-empty 306/306; 306-sample-n60.tsv has 60 rows with both fields non-empty 60/60. snippet_truncated True = 84/306 (JSON stored_snippet_truncated_n=84) and 16/60 sample (JSON=16); full==primary_snippet for 222/306 (JSON=222); primary_snippet_sha256 equals sha256(primary_snippet) 306/306; truncated rows have full_anchor_text strictly longer than snippet. Independent source check on 10 sampled rows (8 single-line + 2 range): file sha256 matches primary_sha256/actual_sha256, single-line full_anchor_text equals actual source line exactly, range full_anchor_text equals whitespace-normalized actual line range; primary_snippet is prefix of full_anchor_text. JSON snippet_verification.note now matches reality (both snippet and full anchor text stored; no full-anchor SHA equality claimed). 269/306 source-mine-backed + 37/306 declared non-source layers, sample 50/10; 60/60 sample and 306/306 declared verified; strict conflicts 20/21 with CF-04 failed and listed; card54 frozen snapshot 14/14 matches recorded, live drift 6/14 matches card54-live-drift.json; source-archive-rehash.json: 5,985 files, mismatch 0, tree_digest_match true, receipt sha 2a214f75... and manifest sha 4e1a3bd3... match actual files. Round-1 B-02 cleared.",
+      "id": "M01_truth_layer_anchor_full_text",
+      "ok": true
+    },
+    {
+      "detail": "activation-item-verdicts.json (schema /2) has 7 verdicts: consumer_support_pack VERIFIED; blind_answer, citation_gate, drift_five_numbers, false_negative_batch2, conflict_round2 DOWNGRADED_*; s3_track3_cell VERIFIED_AS_SNAPSHOT_ONLY. key_findings record raw replay 74/83 bad caught and 17/18 GOOD blocked, clean 4/348 unfiltered vs 0/344 after 4-line filter, FN tautology 120/120 with independent sensitivity miss ~96.7%, conflict round2 2 templates / 3 self-pairs / covered_pairs=0 / hardcoded resolved=True, 30-sample independent conflicts=0. revisions_from_v1 lists BF-01, BF-02, BF-03, DRIFT-01. All 8 details values are 'sha256:' + actual file SHA of the corresponding activation-reconcile files (8/8 hash match); independent_review_sources hashes match actual files. Round-1 m-02 cleared.",
+      "id": "M02_activation_reconciliation",
+      "ok": true
+    },
+    {
+      "detail": "score-summary-v2.json: 40 answers, 38 correct, 0 misanswer, 2 retrieval failures (BC-17, BC-20 agent-2 RETRIEVAL_FAILURE with content_correct true), retrieval rate 0.05, per-question agreement both_correct 18 / exactly_one 2 / neither 0, correct 20+18, respondent_type INDEPENDENT_CONTEXT_LLM_RESPONDENTS_SAME_MODEL_BOUNDED, cross_family_independent false, mechanical_retrieval_not_counted true, card55_unlocated_disclosed true. ANSWER-KEY-SEALED.json file sha256 8dcb0e21289346870422df1db803d3452597029b6630e10a0581c899a31f85e6 matches seal-receipt, score-summary-v2, and SCORING-RUBRIC-ERRATA; questions-PUBLIC.json sha256 b3d92418... matches seal-receipt; seal-receipt sealed_before_respondent_run true at 13:51:07Z; errata sealed_answer_key_bytes_modified false and preserves v1 scoring files (score-agent-1/2.json and score-summary.json present alongside v2).",
+      "id": "M03_blind_consumer",
+      "ok": true
+    },
+    {
+      "detail": "frozen-corpus-manifest.json fixed per M-01: bad_violation_corpus.role states '101 result/detail rows (83 bad / 18 good) in drift-enforcement.json, not original injection full text; independent raw replay from 09_drift_enforcement.py caught 74/83 bad and blocked 17/18 good controls', raw_replay_required true; clean_real_control states 348 lines after history exclusion, 4 loser/negation lines excluded, current_gate_blocks_on_unfiltered 4, prefiltered_clean_control true, construction disclosing 4/348 and REDO_REQUIRED; no_self_selected_soft_corpus false; prefilter_disclosure present; no_self_made_clean_corpus true. REPAIR-QUEUE.tsv has 14 rows (RQ-T3BA-01..14) with id/target_track/issue/evidence/action_requested/status/recheck_trigger/owner. downstream-pin-register.json track2_current_pin_all_pass true, old interface stopped item present, card55 unlocated. drift-five-numbers-real.json separates external_track_scope (0 events, 0/0 denominators disclosed) from in_ticket_consumer_scope (40 events, 10/40 lexical loser hits) and states what_this_is_not (not external zero-drift proof, does not close Card18 Gate 5).",
+      "id": "M04_workorders_downstream",
+      "ok": true
+    },
+    {
+      "detail": "CHANNEL.json: applied_to_baseline false, normative_activation false, baseline_bytes_modified false, first_batch_n 24 with verdicts 10 semantic-pending / 7 quality-hold / 7 quality-reject, anchor verified 24, 6 snippet-sha metadata mismatch warnings disclosed, candidate population 170166 vs Track1-S3 170233 disclosed. flywheel-real-vs-drill.json: 30 real internal events origin REAL, external_consumer_feedback_events 0, drills count 9 origin DRILL_NOT_REAL counts_as_real false. isolated-channel-drills.json: 9/9 passed, all results counts_as_real false and applied_to_baseline false, isolation statement excludes them from real counts. 0 normative promotions.",
+      "id": "M05_governance_provenance",
+      "ok": true
+    },
+    {
+      "detail": "S3-TRACK3-CELL-REFRESH.json separates baseline_v11_owner_acceptance='ACCEPTED' from ticket_owner_acceptance='PENDING_OWNER' (round-1 m-01 fixed), s3_global_pass false, s3_pass_from_this_pack false, track3_cell_pass_does_not_imply_s3_pass true, CG19 authorization absent among blockers, 7 s3_global_blockers listed; no global S3 pass, Gen2, enforce or SUNF claim. CARD18-NINE-GATE-WRITEBACK.json: all_gates_met false, met_count 0, gate_count 9, blocker_count 9, writeback_only_owner_bytes_untouched true, G18-05 partial only, no_sunf_vnmce_claim true. CARD25-FOUR-SOURCE-WRITEBACK.json: card25_original_file_unlocated true, definition PROVISIONAL reconstructed from source mine, statuses UNKNOWN/PARTIAL, 4 sources listed; only minor queue cross-ref typo noted in m-04.",
+      "id": "M06_s3_card18_card25",
+      "ok": true
+    },
+    {
+      "detail": "residual-ledger.json: total 16 entries (R-T3-02, R-T3-04, R-T3-05B, R-T3BA-01..13), all 16 have non-empty impact_ceiling, event_and_deadline, owner_ticket, compensation plus four_fields; due_three_carried=[R-T3-02,R-T3-04,R-T3-05B]; no fake closure. R-T3-05B-offdisk-request-pack.json: off_disk_copy_completed false, not_claiming_complete true, authorization_required listed, portable kit hashes listed, source 5,985 files / 757,694,770 bytes / 933 dirs. ACCEPTANCE-STATUS-REGISTER.json: baseline pack digest matches recompute 80472a..., manifest sha matches dcc90b..., acceptance receipt sha ff169649... verified; stale_status_warning lists PACK-DIGEST/BASELINE-MANIFEST/VERSION pre-acceptance pending strings as unmodified frozen bytes; not_authorization_for lists Gen2, S3 reconciliation, SUNF assembly, public release, spend, credentials.",
+      "id": "M07_residuals_authority_register",
+      "ok": true
+    },
+    {
+      "detail": "Pending finalization is explicitly declared, not faked: EXIT-GATE second_seat.verdict PENDING_SECOND_SEAT, blocking_count null, ref null; seal.seal_ok false receipt_ref null; shared_receipt opening true, closing_and_readback_ok false; TASKS.tsv T3BA-08 IN_PROGRESS, T3BA-09 PENDING; HANDOFF/ACCEPTANCE-CARD heads state DRAFT_IN_PROGRESS_PENDING_SECOND_SEAT_SEAL_SHARED_APPEND, owner_acceptance PENDING_OWNER. state/shared-receipt contains only .shared-receipt.lock and opening-append.json; no closing-append. Shared ledger has 153 non-empty lines, last line is T3BA-OPENING-2026-12-29 with recomputed event_digest sha256:c038c4aa... matching opening-append.json and prev line digest 1b400cfc...; first 204,820 bytes prefix sha256 7efcab27... matches opening-append prefix_sha256. Seal/readback/restore, closing append, final second-seat artifact and Owner acceptance remain pending; this PASS is conditional readiness only and claims none of them completed.",
+      "id": "M08_M09_pending_finalization",
+      "ok": true
+    },
+    {
+      "detail": "Baseline-v1.1: all 17 manifest files present and sha256/bytes identical; pack digest independently recomputed from actual bytes in manifest order = sha256:80472a081d961ea1f811ca2cc6c3e2aa1e59f8737e355a82b20b812dbc343a89 (declared matches); BASELINE-MANIFEST.json sha dcc90b0d... and OWNER-ACCEPTANCE-RECEIPT.json sha ff169649... match register/HANDOFF/ACCEPTANCE-CARD. Legacy baseline-v1: 16 files all hash-match manifest; pack digest in manifest order recomputes sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5; no modified bytes. Start-snapshot pins 14/14 and extra_pins 11/11 still match current files; 33 key_files show only shared receipt changed (expected append), card5_binding_assessment was already exists=false/null at start. EXIT-GATE forbidden_claims_absent all false (full_enforce, gen2, offdisk_completed, public_release, s3_global_pass, sunf_assembly). Drift-five records external 0 as NOBODY_USING_BASELINE_YET/not proof; no overreach found.",
+      "id": "F-02_forbidden_claims_and_baseline_bytes",
+      "ok": true
+    },
+    {
+      "detail": "All 52 JSON files under the subject that carry a 'digest' field recompute exactly under canonical JSON (sha256 of sorted compact JSON without digest field): 52 OK / 0 BAD, including EXIT-GATE, truth audit, activation verdicts, blind score/errata/seal receipts, S3/Card18/Card25, residuals, acceptance register, workorder manifests, governance channel/flywheel/drills, control snapshots, shared-receipt opening-append.",
+      "id": "F-03_json_digest_integrity",
+      "ok": true
+    },
+    {
+      "detail": "Activation BF-01..03 and DRIFT-01 integrated in activation-item-verdicts key_findings/revisions, S3 cell downgrades, REPAIR-QUEUE RQ-T3BA-12/13 and residuals; truth MF-01 (layer split 269/37) and MF-03 (CF-04 strict fail) reflected; MF-02 fixed by actually storing full_anchor_text 306/306 and 60/60 and correcting the snippet_verification.note. Conflict round2 30-sample check integrated. No unintegrated independent finding observed.",
+      "id": "F-04_independent_reviews_integrated",
+      "ok": true
+    },
+    {
+      "detail": "Shared receipt opening append verified valid and prefix-preserving; closing append not present and not claimed. Docs consistently label second-seat/seal/readback/restore/closing/Owner acceptance as pending. Contract ceiling TEST_ENV_ONLY, host_authenticity_verified false in MUST-PASS-FREEZE; same-model bounded disclosed in score summary/UNKNOWN-DISCLOSURE.",
+      "id": "F-05_shared_receipt_and_pending_statement",
+      "ok": true
+    },
+    {
+      "detail": "EXIT-GATE M02 and M04 no longer contain PASS strings and explicitly state downgraded/redo; TASKS.tsv still marks T3BA-02 DONE without a local reconciliation-only qualifier (recorded as minor m-03-residual, non-blocking). Card25 queue cross-reference typo recorded as minor m-04. No blocking wording issue remains.",
+      "id": "F-06_wording_fix_status",
+      "ok": true
+    }
+  ],
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "finalization_readiness": "CONDITIONAL_READY_FOR_FINALIZATION: round-2 PASS with blocking_count=0, major_count=0, minor_count=3; pending second-seat final artifact, seal/readback/restore, closing shared-receipt append, and Owner acceptance remain explicitly pending and are NOT claimed passed. Claim ceiling TEST_ENV_ONLY; no S3 global pass, Gen2, enforce, SUNF assembly, public release, off-disk completion, or baseline byte modification claimed.",
+  "generated_at_utc": "2026-12-29T14:47:31Z",
+  "major_count": 0,
+  "major_findings": [],
+  "minor_count": 3,
+  "minor_findings": [
+    {
+      "evidence_refs": [
+        "EXIT-GATE.json",
+        "TASKS.tsv",
+        "TASK_LIST.md",
+        "evidence/activation-reconcile/activation-item-verdicts.json"
+      ],
+      "id": "m-03-residual",
+      "severity": "MINOR",
+      "summary": "m-03 was mostly fixed: EXIT-GATE.json M02 status is now COMPLETED_RECONCILIATION_ACTIVATION_EVIDENCE_DOWNGRADED_REDO_QUEUED (no PASS) with note 'this is NOT an activation-evidence PASS', and M04 status is COMPLETED_AUDIT_WITH_CROSS_TRACK_OPEN_AND_CITATION_REDO (no PASS). However TASKS.tsv still shows T3BA-02 status DONE and TASK_LIST.md legend/line add no explicit 'DONE = reconciliation completed only' qualifier. Risk is mitigated by EXIT-GATE and activation-item-verdicts downgrade labels; wording residue only, non-blocking.",
+      "title": "TASKS.tsv T3BA-02 remains DONE without an explicit note in TASKS.tsv/TASK_LIST.md that DONE means reconciliation-only, not activation-evidence PASS"
+    },
+    {
+      "evidence_refs": [
+        "evidence/s3/CARD25-FOUR-SOURCE-WRITEBACK.json",
+        "evidence/workorders/REPAIR-QUEUE.tsv"
+      ],
+      "id": "m-04-crossref",
+      "severity": "MINOR",
+      "summary": "REPAIR-QUEUE.tsv assigns Card25 owner / original unlocated to RQ-T3BA-10, while RQ-T3BA-09 is the Track3 drift-checker blind-answer lexical-hit observation. CARD25-FOUR-SOURCE-WRITEBACK.json queue_request references RQ-T3BA-09. Cross-reference typo only; the Card25 item itself exists in REPAIR-QUEUE.tsv as RQ-T3BA-10 and Card25 is disclosed provisional/unlocated.",
+      "title": "CARD25-FOUR-SOURCE-WRITEBACK.json queue_request cites RQ-T3BA-09 instead of RQ-T3BA-10"
+    },
+    {
+      "evidence_refs": [
+        "scripts/t3ba_07_residuals_registry.py",
+        "evidence/acceptance/ACCEPTANCE-STATUS-REGISTER.json"
+      ],
+      "id": "m-05-constant",
+      "severity": "MINOR",
+      "summary": "The script compares manifest/Owner-receipt pack_digest against hardcoded constant 80472a... and labels the field 'recomputed'. This reviewer independently recomputed the 17-file baseline-v1.1 pack digest from actual bytes (format path\\tsha256\\tbytes\\n) and got the identical sha256:80472a081d961ea1f811ca2cc6c3e2aa1e59f8737e355a82b20b812dbc343a89, with 17/17 file hashes and bytes matching BASELINE-MANIFEST.json, so the value is true; the naming/implementation is a minor auditability weakness, not a false green.",
+      "title": "t3ba_07_residuals_registry.py fills baseline_pack_digest_recomputed from a hardcoded PACK_DIGEST constant rather than recomputing in-script"
+    }
+  ],
+  "pending_finalization": {
+    "owner_acceptance": "PENDING_OWNER",
+    "seal_readback_restore": "PENDING",
+    "second_seat_final_artifact": "PENDING",
+    "shared_receipt_closing_append_and_readback": "PENDING"
+  },
+  "prior_round_fix_verification": [
+    {
+      "detail": "Manifest rebuilt after all subject writes: self-digest recomputes to sha256:b224f067...; 127 files / 6,143,496 bytes all match current disk; 0 missing, 0 non-excluded extras; all subject mtimes <= 14:38:59Z < generated_at 14:39:00Z; opening shared receipt append (14:18:49Z) included in manifest; second-seat/** and seal/** and __pycache__/** excluded as declared. 10-file SHA spot check all matched; full 127/127 check also matched.",
+      "id": "B-01",
+      "status": "FIXED_VERIFIED"
+    },
+    {
+      "detail": "306-full-anchor-audit.tsv: primary_snippet and full_anchor_text non-empty 306/306; 306-sample-n60.tsv: both non-empty 60/60; truncated 84/306 (sample 16/60), full==snippet 222/306 match JSON; snippet sha is sha256(primary_snippet) 306/306; independent source re-read of 10 sampled anchors (including 2 multi-line ranges) confirms file sha and full anchor text content (range whitespace-normalized, content-complete); snippet_verification.note now states both are stored and no full-anchor SHA equality claimed, consistent with actual artifacts.",
+      "id": "B-02",
+      "status": "FIXED_VERIFIED"
+    },
+    {
+      "detail": "frozen-corpus-manifest.json now records 101 result/detail rows (83 bad / 18 good) not original injection text, raw_replay_required true, raw replay 74/83 bad caught and 17/18 GOOD blocked, clean control 4/348 unfiltered vs 0/344 after excluding 4 negation/loser lines, prefiltered_clean_control true, prefilter_disclosure present, no_self_selected_soft_corpus=false.",
+      "id": "M-01",
+      "status": "FIXED_VERIFIED"
+    },
+    {
+      "detail": "S3-TRACK3-CELL-REFRESH.json now has separate baseline_v11_owner_acceptance='ACCEPTED' and ticket_owner_acceptance='PENDING_OWNER'; s3_global_pass false, s3_pass_from_this_pack false, explicit warning cell PASS != S3 pass.",
+      "id": "m-01",
+      "status": "FIXED_VERIFIED"
+    },
+    {
+      "detail": "activation-item-verdicts.json details now contains 8 values all prefixed 'sha256:' and each equals the actual file SHA of the matching activation-reconcile file (agent-activation-audit, blind-answer-reconcile, citation-gate-rerun, conflict-round2-deep-review, conflict-round2-second-check, consumer-pack-reconcile, drift-five-recompute, false-negative-deep-review); no internal JSON digest values remain.",
+      "id": "m-02",
+      "status": "FIXED_VERIFIED"
+    },
+    {
+      "detail": "EXIT-GATE M02 = COMPLETED_RECONCILIATION_ACTIVATION_EVIDENCE_DOWNGRADED_REDO_QUEUED with note 'this is NOT an activation-evidence PASS'; M04 = COMPLETED_AUDIT_WITH_CROSS_TRACK_OPEN_AND_CITATION_REDO; no PASS string in M02/M04. TASKS.tsv T3BA-02 remains DONE without explicit local note that DONE means reconciliation-only; documented as minor m-03-residual, not blocking.",
+      "id": "m-03",
+      "status": "FIXED_WITH_MINOR_RESIDUE"
+    }
+  ],
+  "reviewed_subject_digest": "sha256:b224f067d4c862bf2a406cdd334fdcf5c29b21f93ca5a1a63565685da1095a82",
+  "reviewer": "fresh-context second seat (round 2, read-only bounded checker)",
+  "round": 2,
+  "same_model_bounded": true,
+  "sampled_recomputations": [
+    {
+      "kind": "file_sha256",
+      "manifest_bytes": 4266,
+      "manifest_sha256": "1a0eb5f5e7a3e33f285b848ff5c928a4c61187fa586986dbc4884e023f121a89",
+      "match": true,
+      "path": "MUST-PASS-FREEZE.json",
+      "recomputed_bytes": 4266,
+      "recomputed_sha256": "1a0eb5f5e7a3e33f285b848ff5c928a4c61187fa586986dbc4884e023f121a89"
+    },
+    {
+      "kind": "file_sha256",
+      "manifest_bytes": 4495,
+      "manifest_sha256": "4f0b1ba4c430f6e43f920a00631aceebe49a0487b2878e999cf68aca754602ba",
+      "match": true,
+      "path": "EXIT-GATE.json",
+      "recomputed_bytes": 4495,
+      "recomputed_sha256": "4f0b1ba4c430f6e43f920a00631aceebe49a0487b2878e999cf68aca754602ba"
+    },
+    {
+      "kind": "file_sha256",
+      "manifest_bytes": 5714,
+      "manifest_sha256": "d02c602634c43626ffae9119c9d6fc2f778969c24813681613b5ec08dd88f830",
+      "match": true,
+      "path": "HANDOFF.md",
+      "recomputed_bytes": 5714,
+      "recomputed_sha256": "d02c602634c43626ffae9119c9d6fc2f778969c24813681613b5ec08dd88f830"
+    },
+    {
+      "kind": "file_sha256",
+      "manifest_bytes": 6786,
+      "manifest_sha256": "644536d566bb5bba67c6b48d2dcd7a0e5f0b48c0643dc6aafab21e14cf14289c",
+      "match": true,
+      "path": "ACCEPTANCE-CARD.md",
+      "recomputed_bytes": 6786,
+      "recomputed_sha256": "644536d566bb5bba67c6b48d2dcd7a0e5f0b48c0643dc6aafab21e14cf14289c"
+    },
+    {
+      "kind": "file_sha256",
+      "manifest_bytes": 2581,
+      "manifest_sha256": "4b44b24803b917663de2f7961f6937d5fce21528c2de4e866d9df2ba6749ced4",
+      "match": true,
+      "path": "TASKS.tsv",
+      "recomputed_bytes": 2581,
+      "recomputed_sha256": "4b44b24803b917663de2f7961f6937d5fce21528c2de4e866d9df2ba6749ced4"
+    },
+    {
+      "kind": "file_sha256",
+      "manifest_bytes": 326470,
+      "manifest_sha256": "e871daa57cf3d1019b4801ababdeea2654c08f7e17d8ce2c2c0419dbe6450036",
+      "match": true,
+      "path": "evidence/truth-layer-audit/306-full-anchor-audit.tsv",
+      "recomputed_bytes": 326470,
+      "recomputed_sha256": "e871daa57cf3d1019b4801ababdeea2654c08f7e17d8ce2c2c0419dbe6450036"
+    },
+    {
+      "kind": "file_sha256",
+      "manifest_bytes": 9833,
+      "manifest_sha256": "fd31c7771f5564cf6b52edeb018057b7f354f0c892cf0fcf02a9452af26cf4ee",
+      "match": true,
+      "path": "evidence/activation-reconcile/activation-item-verdicts.json",
+      "recomputed_bytes": 9833,
+      "recomputed_sha256": "fd31c7771f5564cf6b52edeb018057b7f354f0c892cf0fcf02a9452af26cf4ee"
+    },
+    {
+      "kind": "file_sha256",
+      "manifest_bytes": 10274,
+      "manifest_sha256": "56f10785771811f268c1aff7bf4126fc09c206f508dc94257e0882ae82218794",
+      "match": true,
+      "path": "evidence/blind-consumer/score-summary-v2.json",
+      "recomputed_bytes": 10274,
+      "recomputed_sha256": "56f10785771811f268c1aff7bf4126fc09c206f508dc94257e0882ae82218794"
+    },
+    {
+      "kind": "file_sha256",
+      "manifest_bytes": 7014,
+      "manifest_sha256": "59a5dc1387ab511349a95b500c2b46338a93d1a76b9ef91b69484fffb060296c",
+      "match": true,
+      "path": "evidence/s3/S3-TRACK3-CELL-REFRESH.json",
+      "recomputed_bytes": 7014,
+      "recomputed_sha256": "59a5dc1387ab511349a95b500c2b46338a93d1a76b9ef91b69484fffb060296c"
+    },
+    {
+      "kind": "file_sha256",
+      "manifest_bytes": 26557,
+      "manifest_sha256": "807ca919600e5c22f30cf313ce4bebbde42a4a6ba3a51716e35f539924e0d034",
+      "match": true,
+      "path": "evidence/residuals/residual-ledger.json",
+      "recomputed_bytes": 26557,
+      "recomputed_sha256": "807ca919600e5c22f30cf313ce4bebbde42a4a6ba3a51716e35f539924e0d034"
+    },
+    {
+      "declared_digest": "sha256:b224f067d4c862bf2a406cdd334fdcf5c29b21f93ca5a1a63565685da1095a82",
+      "detail": "127/127 manifest entries match current bytes/sha256; 0 missing; 0 extras",
+      "kind": "manifest_self_digest",
+      "match": true,
+      "path": "second-seat/REVIEW-SUBJECT-MANIFEST.json",
+      "recomputed_digest": "sha256:b224f067d4c862bf2a406cdd334fdcf5c29b21f93ca5a1a63565685da1095a82"
+    },
+    {
+      "bad": 0,
+      "checked": 52,
+      "kind": "json_self_digest_scan",
+      "match": true,
+      "ok": 52,
+      "scope": "all subject JSON files with digest field"
+    },
+    {
+      "declared_digest": "sha256:80472a081d961ea1f811ca2cc6c3e2aa1e59f8737e355a82b20b812dbc343a89",
+      "files_checked": 17,
+      "kind": "baseline_v11_pack_digest",
+      "match": true,
+      "mismatches": 0,
+      "path": "TRACK3-BASELINE-V1.1-2026-12-28/baseline-v1.1",
+      "recomputed_digest": "sha256:80472a081d961ea1f811ca2cc6c3e2aa1e59f8737e355a82b20b812dbc343a89"
+    },
+    {
+      "declared_digest": "sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5",
+      "files_checked": 16,
+      "kind": "baseline_v1_pack_digest",
+      "match": true,
+      "mismatches": 0,
+      "path": "TRACK3-EXTRACTION-BASELINE-2026-12-28/baseline-v1",
+      "recomputed_digest": "sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5"
+    },
+    {
+      "declared_sha256": "dcc90b0d2624438b9245ff48e3c693f6bca6550d0d0e27a016f1ed9fc6eadf1a",
+      "kind": "baseline_v11_manifest_sha256",
+      "match": true,
+      "recomputed_sha256": "dcc90b0d2624438b9245ff48e3c693f6bca6550d0d0e27a016f1ed9fc6eadf1a"
+    },
+    {
+      "declared_sha256": "ff169649277023a5556847bc13b2569289b67d8ee7c01dc33a07251209bbd8ad",
+      "kind": "owner_acceptance_receipt_sha256",
+      "match": true,
+      "recomputed_sha256": "ff169649277023a5556847bc13b2569289b67d8ee7c01dc33a07251209bbd8ad"
+    },
+    {
+      "declared_sha256": "8dcb0e21289346870422df1db803d3452597029b6630e10a0581c899a31f85e6",
+      "kind": "blind_answer_key_sha256",
+      "match": true,
+      "recomputed_sha256": "8dcb0e21289346870422df1db803d3452597029b6630e10a0581c899a31f85e6"
+    },
+    {
+      "kind": "source_archive_receipt_and_manifest_sha256",
+      "manifest_sha256": "4e1a3bd35f4377cf2ef36cba7583bc771435eac8d176c55c9ebe506532ca56dd",
+      "manifest_sha_match": true,
+      "match": true,
+      "receipt_sha256": "2a214f75740a62fd33c9cd07b62fba8f09ccb3a0270cbb56b2b0d67610ff9a2e",
+      "receipt_sha_match": true,
+      "tree_digest": "sha256:9d5201473d62d5a556c7d5fe83b93d709e0b18437af8dd19203746febeec5adb"
+    },
+    {
+      "frozen_match": "14/14",
+      "kind": "card54_recompute",
+      "live_drift": "6/14",
+      "matches_json": true
+    },
+    {
+      "kind": "shared_receipt_prefix_and_last_line",
+      "last_line_event_digest_recomputed": "sha256:c038c4aa77a47726e74691a58d52117b7a164a7d459a169c8dbaf4fbc56b55c2",
+      "last_line_event_digest_recorded": "sha256:c038c4aa77a47726e74691a58d52117b7a164a7d459a169c8dbaf4fbc56b55c2",
+      "line_count": 153,
+      "match": true,
+      "prefix_bytes": 204820,
+      "prefix_sha256_recomputed": "7efcab27fffb18dc2fe0f1f0a4993ff5c1138c3a66f9aa3ee2e869185cc4481d",
+      "prefix_sha256_recorded": "7efcab27fffb18dc2fe0f1f0a4993ff5c1138c3a66f9aa3ee2e869185cc4481d"
+    }
+  ],
+  "schema": "T3BA-SECOND-SEAT-VERDICT/1",
+  "verdict": "PASS"
+}

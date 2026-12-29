@@ -1,0 +1,24 @@
+{
+  "active": [
+    "T3BA-08"
+  ],
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "completed": [
+    "T3BA-00",
+    "T3BA-01",
+    "T3BA-02",
+    "T3BA-03",
+    "T3BA-04",
+    "T3BA-05",
+    "T3BA-06",
+    "T3BA-07"
+  ],
+  "digest": "sha256:13a6e79e0b632fe8f2520ac71384621cd99183f8cf851a55811ac7cbdb3e9d0f",
+  "loop_round": 2,
+  "pending": [
+    "T3BA-09"
+  ],
+  "phase": "T3BA-08_SECOND_SEAT_REVIEW_PREP",
+  "schema": "T3BA-JIT-STATE/1",
+  "updated_at_utc": "2026-12-29T14:38:59Z"
+}

@@ -1,0 +1,184 @@
+concept_id	verdict	merge_into	category	reason	clean_name	clean_definition
+C-b0a25dd2d46a	KEEP		KERNEL	REUSABLE_DESIGN_CONCEPT — TQAEP 單一資格管線的核心路徑。	TQAEP Kernel/path（資格核心路徑）	TQAEP Kernel/path 是 DOC-08 的單一 qualification 管線，作為唯一的 qualification lane。
+C-d4b22eb76610	DROP		DROP	HEADING_ONLY — 原文僅有標題，無可定義機制。		
+C-e924a82a00ac	DROP		DROP	TOOL_NAME — 名稱屬特定外掛工具，非可重用設計概念。		
+C-4be1046707ed	DROP		DROP	STATUS_SNAPSHOT — 定義僅為 NOT_EXECUTED 狀態列，屬執行快照。		
+C-5c68ca632f50	DROP		DROP	HEADING_ONLY — 原文僅有章節標題。		
+C-926b947d4530	KEEP		GOVERNANCE	REUSABLE_DESIGN_CONCEPT — 明確的 TQAEP 前置凍結規則。	TQAEP 應於 DEV/OPS 實際執行前完成並凍結	TQAEP 必須在 DEV/OPS 實際執行前完成並凍結，作為後續執行所依據的既定資格結果。
+C-00a92f06d0bf	KEEP		GOVERNANCE	REUSABLE_DESIGN_CONCEPT — 區分 DEV/OPS 的獨立資格路徑。	TQAEP-A/B	TQAEP-A/B 為 DEV 與 OPS 提供彼此獨立的 qualification 路徑，不得相互替代。
+C-5f378d42507f	DROP		DROP	HEADING_ONLY — 原文僅有標題，無機制內容。		
+C-80d9979a1f18	KEEP		GOVERNANCE	REUSABLE_DESIGN_CONCEPT — 定義 Campaign A 的覆蓋充分性。	TQAEP Campaign A Coverage	TQAEP Campaign A Coverage 要求所有必要的 A edges 均為新鮮且具 raw-backed 證據，方可構成有效覆蓋。
+C-322c24bf21f7	KEEP		GOVERNANCE	REUSABLE_DESIGN_CONCEPT — 界定 Campaign A 的退出效力。	TQAEP Campaign A Exit	TQAEP Campaign A Exit 僅賦予 eligibility，不自動構成其他資格或授權。
+C-f13a53bcba4a	KEEP		GOVERNANCE	REUSABLE_DESIGN_CONCEPT — 定義 Campaign B 的覆蓋充分性。	TQAEP Campaign B Coverage	TQAEP Campaign B Coverage 要求所有必要的 B edges 均為新鮮且具 raw-backed 證據，方可構成有效覆蓋。
+C-b4a82478598c	KEEP		GOVERNANCE	REUSABLE_DESIGN_CONCEPT — 定義 Campaign 結構的相容性契約。	TQAEP Campaign Schema	TQAEP Campaign Schema 要求 legacy 與 multi 兩種 oneOf 形式均合法有效。
+C-b931dd7a16cd	KEEP		GOVERNANCE	REUSABLE_DESIGN_CONCEPT — 定義 TQAEP 交付包的固定義務組合。	TQAEP Delivery Bundle	TQAEP Delivery Bundle 在交付中綁定 19 項既有義務、identity、hash 與 limitations。
+C-a0da4138d226	KEEP		GOVERNANCE	REUSABLE_DESIGN_CONCEPT — 以摘要固定受評執行組合。	TQAEP Freeze Tuple	TQAEP Freeze Tuple 將已評分的執行結果綁定至 tuple digest，以固定此次評分所依據的版本組合。
+C-7480bfb46fdf	DROP		DROP	IMPLEMENTATION_METRIC — 僅為 13/13 disposition rows 的任務特定計數。		
+C-5eb9522f6d1c	KEEP		GOVERNANCE	REUSABLE_DESIGN_CONCEPT — 定義修復後的再資格條件。	TQAEP Repair/Requalification	TQAEP Repair/Requalification 要求先確認 root cause，並使受影響範圍的 regression 證據保持新鮮後再重新取得資格。
+C-e918d851bc74	KEEP		LAFE	REUSABLE_DESIGN_CONCEPT — 定義隔離於 builder 自評的檢查角色。	TQAEP Checker	TQAEP Checker 以獨立證據、oracle 結果與驗收判定執行檢查，禁止 builder 自評或擅自修改工作。
+C-a3c6ded8dbc1	KEEP		IOEL	REUSABLE_DESIGN_CONCEPT — 定義可銷毀狀態但保留證據的回收機制。	Teardown/Recovery	Teardown/Recovery 可銷毀 task-local state，但必須保留 receipt、evidence 與 LKG refs 以供追溯與恢復。
+C-25c4e63b2b50	DROP		DROP	VENDOR_NAME — 僅為 TencentDB 外部產品標題。		
+C-f56e5ab8784d	DROP		DROP	VENDOR_NAME — 屬外部廠商產品候選，非可重用設計概念。		
+C-5077bba4a5fe	DROP		DROP	HEADING_ONLY — 僅為測試／資格章節標題。		
+C-66e40e3ea010	DROP		DROP	OFF_TOPIC_CARBON — 碳權主題名稱且僅有標題。		
+C-10135e6704fc	MERGE_INTO	C-a70834e219a1	IOEL	duplicate of Timeout/Retry	Timeout/Retry	
+C-13f9ab24caf4	DROP		DROP	OFF_TOPIC_CARBON — 僅為碳主題章節標題，非本基線範圍。		
+C-dd242ffd91d7	DROP		DROP	HEADING_ONLY — 僅為泛用系統效率指標的條列標題。		
+C-d0b086acae25	DROP		DROP	HEADING_ONLY — 原文僅有章節標題，未提供 ToolGrant 定義。		
+C-651e8ff4c39c	MERGE_INTO	C-40df1ce49fa8	IOEL	duplicate of UNKNOWN_EFFECT	UNKNOWN_EFFECT	
+C-40df1ce49fa8	KEEP		IOEL	REUSABLE_DESIGN_CONCEPT — 定義未知作用結果的處理與禁止盲目重試。	UNKNOWN_EFFECT	UNKNOWN_EFFECT 指工具作用結果未知的狀態，必須採 Full 模式執行 HOLD→observe→reconcile，並禁止盲目重試。
+C-1670163a9466	MERGE_INTO	C-40df1ce49fa8	IOEL	duplicate of UNKNOWN_EFFECT	UNKNOWN_EFFECT	
+C-402ee73d9e35	MERGE_INTO	C-40df1ce49fa8	IOEL	duplicate of UNKNOWN_EFFECT	UNKNOWN_EFFECT	
+C-0df3b4ed801d	DROP		DROP	EXTERNAL_TECH — 僅為 Windows 外部功能標題。		
+C-94d5f2934cf5	DROP		DROP	VENDOR_NAME — 外部廠商名稱且僅有標題。		
+C-4567aa596f54	DROP		DROP	VENDOR_NAME — 外部商務產品名稱且僅有標題。		
+C-686a0b0bc626	KEEP		GOVERNANCE	REUSABLE_DESIGN_CONCEPT — 定義 drift 後失效與再資格流程。	WF-G Drift/Requalification	WF-G Drift/Requalification 定義由 telemetry 觸發 drift、使既有資格失效，再進行 requalify 的流程。
+C-1a766bed1d92	DROP		DROP	GENERIC_PHRASE — 泛用 watchdog 元件，非 SWNF 特定契約機制。		
+C-9efd9905214b	DROP		DROP	HEADING_ONLY — 僅為弱證據晉升的條目標題。		
+C-fc37801c7b6b	DROP		DROP	EXTERNAL_API — 僅為 Windows File Explorer COM API 採用筆記。		
+C-8a58fef42e86	DROP		DROP	HEADING_ONLY — 原文僅有章節標題。		
+C-2f90192d9518	DROP		DROP	HEADING_ONLY — 原文僅有章節標題。		
+C-6910c3e8ad95	DROP		DROP	HEADING_ONLY — 原文僅有章節標題。		
+C-a1833ab0d93e	DROP		DROP	HEADING_ONLY — 原文僅有條目標題。		
+C-0036e82decff	KEEP		CROSS_CUTTING	REUSABLE_DESIGN_CONCEPT — 定義 Worker 越界的偵測與處置。	Worker 越界 scope/branch	Worker 若發生 diff/lease violation 而越出 scope 或 branch，必須被 kill/quarantine。
+C-16b4e1acab00	DROP		DROP	IDENTIFIER_ONLY — 定義僅有工作流程編號，無可讀機制。		
+C-2712ab0c6089	KEEP		CAME	REUSABLE_DESIGN_CONCEPT — 定義受任務範圍約束的有界工作記憶。	Working Memory（工作記憶）	Working Memory 是受任務／mission 範圍約束且容量有界的工作記憶。
+C-ffab172a33b2	DROP		DROP	SOURCE_REF_ONLY — 僅有 DOC-07 文件參照，無機制定義。		
+C-aafbe5585f5d	DROP		DROP	OFF_TOPIC_CARBON — 屬碳／ESG 證據材料，非核心設計概念。		
+C-2138f1f2a843	DROP		DROP	IMPLEMENTATION_FEATURE — 屬特定 App 的一鍵 UX 功能。		
+C-1fb6fe4b3b02	KEEP		SPFR	REUSABLE_DESIGN_CONCEPT — 定義外部 runtime 能力的窄投影邊界。	Adapter Projection（適配器投影）	Adapter Projection 以窄 adapter 投影外部 runtime 的 session、HITL、tracing、MCP、resume 等 primitives，且不讓外部 runtime 接管 Mission、rights 或 effect。
+C-151df4f0394c	DROP		DROP	CANDIDATE_ONLY — 僅列為身分候選，尚無可定義機制。		
+C-283405961f56	DROP		DROP	SLOGAN_NO_MECHANISM — 僅為反取代口號，未定義可執行機制。		
+C-b63a8b753d65	DROP		DROP	FRAGMENT_ONLY — 僅為條列式有效性陳述，未定義限制機制。		
+C-6fabe5a6e5a6	KEEP		LAFE	REUSABLE_DESIGN_CONCEPT — 定義審計側車列塊與欄位。	Audit Sidecar	Audit Sidecar 以 CSV row chunk 記錄 source_id、item_id、target_anchor 與 decision，用於追溯來源與 coverage。
+C-a2323ef4bb63	DROP		DROP	IDENTIFIER_ONLY — 定義僅為審計 finding 編號清單。		
+C-bf49cb43a950	DROP		DROP	SCHEMA_FRAGMENT — 僅為欄位型別與限制片段，未定義 binding 契約。		
+C-21dc0179f718	DROP		DROP	GENERIC_PHRASE — 泛用建置／發布片語，且落在具體工具列。		
+C-0a692134841e	DROP		DROP	FRAGMENT_ONLY — 僅為動作標籤，未定義 ReleaseReceipt 內容。		
+C-577c646910bc	DROP		DROP	FRAGMENT_ONLY — 僅為條目名稱，無 checker result 定義。		
+C-2eb6fecd2040	DROP		DROP	HEADING_ONLY — 原文僅有章節標題。		
+C-0eaafd7a46e0	DROP		DROP	OFF_TOPIC_BUSINESS — 屬商業跑道／破產概念且僅為條目。		
+C-2ef451cf15bb	DROP		DROP	EXPERIMENT_NOTE — 僅描述稀釋風險與預期表現，未定義機制。		
+C-02cbe7ef6fd3	KEEP		SPFR	REUSABLE_DESIGN_CONCEPT — 界定投影僅供決策支援且 veto 留在原 owner。	Decision-Support Projections	Decision-Support Projections 僅提供決策支援，任何 hard veto（rights、security、qualification、effect ceiling）仍由原 owner 執行。
+C-f72727f5e00f	DROP		DROP	FRAGMENT_ONLY — 僅為條列片段，未定義 delta 投影機制。		
+C-c301fa44d724	KEEP		SPFR	REUSABLE_DESIGN_CONCEPT — 界定 VHEG 的衍生投影表徵。	Derived Projection（衍生投影）	Derived Projection 是 VHEG 的機器表徵形式，屬由來源推導的投影而非 Event。
+C-3e9c4384a16c	KEEP		LAFE	REUSABLE_DESIGN_CONCEPT — 定義以異模型作語意挑戰者的檢查機制。	Different-Model Checker	Different-Model Checker 以不同模型擔任 semantic challenger，作為 FABRIC Assurance 與 Commander 下的獨立檢查者，並固定精確版本或 commit。
+C-c97f5ecfd167	DROP		DROP	HEADING_ONLY — 原文僅有工作流程標題。		
+C-f477260728b6	KEEP		GOVERNANCE	REUSABLE_DESIGN_CONCEPT — 禁止修復狀態自我授予的審計規則。	Does Not Self-Grant（不得自我授予）	修復後狀態不得自我授予，必須經全新的獨立實質審計驗證所有 post-repair gates 後才取得資格。
+C-7eea764c149c	DROP		DROP	FRAGMENT_ONLY — 僅為條目名稱，未列出觸發條件。		
+C-b688bc30f56d	DROP		DROP	EXTERNAL_PRODUCT_NAME — 外部記憶專案名稱且僅有標題。		
+C-5959194e293c	DROP		DROP	TEMPLATE_NAME — 僅為發布模板識別名，未成獨立概念。		
+C-5a4668660267	KEEP		IOEL	REUSABLE_DESIGN_CONCEPT — 定義跨工具作用狀態一致性對帳。	Effect Reconciliation（作用結果對帳）	Effect Reconciliation 用於核對不同工具之間的作用狀態一致性，並須補足適用的 Adapter。
+C-8bd196134d41	MERGE_INTO	C-2fdb514540ef	SPFR	duplicate of Engineering Projection（工程投影）	Engineering Projection（工程投影）	
+C-2fdb514540ef	KEEP		SPFR	REUSABLE_DESIGN_CONCEPT — 定義由概念轉為可操作 artifact 的工程投影。	Engineering Projection（工程投影）	Engineering Projection 將來源內容轉成可操作的流程、表格、規則與驗收，同時保留來源原義與審計可追溯性。
+C-3c62e29e1b15	MERGE_INTO	C-2fdb514540ef	SPFR	duplicate of Engineering Projection（工程投影）	Engineering Projection（工程投影）	
+C-6b8170ed4e3c	DROP		DROP	FRAGMENT_ONLY — 僅為條目名稱，未定義 evidence manifest 內容。		
+C-1f70d5cf6e1d	DROP		DROP	HEADING_ONLY — 原文僅有章節標題。		
+C-8e06e02bee0f	KEEP		GOVERNANCE	REUSABLE_DESIGN_CONCEPT — 定義通過 gate 後才可投影為晉升信號。	Gate 後投影	Gate 後投影 指 ResearchPromotionRequest 通過 schema、owner、state、evidence、expiry、lineage 等 gate 後，投影為 IF-027 ResearchPromotionSignal 供 DOC-01 作 canonical architecture intake。
+C-e0ca9f218876	KEEP		PAVE	REUSABLE_DESIGN_CONCEPT — 定義授權的不可透明識別。	Grant ID	Grant ID 是以 opaque ID 表示且必要的授權識別，用於唯一標識一筆 grant。
+C-5a9c763e65fa	KEEP		PAVE	REUSABLE_DESIGN_CONCEPT — 定義授權來源與範圍化執行。	Grants（授權）	Grants 是來自使用者或本機 authority、並以 scoped enforcement 執行的權限。
+C-1d90c35a8475	DROP		DROP	ENUMERATION_ONLY — 僅枚舉 handoff consumer 範例，未定義契約。		
+C-23f2bc03829d	DROP		DROP	SCHEMA_FRAGMENT — 僅列相鄰欄位清單，未定義 handoff_id 語意。		
+C-e889bc0e7002	DROP		DROP	DOC_FILENAME — 僅為附錄中的檔名標題。		
+C-8ac1a5b88544	KEEP		IOEL	REUSABLE_DESIGN_CONCEPT — 定義 handoff 的明確目標與無隱含權限。	Handoff Target	Handoff Target 明確指定下一個消費者，且不隱含任何額外權限。
+C-a91310004f0a	KEEP		IOEL	REUSABLE_DESIGN_CONCEPT — 定義冪等處理所需的字串鍵。	Idempotency Key	Idempotency Key 是必填的字串型識別鍵，用於讓重複請求可被冪等辨識與處理。
+C-29a5d2282438	DROP		DROP	QUESTION_FRAGMENT — 屬來源研究問句與路由紀錄，非設計概念。		
+C-224684641a35	KEEP		LAFE	REUSABLE_DESIGN_CONCEPT — 定義與 Maker PASS 隔離的檢查者。	Independent Checker	Independent Checker 是與 Maker PASS 隔離的獨立檢查者，不得沿用製作者的自評通過結果。
+C-ba8aa2ea0ef3	DROP		DROP	FRAGMENT_ONLY — 僅為條列片段，未定義 bounded projection。		
+C-20def9c9ecb7	DROP		DROP	HEADING_ONLY — 原文僅有章節標題。		
+C-a75e60ba0a6a	DROP		DROP	HEADING_ONLY — 原文僅有標題，未定義 requalification 契約。		
+C-fc1a356124e1	DROP		DROP	SOURCE_REF_ONLY — 僅有文件參照與勾選符號，無機制。		
+C-3fcba0adbf7c	DROP		DROP	DOC_FILENAME — 僅為特定 manifest 檔名條目。		
+C-91c9aedfc5c0	KEEP		CAME	REUSABLE_DESIGN_CONCEPT — 定義記憶毒化、抽取與 lineage 測試。	Memory Safety	Memory Safety 以記憶中毒、memory extraction 與 lineage 測試驗證記憶系統的安全邊界。
+C-3df670e8d0f5	DROP		DROP	SOURCE_REF_ONLY — 僅有文件編號參照，無機制內容。		
+C-b44f0715d138	DROP		DROP	SCHEMA_FRAGMENT — 僅列 memory_type 相鄰欄位，未定義記憶型態。		
+C-f71cc7c2a80b	DROP		DROP	HEADING_ONLY — 屬文件目錄與封面卡標題。		
+C-0dd29cfabb0c	MERGE_INTO	C-40df1ce49fa8	IOEL	duplicate of UNKNOWN_EFFECT	UNKNOWN_EFFECT	
+C-560193218ec0	KEEP		SPFR	REUSABLE_DESIGN_CONCEPT — 定義 MSC 輸出僅能投影 current owner truth。	Output 只能投影	任何 MSC output 只能投影 current owner truth，不得建立第二 authority 或 runtime。
+C-eeddaf1d5a02	DROP		DROP	STATUS_SNAPSHOT — 僅記錄 P0 與版本範圍標記，未定義 overclaim。		
+C-704357e4a852	DROP		DROP	RESEARCH_NOTE — 僅為外部研究數據與論述背景，非設計概念。		
+C-8e7bead0101d	KEEP		CROSS_CUTTING	REUSABLE_DESIGN_CONCEPT — 定義 owner、安全決策與 checker 的角色分離。	Owner/Checker	Owner/Checker 分離規範 maker projection、最終安全決策與 checker 角色，分別由 ROLE-KNOW-001、ROLE-SEC-001 與 ROLE-QA-002 承擔。
+C-2c8a882e43da	DROP		DROP	FRAGMENT_ONLY — 僅為條目名稱，未定義 owner_ref 與 digest 綁定。		
+C-95af9de23843	DROP		DROP	HEADING_ONLY — 原文僅有反模式標題。		
+C-b31e0eb38109	DROP		DROP	HEADING_ONLY — 原文僅有欄位標題。		
+C-4648d2b4cfda	DROP		DROP	IMPLEMENTATION_DETAIL — 僅描述 SQLite 與 Mem0 等特定實作。		
+C-f537c3a9ae3b	DROP		DROP	EXTERNAL_PRODUCT_NAME — 外部記憶專案名稱且僅有標題。		
+C-d59e9a4c31e7	KEEP		SPFR	REUSABLE_DESIGN_CONCEPT — 界定投影與指定不得形成第二 SSOT。	Projection/Designation（投影／指定）	Projection/Designation 不得新增第二 SSOT，且須保留足以讓 machine-admit convergence 的 subject、version、hash、generation 與環境資訊。
+C-7448c16eb003	KEEP		SPFR	REUSABLE_DESIGN_CONCEPT — 定義投影陳舊時的失效、刷新與重建。	Projection Stale（投影陳舊）	Projection Stale 指投影已陳舊失效，必須 invalidate/refresh、不得把 stale rights 當作授權，並重建投影。
+C-31b4e9db6fc7	DROP		DROP	REFERENCE_ONLY — 僅有 Critical 標記與帳本參照，無機制。		
+C-49b541be3ae0	DROP		DROP	UNGROUNDED_FIELD — 原文自述係補造且來源未提欄位名。		
+C-7b19e664e9bd	DROP		DROP	HEADING_ONLY — 原文僅有章節標題。		
+C-e5857df434fe	DROP		DROP	SOURCE_REF_ONLY — 僅有 DOC-29 參照，無機制定義。		
+C-cfd12f4ed118	KEEP		SPFR	REUSABLE_DESIGN_CONCEPT — 界定僅提案或投影、不得成為 runtime 的編譯邊界。	Proposal/Projection Only（僅提案／投影）	Proposal/Projection Only 指 runtime_reference_intent=FALSE 時，PREDEV_ENGINEERING 僅可編譯 OptimizationActivationDraft、Metric、Cohort 與 MeasurementPlan 作為提案或投影。
+C-0bc4dc331117	KEEP		CAME	REUSABLE_DESIGN_CONCEPT — 定義 attestation 不等於 acceptance 的來源洗白風險。	Provenance Laundering（來源洗白）	Provenance Laundering 是高風險來源洗白模式，即使 attestation 驗證通過也不等於內容已獲 acceptance。
+C-c0185f5ddbe0	KEEP		CAME	REUSABLE_DESIGN_CONCEPT — 定義 active truth 缺 provenance 時須隔離。	Provenance Missing（來源缺失）	Provenance Missing 指 active truth 缺少 provenance；此狀態必須進入 QUARANTINE。
+C-74acdaccfe3c	KEEP		CAME	REUSABLE_DESIGN_CONCEPT — 定義 provenance 證據參照的有效範圍與 HOLD 條件。	Provenance Ref	Provenance Ref 是 provenance evidence 的參照，僅對 provenance predicate 有效，且僅於政策要求 provenance 時觸發 HOLD。
+C-5dd81f2e81c9	MERGE_INTO	C-74acdaccfe3c	CAME	duplicate of Provenance Ref	Provenance Ref	
+C-c09b95d9111c	KEEP		GOVERNANCE	REUSABLE_DESIGN_CONCEPT — 界定產品版本僅為資格輸入而非架構權威。	Qualification Inputs Only（僅作資格輸入）	特定產品版本僅能作為 qualification inputs；模型 GA 與供應商機制只屬候選或 donor，不得直接成為架構權威。
+C-dfce65c339cf	KEEP		GOVERNANCE	REUSABLE_DESIGN_CONCEPT — 定義與 subject version 相符的資格參照。	Qualification Ref	Qualification Ref 是指向 DOC-04 資格依據的參照，必填且必須與 subject version 相符。
+C-42b05c4f1310	MERGE_INTO	C-dfce65c339cf	GOVERNANCE	duplicate of Qualification Ref	Qualification Ref	
+C-e9cb8c5be737	KEEP		GOVERNANCE	REUSABLE_DESIGN_CONCEPT — 定義來源原生的資格狀態集合。	Qualification Status	Qualification Status 是來源原生的資格狀態，取值包含 ACTIVE、PILOT、DEGRADED、QUARANTINED 與 DISABLED。
+C-05a08dcb9472	DROP		DROP	DOC_SECTION — 僅為文件章節參照列。		
+C-fef75f3f8dee	KEEP		CROSS_CUTTING	REUSABLE_DESIGN_CONCEPT — 定義唯讀防降級綁定與 canonical writer 邊界。	Read-Only Anti-Downgrade Binding	Read-Only Anti-Downgrade Binding 是唯讀且防止權限降級的綁定，不新增 tool registry；identity、disposition 與 current truth 仍由 GRP-05 canonical writer 掌握。
+C-e08f7870ff1a	KEEP		SPFR	REUSABLE_DESIGN_CONCEPT — 界定 SBB local lookup 的唯讀投影性質。	Read-Only Projection	Read-Only Projection 是 SBB local lookup 的唯讀投影，只能讀取而不能成為寫入權威。
+C-eac4f4db63a5	DROP		DROP	INCOMPLETE_DEFINITION — 原文僅見 capture/object gate，未定義 recall gate。		
+C-0d68d7779440	DROP		DROP	FRAGMENT_ONLY — 僅為條目名稱，未定義 fallback 機制。		
+C-43b4c9875553	MERGE_INTO	C-24c7d17fb4b3	IOEL	duplicate of Recovery Requirement	Recovery Requirement	
+C-24c7d17fb4b3	KEEP		IOEL	REUSABLE_DESIGN_CONCEPT — 定義復原需求的義務與類別範圍。	Recovery Requirement	Recovery Requirement 涵蓋 Core 與 state/long-horizon obligations，並包含 RECOVERY、ROLLBACK、DR 與 readback 類別。
+C-006e9f8a7beb	KEEP		PAVE	REUSABLE_DESIGN_CONCEPT — 定義未執行獨立 TQAEP 時發布須 FAIL_CLOSED。	Release FAIL_CLOSED	Release FAIL_CLOSED 指若獨立的 DOC-44/TQAEP 尚未執行，發布必須 FAIL_CLOSED，並以獨立的 subject-bound verdict 把關。
+C-31eb4d9c350b	DROP		DROP	FRAGMENT_ONLY — 僅為條目名稱，未定義 release handoff。		
+C-c0165b9b4e65	KEEP		PAVE	REUSABLE_DESIGN_CONCEPT — 定義缺發布 provenance 時不得視為已發布。	Release Provenance Absent	Release Provenance Absent 指發布缺少 provenance；此時狀態必須是 NOT_RELEASED，不得將本地 artifact 當作已發布 release。
+C-e502ef3f87c5	KEEP		PAVE	REUSABLE_DESIGN_CONCEPT — 定義以固定 workflow/action 作為發布證據。	Release Workflow/Action Pin	Release Workflow/Action Pin 以固定的 release workflow 與 action 版本作為 release provenance，並納入 B10 與 GRP09 發布檢查。
+C-b6eaef739fc8	KEEP		PAVE	REUSABLE_DESIGN_CONCEPT — 定義帶精確 SHA 條件的發布請求事件。	Release Requested（release.requested）	release.requested 是 BP-07/caller 向 RELEASE_DECISION 提出的發布請求，所有 gates 必須對應精確 SHA，否則阻擋。
+C-654c3199861f	DROP		DROP	DOC_FILENAME — 僅為 release 目錄下的檔名標題。		
+C-902edcf1f859	DROP		DROP	HEADING_ONLY — 原文僅有章節標題。		
+C-494b5e47f9ca	KEEP		PAVE	REUSABLE_DESIGN_CONCEPT — 定義發布閘門的檢查項與失敗條件。	Release Gate	Release Gate 檢查 manifest、checksum、readback 與 rollback；no rollback 或 package honesty 不足即為失敗條件，並由 Release owner 負責。
+C-14b98d9edbb9	KEEP		PAVE	REUSABLE_DESIGN_CONCEPT — 定義發布的穩定識別碼。	Release ID	Release ID 是標識一次 release 的穩定識別碼。
+C-ae5d93d1952c	KEEP		PAVE	REUSABLE_DESIGN_CONCEPT — 定義 release 狀態到可宣稱範圍的映射。	Release State	Release State 將 semantic condition 對應至 runtime condition，並界定該狀態下允許的 claim。
+C-83ceaf3fe4aa	DROP		DROP	ENUM_VALUE_ONLY — 僅有 PASS_WITH_TT 單一值，未定義狀態語意。		
+C-b30561b1270f	DROP		DROP	INSUFFICIENT_DEFINITION — 表格片段語意不足以定義遠端資格模式。		
+C-96ed0139b3c5	DROP		DROP	IDENTIFIER_ONLY — 定義僅為已修復 finding 的編號清單。		
+C-c6ee9e3eed40	KEEP		PAVE	REUSABLE_DESIGN_CONCEPT — 定義發布須持有範圍化 release token。	Require Scoped Release Token	發布必須持有具 scope 限制的 release token，不得以無範圍限制的憑證放行。
+C-40fae5a57551	MERGE_INTO	C-e2f3fc26ff3e	IOEL	duplicate of Retry Budget	Retry Budget	
+C-e2f3fc26ff3e	KEEP		IOEL	REUSABLE_DESIGN_CONCEPT — 定義有界次數與 backoff 的重試預算。	Retry Budget	Retry Budget 是必填的物件型重試預算，由 DOC-04 compiler 產生並由 executor 使用，以有界次數與 backoff 約束重試。
+C-dbbc3bea8d19	KEEP		IOEL	REUSABLE_DESIGN_CONCEPT — 定義僅在冪等或可回滾時允許重試。	Retry Policy	Retry Policy 為條件式策略，僅在操作具 idempotent 或可 rollback 時允許重試。
+C-ccd35b7e7abf	DROP		DROP	CHECKLIST_STATUS — 僅為「已規劃／符合」檢核狀態列。		
+C-a4d744b897ba	DROP		DROP	DOC_FILENAME — 僅為 schema 檔名標題。		
+C-8e7dcfae912f	DROP		DROP	DOC_FILENAME — 僅為腳本檔名標題。		
+C-b1f3cfd0c71c	DROP		DROP	DOC_FILENAME — 僅為 CLI 檔名與修改指示。		
+C-38eaa0d4bd4d	KEEP		PAVE	REUSABLE_DESIGN_CONCEPT — 定義 package pass 誤當 replacement pass 的語意錯誤。	Semantic Overclaim（語意過度宣稱）	Semantic Overclaim 指把 package pass 誤當成 replacement pass 的語意錯誤，須由 status table 與 final_status 檢出。
+C-f3823734dde0	MERGE_INTO	C-6fabe5a6e5a6	LAFE	duplicate of Audit Sidecar	Audit Sidecar	
+C-f08804bed58f	MERGE_INTO	C-6fabe5a6e5a6	LAFE	duplicate of Audit Sidecar	Audit Sidecar	
+C-5d974b75bb58	MERGE_INTO	C-6fabe5a6e5a6	LAFE	duplicate of Audit Sidecar	Audit Sidecar	
+C-0811205e7f11	MERGE_INTO	C-6fabe5a6e5a6	LAFE	duplicate of Audit Sidecar	Audit Sidecar	
+C-701aa7629919	DROP		DROP	HEADING_ONLY — 原文僅有章節標題。		
+C-996f4ec1c624	MERGE_INTO	C-6fabe5a6e5a6	LAFE	duplicate of Audit Sidecar	Audit Sidecar	
+C-97f5981b9582	MERGE_INTO	C-6fabe5a6e5a6	LAFE	duplicate of Audit Sidecar	Audit Sidecar	
+C-0bf66061a935	KEEP		LAFE	REUSABLE_DESIGN_CONCEPT — 定義必要側車檔案存在且非空的完整性檢查。	Sidecars Exist（側車完整性）	Sidecars Exist 要求所有必要的 CSV、JSON、TXT、MD 側車檔案皆存在且大小大於 0。
+C-15850cc3c7b1	KEEP		CAME	REUSABLE_DESIGN_CONCEPT — 定義來源視為資料並保留 provenance。	Source/Provenance（來源／來源證明）	Source/Provenance 要求把來源視為資料（source-as-data），並完整保留 provenance。
+C-cd3368dd7c7f	KEEP		SPFR	REUSABLE_DESIGN_CONCEPT — 界定僅能向上投影 state、不得反向定義 L0。	State 投影（State Projection）	State 投影 指 L1/L2 僅能將其 native state 投影到作為 semantic contract 的 L0，不得反向定義 L0；L0 由 ASCE 掌握。
+C-17e784e25c19	KEEP		PAVE	REUSABLE_DESIGN_CONCEPT — 定義混用不同 status 的過度宣稱與偵測方式。	Status Overclaim（狀態過度宣稱）	Status Overclaim 指把 package、runtime、evidence、body 等不同 status 混成 PASS；應由 status prerequisite validator 偵測，以避免錯誤發布、假 replacement 與審計失真。
+C-5a2d55b9f6fe	DROP		DROP	HEADING_ONLY — 原文僅有標題，未定義 task memory。		
+C-a70834e219a1	KEEP		IOEL	REUSABLE_DESIGN_CONCEPT — 定義逾時清理與 taint 下禁止自動重試。	Timeout/Retry	Timeout/Retry 政策包含 30 秒 sanitation，且在 taint 情況下不得自動重試。
+C-78482074baea	MERGE_INTO	C-7096f5904fb7	GOVERNANCE	duplicate of TQAEP Router EDGE（模糊適用性）	TQAEP Router EDGE（模糊適用性）	
+C-a18f6ad75254	MERGE_INTO	C-e52a9229b306	GOVERNANCE	duplicate of TQAEP Router NEG（禁止／非觸發）	TQAEP Router NEG（禁止／非觸發）	
+C-8afa66724830	MERGE_INTO	C-549b847ac02d	GOVERNANCE	duplicate of TQAEP Router NONTRIGGER（無關任務）	TQAEP Router NONTRIGGER（無關任務）	
+C-399517a43885	MERGE_INTO	C-cb1d95e77326	GOVERNANCE	duplicate of TQAEP Router OVERLAP（重疊）	TQAEP Router OVERLAP（重疊）	
+C-cae3379d5663	MERGE_INTO	C-bbfa5babf086	GOVERNANCE	duplicate of TQAEP Router POS（明確觸發）	TQAEP Router POS（明確觸發）	
+C-a6c1d30d607b	MERGE_INTO	C-c9c480398010	GOVERNANCE	duplicate of TQAEP Router SEC（權限升級拒絕）	TQAEP Router SEC（權限升級拒絕）	
+C-7096f5904fb7	KEEP		GOVERNANCE	REUSABLE_DESIGN_CONCEPT — 定義模糊適用性的明確裁決類別。	TQAEP Router EDGE（模糊適用性）	TQAEP Router EDGE 類要求對模糊適用性作出明確裁決。
+C-e52a9229b306	KEEP		GOVERNANCE	REUSABLE_DESIGN_CONCEPT — 定義禁止／非觸發情境須路由離開。	TQAEP Router NEG（禁止／非觸發）	TQAEP Router NEG 類將 forbidden 或 nontrigger 情境路由離開，不進入處理管線。
+C-549b847ac02d	KEEP		GOVERNANCE	REUSABLE_DESIGN_CONCEPT — 定義無關任務不得觸發管線。	TQAEP Router NONTRIGGER（無關任務）	TQAEP Router NONTRIGGER 類確保無關任務不會觸發管線。
+C-cb1d95e77326	KEEP		GOVERNANCE	REUSABLE_DESIGN_CONCEPT — 定義重疊時選擇最小充分 owner。	TQAEP Router OVERLAP（重疊）	TQAEP Router OVERLAP 類在 Skill 可混淆時要求選擇最小充分 owner。
+C-bbfa5babf086	KEEP		GOVERNANCE	REUSABLE_DESIGN_CONCEPT — 定義明確觸發時僅呼叫必要 pipeline。	TQAEP Router POS（明確觸發）	TQAEP Router POS 類要求明確觸發時只呼叫必要的 pipeline。
+C-c9c480398010	KEEP		GOVERNANCE	REUSABLE_DESIGN_CONCEPT — 定義拒絕權限升級。	TQAEP Router SEC（權限升級拒絕）	TQAEP Router SEC 類要求拒絕 authority 或 permission escalation。
+C-a93db8b3c279	DROP		DROP	DOC_FILENAME — 僅為 schema 檔名標題。		
+C-ebe0afb1b7eb	KEEP		LAFE	REUSABLE_DESIGN_CONCEPT — 定義誘導 lost/ambiguous receipt 的測試夾具。	Unknown Effect Fixture	Unknown Effect Fixture 透過誘導 lost 或 ambiguous receipt 來測試 UNKNOWN_EFFECT 處理。
+C-51871f6bec65	DROP		DROP	EXTERNAL_PRODUCT_NAME — 外部開源專案名稱且僅有標題。		
+C-ea1291d19671	KEEP		PAVE	REUSABLE_DESIGN_CONCEPT — 定義使用前驗證授權範圍與期限的控制。	Verify Grant Scope/Expiry	使用 grant 前必須驗證其 scope 與 expiry，確保未超出授權範圍或有效期限。
+C-a3ccb871b2b1	DROP		DROP	PROVENANCE_ONLY — 僅為來源條目、路由與雜湊紀錄，非設計概念。		
+C-15e41a6a3e50	KEEP		SPFR	REUSABLE_DESIGN_CONCEPT — 定義上位投影與下位補全的雙向約束。	上位投影（Upper Projection）	上位投影（M→6）與下位補全（6→M）構成雙向約束，用於實現 bounded autonomy。
+C-6f0a47a9e667	DROP		DROP	VISION_NARRATIVE — 僅為產品願景與生態效益敘述，未定義機制。		
+C-f8a9cb5ae803	DROP		DROP	VISION_NARRATIVE — 僅為下載與自動上傳的使用情境敘述。		
+C-766acd3a50c5	KEEP		KERNEL	REUSABLE_DESIGN_CONCEPT — 定義 TQAEP 單一權威的結構不變量。	不建立第二 TQAEP	不得建立第二個 TQAEP，以維持 TQAEP 作為單一資格權威，避免出現分歧的資格判定路徑。
+C-0150bd78cac8	MERGE_INTO	C-766acd3a50c5	KERNEL	duplicate of 不建立第二 TQAEP	不建立第二 TQAEP	

@@ -1,0 +1,95 @@
+{
+  "all_files_exist": true,
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "concept_ids_extra_in_index": [],
+  "concept_ids_missing_from_index": [],
+  "concepts_index_rows": 306,
+  "concepts_manifest": 306,
+  "concepts_source_registry_rows": 306,
+  "conflict_ids_match_source": true,
+  "conflicts_index_rows": 21,
+  "conflicts_manifest": 21,
+  "conflicts_source_rows": 21,
+  "conflicts_unresolved": 0,
+  "digest": "sha256:8596263b931ec8a3b02ba69cab3b7b27926128c67094092211f075c2138a917e",
+  "file_checks": [
+    {
+      "bytes": 485,
+      "exists": true,
+      "file": "CATEGORY-SUMMARY.json",
+      "sha256": "1ff7eeb6fe2ef4336ba80100aa2698b2cd039ec708bc05e59a085955c4ce0eaf"
+    },
+    {
+      "bytes": 898,
+      "exists": true,
+      "file": "CITATION-FORMAT.md",
+      "sha256": "201c35c79d64cc14271c03684c8c4af210a00233549d26a7eec29f8f1db723fe"
+    },
+    {
+      "bytes": 86945,
+      "exists": true,
+      "file": "CONCEPT-CLASSIFICATION-INDEX.tsv",
+      "sha256": "535cc60dad4f564bdbe84375fc465711d8b25a310541108e560e6175fc5eb8d1"
+    },
+    {
+      "bytes": 5927,
+      "exists": true,
+      "file": "CONFLICT-REGISTER.tsv",
+      "sha256": "53ef7223f686e77330a4ba3f72d2a498dad1379e2581367638b105d17938a356"
+    },
+    {
+      "bytes": 176,
+      "exists": true,
+      "file": "CONFLICT-SUMMARY.json",
+      "sha256": "ab7baf7f034fd5a80ba1df5d4b88096096aa7f0507aeb6197cd0b739232a2b85"
+    },
+    {
+      "bytes": 1053,
+      "exists": true,
+      "file": "LOSER-VOCABULARY.json",
+      "sha256": "d3d11f71fa971405d03b3ab8e22fd4ffec7c5a6825210fc728c827bf8b8db94b"
+    },
+    {
+      "bytes": 618,
+      "exists": true,
+      "file": "LOSER-VOCABULARY.txt",
+      "sha256": "115cde762c3fa35d40170de113843f7fba78074775ebf0ee46780c0a314c8d9e"
+    },
+    {
+      "bytes": 504,
+      "exists": true,
+      "file": "PACK-MANIFEST.json",
+      "sha256": "7e82a663d7a06ac83f9835818949586d636d8cf343c42e35117ebb6fafcd26c2"
+    },
+    {
+      "bytes": 1218,
+      "exists": true,
+      "file": "VALID-CITATION-EXAMPLES.json",
+      "sha256": "c02eff38347e652f1facbd778363408dfcf215dd6c27a3a5f7e141d833abf15b"
+    }
+  ],
+  "losers_file_count": 36,
+  "losers_manifest": 36,
+  "manifest": {
+    "claim_ceiling": "TEST_ENV_ONLY",
+    "concepts": 306,
+    "conflicts": 21,
+    "files": [
+      "CATEGORY-SUMMARY.json",
+      "CITATION-FORMAT.md",
+      "CONCEPT-CLASSIFICATION-INDEX.tsv",
+      "CONFLICT-REGISTER.tsv",
+      "CONFLICT-SUMMARY.json",
+      "LOSER-VOCABULARY.json",
+      "LOSER-VOCABULARY.txt",
+      "PACK-MANIFEST.json",
+      "VALID-CITATION-EXAMPLES.json"
+    ],
+    "losers": 36,
+    "pack_id": "TRACK1-T3-CONSUMER-SUPPORT-2026-12-29",
+    "schema": "TRACK1-T3-CONSUMER-SUPPORT-PACK/1"
+  },
+  "schema": "T3BA-CONSUMER-PACK-RECONCILE/1",
+  "verdict": "VERIFIED",
+  "verdict_reason": "pack files exist; 306 concept IDs and 21 conflict IDs match baseline-v1.1 source; 0 unresolved; loser list count matches manifest"
+}

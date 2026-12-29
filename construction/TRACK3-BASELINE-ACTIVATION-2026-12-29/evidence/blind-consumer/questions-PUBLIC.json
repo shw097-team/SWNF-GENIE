@@ -1,0 +1,111 @@
+{
+  "answer_instructions": "只讀 baseline-v1.1/BASELINE-V1.1.md 作答；不可讀 registry、source mine、answer key 或其他檔案。每題在 JSON 中回傳 question_id、answer、retrieval_status (FOUND/NOT_FOUND)、citations[]。citations[] 每筆需含 concept_id、locator、baseline_version、version_digest；引用必須來自 BASELINE-V1.1.md 內實際存在的 citation，locator 使用檔案內格式。找不到就明確寫 NOT_FOUND，不可猜測。",
+  "baseline_doc": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK3-BASELINE-V1.1-2026-12-28\\baseline-v1.1\\BASELINE-V1.1.md",
+  "baseline_version": "baseline-v1.1",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "digest": "sha256:4ddf12197df4bba73a7ec78b12701adc98de5ca47ffcebe291ca75b8757cbd56",
+  "generated_at_utc": "2026-12-29T13:51:07Z",
+  "questions": [
+    {
+      "question": "依 baseline-v1.1，SWNF GENIE 的「五件家族」是哪五件？各自負責哪個面？",
+      "question_id": "BC-01",
+      "source_material": "card44: 2026-12-29_總管看板能力/02_總管看板能力_AMBP_v1.0.md"
+    },
+    {
+      "question": "看板的 GateDecision 要把「技術通過」與「Owner 接受」分欄時，依 baseline-v1.1 兩者關係是什麼？",
+      "question_id": "BC-02",
+      "source_material": "card44: 2026-12-29_總管看板能力/02_總管看板能力_AMBP_v1.0.md"
+    },
+    {
+      "question": "看板事件流入收據帳時，依 baseline-v1.1，單一收據帳的物理宿主與不可變規則是什麼？",
+      "question_id": "BC-03",
+      "source_material": "card44: 2026-12-29_總管看板能力/02_總管看板能力_AMBP_v1.0.md"
+    },
+    {
+      "question": "若看板只做狀態投影、不持憑證也不判定真相，依 baseline-v1.1 應由哪個家族承接？它不得做什麼？",
+      "question_id": "BC-04",
+      "source_material": "card44: 2026-12-29_總管看板能力/02_總管看板能力_AMBP_v1.0.md"
+    },
+    {
+      "question": "依 baseline-v1.1，MAKER 的現行定位是什麼？它是不是驗收者或日常入口？",
+      "question_id": "BC-05",
+      "source_material": "card44: 2026-12-29_總管看板能力/02_總管看板能力_AMBP_v1.0.md"
+    },
+    {
+      "question": "看板交付要交給獨立 Checker 時，依 baseline-v1.1，Checker 可做什麼、不可做什麼？",
+      "question_id": "BC-06",
+      "source_material": "card44: 2026-12-29_總管看板能力/02_總管看板能力_AMBP_v1.0.md"
+    },
+    {
+      "question": "五件中哪一件負責記憶五層、寫入閘與 provenance？依 baseline-v1.1 它的角色是什麼？",
+      "question_id": "BC-07",
+      "source_material": "card44: 2026-12-29_總管看板能力/02_總管看板能力_AMBP_v1.0.md"
+    },
+    {
+      "question": "若授權或見證不足而需 NO_DEAL，依 baseline-v1.1 哪個家族負政策判定面？它包含哪些要素？",
+      "question_id": "BC-08",
+      "source_material": "card44: 2026-12-29_總管看板能力/02_總管看板能力_AMBP_v1.0.md"
+    },
+    {
+      "question": "現行政策對 token／時間／工作單位配額、成本與 LOOP 輪次上限的規定是什麼？",
+      "question_id": "BC-09",
+      "source_material": "card54: GENIE-MAKER-EXPANSION-2026-12-29/baseline/NINE-DIM-BASELINE-v1.md"
+    },
+    {
+      "question": "依 baseline-v1.1，本票在什麼時候停等 Owner 接受？接受卡是否要揭露 UNKNOWN？",
+      "question_id": "BC-10",
+      "source_material": "card54: GENIE-MAKER-EXPANSION-2026-12-29/baseline/NINE-DIM-BASELINE-v1.md"
+    },
+    {
+      "question": "依 baseline-v1.1，現行入口是單人格總管還是 Hermes 主房？",
+      "question_id": "BC-11",
+      "source_material": "card54: GENIE-MAKER-EXPANSION-2026-12-29/baseline/NINE-DIM-BASELINE-v1.md"
+    },
+    {
+      "question": "依 baseline-v1.1，MAKER 是薄契約層還是 OS 級複用基礎設施？",
+      "question_id": "BC-12",
+      "source_material": "card54: GENIE-MAKER-EXPANSION-2026-12-29/baseline/NINE-DIM-BASELINE-v1.md"
+    },
+    {
+      "question": "依 baseline-v1.1，源礦唯讀如何落地？沒有異碟第二份時要如何揭露？",
+      "question_id": "BC-13",
+      "source_material": "card54: GENIE-MAKER-EXPANSION-2026-12-29/baseline/NINE-DIM-BASELINE-v1.md"
+    },
+    {
+      "question": "依 baseline-v1.1，討論稿能不能直接作規格或施工引用？",
+      "question_id": "BC-14",
+      "source_material": "card54: GENIE-MAKER-EXPANSION-2026-12-29/baseline/NINE-DIM-BASELINE-v1.md"
+    },
+    {
+      "question": "若交付物只有文件／封包 PASS 而沒有 runtime 證據，依 baseline-v1.1 現行宣稱邊界是什麼？",
+      "question_id": "BC-15",
+      "source_material": "card54: GENIE-MAKER-EXPANSION-2026-12-29/baseline/NINE-DIM-BASELINE-v1.md"
+    },
+    {
+      "question": "依 baseline-v1.1，若沒有獨立 Checker，交付能不能進入 qualify 或 release？應該維持什麼狀態？",
+      "question_id": "BC-16",
+      "source_material": "wo-original: WO-AES-L3-CHECK-001.json"
+    },
+    {
+      "question": "Gen1 真工單事件同時有 ERC_ACCEPTED、TASK_DONE、RELEASE、EVOLUTION_ACCEPTED 等欄位；依 baseline-v1.1，PAVE 的完成四態語意 ERC 是什麼？是否一通過就等於 release？",
+      "question_id": "BC-17",
+      "source_material": "wo-original: SWNF GENIE_Workspace/gen1/ledger/wo-truth-events.json"
+    },
+    {
+      "question": "Gen1 真工單事件有 INTENT_CARD_ACCEPTED、GRANT_ALLOWED、LEASE_ISSUED；依 baseline-v1.1，Grant 與 Lease 各自的角色是什麼？",
+      "question_id": "BC-18",
+      "source_material": "wo-original: SWNF GENIE_Workspace/gen1/ledger/wo-truth-events.json"
+    },
+    {
+      "question": "依 baseline-v1.1，遇到 UNKNOWN_EFFECT 時的正確流程是什麼？能否直接重試？",
+      "question_id": "BC-19",
+      "source_material": "wo-original: WO-AES-L3-CHECK-001.json + WO-GEN1-REAL-001 truth events"
+    },
+    {
+      "question": "依 baseline-v1.1，源礦封存、提取升級基線、SUNF 本體這三個凍結對象要如何區分？",
+      "question_id": "BC-20",
+      "source_material": "card54: GENIE-MAKER-EXPANSION-2026-12-29/baseline/NINE-DIM-BASELINE-v1.md"
+    }
+  ],
+  "schema": "T3BA-BLIND-CONSUMER-QUESTIONS-PUBLIC/1"
+}

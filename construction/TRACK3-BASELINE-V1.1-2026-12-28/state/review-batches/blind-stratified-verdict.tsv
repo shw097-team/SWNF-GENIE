@@ -1,0 +1,201 @@
+sample_id	concept_id	verdict	duplicate_of_sample_id	category	reason
+BS-0001	C-2fdb514540ef	ADOPT		SPFR	工程投影三層：來源原義、工程投影、審計追溯，可直接作投影設計基線。
+BS-0002	C-6016982a93e2	PROVENANCE_ONLY		PROVENANCE_ONLY	僅章節標題 Safety / recovery，無具體機制。
+BS-0003	C-1f63ac92ed61	MERGE	BS-0047	SPFR	與投影帳本同義變體（冷啟動投影帳冊），併入具 append-only 機制之列。
+BS-0004	C-0f5b81586e6d	ADOPT		CAME	記憶架構軸：跨時間存在，連結 Governed Memory、Semantic Field 與 BP-06。
+BS-0005	C-1fb6fe4b3b02	ADOPT		CROSS_CUTTING	narrow adapter 投影隔離外部 runtime primitives，不轉移 Mission/rights/effect。
+BS-0006	C-618148762d23	PROVENANCE_ONLY		PROVENANCE_ONLY	章節狀態卡標題，非可重用機制。
+BS-0007	C-a1833ab0d93e	UNKNOWN		UNKNOWN	僅 WorkerContextSlice 名稱，無定義或上下文可判定機制。
+BS-0008	C-95af9de23843	ADOPT		PAVE	封裝過度宣稱控制：分離狀態模型，避免 ZIP/readback 被誤認為 semantic PASS。
+BS-0009	C-434e7d4f5f91	PROVENANCE_ONLY		PROVENANCE_ONLY	主題式口號（記憶、演化、修復），未提供機制。
+BS-0010	C-d5a7debd5f56	PROVENANCE_ONLY		PROVENANCE_ONLY	僅章節標題 Need-family projection。
+BS-0011	C-d589ca826ca9	MERGE	BS-0031	CAME	Memory Stack 為 Memory_Stack_v2.0 之簡寫變體，併入具政策定義之列。
+BS-0012	C-9710eacd6e77	PROVENANCE_ONLY		PROVENANCE_ONLY	部署提示文件名/章節標題，非概念規格。
+BS-0013	C-1d11cd292d02	PROVENANCE_ONLY		PROVENANCE_ONLY	生物炭、自然碳與 TCA-10X 垂直領域材料。
+BS-0014	C-3e9c4384a16c	ADOPT		LAFE	different-model checker 作 semantic challenger，要求 qualification 版本釘選與授權路徑。
+BS-0015	C-116a814e17e5	PROVENANCE_ONLY		PROVENANCE_ONLY	僅規格章節標題與改名註記，無投影機制內容。
+BS-0016	C-fdc5ef9b1443	PROVENANCE_ONLY		PROVENANCE_ONLY	僅章節標題 Fail-Closed Release Decision。
+BS-0017	C-c78ec411b5f3	UNKNOWN		UNKNOWN	僅片段「被語意膜投影」，語義與機制不足。
+BS-0018	C-4be1046707ed	PROVENANCE_ONLY		PROVENANCE_ONLY	TQAEP runtime 僅執行狀態 NOT_EXECUTED，非可重用機制。
+BS-0019	C-d1ea22e506e6	PROVENANCE_ONLY		PROVENANCE_ONLY	僅章節標題 MemoryProvider。
+BS-0020	C-0eaafd7a46e0	PROVENANCE_ONLY		PROVENANCE_ONLY	商業 runway/ruin 標籤，無可重用機制。
+BS-0021	C-8c963600648b	ADOPT		IOEL	回復/清理機制：明確帳號選擇重綁並清理 stale binding。
+BS-0022	C-797e570ca808	ADOPT		SPFR	界定 GENIE.md 為 SWOF GENIE 真實進化的公開投影，非真值來源。
+BS-0023	C-203032c40ece	PROVENANCE_ONLY		PROVENANCE_ONLY	僅章節標題 ExternalContentProjection。
+BS-0024	C-4f436ce61d5d	MERGE	BS-0094	KERNEL	Automatic self-promotion 與 No auto-promotion 同義，併入較完整規則列。
+BS-0025	C-902edcf1f859	ADOPT		PAVE	release/readback 以 manifest、checksum、readback 驗證，失敗為 checksum mismatch。
+BS-0026	C-6d9809ad5938	PROVENANCE_ONLY		PROVENANCE_ONLY	碳信用垂直領域狀態聲明，無核心機制。
+BS-0027	C-80d25909d228	ADOPT		KERNEL	界定 ECP/TQAEP 為唯一正式施工與資格體系。
+BS-0028	C-ce7f30b120fc	PROVENANCE_ONLY		PROVENANCE_ONLY	TQAEP 測試 campaign 名稱，非設計概念。
+BS-0029	C-82e390e0734e	ADOPT		PAVE	Release/production 對 recommendation only 為 forbidden，授權 H3 Release Authority 可 DENY。
+BS-0030	C-049508480736	ADOPT		PAVE	Cancel Task 為取消提案，依 local lease ownership/policy 處理。
+BS-0031	C-b71ee70571c6	ADOPT		CAME	Memory Stack v2.0 定義 working/episodic/semantic memory、budget、lifecycle、retrieval boundary 與驗收。
+BS-0032	C-de1a6acc5716	ADOPT		PAVE	Delegation Grant 具 scope、nonce、expiry、revocation、least privilege，且不等同支付或法律 mandate。
+BS-0033	C-0e91e2c2d5b1	PROVENANCE_ONLY		PROVENANCE_ONLY	TCU Carbon Account 屬碳費/碳權垂直領域。
+BS-0034	C-10b0246d6aa0	ADOPT		PAVE	Publisher/Release Authority 僅能在 applicable gates 與 tokens 後發佈。
+BS-0035	C-8e8302e0337c	ADOPT		CROSS_CUTTING	Memory Poisoning 控制：以 provenance、ACL、候選升格限制正式狀態污染。
+BS-0036	C-3c19e76bc7ea	ADOPT		PAVE	Release reducer 為 Fabric deterministic service，不由任何 Agent Team 擁有。
+BS-0037	C-cd06631625a4	PROVENANCE_ONLY		PROVENANCE_ONLY	僅章節標題 Requalification Trigger。
+BS-0038	C-953b69fe7ec8	ADOPT		CAME	Capability Manifest 宣告允許 tool capabilities、必要 approvals 與 fallback。
+BS-0039	C-864d452ae565	UNKNOWN		UNKNOWN	Memory Capsule 僅列來源與 schema 引用，缺本體機制說明。
+BS-0040	C-2a37d98c12c4	ADOPT		KERNEL	Operational Qualification 對應 TQAEP Campaign B 之操作資格驗證。
+BS-0041	C-b0e959a37637	PROVENANCE_ONLY		PROVENANCE_ONLY	Carbon Evidence 屬碳垂直領域階段材料。
+BS-0042	C-b2b296766432	PROVENANCE_ONLY		PROVENANCE_ONLY	投射成 artifact 之口號片段，無機制。
+BS-0043	C-39f0cd598714	MERGE	BS-0021	IOEL	Cleanup / recovery 為 Recovery / cleanup 之逆序同義變體。
+BS-0044	C-4ed7c3695229	UNKNOWN		UNKNOWN	行動契約僅列於元件清單，未說明定義或機制。
+BS-0045	C-92ced2443711	ADOPT		IOEL	Recovery Assertion 以再觀察與對帳確認狀態，不可確認之不可逆 effect 進入 HOLD/HumanGate。
+BS-0046	C-024ad086601e	ADOPT		LAFE	任務路由與狀態模型為 P0 Route Decision 元件。
+BS-0047	C-7a704d4f2f03	ADOPT		SPFR	投影帳本為 append-only 投影世代/新鮮度/失效紀錄，READ_ONLY 且可重建不可改寫歷史。
+BS-0048	C-4648d2b4cfda	ADOPT		CAME	persistent memory 以 scoped SQLite、Mem0 shadow、JSONL export/disconnect 管理。
+BS-0049	C-50b2c85049c4	PROVENANCE_ONLY		PROVENANCE_ONLY	僅章節標題 TQAEP Fixture / Testability。
+BS-0050	C-7353b9af51a8	ADOPT		KERNEL	Qualification Engineer 由 L2 OS Team 檢查 tool/provider 是否符合 contract/security/compliance。
+BS-0051	C-645c6527fbb1	PROVENANCE_ONLY		PROVENANCE_ONLY	僅章節標題 Projection lifecycle。
+BS-0052	C-fd38f5534b95	PROVENANCE_ONLY		PROVENANCE_ONLY	僅章節標題 Reference schema projection。
+BS-0053	C-8ac1a5b88544	ADOPT		IOEL	handoff_target 指定明示下一消費者，不產生隱含權限。
+BS-0054	C-0dd29cfabb0c	ADOPT		KERNEL	PROVIDER_UNKNOWN_EFFECT 時禁止 blind retry，須 re-observe/reconcile。
+BS-0055	C-a2b427de4f29	PROVENANCE_ONLY		PROVENANCE_ONLY	Same-workload qualification 僅章節標題與文件引用。
+BS-0056	C-00a0602589ef	ADOPT		GOVERNANCE	路由外移將非 owner scope 內容移交其他 owner，而非刪除。
+BS-0057	C-9f73fe34bccd	PROVENANCE_ONLY		PROVENANCE_ONLY	僅章節標題 Qualification contract。
+BS-0058	C-7541bff17603	PROVENANCE_ONLY		PROVENANCE_ONLY	General GPU Cell 為基礎設施資源分類，非核心設計機制。
+BS-0059	C-59d9bc7fe9da	PROVENANCE_ONLY		PROVENANCE_ONLY	Design checker 僅規格項編號，無機制。
+BS-0060	C-a362a23987cc	PROVENANCE_ONLY		PROVENANCE_ONLY	僅章節標題 Skill Manifest。
+BS-0061	C-ed328a615fb2	MERGE	BS-0001	SPFR	工程投影為 engineering projection 之中文同義變體。
+BS-0062	C-c63cdd67021d	MERGE	BS-0029	PAVE	Release / Production 與 Release/production 為大小寫/符號變體，併入具決策規則列。
+BS-0063	C-cf4e6c6509c2	ADOPT		KERNEL	QualificationState 枚舉 RESEARCH/CANDIDATE/QUALIFIED/REJECTED/QUARANTINED 作為技術評測狀態。
+BS-0064	C-399517a43885	PROVENANCE_ONLY		PROVENANCE_ONLY	TQAEP 重疊測試 fixture 名稱，非通用機制。
+BS-0065	C-b5261ec4fef0	PROVENANCE_ONLY		PROVENANCE_ONLY	僅標題/符號 CapabilityQualificationDecision，無定義。
+BS-0066	C-ed865951fbc2	PROVENANCE_ONLY		PROVENANCE_ONLY	Carbon KOL 屬碳垂直領域與娛樂入口材料。
+BS-0067	C-6910c3e8ad95	PROVENANCE_ONLY		PROVENANCE_ONLY	僅章節標題 Worker context compression。
+BS-0068	C-1110f2db23a7	ADOPT		PAVE	SUBJECT_LEASE/2 為版本化 lease 契約，綁 BP-01 policy/BP-03 execution 且具 owner remap 狀態。
+BS-0069	C-79ca473328e0	PROVENANCE_ONLY		PROVENANCE_ONLY	Release / Delivery 僅章節標題與 owner 片段。
+BS-0070	C-d9c9b0326033	PROVENANCE_ONLY		PROVENANCE_ONLY	ADOPT identity/provenance 僅 crossref 動作標記，非機制。
+BS-0071	C-b68b1edde2f3	PROVENANCE_ONLY		PROVENANCE_ONLY	Memory_Stack_v2.0_EEE 為文件章節保護/route-out 結構標記。
+BS-0072	C-8afa66724830	PROVENANCE_ONLY		PROVENANCE_ONLY	TQAEP NONTRIGGER 測試案例，非通用概念。
+BS-0073	C-cc4fd4049dbf	MERGE	BS-0027	KERNEL	MSC／ECP／TQAEP 與 ECP/TQAEP 同述唯一正式施工/資格體系，不另建平台。
+BS-0074	C-31c65ff99df9	ADOPT		SPFR	Projection Ledger Pool 累積 failure/patch/lineage，形成類協議記憶之投影帳本池。
+BS-0075	C-0cf7f8199c7d	ADOPT		SPFR	所有投影物件必須 schema 化之可重用不變量。
+BS-0076	C-3ef6cce2a4f2	PROVENANCE_ONLY		PROVENANCE_ONLY	僅章節標題 External Teacher Fleet。
+BS-0077	C-c0335d17773a	ADOPT		IOEL	Pre-Dev handoff 以 materialized local 狀態交付 exact inputs、IDs 與 blocked/selected stack，接收尚未驗收。
+BS-0078	C-09c83b4ae8d1	PROVENANCE_ONLY		PROVENANCE_ONLY	僅章節標題 Distribution Manifest。
+BS-0079	C-c78437119230	ADOPT		CROSS_CUTTING	安全協議由 Memory Projection、Evolution Ledger、Contribution Gate 組成。
+BS-0080	C-0fc83f8e34e7	PROVENANCE_ONLY		PROVENANCE_ONLY	TQAEP Skills Plugin 名稱為檔案/插件標題。
+BS-0081	C-ad80e95659f4	ADOPT		KERNEL	DomainStructureBinding 接收 DomainPack owner 輸入，經 DRAFT→CANDIDATE→QUALIFIED 生命週期。
+BS-0082	C-2c308b2e6020	ADOPT		IOEL	PRE_CONVERGING→HANDOFF_READY 需 ConvergenceContract、receiver、authority ceiling，重複 handoff 用同 digest/idempotency key。
+BS-0083	C-15034d607bbf	PROVENANCE_ONLY		PROVENANCE_ONLY	進化圈投影交換與帳本池之 TT 路由代理片段，非機制規格。
+BS-0084	C-9cbb1f9b09cd	PROVENANCE_ONLY		PROVENANCE_ONLY	Commercial Operations GENIE 為商業營收垂直材料。
+BS-0085	C-fca84d02fdaf	PROVENANCE_ONLY		PROVENANCE_ONLY	Change/Release 僅既有文件對接狀態，非機制。
+BS-0086	C-89bcb43a2fad	ADOPT		IOEL	S6 Handoff Accepted 定義 Evidence Pack 經真實 reviewer/finance/policy actor 接受進入下一階段。
+BS-0087	C-cc10564fb1c3	ADOPT		KERNEL	Qualification Planner 建立 build suite 並 promote candidate。
+BS-0088	C-462ffe48dce8	ADOPT		IOEL	retry/repair 以 finding/repair receipt 追蹤同角色新 run/gen/attempt，受影響下游需 requalify。
+BS-0089	C-66831b058e28	PROVENANCE_ONLY		PROVENANCE_ONLY	StateFlow 為 video/3D scene 垂直案例與外部模型討論。
+BS-0090	C-481436e6da85	ADOPT		IOEL	Kill Switch / Watchdog 為外部能力之停用/監控控制。
+BS-0091	C-bb875c3fd0c4	ADOPT		KERNEL	PromotionReducer 執行候選升格判定。
+BS-0092	C-5763156f2fe9	PROVENANCE_ONLY		PROVENANCE_ONLY	Camera / Previs Cell 屬影視製作垂直領域。
+BS-0093	C-982e54e3b118	PROVENANCE_ONLY		PROVENANCE_ONLY	Carbon × Token 屬碳/能耗垂直領域核算材料。
+BS-0094	C-8177c9fccdfa	ADOPT		KERNEL	No auto-promotion：compile/test/popularity 不得直接啟用 production。
+BS-0095	C-c386ee53fbf1	PROVENANCE_ONLY		PROVENANCE_ONLY	僅章節標題 Binding / invalidation law。
+BS-0096	C-c4072953fcd1	ADOPT		CROSS_CUTTING	Rights/Provenance 由 D07 權威，D08 僅消費 IF-006 且不得自我核准。
+BS-0097	C-8c91eb45dbcc	ADOPT		CAME	Candidate Memory 界定候選記憶允許異步處理。
+BS-0098	C-2887c15fe23d	PROVENANCE_ONLY		PROVENANCE_ONLY	Release/migration 僅文件引用，無機制。
+BS-0099	C-40bdfaf53277	MERGE	BS-0160	PROVENANCE_ONLY	SQLite／FTS5 為 SQLite FTS5 之符號變體，且屬外部工具。
+BS-0100	C-01cab84d1dbb	MERGE	BS-0160	PROVENANCE_ONLY	SQLite＋FTS5 為 SQLite FTS5 之符號變體，且屬外部工具。
+BS-0101	C-34c1443605b3	PROVENANCE_ONLY		PROVENANCE_ONLY	Memory_Stack_v2.0_AAA 為專案主軸/版本凍結聲明，非具體機制。
+BS-0102	C-d86b4d950f92	PROVENANCE_ONLY		PROVENANCE_ONLY	僅章節標題 FEDERATED_ENVELOPE/1 binding。
+BS-0103	C-23f2bc03829d	ADOPT		IOEL	handoff_id 定義 source、artifact version/hash、owner、consumer、schema、precondition 與 security constraints。
+BS-0104	C-549b847ac02d	PROVENANCE_ONLY		PROVENANCE_ONLY	TQAEP NONTRIGGER 測試案例，非通用概念。
+BS-0105	C-4b2062eed020	PROVENANCE_ONLY		PROVENANCE_ONLY	僅章節標題 Failure / Handoff。
+BS-0106	C-a302922e2b7c	PROVENANCE_ONLY		PROVENANCE_ONLY	僅章節標題 Neighborhood qualification。
+BS-0107	C-6aac53acf17a	MERGE	BS-0022	SPFR	GENIE.md = Merchant GENIE 與公開投影同述 GENIE.md 僅為 projection。
+BS-0108	C-305229723d0a	ADOPT		KERNEL	ProviderBinding 定義外部能力供應者接線。
+BS-0109	C-2c252e1685ba	ADOPT		IOEL	state schema/config 作為 migration/recovery evidence。
+BS-0110	C-a93db8b3c279	PROVENANCE_ONLY		PROVENANCE_ONLY	tqaep.schema.json 為檔名，非概念。
+BS-0111	C-3b16c8b28320	PROVENANCE_ONLY		PROVENANCE_ONLY	僅章節標題 Qualification fixtures。
+BS-0112	C-740bdb502363	ADOPT		CAME	Stale Memory：曾有效資訊在 rights/currentness 變更後仍可召回之失效風險。
+BS-0113	C-0bf66061a935	PROVENANCE_ONLY		PROVENANCE_ONLY	sidecars exist 為具體檔案大小檢查項，非通用概念。
+BS-0114	C-577c646910bc	UNKNOWN		UNKNOWN	僅 checker result 標籤，缺上下文與定義。
+BS-0115	C-85f74ef139eb	PROVENANCE_ONLY		PROVENANCE_ONLY	僅章節標題 Release Checklist。
+BS-0116	C-ebe0afb1b7eb	ADOPT		KERNEL	unknown_effect_fixture 以遺失/模糊收據誘導 unknown effect 之驗證案例。
+BS-0117	C-0def6e1abbc1	MERGE	BS-0094	KERNEL	Release／Promotion 不得自我宣稱，與 No auto-promotion 同義。
+BS-0118	C-4d164f772c59	ADOPT		IOEL	Retry / recovery 結合 FailureCard 與 RollbackWI。
+BS-0119	C-829ba524eb6e	ADOPT		GOVERNANCE	Drift/requalification 定義漂移後重資格化，需 runtime automation。
+BS-0120	C-ed82b9c7c3f8	PROVENANCE_ONLY		PROVENANCE_ONLY	僅章節標題 Graph projection。
+BS-0121	C-3c9583a61512	PROVENANCE_ONLY		PROVENANCE_ONLY	僅章節標題 Hub handoff。
+BS-0122	C-9c75927adf52	PROVENANCE_ONLY		PROVENANCE_ONLY	Regulated Secure Cell 為醫療/金融受限資料垂直分類。
+BS-0123	C-0db7ccbdd0bf	PROVENANCE_ONLY		PROVENANCE_ONLY	語義投影至 Model Domain 之敘述性句子，無機制。
+BS-0124	C-26d1118f5846	UNKNOWN		UNKNOWN	僅 Exercise 單詞，上下文不足。
+BS-0125	C-1865cea4a237	ADOPT		KERNEL	QualificationSubject 定義 technical assurance 下之 exact identity/version/hash/config/environment。
+BS-0126	C-7448c16eb003	ADOPT		SPFR	projection stale 需 invalidate/refresh，stale rights 不得授權，並重建投影。
+BS-0127	C-a7a2e6f2ed97	ADOPT		IOEL	Recovery Case 描述錯誤/漂移/過度宣稱之回復案例，經 TT/CR loop 追蹤。
+BS-0128	C-22126454b737	UNKNOWN		UNKNOWN	GENIE Cell 僅註記任務，缺定義。
+BS-0129	C-fcf8d35d1a7a	ADOPT		KERNEL	Promotion 為正式版本升格權威，透過 Git、簽章與原子切換。
+BS-0130	C-67b61f9c6a19	PROVENANCE_ONLY		PROVENANCE_ONLY	僅章節標題 Release gate reference。
+BS-0131	C-75f30c31ad75	PROVENANCE_ONLY		PROVENANCE_ONLY	Spec Kit projection 僅名稱，無機制且疑為外部工具投影。
+BS-0132	C-0ba0a4d9bbb0	PROVENANCE_ONLY		PROVENANCE_ONLY	OPS 能力缺口評估敘述，非通用設計機制。
+BS-0133	C-bd72c53ba2d8	ADOPT		PAVE	RELEASE_AUTHORIZED→SHADOW 定義遷移目標可 shadow、drift→HOLD、parity evidence 與停止條件。
+BS-0134	C-ffab172a33b2	PROVENANCE_ONLY		PROVENANCE_ONLY	World projection 僅 DOC-07 對照格，無機制。
+BS-0135	C-7b1c05e34298	ADOPT		SPFR	ProjectionContract 將 RAG/UI/cache/model context 限為 derived view，並落成 machine-checkable contract。
+BS-0136	C-f71cc7c2a80b	MERGE	BS-0163	PROVENANCE_ONLY	metadata-cover-card 為 Metadata / Cover Card 之錨點變體。
+BS-0137	C-89013bedc402	PROVENANCE_ONLY		PROVENANCE_ONLY	僅章節標題 Retry semantics。
+BS-0138	C-94e551e0781f	ADOPT		SPFR	ProceduralProjection 針對特定 repo/provider/harness 進行投影。
+BS-0139	C-4910882a425e	ADOPT		IOEL	Recovery Success 覆蓋崩潰及撤權恢復之成功條件。
+BS-0140	C-95f0a6bff3fa	PROVENANCE_ONLY		PROVENANCE_ONLY	僅章節標題 Source Manifest。
+BS-0141	C-d72c0fb3edda	PROVENANCE_ONLY		PROVENANCE_ONLY	Matt Skills releases 為外部 GitHub 上游供應來源。
+BS-0142	C-f2b496c14279	PROVENANCE_ONLY		PROVENANCE_ONLY	Scene interchange 使用 OpenUSD，屬 3D 工具/垂直材料。
+BS-0143	C-87b549170242	ADOPT		KERNEL	Retry/idempotency：以不可變版本引用安全重試，effect dispatch 不因 authority lookup retry 自動重做。
+BS-0144	C-42be987a2392	PROVENANCE_ONLY		PROVENANCE_ONLY	P2E Handoff 僅文件/章節引用數字，無機制。
+BS-0145	C-fe78973525eb	PROVENANCE_ONLY		PROVENANCE_ONLY	僅章節標題 Public Persona Projection。
+BS-0146	C-226bab97f0e8	PROVENANCE_ONLY		PROVENANCE_ONLY	Capability Promotion 僅 DOC-13 文件引用。
+BS-0147	C-b2d54b777b6c	PROVENANCE_ONLY		PROVENANCE_ONLY	S8 Formal Carbon Result 屬碳垂直領域，僅 Authority 可關閉。
+BS-0148	C-ea68ab4bb534	PROVENANCE_ONLY		PROVENANCE_ONLY	局部投影、Hydration、狀態版本、Provenance 關鍵詞清單，無機制。
+BS-0149	C-40df1ce49fa8	MERGE	BS-0054	KERNEL	UNKNOWN_EFFECT possible 與 no blind retry 同義，併入協定列。
+BS-0150	C-de03482bf6f7	ADOPT		IOEL	CROSS_SESSION_HANDOFF/2 為版本化跨 session handoff 命令介面，具 owner remap 狀態。
+BS-0151	C-5a9c763e65fa	ADOPT		PAVE	grants 來自 user/local authority，並以 scoped enforcement 落實。
+BS-0152	C-b4a33c172e2d	PROVENANCE_ONLY		PROVENANCE_ONLY	僅章節標題 Deterministic Merchant Logic。
+BS-0153	C-5ecdd6b4b30a	UNKNOWN		UNKNOWN	Risk / recovery 敘述截斷，僅見 pilot 背景而無完整概念。
+BS-0154	C-bc3fdc6b0d08	UNKNOWN		UNKNOWN	Global Governance Memory 僅標題，無定義或機制。
+BS-0155	C-66e40e3ea010	PROVENANCE_ONLY		PROVENANCE_ONLY	TetraCarbon Protocol 為碳垂直領域標題。
+BS-0156	C-ad20af250825	UNKNOWN		UNKNOWN	Provider qualification 僅清單詞，缺定義與判準。
+BS-0157	C-378d8e8cab1f	ADOPT		PAVE	Enterprise tenant policy 僅能收緊 base floor，tenant admin 不得取代外部正式 authority。
+BS-0158	C-82166fd9b941	PROVENANCE_ONLY		PROVENANCE_ONLY	僅章節標題 Downstream handoff。
+BS-0159	C-29c772a538c6	PROVENANCE_ONLY		PROVENANCE_ONLY	Ruff 與 Pyright 為外部工具名及版本。
+BS-0160	C-7dbe1979d8e8	PROVENANCE_ONLY		PROVENANCE_ONLY	SQLite FTS5 為外部工具名與採用評估，非核心設計機制。
+BS-0161	C-fee63d4f49de	PROVENANCE_ONLY		PROVENANCE_ONLY	僅章節標題 Projection Parity。
+BS-0162	C-8e13f2b92df0	PROVENANCE_ONLY		PROVENANCE_ONLY	Release/Migration OSTeam 為團隊/職能配置列，非機制。
+BS-0163	C-c5a0fa35f583	PROVENANCE_ONLY		PROVENANCE_ONLY	僅章節標題 Metadata / Cover Card。
+BS-0164	C-a70834e219a1	ADOPT		IOEL	timeout/retry：30s sanitation，taint 時不得自動重試。
+BS-0165	C-1b7b6b7ce765	ADOPT		IOEL	Handoff Packet 保存 rollback 目標狀態，要求 receiver 確認並處理 packet supersession。
+BS-0166	C-7163d0eb0cec	PROVENANCE_ONLY		PROVENANCE_ONLY	僅章節標題 Registry Projection。
+BS-0167	C-6fabe5a6e5a6	ADOPT		GOVERNANCE	audit sidecar 以 CSV 列保存 source_id、item_id、target_anchor、decision 以追溯覆蓋。
+BS-0168	C-402ee73d9e35	MERGE	BS-0054	KERNEL	UNKNOWN_EFFECT 禁止 blind retry 與 no blind retry 為同義不變量。
+BS-0169	C-5e61e3de87bd	PROVENANCE_ONLY		PROVENANCE_ONLY	MANIFEST.md 為檔名與封裝清單，非概念規格。
+BS-0170	C-5f378d42507f	PROVENANCE_ONLY		PROVENANCE_ONLY	僅章節標題 TQAEP-owned ladder。
+BS-0171	C-eeddaf1d5a02	PROVENANCE_ONLY		PROVENANCE_ONLY	overclaim 僅 P0 狀態/標記紀錄，非機制。
+BS-0172	C-6b41b991bd1c	PROVENANCE_ONLY		PROVENANCE_ONLY	A2A v1 與 AgentCard 為外部協定與標題。
+BS-0173	C-2889202294e8	PROVENANCE_ONLY		PROVENANCE_ONLY	Mesh Memory Protocol 僅趨勢提及，無機制。
+BS-0174	C-4917cd572cf7	PROVENANCE_ONLY		PROVENANCE_ONLY	僅章節標題 Post-release observation。
+BS-0175	C-91485f5884ba	ADOPT		LAFE	路由契約限制部分 AGENT_OS／AI_SYSTEM 工作不得直走普通 Build Route。
+BS-0176	C-d576615bad0f	PROVENANCE_ONLY		PROVENANCE_ONLY	僅章節標題 Persistent binding rule。
+BS-0177	C-9efd9905214b	UNKNOWN		UNKNOWN	Weak evidence promotion 僅清單詞，缺規則內容。
+BS-0178	C-2dde60b608bd	PROVENANCE_ONLY		PROVENANCE_ONLY	手續費長尾路由為碳費/金流垂直業務敘述。
+BS-0179	C-13e6ca1309bf	UNKNOWN		UNKNOWN	Memory-Teleport Gate 僅引用索引，缺 gate 條件與機制。
+BS-0180	C-1b69906ddc1f	PROVENANCE_ONLY		PROVENANCE_ONLY	Carbon 屬 DomainProfile 垂直領域材料。
+BS-0181	C-b6eaef739fc8	ADOPT		PAVE	release.requested 為 BP-07/caller 發出之 RELEASE_DECISION input，需所有 gates exact SHA，否則 block。
+BS-0182	C-6d45ca38097f	PROVENANCE_ONLY		PROVENANCE_ONLY	僅章節標題 Delivery / Assurance Handoff。
+BS-0183	C-2783978a6816	ADOPT		CROSS_CUTTING	Shared/Fleet 跨 tenant/fleet 共享須 consent、去識別、policy 與嚴格 retention。
+BS-0184	C-91694306644e	PROVENANCE_ONLY		PROVENANCE_ONLY	僅章節標題 Authority Token / Grant。
+BS-0185	C-a0c8c9d08448	MERGE	BS-0195	SPFR	Reputation projection 與 ReputationProjection 為空格/大小寫變體。
+BS-0186	C-ed5569d5b96c	PROVENANCE_ONLY		PROVENANCE_ONLY	Carbon Evidence NFT 與可信度封條屬碳垂直領域。
+BS-0187	C-9ef6324d4878	PROVENANCE_ONLY		PROVENANCE_ONLY	僅 FAIL — semantic overcompression 判定片語。
+BS-0188	C-744c241a90a2	ADOPT		CAME	Settlement Reference 為鏈上/支付/agent 流程引用之 receipt metadata，不執行支付或 custody。
+BS-0189	C-30d97500a921	UNKNOWN		UNKNOWN	進化圈投影回流僅片段句，缺定義。
+BS-0190	C-485ed65e7387	PROVENANCE_ONLY		PROVENANCE_ONLY	僅章節標題 Release Gates。
+BS-0191	C-b44f0715d138	ADOPT		CAME	memory_type 定義 write_condition、retention、delete_rule、review 之記憶生命週期欄位。
+BS-0192	C-a75e60ba0a6a	PROVENANCE_ONLY		PROVENANCE_ONLY	local requalification contract 僅標籤，無條款內容。
+BS-0193	C-a21c3dec8dbf	ADOPT		CAME	Memory Object 為帶 schema 與 lifecycle metadata 之治理單元，不是裸文本。
+BS-0194	C-408708db84bd	PROVENANCE_ONLY		PROVENANCE_ONLY	Capability Relation Projection 僅標籤，無機制。
+BS-0195	C-64bf9357bda1	ADOPT		SPFR	ReputationProjection 投影過去表現，作為能力/聲譽查詢視圖。
+BS-0196	C-5e5152e998fe	PROVENANCE_ONLY		PROVENANCE_ONLY	僅章節標題 FABRIC_SKILL_BINDING/1。
+BS-0197	C-21dc0179f718	PROVENANCE_ONLY		PROVENANCE_ONLY	build/release 指向 GitHub Actions 外部工具與採用決定。
+BS-0198	C-a65f7ba0ad20	PROVENANCE_ONLY		PROVENANCE_ONLY	Layout / World Cell 屬 3D 場景與灰盒製作垂直領域。
+BS-0199	C-65dfc239ef14	UNKNOWN		UNKNOWN	PluginManifest 僅清單詞，缺內容與機制。
+BS-0200	C-dc6c43d99ab0	ADOPT		IOEL	Re-entry/Resume 僅從 CP0 至 CP3 檢查點重入，且要求 source hash、TaskSpec version、permission profile 與 prior evidence 仍有效。

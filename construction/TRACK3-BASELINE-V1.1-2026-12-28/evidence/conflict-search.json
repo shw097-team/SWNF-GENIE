@@ -1,0 +1,1971 @@
+{
+  "schema": "SWNF-T3-V11-CONFLICT-SEARCH/1",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "method": {
+    "topic_queries": 10,
+    "cross_namespace_normalized_name_scan": {
+      "groups_scanned": 164851,
+      "candidate_groups": 2765,
+      "examples_reviewed": 30
+    },
+    "time_order_proxy": "source_date_hint in filenames + primary_item_id ordering; not proof of complete temporal closure",
+    "not_exhaustive_statement": "不宣稱找全；只宣稱已跑列明方法與候選清單並逐項裁決。"
+  },
+  "topic_query_results": {
+    "quota_percentage": {
+      "pattern": "(配額|百分比|週池|55%|20%|30%|量測額度|放鬆階梯|預算\\s*\\+)",
+      "matches": 131,
+      "namespaces": {
+        "SWNF": 95,
+        "SWOF-GENIE": 18,
+        "SWOF-PLAN": 4,
+        "SWOF-TECH": 7,
+        "SWOF-TCA": 4,
+        "SWOF-ASCE": 1,
+        "BASELINE-ADJUDICATION": 2
+      },
+      "top_matches": [
+        {
+          "concept_id": "C-d575d2f1e6cf",
+          "name": "百分比服務費與多方共贏飛輪",
+          "namespace": "SWNF",
+          "disposition": "PROVENANCE_ONLY",
+          "locator": "L0-000367:29439"
+        },
+        {
+          "concept_id": "C-cd7c731254eb",
+          "name": "Evolution / dissent trail",
+          "namespace": "SWOF-TCA",
+          "disposition": "PROVENANCE_ONLY",
+          "locator": "L0-006867:109"
+        },
+        {
+          "concept_id": "C-7b49eaeda026",
+          "name": "審計維度",
+          "namespace": "SWNF",
+          "disposition": "PROVENANCE_ONLY",
+          "locator": "L0-001816:358"
+        },
+        {
+          "concept_id": "C-02bed3209c6f",
+          "name": "百分比純利潤結構",
+          "namespace": "SWNF",
+          "disposition": "PROVENANCE_ONLY",
+          "locator": "L0-001816:870"
+        },
+        {
+          "concept_id": "C-5df00ef5e148",
+          "name": "去金融化",
+          "namespace": "SWNF",
+          "disposition": "PROVENANCE_ONLY",
+          "locator": "L0-000378:7624"
+        },
+        {
+          "concept_id": "C-d12949baeee1",
+          "name": "收據與狀態證明資料模型",
+          "namespace": "SWOF-TCA",
+          "disposition": "PROVENANCE_ONLY",
+          "locator": "L0-006867:277"
+        },
+        {
+          "concept_id": "C-e8842b913d67",
+          "name": "不是市場統計或收入預測",
+          "namespace": "SWNF",
+          "disposition": "PROVENANCE_ONLY",
+          "locator": "L0-000354:15812"
+        },
+        {
+          "concept_id": "C-15d27704e57c",
+          "name": "Cost / Accepted Second",
+          "namespace": "SWNF",
+          "disposition": "PROVENANCE_ONLY",
+          "locator": "L0-000387:15475"
+        }
+      ]
+    },
+    "elapsed_limit": {
+      "pattern": "(elapsed|時程上限|超限降級|7 天|14 天)",
+      "matches": 16,
+      "namespaces": {
+        "SWOF-PLAN": 5,
+        "SWOF-TECH": 3,
+        "SWNF": 4,
+        "SWOF-GENIE": 4
+      },
+      "top_matches": [
+        {
+          "concept_id": "C-91973f9632d5",
+          "name": "Independent failure / detection",
+          "namespace": "SWOF-TECH",
+          "disposition": "PROVENANCE_ONLY",
+          "locator": "L0-006232:1168"
+        },
+        {
+          "concept_id": "C-0571f4c4a44e",
+          "name": "progress_evidence",
+          "namespace": "SWOF-PLAN",
+          "disposition": "PROVENANCE_ONLY",
+          "locator": "L0-007174:644"
+        },
+        {
+          "concept_id": "C-bb1ce93acf9a",
+          "name": "incident_MTTR",
+          "namespace": "SWOF-PLAN",
+          "disposition": "PROVENANCE_ONLY",
+          "locator": "L0-007159:788"
+        },
+        {
+          "concept_id": "C-5a9140b4b10a",
+          "name": "Anti-Regression Canonical Repair",
+          "namespace": "SWNF",
+          "disposition": "PROVENANCE_ONLY",
+          "locator": "L0-000370:4959"
+        },
+        {
+          "concept_id": "C-620e18936cc3",
+          "name": "所以第三彈最好只讓「Jensen 梗」活 3–7 天",
+          "namespace": "SWNF",
+          "disposition": "PROVENANCE_ONLY",
+          "locator": "L0-000369:18670"
+        },
+        {
+          "concept_id": "C-b725c9fcc2a0",
+          "name": "重構版",
+          "namespace": "SWNF",
+          "disposition": "PROVENANCE_ONLY",
+          "locator": "L0-000369:21498"
+        },
+        {
+          "concept_id": "C-5daf6b9d3802",
+          "name": "revalidation_lead_time",
+          "namespace": "SWOF-PLAN",
+          "disposition": "PROVENANCE_ONLY",
+          "locator": "L0-007159:1639"
+        },
+        {
+          "concept_id": "C-fb48453eef09",
+          "name": "revocation_propagation",
+          "namespace": "SWOF-PLAN",
+          "disposition": "PROVENANCE_ONLY",
+          "locator": "L0-007159:1210"
+        }
+      ]
+    },
+    "stage_acceptance": {
+      "pattern": "(逐段授權|E0.*E4|各一次 Owner|停等 Owner|Owner 接受一次)",
+      "matches": 11,
+      "namespaces": {
+        "SWOF-TCA": 5,
+        "SWOF-GENIE": 3,
+        "SWNF": 3
+      },
+      "top_matches": [
+        {
+          "concept_id": "C-d074ba31e040",
+          "name": "Producer / owner",
+          "namespace": "SWOF-GENIE",
+          "disposition": "PROVENANCE_ONLY",
+          "locator": "L0-003066:3347"
+        },
+        {
+          "concept_id": "C-4a548c939170",
+          "name": "Canonical Baseline",
+          "namespace": "SWNF",
+          "disposition": "PROVENANCE_ONLY",
+          "locator": "L0-000359:10872"
+        },
+        {
+          "concept_id": "C-022818a6339c",
+          "name": "Biomechanics unavailable",
+          "namespace": "SWNF",
+          "disposition": "PROVENANCE_ONLY",
+          "locator": "L0-000388:6744"
+        },
+        {
+          "concept_id": "C-16ee63bcdd9a",
+          "name": "Embodiment ladder",
+          "namespace": "SWNF",
+          "disposition": "PROVENANCE_ONLY",
+          "locator": "L0-000388:6638"
+        },
+        {
+          "concept_id": "C-45765007d507",
+          "name": "workflow及接口",
+          "namespace": "SWOF-GENIE",
+          "disposition": "PROVENANCE_ONLY",
+          "locator": "L0-003066:3285"
+        },
+        {
+          "concept_id": "C-59d45b19f0ce",
+          "name": "evidence_tier",
+          "namespace": "SWOF-TCA",
+          "disposition": "PROVENANCE_ONLY",
+          "locator": "L0-006858:1770"
+        },
+        {
+          "concept_id": "C-d16b46be4103",
+          "name": "physical-pack/README.md",
+          "namespace": "SWOF-GENIE",
+          "disposition": "PROVENANCE_ONLY",
+          "locator": "L0-005163:38"
+        },
+        {
+          "concept_id": "C-bc394925be49",
+          "name": "Evidence Tier Constitution",
+          "namespace": "SWOF-TCA",
+          "disposition": "PROVENANCE_ONLY",
+          "locator": "L0-006859:1052"
+        }
+      ]
+    },
+    "review_round": {
+      "pattern": "(修補.{0,6}3\\s*輪|審查輪次|review.{0,12}round|輪次上限)",
+      "matches": 2,
+      "namespaces": {
+        "SWOF-GENIE": 1,
+        "BASELINE-ADJUDICATION": 1
+      },
+      "top_matches": [
+        {
+          "concept_id": "C-0eb6155d9995",
+          "name": "grounding reviewer",
+          "namespace": "SWOF-GENIE",
+          "disposition": "PROVENANCE_ONLY",
+          "locator": "L0-003089:8906"
+        },
+        {
+          "concept_id": "C-99dfb5f013df",
+          "name": "輪次上限",
+          "namespace": "BASELINE-ADJUDICATION",
+          "disposition": "SUPERSEDED_BY",
+          "locator": "PACK39/40:0"
+        }
+      ]
+    },
+    "source_readonly_mode": {
+      "pattern": "(唯讀.{0,12}(雜湊|ACL)|雜湊紀律|唯讀權限|source_mutated)",
+      "matches": 0,
+      "namespaces": {},
+      "top_matches": []
+    },
+    "policy_engine": {
+      "pattern": "(Cedar|OPA|CEL)",
+      "matches": 1198,
+      "namespaces": {
+        "SWOF-TECH": 184,
+        "SWOF-PLAN": 170,
+        "SWOF-TCA": 79,
+        "SWNF": 499,
+        "SWOF-GENIE": 191,
+        "SWOF-ASCE": 73,
+        "BASELINE-ADJUDICATION": 2
+      },
+      "top_matches": [
+        {
+          "concept_id": "C-a6476824971f",
+          "name": "PEP",
+          "namespace": "SWNF",
+          "disposition": "ADOPT_UPGRADED",
+          "locator": "L0-000275:3111"
+        },
+        {
+          "concept_id": "C-157812b40c3e",
+          "name": "PDP",
+          "namespace": "SWNF",
+          "disposition": "ADOPT_UPGRADED",
+          "locator": "L0-000275:3098"
+        },
+        {
+          "concept_id": "C-a74f8e9205f3",
+          "name": "Fail conditions",
+          "namespace": "SWOF-TECH",
+          "disposition": "PROVENANCE_ONLY",
+          "locator": "L0-006806:11038"
+        },
+        {
+          "concept_id": "C-14655489fa6a",
+          "name": "selection_id",
+          "namespace": "SWOF-TECH",
+          "disposition": "PROVENANCE_ONLY",
+          "locator": "L0-006215:886"
+        },
+        {
+          "concept_id": "C-2dffd37fb438",
+          "name": "OPA/Rego",
+          "namespace": "SWNF",
+          "disposition": "PROVENANCE_ONLY",
+          "locator": "L0-000275:3097"
+        },
+        {
+          "concept_id": "C-347ed866996b",
+          "name": "Traceability",
+          "namespace": "SWNF",
+          "disposition": "PROVENANCE_ONLY",
+          "locator": "L0-000354:22219"
+        },
+        {
+          "concept_id": "C-9982aa2e7772",
+          "name": "Cedar",
+          "namespace": "SWNF",
+          "disposition": "SUPERSEDED_BY",
+          "locator": "L0-000275:2278"
+        },
+        {
+          "concept_id": "C-9c611cb3dd5b",
+          "name": "Cancel",
+          "namespace": "SWNF",
+          "disposition": "ADOPT_UPGRADED",
+          "locator": "L0-000365:6778"
+        }
+      ]
+    },
+    "memory_engine": {
+      "pattern": "(Hindsight|FTS5|CAME)",
+      "matches": 220,
+      "namespaces": {
+        "SWNF": 175,
+        "SWOF-TECH": 22,
+        "SWOF-PLAN": 11,
+        "SWOF-GENIE": 8,
+        "SWOF-TCA": 2,
+        "BASELINE-ADJUDICATION": 2
+      },
+      "top_matches": [
+        {
+          "concept_id": "C-2aaa54c41889",
+          "name": "FTS5",
+          "namespace": "SWNF",
+          "disposition": "CONFLICT_RESOLVED",
+          "locator": "L0-000275:542"
+        },
+        {
+          "concept_id": "C-0b42d9f8cc7c",
+          "name": "不以模型",
+          "namespace": "SWNF",
+          "disposition": "PROVENANCE_ONLY",
+          "locator": "L0-000309:360"
+        },
+        {
+          "concept_id": "C-3717675bbf4e",
+          "name": "Hindsight",
+          "namespace": "SWNF",
+          "disposition": "SUPERSEDED_BY",
+          "locator": "L0-000310:6702"
+        },
+        {
+          "concept_id": "C-40bdfaf53277",
+          "name": "SQLite／FTS5",
+          "namespace": "SWNF",
+          "disposition": "ADOPT_UPGRADED",
+          "locator": "L0-000275:1222"
+        },
+        {
+          "concept_id": "C-66831b058e28",
+          "name": "StateFlow",
+          "namespace": "SWNF",
+          "disposition": "ADOPT_UPGRADED",
+          "locator": "L0-000387:15026"
+        },
+        {
+          "concept_id": "C-e35f9db9bdf3",
+          "name": "specialists",
+          "namespace": "SWNF",
+          "disposition": "PROVENANCE_ONLY",
+          "locator": "L0-000388:6517"
+        },
+        {
+          "concept_id": "C-f35c9f89b7a6",
+          "name": "不得以模型",
+          "namespace": "SWNF",
+          "disposition": "PROVENANCE_ONLY",
+          "locator": "L0-000295:29"
+        },
+        {
+          "concept_id": "C-7dbe1979d8e8",
+          "name": "SQLite FTS5",
+          "namespace": "SWNF",
+          "disposition": "ADOPT_UPGRADED",
+          "locator": "L0-000359:11330"
+        }
+      ]
+    },
+    "topology_budget": {
+      "pattern": "(拓撲編譯|常駐編制|常駐部件)",
+      "matches": 4,
+      "namespaces": {
+        "SWNF": 1,
+        "BASELINE-ADJUDICATION": 3
+      },
+      "top_matches": [
+        {
+          "concept_id": "C-e0cfd66dd540",
+          "name": "拓撲編譯成少量契約",
+          "namespace": "SWNF",
+          "disposition": "PROVENANCE_ONLY",
+          "locator": "L0-001117:402"
+        },
+        {
+          "concept_id": "C-1de71866ac49",
+          "name": "拓撲編譯器",
+          "namespace": "BASELINE-ADJUDICATION",
+          "disposition": "SUPERSEDED_BY",
+          "locator": "PACK39/40:0"
+        },
+        {
+          "concept_id": "C-6501e8e8ebb4",
+          "name": "拓撲編譯",
+          "namespace": "BASELINE-ADJUDICATION",
+          "disposition": "SUPERSEDED_BY",
+          "locator": "PACK39/40:0"
+        },
+        {
+          "concept_id": "C-ffbff6e195e4",
+          "name": "常駐編制",
+          "namespace": "BASELINE-ADJUDICATION",
+          "disposition": "CONFLICT_RESOLVED",
+          "locator": "PACK39/40:0"
+        }
+      ]
+    },
+    "freeze_object": {
+      "pattern": "(錨點五件凍結|源礦封存|凍結設計基線)",
+      "matches": 3,
+      "namespaces": {
+        "BASELINE-ADJUDICATION": 3
+      },
+      "top_matches": [
+        {
+          "concept_id": "C-02c4a1dec3ab",
+          "name": "源礦封存",
+          "namespace": "BASELINE-ADJUDICATION",
+          "disposition": "CONFLICT_RESOLVED",
+          "locator": "PACK39/40:0"
+        },
+        {
+          "concept_id": "C-82d252e24086",
+          "name": "凍結設計基線",
+          "namespace": "BASELINE-ADJUDICATION",
+          "disposition": "CONFLICT_RESOLVED",
+          "locator": "PACK39/40:0"
+        },
+        {
+          "concept_id": "C-c08c6276e74e",
+          "name": "錨點五件凍結",
+          "namespace": "BASELINE-ADJUDICATION",
+          "disposition": "SUPERSEDED_BY",
+          "locator": "PACK39/40:0"
+        }
+      ]
+    },
+    "single_ledger": {
+      "pattern": "(雙收據帳|第二權威根|單一收據帳)",
+      "matches": 4,
+      "namespaces": {
+        "SWOF-PLAN": 1,
+        "BASELINE-ADJUDICATION": 3
+      },
+      "top_matches": [
+        {
+          "concept_id": "C-d23f24216a35",
+          "name": "tenant/global truth 混淆",
+          "namespace": "SWOF-PLAN",
+          "disposition": "PROVENANCE_ONLY",
+          "locator": "L0-007159:147"
+        },
+        {
+          "concept_id": "C-85f22068d3aa",
+          "name": "單一收據帳",
+          "namespace": "BASELINE-ADJUDICATION",
+          "disposition": "CONFLICT_RESOLVED",
+          "locator": "PACK39/40:0"
+        },
+        {
+          "concept_id": "C-cfa584f1f754",
+          "name": "雙收據帳",
+          "namespace": "BASELINE-ADJUDICATION",
+          "disposition": "SUPERSEDED_BY",
+          "locator": "PACK39/40:0"
+        },
+        {
+          "concept_id": "C-f1d35354adbd",
+          "name": "第二權威根",
+          "namespace": "BASELINE-ADJUDICATION",
+          "disposition": "SUPERSEDED_BY",
+          "locator": "PACK39/40:0"
+        }
+      ]
+    }
+  },
+  "cross_namespace_candidates": [
+    {
+      "normalized_name": "Schema / version",
+      "namespace_count": 5,
+      "record_count": 5,
+      "examples": [
+        {
+          "concept_id": "C-f6ddcabb64ea",
+          "namespace": "SWOF-TECH",
+          "disposition": "ADOPT_UPGRADED",
+          "definition": "| Schema / Version | `qualification_subject_schema_version`；schema change 不得 silent reinterpret old records。 |",
+          "locator": "L0-006223:1025"
+        },
+        {
+          "concept_id": "C-c74e8c4e2fe4",
+          "namespace": "SWOF-TCA",
+          "disposition": "ADOPT_UPGRADED",
+          "definition": "- **schema version:** producer artifact revision + TermFreeze major/minor + RequirementBinding version",
+          "locator": "L0-006864:1167"
+        },
+        {
+          "concept_id": "C-483d2100de28",
+          "namespace": "SWNF",
+          "disposition": "PROVENANCE_ONLY",
+          "definition": "| `schema_version` | `integer` | YES | const=1 |",
+          "locator": "L0-000384:9020"
+        }
+      ],
+      "triage": "REVIEWED_COVERED_OR_FALSE_POSITIVE"
+    },
+    {
+      "normalized_name": "package readback",
+      "namespace_count": 4,
+      "record_count": 6,
+      "examples": [
+        {
+          "concept_id": "C-f71d7e67f2b9",
+          "namespace": "SWOF-GENIE",
+          "disposition": "PROVENANCE_ONLY",
+          "definition": "| Package readback | manifest + checksums + ZIP verify | readback_verify.md | release fail if mismatch |",
+          "locator": "L0-004918:286"
+        },
+        {
+          "concept_id": "C-c243656bcf97",
+          "namespace": "SWOF-GENIE",
+          "disposition": "PROVENANCE_ONLY",
+          "definition": "| package-readback | 23. Package / Manifest / Checksums / Readback |",
+          "locator": "L0-004933:69"
+        },
+        {
+          "concept_id": "C-ac3c9a3eeef0",
+          "namespace": "SWOF-TECH",
+          "disposition": "PROVENANCE_ONLY",
+          "definition": "|PackageReadback|Release Packaging/Readback Owner|artifact_path; artifact_version; byte_size; strict_utf8; ufffd_count; required_marker_results; detached_sha256; generation; readba",
+          "locator": "L0-006234:449"
+        }
+      ],
+      "triage": "REVIEWED_COVERED_OR_FALSE_POSITIVE"
+    },
+    {
+      "normalized_name": "version pin",
+      "namespace_count": 4,
+      "record_count": 5,
+      "examples": [
+        {
+          "concept_id": "C-8688313a344d",
+          "namespace": "SWOF-GENIE",
+          "disposition": "PROVENANCE_ONLY",
+          "definition": "| version pin | previous accepted pin | still available, licensed, secure, compatible | both pins + findings | SBB re-entry if prior pin unusable |",
+          "locator": "L0-003067:9236"
+        },
+        {
+          "concept_id": "C-d2b1ba1f3794",
+          "namespace": "SWNF",
+          "disposition": "PROVENANCE_ONLY",
+          "definition": "| Version／Pin | Windows App SDK `2.5.1` line／Aligned WinUI 3 |",
+          "locator": "L0-000386:3956"
+        },
+        {
+          "concept_id": "C-4491931e8848",
+          "namespace": "SWOF-PLAN",
+          "disposition": "PROVENANCE_ONLY",
+          "definition": "| Version / Pin | 3.53.4 / 2026-07-24 verified official |",
+          "locator": "L0-007103:275"
+        }
+      ],
+      "triage": "REVIEWED_COVERED_OR_FALSE_POSITIVE"
+    },
+    {
+      "normalized_name": "Workflow State",
+      "namespace_count": 4,
+      "record_count": 5,
+      "examples": [
+        {
+          "concept_id": "C-c3b8abd30874",
+          "namespace": "SWOF-TECH",
+          "disposition": "PROVENANCE_ONLY",
+          "definition": "| Workflow State | 某個 operation 的 machine transition | STAGED、VALIDATED、COMMITTED | workflow owner | 使用者語義記憶 |",
+          "locator": "L0-006729:181"
+        },
+        {
+          "concept_id": "C-41539dff4b46",
+          "namespace": "SWOF-TECH",
+          "disposition": "PROVENANCE_ONLY",
+          "definition": "- **Workflow/state：** SIGNAL_INGESTED→SUSPICION→HOLD→EVIDENCE_GATHERED→REVIEW→RECALCULATE/REJECT_SIGNAL/QUARANTINE→APPEAL→CLOSE。",
+          "locator": "L0-006734:989"
+        },
+        {
+          "concept_id": "C-2eb340d8a2d4",
+          "namespace": "SWNF",
+          "disposition": "PROVENANCE_ONLY",
+          "definition": "| Workflow / state | LangGraph | durable execution、stateful graph、human-in-the-loop、恢復能力。LangGraph 官方 repo 強調 durable execution、human-in-the-loop、agent state 可檢查與修改。([GitHub](https",
+          "locator": "L0-001129:5086"
+        }
+      ],
+      "triage": "REVIEWED_COVERED_OR_FALSE_POSITIVE"
+    },
+    {
+      "normalized_name": "acceptance/oracle",
+      "namespace_count": 4,
+      "record_count": 5,
+      "examples": [
+        {
+          "concept_id": "C-f663329b1fb1",
+          "namespace": "SWOF-GENIE",
+          "disposition": "PROVENANCE_ONLY",
+          "definition": "| acceptance/oracle | `REQUALIFICATION_REQUIRED` | no old PASS inheritance |",
+          "locator": "L0-003067:9192"
+        },
+        {
+          "concept_id": "C-7b67b708b986",
+          "namespace": "SWOF-TECH",
+          "disposition": "PROVENANCE_ONLY",
+          "definition": "### Acceptance Oracle",
+          "locator": "L0-006209:953"
+        },
+        {
+          "concept_id": "C-e8b64b5564b4",
+          "namespace": "SWOF-GENIE",
+          "disposition": "PROVENANCE_ONLY",
+          "definition": "#### 3.7 Acceptance / oracle",
+          "locator": "L0-003068:1271"
+        }
+      ],
+      "triage": "REVIEWED_COVERED_OR_FALSE_POSITIVE"
+    },
+    {
+      "normalized_name": "security-boundary",
+      "namespace_count": 4,
+      "record_count": 4,
+      "examples": [
+        {
+          "concept_id": "C-710aabc87eb4",
+          "namespace": "SWOF-TCA",
+          "disposition": "PROVENANCE_ONLY",
+          "definition": "| security-boundary | quarantine/redaction/webhook verification | security refs,not raw secrets | authenticity/egress/injection/secret controls | spoof/replay/injection/credential ",
+          "locator": "L0-006874:5297"
+        },
+        {
+          "concept_id": "C-09b7b5cc2e75",
+          "namespace": "SWNF",
+          "disposition": "PROVENANCE_ONLY",
+          "definition": "### Security boundary",
+          "locator": "L0-001270:85"
+        },
+        {
+          "concept_id": "C-dec41918d6fd",
+          "namespace": "SWOF-GENIE",
+          "disposition": "PROVENANCE_ONLY",
+          "definition": "| security_boundary | 涉及秘密、PII、外部動作、不可逆副作用時觸發 fail-closed/approval/route-out。 | 默認開放或把來源指令當權威。 |",
+          "locator": "L0-004980:226"
+        }
+      ],
+      "triage": "REVIEWED_COVERED_OR_FALSE_POSITIVE"
+    },
+    {
+      "normalized_name": "Lifecycle / state",
+      "namespace_count": 4,
+      "record_count": 4,
+      "examples": [
+        {
+          "concept_id": "C-489e6dd268f5",
+          "namespace": "SWOF-ASCE",
+          "disposition": "PROVENANCE_ONLY",
+          "definition": "- **Lifecycle / state**：INTAKE/CLARIFIED；owner edit only。",
+          "locator": "L0-006677:1810"
+        },
+        {
+          "concept_id": "C-d34af6b64912",
+          "namespace": "SWOF-GENIE",
+          "disposition": "PROVENANCE_ONLY",
+          "definition": "4. lifecycle/state；",
+          "locator": "L0-003081:2627"
+        },
+        {
+          "concept_id": "C-132e27190a65",
+          "namespace": "SWNF",
+          "disposition": "PROVENANCE_ONLY",
+          "definition": "| `lifecycle_state` | `enum` | YES | CANDIDATE|QUALIFIED|ENABLED|DISABLED|WITHDRAWN|EXPIRED|CONFLICT |",
+          "locator": "L0-000384:9119"
+        }
+      ],
+      "triage": "REVIEWED_COVERED_OR_FALSE_POSITIVE"
+    },
+    {
+      "normalized_name": "source-map",
+      "namespace_count": 4,
+      "record_count": 4,
+      "examples": [
+        {
+          "concept_id": "C-566ad0212d28",
+          "namespace": "SWOF-GENIE",
+          "disposition": "PROVENANCE_ONLY",
+          "definition": "|source-map|in/out|source_to_anchor_map.csv|本章採納內容必須可被 source_to_anchor row 指回。|",
+          "locator": "L0-004993:297"
+        },
+        {
+          "concept_id": "C-e96a5f54ae9f",
+          "namespace": "SWNF",
+          "disposition": "PROVENANCE_ONLY",
+          "definition": "| **Source Map** | `source-map.yaml` | 任何知識都能追到 evidence |",
+          "locator": "L0-001251:212"
+        },
+        {
+          "concept_id": "C-700188275220",
+          "namespace": "SWOF-TECH",
+          "disposition": "PROVENANCE_ONLY",
+          "definition": "## EEE-10｜SourceMap",
+          "locator": "L0-006728:71"
+        }
+      ],
+      "triage": "REVIEWED_COVERED_OR_FALSE_POSITIVE"
+    },
+    {
+      "normalized_name": "Security / Policy",
+      "namespace_count": 3,
+      "record_count": 5,
+      "examples": [
+        {
+          "concept_id": "C-731f365143c9",
+          "namespace": "SWOF-TECH",
+          "disposition": "PROVENANCE_ONLY",
+          "definition": "| Security / Policy | outbound | DOC-05 / DOC-11 | 高風險 tool、handoff、secret、prompt injection 必須交由 security/policy gate。 |",
+          "locator": "L0-006786:277"
+        },
+        {
+          "concept_id": "C-fb165fed3224",
+          "namespace": "SWOF-TECH",
+          "disposition": "PROVENANCE_ONLY",
+          "definition": "| security_policy | PRESENT |",
+          "locator": "L0-006753:590"
+        },
+        {
+          "concept_id": "C-188005a1f95f",
+          "namespace": "SWNF",
+          "disposition": "PROVENANCE_ONLY",
+          "definition": "## security policy",
+          "locator": "L0-000379:26638"
+        }
+      ],
+      "triage": "REVIEWED_COVERED_OR_FALSE_POSITIVE"
+    },
+    {
+      "normalized_name": "audit_evidence",
+      "namespace_count": 3,
+      "record_count": 5,
+      "examples": [
+        {
+          "concept_id": "C-3712f17ea2e2",
+          "namespace": "SWOF-GENIE",
+          "disposition": "PROVENANCE_ONLY",
+          "definition": "| audit_evidence | bidirectional | source_to_anchor_map.csv / coverage_audit_board.csv | 每個 adopted item 可由 sidecar 回到真實 anchor。 |",
+          "locator": "L0-004975:308"
+        },
+        {
+          "concept_id": "C-8c1dc499b02f",
+          "namespace": "SWOF-TECH",
+          "disposition": "PROVENANCE_ONLY",
+          "definition": "# AUDIT / EVIDENCE｜DOC-06 r2 author-side post-patch closure",
+          "locator": "L0-006211:1894"
+        },
+        {
+          "concept_id": "C-f4574ade0e40",
+          "namespace": "SWNF",
+          "disposition": "PROVENANCE_ONLY",
+          "definition": "| Audit/Evidence | 可 replay 誰做了什麼 |",
+          "locator": "L0-000370:919"
+        }
+      ],
+      "triage": "REVIEWED_COVERED_OR_FALSE_POSITIVE"
+    },
+    {
+      "normalized_name": "BackupRestore",
+      "namespace_count": 3,
+      "record_count": 5,
+      "examples": [
+        {
+          "concept_id": "C-f4da14bcabce",
+          "namespace": "SWOF-GENIE",
+          "disposition": "PROVENANCE_ONLY",
+          "definition": "| BackupRestore | stateful/durable data | `BackupPlan`, `RestoreOracle`, `ResidueReadback` | EC-07/08/09; `run-state-projection`,`evidence-contract` | `OPS-COND-03` | no durable st",
+          "locator": "L0-005201:1617"
+        },
+        {
+          "concept_id": "C-ee49a92d2586",
+          "namespace": "SWOF-GENIE",
+          "disposition": "PROVENANCE_ONLY",
+          "definition": "| Backup restore | manifest omits revocation marker | REJECT/TEMP_CLOSED | OR-D02-010 | replay tombstone ledger before data availability |",
+          "locator": "L0-003069:3403"
+        },
+        {
+          "concept_id": "C-34d302baeb52",
+          "namespace": "SWOF-PLAN",
+          "disposition": "PROVENANCE_ONLY",
+          "definition": "|backup_restore|backup affected config/state before activation; restore and readback required|",
+          "locator": "L0-007175:3053"
+        }
+      ],
+      "triage": "REVIEWED_COVERED_OR_FALSE_POSITIVE"
+    },
+    {
+      "normalized_name": "Evidence gate",
+      "namespace_count": 3,
+      "record_count": 5,
+      "examples": [
+        {
+          "concept_id": "C-5f681733a3e5",
+          "namespace": "SWNF",
+          "disposition": "PROVENANCE_ONLY",
+          "definition": "### 10.5 Evidence gate",
+          "locator": "L0-001055:766"
+        },
+        {
+          "concept_id": "C-6efb63ebef8f",
+          "namespace": "SWOF-ASCE",
+          "disposition": "PROVENANCE_ONLY",
+          "definition": "| Evidence / Gate | outbound | CH-06 | 本章主張需交給 gate/ledger 驗收 |",
+          "locator": "L0-006642:254"
+        },
+        {
+          "concept_id": "C-b0e79c48a25e",
+          "namespace": "SWNF",
+          "disposition": "PROVENANCE_ONLY",
+          "definition": "| EvidenceGate | 中高 | 需來源鏈與驗收規則 |",
+          "locator": "L0-001487:1187"
+        }
+      ],
+      "triage": "REVIEWED_COVERED_OR_FALSE_POSITIVE"
+    },
+    {
+      "normalized_name": "Evidence / receipt",
+      "namespace_count": 3,
+      "record_count": 4,
+      "examples": [
+        {
+          "concept_id": "C-394b769b5f2d",
+          "namespace": "SWOF-TECH",
+          "disposition": "PROVENANCE_ONLY",
+          "definition": "- **Evidence / receipt:** `CommunityCreatedReceipt{unit_id,generation,owner_membership_ref,provider_binding_status,idempotency_key}`.",
+          "locator": "L0-006227:584"
+        },
+        {
+          "concept_id": "C-60ab4c463afe",
+          "namespace": "SWOF-ASCE",
+          "disposition": "PROVENANCE_ONLY",
+          "definition": "| `evidence_receipt` | provider/version/adapter/output provenance | required for promotion | missing→noncanonical result |",
+          "locator": "L0-006678:846"
+        },
+        {
+          "concept_id": "C-0ccf6cc945b5",
+          "namespace": "SWOF-TECH",
+          "disposition": "PROVENANCE_ONLY",
+          "definition": "6. evidence/receipt",
+          "locator": "L0-006221:855"
+        }
+      ],
+      "triage": "REVIEWED_COVERED_OR_FALSE_POSITIVE"
+    },
+    {
+      "normalized_name": "SchemaValidation",
+      "namespace_count": 3,
+      "record_count": 4,
+      "examples": [
+        {
+          "concept_id": "C-89d7e907fbe9",
+          "namespace": "SWOF-GENIE",
+          "disposition": "PROVENANCE_ONLY",
+          "definition": "| SchemaValidation | lawful record | schema-valid record | type/version/required field mismatch | no coercive retry | quarantine/reject | correlation only if valid |",
+          "locator": "L0-003072:2862"
+        },
+        {
+          "concept_id": "C-99e717661996",
+          "namespace": "SWOF-TECH",
+          "disposition": "PROVENANCE_ONLY",
+          "definition": "| schema_validation | 14 typed objects | required/type/enum/cross-field/security/time驗證 | mismatch→BLOCK_HANDOFF | valid/invalid fixtures | ValidatedObjectSet | ERR_SCHEMA_INCOMPAT",
+          "locator": "L0-006797:1043"
+        },
+        {
+          "concept_id": "C-26e2c5f20df5",
+          "namespace": "SWNF",
+          "disposition": "PROVENANCE_ONLY",
+          "definition": "### Schema validation",
+          "locator": "L0-000275:2346"
+        }
+      ],
+      "triage": "REVIEWED_COVERED_OR_FALSE_POSITIVE"
+    },
+    {
+      "normalized_name": "Evidence oracle",
+      "namespace_count": 3,
+      "record_count": 4,
+      "examples": [
+        {
+          "concept_id": "C-e7cff906d5fe",
+          "namespace": "SWOF-TECH",
+          "disposition": "PROVENANCE_ONLY",
+          "definition": "- **Evidence oracle**：ProjectionInvalidation/v1 + BUILD-D05-008 manifest + pointer update receipt + IF-010 ACK",
+          "locator": "L0-006210:1218"
+        },
+        {
+          "concept_id": "C-130a6152d7ee",
+          "namespace": "SWOF-GENIE",
+          "disposition": "PROVENANCE_ONLY",
+          "definition": "7. **Evidence / oracle.** Readback proves exact object/generation/parents; object-specific SPEC/EEE must be able to falsify its unique invariant. Package/hash evidence cannot subst",
+          "locator": "L0-007068:431"
+        },
+        {
+          "concept_id": "C-92f8eacc7de6",
+          "namespace": "SWNF",
+          "disposition": "PROVENANCE_ONLY",
+          "definition": "| `evidence_oracle` | first failing invariant |",
+          "locator": "L0-000360:8933"
+        }
+      ],
+      "triage": "REVIEWED_COVERED_OR_FALSE_POSITIVE"
+    },
+    {
+      "normalized_name": "UNKNOWN_EFFECT",
+      "namespace_count": 3,
+      "record_count": 4,
+      "examples": [
+        {
+          "concept_id": "C-57d495140033",
+          "namespace": "SWNF",
+          "disposition": "ADOPT_UPGRADED",
+          "definition": "## FR-01｜UNKNOWN_EFFECT",
+          "locator": "L0-000275:14699"
+        },
+        {
+          "concept_id": "C-268cb0496620",
+          "namespace": "SWNF",
+          "disposition": "PROVENANCE_ONLY",
+          "definition": "## Unknown effect",
+          "locator": "L0-000365:8305"
+        },
+        {
+          "concept_id": "C-60c5c8f62141",
+          "namespace": "SWOF-GENIE",
+          "disposition": "PROVENANCE_ONLY",
+          "definition": "#### WF-D13-11｜UnknownEffect",
+          "locator": "L0-007077:1131"
+        }
+      ],
+      "triage": "REVIEWED_COVERED_OR_FALSE_POSITIVE"
+    },
+    {
+      "normalized_name": "Rights / Provenance",
+      "namespace_count": 3,
+      "record_count": 4,
+      "examples": [
+        {
+          "concept_id": "C-c4072953fcd1",
+          "namespace": "SWOF-TECH",
+          "disposition": "ADOPT_UPGRADED",
+          "definition": "- **Rights / provenance**：D07 authoritative；D08 只消費 IF-006，不能自我核准。",
+          "locator": "L0-006588:1839"
+        },
+        {
+          "concept_id": "C-a3dfac11761d",
+          "namespace": "SWNF",
+          "disposition": "PROVENANCE_ONLY",
+          "definition": "| 模型/data/license rights | 不管 | **Rights/Provenance** |",
+          "locator": "L0-000389:7601"
+        },
+        {
+          "concept_id": "C-189bb6ea9b97",
+          "namespace": "SWNF",
+          "disposition": "PROVENANCE_ONLY",
+          "definition": "| Rights & Provenance | consent、license、revocation、signature |",
+          "locator": "L0-000369:5239"
+        }
+      ],
+      "triage": "REVIEWED_COVERED_OR_FALSE_POSITIVE"
+    },
+    {
+      "normalized_name": "Drift/requalification",
+      "namespace_count": 3,
+      "record_count": 4,
+      "examples": [
+        {
+          "concept_id": "C-829ba524eb6e",
+          "namespace": "SWNF",
+          "disposition": "ADOPT_UPGRADED",
+          "definition": "### WF-G｜Drift/Requalification",
+          "locator": "L0-000356:4872"
+        },
+        {
+          "concept_id": "C-546f63f326b1",
+          "namespace": "SWOF-ASCE",
+          "disposition": "PROVENANCE_ONLY",
+          "definition": "### EEE09-09｜Drift / Requalification",
+          "locator": "L0-006684:3407"
+        },
+        {
+          "concept_id": "C-d80be8da0053",
+          "namespace": "SWOF-TECH",
+          "disposition": "PROVENANCE_ONLY",
+          "definition": "## WF-D20-11｜Drift Requalification",
+          "locator": "L0-006600:937"
+        }
+      ],
+      "triage": "REVIEWED_COVERED_OR_FALSE_POSITIVE"
+    },
+    {
+      "normalized_name": "ai_learnable_summary",
+      "namespace_count": 3,
+      "record_count": 4,
+      "examples": [
+        {
+          "concept_id": "C-f667c22e8fe5",
+          "namespace": "SWOF-TECH",
+          "disposition": "PROVENANCE_ONLY",
+          "definition": "AI_learnable_summary: 尾部候選＋設定網格→穩定面→反轉即MODEL_UNSTABLE→EVTModelCard→縮小外推或rollback。",
+          "locator": "L0-006797:5114"
+        },
+        {
+          "concept_id": "C-ca5704b60f20",
+          "namespace": "SWOF-TCA",
+          "disposition": "PROVENANCE_ONLY",
+          "definition": "| ai-learnable-summary | ai-learnable-summary | registered anchor for body/sidecar traceability |",
+          "locator": "L0-006901:164"
+        },
+        {
+          "concept_id": "C-e9f55013ed82",
+          "namespace": "SWNF",
+          "disposition": "PROVENANCE_ONLY",
+          "definition": "### 12. AI-learnable Summary",
+          "locator": "L0-000357:27888"
+        }
+      ],
+      "triage": "REVIEWED_COVERED_OR_FALSE_POSITIVE"
+    },
+    {
+      "normalized_name": "Version/compatibility",
+      "namespace_count": 3,
+      "record_count": 4,
+      "examples": [
+        {
+          "concept_id": "C-c5be5c98efc6",
+          "namespace": "SWOF-PLAN",
+          "disposition": "PROVENANCE_ONLY",
+          "definition": "| Version/compatibility | credential/status profile version pinned; draft upgrade requires ChangePackage/qualification |",
+          "locator": "L0-007099:7159"
+        },
+        {
+          "concept_id": "C-5278c269ab9f",
+          "namespace": "SWOF-PLAN",
+          "disposition": "PROVENANCE_ONLY",
+          "definition": "| version_compatibility | object | Y | min/max supported | DOC-19 | release | N | explicit incompatibility | versioned |",
+          "locator": "L0-007156:610"
+        },
+        {
+          "concept_id": "C-6e9726f4072b",
+          "namespace": "SWNF",
+          "disposition": "PROVENANCE_ONLY",
+          "definition": "## CH-09.07｜Version / Compatibility",
+          "locator": "L0-000913:90"
+        }
+      ],
+      "triage": "REVIEWED_COVERED_OR_FALSE_POSITIVE"
+    },
+    {
+      "normalized_name": "Hermes Agent/Skills",
+      "namespace_count": 3,
+      "record_count": 4,
+      "examples": [
+        {
+          "concept_id": "C-998b369faad3",
+          "namespace": "SWOF-TECH",
+          "disposition": "PROVENANCE_ONLY",
+          "definition": "| Hermes Agent/Skills | SUPPORT candidate | `ADAPT_SELECTIVELY` | progressive disclosure可借；memory/skill auto-write不得取得 SWOF authority |",
+          "locator": "L0-007022:8786"
+        },
+        {
+          "concept_id": "C-4c1097a2eb0a",
+          "namespace": "SWOF-TECH",
+          "disposition": "PROVENANCE_ONLY",
+          "definition": "### 24.23｜Hermes Agent / Skills",
+          "locator": "L0-006723:1074"
+        },
+        {
+          "concept_id": "C-97f527845fd8",
+          "namespace": "SWOF-TCA",
+          "disposition": "PROVENANCE_ONLY",
+          "definition": "### TECH-D18-32｜Hermes Agent Skills",
+          "locator": "L0-006858:7868"
+        }
+      ],
+      "triage": "REVIEWED_COVERED_OR_FALSE_POSITIVE"
+    },
+    {
+      "normalized_name": "state-transitions",
+      "namespace_count": 3,
+      "record_count": 4,
+      "examples": [
+        {
+          "concept_id": "C-d7819ae025b7",
+          "namespace": "SWOF-GENIE",
+          "disposition": "PROVENANCE_ONLY",
+          "definition": "| `state-transitions` | state transitions | must carry exact source, owner, consumer, evidence and rollback |",
+          "locator": "L0-005167:2793"
+        },
+        {
+          "concept_id": "C-8a4e3e178175",
+          "namespace": "SWNF",
+          "disposition": "PROVENANCE_ONLY",
+          "definition": "#### 04.2 State transitions",
+          "locator": "L0-000378:20373"
+        },
+        {
+          "concept_id": "C-4ceb9d892fcc",
+          "namespace": "SWOF-TECH",
+          "disposition": "PROVENANCE_ONLY",
+          "definition": "- **State / transitions:** CREATE→CONFIGURE→ACTIVE↔SUSPENDED→EXPORT/RESTORE→ARCHIVE/CLOSE.",
+          "locator": "L0-006227:1301"
+        }
+      ],
+      "triage": "REVIEWED_COVERED_OR_FALSE_POSITIVE"
+    },
+    {
+      "normalized_name": "Agent-runtime",
+      "namespace_count": 3,
+      "record_count": 4,
+      "examples": [
+        {
+          "concept_id": "C-f4614fb2cd6f",
+          "namespace": "SWOF-GENIE",
+          "disposition": "PROVENANCE_ONLY",
+          "definition": "| Agent-runtime | 會用 OpenClaw / OpenCode / Codex / Kiro / MCP 的工程使用者 | 由 GENIE MAKER 導出 AGENTS.md / SKILL.md / POWER.md / task card | micro-agent source package / 可執行能力源文件 |",
+          "locator": "L0-004472:72"
+        },
+        {
+          "concept_id": "C-ef45a79306dd",
+          "namespace": "SWNF",
+          "disposition": "PROVENANCE_ONLY",
+          "definition": "| Agent Runtime | Hermes | DSH |",
+          "locator": "L0-000275:3917"
+        },
+        {
+          "concept_id": "C-4f88cfb6daf5",
+          "namespace": "SWOF-TCA",
+          "disposition": "PROVENANCE_ONLY",
+          "definition": "| Agent / Runtime | DOC-08 owner/R037 | R038/R039 | R057/R063/R087 | security/HumanGate | DOC-00 control-only |",
+          "locator": "L0-006858:5889"
+        }
+      ],
+      "triage": "REVIEWED_COVERED_OR_FALSE_POSITIVE"
+    },
+    {
+      "normalized_name": "model_provider",
+      "namespace_count": 3,
+      "record_count": 4,
+      "examples": [
+        {
+          "concept_id": "C-6604f07017b4",
+          "namespace": "SWOF-TCA",
+          "disposition": "PROVENANCE_ONLY",
+          "definition": "| `model_provider` | `commercial_open_core_saas` unless the item is an OSS runtime/library |",
+          "locator": "L0-006872:1072"
+        },
+        {
+          "concept_id": "C-46349e9e7a9f",
+          "namespace": "SWNF",
+          "disposition": "PROVENANCE_ONLY",
+          "definition": "## Model Provider",
+          "locator": "L0-000310:14148"
+        },
+        {
+          "concept_id": "C-18dfc23ebf5c",
+          "namespace": "SWOF-GENIE",
+          "disposition": "PROVENANCE_ONLY",
+          "definition": "| model/provider | provider-neutral task/checkpoint refs | provider-off/revoke credentials | sessions/files/config/secret refs | capability/performance delta explicit | same-worklo",
+          "locator": "L0-003075:9762"
+        }
+      ],
+      "triage": "REVIEWED_COVERED_OR_FALSE_POSITIVE"
+    },
+    {
+      "normalized_name": "rollback_receipt",
+      "namespace_count": 3,
+      "record_count": 4,
+      "examples": [
+        {
+          "concept_id": "C-932926c2bc68",
+          "namespace": "SWOF-GENIE",
+          "disposition": "PROVENANCE_ONLY",
+          "definition": "| rollback_receipt | failed invariant/affected set/prior state/restored state/unaffected evidence | AffectedRollbackOracle | ROLE-QA-001 bounded checker | rollback scope |",
+          "locator": "L0-003098:3440"
+        },
+        {
+          "concept_id": "C-2e88e09e8104",
+          "namespace": "SWOF-GENIE",
+          "disposition": "PROVENANCE_ONLY",
+          "definition": "### Rollback receipt",
+          "locator": "L0-003081:2478"
+        },
+        {
+          "concept_id": "C-e7bbc1f043bc",
+          "namespace": "SWOF-TECH",
+          "disposition": "PROVENANCE_ONLY",
+          "definition": "## SPEC-10｜RollbackReceipt",
+          "locator": "L0-006588:1330"
+        }
+      ],
+      "triage": "REVIEWED_COVERED_OR_FALSE_POSITIVE"
+    },
+    {
+      "normalized_name": "Route Decision",
+      "namespace_count": 3,
+      "record_count": 4,
+      "examples": [
+        {
+          "concept_id": "C-5bb1ba41b455",
+          "namespace": "SWNF",
+          "disposition": "PROVENANCE_ONLY",
+          "definition": "### 0.4 Route Decision",
+          "locator": "L0-001606:46"
+        },
+        {
+          "concept_id": "C-a2db2e30dc8d",
+          "namespace": "SWNF",
+          "disposition": "PROVENANCE_ONLY",
+          "definition": "|route-decision|Route Decision|Freeze route/stage/status|SRC-USER-TASK|",
+          "locator": "L0-001611:101"
+        },
+        {
+          "concept_id": "C-28fc798235a1",
+          "namespace": "SWOF-ASCE",
+          "disposition": "PROVENANCE_ONLY",
+          "definition": "### SPEC-RouteDecision｜RouteDecision",
+          "locator": "L0-006677:3471"
+        }
+      ],
+      "triage": "REVIEWED_COVERED_OR_FALSE_POSITIVE"
+    },
+    {
+      "normalized_name": "Source Inventory",
+      "namespace_count": 3,
+      "record_count": 4,
+      "examples": [
+        {
+          "concept_id": "C-b5c3fc10e286",
+          "namespace": "SWNF",
+          "disposition": "PROVENANCE_ONLY",
+          "definition": "# 1. Source Inventory｜本輪依據",
+          "locator": "L0-001055:1331"
+        },
+        {
+          "concept_id": "C-5f06d9352e9c",
+          "namespace": "SWOF-GENIE",
+          "disposition": "PROVENANCE_ONLY",
+          "definition": "## source_inventory",
+          "locator": "L0-004951:1586"
+        },
+        {
+          "concept_id": "C-df4f1635c5b6",
+          "namespace": "SWOF-TECH",
+          "disposition": "PROVENANCE_ONLY",
+          "definition": "### OBJ-D22-01｜SourceInventory",
+          "locator": "L0-006605:1360"
+        }
+      ],
+      "triage": "REVIEWED_COVERED_OR_FALSE_POSITIVE"
+    },
+    {
+      "normalized_name": "TT/CR",
+      "namespace_count": 3,
+      "record_count": 4,
+      "examples": [
+        {
+          "concept_id": "C-455e222ec961",
+          "namespace": "SWOF-GENIE",
+          "disposition": "PROVENANCE_ONLY",
+          "definition": "2. TT/CR",
+          "locator": "L0-003067:8892"
+        },
+        {
+          "concept_id": "C-9de98c1cc7f3",
+          "namespace": "SWNF",
+          "disposition": "PROVENANCE_ONLY",
+          "definition": "## HER-LEDGER-08｜TT / CR",
+          "locator": "L0-000373:18630"
+        },
+        {
+          "concept_id": "C-c395e4d66c70",
+          "namespace": "SWOF-PLAN",
+          "disposition": "PROVENANCE_ONLY",
+          "definition": "|tt_cr|BT-001～BT-014 as applicable; `F-S1-007` closed author-side by this overlay; any new semantic conflict opens named TT/CR.|",
+          "locator": "L0-007174:594"
+        }
+      ],
+      "triage": "REVIEWED_COVERED_OR_FALSE_POSITIVE"
+    },
+    {
+      "normalized_name": "Owner / route",
+      "namespace_count": 3,
+      "record_count": 4,
+      "examples": [
+        {
+          "concept_id": "C-498dbfb52453",
+          "namespace": "SWOF-ASCE",
+          "disposition": "PROVENANCE_ONLY",
+          "definition": "- **Current version/date：** `CURRENT_VERSION_TT / activation-time primary-source reprobe required`；**Owner / route：** `R123/R124 + DOC-02/DOC-09 interface`。",
+          "locator": "L0-006689:2299"
+        },
+        {
+          "concept_id": "C-23bf4c34d96c",
+          "namespace": "SWOF-TECH",
+          "disposition": "PROVENANCE_ONLY",
+          "definition": "- **Owner route**：DOC-01/DOC-22/DOC-24 depending API semantics。DOC-05 只保留 lineage 與會影響 compatibility 的 constraint。",
+          "locator": "L0-006585:1062"
+        },
+        {
+          "concept_id": "C-1ede7926fc52",
+          "namespace": "SWOF-GENIE",
+          "disposition": "PROVENANCE_ONLY",
+          "definition": "### OBJ-D22-08｜OwnerRoute",
+          "locator": "L0-007086:1030"
+        }
+      ],
+      "triage": "REVIEWED_COVERED_OR_FALSE_POSITIVE"
+    },
+    {
+      "normalized_name": "Interface Contract",
+      "namespace_count": 3,
+      "record_count": 4,
+      "examples": [
+        {
+          "concept_id": "C-d80e455af1cd",
+          "namespace": "SWNF",
+          "disposition": "PROVENANCE_ONLY",
+          "definition": "### 5. Interface Contract",
+          "locator": "L0-000378:14180"
+        },
+        {
+          "concept_id": "C-ae5c6832fd26",
+          "namespace": "SWOF-PLAN",
+          "disposition": "PROVENANCE_ONLY",
+          "definition": "|interface_contract|typed value|required|00 Engineering Definition Boundary specific field 5|",
+          "locator": "L0-007179:6692"
+        },
+        {
+          "concept_id": "C-9bc9c903c11a",
+          "namespace": "SWOF-GENIE",
+          "disposition": "PROVENANCE_ONLY",
+          "definition": "#### ART-17｜InterfaceContract",
+          "locator": "L0-003094:511"
+        }
+      ],
+      "triage": "REVIEWED_COVERED_OR_FALSE_POSITIVE"
+    }
+  ],
+  "cross_namespace_polarity_hits": [
+    {
+      "normalized_name": "provenance_required",
+      "polarity_pair": [
+        "true",
+        "false"
+      ],
+      "examples": [
+        {
+          "concept_id": "C-a184e8469cbd",
+          "namespace": "SWOF-PLAN",
+          "definition": "| provenance_required | boolean | YES | true / false | 1 | true | NO | StateResidencyPolicy | — | must be true for canonical/evidence/projection classes | canno"
+        },
+        {
+          "concept_id": "C-a184e8469cbd",
+          "namespace": "SWOF-PLAN",
+          "definition": "| provenance_required | boolean | YES | true / false | 1 | true | NO | StateResidencyPolicy | — | must be true for canonical/evidence/projection classes | canno"
+        }
+      ],
+      "triage": "FALSE_POSITIVE_CONTEXT_DIFFERENCE",
+      "reason": "同名跨 namespace 多為來源片段或不同原始上下文，無相反規範命令；不升格為衝突。"
+    },
+    {
+      "normalized_name": "Incident Recovery",
+      "polarity_pair": [
+        "ALLOW",
+        "DENY"
+      ],
+      "examples": [
+        {
+          "concept_id": "C-4d9025be9e6b",
+          "namespace": "SWOF-GENIE",
+          "definition": "| incident/recovery | allow audit | allow rollback | deny | allow diagnostics only | deny | deny | human override |"
+        },
+        {
+          "concept_id": "C-4d9025be9e6b",
+          "namespace": "SWOF-GENIE",
+          "definition": "| incident/recovery | allow audit | allow rollback | deny | allow diagnostics only | deny | deny | human override |"
+        }
+      ],
+      "triage": "FALSE_POSITIVE_CONTEXT_DIFFERENCE",
+      "reason": "同名跨 namespace 多為來源片段或不同原始上下文，無相反規範命令；不升格為衝突。"
+    },
+    {
+      "normalized_name": "No-Return-to-Vol",
+      "polarity_pair": [
+        "保留",
+        "取代"
+      ],
+      "examples": [
+        {
+          "concept_id": "C-df50cf5b3e5e",
+          "namespace": "SWOF-GENIE",
+          "definition": "| No return to vol | 替代性需獨立 evaluator。 | 不可自評替代 | 本輪保留 TT |"
+        },
+        {
+          "concept_id": "C-807c10de416d",
+          "namespace": "SWOF-GENIE",
+          "definition": "| NoReturnToVol | No-Return-to-Vol / 不回卷測試 | 獨立 evaluator 只用生成文件回答來源派生問題，檢驗是否能取代原始 volumes 的使用。 | 不是自我檢查或 ZIP readback。 | CH-12; KP-15 | CH-12 | first occurrenc"
+        }
+      ],
+      "triage": "FALSE_POSITIVE_CONTEXT_DIFFERENCE",
+      "reason": "同名跨 namespace 多為來源片段或不同原始上下文，無相反規範命令；不升格為衝突。"
+    },
+    {
+      "normalized_name": "mattpocock/skills",
+      "polarity_pair": [
+        "primary",
+        "fallback"
+      ],
+      "examples": [
+        {
+          "concept_id": "C-a4f1d468deeb",
+          "namespace": "SWOF-GENIE",
+          "definition": "| mattpocock skills | Not selected as primary baseline because score=62; retained as comparator/fallback/reference under SLOT-SKILL-CONTRACT. |"
+        },
+        {
+          "concept_id": "C-a4f1d468deeb",
+          "namespace": "SWOF-GENIE",
+          "definition": "| mattpocock skills | Not selected as primary baseline because score=62; retained as comparator/fallback/reference under SLOT-SKILL-CONTRACT. |"
+        }
+      ],
+      "triage": "FALSE_POSITIVE_CONTEXT_DIFFERENCE",
+      "reason": "同名跨 namespace 多為來源片段或不同原始上下文，無相反規範命令；不升格為衝突。"
+    },
+    {
+      "normalized_name": "ProductOutcome",
+      "polarity_pair": [
+        "thin",
+        "OS"
+      ],
+      "examples": [
+        {
+          "concept_id": "C-949648e2028b",
+          "namespace": "SWOF-PLAN",
+          "definition": "| product-outcome | outcome signal remains within product contract? | product owner refs | metric interpreted as Product Truth |"
+        },
+        {
+          "concept_id": "C-3afcb68db4b7",
+          "namespace": "SWOF-PLAN",
+          "definition": "| `product_outcome` | `StringOrJsonScalar` | REQUIRED | NO | UTF-8 scalar or typed JSON value | none | Enterprise Product Authority | enterprise.* | inherits ob"
+        }
+      ],
+      "triage": "FALSE_POSITIVE_CONTEXT_DIFFERENCE",
+      "reason": "同名跨 namespace 多為來源片段或不同原始上下文，無相反規範命令；不升格為衝突。"
+    },
+    {
+      "normalized_name": "validation_invariants",
+      "polarity_pair": [
+        "必須",
+        "不得"
+      ],
+      "examples": [
+        {
+          "concept_id": "C-765f77af14ba",
+          "namespace": "SWOF-PLAN",
+          "definition": "**Validation invariants.** `available_controls`必須由 state + current foreign refs計算；case_version單調；writer_generation單調；approval request/digest/target/scope與case c"
+        },
+        {
+          "concept_id": "C-867e53243614",
+          "namespace": "SWOF-TECH",
+          "definition": "| validation_invariants | frozen_claim immutable; IRREVERSIBLE＋UNKNOWN不得RELEASED; status enum真陣列 |"
+        }
+      ],
+      "triage": "FALSE_POSITIVE_CONTEXT_DIFFERENCE",
+      "reason": "同名跨 namespace 多為來源片段或不同原始上下文，無相反規範命令；不升格為衝突。"
+    },
+    {
+      "normalized_name": "Role/owner",
+      "polarity_pair": [
+        "primary",
+        "fallback"
+      ],
+      "examples": [
+        {
+          "concept_id": "C-445d95c86aaa",
+          "namespace": "SWOF-TECH",
+          "definition": "**Role / owner.** `DeepSeek Harness vision plugin`；`SECONDARY`；primary owner=`DOC-03`；disposition=`REFERENCE_PLUGIN`。"
+        },
+        {
+          "concept_id": "C-e0c962e61958",
+          "namespace": "SWOF-ASCE",
+          "definition": "**Role/owner：**R030/R031。**Input：**Observation。**Detection：**缺 source/provenance/schema/grounding、或 modality conflict。**Failure：**REJECT/QUARANTINE，不得寫 WorldSta"
+        }
+      ],
+      "triage": "FALSE_POSITIVE_CONTEXT_DIFFERENCE",
+      "reason": "同名跨 namespace 多為來源片段或不同原始上下文，無相反規範命令；不升格為衝突。"
+    },
+    {
+      "normalized_name": "mutation_boundary",
+      "polarity_pair": [
+        "必須",
+        "禁止"
+      ],
+      "examples": [
+        {
+          "concept_id": "C-3e10e719e18c",
+          "namespace": "SWOF-GENIE",
+          "definition": "|Mutation Boundary|Mutation Boundary|區分可自動建議、需人工批准、必須禁止的變更邊界。|不是 runtime sandbox 本身。|SRC-00632, SRC-00633, SRC-00634; DOC-19 blueprint CH-03|"
+        },
+        {
+          "concept_id": "C-3e10e719e18c",
+          "namespace": "SWOF-GENIE",
+          "definition": "|Mutation Boundary|Mutation Boundary|區分可自動建議、需人工批准、必須禁止的變更邊界。|不是 runtime sandbox 本身。|SRC-00632, SRC-00633, SRC-00634; DOC-19 blueprint CH-03|"
+        }
+      ],
+      "triage": "FALSE_POSITIVE_CONTEXT_DIFFERENCE",
+      "reason": "同名跨 namespace 多為來源片段或不同原始上下文，無相反規範命令；不升格為衝突。"
+    },
+    {
+      "normalized_name": "ReversibilityClass",
+      "polarity_pair": [
+        "thin",
+        "OS"
+      ],
+      "examples": [
+        {
+          "concept_id": "C-3a6325e9fbce",
+          "namespace": "SWOF-PLAN",
+          "definition": "| `reversibility_class` | `ReversibilityClass` | 1 | NO | immutable within object version | DOC-13 `risk.*` | must satisfy object invariant; bound to object ver"
+        },
+        {
+          "concept_id": "C-7e86a415e100",
+          "namespace": "SWOF-GENIE",
+          "definition": "| ReversibilityClass | restoration evidence required | residual harm | optionality eligibility | exposure response | oracle |"
+        }
+      ],
+      "triage": "FALSE_POSITIVE_CONTEXT_DIFFERENCE",
+      "reason": "同名跨 namespace 多為來源片段或不同原始上下文，無相反規範命令；不升格為衝突。"
+    },
+    {
+      "normalized_name": "SecurityProjection",
+      "polarity_pair": [
+        "ALLOW",
+        "DENY"
+      ],
+      "examples": [
+        {
+          "concept_id": "C-10bab764ebcb",
+          "namespace": "SWOF-ASCE",
+          "definition": "**`ToolGrant`**：具體 tool invocation surface，含 operation allowlist、resource scope、effect class、rate/budget、HITL、expiry；Security/DOC-09 qualification共同約束。**`Capabi"
+        },
+        {
+          "concept_id": "C-832cc0db974c",
+          "namespace": "SWOF-GENIE",
+          "definition": "| security projection | security | affected use class | DENY/TEMP_CLOSED | last valid only if authority permits |"
+        }
+      ],
+      "triage": "FALSE_POSITIVE_CONTEXT_DIFFERENCE",
+      "reason": "同名跨 namespace 多為來源片段或不同原始上下文，無相反規範命令；不升格為衝突。"
+    },
+    {
+      "normalized_name": "Drift / TT",
+      "polarity_pair": [
+        "必須",
+        "不得"
+      ],
+      "examples": [
+        {
+          "concept_id": "C-0bc221ae4a37",
+          "namespace": "SWOF-TECH",
+          "definition": "| drift/TT | outbound | CH-12 | 未閉合項不得隱藏；必須有 metric and owner |"
+        },
+        {
+          "concept_id": "C-0bc221ae4a37",
+          "namespace": "SWOF-TECH",
+          "definition": "| drift/TT | outbound | CH-12 | 未閉合項不得隱藏；必須有 metric and owner |"
+        }
+      ],
+      "triage": "FALSE_POSITIVE_CONTEXT_DIFFERENCE",
+      "reason": "同名跨 namespace 多為來源片段或不同原始上下文，無相反規範命令；不升格為衝突。"
+    },
+    {
+      "normalized_name": "source-native meaning",
+      "polarity_pair": [
+        "必須",
+        "不得"
+      ],
+      "examples": [
+        {
+          "concept_id": "C-957c07279eeb",
+          "namespace": "SWOF-ASCE",
+          "definition": "本章使用三層工程化規則。第一層是 **source-native meaning**：保留來源原始意圖、術語與限制。第二層是 **engineering projection**：把語義轉成 axis、contract、gate、ledger、interface 或 template。第三層是 **acceptance"
+        },
+        {
+          "concept_id": "C-6835dfd8817d",
+          "namespace": "SWOF-TECH",
+          "definition": "| source_native_meaning | 來源原義；不得改寫成工程口號 |"
+        }
+      ],
+      "triage": "FALSE_POSITIVE_CONTEXT_DIFFERENCE",
+      "reason": "同名跨 namespace 多為來源片段或不同原始上下文，無相反規範命令；不升格為衝突。"
+    },
+    {
+      "normalized_name": "整合、覆蓋、取代",
+      "polarity_pair": [
+        "保留",
+        "取代"
+      ],
+      "examples": [
+        {
+          "concept_id": "C-d1be8592a57f",
+          "namespace": "SWOF-TECH",
+          "definition": "> **r4 核心裁決**：r3 的架構方向與不可回歸 spine 保留；本版依獨立 AUDIT 的 `2 BLOCKER + 13 MAJOR + 5 MEDIUM` 做 `HIGH_RETENTION_SURGICAL_FULL_BODY_PATCH`。r4 不是 addendum：被審查判定為 overlay-o"
+        },
+        {
+          "concept_id": "C-8414e5ac7c5b",
+          "namespace": "SWNF",
+          "definition": "> 本文件為 **升級修補版單一權威草案**。它依本頁全篇 SRU 對話決策、`SUR_討論筆記-1~7`、`WikiHydra_藍圖草案.md` 與 `SRU工廠棧_藍圖_正式憲法版_v1.0.0-r1_AUDIT.md` 的 blocking/major findings，對舊版 `v1.0.0-r1` 進行全量修"
+        }
+      ],
+      "triage": "FALSE_POSITIVE_CONTEXT_DIFFERENCE",
+      "reason": "同名跨 namespace 多為來源片段或不同原始上下文，無相反規範命令；不升格為衝突。"
+    },
+    {
+      "normalized_name": "7 Named 防降級",
+      "polarity_pair": [
+        "保留",
+        "取代"
+      ],
+      "examples": [
+        {
+          "concept_id": "C-7287422a4359",
+          "namespace": "SWNF",
+          "definition": "| 7. Named 防降級 | r3 Appendix-E exact identities全保留；新增 Discourse/NodeBB/Fedify/Hocuspocus/Automerge/SpiceDB/Nakama/Supabase Realtime/AT Protocol/MPAC 等 | generic"
+        },
+        {
+          "concept_id": "C-7287422a4359",
+          "namespace": "SWNF",
+          "definition": "| 7. Named 防降級 | r3 Appendix-E exact identities全保留；新增 Discourse/NodeBB/Fedify/Hocuspocus/Automerge/SpiceDB/Nakama/Supabase Realtime/AT Protocol/MPAC 等 | generic"
+        }
+      ],
+      "triage": "FALSE_POSITIVE_CONTEXT_DIFFERENCE",
+      "reason": "同名跨 namespace 多為來源片段或不同原始上下文，無相反規範命令；不升格為衝突。"
+    },
+    {
+      "normalized_name": "GateDecision",
+      "polarity_pair": [
+        "ALLOW",
+        "DENY"
+      ],
+      "examples": [
+        {
+          "concept_id": "C-0e3e2e19c078",
+          "namespace": "SWOF-TECH",
+          "definition": "- **GateDecision**：ALLOW / DENY / QUARANTINE / DEGRADE / REQUIRE_HUMAN。"
+        },
+        {
+          "concept_id": "C-0e3e2e19c078",
+          "namespace": "SWOF-TECH",
+          "definition": "- **GateDecision**：ALLOW / DENY / QUARANTINE / DEGRADE / REQUIRE_HUMAN。"
+        }
+      ],
+      "triage": "FALSE_POSITIVE_CONTEXT_DIFFERENCE",
+      "reason": "同名跨 namespace 多為來源片段或不同原始上下文，無相反規範命令；不升格為衝突。"
+    },
+    {
+      "normalized_name": "PII/secrets",
+      "polarity_pair": [
+        "必須",
+        "不得"
+      ],
+      "examples": [
+        {
+          "concept_id": "C-b046c04db21e",
+          "namespace": "SWOF-TECH",
+          "definition": "- **PII / secrets**：training data、config、tracker telemetry中的 secret/PII 必須 `[REDACTED]` 或 route-out；不得寫入第三方 tracker而無授權。"
+        },
+        {
+          "concept_id": "C-b046c04db21e",
+          "namespace": "SWOF-TECH",
+          "definition": "- **PII / secrets**：training data、config、tracker telemetry中的 secret/PII 必須 `[REDACTED]` 或 route-out；不得寫入第三方 tracker而無授權。"
+        }
+      ],
+      "triage": "FALSE_POSITIVE_CONTEXT_DIFFERENCE",
+      "reason": "同名跨 namespace 多為來源片段或不同原始上下文，無相反規範命令；不升格為衝突。"
+    },
+    {
+      "normalized_name": "IdentityState",
+      "polarity_pair": [
+        "必須",
+        "不得"
+      ],
+      "examples": [
+        {
+          "concept_id": "C-9d64de607f32",
+          "namespace": "SWOF-TECH",
+          "definition": "**IdentityState**：`OBSERVED → IDENTITY_RESOLVED → VERSION_RESOLVED → CURRENT / STALE / AMBIGUOUS → SUPERSEDED / REVOKED`。`AMBIGUOUS` 不可進入 binding；`STALE` 可暫時保留既"
+        },
+        {
+          "concept_id": "C-9d64de607f32",
+          "namespace": "SWOF-TECH",
+          "definition": "**IdentityState**：`OBSERVED → IDENTITY_RESOLVED → VERSION_RESOLVED → CURRENT / STALE / AMBIGUOUS → SUPERSEDED / REVOKED`。`AMBIGUOUS` 不可進入 binding；`STALE` 可暫時保留既"
+        }
+      ],
+      "triage": "FALSE_POSITIVE_CONTEXT_DIFFERENCE",
+      "reason": "同名跨 namespace 多為來源片段或不同原始上下文，無相反規範命令；不升格為衝突。"
+    },
+    {
+      "normalized_name": "Profile-A",
+      "polarity_pair": [
+        "ALLOW",
+        "DENY"
+      ],
+      "examples": [
+        {
+          "concept_id": "C-3fc95cbaf8ce",
+          "namespace": "SWOF-TECH",
+          "definition": "| Profile-A | namespace A | A-only lineage | DOC12 handle A | allowlist A | refs A | queue A | egress A | keys A | envelope A | terminate A sessions/jobs/leases"
+        },
+        {
+          "concept_id": "C-3fc95cbaf8ce",
+          "namespace": "SWOF-TECH",
+          "definition": "| Profile-A | namespace A | A-only lineage | DOC12 handle A | allowlist A | refs A | queue A | egress A | keys A | envelope A | terminate A sessions/jobs/leases"
+        }
+      ],
+      "triage": "FALSE_POSITIVE_CONTEXT_DIFFERENCE",
+      "reason": "同名跨 namespace 多為來源片段或不同原始上下文，無相反規範命令；不升格為衝突。"
+    },
+    {
+      "normalized_name": "Profile-B",
+      "polarity_pair": [
+        "ALLOW",
+        "DENY"
+      ],
+      "examples": [
+        {
+          "concept_id": "C-8c266e4f1f08",
+          "namespace": "SWOF-TECH",
+          "definition": "| Profile-B | namespace B | B-only lineage | DOC12 handle B | allowlist B | refs B | queue B | egress B | keys B | envelope B | terminate B sessions/jobs/leases"
+        },
+        {
+          "concept_id": "C-8c266e4f1f08",
+          "namespace": "SWOF-TECH",
+          "definition": "| Profile-B | namespace B | B-only lineage | DOC12 handle B | allowlist B | refs B | queue B | egress B | keys B | envelope B | terminate B sessions/jobs/leases"
+        }
+      ],
+      "triage": "FALSE_POSITIVE_CONTEXT_DIFFERENCE",
+      "reason": "同名跨 namespace 多為來源片段或不同原始上下文，無相反規範命令；不升格為衝突。"
+    },
+    {
+      "normalized_name": "evidence_responsibility",
+      "polarity_pair": [
+        "必須",
+        "不得"
+      ],
+      "examples": [
+        {
+          "concept_id": "C-e2cd6b740e86",
+          "namespace": "SWOF-ASCE",
+          "definition": "|Evidence Responsibility|證據責任|任何安全規則都必須有內部來源、外部 support-only 來源或明確 TT。|非單一 vendor feature；不得無來源擴權|P1/P2/P3|"
+        },
+        {
+          "concept_id": "C-e2cd6b740e86",
+          "namespace": "SWOF-ASCE",
+          "definition": "|Evidence Responsibility|證據責任|任何安全規則都必須有內部來源、外部 support-only 來源或明確 TT。|非單一 vendor feature；不得無來源擴權|P1/P2/P3|"
+        }
+      ],
+      "triage": "FALSE_POSITIVE_CONTEXT_DIFFERENCE",
+      "reason": "同名跨 namespace 多為來源片段或不同原始上下文，無相反規範命令；不升格為衝突。"
+    },
+    {
+      "normalized_name": "no raw dump",
+      "polarity_pair": [
+        "必須",
+        "不得"
+      ],
+      "examples": [
+        {
+          "concept_id": "C-e9b3b16bbff6",
+          "namespace": "SWOF-TCA",
+          "definition": "| no raw dump | 不得大量貼來源原文；必須蒸餾成工程正文與可追溯 sidecar。 |"
+        },
+        {
+          "concept_id": "C-e9b3b16bbff6",
+          "namespace": "SWOF-TCA",
+          "definition": "| no raw dump | 不得大量貼來源原文；必須蒸餾成工程正文與可追溯 sidecar。 |"
+        }
+      ],
+      "triage": "FALSE_POSITIVE_CONTEXT_DIFFERENCE",
+      "reason": "同名跨 namespace 多為來源片段或不同原始上下文，無相反規範命令；不升格為衝突。"
+    },
+    {
+      "normalized_name": "Classify",
+      "polarity_pair": [
+        "保留",
+        "移除"
+      ],
+      "examples": [
+        {
+          "concept_id": "C-082eb396d791",
+          "namespace": "SWOF-GENIE",
+          "definition": "2. **Classify**：保留 design intelligence；移除 runtime claims；升級成 route-out contracts。"
+        },
+        {
+          "concept_id": "C-082eb396d791",
+          "namespace": "SWOF-GENIE",
+          "definition": "2. **Classify**：保留 design intelligence；移除 runtime claims；升級成 route-out contracts。"
+        }
+      ],
+      "triage": "FALSE_POSITIVE_CONTEXT_DIFFERENCE",
+      "reason": "同名跨 namespace 多為來源片段或不同原始上下文，無相反規範命令；不升格為衝突。"
+    },
+    {
+      "normalized_name": "anti_hallucination_rule",
+      "polarity_pair": [
+        "必須",
+        "不得"
+      ],
+      "examples": [
+        {
+          "concept_id": "C-d28727a19ab9",
+          "namespace": "SWOF-ASCE",
+          "definition": "| anti_hallucination_rule | 若答案不能指出 source_locator + target_anchor + status，必須降級為假設或 TT，不得宣稱已來源覆蓋。 |"
+        },
+        {
+          "concept_id": "C-d28727a19ab9",
+          "namespace": "SWOF-ASCE",
+          "definition": "| anti_hallucination_rule | 若答案不能指出 source_locator + target_anchor + status，必須降級為假設或 TT，不得宣稱已來源覆蓋。 |"
+        }
+      ],
+      "triage": "FALSE_POSITIVE_CONTEXT_DIFFERENCE",
+      "reason": "同名跨 namespace 多為來源片段或不同原始上下文，無相反規範命令；不升格為衝突。"
+    },
+    {
+      "normalized_name": "write_scope",
+      "polarity_pair": [
+        "ALLOW",
+        "DENY"
+      ],
+      "examples": [
+        {
+          "concept_id": "C-edf437503652",
+          "namespace": "SWOF-GENIE",
+          "definition": "| write scope | explicit allowed writes/actions; repo/provider external writes default DENY | BLOCKED_PERMISSION | write-policy + RepoContext refs |"
+        },
+        {
+          "concept_id": "C-edf437503652",
+          "namespace": "SWOF-GENIE",
+          "definition": "| write scope | explicit allowed writes/actions; repo/provider external writes default DENY | BLOCKED_PERMISSION | write-policy + RepoContext refs |"
+        }
+      ],
+      "triage": "FALSE_POSITIVE_CONTEXT_DIFFERENCE",
+      "reason": "同名跨 namespace 多為來源片段或不同原始上下文，無相反規範命令；不升格為衝突。"
+    },
+    {
+      "normalized_name": "observation_window",
+      "polarity_pair": [
+        "thin",
+        "OS"
+      ],
+      "examples": [
+        {
+          "concept_id": "C-cc23dfc97346",
+          "namespace": "SWOF-GENIE",
+          "definition": "| observation window | SLO/security/cost/effect watched | no hidden regression | rollback within declared window |"
+        },
+        {
+          "concept_id": "C-cc23dfc97346",
+          "namespace": "SWOF-GENIE",
+          "definition": "| observation window | SLO/security/cost/effect watched | no hidden regression | rollback within declared window |"
+        }
+      ],
+      "triage": "FALSE_POSITIVE_CONTEXT_DIFFERENCE",
+      "reason": "同名跨 namespace 多為來源片段或不同原始上下文，無相反規範命令；不升格為衝突。"
+    },
+    {
+      "normalized_name": "MatrixRTC / Element Call",
+      "polarity_pair": [
+        "primary",
+        "fallback"
+      ],
+      "examples": [
+        {
+          "concept_id": "C-05b1e2666e7b",
+          "namespace": "SWNF",
+          "definition": "| `RTC` | **MatrixRTC / Element Call** when Matrix-heavy | LiveKit for independent human+AI realtime; Jitsi fallback | one primary RTC per deployment |"
+        },
+        {
+          "concept_id": "C-05b1e2666e7b",
+          "namespace": "SWNF",
+          "definition": "| `RTC` | **MatrixRTC / Element Call** when Matrix-heavy | LiveKit for independent human+AI realtime; Jitsi fallback | one primary RTC per deployment |"
+        }
+      ],
+      "triage": "FALSE_POSITIVE_CONTEXT_DIFFERENCE",
+      "reason": "同名跨 namespace 多為來源片段或不同原始上下文，無相反規範命令；不升格為衝突。"
+    },
+    {
+      "normalized_name": "TOOL_POLICY.yaml",
+      "polarity_pair": [
+        "ALLOW",
+        "DENY"
+      ],
+      "examples": [
+        {
+          "concept_id": "C-10bcfd96b22e",
+          "namespace": "SWOF-GENIE",
+          "definition": "| `ToolPolicy.yaml` | MCP/Actions/Skill 權限、allowlist、denylist |"
+        },
+        {
+          "concept_id": "C-10bcfd96b22e",
+          "namespace": "SWOF-GENIE",
+          "definition": "| `ToolPolicy.yaml` | MCP/Actions/Skill 權限、allowlist、denylist |"
+        }
+      ],
+      "triage": "FALSE_POSITIVE_CONTEXT_DIFFERENCE",
+      "reason": "同名跨 namespace 多為來源片段或不同原始上下文，無相反規範命令；不升格為衝突。"
+    },
+    {
+      "normalized_name": "r2升級修補裁決",
+      "polarity_pair": [
+        "保留",
+        "取代"
+      ],
+      "examples": [
+        {
+          "concept_id": "C-4433fc12a2e7",
+          "namespace": "SWOF-TECH",
+          "definition": "> **r2升級修補裁決**：本版依《DOC-07_AUDIT_實質正文全量審查報告》F-01～F-13重建BODY owner sections。r1可保留的思想正文、四模組、七Schema與Veto邏輯已重新整合；原先僅具名稱或摘要的Workflow、Simulation、Case、Adapter與Tool已展開為"
+        },
+        {
+          "concept_id": "C-056b2786efc1",
+          "namespace": "SWOF-ASCE",
+          "definition": "## r2 升級修補裁決｜本版如何取代 r1"
+        }
+      ],
+      "triage": "FALSE_POSITIVE_CONTEXT_DIFFERENCE",
+      "reason": "同名跨 namespace 多為來源片段或不同原始上下文，無相反規範命令；不升格為衝突。"
+    }
+  ],
+  "cross_namespace_polarity_hits_count": 28,
+  "new_conflicts_registered": [
+    "CF-17",
+    "CF-18",
+    "CF-19",
+    "CF-20",
+    "CF-21"
+  ],
+  "unresolved_candidates": [],
+  "note": "全量同名跨 namespace 候選以對立詞對掃描；28 個對立詞命中逐項判為上下文差異；真正新衝突由主題查詢與票內 supersede 登錄 CF-17..CF-21。不宣稱找全。"
+}

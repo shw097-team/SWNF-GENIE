@@ -1,0 +1,15 @@
+{
+  "as_of_utc": "2026-12-29T14:45:23Z",
+  "continued_after_repair": true,
+  "digest": "sha256:f5a3d8ccc9396f7182d57b9f19f701e086dfa1d1333652be2aea90d91682850b",
+  "drill": true,
+  "no_self_claim_of_normal_operation_until_fresh_tick": true,
+  "repair_attempted": true,
+  "repair_mechanism": "RE_ARM_SCHEDULER_TRIGGER_AND_REPLAY_SINGLE_MISSED_TICK_WITH_WORK_EVIDENCE",
+  "repair_receipt": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\CARD5-GUARDRAIL-BINDING-2026-12-29\\state\\overdue-rca-drill\\OVERDUE-RCA-REPAIR.json",
+  "root_cause": "SCHEDULER_TICK_OVERDUE_OR_WATCHER_NOT_INVOKED",
+  "schema": "CARD5_WATCHER_OVERDUE_RCA/1",
+  "timestamp_utc": "2026-12-29T10:43:23Z",
+  "trigger": "SCHEDULED_TICK_OVERDUE_PAST_GRACE",
+  "watcher_id": "W-SOAK-C5-3H"
+}

@@ -1,0 +1,7 @@
+{
+  "schema": "SWNF-T3-V11-LEGACY-MAP-CONSISTENCY/1",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "checked_concepts_with_legacy_id": 295,
+  "mismatches": [],
+  "ok": true
+}

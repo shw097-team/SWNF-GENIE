@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "kind": "GENIE_MAKER_FULL_PREREQUISITE_RECHECK",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "status": "PASS",
+  "hashes": {
+    "baseline_json": "6f96df472a1e6f3a62970711174c1def65782ee2f9f66ddff42784b622dd1240",
+    "claim_ledger_tsv": "1f7c62bdd241cf59d02c790a537d981b702bac91b455d9b8462e230a424a2b2c",
+    "row_adjudication_tsv": "643f89361c878e0b1867430b309f6e054a54cc4cafed20ade734af18bd3b4620",
+    "delta_md": "b838bb913d00905e1dfa4ba359dd70250136037fa73c2d12df57ef48b2d44a25",
+    "reference_table_tsv": "8b973b257522eb3573bf59e4d320ae8bc37d186163ef6f6c14a4fe6164f6f4d4",
+    "spotcheck_json": "d049a3678e9d70ba393af135cdc05c9546efa86a2757e600ad2b9012b84a9f27"
+  },
+  "counts": {
+    "baseline_entries": 50,
+    "dimensions_populated": 9,
+    "reconciled_baseline_entries": 50,
+    "claims_total": 1938,
+    "claim_quote_checks": 1938,
+    "claim_quote_fail": 0,
+    "rows_total": 74,
+    "active_denominator": 73,
+    "queue_active": 66,
+    "vt": 5,
+    "extra_cg_fz": 2,
+    "substantive_queue": 29,
+    "write_off_queue": 37,
+    "withdrawn": 1,
+    "batch_counts": {
+      "BATCH-1": 55,
+      "BATCH-3": 13,
+      "BATCH-2": 5
+    },
+    "orphan_rows": 0,
+    "row_missing_baseline": 0,
+    "delta_clauses": 18,
+    "unknown_nd_ids_in_delta": 0,
+    "reference_must": 50,
+    "reference_gate_ok": true,
+    "spotcheck_sample": 100,
+    "spotcheck_all_pass": true
+  },
+  "delta_clauses": [
+    "D-01",
+    "D-02",
+    "D-03",
+    "D-04",
+    "D-05",
+    "D-06",
+    "D-07",
+    "D-08",
+    "D-09",
+    "D-10",
+    "D-11",
+    "D-12",
+    "D-13",
+    "D-14",
+    "D-15",
+    "D-16",
+    "D-17",
+    "D-18"
+  ],
+  "reconciliation_file": "baseline/BASELINE-CLAIM-RECONCILIATION.tsv",
+  "recheck_scope": [
+    "baseline 48 original + 2 supplement entries = 50",
+    "row adjudication 67 queue + 5 VT + 2 extras = 74",
+    "delta D-01..D-18 and baseline ID set",
+    "AMBP-BASELINE-REFERENCE-TABLE 50 MUST + version hash",
+    "5% claim anchor spotcheck"
+  ],
+  "note": "This is a local structural recheck; it does not replace Owner acceptance or external semantic qualification."
+}

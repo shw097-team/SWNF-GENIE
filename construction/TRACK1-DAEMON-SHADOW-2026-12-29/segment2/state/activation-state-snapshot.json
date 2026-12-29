@@ -1,0 +1,12 @@
+{
+  "dispatch_frozen": false,
+  "enabled": false,
+  "guardrail_item_count": 0,
+  "kill_switch_armed": true,
+  "last_evaluated_at_utc": "2026-12-29T14:00:32.251Z",
+  "last_reason": "ACTIVATION_CRITERIA_NOT_ALL_MET",
+  "mode": "COMPOSITE_SHADOW",
+  "schema": "TRACK1-S2-ACTIVATION-STATE/1",
+  "state_digest": "sha256:066fac3dfb765ab483a9a51868fd3e4a6b84ab5c34e9019526e3b9e7b559b4e6",
+  "state_hmac": "c6cfb7ddacbea9ca2112985f92ed3991d71abf75695595bf1ea70666a90d943e"
+}

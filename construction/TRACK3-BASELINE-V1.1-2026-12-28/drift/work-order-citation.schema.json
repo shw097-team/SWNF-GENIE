@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SWNF_T3V11_WORK_ORDER_CITATION",
+  "type": "object",
+  "required": [
+    "baseline_version",
+    "version_digest",
+    "concept_id",
+    "locator",
+    "claim_ceiling"
+  ],
+  "properties": {
+    "baseline_version": {
+      "const": "baseline-v1.1"
+    },
+    "version_digest": {
+      "enum": [
+        "sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5",
+        "v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5"
+      ]
+    },
+    "concept_id": {
+      "type": "string",
+      "pattern": "^C11-[0-9a-f]{12}$"
+    },
+    "locator": {
+      "type": "string",
+      "minLength": 3
+    },
+    "claim_ceiling": {
+      "const": "TEST_ENV_ONLY"
+    },
+    "provenance_trace_id": {
+      "type": "string",
+      "pattern": "^TR-[A-Za-z0-9_-]+$"
+    }
+  },
+  "additionalProperties": true
+}

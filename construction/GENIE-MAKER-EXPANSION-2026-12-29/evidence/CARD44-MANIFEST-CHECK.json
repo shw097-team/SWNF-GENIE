@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "kind": "CARD44_INTERFACE_MANIFEST_CHECK",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "checked_at_utc": "2026-12-29T13:54:45.436382+00:00",
+  "owner_authority": "Owner 2026-12-29 21:03 supplemental declaration",
+  "checked_path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\SWNF GENIE_Workspace\\gen2",
+  "gen2_exists": true,
+  "interface_manifest_path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\SWNF GENIE_Workspace\\gen2\\INTERFACE-MANIFEST.json",
+  "interface_manifest_exists": true,
+  "interface_manifest_version": "1.0.0",
+  "interface_manifest_type": "INTERFACE-CONTRACT-MANIFEST/1",
+  "interface_manifest_sha256": "2a8d3bcc7d049e71c56af6c4899bcdd3cd3d898b64cf7fefc42e420cf09ccb9d",
+  "status": "ABSORBED_VERSION_AND_HASH",
+  "six_pending_interfaces_absorbed": {
+    "IF-01": [
+      "board_compiler_input_v1",
+      "nine_dim_baseline_check_contract_v1"
+    ],
+    "IF-02": [
+      "card_contract_v1",
+      "board_event_v1"
+    ],
+    "IF-03": [
+      "gate_decision_v1"
+    ],
+    "IF-04": [
+      "aes_reconcile_format_v1"
+    ],
+    "IF-05": [
+      "gen1_adapter_boundary_v1"
+    ],
+    "IF-06": [
+      "maker_call_entry_v1"
+    ]
+  },
+  "six_pending_interfaces": [
+    "IF-01 BoardCompiler input / nine-dim check contract",
+    "IF-02 CardContract and events schema",
+    "IF-03 GateDecision type",
+    "IF-04 AES ledger reconciliation format",
+    "IF-05 gen1 adapter boundary",
+    "IF-06 MAKER call entry"
+  ],
+  "card44_reference_files_sha256": {
+    "card44_ambp": "4d18c4c226172c248076cc537fe590070a12c1af4b67b0dda1f69b6216fd7bc8",
+    "card44_delivery_manifest": "6523c4efb1c9d864285aab48ebea963c1e5e7ed74cf8a1b5c74fa8232c256612",
+    "card44_acceptance_matrix": "c4c12da0be00dbfeb84174496c5c08ef36f51b2552cd4ec442788b45d98e62bf",
+    "card44_traceability_matrix": "3ee04a854e586bb67074cf0595b411d0a71e1f3943dd43b187fbf5ef601f2ab2"
+  },
+  "card44_delivery_manifest_note": "Not the interface manifest; gen2/INTERFACE-MANIFEST.json v1.0.0 is authoritative and absorbed.",
+  "residual_ref": "R-07_CLOSED_CONSUMED",
+  "does_not_block_ticket_stop": true,
+  "not_in_73_denominator": true,
+  "schema_copied": false
+}

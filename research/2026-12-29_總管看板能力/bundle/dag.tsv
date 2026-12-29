@@ -1,0 +1,10 @@
+task_id	depends_on	write_scope	expected
+WP-01		gen2/board/contracts/**, gen2/board/schema/**, gen2/tests/test_board_contracts.py	Card/Board/Gate/Trigger schemas + contract tests green; baseline Owner acceptance status pinned
+WP-02	WP-01	gen2/board/trigger.py, gen2/board/compiler.py, gen2/tests/test_board_trigger_compiler.py	Trigger truth table + research-first BoardCompiler + pre-audit pass AC-01..03
+WP-03	WP-01	gen2/board/events.py, gen2/board/graph.py, gen2/board/projection.py, gen2/tests/test_board_graph_projection.py	Append-only event adapter, deterministic reducer, replay/delete-rebuild equal digest; AC-05
+WP-04	WP-03	gen2/board/claim.py, gen2/board/dispatch.py, gen2/tests/test_board_claim_dispatch.py	READY set, idempotent two-step AES claim one-winner, lease/fencing/heartbeat/reclaim, pre-effect egress gate; AC-09/10
+WP-05	WP-01	gen2/board/gates.py, gen2/policies/**, gen2/tests/test_board_gates.py	TRUE_GATE non-claimable, policy pack/table, payload-bound fresh Owner decision, GateAddendum two-decision flow, EvidenceBinding invalidation; AC-11..14/37
+WP-06	WP-04,WP-05	gen2/board/reconcile.py, gen2/tests/test_board_reconcile.py, gen2/tests/fault_injection/**	Independent reconciler with independence/risk gating + 37+ fault injections 0 leak; AC-07/08/14/19
+WP-07	WP-03	gen2/board/view.py, gen2/cli/**, gen2/pyproject.toml, gen2/tests/test_board_view_cli.py	Read-only SPFR view, no manual-done/percent, CLI board commands; AC-15
+WP-08	WP-02,WP-04,WP-06	gen2/board/shadow.py, gen2/board/activation.py, gen2/tests/test_board_shadow_activation.py	S0 shadow zero-dispatch; SHADOW-BOARD/1 digest pinned; fresh ActivationDecision each transition; UNKNOWN-safe; AC-16..18
+WP-09	WP-06,WP-07,WP-08	gen2/tests/test_board_e2e.py, gen2/docs/board/**, gen2/evidence/board/**	E2E + backup/restore/revoke + trace + manifest + residual report; AC-20..25

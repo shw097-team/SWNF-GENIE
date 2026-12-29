@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "board/board_event/v1",
+  "title": "BoardEvent envelope v1",
+  "type": "object",
+  "required": [
+    "event_id",
+    "board_id",
+    "seq",
+    "event_type",
+    "occurred_at",
+    "actor_role",
+    "actor_ref",
+    "payload",
+    "prev_event_digest",
+    "event_digest"
+  ],
+  "properties": {
+    "event_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "board_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "seq": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "event_type": {
+      "type": "string",
+      "minLength": 1
+    },
+    "occurred_at": {
+      "type": "string"
+    },
+    "actor_role": {
+      "type": "string"
+    },
+    "actor_ref": {
+      "type": "string"
+    },
+    "card_id": {
+      "type": "string"
+    },
+    "payload": {
+      "type": "object"
+    },
+    "prev_event_digest": {
+      "type": "string"
+    },
+    "event_digest": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "scope": {
+      "enum": [
+        "FORMAL",
+        "SHADOW"
+      ]
+    }
+  }
+}

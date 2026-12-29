@@ -1,0 +1,26 @@
+{
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "digest": "sha256:4781df7ac5a9db16e38367e0a9219ef2ca65bec14853847bd5b541b62d8140ed",
+  "evidence": {
+    "api_equivalent_cost": "UNKNOWN",
+    "native_goal_telemetry": {
+      "status": "recording_pending"
+    },
+    "per_module_meter_present": false,
+    "real_spend_usd": 0,
+    "wall_clock_instrumented": true,
+    "work_units_recorded": true
+  },
+  "finding": "UNKNOWN_PER_MODULE_TOKEN_COST",
+  "four_fields": {
+    "compensation": "wall clock + work units + aggregate telemetry snapshot; token=UNKNOWN",
+    "event_and_deadline": "before any token-level cost claim or hard token budget gate ; 2027-01-31T23:59:59+08:00",
+    "impact_ceiling": "per-module token cost UNKNOWN; no shrinkage/stop",
+    "owner_ticket": "T3-V11-COST-01 / T3BA-COST-01"
+  },
+  "generated_at_utc": "2026-12-29T14:06:30Z",
+  "interpretation": "Native goal aggregate telemetry (if present) is not a per-module meter and is not used as a budget or stop gate; Track3 harness has no per-module token instrumentation. No token cost is fabricated.",
+  "question": "Can T3BA report per-module token cost?",
+  "schema": "T3BA-R-T3-02-TOKEN-UNKNOWN-INVESTIGATION/1",
+  "status": "PROPOSED_OPEN_UNKNOWN_INVESTIGATED"
+}

@@ -1,0 +1,11 @@
+{
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "created_at_utc": "2026-12-29T13:46:00Z",
+  "handle": "term_ae8de0c3-ca16-40fa-914e-c8036dabefcb",
+  "host_authenticity_verified": false,
+  "process_id": 39484,
+  "purpose": "Orca caller terminal owned by the MVP courier for worker-start --from; created in isolated mvp/work worktree",
+  "schema": "TRACK1-S2-MVP-COORDINATOR-TERMINAL/1",
+  "tab_id": "76ba5768-7e34-4007-b156-f140bcf6af17",
+  "worktree_path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK1-DAEMON-SHADOW-2026-12-29\\segment2\\mvp\\work"
+}

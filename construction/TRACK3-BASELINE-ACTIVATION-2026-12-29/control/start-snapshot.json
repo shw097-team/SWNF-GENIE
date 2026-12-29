@@ -1,0 +1,631 @@
+{
+  "baseline_v11_manifest_file_checks": [
+    {
+      "actual_sha256": "9a3a388113adaa6e6f1e89d70eb4ad3bb6518a9575a887426c434bb3ffec634c",
+      "bytes": 155013,
+      "declared_sha256": "9a3a388113adaa6e6f1e89d70eb4ad3bb6518a9575a887426c434bb3ffec634c",
+      "match": true,
+      "path": "BASELINE-V1.1.md"
+    },
+    {
+      "actual_sha256": "9d1df313c158b8583cec8aed1b34aeda4ca9f13a6037f8cb97c3a4af0bfdba97",
+      "bytes": 12764,
+      "declared_sha256": "9d1df313c158b8583cec8aed1b34aeda4ca9f13a6037f8cb97c3a4af0bfdba97",
+      "match": true,
+      "path": "concept-aliases-v1.1.tsv"
+    },
+    {
+      "actual_sha256": "c1a208504fd07ae43e5a3de83e1b40e540d430ad9a3de4edde54d7e163a38546",
+      "bytes": 27146172,
+      "declared_sha256": "c1a208504fd07ae43e5a3de83e1b40e540d430ad9a3de4edde54d7e163a38546",
+      "match": true,
+      "path": "concept-map-v1-to-v1.1.tsv"
+    },
+    {
+      "actual_sha256": "4bea6873aa4870ab9f5867581de646386a95cc99acd6c8fd446a861d903d8a9a",
+      "bytes": 276572,
+      "declared_sha256": "4bea6873aa4870ab9f5867581de646386a95cc99acd6c8fd446a861d903d8a9a",
+      "match": true,
+      "path": "concept-registry-v1.1.tsv"
+    },
+    {
+      "actual_sha256": "e6ca95538a11ec668e40806596ef8b5dae0ec7b3191104fb95d89d638cba1944",
+      "bytes": 30767,
+      "declared_sha256": "e6ca95538a11ec668e40806596ef8b5dae0ec7b3191104fb95d89d638cba1944",
+      "match": true,
+      "path": "conflict-regression-v1.1.json"
+    },
+    {
+      "actual_sha256": "6419e68029b2c92418a31f7372a3492e7575d6f342eb5fab228cdc08ea1b3cc8",
+      "bytes": 7287,
+      "declared_sha256": "6419e68029b2c92418a31f7372a3492e7575d6f342eb5fab228cdc08ea1b3cc8",
+      "match": true,
+      "path": "conflict-regression-v1.1.tsv"
+    },
+    {
+      "actual_sha256": "bcea88785c17d912b7f8082bb132de560e8ddf1a7dcafcb7f1be0216f641ba42",
+      "bytes": 9605,
+      "declared_sha256": "bcea88785c17d912b7f8082bb132de560e8ddf1a7dcafcb7f1be0216f641ba42",
+      "match": true,
+      "path": "conflicts-v1.1.tsv"
+    },
+    {
+      "actual_sha256": "4c07e1319a06f8a9cfb5e6bd57efd8373e4a221113739e995acefcac2e2d360e",
+      "bytes": 9199,
+      "declared_sha256": "4c07e1319a06f8a9cfb5e6bd57efd8373e4a221113739e995acefcac2e2d360e",
+      "match": true,
+      "path": "contract-mapping-v1.1.tsv"
+    },
+    {
+      "actual_sha256": "8e3ccf89b003b96c5bf7490524b7e73c995544d4b4fe0c3667047b80dde1315a",
+      "bytes": 22970,
+      "declared_sha256": "8e3ccf89b003b96c5bf7490524b7e73c995544d4b4fe0c3667047b80dde1315a",
+      "match": true,
+      "path": "contract-matrix-v1.1.tsv"
+    },
+    {
+      "actual_sha256": "825d01869f21ca9fae6c5d8083c82d7ba99c076af50dc69baf0001d09541b060",
+      "bytes": 1552,
+      "declared_sha256": "825d01869f21ca9fae6c5d8083c82d7ba99c076af50dc69baf0001d09541b060",
+      "match": true,
+      "path": "D-selfchecks-v1.1.json"
+    },
+    {
+      "actual_sha256": "3eaef2d59cc30f4b6d0f76040f9575d724d2e51317b2bde44d138725861ba11d",
+      "bytes": 1484,
+      "declared_sha256": "3eaef2d59cc30f4b6d0f76040f9575d724d2e51317b2bde44d138725861ba11d",
+      "match": true,
+      "path": "denominator-freeze-v1.1.json"
+    },
+    {
+      "actual_sha256": "a65c4b5f02308ca83444adb8f5b4ecd0c93b4b5bf5321b30ea80a38104af2a26",
+      "bytes": 4513,
+      "declared_sha256": "a65c4b5f02308ca83444adb8f5b4ecd0c93b4b5bf5321b30ea80a38104af2a26",
+      "match": true,
+      "path": "interface-contract-v1.1.json"
+    },
+    {
+      "actual_sha256": "2ed4287b88def4e0c46b32b849e21c1420025ea4819050adb27136d62e3b58ff",
+      "bytes": 2074,
+      "declared_sha256": "2ed4287b88def4e0c46b32b849e21c1420025ea4819050adb27136d62e3b58ff",
+      "match": true,
+      "path": "ledger-semantics-v1.1.json"
+    },
+    {
+      "actual_sha256": "bc3cdbc73236df841316be8d6dfe2df3fe523a271a0798a6dbfd571d6c608ef7",
+      "bytes": 4810,
+      "declared_sha256": "bc3cdbc73236df841316be8d6dfe2df3fe523a271a0798a6dbfd571d6c608ef7",
+      "match": true,
+      "path": "provenance-v1.1.json"
+    },
+    {
+      "actual_sha256": "67f1e351ca934d460d8ed53185bcebd4dc790295ead27f0f904177d83d9a63c2",
+      "bytes": 62347,
+      "declared_sha256": "67f1e351ca934d460d8ed53185bcebd4dc790295ead27f0f904177d83d9a63c2",
+      "match": true,
+      "path": "semantic-conversions-v1.1.tsv"
+    },
+    {
+      "actual_sha256": "253acd0b390c8d8ee01a0b9c828fcdb19689fa1e99cf4c329f6545c4d4974893",
+      "bytes": 4709,
+      "declared_sha256": "253acd0b390c8d8ee01a0b9c828fcdb19689fa1e99cf4c329f6545c4d4974893",
+      "match": true,
+      "path": "threshold-table-v1.1.tsv"
+    },
+    {
+      "actual_sha256": "e54f88abf09cfc04caedb27e04558cb0ce4e80fab36015c3f7d94a222beda7e5",
+      "bytes": 76309,
+      "declared_sha256": "e54f88abf09cfc04caedb27e04558cb0ce4e80fab36015c3f7d94a222beda7e5",
+      "match": true,
+      "path": "traceability-matrix-v1.1.tsv"
+    }
+  ],
+  "baseline_v11_manifest_sha256": "dcc90b0d2624438b9245ff48e3c693f6bca6550d0d0e27a016f1ed9fc6eadf1a",
+  "baseline_v11_pack_digest_declared": "sha256:80472a081d961ea1f811ca2cc6c3e2aa1e59f8737e355a82b20b812dbc343a89",
+  "baseline_v11_pack_digest_match": true,
+  "baseline_v11_pack_digest_recomputed": "sha256:80472a081d961ea1f811ca2cc6c3e2aa1e59f8737e355a82b20b812dbc343a89",
+  "card54_snapshot": {
+    "entry_count": 14,
+    "frozen_copy_dir": "evidence/truth-layer-audit/card54-frozen-snapshot",
+    "snapshot_digest": "sha256:f4c6e2935664dfc420ff20d8b51a47f2b7dd27ee4d530fa8d220e9a22625d4a8",
+    "source_dir": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\GENIE-MAKER-EXPANSION-2026-12-29\\baseline"
+  },
+  "card55_search": {
+    "candidates": [],
+    "note": "User named card44/54/55 current work-order materials; card55 literal was not found. Card44 and Card54 are present; card55 will be disclosed as UNKNOWN/UNLOCATED unless later found, and current two real work orders plus track1/2 closure materials are used as real consumer materials without pretending card55 existed.",
+    "status": "UNLOCATED_IN_AUTHORIZED_READ_ONLY_SURFACES"
+  },
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "digest": "sha256:1ff965434a3f4c6fe6e66ce54eda86ead9fd55210c0b5b812e7fbf16125daf57",
+  "extra_pins": [
+    {
+      "actual_sha256": "2b751e22d550808aa880ecdf9217542bbcca734a777ccb006dc0fc4278183c6f",
+      "declared_sha256": "2b751e22d550808aa880ecdf9217542bbcca734a777ccb006dc0fc4278183c6f",
+      "exists": true,
+      "match": true,
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\SWNF GENIE_Workspace\\gen1\\artifacts\\e12\\candidates\\CAND-E12-DELEGATION-DECAY-001.json",
+      "pin_name": "E12_CAND::CAND-E12-DELEGATION-DECAY-001.json"
+    },
+    {
+      "actual_sha256": "df5a83e4d5d68bd883832e07d317bbeb0051fbbd20120f2ef1f727c67af6705b",
+      "declared_sha256": "df5a83e4d5d68bd883832e07d317bbeb0051fbbd20120f2ef1f727c67af6705b",
+      "exists": true,
+      "match": true,
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\SWNF GENIE_Workspace\\gen1\\artifacts\\e12\\candidates\\CAND-E12-EFFECT-RECONCILIATION-001.json",
+      "pin_name": "E12_CAND::CAND-E12-EFFECT-RECONCILIATION-001.json"
+    },
+    {
+      "actual_sha256": "a6f68998777365f9c64490546104a5e4cf75a2784270bd091cfdcaaf2c92bdd6",
+      "declared_sha256": "a6f68998777365f9c64490546104a5e4cf75a2784270bd091cfdcaaf2c92bdd6",
+      "exists": true,
+      "match": true,
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\SWNF GENIE_Workspace\\gen1\\artifacts\\e12\\candidates\\CAND-E12-EVOLUTION-ELIGIBILITY-001.json",
+      "pin_name": "E12_CAND::CAND-E12-EVOLUTION-ELIGIBILITY-001.json"
+    },
+    {
+      "actual_sha256": "3e7904c962e10b43994adb741fbd5dc2f7435b8182cb45c4d830fb3244548f6f",
+      "declared_sha256": "3e7904c962e10b43994adb741fbd5dc2f7435b8182cb45c4d830fb3244548f6f",
+      "exists": true,
+      "match": true,
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\SWNF GENIE_Workspace\\gen1\\artifacts\\e12\\candidates\\CAND-E12-PERMIT-INTERCEPTION-001.json",
+      "pin_name": "E12_CAND::CAND-E12-PERMIT-INTERCEPTION-001.json"
+    },
+    {
+      "actual_sha256": "bf48f139010d6d207a49c1b548c9bc8168b086f56fc494109a7823852d993919",
+      "declared_sha256": "bf48f139010d6d207a49c1b548c9bc8168b086f56fc494109a7823852d993919",
+      "exists": true,
+      "match": true,
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\SWNF GENIE_Workspace\\gen1\\artifacts\\e12\\candidates\\CAND-E12-SWNF-REUSE-ENTRY-001.json",
+      "pin_name": "E12_CAND::CAND-E12-SWNF-REUSE-ENTRY-001.json"
+    },
+    {
+      "actual_sha256": "0766d4d6790fa5e42639879f1e2a833cd3c7c99d92406ea7133e65e5c1ac7487",
+      "declared_sha256": "0766d4d6790fa5e42639879f1e2a833cd3c7c99d92406ea7133e65e5c1ac7487",
+      "exists": true,
+      "match": true,
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\research\\2026-12-27_五SESSION_SUNF-VNMCE整合研究包\\40_升級新版總規劃CKRS\\CKRS_E12-SUNF-VNMCE_SWNF-GENIE-MAKER_升級新版總規劃_2026-12-28.md",
+      "pin_name": "PACK40"
+    },
+    {
+      "actual_sha256": "2ddc5eae4759f2c795cb52f845737d4104aba778eca6c6ed6271632c639eb70b",
+      "declared_sha256": "2ddc5eae4759f2c795cb52f845737d4104aba778eca6c6ed6271632c639eb70b",
+      "exists": true,
+      "match": true,
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\research\\2026-12-27_五SESSION_SUNF-VNMCE整合研究包\\39_LAFE收斂修訂版五件分工協作CKRS\\CKRS_LAFE收斂修訂版_五件分工協作_部件按件預算_2026-12-28.md",
+      "pin_name": "PACK39"
+    },
+    {
+      "actual_sha256": "d606e4af611e2fd9fd227b84d5fea9a7234a7b4ca384e7f635a4e969127d1a43",
+      "declared_sha256": "d606e4af611e2fd9fd227b84d5fea9a7234a7b4ca384e7f635a4e969127d1a43",
+      "exists": true,
+      "match": true,
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\SWNF GENIE_Workspace\\gen1\\baseline-v1\\disposition-policy.json",
+      "pin_name": "GEN1_DISPOSITION"
+    },
+    {
+      "actual_sha256": "582ca2ee9b8b38b22ca999372867ef6d6b0b22b04dfd33b5d26427cf781bb0ae",
+      "declared_sha256": "582ca2ee9b8b38b22ca999372867ef6d6b0b22b04dfd33b5d26427cf781bb0ae",
+      "exists": true,
+      "match": true,
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\SWNF GENIE_Workspace\\gen1\\baseline-v1\\registry-schema.json",
+      "pin_name": "GEN1_SCHEMA"
+    },
+    {
+      "actual_sha256": "f16ab3db58af775833c1c8f71c5a10b1f7f5d55741714e7861d6e5f194cfc2aa",
+      "declared_sha256": "f16ab3db58af775833c1c8f71c5a10b1f7f5d55741714e7861d6e5f194cfc2aa",
+      "exists": true,
+      "match": true,
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\SWNF GENIE_Workspace\\gen1\\baseline-v1\\trial-pool.json",
+      "pin_name": "GEN1_TRIAL"
+    },
+    {
+      "actual_sha256": "00e87231bd5cfd92443160e34596e935453a0031a435b0e455c18d33f588c6b9",
+      "declared_sha256": "00e87231bd5cfd92443160e34596e935453a0031a435b0e455c18d33f588c6b9",
+      "exists": true,
+      "match": true,
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\SWNF GENIE_Workspace\\gen1\\evidence\\cores-build.json",
+      "pin_name": "GEN1_CORES"
+    }
+  ],
+  "extra_pins_all_ok": true,
+  "goal_id": "G-T3-BASELINE-ACTIVATION-2026-12-29",
+  "key_files": [
+    {
+      "bytes": 5177,
+      "exists": true,
+      "name": "owner_acceptance_receipt",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK3-BASELINE-V1.1-2026-12-28\\evidence\\post-acceptance\\OWNER-ACCEPTANCE-RECEIPT.json",
+      "sha256": "ff169649277023a5556847bc13b2569289b67d8ee7c01dc33a07251209bbd8ad"
+    },
+    {
+      "bytes": 2870,
+      "exists": true,
+      "name": "v11_handoff",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK3-BASELINE-V1.1-2026-12-28\\HANDOFF.md",
+      "sha256": "b095b33fa25e297dad0986bbaaf16bc947b4a07697c85074fbf6b843b22c3d5d"
+    },
+    {
+      "bytes": 460,
+      "exists": true,
+      "name": "v11_pack_digest",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK3-BASELINE-V1.1-2026-12-28\\baseline-v1.1\\PACK-DIGEST.json",
+      "sha256": "d63d791f544eaf9a527db849736e4f6004d4cbe00fa1bd42170b63ebe3cd176f"
+    },
+    {
+      "bytes": 607,
+      "exists": true,
+      "name": "v11_version",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK3-BASELINE-V1.1-2026-12-28\\baseline-v1.1\\VERSION.json",
+      "sha256": "80d137503bf02dc3142ef113492f17411884bd6c5752c75b55d7db268f4be5e8"
+    },
+    {
+      "bytes": 276572,
+      "exists": true,
+      "name": "v11_concept_registry",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK3-BASELINE-V1.1-2026-12-28\\baseline-v1.1\\concept-registry-v1.1.tsv",
+      "sha256": "4bea6873aa4870ab9f5867581de646386a95cc99acd6c8fd446a861d903d8a9a"
+    },
+    {
+      "bytes": 9605,
+      "exists": true,
+      "name": "v11_conflicts",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK3-BASELINE-V1.1-2026-12-28\\baseline-v1.1\\conflicts-v1.1.tsv",
+      "sha256": "bcea88785c17d912b7f8082bb132de560e8ddf1a7dcafcb7f1be0216f641ba42"
+    },
+    {
+      "bytes": 12764,
+      "exists": true,
+      "name": "v11_aliases",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK3-BASELINE-V1.1-2026-12-28\\baseline-v1.1\\concept-aliases-v1.1.tsv",
+      "sha256": "9d1df313c158b8583cec8aed1b34aeda4ca9f13a6037f8cb97c3a4af0bfdba97"
+    },
+    {
+      "bytes": 155013,
+      "exists": true,
+      "name": "v11_baseline_doc",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK3-BASELINE-V1.1-2026-12-28\\baseline-v1.1\\BASELINE-V1.1.md",
+      "sha256": "9a3a388113adaa6e6f1e89d70eb4ad3bb6518a9575a887426c434bb3ffec634c"
+    },
+    {
+      "bytes": 1385,
+      "exists": true,
+      "name": "wo_aes_original",
+      "path": "C:\\Projects\\Agent_Workspace\\AES_Workspace\\fleet\\l1l2-lite\\dogfood\\WO-AES-L3-CHECK-001.json",
+      "sha256": "061961e13310c31cd7a3ca2a542adef2e86986a401e687dc9cf38c39755f11de"
+    },
+    {
+      "bytes": 4969,
+      "exists": true,
+      "name": "wo_gen1_truth_events_original",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\SWNF GENIE_Workspace\\gen1\\ledger\\wo-truth-events.json",
+      "sha256": "a3b968e45e65d5d27780b9ddb215825877f2efdfff03aa99c334d4118970fe0d"
+    },
+    {
+      "bytes": 504,
+      "exists": true,
+      "name": "track1_activation_pack_manifest",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK1-GENIE-MAKER-BUILD-2026-12-29\\TRACK3-ACTIVATION\\CONSUMER-SUPPORT\\PACK-MANIFEST.json",
+      "sha256": "7e82a663d7a06ac83f9835818949586d636d8cf343c42e35117ebb6fafcd26c2"
+    },
+    {
+      "bytes": 4823,
+      "exists": true,
+      "name": "track1_activation_blind_score",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK1-GENIE-MAKER-BUILD-2026-12-29\\evidence\\track3\\blind-answer.json",
+      "sha256": "fee2b5843221cb62bea87ad5eda49818dfc98f5feb78cb874cd38c8fa0f474ce"
+    },
+    {
+      "bytes": 4185,
+      "exists": true,
+      "name": "track1_activation_citation_gate",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK1-GENIE-MAKER-BUILD-2026-12-29\\evidence\\track3\\citation-gate.json",
+      "sha256": "aa0fa8157a4439018e758792584b21772de00244f0c838c71eb068cad65ebee0"
+    },
+    {
+      "bytes": 88667,
+      "exists": true,
+      "name": "track1_activation_false_negative_batch2",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK1-GENIE-MAKER-BUILD-2026-12-29\\evidence\\track3\\false-negative-batch2.json",
+      "sha256": "819b1c5bdec3d4c43a649697a25967308cab61e86d6451c8a2f141606849ef49"
+    },
+    {
+      "bytes": 297793,
+      "exists": true,
+      "name": "track1_activation_conflict_round2",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK1-GENIE-MAKER-BUILD-2026-12-29\\evidence\\track3\\conflict-round2.json",
+      "sha256": "1663e3ce1b618a442569d63bde55688973c97b74e0e6649299daffa81fb8e31f"
+    },
+    {
+      "bytes": 4612,
+      "exists": true,
+      "name": "track1_activation_drift_five",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK1-GENIE-MAKER-BUILD-2026-12-29\\evidence\\track3\\drift-five-numbers.json",
+      "sha256": "0706bc392151eb897f7db6eca25191b2c3c235a23af8e2b3201607e66b088dd9"
+    },
+    {
+      "bytes": 2289,
+      "exists": true,
+      "name": "track1_activation_s3_cell",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK1-GENIE-MAKER-BUILD-2026-12-29\\TRACK3-ACTIVATION\\S3-TRACK3-CELL-RECONCILIATION.json",
+      "sha256": "5b61bd8addcc39c937d476280d488736317395877366298bea3a7713c5cf02f3"
+    },
+    {
+      "bytes": 6160,
+      "exists": true,
+      "name": "track2_interface_current",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\AES_CKRS_LOOP_E12_CRE_KAF_BLUEPRINT_2026-12-25\\track2-closure-2026-12-29\\fabric\\TRACK3-INTERFACE.json",
+      "sha256": "021d4cfffe860da4ad2b8d2de1fb676065e7cc001761c6d952a52cf911cb150c"
+    },
+    {
+      "bytes": 3327,
+      "exists": true,
+      "name": "track2_interface_old",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\AES_CKRS_LOOP_E12_CRE_KAF_BLUEPRINT_2026-12-25\\track2-full-2026-12-28\\fabric\\TRACK3-INTERFACE.json",
+      "sha256": "0c475c7197215b678254a643bc78e11179b46b6e066b996905d559f01e114e3d"
+    },
+    {
+      "bytes": 1812,
+      "exists": true,
+      "name": "track2_closure_closeout",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\AES_CKRS_LOOP_E12_CRE_KAF_BLUEPRINT_2026-12-25\\track2-closure-2026-12-29\\CLOSEOUT.md",
+      "sha256": "0a4eb276a35e806805aec4ce5b83cff71e5f57944ee1bad6905905a419912b8e"
+    },
+    {
+      "bytes": 11351,
+      "exists": true,
+      "name": "track2_closure_exit_gate",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\AES_CKRS_LOOP_E12_CRE_KAF_BLUEPRINT_2026-12-25\\track2-closure-2026-12-29\\EXIT-GATE.json",
+      "sha256": "1f858bacc0eac616e5e5047f91c05d597eeabbab5db37d6cc10a58a674291e13"
+    },
+    {
+      "bytes": 22104,
+      "exists": true,
+      "name": "track2_closure_handoff",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\AES_CKRS_LOOP_E12_CRE_KAF_BLUEPRINT_2026-12-25\\track2-closure-2026-12-29\\HANDOFF-S2-S3.md",
+      "sha256": "da1ca8888bd4a1cfc17906aa542e6e535779eda30de43d9b553c562b3208dd1b"
+    },
+    {
+      "bytes": 184803,
+      "exists": true,
+      "name": "track2_supply_manifest",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\AES_CKRS_LOOP_E12_CRE_KAF_BLUEPRINT_2026-12-25\\track2-closure-2026-12-29\\supply-v3\\SUPPLY-MANIFEST.json",
+      "sha256": "92db40b087a211d2bd62c2fd205212c8785fd89461c58aa0290e7f739d81ed53"
+    },
+    {
+      "bytes": 3277,
+      "exists": true,
+      "name": "track1_s3_determination_v2",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK1-GENIE-S3-ENFORCE-READY-2026-12-29\\evidence\\zone1-freeze\\S3-DETERMINATION-v2.json",
+      "sha256": "91612e8bf51094e41cb6f45683b77b2e6122343043969f3086c2b5bcc27223be"
+    },
+    {
+      "bytes": 2502,
+      "exists": true,
+      "name": "track1_s3_grid_v2",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK1-GENIE-S3-ENFORCE-READY-2026-12-29\\evidence\\zone1-freeze\\S3-GRID-v2.tsv",
+      "sha256": "bfb11bca62d3e74e33384d760e638c6cc1cc1bf3fd1a0b8792a1502078d06052"
+    },
+    {
+      "bytes": 13839,
+      "exists": true,
+      "name": "board_card18_gate_draft",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\BOARD-STANDING-AUTH-2026-12-29\\gates\\CARD18-GATE-CRITERIA-DRAFT-9.json",
+      "sha256": "7896da7f2ac79a1a147562c3a2dc4dfd7256e7b0fe2b3c88a2368e310af4bc1e"
+    },
+    {
+      "bytes": 27244,
+      "exists": true,
+      "name": "board_card18_pack",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\BOARD-STANDING-AUTH-2026-12-29\\gates\\CARD18-PROPOSAL-PACK-CURRENT.json",
+      "sha256": "6578472c87192161952e713c231efa55e2bda509f9b9c89c76c864b374e36603"
+    },
+    {
+      "bytes": null,
+      "exists": false,
+      "name": "card5_binding_assessment",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\CARD5-GUARDRAIL-BINDING-2026-12-29\\scope\\CARD5-BINDING-ASSESSMENT.json",
+      "sha256": null
+    },
+    {
+      "bytes": 43344,
+      "exists": true,
+      "name": "card44_ambp",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\SWNF GENIE_Workspace\\research\\2026-12-29_總管看板能力\\02_總管看板能力_AMBP_v1.0.md",
+      "sha256": "4d18c4c226172c248076cc537fe590070a12c1af4b67b0dda1f69b6216fd7bc8"
+    },
+    {
+      "bytes": 19825,
+      "exists": true,
+      "name": "card44_manifest",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\SWNF GENIE_Workspace\\research\\2026-12-29_總管看板能力\\DELIVERY-MANIFEST.json",
+      "sha256": "6523c4efb1c9d864285aab48ebea963c1e5e7ed74cf8a1b5c74fa8232c256612"
+    },
+    {
+      "bytes": 40683,
+      "exists": true,
+      "name": "card54_snapshot_md",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK3-BASELINE-ACTIVATION-2026-12-29\\evidence\\truth-layer-audit\\card54-frozen-snapshot\\NINE-DIM-BASELINE-v1.md",
+      "sha256": "ee40c22ed6f0b0bf4b11c48192ad19844d2ea107644e845a97ddb9999eb49646"
+    },
+    {
+      "bytes": 47605,
+      "exists": true,
+      "name": "card54_snapshot_json",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK3-BASELINE-ACTIVATION-2026-12-29\\evidence\\truth-layer-audit\\card54-frozen-snapshot\\NINE-DIM-BASELINE-v1.json",
+      "sha256": "dc4bc52d687a03955b186b495b44311b2566e802fa6fc875cd8e9f54148ab670"
+    },
+    {
+      "bytes": 204820,
+      "exists": true,
+      "name": "shared_receipt_account",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\SHARED-RECEIPT-ACCOUNT.jsonl",
+      "sha256": "7efcab27fffb18dc2fe0f1f0a4993ff5c1138c3a66f9aa3ee2e869185cc4481d"
+    }
+  ],
+  "native_goal": {
+    "note": "Native goal created without token budget; remainingTokens null.",
+    "objective_bound": true,
+    "token_budget": null
+  },
+  "pins": [
+    {
+      "actual_sha256": "b195609af2cc3a01741c87ddd8d588268e82fde2b45c3b7c7fd43585ce969967",
+      "bytes_actual": 2958863,
+      "bytes_declared": 2958863,
+      "declared_sha256": "b195609af2cc3a01741c87ddd8d588268e82fde2b45c3b7c7fd43585ce969967",
+      "exists": true,
+      "match": true,
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\SWNF GENIE_Workspace\\gen1\\baseline-v1\\registry.tsv",
+      "pin_name": "registry_tsv"
+    },
+    {
+      "actual_sha256": "82efbf2be6e208eefeb989ba3ee0f83e3465b1591925af4747cc8ff1803ba56b",
+      "bytes_actual": 4988928,
+      "bytes_declared": 4988928,
+      "declared_sha256": "82efbf2be6e208eefeb989ba3ee0f83e3465b1591925af4747cc8ff1803ba56b",
+      "exists": true,
+      "match": true,
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\SWNF GENIE_Workspace\\gen1\\baseline-v1\\registry.sqlite",
+      "pin_name": "registry_sqlite"
+    },
+    {
+      "actual_sha256": "f6af995bd36d298bc20f9d34e42623c8ef8738f72209cc8fa56ba17f1caf8838",
+      "bytes_actual": 4608,
+      "bytes_declared": 4608,
+      "declared_sha256": "f6af995bd36d298bc20f9d34e42623c8ef8738f72209cc8fa56ba17f1caf8838",
+      "exists": true,
+      "match": true,
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\SWNF GENIE_Workspace\\gen1\\evidence\\extraction\\baseline-v1.json",
+      "pin_name": "gen1_baseline_json"
+    },
+    {
+      "actual_sha256": "10014e64ae10f02a41f214003464a3d274d15f2920b3a377237ce015bc6d4ead",
+      "bytes_actual": 2116346,
+      "bytes_declared": 2116346,
+      "declared_sha256": "10014e64ae10f02a41f214003464a3d274d15f2920b3a377237ce015bc6d4ead",
+      "exists": true,
+      "match": true,
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\research\\2026-12-27_五SESSION_SUNF-VNMCE整合研究包\\28_最終研究AES-CKRS_GENIE五件全域整合\\Gen0\\E0\\L1-SCOPE.tsv",
+      "pin_name": "L1_SCOPE"
+    },
+    {
+      "actual_sha256": "43593e181b660fcf8935d9e3eaa719bcca04f72e2276593c9f90ef4625115ec9",
+      "bytes_actual": 2345254,
+      "bytes_declared": 2345254,
+      "declared_sha256": "43593e181b660fcf8935d9e3eaa719bcca04f72e2276593c9f90ef4625115ec9",
+      "exists": true,
+      "match": true,
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\research\\2026-12-27_五SESSION_SUNF-VNMCE整合研究包\\28_最終研究AES-CKRS_GENIE五件全域整合\\Gen0\\E0\\L0-INVENTORY.tsv",
+      "pin_name": "L0_INVENTORY"
+    },
+    {
+      "actual_sha256": "027d43c7879cbe6ce3f1b64d697fea5804ff85bd55f0be6080eff529c54954f0",
+      "bytes_actual": 22724,
+      "bytes_declared": 22724,
+      "declared_sha256": "027d43c7879cbe6ce3f1b64d697fea5804ff85bd55f0be6080eff529c54954f0",
+      "exists": true,
+      "match": true,
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\research\\2026-12-27_五SESSION_SUNF-VNMCE整合研究包\\28_最終研究AES-CKRS_GENIE五件全域整合\\Gen0\\E0\\L0-MANIFEST.json",
+      "pin_name": "L0_MANIFEST"
+    },
+    {
+      "actual_sha256": "94ea05a0d5c01d568d7408eee421586f59203d98799f2e494d810a41175229ab",
+      "bytes_actual": 111770,
+      "bytes_declared": 111770,
+      "declared_sha256": "94ea05a0d5c01d568d7408eee421586f59203d98799f2e494d810a41175229ab",
+      "exists": true,
+      "match": true,
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\SWNF GENIE_Workspace\\gen1\\src\\swngenie\\pave.py",
+      "pin_name": "PAVE"
+    },
+    {
+      "actual_sha256": "cd24218578dde4665ed494ddde3f67b65d7376e43ca59d04a702880cc0074d75",
+      "bytes_actual": 54473,
+      "bytes_declared": 54473,
+      "declared_sha256": "cd24218578dde4665ed494ddde3f67b65d7376e43ca59d04a702880cc0074d75",
+      "exists": true,
+      "match": true,
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\SWNF GENIE_Workspace\\gen1\\src\\swngenie\\ioel.py",
+      "pin_name": "IOEL"
+    },
+    {
+      "actual_sha256": "0ced80335b53d6d9a18f37f2681caa95da30e31070df16d448caff3fcc6c532d",
+      "bytes_actual": 42897,
+      "bytes_declared": 42897,
+      "declared_sha256": "0ced80335b53d6d9a18f37f2681caa95da30e31070df16d448caff3fcc6c532d",
+      "exists": true,
+      "match": true,
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\SWNF GENIE_Workspace\\gen1\\src\\swngenie\\came.py",
+      "pin_name": "CAME"
+    },
+    {
+      "actual_sha256": "a3e298801489e17caa4edb447ffe6e9326918bfed8e975709b39b61c7b5154fc",
+      "bytes_actual": 38799,
+      "bytes_declared": 38799,
+      "declared_sha256": "a3e298801489e17caa4edb447ffe6e9326918bfed8e975709b39b61c7b5154fc",
+      "exists": true,
+      "match": true,
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\SWNF GENIE_Workspace\\gen1\\src\\swngenie\\spfr.py",
+      "pin_name": "SPFR"
+    },
+    {
+      "actual_sha256": "d9526e68063775c5f8c54300760cd4009bedb2d2e4451ce2e9ec9d01b3678cbd",
+      "bytes_actual": 68983,
+      "bytes_declared": 68983,
+      "declared_sha256": "d9526e68063775c5f8c54300760cd4009bedb2d2e4451ce2e9ec9d01b3678cbd",
+      "exists": true,
+      "match": true,
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\SWNF GENIE_Workspace\\gen1\\src\\swngenie\\lafe.py",
+      "pin_name": "LAFE"
+    },
+    {
+      "actual_sha256": "7976e42748bedbaab7d6107a084ad00b05a7e9193d765f69b137824dae203ecf",
+      "bytes_actual": 5204,
+      "bytes_declared": 5204,
+      "declared_sha256": "7976e42748bedbaab7d6107a084ad00b05a7e9193d765f69b137824dae203ecf",
+      "exists": true,
+      "match": true,
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\SWNF GENIE_Workspace\\gen1\\MODULE-CONTRACT.md",
+      "pin_name": "MODULE-CONTRACT"
+    },
+    {
+      "actual_sha256": "8107a85d9151e2d4c0a839d83f8adb1f2782d221b3adeb4c6f2f708c2de0e360",
+      "bytes_actual": 6342,
+      "bytes_declared": 6342,
+      "declared_sha256": "8107a85d9151e2d4c0a839d83f8adb1f2782d221b3adeb4c6f2f708c2de0e360",
+      "exists": true,
+      "match": true,
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\SWNF GENIE_Workspace\\gen1\\LAFE.md",
+      "pin_name": "LAFE.md"
+    },
+    {
+      "actual_sha256": "bc726a01830c97e4fbff6182c762f8c8c9148b3326f3e9a5fb0d20ed87aa994a",
+      "bytes_actual": 649485,
+      "bytes_declared": 649485,
+      "declared_sha256": "bc726a01830c97e4fbff6182c762f8c8c9148b3326f3e9a5fb0d20ed87aa994a",
+      "exists": true,
+      "match": true,
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\source\\SUNF-VNMCE V2.0-HMGF_討論.md",
+      "pin_name": "SUNF-VNMCE-V2.0-HMGF"
+    }
+  ],
+  "pins_all_ok": true,
+  "plan_id": "P-T3-BASELINE-ACTIVATION-R1",
+  "schema": "T3BA-START-SNAPSHOT/1",
+  "source_mine": {
+    "archive_receipt_files": 5985,
+    "archive_receipt_tree_digest": "sha256:9d5201473d62d5a556c7d5fe83b93d709e0b18437af8dd19203746febeec5adb",
+    "exists": true,
+    "registered_sample_primary_path": "SWNF資料庫/SWOF/SWOF／GENIE/GENIE/【4】GENIE_v2.0升級資料/【2】GENIE-MAKER/GENIE-MAKER_技術資料庫/【3】SRU_OROCHI_v2.0_專業技術文檔/SRU_OROCHI_v2.0_專業技術文檔_DOC-08.md",
+    "resolved_sample_path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\資料庫\\SWNF資料庫\\SWOF\\SWOF／GENIE\\GENIE\\【4】GENIE_v2.0升級資料\\【2】GENIE-MAKER\\GENIE-MAKER_技術資料庫\\【3】SRU_OROCHI_v2.0_專業技術文檔\\SRU_OROCHI_v2.0_專業技術文檔_DOC-08.md",
+    "root": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\資料庫\\SWNF資料庫",
+    "sample_exists": true,
+    "sample_sha256_match": true
+  },
+  "started_at_local": "2026-12-29T21:35:26+08:00",
+  "started_at_utc": "2026-12-29T13:35:26Z",
+  "write_boundary": [
+    "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK3-BASELINE-ACTIVATION-2026-12-29",
+    "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\SHARED-RECEIPT-ACCOUNT.jsonl (append only)"
+  ]
+}

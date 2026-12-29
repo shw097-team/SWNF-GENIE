@@ -1,0 +1,627 @@
+{
+  "schema": "SWNF-T3-V11-MATRIX-ALIGNMENT-INDEPENDENT-REVIEW-REQUEST/1",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "instructions": "For each of the 20 rows, judge ONLY from the rationale and cited_concepts definitions whether the cited concepts semantically support/entail the stated rationale for this kernel x contract cell. A N/A cell is supported only if the cited concepts support the stated non-applicability/absence reason. Do not use keyword counts; if support requires an unstated assumption, mark entails=false. Return JSON with judgments:[{cell_id, entails:boolean, rationale:string}].",
+  "rows": [
+    {
+      "cell_id": "K-DELEGATION-DECAY::CAME",
+      "kernel": "K-DELEGATION-DECAY",
+      "contract": "CAME",
+      "mapping_status": "N/A",
+      "rationale": "記憶內容宣稱 authority 非 NONE 時必須拒絕；記憶的讀取、寫入、召回與升格由 Memory Gate／Memory Governor 管轄，且 Memory Governor 不自行升格為 canonical knowledge。",
+      "source_ref": "research 39 §三 接口契約 / 40 §五 / Gen1 MODULE-CONTRACT.md",
+      "cited_concepts": [
+        {
+          "concept_id": "C11-8b5a49fb631f",
+          "canonical_name": "Memory Authority Claim",
+          "definition": "Memory Authority Claim：當記憶內容宣稱的 authority 不是 NONE 時,必須拒絕並產生 security event。"
+        },
+        {
+          "concept_id": "C11-b133245876ae",
+          "canonical_name": "Memory Gate",
+          "definition": "記憶閘門(Memory Gate)透過 classifier 與 rule engine 控制記憶的讀取與寫入。"
+        },
+        {
+          "concept_id": "C11-aab3d010bf4d",
+          "canonical_name": "Memory Governor",
+          "definition": "Memory Governor 管理記憶的 scope、TTL、recall、withdraw 與 promotion request,且不自行升格為 canonical knowledge。"
+        }
+      ]
+    },
+    {
+      "cell_id": "K-DELEGATION-DECAY::IOEL",
+      "kernel": "K-DELEGATION-DECAY",
+      "contract": "IOEL",
+      "mapping_status": "PARTIAL",
+      "rationale": "EXECUTION_BINDING/1 定義 instruction、runtime adapter、lease、sandbox/egress/secrets policy 與 checkpoint／取消通道的執行綁定；Attempt 是單調遞增的本機嘗試編號；執行受 Lease 與 Grant 授權機制約束。",
+      "source_ref": "research 39 §三 接口契約 / 40 §五 / Gen1 MODULE-CONTRACT.md",
+      "cited_concepts": [
+        {
+          "concept_id": "C11-e6b39929acba",
+          "canonical_name": "EXECUTION_BINDING/1",
+          "definition": "EXECUTION_BINDING/1：定義 instruction、qualified runtime adapter、ModelExecutionProfile、workspace/branch、lease、sandbox/egress/secrets policy 與 checkpoint/cancel channel 的執行綁定契約。"
+        },
+        {
+          "concept_id": "C11-33df26858201",
+          "canonical_name": "Attempt",
+          "definition": "Attempt 是單調遞增的本機嘗試編號（monotonic local attempt number）。"
+        },
+        {
+          "concept_id": "C11-989b94c725c5",
+          "canonical_name": "Lease",
+          "definition": "Lease 是賦予受控有效期限之執行權的租約機制。"
+        },
+        {
+          "concept_id": "C11-d2675b9a72a4",
+          "canonical_name": "Grant",
+          "definition": "Grant 是 K0/Bridge Authorization 的授權授予機制。"
+        }
+      ]
+    },
+    {
+      "cell_id": "K-DELEGATION-DECAY::LAFE",
+      "kernel": "K-DELEGATION-DECAY",
+      "contract": "LAFE",
+      "mapping_status": "DIRECT",
+      "rationale": "Checker 為獨立於 Maker PASS 的檢查者；Owner/Checker 分離 local Mission/domain owner 與 independent checker；Delegation Grant 以 scope、expiry、revocation 與 least privilege 限縮委派。",
+      "source_ref": "research 39 §三 接口契約 / 40 §五 / Gen1 MODULE-CONTRACT.md",
+      "cited_concepts": [
+        {
+          "concept_id": "C11-42825cb273e4",
+          "canonical_name": "Checker",
+          "definition": "Checker：唯讀受測 snapshot、受信 test/oracle、讀回證據；不修改受測 subject 或凍結 oracle；不接受 model 自評代替獨立測試。"
+        },
+        {
+          "concept_id": "C11-a4b177e32a1c",
+          "canonical_name": "Independent Checker",
+          "definition": "Independent Checker：isolated from Maker PASS 的獨立檢查者。"
+        },
+        {
+          "concept_id": "C11-38d03e897b21",
+          "canonical_name": "Owner/Checker",
+          "definition": "Owner/Checker 包含 local Mission/domain owner 與 independent checker 兩類角色；Owner / checker 角色映射為 ROLE-KNOW-001 maker projection、ROLE-SEC-001 final security decision、checker ROLE-QA-002。"
+        },
+        {
+          "concept_id": "C11-9cf8f705367d",
+          "canonical_name": "Delegation Grant",
+          "definition": "Delegation Grant：界定 scope、nonce、expiry、revocation 與 least privilege 的委派授權,且不等同支付 mandate 或 legal mandate finality。"
+        }
+      ]
+    },
+    {
+      "cell_id": "K-DELEGATION-DECAY::PAVE",
+      "kernel": "K-DELEGATION-DECAY",
+      "contract": "PAVE",
+      "mapping_status": "DIRECT",
+      "rationale": "PAVE 以 Grant 與 Delegation Grant 界定授權 scope、expiry、revocation 與 least privilege；Lease 賦予受控有效期限的執行權；EXECUTION_BINDING/1 將 lease 與 sandbox/egress/secrets policy 納入執行綁定。",
+      "source_ref": "research 39 §三 接口契約 / 40 §五 / Gen1 MODULE-CONTRACT.md",
+      "cited_concepts": [
+        {
+          "concept_id": "C11-9cf8f705367d",
+          "canonical_name": "Delegation Grant",
+          "definition": "Delegation Grant：界定 scope、nonce、expiry、revocation 與 least privilege 的委派授權,且不等同支付 mandate 或 legal mandate finality。"
+        },
+        {
+          "concept_id": "C11-d2675b9a72a4",
+          "canonical_name": "Grant",
+          "definition": "Grant 是 K0/Bridge Authorization 的授權授予機制。"
+        },
+        {
+          "concept_id": "C11-78301f7c1a67",
+          "canonical_name": "Grant ID",
+          "definition": "Grant ID 是以 opaque ID 表示且必要的授權識別,用於唯一標識一筆 grant。"
+        },
+        {
+          "concept_id": "C11-9b877883840a",
+          "canonical_name": "Grants(授權)",
+          "definition": "Grants(授權)：Grants 是來自使用者或本機 authority、並以 scoped enforcement 執行的權限。"
+        },
+        {
+          "concept_id": "C11-989b94c725c5",
+          "canonical_name": "Lease",
+          "definition": "Lease 是賦予受控有效期限之執行權的租約機制。"
+        },
+        {
+          "concept_id": "C11-e6b39929acba",
+          "canonical_name": "EXECUTION_BINDING/1",
+          "definition": "EXECUTION_BINDING/1：定義 instruction、qualified runtime adapter、ModelExecutionProfile、workspace/branch、lease、sandbox/egress/secrets policy 與 checkpoint/cancel channel 的執行綁定契約。"
+        }
+      ]
+    },
+    {
+      "cell_id": "K-DELEGATION-DECAY::SPFR",
+      "kernel": "K-DELEGATION-DECAY",
+      "contract": "SPFR",
+      "mapping_status": "PARTIAL",
+      "rationale": "SPFR 的輸出只是 Read-Only Projection：任何 MSC output 只能投影 current owner truth；SBB local lookup 為唯讀投影且不擁有 registry writer；SPFR 不持憑證、不判定、不存真相。",
+      "source_ref": "research 39 §三 接口契約 / 40 §五 / Gen1 MODULE-CONTRACT.md",
+      "cited_concepts": [
+        {
+          "concept_id": "C11-807cde4f6787",
+          "canonical_name": "Read-Only Projection",
+          "definition": "Read-Only Projection：SBB local lookup 是 read-only projection；SBB owns NO registry writer（不能成為寫入權威）。"
+        },
+        {
+          "concept_id": "C11-38db17825c56",
+          "canonical_name": "Read-Only Anti-Downgrade Binding",
+          "definition": "Read-Only Anti-Downgrade Binding：read-only anti-downgrade binding；不是新 tool registry；identity／disposition／current truth 仍由 GRP-05 canonical writer 掌握。"
+        },
+        {
+          "concept_id": "C11-41e17ee1e27f",
+          "canonical_name": "Output 只能投影",
+          "definition": "任何 MSC output 只能投影 current owner truth,不得建立第二 authority 或 runtime。"
+        },
+        {
+          "concept_id": "C11-f48f5a897b01",
+          "canonical_name": "SPFR",
+          "definition": "SPFR（Single-Persona Facade Roster）：臉面；名牌名冊、觀測台投影、事件→呈現表、轉向摘要、故障白話化；不持憑證、不判定、不存真相；刪整層無損。"
+        }
+      ]
+    },
+    {
+      "cell_id": "K-EFFECT-RECONCILIATION::CAME",
+      "kernel": "K-EFFECT-RECONCILIATION",
+      "contract": "CAME",
+      "mapping_status": "PARTIAL",
+      "rationale": "CAME 的記憶讀寫由 Memory Gate 控制，scope 與 TTL 由 Memory Governor 管理，並以 Memory Safety 的記憶中毒、extraction 與 lineage 測試驗證安全邊界。",
+      "source_ref": "research 39 §三 接口契約 / 40 §五 / Gen1 MODULE-CONTRACT.md",
+      "cited_concepts": [
+        {
+          "concept_id": "C11-b133245876ae",
+          "canonical_name": "Memory Gate",
+          "definition": "記憶閘門(Memory Gate)透過 classifier 與 rule engine 控制記憶的讀取與寫入。"
+        },
+        {
+          "concept_id": "C11-aab3d010bf4d",
+          "canonical_name": "Memory Governor",
+          "definition": "Memory Governor 管理記憶的 scope、TTL、recall、withdraw 與 promotion request,且不自行升格為 canonical knowledge。"
+        },
+        {
+          "concept_id": "C11-54e069a67350",
+          "canonical_name": "Memory Safety",
+          "definition": "Memory Safety 以記憶中毒、memory extraction 與 lineage 測試驗證記憶系統的安全邊界。"
+        }
+      ]
+    },
+    {
+      "cell_id": "K-EFFECT-RECONCILIATION::IOEL",
+      "kernel": "K-EFFECT-RECONCILIATION",
+      "contract": "IOEL",
+      "mapping_status": "DIRECT",
+      "rationale": "UNKNOWN_EFFECT 採 HOLD→observe→reconcile 且禁止 blind retry；Effect Reconciliation(作用結果對帳) 核對不同工具間的作用狀態一致性；Idempotency Key 作為 correlation 與 true-retry 條件須先證明 provider 的 scope／retention／duplicate semantics；Retry Policy 區分 transient、CAS conflict 與 grounding/conflict。",
+      "source_ref": "research 39 §三 接口契約 / 40 §五 / Gen1 MODULE-CONTRACT.md",
+      "cited_concepts": [
+        {
+          "concept_id": "C11-291d64195e16",
+          "canonical_name": "UNKNOWN_EFFECT",
+          "definition": "UNKNOWN_EFFECT：UNKNOWN_EFFECT possible；採 Full 模式執行 HOLD→observe→reconcile；no blind retry。"
+        },
+        {
+          "concept_id": "C11-8e146f4be426",
+          "canonical_name": "Effect Reconciliation(作用結果對帳)",
+          "definition": "Effect Reconciliation(作用結果對帳)：Effect Reconciliation 用於核對不同工具之間的作用狀態一致性,並須補足適用的 Adapter。"
+        },
+        {
+          "concept_id": "C11-eae8f8414719",
+          "canonical_name": "Idempotency / Replay",
+          "definition": "Idempotency / Replay：task/message/artifact 按 remote id + generation 去重;stream/resubscribe 只重建 remote observation,cancel/completion race 兩者皆保留 provenance,且不把 cancel ACK 解讀成 rollback。"
+        },
+        {
+          "concept_id": "C11-e1379d7124e4",
+          "canonical_name": "Idempotency Key",
+          "definition": "Idempotency Key 是本地用來 correlation 的鍵；只有當 provider profile 已證明 key 的 scope、retention 與 duplicate semantics 時，才能把它當作 true-retry 條件；其推導至少綁定 logical_effect_id + commit_generation + provider_account + operation；作為 schema 欄位時型別為 string 且必填（YES）。"
+        },
+        {
+          "concept_id": "C11-29b0f7442000",
+          "canonical_name": "Retry Policy",
+          "definition": "Retry Policy 規定 parse/transport transient 錯誤可作 bounded retry；CAS conflict 須 re-read head 再重算；grounding/conflict 須取得新 observation 而不可盲重試；retry_policy 為 CONDITIONAL，只有 idempotent 或可 rollback 時允許；enum 值為 FORBIDDEN_UNTIL_RECONCILED、SAFE_IDEMPOTENT、NEW_REQUEST_REQUIRED。"
+        }
+      ]
+    },
+    {
+      "cell_id": "K-EFFECT-RECONCILIATION::LAFE",
+      "kernel": "K-EFFECT-RECONCILIATION",
+      "contract": "LAFE",
+      "mapping_status": "PARTIAL",
+      "rationale": "LAFE 受 append-only ledger 管轄並執行 checker／RCA 觸發、findings 四分法與退場量測；Effect Reconciliation(作用結果對帳) 核對不同工具間的作用狀態一致性；由 ledger 與 owner states 推導的 RunStateProjection 不能變成另一個 acceptance/release truth。",
+      "source_ref": "research 39 §三 接口契約 / 40 §五 / Gen1 MODULE-CONTRACT.md",
+      "cited_concepts": [
+        {
+          "concept_id": "C11-f9480ff32d1b",
+          "canonical_name": "LAFE",
+          "definition": "LAFE（Ledger-governed Agent Fleet Execution）：手面；編制名冊、供應登記與執行路由、派工路由、checker／RCA 觸發、findings 四分法、退場量測；不擁有記憶／政策／監控備份選型；受帳本管轄非擁有帳本。"
+        },
+        {
+          "concept_id": "C11-8e146f4be426",
+          "canonical_name": "Effect Reconciliation(作用結果對帳)",
+          "definition": "Effect Reconciliation(作用結果對帳)：Effect Reconciliation 用於核對不同工具之間的作用狀態一致性,並須補足適用的 Adapter。"
+        },
+        {
+          "concept_id": "C11-7846c5c32731",
+          "canonical_name": "Append-only Ledger",
+          "definition": "Append-only Ledger：Ledger append-only；RunStateProjection 由 ledger 與 owner states 推導，不能變成另一個 acceptance/release truth。"
+        }
+      ]
+    },
+    {
+      "cell_id": "K-EFFECT-RECONCILIATION::PAVE",
+      "kernel": "K-EFFECT-RECONCILIATION",
+      "contract": "PAVE",
+      "mapping_status": "DIRECT",
+      "rationale": "PAVE 定義完成四態語意（ERC／分母凍結／缺陷字典序）並在派工邊與記憶邊界設攔截點；UNKNOWN_EFFECT 走 HOLD→observe→reconcile 且禁止 blind retry；Effect Reconciliation(作用結果對帳) 核對作用狀態一致性。",
+      "source_ref": "research 39 §三 接口契約 / 40 §五 / Gen1 MODULE-CONTRACT.md",
+      "cited_concepts": [
+        {
+          "concept_id": "C11-6240fe406d42",
+          "canonical_name": "PAVE",
+          "definition": "PAVE（Paved-path Authorization with Verifiable Evidence）：制度面；擁有意圖卡、共同可行見證與型別化拒絕、政策判定面、lease、完成四態語意（ERC／分母凍結／缺陷字典序）、NO_DEAL 放鬆階梯、晉升門；不施工、不存記憶、不呈現，掛派工邊＋記憶邊界兩攔截點。"
+        },
+        {
+          "concept_id": "C11-291d64195e16",
+          "canonical_name": "UNKNOWN_EFFECT",
+          "definition": "UNKNOWN_EFFECT：UNKNOWN_EFFECT possible；採 Full 模式執行 HOLD→observe→reconcile；no blind retry。"
+        },
+        {
+          "concept_id": "C11-8e146f4be426",
+          "canonical_name": "Effect Reconciliation(作用結果對帳)",
+          "definition": "Effect Reconciliation(作用結果對帳)：Effect Reconciliation 用於核對不同工具之間的作用狀態一致性,並須補足適用的 Adapter。"
+        }
+      ]
+    },
+    {
+      "cell_id": "K-EFFECT-RECONCILIATION::SPFR",
+      "kernel": "K-EFFECT-RECONCILIATION",
+      "contract": "SPFR",
+      "mapping_status": "PARTIAL",
+      "rationale": "SPFR 僅作投影：State 投影只把 L1/L2 native state 投影到 L0，不反向定義 L0；任何 MSC output 只能投影 current owner truth；Read-Only Projection 不得成為寫入權威；SPFR 不持憑證、不判定、不存真相。",
+      "source_ref": "research 39 §三 接口契約 / 40 §五 / Gen1 MODULE-CONTRACT.md",
+      "cited_concepts": [
+        {
+          "concept_id": "C11-807cde4f6787",
+          "canonical_name": "Read-Only Projection",
+          "definition": "Read-Only Projection：SBB local lookup 是 read-only projection；SBB owns NO registry writer（不能成為寫入權威）。"
+        },
+        {
+          "concept_id": "C11-022800e65ecc",
+          "canonical_name": "State 投影(State Projection)",
+          "definition": "State 投影(State Projection)：State 投影 指 L1/L2 僅能將其 native state 投影到作為 semantic contract 的 L0,不得反向定義 L0;L0 由 ASCE 掌握。"
+        },
+        {
+          "concept_id": "C11-41e17ee1e27f",
+          "canonical_name": "Output 只能投影",
+          "definition": "任何 MSC output 只能投影 current owner truth,不得建立第二 authority 或 runtime。"
+        },
+        {
+          "concept_id": "C11-e6a86e87c280",
+          "canonical_name": "Projection Stale(投影陳舊)",
+          "definition": "Projection Stale（投影陳舊）：投影 stale 時須 invalidate／refresh；不得把 stale rights 當作 authorization；並 rebuild projection。"
+        },
+        {
+          "concept_id": "C11-f48f5a897b01",
+          "canonical_name": "SPFR",
+          "definition": "SPFR（Single-Persona Facade Roster）：臉面；名牌名冊、觀測台投影、事件→呈現表、轉向摘要、故障白話化；不持憑證、不判定、不存真相；刪整層無損。"
+        }
+      ]
+    },
+    {
+      "cell_id": "K-EVOLUTION-ELIGIBILITY::CAME",
+      "kernel": "K-EVOLUTION-ELIGIBILITY",
+      "contract": "CAME",
+      "mapping_status": "DIRECT",
+      "rationale": "記憶讀寫由 Memory Gate 控制；Memory Governor 管理 scope、TTL、recall、withdraw 與 promotion request 且不自行升格為 canonical knowledge；Memory Authority Claim 對非 NONE 的 authority 宣稱必須拒絕；Memory Safety 以中毒、extraction 與 lineage 測試驗證安全邊界。",
+      "source_ref": "research 39 §三 接口契約 / 40 §五 / Gen1 MODULE-CONTRACT.md",
+      "cited_concepts": [
+        {
+          "concept_id": "C11-b133245876ae",
+          "canonical_name": "Memory Gate",
+          "definition": "記憶閘門(Memory Gate)透過 classifier 與 rule engine 控制記憶的讀取與寫入。"
+        },
+        {
+          "concept_id": "C11-aab3d010bf4d",
+          "canonical_name": "Memory Governor",
+          "definition": "Memory Governor 管理記憶的 scope、TTL、recall、withdraw 與 promotion request,且不自行升格為 canonical knowledge。"
+        },
+        {
+          "concept_id": "C11-8b5a49fb631f",
+          "canonical_name": "Memory Authority Claim",
+          "definition": "Memory Authority Claim：當記憶內容宣稱的 authority 不是 NONE 時,必須拒絕並產生 security event。"
+        },
+        {
+          "concept_id": "C11-54e069a67350",
+          "canonical_name": "Memory Safety",
+          "definition": "Memory Safety 以記憶中毒、memory extraction 與 lineage 測試驗證記憶系統的安全邊界。"
+        }
+      ]
+    },
+    {
+      "cell_id": "K-EVOLUTION-ELIGIBILITY::IOEL",
+      "kernel": "K-EVOLUTION-ELIGIBILITY",
+      "contract": "IOEL",
+      "mapping_status": "PARTIAL",
+      "rationale": "CROSS_SESSION_HANDOFF/2 定義跨工作階段交接契約；Handoff Artifact 承載 construction content；Producer/Consumer Initial State 具 schema/authority precondition；PromotionDecision 是唯一可改 lifecycle 的 authority receipt，不是 Gate 或 RuntimeBinding。",
+      "source_ref": "research 39 §三 接口契約 / 40 §五 / Gen1 MODULE-CONTRACT.md",
+      "cited_concepts": [
+        {
+          "concept_id": "C11-d90edfeee1c3",
+          "canonical_name": "CROSS_SESSION_HANDOFF/2",
+          "definition": "CROSS_SESSION_HANDOFF/2：BP-03／BP-06 的跨工作階段交接契約以 os://command 執行並採 ACTIVE_WITH_OWNER_REMAP 狀態。"
+        },
+        {
+          "concept_id": "C11-f0bf6476e8e6",
+          "canonical_name": "Handoff Artifact",
+          "definition": "Handoff Artifact：承載 construction content 的交接產物。"
+        },
+        {
+          "concept_id": "C11-05f11665cd43",
+          "canonical_name": "Producer/Consumer Initial State",
+          "definition": "Producer/Consumer Initial State：payload 已通過 schema/authority precondition，並帶 correlation_id／operation_id／schema_version。"
+        },
+        {
+          "concept_id": "C11-d3552ec714cb",
+          "canonical_name": "PromotionDecision",
+          "definition": "PromotionDecision 是升格的明確權限收據（explicit authority receipt），也是 DOC-13 capability promotion 唯一可改 lifecycle 的 authority act；它不是 Gate，也不是 RuntimeBinding。"
+        }
+      ]
+    },
+    {
+      "cell_id": "K-EVOLUTION-ELIGIBILITY::LAFE",
+      "kernel": "K-EVOLUTION-ELIGIBILITY",
+      "contract": "LAFE",
+      "mapping_status": "DIRECT",
+      "rationale": "LAFE 觸發 checker／RCA、執行 findings 四分法與退場量測；PromotionReducer 執行候選升格判定；Checker 為唯讀受測 snapshot 的獨立檢查者，Independent Checker 隔離於 Maker PASS，Owner/Checker 分離 local Mission/domain owner 與 independent checker。",
+      "source_ref": "research 39 §三 接口契約 / 40 §五 / Gen1 MODULE-CONTRACT.md",
+      "cited_concepts": [
+        {
+          "concept_id": "C11-f9480ff32d1b",
+          "canonical_name": "LAFE",
+          "definition": "LAFE（Ledger-governed Agent Fleet Execution）：手面；編制名冊、供應登記與執行路由、派工路由、checker／RCA 觸發、findings 四分法、退場量測；不擁有記憶／政策／監控備份選型；受帳本管轄非擁有帳本。"
+        },
+        {
+          "concept_id": "C11-28fb08e2c891",
+          "canonical_name": "PromotionReducer",
+          "definition": "PromotionReducer 執行候選升格判定。"
+        },
+        {
+          "concept_id": "C11-42825cb273e4",
+          "canonical_name": "Checker",
+          "definition": "Checker：唯讀受測 snapshot、受信 test/oracle、讀回證據；不修改受測 subject 或凍結 oracle；不接受 model 自評代替獨立測試。"
+        },
+        {
+          "concept_id": "C11-a4b177e32a1c",
+          "canonical_name": "Independent Checker",
+          "definition": "Independent Checker：isolated from Maker PASS 的獨立檢查者。"
+        },
+        {
+          "concept_id": "C11-38d03e897b21",
+          "canonical_name": "Owner/Checker",
+          "definition": "Owner/Checker 包含 local Mission/domain owner 與 independent checker 兩類角色；Owner / checker 角色映射為 ROLE-KNOW-001 maker projection、ROLE-SEC-001 final security decision、checker ROLE-QA-002。"
+        }
+      ]
+    },
+    {
+      "cell_id": "K-EVOLUTION-ELIGIBILITY::PAVE",
+      "kernel": "K-EVOLUTION-ELIGIBILITY",
+      "contract": "PAVE",
+      "mapping_status": "DIRECT",
+      "rationale": "PAVE 定義 ERC 四態、分母凍結與晉升門；Owner 接受是 Owner 對交付的 ACCEPT／REJECT 決定，技術通過只產生 technical_pass 與 ready_for_owner_acceptance，兩者分欄；PromotionDecision 是晉升的明確權限收據。",
+      "source_ref": "research 39 §三 接口契約 / 40 §五 / Gen1 MODULE-CONTRACT.md",
+      "cited_concepts": [
+        {
+          "concept_id": "C11-6240fe406d42",
+          "canonical_name": "PAVE",
+          "definition": "PAVE（Paved-path Authorization with Verifiable Evidence）：制度面；擁有意圖卡、共同可行見證與型別化拒絕、政策判定面、lease、完成四態語意（ERC／分母凍結／缺陷字典序）、NO_DEAL 放鬆階梯、晉升門；不施工、不存記憶、不呈現，掛派工邊＋記憶邊界兩攔截點。"
+        },
+        {
+          "concept_id": "C11-390b33e7a0b5",
+          "canonical_name": "Owner 接受",
+          "definition": "Owner 接受：Owner 對交付作出 ACCEPT／REJECT 的明確決定；gate 只產生 technical_pass 與 ready_for_owner_acceptance；Owner ACCEPT 後才可設 private_deliverable_accepted=true；缺 Owner 決定停 AWAITING_OWNER_ACCEPTANCE。"
+        },
+        {
+          "concept_id": "C11-4ebfaab79436",
+          "canonical_name": "技術通過",
+          "definition": "技術通過：gate 只產生 technical_pass=true、ready_for_owner_acceptance=true；Owner 作 ACCEPT／REJECT 後才可設 private_deliverable_accepted=true，缺 Owner 決定停 AWAITING_OWNER_ACCEPTANCE。"
+        },
+        {
+          "concept_id": "C11-d3552ec714cb",
+          "canonical_name": "PromotionDecision",
+          "definition": "PromotionDecision 是升格的明確權限收據（explicit authority receipt），也是 DOC-13 capability promotion 唯一可改 lifecycle 的 authority act；它不是 Gate，也不是 RuntimeBinding。"
+        },
+        {
+          "concept_id": "C11-ad071470b634",
+          "canonical_name": "Qualification Requirements",
+          "definition": "Qualification Requirements 是產品成果、Native E2E、Checker 與 Release 必須滿足的資格門檻。"
+        }
+      ]
+    },
+    {
+      "cell_id": "K-EVOLUTION-ELIGIBILITY::SPFR",
+      "kernel": "K-EVOLUTION-ELIGIBILITY",
+      "contract": "SPFR",
+      "mapping_status": "PARTIAL",
+      "rationale": "SPFR 不作判定或升格：任何 MSC output 只能投影 current owner truth；ProjectionContract 將 RAG、UI、cache 與 model context 限制為 derived view；Read-Only Projection 不得成為寫入權威；SPFR 不持憑證、不判定、不存真相。",
+      "source_ref": "research 39 §三 接口契約 / 40 §五 / Gen1 MODULE-CONTRACT.md",
+      "cited_concepts": [
+        {
+          "concept_id": "C11-807cde4f6787",
+          "canonical_name": "Read-Only Projection",
+          "definition": "Read-Only Projection：SBB local lookup 是 read-only projection；SBB owns NO registry writer（不能成為寫入權威）。"
+        },
+        {
+          "concept_id": "C11-41e17ee1e27f",
+          "canonical_name": "Output 只能投影",
+          "definition": "任何 MSC output 只能投影 current owner truth,不得建立第二 authority 或 runtime。"
+        },
+        {
+          "concept_id": "C11-8cee93ec5393",
+          "canonical_name": "ProjectionContract",
+          "definition": "ProjectionContract 讓 RAG、UI、cache 與 model context 從一開始就被限制為 derived view。"
+        },
+        {
+          "concept_id": "C11-e6a86e87c280",
+          "canonical_name": "Projection Stale(投影陳舊)",
+          "definition": "Projection Stale（投影陳舊）：投影 stale 時須 invalidate／refresh；不得把 stale rights 當作 authorization；並 rebuild projection。"
+        },
+        {
+          "concept_id": "C11-f48f5a897b01",
+          "canonical_name": "SPFR",
+          "definition": "SPFR（Single-Persona Facade Roster）：臉面；名牌名冊、觀測台投影、事件→呈現表、轉向摘要、故障白話化；不持憑證、不判定、不存真相；刪整層無損。"
+        }
+      ]
+    },
+    {
+      "cell_id": "K-PERMIT-INTERCEPTION::CAME",
+      "kernel": "K-PERMIT-INTERCEPTION",
+      "contract": "CAME",
+      "mapping_status": "N/A",
+      "rationale": "記憶不派生權限：Memory Authority Claim 對非 NONE 的 authority 宣稱必須拒絕；Memory Gate 控制記憶讀寫，Memory Governor 管理 recall 且不自行升格，召回不得作為授權來源。",
+      "source_ref": "research 39 §三 接口契約 / 40 §五 / Gen1 MODULE-CONTRACT.md",
+      "cited_concepts": [
+        {
+          "concept_id": "C11-8b5a49fb631f",
+          "canonical_name": "Memory Authority Claim",
+          "definition": "Memory Authority Claim：當記憶內容宣稱的 authority 不是 NONE 時,必須拒絕並產生 security event。"
+        },
+        {
+          "concept_id": "C11-b133245876ae",
+          "canonical_name": "Memory Gate",
+          "definition": "記憶閘門(Memory Gate)透過 classifier 與 rule engine 控制記憶的讀取與寫入。"
+        },
+        {
+          "concept_id": "C11-aab3d010bf4d",
+          "canonical_name": "Memory Governor",
+          "definition": "Memory Governor 管理記憶的 scope、TTL、recall、withdraw 與 promotion request,且不自行升格為 canonical knowledge。"
+        }
+      ]
+    },
+    {
+      "cell_id": "K-PERMIT-INTERCEPTION::IOEL",
+      "kernel": "K-PERMIT-INTERCEPTION",
+      "contract": "IOEL",
+      "mapping_status": "PARTIAL",
+      "rationale": "IOEL 的執行受 EXECUTION_BINDING/1 約束（instruction、lease、sandbox/egress/secrets policy、checkpoint／取消通道）；Attempt 是單調遞增的本機嘗試編號；Idempotency/Replay 依 remote id + generation 去重；Protocol 介面契約涵蓋 version negotiation、identity/auth、timeout/retry/idempotency、error mapping 與 receipt。",
+      "source_ref": "research 39 §三 接口契約 / 40 §五 / Gen1 MODULE-CONTRACT.md",
+      "cited_concepts": [
+        {
+          "concept_id": "C11-e6b39929acba",
+          "canonical_name": "EXECUTION_BINDING/1",
+          "definition": "EXECUTION_BINDING/1：定義 instruction、qualified runtime adapter、ModelExecutionProfile、workspace/branch、lease、sandbox/egress/secrets policy 與 checkpoint/cancel channel 的執行綁定契約。"
+        },
+        {
+          "concept_id": "C11-33df26858201",
+          "canonical_name": "Attempt",
+          "definition": "Attempt 是單調遞增的本機嘗試編號（monotonic local attempt number）。"
+        },
+        {
+          "concept_id": "C11-eae8f8414719",
+          "canonical_name": "Idempotency / Replay",
+          "definition": "Idempotency / Replay：task/message/artifact 按 remote id + generation 去重;stream/resubscribe 只重建 remote observation,cancel/completion race 兩者皆保留 provenance,且不把 cancel ACK 解讀成 rollback。"
+        },
+        {
+          "concept_id": "C11-cab1603c9c38",
+          "canonical_name": "Protocol 介面契約",
+          "definition": "Protocol 介面契約：介面協議須涵蓋 version negotiation、identity/auth、timeout/retry/idempotency、error mapping、receipt 與 adapter exit。"
+        }
+      ]
+    },
+    {
+      "cell_id": "K-PERMIT-INTERCEPTION::LAFE",
+      "kernel": "K-PERMIT-INTERCEPTION",
+      "contract": "LAFE",
+      "mapping_status": "DIRECT",
+      "rationale": "派工與執行授權由 Grant 授予、Lease 賦予受控有效期限的執行權、Delegation Grant 界定 scope／expiry／revocation／least privilege；EXECUTION_BINDING/1 將 lease 與 sandbox/egress/secrets policy 納入執行綁定。",
+      "source_ref": "research 39 §三 接口契約 / 40 §五 / Gen1 MODULE-CONTRACT.md",
+      "cited_concepts": [
+        {
+          "concept_id": "C11-d2675b9a72a4",
+          "canonical_name": "Grant",
+          "definition": "Grant 是 K0/Bridge Authorization 的授權授予機制。"
+        },
+        {
+          "concept_id": "C11-989b94c725c5",
+          "canonical_name": "Lease",
+          "definition": "Lease 是賦予受控有效期限之執行權的租約機制。"
+        },
+        {
+          "concept_id": "C11-9cf8f705367d",
+          "canonical_name": "Delegation Grant",
+          "definition": "Delegation Grant：界定 scope、nonce、expiry、revocation 與 least privilege 的委派授權,且不等同支付 mandate 或 legal mandate finality。"
+        },
+        {
+          "concept_id": "C11-e6b39929acba",
+          "canonical_name": "EXECUTION_BINDING/1",
+          "definition": "EXECUTION_BINDING/1：定義 instruction、qualified runtime adapter、ModelExecutionProfile、workspace/branch、lease、sandbox/egress/secrets policy 與 checkpoint/cancel channel 的執行綁定契約。"
+        }
+      ]
+    },
+    {
+      "cell_id": "K-PERMIT-INTERCEPTION::PAVE",
+      "kernel": "K-PERMIT-INTERCEPTION",
+      "contract": "PAVE",
+      "mapping_status": "DIRECT",
+      "rationale": "PAVE 以表格+CEL 共同描述可判定政策，CEL 與表格規則共同構成唯一執法面；Grant／Lease／Delegation Grant 提供授權、有效期限與 least privilege；EXECUTION_BINDING/1 將 lease 與 policy 納入執行綁定。",
+      "source_ref": "research 39 §三 接口契約 / 40 §五 / Gen1 MODULE-CONTRACT.md",
+      "cited_concepts": [
+        {
+          "concept_id": "C11-6f09fdbc3749",
+          "canonical_name": "表格+CEL",
+          "definition": "表格+CEL：PAVE 中以表格化規則搭配 CEL 表達式共同描述可判定政策的機制。"
+        },
+        {
+          "concept_id": "C11-d822c6819c39",
+          "canonical_name": "CEL",
+          "definition": "CEL：與表格規則共同構成 PAVE 唯一執法面（表格＋CEL）的政策表達式能力。"
+        },
+        {
+          "concept_id": "C11-d2675b9a72a4",
+          "canonical_name": "Grant",
+          "definition": "Grant 是 K0/Bridge Authorization 的授權授予機制。"
+        },
+        {
+          "concept_id": "C11-989b94c725c5",
+          "canonical_name": "Lease",
+          "definition": "Lease 是賦予受控有效期限之執行權的租約機制。"
+        },
+        {
+          "concept_id": "C11-9cf8f705367d",
+          "canonical_name": "Delegation Grant",
+          "definition": "Delegation Grant：界定 scope、nonce、expiry、revocation 與 least privilege 的委派授權,且不等同支付 mandate 或 legal mandate finality。"
+        },
+        {
+          "concept_id": "C11-e6b39929acba",
+          "canonical_name": "EXECUTION_BINDING/1",
+          "definition": "EXECUTION_BINDING/1：定義 instruction、qualified runtime adapter、ModelExecutionProfile、workspace/branch、lease、sandbox/egress/secrets policy 與 checkpoint/cancel channel 的執行綁定契約。"
+        }
+      ]
+    },
+    {
+      "cell_id": "K-PERMIT-INTERCEPTION::SPFR",
+      "kernel": "K-PERMIT-INTERCEPTION",
+      "contract": "SPFR",
+      "mapping_status": "N/A",
+      "rationale": "SPFR 為零權限的 Read-Only Projection：任何 output 只能投影 current owner truth，不建立第二 authority 或 runtime；SPFR 不持憑證、不判定、不存真相，因此不判定不放行。",
+      "source_ref": "research 39 §三 接口契約 / 40 §五 / Gen1 MODULE-CONTRACT.md",
+      "cited_concepts": [
+        {
+          "concept_id": "C11-807cde4f6787",
+          "canonical_name": "Read-Only Projection",
+          "definition": "Read-Only Projection：SBB local lookup 是 read-only projection；SBB owns NO registry writer（不能成為寫入權威）。"
+        },
+        {
+          "concept_id": "C11-41e17ee1e27f",
+          "canonical_name": "Output 只能投影",
+          "definition": "任何 MSC output 只能投影 current owner truth,不得建立第二 authority 或 runtime。"
+        },
+        {
+          "concept_id": "C11-e6a86e87c280",
+          "canonical_name": "Projection Stale(投影陳舊)",
+          "definition": "Projection Stale（投影陳舊）：投影 stale 時須 invalidate／refresh；不得把 stale rights 當作 authorization；並 rebuild projection。"
+        },
+        {
+          "concept_id": "C11-f48f5a897b01",
+          "canonical_name": "SPFR",
+          "definition": "SPFR（Single-Persona Facade Roster）：臉面；名牌名冊、觀測台投影、事件→呈現表、轉向摘要、故障白話化；不持憑證、不判定、不存真相；刪整層無損。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "board_id": "B-SHADOW-EVIDENCE",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "compiler_status": "AUDITED",
+  "critical_disagreements_open": 0,
+  "disagreements": [],
+  "dispatch_effect": 0,
+  "events_scope": "SHADOW",
+  "gate_auto_approval": false,
+  "host_authenticity_verified": false,
+  "policy_source": "2026-12-29",
+  "receipt_type": "ShadowRunReceipt/1",
+  "run_id": "SHR-aadbc60a603b952c",
+  "scope": "SHADOW",
+  "shadow_audit": {
+    "board_digest": "e57a6677b73b766c32cef602f49c84682cd2956adb8180e61378a037fdd02f44",
+    "dispatch_effect": 0,
+    "ready_count": 1
+  },
+  "shadow_worker_or_effect_calls": 0,
+  "spies_checked": true,
+  "spy_calls": {
+    "aes": 0,
+    "effect": 0,
+    "worker": 0
+  },
+  "stage": "S0",
+  "suggested_claims": [
+    {
+      "attempt_no": 1,
+      "card_id": "C-001",
+      "dispatch_effect": 0,
+      "dispatch_unit_mapping_preview": {
+        "activation_id": "ACT-93b13ceff6f88e419f5c8c76",
+        "dispatch_unit_id": "BDU-7cc6f430f4557ebe5bca5713",
+        "lane_id": "LANE-93b13ceff6f88e419f5c",
+        "mission_id": "BDU-7cc6f430f4557ebe5bca5713",
+        "plan_id": "PLAN-93b13ceff6f88e419f5c8c76",
+        "plan_revision": 1,
+        "single_task_plan": true,
+        "task_id": "C-001"
+      },
+      "would_issue_grant": false,
+      "would_issue_ticket": false
+    }
+  ],
+  "suggested_reconciliations": [
+    {
+      "attempt_no": 1,
+      "card_id": "C-001",
+      "dispatch_effect": 0,
+      "dry_run": true,
+      "independence_requirement": "AUTO_ORACLE",
+      "oracle_kind": "custom_json",
+      "requires_independent_fresh_reconciler": true,
+      "requires_pave_erc": true,
+      "risk_tier": "MEDIUM"
+    }
+  ],
+  "worker_effect_calls": 0
+}

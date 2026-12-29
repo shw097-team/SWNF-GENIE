@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "board/activation_decision/v1",
+  "title": "ActivationDecision v1",
+  "type": "object",
+  "required": [
+    "decision_type",
+    "transition",
+    "policy_id",
+    "policy_digest",
+    "decided_by",
+    "decided_at",
+    "nonce",
+    "auth_receipt"
+  ],
+  "properties": {
+    "decision_type": {
+      "const": "ActivationDecision"
+    },
+    "transition": {
+      "enum": [
+        "S0_TO_S1",
+        "S1_TO_S2"
+      ]
+    },
+    "policy_id": {
+      "type": "string"
+    },
+    "policy_digest": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "decided_by": {
+      "const": "OWNER_PRINCIPAL"
+    },
+    "decided_at": {
+      "type": "string"
+    },
+    "nonce": {
+      "type": "string",
+      "minLength": 1
+    },
+    "auth_receipt": {
+      "type": "object",
+      "required": [
+        "receipt_type",
+        "trusted_entry"
+      ]
+    }
+  }
+}

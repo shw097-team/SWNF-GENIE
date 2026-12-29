@@ -1,0 +1,36 @@
+{
+  "schema": "SWNF-T3-V11-THRESHOLD-REVIEW/1",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "count": 18,
+  "disposition_counts": {
+    "SUPERSEDED_RECORD_ONLY": 1,
+    "RETAINED_STRENGTHENED": 4,
+    "RETAINED": 6,
+    "RETAINED_RECORD": 1,
+    "RETAINED_OPERATIONAL": 1,
+    "PENDING_POST_SECOND_SEAT": 1,
+    "RETAINED_NOT_TRIGGERED": 1,
+    "CLEARED_AS_QUOTA": 3
+  },
+  "quota_or_percentage_conflicts_cleared": [
+    "TH-09",
+    "TH-13",
+    "TH-16"
+  ],
+  "quality_gates_retained": [
+    "TH-02",
+    "TH-03",
+    "TH-04",
+    "TH-05",
+    "TH-06",
+    "TH-08",
+    "TH-10",
+    "TH-11",
+    "TH-12",
+    "TH-14",
+    "TH-15",
+    "TH-17",
+    "TH-18"
+  ],
+  "table": "baseline-v1.1/threshold-table-v1.1.tsv"
+}

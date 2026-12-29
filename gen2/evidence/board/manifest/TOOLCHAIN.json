@@ -1,0 +1,12 @@
+{
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "dependencies": [],
+  "host_authenticity_verified": false,
+  "model_version_note": "Same-model session authoring and SAME_MODEL_BOUNDED fresh-process checker; no external model/provider API used.",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "pytest": "9.1.1",
+  "python": "3.12.16 (main, Dec  8 2026, 22:33:02) [MSC v.1944 64 bit (AMD64)]",
+  "receipt_type": "ToolchainVersionRecord/1",
+  "recorded_at_epoch": 1798552307.0696435,
+  "version_change_policy": "Record any tool/model version change here and rerun affected acceptance (tools/generate_evidence.py + tests/acceptance_runner.py)."
+}

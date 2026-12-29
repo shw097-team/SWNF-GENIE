@@ -1,0 +1,95 @@
+{
+  "adversarial_suite": {
+    "cases": [
+      {
+        "file": "tests/test_s211_adversarial.py",
+        "status": "PASSED",
+        "test": "AdversarialForgeryTests::test_caller_cannot_shift_shadow_window_or_inflate_with_synthetic"
+      },
+      {
+        "file": "tests/test_s211_adversarial.py",
+        "status": "PASSED",
+        "test": "AdversarialForgeryTests::test_forged_card_receipt_digest_rejected"
+      },
+      {
+        "file": "tests/test_s211_adversarial.py",
+        "status": "PASSED",
+        "test": "AdversarialForgeryTests::test_forged_reconciler_stats_and_receipt_rejected"
+      },
+      {
+        "file": "tests/test_s211_adversarial.py",
+        "status": "PASSED",
+        "test": "AdversarialHeaderTests::test_empty_allowlist_and_raw_token_field_denied"
+      },
+      {
+        "file": "tests/test_s211_adversarial.py",
+        "status": "PASSED",
+        "test": "AdversarialHeaderTests::test_forged_headers_loopback_and_host_not_trusted"
+      },
+      {
+        "file": "tests/test_s211_adversarial.py",
+        "status": "PASSED",
+        "test": "AdversarialCanaryTests::test_canary_on_courier_subset_only_would_block"
+      },
+      {
+        "file": "tests/test_s211_adversarial.py",
+        "status": "PASSED",
+        "test": "AdversarialCanaryTests::test_dual_true_same_category_rejected_both_orders"
+      },
+      {
+        "file": "tests/test_s211_adversarial.py",
+        "status": "PASSED",
+        "test": "AdversarialApprovalTests::test_approve_bypass_four_surfaces_rejected_and_journaled"
+      },
+      {
+        "file": "tests/test_s211_adversarial.py",
+        "status": "PASSED",
+        "test": "AdversarialFakeRealTests::test_fake_evidence_cannot_claim_real_dispatch"
+      }
+    ],
+    "exit_code": 0,
+    "mandatory_surfaces": {
+      "approve_bypass_four_surfaces": true,
+      "canary_would_block_only": true,
+      "dual_true_canary": true,
+      "empty_allowlist": true,
+      "fake_real_crossclaim": true,
+      "forged_header": true,
+      "forged_receipt": true,
+      "forged_shadow_stats": true,
+      "forged_stats": true
+    },
+    "ok": true,
+    "raw_ref": "evidence/ADVERSARIAL-TESTS-S2.txt"
+  },
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "full_unit_suite": {
+    "exit_code": 0,
+    "ok": true,
+    "raw_ref": "evidence/UNIT-TESTS-S2.txt",
+    "subtests_passed": 112,
+    "summary": "250 passed, 112 subtests passed in 13.02s",
+    "tests_passed": 250
+  },
+  "generated_at_utc": "2026-12-29T16:04:42.248Z",
+  "host_authenticity_verified": false,
+  "ok": true,
+  "prohibited_effects": {
+    "approve_executed": false,
+    "canary_or_enforce_mutated": false,
+    "llm_agent_started": false,
+    "public_push": false,
+    "real_money_spent_usd": 0,
+    "sunf_assembled": false
+  },
+  "schema": "TRACK1-S2-ADVERSARIAL-NEGATIVES/1",
+  "second_seat_independent_design": {
+    "case_count": 40,
+    "expectation_met_count": 40,
+    "expectation_unmet_ids": [],
+    "note": "Second-seat design refreshed through round7 (final source-closure + delta) against the final fixed code before final seal.",
+    "present": true,
+    "ref": "second-seat/ADVERSARIAL-CASES.json"
+  },
+  "ticket_id": "TRACK1-DAEMON-S2-2026-12-29"
+}

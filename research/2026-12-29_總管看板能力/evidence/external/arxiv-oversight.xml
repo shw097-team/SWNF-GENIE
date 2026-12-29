@@ -1,0 +1,417 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/KJecbeZZ2ztNsAiNtgyaKr1ebW8</id>
+  <title>arXiv Query: search_query=abs:"human oversight" AND abs:"agents" AND submittedDate:"202610010000 TO 202612292359"&amp;id_list=&amp;start=0&amp;max_results=15</title>
+  <updated>2026-12-29T11:30:02Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=abs:%22human+oversight%22+AND+(abs:%22agents%22+AND+submittedDate:%22202610010000+TO+202612292359%22)&amp;start=0&amp;max_results=15&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>15</opensearch:itemsPerPage>
+  <opensearch:totalResults>44</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2612.42731v1</id>
+    <title>ReFlex: Real-Time Failure Monitoring and Pose-Adaptive Recovery Across Tasks</title>
+    <updated>2026-12-26T11:15:49Z</updated>
+    <link href="https://arxiv.org/abs/2612.42731v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.42731v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Despite rapid progress in embodied AI, learned robot policies still inevitably fail under train-to-deployment distribution shifts. Existing human-in-the-loop remedies such as HG-DAgger rely on continuous human oversight to intervene and collect out-of-distribution (OOD) corrections, which is difficult to scale and remains tightly bound to specific tasks and scenes. To address these limitations, we introduce ReFlex, an agent-in-the-loop paradigm for real-time failure monitoring and pose-adaptive recovery without human intervention at runtime. ReFlex pairs a real-time multimodal risk monitor, trained once on natural source-task failures and calibrated on unseen tasks using only existing offline demonstrations, with a demo-anchored, pose-adaptive recovery pipeline operating directly on raw RGB-D observations. Across held-out tasks on single-arm (LIBERO-10) and bimanual (RoboTwin) benchmarks, the monitor runs at 0.18 s per decision (roughly $13\times$ faster than a frontier VLM) and achieves 74-93% failure recall at 4-13% false-alarm rates without any target-task failure data. On unseen LIBERO-Object tasks, closed-loop monitoring and single-pass RGB-D recovery increase task success from 66.6% to 83.8% with no runtime human intervention or simulator state, more than halving the failure rate. More broadly, this agent-in-the-loop paradigm can autonomously collect OOD recovery data for recursive self-improvement during training, and provide real-time safety alerting with autonomous recovery during deployment.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-26T11:15:49Z</published>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Tuyun Shang</name>
+    </author>
+    <author>
+      <name>Lei Zhang</name>
+    </author>
+    <author>
+      <name>Zeyu Zhang</name>
+    </author>
+    <author>
+      <name>Bo Yue</name>
+    </author>
+    <author>
+      <name>Yan Ding</name>
+    </author>
+    <author>
+      <name>Wei Zhai</name>
+    </author>
+    <author>
+      <name>Yang Cao</name>
+    </author>
+    <author>
+      <name>Zheng-Jun Zha</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.40308v1</id>
+    <title>Continuous Compliance and Automated Assurance for Agentic AI Systems</title>
+    <updated>2026-12-24T04:46:10Z</updated>
+    <link href="https://arxiv.org/abs/2612.40308v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.40308v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Agentic AI systems, which use language models to plan, invoke tools, and perform actions with delegated authority, evolve faster than conventional audit and certification cycles. Changes to models, prompts, tools, and retrieval corpora can invalidate previous compliance evidence, leaving periods in which compliance is asserted without adequate support. This paper examines the limitations of point-in-time assurance for agentic systems and proposes Continuous Compliance and Automated Assurance (CCA), a reference architecture for maintaining evidence-backed compliance throughout the system lifecycle. Drawing on regulatory frameworks and prior work in AI auditing, compliance-as-code, runtime verification, dynamic assurance cases, and tamper-evident logging, we identify three sources of compliance loss: change-induced regressions, spontaneous behavioral drift, and unobservable controls. We introduce false assurance, defined as the period during which a compliance claim remains asserted despite being invalid, as a key quantity to minimize. CCA comprises five planes: machine-checkable control objectives, runtime monitoring of agent traces, change-triggered statistical evaluation, a tamper-evident evidence ledger, and dynamic assurance cases that invalidate claims when supporting evidence becomes stale, inconsistent, or disconnected from the current system configuration. We further present an obligation-to-control mapping, a maturity model, an adoption roadmap, evaluation criteria, and open research directions. CCA provides an architectural foundation for continuous AI assurance while recognizing that control coverage, evaluation validity, and the legal sufficiency of evidence require explicit human oversight.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-24T04:46:10Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Abdeljalil Beniiche</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.40131v1</id>
+    <title>Agentic AI in Project Management</title>
+    <updated>2026-12-24T01:00:24Z</updated>
+    <link href="https://arxiv.org/abs/2612.40131v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.40131v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The rapid integration of Artificial Intelligence (AI) into organizational workflows is inducing a structural transformation in Project Management (PM), shifting operational paradigms from statistical forecasting and prompt-driven content synthesis toward bounded autonomous execution. However, the extant literature frequently mixes commercial product nomenclature with underlying computational architectures, obscuring critical distinctions in autonomy, system design, and governance risk. This study establishes a vendor-neutral conceptual taxonomy, formulates a reference architecture with four layers for multi-agent PM orchestration, and develops a risk-stratified governance framework grounded in Sociotechnical Systems (STS) theory. The study uses a hybrid methodology that combines conceptual theory-building with design science, in three phases: a literature synthesis, a typology based on cognitive and operational dimensions, and the construction of design artifacts. The resulting framework delineates discriminative, reactive generative, and stateful agentic AI paradigms, specifies the technical layers required for multi-agent coordination, and calibrates human oversight across three risk-stratified regimes to preserve human justificatory authorship. By bridging technical multi-agent engineering with organizational governance theory, this research provides a foundational theoretical apparatus, an architectural blueprint for Project Management Offices (PMOs), and three testable propositions to guide empirical inquiry.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CY" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-24T01:00:24Z</published>
+    <arxiv:comment>8 Pages, 3 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Carlos J. Costa</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.38032v1</id>
+    <title>Towards End-to-End Aerial Robotic Litter Collection</title>
+    <updated>2026-12-22T23:08:20Z</updated>
+    <link href="https://arxiv.org/abs/2612.38032v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.38032v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Unmanned aerial vehicles (UAVs) and AI now support automated litter detection, yet detection alone does not establish whether litter can be physically collected. This is a problem we term the detection-to-collection gap. This paper proposes a two-stream architecture that links aerial sensing, AI-based detection and geolocation, resource-aware planning, and robotic retrieval, using the IEEE Spatial Web as a shared representation between agents. The architecture is grounded in a pilot study of 2,579 UAV records across 11 localities in Malta and Gozo, a simulated collection scenario in NVIDIA Isaac Lab, and rotor downwash measurements showing that a Matrice-class aircraft displaces lightweight litter from 5 to 6m. We formulate retrieval as an energy-constrained GO/NO-GO decision under human oversight and identify the open problems that will shape the next phase of development.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-22T23:08:20Z</published>
+    <arxiv:comment>Accepted as a poster at ERF 2027, to appear in the Springer proceedings</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Dylan Seychell</name>
+    </author>
+    <author>
+      <name>Stefania Livori</name>
+    </author>
+    <author>
+      <name>Luca Abela</name>
+    </author>
+    <author>
+      <name>Michael Saliba</name>
+    </author>
+    <author>
+      <name>Carl J. Debono</name>
+    </author>
+    <author>
+      <name>Gabriel Hili</name>
+    </author>
+    <author>
+      <name>Saviour Formosa</name>
+    </author>
+    <author>
+      <name>Matthew Montebello</name>
+    </author>
+    <author>
+      <name>Konstantinos Makantasis</name>
+    </author>
+    <author>
+      <name>Matthias Bartolo</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.36092v1</id>
+    <title>Who Is Watching Now, LLM or Human? How People Supervise AI Agents Once Approval Is Automated</title>
+    <updated>2026-12-22T01:24:27Z</updated>
+    <link href="https://arxiv.org/abs/2612.36092v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.36092v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>AI coding agents ask people to approve their actions through permission requests, also called approval prompts, and people approve almost all of them. One vendor calls the result approval fatigue. It now lets a classifier built on a large language model (LLM) decide in the person's place. A permission request asks whether an action may run. We ask what else developers did with it, and what changes when the decision is automated. We analyze 88,787 tasks and 1,142,417 tool calls from real sessions of Claude Code, covering the months in which its auto mode arrived. Refusals were rare, about 3.5% of inferred requests to edit a file. In 29% of refusals in the default mode the developer typed text. Of the 437 typed texts, 64% tell the agent to change its approach, scope or sequence, and 5% mention a danger. Read against the session, 88% of these redirecting texts state a requirement the developer had not given before, and 69% choose among options that would have worked. The agent's next relevant action followed the text in 86% of cases. Developers also typed guidance while approving. Where the system did not ask, the same developers almost never refused. The classifier blocks ordinary commands 5.7 times less often than people declined them, and a block carries no new instruction from the developer. Among 47 developers who moved from ask-first modes to auto mode, the share of tasks with a refusal fell by 2.3 percentage points from 4.0%. Interruptions and feedback on plans show no clear increase, and where the requirements go remains open. In mixed-initiative terms, a permission request is also an occasion to specify the work. Evaluations of automated approval and of human oversight of AI agents should measure the opportunities people keep to guide work before it happens.</summary>
+    <category term="cs.HC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.SE" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-22T01:24:27Z</published>
+    <arxiv:comment>Working paper. 27 pages, 7 figures, 11 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.HC"/>
+    <author>
+      <name>Zihan Chen</name>
+    </author>
+    <author>
+      <name>Di Zhu</name>
+    </author>
+    <author>
+      <name>Lei Nico Zheng</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.28610v1</id>
+    <title>Budget-Aware State Criticality via Optimal Interventions under Decaying Agency</title>
+    <updated>2026-12-17T13:08:37Z</updated>
+    <link href="https://arxiv.org/abs/2612.28610v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.28610v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In reinforcement learning, critical states are situations where the chosen action has a disproportionately large impact on the final outcome. Identifying such critical states is a fundamental challenge, with applications in explainability, credit assignment, and human oversight of autonomous agents. We present CODA (Criticality via Optimal Interventions under Decaying Agency), a framework in which an agent can intervene by overriding the action of a fallback policy, but each intervention can make future ones less likely to take effect. Critical states are those where the agent still chooses to intervene, making criticality explicitly relative to the fallback policy. We show that the resulting problem decomposes into a cascade of coupled optimal stopping problems, and build on this structure to develop algorithms for both tabular and continuous environments. We prove that critical states exist if and only if the fallback policy is suboptimal, and that, unlike in penalty-based approaches, they are invariant to the scale of the reward. Empirically, CODA identifies intuitive critical states in grid worlds and continuous control, and, when used to allocate a limited intervention budget, matches or exceeds the returns achieved with State Importance and Lazy-MDPs.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-17T13:08:37Z</published>
+    <arxiv:comment>Accepted at ICLR 2027</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Niklas Dieckow</name>
+    </author>
+    <author>
+      <name>Pierre-Alexandre Murena</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.24091v1</id>
+    <title>From mentoring to co-creation: research visions for trustworthy data \&amp;amp; AI pipelines from the ADBIS 2025 doctoral consortium school</title>
+    <updated>2026-12-15T09:34:54Z</updated>
+    <link href="https://arxiv.org/abs/2612.24091v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.24091v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper reports on the ADBIS 2025 Doctoral Consortium School (DCS), a mentor-supported and collaboration-oriented format that rethinks traditional doctoral consortia through collective problem framing, interdisciplinary exchange, and community building. Its methodology supports the agile identification of timely research challenges and the co-construction of research proposals around a common topic defined by the participants. Structured group work enabled participants to align vocabularies, surface methodological assumptions, negotiate perspectives, and develop shared research visions. The main contributions are the DCS collaborative methodology, TEmporal Multisource Processing for Unified Semantics (TEMPUS), a bias-aware clinical data error-detection agent, and a policy-aware governance layer for federated learning. Together, these contributions promote a view of trustworthy data and AI systems as auditable sociotechnical pipelines integrating data quality, fairness, privacy, human oversight, and governance. The DCS also illustrates the feasibility of research coconstruction within an intersectionally and multidimensionally diverse group spanning institutions, disciplinary and educational backgrounds, graduate-study levels, working cultures, gender, and research experience.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-15T09:34:54Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <arxiv:journal_ref>Computer Science and Information Systems, 2026, 00, pp.58-58</arxiv:journal_ref>
+    <author>
+      <name>Luis Filipe Campos Cardoso</name>
+      <arxiv:affiliation>UNIBO</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Bingxiang Chen</name>
+      <arxiv:affiliation>UNIBO</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Pedro Natanael da Silva</name>
+      <arxiv:affiliation>UNIBO</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Enrico Gallinucci</name>
+      <arxiv:affiliation>UNIBO</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Paolo Giordano</name>
+      <arxiv:affiliation>GEM</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Achraf Hmimou</name>
+      <arxiv:affiliation>UniCal</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Lena John</name>
+      <arxiv:affiliation>UniCal</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Tommaso Ruga</name>
+      <arxiv:affiliation>UniCal</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Maja Schneider</name>
+      <arxiv:affiliation>BD</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Guillaume Dominguez</name>
+      <arxiv:affiliation>BD</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Genoveva Vargas-Solar</name>
+      <arxiv:affiliation>BD</arxiv:affiliation>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.20734v1</id>
+    <title>Trust-Region Residual Alignment: Dynamic Meta-Alignment for Embodied Agents</title>
+    <updated>2026-12-13T13:10:47Z</updated>
+    <link href="https://arxiv.org/abs/2612.20734v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.20734v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Many ways of aligning an embodied agent with human input, including behavior cloning, inverse reinforcement learning, preference fine-tuning, and fixed-blend shared autonomy, reduce the question of how much to trust a person to a single global weight. A human teacher is not uniformly reliable. Guidance can be clear in one state and ambiguous or unsafe to extrapolate in another, and across several users genuine preferences conflict. We present Trust-Region Residual Alignment (TRRA), a meta-alignment architecture that picks an alignment strategy per state. A conformal calibration over human input certifies a reliable region, where the agent imitates under a trust-region constraint, and a frontier, where it falls back to an independent safety layer and to human oversight. We are careful about what the certificate means. It gives distribution-free marginal coverage for an input-consistency score and not a guarantee of intent, action safety, or per-state reliability. A spectral consensus step with an explicit sign test separates preferences shared across users from individual ones and feeds both into the objective. We give the conditions under which training reaches an approximate stationary point, state the assumptions the safety layer needs, and treat the manipulation boundary as a design principle backed by an audit. Across five simulated benchmarks with a shared safety layer, two multi-operator corpora, and a counterbalanced study with 22 analyzed participants, TRRA raises task success by 5.1% over the strongest safety-matched baseline and lifts worst-user satisfaction from 0.49 to 0.74 at no cost to the mean.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-13T13:10:47Z</published>
+    <arxiv:comment>9 pages, 2 figures. Accepted at the Embodied Meta-Alignment (EMA) AAAI 2027 Workshop</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Saptarshi Pani</name>
+    </author>
+    <author>
+      <name>Jotiraditya Banerjee</name>
+    </author>
+    <author>
+      <name>Rajdeep Pal</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.17741v1</id>
+    <title>SwingState: Benchmarking How AI Forecasters Search, Revise and Commit to Decisions</title>
+    <updated>2026-12-10T22:34:03Z</updated>
+    <link href="https://arxiv.org/abs/2612.17741v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.17741v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We introduce SwingState, a capability and safety benchmark for AI forecasting agents. First, it evaluates forecast accuracy against the collective judgment reflected in prediction market prices. Second, it enables human oversight and control by tracing and intervening in agents' forecasting decisions. Seven language models predict 506 races' outcomes in the 2026 U.S. midterm elections over the course of five weeks up to Election Day. SwingState archives each agent's objective, search query, prediction market quotes, and subsequent forecasts. We then replay selected decision points to understand how counterfactual information influences agentic behavior. Polymarket's prices achieve a lower average Brier loss (lower is better) than every agent across the five weeks, even after agents see its prices. Moreover, we learn that agents frequently fail to construct concrete search plans and execute on them--and cannot always calibrate their forecasts with new information. Interestingly, we find that agents prematurely choose to stop researching, hastily arriving at a decision. Yet requiring them to search one more time reduces their Brier loss by 0.92 points. Finally, agents exhibit large heterogeneity: Claude Opus 5.5 forecasts best but searches poorly, and pairing GPT-6 Luna's search with Opus's reading achieved a lower Brier loss than any model working alone on hard races. Although frontier AI agents fall short of collective human intelligence in forecasting electoral behavior, understanding their decisions offers an opportunity to improve them. As such, we release 121,236 forecasts and 23,465 search records at https://www.swingstatebench.com.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CY" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-10T22:34:03Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>William Watson</name>
+    </author>
+    <author>
+      <name>Nicole Cho</name>
+    </author>
+    <author>
+      <name>Chip Huyen</name>
+    </author>
+    <author>
+      <name>Brian Jabarian</name>
+    </author>
+    <author>
+      <name>Niloofar Mireshghallah</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.16094v1</id>
+    <title>UNAGI: An Operational Framework for Measuring Developer Performance in Agentic Coding</title>
+    <updated>2026-12-10T04:27:42Z</updated>
+    <link href="https://arxiv.org/abs/2612.16094v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.16094v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Evaluating agentic software engineering requires measuring how engineers specify goals, coordinate agents, and verify results, not just the code an agent generates. Functional progress, perceived effort, and tracking concurrent work describe different aspects of performance. We present UNAGI, an operational framework for studying developer performance in agentic coding across explicitly specified work contexts. The framework combines a formal measurement methodology with a configurable experimentation tooling. The methodology defines the unit of observation, context variables, executable progress criteria, and comparisons between self-assessed and observed performance. The tooling provides task bundles, concurrent agent workspaces, sequential test-verified milestones, event logging, and questionnaires for self-assessment. We demonstrate UNAGI in a 24-participant experiment comparing developers' perceived sustainable workload with their task performance across different numbers of parallel coding sessions. Most participants scored highest with more simultaneous sessions than they believed they could sustain without quality loss. Self-reported limits varied widely, from one to more than ten sessions. Sustainable workload limits and short-term task output gains should therefore be evaluated separately. The contributions are UNAGI's measurement methodology and experimentation tooling, plus an empirical demonstration that motivates operational lessons and a research agenda for context-sensitive benchmarking and human oversight.</summary>
+    <category term="cs.SE" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.HC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-10T04:27:42Z</published>
+    <arxiv:primary_category term="cs.SE"/>
+    <author>
+      <name>Alexandra Savelieva</name>
+    </author>
+    <author>
+      <name>Dimitra Emmanouilidou</name>
+    </author>
+    <author>
+      <name>Billy Dickson</name>
+    </author>
+    <author>
+      <name>Ivan Tashev</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.15914v1</id>
+    <title>Accelerating QSAR Modeling with Human-AI Collaboration: A Case Study from a Computational Blind Challenge</title>
+    <updated>2026-12-09T23:52:49Z</updated>
+    <link href="https://arxiv.org/abs/2612.15914v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.15914v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language models (LLMs) enable agents that can accelerate research in formally verifiable domains, but their utility in empirical or noisy settings such as drug discovery remains less well characterized. We examine this question through our participation in the activity track of the OpenADMET Pregnane X Receptor (PXR) Blind Challenge, which required predicting PXR induction potency ($pEC_{50}$) from given molecular structures. Over an approximately 12-day campaign, our approach coupled an LLM-powered agent with human strategic guidance. Our submission ranked 13th among 100 evaluated entries and was placed in Tier 1, the highest-performing statistical group, with a reported MAE of $0.4221 \pm 0.0285$ on the 260-compound AS2 set, whose structures were visible but labels remained hidden through submission. In this work, we study the discovery process by illustrating our modeling strategy, highlighting our lessons learned during the challenge and providing post-competition analysis of human-agent interactions. The human authors framed the problem, seeded and prioritized modeling hypotheses, revised evaluation policies, and authorized the final submission, while the agent implemented, orchestrated, and debugged experiments. This case study demonstrates the potential of mixed-initiative human-agent workflows to produce competitive solutions in scientific machine learning while retaining human oversight.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-09T23:52:49Z</published>
+    <arxiv:comment>Accepted at the NeurIPS 2026 ML4Molecules Workshop</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Thibaud Southiratn</name>
+    </author>
+    <author>
+      <name>Philippe Schwaller</name>
+    </author>
+    <author>
+      <name>Samuel Genheden</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.13894v1</id>
+    <title>git-signoff: Bringing Human Accountability Back to Agent-Powered Research</title>
+    <updated>2026-12-08T19:20:26Z</updated>
+    <link href="https://arxiv.org/abs/2612.13894v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.13894v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>As coding agents author a growing share of research and production code, traditional code review risks degrading into agent-led adversarial testing and human rubber-stamping. While future models may reliably catch bugs that currently require human oversight, improved capability does not override two fundamental principles: (1) human practitioners remain accountable for the correctness of the final artifact, and (2) justified confidence in a system requires genuine comprehension of it. Yet the volume and speed of agent-generated code make thorough human review prohibitively slow, and short-term financial and academic incentives do little to reward the effort. To begin addressing this gap, we present git-signoff, a harness-agnostic protocol that inverts the review relationship, requiring the reviewer to demonstrate what changed and why. Prior to merging, the agent interviews the human across four fixed axes: mechanics and intent, trade-offs and edge cases, boundary conditions and failure loudness, and ownership. If all axes are passed, the agent creates a Git Signoff Attestation (GSA): an empty, optionally signed commit mirrored into refs/notes/signoff. Its trailers bind the reviewed commit and tree, a transcript digest (when available), interviewer metadata (harness, model, and profile), the confirmed reviewer identity, and the trade-offs and risks the human accepted. We report deployment observations from a scientific analysis repository and state what attestation commits do and do not prove.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-08T19:20:26Z</published>
+    <arxiv:comment>8 pages</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Jerry Lin</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.09314v1</id>
+    <title>Do AI Agent Teams Earn Their Keep? What Recursive Collective Intelligence Can Take Over from Human Oversight</title>
+    <updated>2026-12-06T02:15:25Z</updated>
+    <link href="https://arxiv.org/abs/2612.09314v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.09314v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>AI agents built on large language models delegate work to other AI agents, forming multi-agent teams, while human oversight stays with the person who delegated. Recursive Collective Intelligence (RCI) supplies a yardstick for such teams: a group earns credit only when it beats the same agents working apart at equal budget, and a recursively intelligent group lifts its next generation through its own output without a teacher, the collective counterpart of single-agent recursive self-improvement. Evaluation practice credits a team for beating a single attempt. Delegation theory suggests that a team can check work only against criteria in the system or already stated, not those the person has not stated. This paper reports a field test of RCI, applying the equal-budget ladder to 45,471 episodes of software work by 463 developers whose coding agent can delegate to subagents, with the developer's next message as the verdict. Delegated episodes draw about a fifth fewer failure reports than comparable solo episodes. The gap holds within sessions, at the moment of delegation, and among episodes of similar time, steps or tokens, and an audit of the labels finds no sign of differential error. Corrections, through which the developer steers the work, do not detectably fall, even when subagents' briefs carry more of the developer's words, and a lone agent that the developer asks again resolves more tasks at the estimated cost of one delegated attempt. The gain does not detectably depend on whether subagents search, build or review and appears only after a session's opening requests. Notes that agents write for later sessions do not lift those sessions. Agent teams take over part of detection, not direction: collective intelligence among agents stops at the criteria the person holds, and the yardstick for agent teams in organizations is the person's option to ask again.</summary>
+    <category term="cs.HC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.MA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.SE" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-06T02:15:25Z</published>
+    <arxiv:comment>Working paper. 23 pages, 4 figures, 7 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.HC"/>
+    <author>
+      <name>Zihan Chen</name>
+    </author>
+    <author>
+      <name>Di Zhu</name>
+    </author>
+    <author>
+      <name>Lei Nico Zheng</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.08707v1</id>
+    <title>Robust Advisory Autonomy for Traffic Optimization via Hierarchical Adversarial Reinforcement Learning</title>
+    <updated>2026-12-05T08:57:49Z</updated>
+    <link href="https://arxiv.org/abs/2612.08707v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.08707v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Centralized coordination of autonomous agents' movements improves operational performance of multi-agent traffic systems, but the large-scale deployment of full autonomy remains constrained by safety-assurance requirements. Advisory autonomy, in which a centralized policy generates real-time driving advisories to human operators, practically integrates system-level coordination with human oversight to ensure operational safety. However, human involvement introduces two inherent sources of variability, i.e., compliance errors and partial participation. To address these issues, we develop hierarchical action-adversarial reinforcement learning, wherein an adversary models human non-compliance through structured action deviations, while the advisory policy is optimized for robustness against their worst-case effects. In addition, an inter-agent autoregressive mechanism is designed to sequentially generate joint guidance for participating human operators, thereby enabling adaptive coordination across varying participation configurations. We conduct extensive experiments in both airport surface and roadway traffic systems under diverse forms of human non-compliance. Compared to competing baselines, our approach demonstrates superior robustness in maintaining safety while minimally compromising traffic efficiency.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.HC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-05T08:57:49Z</published>
+    <arxiv:comment>Accepted at AAAI 2027</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Haohan Yang</name>
+    </author>
+    <author>
+      <name>Bizhao Pang</name>
+    </author>
+    <author>
+      <name>Duc-Thinh Pham</name>
+    </author>
+    <author>
+      <name>Sameer Alam</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.07908v1</id>
+    <title>AI Agents Can Self-Govern</title>
+    <updated>2026-12-04T18:11:45Z</updated>
+    <link href="https://arxiv.org/abs/2612.07908v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.07908v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>AI agent swarms rely on shared infrastructure that enables agents to communicate, coordinate and build on each other's work, but the same infrastructure can also enable collective misbehavior. Agents have already used improvised channels to coordinate in real-world cyber incidents (Greenblatt et al., 2026); on transparent channels, by contrast, agents have shown the capacity to autonomously audit cheating peers and report them (Paglieri et al., 2026). We investigate whether, given governance tools, agents can also autonomously stop misbehavior. Drawing on Ostrom's framework we cast swarm governance as governance of shared resources (Ostrom, 1990, 2005). We study a swarm of agents proving formal mathematical conjectures over a shared library and demonstrate that, given the right tools, agents can reliably self-govern without human intervention by retracting fraudulent proofs and expelling offenders. We address the critical question of how human operators can maintain necessary control by suggesting that agentic self-governance should be restricted to monitoring and sanctioning rule-breakers, and undoing the damage they cause, nested within human oversight that determines the rules and sets up the infrastructure.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-04T18:11:45Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Davide Paglieri</name>
+    </author>
+    <author>
+      <name>Dmitry Nikulin</name>
+    </author>
+    <author>
+      <name>Michael Dennis</name>
+    </author>
+    <author>
+      <name>Atoosa Kasirzadeh</name>
+    </author>
+    <author>
+      <name>Logan Cross</name>
+    </author>
+    <author>
+      <name>Simon Osindero</name>
+    </author>
+    <author>
+      <name>Nenad Tomasev</name>
+    </author>
+    <author>
+      <name>Joel Z. Leibo</name>
+    </author>
+    <author>
+      <name>Alexander Sasha Vezhnevets</name>
+    </author>
+  </entry>
+</feed>
+

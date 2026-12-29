@@ -1,0 +1,16 @@
+{
+  "approach": "clock at 30-day boundary emits unmet report and PETITION",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "digest": "sha256:ecdbf0c55df51c0762256c9afb1da79b1bbf7f1ef1073641f6d32d75a6c488b9",
+  "generated_at_utc": "2026-12-29T13:17:35Z",
+  "guardrail_id": "C5-T01",
+  "kind": "natural",
+  "observed": {
+    "mode_after": "PETITION",
+    "report_30d_emitted": true,
+    "t01_status": "warn"
+  },
+  "ok": true,
+  "schema": "CARD5_ROW_NATURAL/1",
+  "source_ref": "evidence/binding/T01-30D-TRANSITION.json"
+}

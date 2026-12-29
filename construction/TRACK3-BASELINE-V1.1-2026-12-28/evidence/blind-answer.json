@@ -1,0 +1,177 @@
+{
+  "schema": "SWNF-T3-V11-BLIND-ANSWER/1",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "generated_at_utc": "2026-12-29T00:28:20Z",
+  "protocol": "fresh subagent read only BASELINE-V1.1.md and questions; no registry/evidence/network",
+  "iteration_history": [
+    {
+      "pass": "v1",
+      "result": "13/14",
+      "unknown": [
+        5
+      ],
+      "fix": "added explicit 常駐部件 sentence to §7"
+    },
+    {
+      "pass": "v2",
+      "result": "14/14",
+      "note": "on prior 195-concept draft; superseded by v1.1 rebuild"
+    },
+    {
+      "pass": "v4",
+      "result": "13/14",
+      "unknown": [
+        12
+      ],
+      "fix": "added explicit work-order citation required fields to §13"
+    },
+    {
+      "pass": "v5",
+      "result": "14/14",
+      "note": "prior 300-concept candidate"
+    },
+    {
+      "pass": "v6",
+      "result": "14/14",
+      "note": "prior 300-concept candidate"
+    },
+    {
+      "pass": "v7",
+      "result": "14/14",
+      "note": "prior 300-concept candidate"
+    },
+    {
+      "pass": "v8",
+      "result": "14/14",
+      "note": "final round-5 304-concept candidate"
+    },
+    {
+      "pass": "v9",
+      "result": "14/14 core; Q13 UNKNOWN on why delete list",
+      "note": "added old→new/deletion-audit rationale to §10; CF-12 wording clarified"
+    },
+    {
+      "pass": "v10",
+      "result": "14/14",
+      "note": "post-R5 fixes 304-concept candidate; fresh read-only reader; 0 UNKNOWN"
+    },
+    {
+      "pass": "v11",
+      "result": "14/14",
+      "note": "post-R6 fixes 304-concept candidate; fresh read-only reader; 0 UNKNOWN"
+    },
+    {
+      "pass": "v16",
+      "result": "14/14",
+      "note": "final 306-concept candidate; fresh read-only reader; 0 UNKNOWN"
+    }
+  ],
+  "final_pass": {
+    "raw_file": "state/blind-answer-raw-v16.md",
+    "answered": 14,
+    "unknown_questions": [],
+    "passed": 14,
+    "total": 14,
+    "questions": [
+      {
+        "q": 1,
+        "answered": true,
+        "unknown": false,
+        "missing_keywords": [],
+        "pass": true
+      },
+      {
+        "q": 2,
+        "answered": true,
+        "unknown": false,
+        "missing_keywords": [],
+        "pass": true
+      },
+      {
+        "q": 3,
+        "answered": true,
+        "unknown": false,
+        "missing_keywords": [],
+        "pass": true
+      },
+      {
+        "q": 4,
+        "answered": true,
+        "unknown": false,
+        "missing_keywords": [],
+        "pass": true
+      },
+      {
+        "q": 5,
+        "answered": true,
+        "unknown": false,
+        "missing_keywords": [],
+        "pass": true
+      },
+      {
+        "q": 6,
+        "answered": true,
+        "unknown": false,
+        "missing_keywords": [],
+        "pass": true
+      },
+      {
+        "q": 7,
+        "answered": true,
+        "unknown": false,
+        "missing_keywords": [],
+        "pass": true
+      },
+      {
+        "q": 8,
+        "answered": true,
+        "unknown": false,
+        "missing_keywords": [],
+        "pass": true
+      },
+      {
+        "q": 9,
+        "answered": true,
+        "unknown": false,
+        "missing_keywords": [],
+        "pass": true
+      },
+      {
+        "q": 10,
+        "answered": true,
+        "unknown": false,
+        "missing_keywords": [],
+        "pass": true
+      },
+      {
+        "q": 11,
+        "answered": true,
+        "unknown": false,
+        "missing_keywords": [],
+        "pass": true
+      },
+      {
+        "q": 12,
+        "answered": true,
+        "unknown": false,
+        "missing_keywords": [],
+        "pass": true
+      },
+      {
+        "q": 13,
+        "answered": true,
+        "unknown": false,
+        "missing_keywords": [],
+        "pass": true
+      },
+      {
+        "q": 14,
+        "answered": true,
+        "unknown": false,
+        "missing_keywords": [],
+        "pass": true
+      }
+    ]
+  },
+  "all_pass": true
+}

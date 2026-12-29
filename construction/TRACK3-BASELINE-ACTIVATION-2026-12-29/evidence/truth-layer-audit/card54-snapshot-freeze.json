@@ -1,0 +1,110 @@
+{
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "entries": [
+    {
+      "bytes": 6769,
+      "copied_sha256": "b7bbc771852639836cbf706c85aa7922d43c7051c0e62c7ad6cc288cf3c1fb51",
+      "relative_path": "AMBP-FULL-ERRATA.md",
+      "sha256": "b7bbc771852639836cbf706c85aa7922d43c7051c0e62c7ad6cc288cf3c1fb51",
+      "source_path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\GENIE-MAKER-EXPANSION-2026-12-29\\baseline\\AMBP-FULL-ERRATA.md"
+    },
+    {
+      "bytes": 9036,
+      "copied_sha256": "6a32b7f719760442a7745e218fef5c38fa6286012a759f3737626ede03a12d1a",
+      "relative_path": "BASELINE-CLAIM-RECONCILIATION.tsv",
+      "sha256": "6a32b7f719760442a7745e218fef5c38fa6286012a759f3737626ede03a12d1a",
+      "source_path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\GENIE-MAKER-EXPANSION-2026-12-29\\baseline\\BASELINE-CLAIM-RECONCILIATION.tsv"
+    },
+    {
+      "bytes": 7949,
+      "copied_sha256": "12cc206d10f7a64346b5071a94840eeb05bab66f64677531e675a78dd999dfdf",
+      "relative_path": "CLAIM-EXTRACTION-SUMMARY.json",
+      "sha256": "12cc206d10f7a64346b5071a94840eeb05bab66f64677531e675a78dd999dfdf",
+      "source_path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\GENIE-MAKER-EXPANSION-2026-12-29\\baseline\\CLAIM-EXTRACTION-SUMMARY.json"
+    },
+    {
+      "bytes": 804482,
+      "copied_sha256": "1f7c62bdd241cf59d02c790a537d981b702bac91b455d9b8462e230a424a2b2c",
+      "relative_path": "CLAIM-LEDGER.tsv",
+      "sha256": "1f7c62bdd241cf59d02c790a537d981b702bac91b455d9b8462e230a424a2b2c",
+      "source_path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\GENIE-MAKER-EXPANSION-2026-12-29\\baseline\\CLAIM-LEDGER.tsv"
+    },
+    {
+      "bytes": 6353,
+      "copied_sha256": "a19e41629832f06e9a439e51ca2850c0673fbfefb1fe1c47e244ebd91504979a",
+      "relative_path": "CONFLICT-ADJUDICATION.md",
+      "sha256": "a19e41629832f06e9a439e51ca2850c0673fbfefb1fe1c47e244ebd91504979a",
+      "source_path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\GENIE-MAKER-EXPANSION-2026-12-29\\baseline\\CONFLICT-ADJUDICATION.md"
+    },
+    {
+      "bytes": 3861,
+      "copied_sha256": "469b3fe1fde1f863aeb71a728ef9e7b1df8056bdcdbac35c21753e63a78a38a4",
+      "relative_path": "CONFLICT-ADJUDICATION.tsv",
+      "sha256": "469b3fe1fde1f863aeb71a728ef9e7b1df8056bdcdbac35c21753e63a78a38a4",
+      "source_path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\GENIE-MAKER-EXPANSION-2026-12-29\\baseline\\CONFLICT-ADJUDICATION.tsv"
+    },
+    {
+      "bytes": 2778,
+      "copied_sha256": "6711181ab76f7f1904573d1268bcb6aecc71706a9fbd5580b8cf757ec51c7666",
+      "relative_path": "EXTRACTION-COVERAGE.tsv",
+      "sha256": "6711181ab76f7f1904573d1268bcb6aecc71706a9fbd5580b8cf757ec51c7666",
+      "source_path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\GENIE-MAKER-EXPANSION-2026-12-29\\baseline\\EXTRACTION-COVERAGE.tsv"
+    },
+    {
+      "bytes": 1983,
+      "copied_sha256": "3739d73d205366ebeb2957d17277dff1f54681e29d79c6de31a14052ed5e2fae",
+      "relative_path": "MUSE-APPENDIX-RECONCILIATION.md",
+      "sha256": "3739d73d205366ebeb2957d17277dff1f54681e29d79c6de31a14052ed5e2fae",
+      "source_path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\GENIE-MAKER-EXPANSION-2026-12-29\\baseline\\MUSE-APPENDIX-RECONCILIATION.md"
+    },
+    {
+      "bytes": 47605,
+      "copied_sha256": "dc4bc52d687a03955b186b495b44311b2566e802fa6fc875cd8e9f54148ab670",
+      "relative_path": "NINE-DIM-BASELINE-v1.json",
+      "sha256": "dc4bc52d687a03955b186b495b44311b2566e802fa6fc875cd8e9f54148ab670",
+      "source_path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\GENIE-MAKER-EXPANSION-2026-12-29\\baseline\\NINE-DIM-BASELINE-v1.json"
+    },
+    {
+      "bytes": 40683,
+      "copied_sha256": "ee40c22ed6f0b0bf4b11c48192ad19844d2ea107644e845a97ddb9999eb49646",
+      "relative_path": "NINE-DIM-BASELINE-v1.md",
+      "sha256": "ee40c22ed6f0b0bf4b11c48192ad19844d2ea107644e845a97ddb9999eb49646",
+      "source_path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\GENIE-MAKER-EXPANSION-2026-12-29\\baseline\\NINE-DIM-BASELINE-v1.md"
+    },
+    {
+      "bytes": 308,
+      "copied_sha256": "713cb36d81a9121a01f3249376e07e83e70a6d61d88a3b3b420f3399c8037185",
+      "relative_path": "OLD-MINE-DISPOSITION-SUMMARY.json",
+      "sha256": "713cb36d81a9121a01f3249376e07e83e70a6d61d88a3b3b420f3399c8037185",
+      "source_path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\GENIE-MAKER-EXPANSION-2026-12-29\\baseline\\OLD-MINE-DISPOSITION-SUMMARY.json"
+    },
+    {
+      "bytes": 14273,
+      "copied_sha256": "c2487620f6bbe615b5002b1373c6f188a22112d8b3f337e013e877efea9aa804",
+      "relative_path": "OLD-MINE-DISPOSITION.tsv",
+      "sha256": "c2487620f6bbe615b5002b1373c6f188a22112d8b3f337e013e877efea9aa804",
+      "source_path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\GENIE-MAKER-EXPANSION-2026-12-29\\baseline\\OLD-MINE-DISPOSITION.tsv"
+    },
+    {
+      "bytes": 3237,
+      "copied_sha256": "67ac952321455b7f0085b8a5560bee8feebcf41f691723e4a548d0e3d2c82e5d",
+      "relative_path": "SATURATION-LOG.json",
+      "sha256": "67ac952321455b7f0085b8a5560bee8feebcf41f691723e4a548d0e3d2c82e5d",
+      "source_path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\GENIE-MAKER-EXPANSION-2026-12-29\\baseline\\SATURATION-LOG.json"
+    },
+    {
+      "bytes": 1223,
+      "copied_sha256": "217fae2c6fd73ef9f21d77365cc4efafa930c58f78103119c30a45d583cf95ca",
+      "relative_path": "SATURATION-LOG.md",
+      "sha256": "217fae2c6fd73ef9f21d77365cc4efafa930c58f78103119c30a45d583cf95ca",
+      "source_path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\GENIE-MAKER-EXPANSION-2026-12-29\\baseline\\SATURATION-LOG.md"
+    }
+  ],
+  "entry_count": 14,
+  "frozen_at_utc": "2026-12-29T13:35:26Z",
+  "frozen_copy_dir": "evidence/truth-layer-audit/card54-frozen-snapshot",
+  "note": "Card54 referenced here is the GENIE-MAKER-EXPANSION-2026-12-29/baseline nine-dim draft snapshot; original is read-only and copy is for drift detection.",
+  "schema": "T3BA-CARD54-SNAPSHOT-FREEZE/1",
+  "snapshot_digest": "sha256:f4c6e2935664dfc420ff20d8b51a47f2b7dd27ee4d530fa8d220e9a22625d4a8",
+  "source_dir": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\GENIE-MAKER-EXPANSION-2026-12-29\\baseline"
+}

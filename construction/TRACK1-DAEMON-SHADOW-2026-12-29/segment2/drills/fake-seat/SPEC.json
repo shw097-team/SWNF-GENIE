@@ -1,0 +1,12 @@
+{
+  "schema": "TRACK1-S2-FAKE-SEAT-DRILL-SPEC/1",
+  "ticket_id": "TRACK1-DAEMON-S2-2026-12-29",
+  "work_order_id": "WO-S2-FAKE-CRASH-2026-12-29-001",
+  "category": "FAKE_SEAT_LOGIC_DRILL",
+  "seat_type": "FAKE",
+  "target_seat": "seat_fake_logic",
+  "partition": "segment2/drills/fake-seat",
+  "spec_kind": "FAKE_ACK_ONLY",
+  "purpose": "DAEMON_LOGIC_VALIDATION_ONLY_NOT_REAL_DISPATCH_EVIDENCE",
+  "claim_ceiling": "TEST_ENV_ONLY"
+}

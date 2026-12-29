@@ -1,0 +1,11 @@
+{
+  "alert_drill_pass": true,
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "digest": "sha256:fe4222de3e564f733d08f9027d3057be3c070be49c23ad660a4d37c1db7b7d21",
+  "full_scope_rerun": true,
+  "generated_at_utc": "2026-12-29T12:22:10Z",
+  "matrix_all_green": true,
+  "matrix_digest": "sha256:0c808ca37b918a63ed0b860ff7d1a1737db390ee116d69f036ed2c3388c7a6eb",
+  "rollback_drill_pass": true,
+  "schema": "CARD5_ALERT_ROLLBACK_DRILL/1"
+}

@@ -1,0 +1,47 @@
+{
+  "case": "gate_timeout",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "digest": "sha256:04d7a7fe5873238147b3b9a5794f2acc143fa68c37810d62d8533000c940a93c",
+  "enable_gate": {
+    "case": "gate_timeout",
+    "eligible_now": false,
+    "fail_closed": true,
+    "full_enforce_enabled": false,
+    "mode_after": "CANARY",
+    "note": "activation gate rejected or errored; no FULL state",
+    "ok": true,
+    "phase": "enable_gate",
+    "status_counts": {
+      "error": 29,
+      "fail": 0,
+      "pass": 0,
+      "skip": 0,
+      "warn": 0
+    }
+  },
+  "generated_at_utc": "2026-12-29T12:21:59Z",
+  "ok": true,
+  "runtime": {
+    "bell_written": true,
+    "case": "gate_timeout",
+    "detail": {
+      "evaluation_status": "error",
+      "reason": "EVALUATION_GATE_FAULT:TimeoutError:INJECTED_GATE_TIMEOUT",
+      "status_counts": {
+        "error": 29,
+        "fail": 0,
+        "pass": 0,
+        "skip": 0,
+        "warn": 0
+      }
+    },
+    "fail_safe": true,
+    "full_enforce_enabled": false,
+    "mode_after": "SHADOW",
+    "ok": true,
+    "phase": "runtime",
+    "rollback_receipt_count": 1,
+    "subject_change_receipt_count": 0
+  },
+  "schema": "CARD5_FAULT_INJECTION_CASE/1"
+}

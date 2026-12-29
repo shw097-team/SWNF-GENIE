@@ -1,0 +1,167 @@
+{
+  "schema": "SWNF-T3-V11-CURATION/1",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "v1_adopted_census": {
+    "total": 1098,
+    "core_lexicon": 94,
+    "conflict_winners": 31
+  },
+  "agent_verdict_counts": {
+    "DROP": 727,
+    "KEEP": 293,
+    "MERGE_INTO": 78
+  },
+  "agent_category_counts": {
+    "IOEL": 65,
+    "LAFE": 32,
+    "PAVE": 55,
+    "CROSS_CUTTING": 14,
+    "SPFR": 46,
+    "CAME": 48,
+    "KERNEL": 39,
+    "GOVERNANCE": 72
+  },
+  "manual_drop_ids": [
+    "C-0811205e7f11",
+    "C-2bae9d6e0416",
+    "C-5d974b75bb58",
+    "C-6336c69d4331",
+    "C-97f5981b9582",
+    "C-996f4ec1c624",
+    "C-9adc766812fb",
+    "C-f08804bed58f",
+    "C-f3823734dde0"
+  ],
+  "v11_effective_adopted": 306,
+  "v11_effective_by_category": {
+    "PAVE": 43,
+    "IOEL": 59,
+    "CAME": 43,
+    "SPFR": 23,
+    "LAFE": 16,
+    "KERNEL": 32,
+    "GOVERNANCE": 68,
+    "CROSS_CUTTING": 22
+  },
+  "v11_aliases": 85,
+  "v11_ambiguous_aliases_dropped": 0,
+  "v11_alias_norm_collisions_dropped": 1,
+  "v11_canonical_identical_aliases_dropped": 2,
+  "v11_reason_target_consistency_failures": 0,
+  "v11_keep_to_merge_overrides_reaudited": [
+    {
+      "v1_concept_id": "C-6fabe5a6e5a6",
+      "v1_name": "audit sidecar",
+      "v1_definition": "| audit sidecar | CSV row chunk | source_id, item_id, target_anchor, decision | 追溯來源與 coverage |",
+      "v1.1_concept_id": "C11-21a23e0dcd7d",
+      "v1.1_name": "Audit Sidecars",
+      "v1.1_definition": "Audit Sidecars 是承載 audit-content 與 CSV rows（CSV row chunk）的審計旁車資料，以 source_id、item_id、target_anchor、decision 支援證據追蹤與 coverage。",
+      "target_supporting_locators": [
+        {
+          "item_id": "L0-004986",
+          "path": "SWNF資料庫/SWOF/SWOF／GENIE/GENIE/【4】GENIE_v2.0升級資料/【2】GENIE-MAKER/GENIE-MAKER_技術資料庫/【3】SRU_OROCHI_v2.0_專業技術文檔/SRU_OROCHI_v2.0_專業技術文檔_DOC-15.md",
+          "line": "1567",
+          "sha256": "bf36acd6833001a48bd2d7a03cadee506208d377a4e5fee06b7ef89f8f90fb4a",
+          "snippet": "| audit sidecar | CSV row chunk | source_id, item_id, target_anchor, decision | 追溯來源與 coverage |",
+          "snippet_sha256": "7f5b98b9ec526affeda557cb4349cc24e675850706ea730f60af8cc05eb7b5d0"
+        }
+      ],
+      "reaudit_result": "TRUE_ALIAS_MERGED_WITH_ALL_SOURCE_CLAUSES_CARRIED"
+    },
+    {
+      "v1_concept_id": "C-8e7bead0101d",
+      "v1_name": "owner / checker",
+      "v1_definition": "- **Owner / checker:** ROLE-KNOW-001 maker projection; ROLE-SEC-001 final security decision; checker `ROLE-QA-002`.",
+      "v1.1_concept_id": "C11-38d03e897b21",
+      "v1.1_name": "Owner/Checker",
+      "v1.1_definition": "Owner/Checker 包含 local Mission/domain owner 與 independent checker 兩類角色；Owner / checker 角色映射為 ROLE-KNOW-001 maker projection、ROLE-SEC-001 final security decision、checker ROLE-QA-002。",
+      "target_supporting_locators": [
+        {
+          "item_id": "L0-003069",
+          "path": "SWNF資料庫/SWOF/SWOF-F_SWOF-GENIE_All-IW_Pre-Dev_Multi-Packages(0918)/【1】PI-PKG/SWOF-F_SWOF-GENIE_All-IW_PI-PKG-05_2026-09-14_r2_FULL_REPAIR.md",
+          "line": "9717",
+          "sha256": "a9d733c7ae0bc2ce6f535c7f9ebab20c50b8c6f8358bebcc9ecc2857b65367d5",
+          "snippet": "- **Owner / checker:** ROLE-KNOW-001 maker projection; ROLE-SEC-001 final security decision; checker `ROLE-QA-002`.",
+          "snippet_sha256": "10344ea42681a2f2381255ff1f07774bb7065977b9c9c2ba36834850ee4f1389"
+        }
+      ],
+      "reaudit_result": "TRUE_ALIAS_MERGED_WITH_ALL_SOURCE_CLAUSES_CARRIED"
+    },
+    {
+      "v1_concept_id": "C-a91310004f0a",
+      "v1_name": "idempotency_key",
+      "v1_definition": "| `idempotency_key` | `string` | YES | — |",
+      "v1.1_concept_id": "C11-e1379d7124e4",
+      "v1.1_name": "Idempotency Key",
+      "v1.1_definition": "Idempotency Key 是本地用來 correlation 的鍵；只有當 provider profile 已證明 key 的 scope、retention 與 duplicate semantics 時，才能把它當作 true-retry 條件；其推導至少綁定 logical_effect_id + commit_generation + provider_account + operation；作為 schema 欄位時型別為 string 且必填（YES）。",
+      "target_supporting_locators": [
+        {
+          "item_id": "L0-000384",
+          "path": "SWNF資料庫/SWNF/【2】討論／設計原意/SWOF設計原意_40/SWOF設計原意_vol-35.md",
+          "line": "9034",
+          "sha256": "453b546d478b61068b4df3afcb40a85501e8683a62e74255954df7aedaddc58d",
+          "snippet": "| `idempotency_key` | `string` | YES | — |",
+          "snippet_sha256": "7c65385fdf95d209ed05c554b3120fe4d06619ee531a3d78606c07661fabe0f7"
+        }
+      ],
+      "reaudit_result": "TRUE_ALIAS_MERGED_WITH_ALL_SOURCE_CLAUSES_CARRIED"
+    },
+    {
+      "v1_concept_id": "C-dbbc3bea8d19",
+      "v1_name": "retry_policy",
+      "v1_definition": "| retry_policy | CONDITIONAL | 只有 idempotent 或可 rollback 時允許 |",
+      "v1.1_concept_id": "C11-29b0f7442000",
+      "v1.1_name": "Retry Policy",
+      "v1.1_definition": "Retry Policy 規定 parse/transport transient 錯誤可作 bounded retry；CAS conflict 須 re-read head 再重算；grounding/conflict 須取得新 observation 而不可盲重試；retry_policy 為 CONDITIONAL，只有 idempotent 或可 rollback 時允許；enum 值為 FORBIDDEN_UNTIL_RECONCILED、SAFE_IDEMPOTENT、NEW_REQUEST_REQUIRED。",
+      "target_supporting_locators": [
+        {
+          "item_id": "L0-006786",
+          "path": "SWNF資料庫/SWOF/專業技術文檔/GENIE/【4】GENIE_v3.0_專業技術文檔(0611)/GENIE_v3.0_專業技術文檔_DOC-08.md",
+          "line": "1320",
+          "sha256": "252d428bdc5b28ab0bc198dbc8df220f88607fc734c886ca5d9133f0ee37bafc",
+          "snippet": "| retry_policy | CONDITIONAL | 只有 idempotent 或可 rollback 時允許 |",
+          "snippet_sha256": "8400766b02ad41d5969bfb14e0766dccd7db44f4137ee5b7dcc8145924b7f613"
+        },
+        {
+          "item_id": "L0-007100",
+          "path": "SWNF資料庫/SWOF/規劃合輯/【4】SWOF-F_vNext_設計規劃文檔包(0826)/SWOF-F_vNext_設計規劃文檔包_vol-07.md",
+          "line": "2947",
+          "sha256": "1f77d2d6c6de9df8ce6f64b6051e159d4e1d9752d536861c7b723be69c2863a3",
+          "snippet": "| `retry_policy` | enum | Y | FORBIDDEN_UNTIL_RECONCILED/SAFE_IDEMPOTENT/NEW_REQUEST_REQUIRED |",
+          "snippet_sha256": "96ef0e0a700e2b4fab4d77e2added1efe2ea06cef8503f4c9decc42fa007f5f8"
+        }
+      ],
+      "reaudit_result": "TRUE_ALIAS_MERGED_WITH_ALL_SOURCE_CLAUSES_CARRIED"
+    }
+  ],
+  "v11_map_action_counts": {
+    "RETAIN_AS_PROVENANCE_ONLY": 172411,
+    "DOWNGRADE_TO_PROVENANCE_ONLY": 736,
+    "KEEP_ADOPT": 292,
+    "MERGE_INTO": 70,
+    "PROMOTED_TO_ADOPTED": 3,
+    "RETAIN_AS_SUPERSEDED_BY": 24,
+    "RETAIN_AS_DEFER_TRIGGER": 5,
+    "RETAIN_AS_REJECT_ARCHIVE": 4,
+    "RETAIN_AS_MERGE_INTO": 9
+  },
+  "v11_merged_or_dropped_v1_ids": 806,
+  "deep_extraction_added": [
+    "C11-27c2f9d3b142"
+  ],
+  "provenance_false_negative_promoted": [
+    "C-29678de7e25e",
+    "C-d11eb709ffee",
+    "C-d7b2be7bd6ee"
+  ],
+  "owner_policy_concepts_added": [
+    "單一最終 Owner 接受",
+    "基線整包不可變（Additive）",
+    "源礦唯讀 ACL 強制",
+    "無 elapsed 停工上限（成本只記錄）",
+    "無配額分配（成本只記錄）",
+    "第二席 checker 過門",
+    "討論稿無施工引用資格"
+  ],
+  "all_v1_ids_mapped": 173554
+}

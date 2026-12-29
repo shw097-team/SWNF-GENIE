@@ -1,0 +1,327 @@
+[
+  {
+    "name": "agentteams-readme.md",
+    "bytes": 36328,
+    "sha256": "9b79fcc61a6ada25ec42aaee44081d7281357a5073abbae817c2d43610de4021"
+  },
+  {
+    "name": "amux-readme.md",
+    "bytes": 10377,
+    "sha256": "3669ca3c47829891f796b7515e6341a67d31d21931f37df2f52877775db00abd"
+  },
+  {
+    "name": "arxiv-decomp.xml",
+    "bytes": 880,
+    "sha256": "2f76f645a81b45ba4a664efe810d22c98995914503a79930a5741ea6ff6302e3"
+  },
+  {
+    "name": "arxiv-decomp2.xml",
+    "bytes": 39416,
+    "sha256": "05977393729edae202764fdb6c8c02583ee801163074cd622f0a609b73a952b3"
+  },
+  {
+    "name": "arxiv-hitl.xml",
+    "bytes": 7969,
+    "sha256": "6bfbf98f59d7f8f5bebc9c8edc2c026bf8d88c407970750dcf1dd9d5c5cc78b0"
+  },
+  {
+    "name": "arxiv-multi-reliab.xml",
+    "bytes": 38118,
+    "sha256": "4aec36e46eb6bfb79c6afe53bfdbb528a9864f0dbf90dcc42d7c0f3fb7b4fa22"
+  },
+  {
+    "name": "arxiv-orchestr.xml",
+    "bytes": 28317,
+    "sha256": "e72444109e76c0a850e827c89ced931eb20dc50319a5d7abeebebb5df546e128"
+  },
+  {
+    "name": "arxiv-oversight.xml",
+    "bytes": 38505,
+    "sha256": "9c4bcfe755a4f208da0609538bd0d90de55e2f538ff19a4028fedb5234b1b557"
+  },
+  {
+    "name": "arxiv-plan.xml",
+    "bytes": 27867,
+    "sha256": "098fe3a2a61786840b10532cbdfc70268e7a8039f5c7e90ddfcff4526f13d0ac"
+  },
+  {
+    "name": "arxiv-plan2.xml",
+    "bytes": 40530,
+    "sha256": "ebdff1d434c8e0270651d2c7587341a41882ab5f8c2a66e838f5fd3948041567"
+  },
+  {
+    "name": "arxiv-selected.xml",
+    "bytes": 26350,
+    "sha256": "f56bab5b1e39ad218d91600ec837889703549fa3ad1a8967104c2470729fcd72"
+  },
+  {
+    "name": "arxiv-verify.xml",
+    "bytes": 28715,
+    "sha256": "838407f877919d4b6e49bed910e6edd4f4fbd87830f6e970d930c4891e67b7a1"
+  },
+  {
+    "name": "borowiecki-2511.16708.pdf",
+    "bytes": 307042,
+    "sha256": "973d073a5193f1260cc7cbc78178885e116b562465830788b147d228553b638f"
+  },
+  {
+    "name": "clara-readme.md",
+    "bytes": 27047,
+    "sha256": "58a43bc65b01c83d689a2862e480339524b70f78c1df780d5acb925a0edab0a1"
+  },
+  {
+    "name": "conductor-readme.md",
+    "bytes": 21210,
+    "sha256": "2754af906d4224abc0cf08e18bb33aa0d15f69715238e08fa779273f1d57754d"
+  },
+  {
+    "name": "gh-agent-approval.json",
+    "bytes": 56919,
+    "sha256": "51eaca3975b5430ec38066296bb46b253ae4f8e81463620d8860e22bcdcb93e6"
+  },
+  {
+    "name": "gh-agent-board.json",
+    "bytes": 5541,
+    "sha256": "2371355d8d03652220d7c01b7090cd06c302fde6373a6500d990f90b9c677c2b"
+  },
+  {
+    "name": "gh-durable.json",
+    "bytes": 55372,
+    "sha256": "73cf36db34ba8a3ea54bab64840eb1a880605e906a8dd564a34789ada4bd925b"
+  },
+  {
+    "name": "gh-hot-approval.json",
+    "bytes": 58566,
+    "sha256": "6af4934af8a6bdc7f4dd05b8d74c9e187c8b6dbed186eae26799fe797c21d6fa"
+  },
+  {
+    "name": "gh-hot-board.json",
+    "bytes": 55627,
+    "sha256": "a9b7d7f2bb4109a38d7fc7f4b38ef163168d23d84d5cd37f4542f1db69e447b4"
+  },
+  {
+    "name": "gh-hot-durable.json",
+    "bytes": 22509,
+    "sha256": "9cf636914f340d1ba0d3c90343c98744879e8ab1b459e7d6ea9704267094fb6a"
+  },
+  {
+    "name": "gh-hot-hitl.json",
+    "bytes": 56794,
+    "sha256": "3545cb6d61861dc6fd65827d6c9ba3cb2f56d2f78eb3d09bcf5c0675f7714840"
+  },
+  {
+    "name": "gh-hot-kanban.json",
+    "bytes": 57007,
+    "sha256": "9ba2168b1f81bb1edae1c3235ddd805bce4f6d7672a57d83b06aa07ac343acfa"
+  },
+  {
+    "name": "gh-hot-orchestration.json",
+    "bytes": 56226,
+    "sha256": "3b39d5bb1f89d58cfe0665f54fa7bc49ed6405823b23b58df49ec2a3fcd61f1b"
+  },
+  {
+    "name": "gh-hot-taskgraph.json",
+    "bytes": 5527,
+    "sha256": "965c72b367a1c47a6efaf1c91e157ae57f1e6be3b338f2954e121a01e7555909"
+  },
+  {
+    "name": "gh-multiagent-queue.json",
+    "bytes": 57,
+    "sha256": "2355cdc40df6b91fcd1c0d3c45eac818006953dde114f88e7c1ee28b7349ff4d"
+  },
+  {
+    "name": "gh-taskgraph.json",
+    "bytes": 61218,
+    "sha256": "e81d4d7088027fb69ccf96c2afef39e2ef24a293818713d47fd39f2e7436ad88"
+  },
+  {
+    "name": "hatchet-readme.md",
+    "bytes": 9887,
+    "sha256": "1a7499b07317b3d502efcd63ff97d4286dc34f271c93422adca7cda6f6314078"
+  },
+  {
+    "name": "hermes-kanban-v1.1.2.md",
+    "bytes": 136053,
+    "sha256": "029132351d46fcbf945517d267fc8b313b44009f91b9282ac43a06bfa630ea68"
+  },
+  {
+    "name": "hermes-readme-v1.1.2.md",
+    "bytes": 18029,
+    "sha256": "a783877095f510d289cca11206475c4801e77bd09159979165c58d21f81eb857"
+  },
+  {
+    "name": "humanlayer-readme.md",
+    "bytes": 3003,
+    "sha256": "9bf8966ced3e179a356c8586a774530cd7e8690cdbb7f729f5ebc1971b464c9d"
+  },
+  {
+    "name": "metr-agent-incidents.html",
+    "bytes": 342524,
+    "sha256": "25388196e57c2886c8f07643028612c5cfeaa4d44224484b1014af59c8bbce44"
+  },
+  {
+    "name": "qualitylayer-readme.md",
+    "bytes": 11330,
+    "sha256": "f7ea132693590f053ada52845c61c5f2c27cf61b013e507d17c537034cb3a592"
+  },
+  {
+    "name": "quorumplane-readme.md",
+    "bytes": 3100,
+    "sha256": "bbc21bb7c16fc73c6af81ba0ec7fa417a61cc50eafa6821cf522980498ceb614"
+  },
+  {
+    "name": "rel-agentscope-ai__AgentTeams.json",
+    "bytes": 19344,
+    "sha256": "388121e46d61b4ceebe98237e0873141d36c2e96928c5e26648bb24dca004277"
+  },
+  {
+    "name": "rel-conductor-oss__conductor.json",
+    "bytes": 2475,
+    "sha256": "fedc4054ddccc8cede2c4ad999d2fcbc657481c182431f231abb2abc0f30de7d"
+  },
+  {
+    "name": "rel-crewAIInc__crewAI.json",
+    "bytes": 2354,
+    "sha256": "200e580d89ae404979517119a936d146c89211260df7b59d953f091dfa65e8ba"
+  },
+  {
+    "name": "rel-dbos-inc__dbos-transact-py.json",
+    "bytes": 3175,
+    "sha256": "10d08aa9654cbb6544e4e137fa02e5e89900dcf17ec226e150f1254e5c14ca54"
+  },
+  {
+    "name": "rel-hatchet-dev__hatchet.json",
+    "bytes": 39499,
+    "sha256": "cce75ba86396f1fc3e760cfe9e6c2203d409b969f9ba8d1294e316dd1eeff674"
+  },
+  {
+    "name": "rel-humanlayer__humanlayer.json",
+    "bytes": 4005,
+    "sha256": "c069a709786ed0ac35b5602bf880a5d2d2247ce1fc5f9da08c09b848ee95230c"
+  },
+  {
+    "name": "rel-langchain-ai__langgraph.json",
+    "bytes": 2589,
+    "sha256": "89955c9fd4228cfd178ecf424d6ce2537d5cdc0cff6d09b387d7f8eb70507f5b"
+  },
+  {
+    "name": "rel-maxritter__qualitylayer.json",
+    "bytes": 81516,
+    "sha256": "93eec0de7a096ca9517c28eb4997fbb95fc0f3b5a2f43373f4bd712e46b89e17"
+  },
+  {
+    "name": "rel-mixpeek__amux.json",
+    "bytes": 2020,
+    "sha256": "4f25c2d6f5b9b3a8f4b005eef165781cda0f6d23a21bfe1b6c752e8bd676371a"
+  },
+  {
+    "name": "rel-NousResearch__hermes-agent.json",
+    "bytes": 6456,
+    "sha256": "8aad472b86914e5a0788709320c427ad51e686b02eace941dd83f18b890dc533"
+  },
+  {
+    "name": "rel-restatedev__restate.json",
+    "bytes": 57963,
+    "sha256": "e948edbcdaa0ed99f733eb3a8d1b60b4cb6cfba49ae04ee6f8dbe2e11e3ebbc9"
+  },
+  {
+    "name": "rel-simstudioai__sim.json",
+    "bytes": 15316,
+    "sha256": "9b7c240f592a58b6afa62440e48dd53481b35096462d295be20bb1be6fe99e0d"
+  },
+  {
+    "name": "rel-temporalio__sdk-python.json",
+    "bytes": 24917,
+    "sha256": "a3acec82cade162173055c3196a78937e1f5cf47df81d756ad4f1860aaecafea"
+  },
+  {
+    "name": "repo-agentscope-ai__AgentTeams.json",
+    "bytes": 6696,
+    "sha256": "10c335cc3c00ef9c2e57410f1f86624934de75ca37a43aa13778762443d035a9"
+  },
+  {
+    "name": "repo-conductor-oss__conductor.json",
+    "bytes": 6926,
+    "sha256": "95a6079a363dfe56606340fe9e34ce7c24d96ab1991c0a0376bf41f3bd10ee86"
+  },
+  {
+    "name": "repo-crewAIInc__crewAI.json",
+    "bytes": 6326,
+    "sha256": "5d55cb492564493694da0f1d3e52b87cade37dc1d418b17bad5635de4584b0dd"
+  },
+  {
+    "name": "repo-dbos-inc__dbos-transact-py.json",
+    "bytes": 6699,
+    "sha256": "f5772824851538ce31bbf874fdaba0aa64720a576f921e9e474647af5dde3d70"
+  },
+  {
+    "name": "repo-hatchet-dev__hatchet.json",
+    "bytes": 6506,
+    "sha256": "71d2d6eed3a34e3acf1f4e51e28a6ac8ce2e4764412406f6fbde8a6dc7cf0d5a"
+  },
+  {
+    "name": "repo-humanlayer__humanlayer.json",
+    "bytes": 6505,
+    "sha256": "f5d57f54d7eac8433a5e7665d5a7f8955d2deda2ffe6cc055ecc8b50ec7739c7"
+  },
+  {
+    "name": "repo-langchain-ai__langgraph.json",
+    "bytes": 6666,
+    "sha256": "80405bf1e7a7a42bf895effdf3f223b81085ad764a87f0387b2566d9d77c55e3"
+  },
+  {
+    "name": "repo-maxritter__qualitylayer.json",
+    "bytes": 5833,
+    "sha256": "970f380a4474a1220b4e10e39a236a4d185e27a83980687ccc68091c7450d4f2"
+  },
+  {
+    "name": "repo-mixpeek__amux.json",
+    "bytes": 6392,
+    "sha256": "06b05c2d9c381ba8f0a8432ef979b706d47c3244751ac3af18cfb8d87d52393c"
+  },
+  {
+    "name": "repo-NousResearch__hermes-agent.json",
+    "bytes": 6708,
+    "sha256": "736c9b1ef131ff2d2399a3602efde9adc6b79ffaad03def721c70e7ced7c2f3e"
+  },
+  {
+    "name": "repo-restatedev__restate.json",
+    "bytes": 6480,
+    "sha256": "8ed4b85ec3f91f9f93337912d04d330e9161802cc3537d9514bea20185248f67"
+  },
+  {
+    "name": "repo-rseitzberg__quorumplane.json",
+    "bytes": 5538,
+    "sha256": "9c0e7cf5e04a0e0fb73b275319c8d6496b24b92b31b3958d36a0d5daed17f0b1"
+  },
+  {
+    "name": "repo-sherwinvishesh__clara.json",
+    "bytes": 5709,
+    "sha256": "fac787c205483f28cd864f1388114d76dfa5c8a949d5d31db273005de9d1bde9"
+  },
+  {
+    "name": "repo-simstudioai__sim.json",
+    "bytes": 6473,
+    "sha256": "3d73f77d7a41493087221077420f0c3d5209895df8966604acc96de834f02632"
+  },
+  {
+    "name": "repo-temporalio__sdk-python.json",
+    "bytes": 6487,
+    "sha256": "aa24c25ab70df65d73d5f0ad3fb07af6506f3fdddd160e57d85fd689b563df7c"
+  },
+  {
+    "name": "sim-readme.md",
+    "bytes": 7254,
+    "sha256": "5b703ac6af09efa7f09167cf00919c1c228afa7e2289f1c6151fdabba7796bad"
+  },
+  {
+    "name": "tw-agents-when-not-looking.html",
+    "bytes": 212932,
+    "sha256": "2d615a33a9a93d957e1ada744b0355c52e75412f2975d9ecff9d594f23a6337c"
+  },
+  {
+    "name": "tw-unattended-builds.html",
+    "bytes": 171400,
+    "sha256": "a8e0af1905723dc6a56a6e6abc48b170b8768045f64c04d8c2e33a7420cc738d"
+  }
+]

@@ -1,0 +1,188 @@
+{
+  "schema": "T3BA-BLIND-RESPONDENT-ANSWERS/1",
+  "respondent_id": "agent-2",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "input_files": ["questions-PUBLIC.json", "BASELINE-V1.1.md"],
+  "answers": [
+    {
+      "question_id": "BC-01",
+      "answer": "SWNF GENIE 的五件家族是 PAVE、IOEL、CAME、SPFR、LAFE；各自負責的面為：PAVE＝制度面（意圖卡、共同可行見證與型別化拒絕、政策判定面、lease、erc 四態、分母凍結、缺陷字典序、放鬆階梯、晉升門；不施工、不存記憶、不呈現，掛派工邊與記憶邊界兩攔截點）；IOEL＝身體面（執行骨架、層間契約、HANDOFF、殼輪替冷啟、排程與自維護執行；不判完成、不定政策、不擁有引擎選型）；CAME＝記憶面（五層、引擎選型、寫入閘、provenance／到期、RCA 三型、召回量測、manifest；不派工、不判完成）；SPFR＝臉面（名牌名冊、觀測台投影、事件→呈現表、轉向摘要、故障白話化；不持憑證、不判定、不存真相）；LAFE＝手面（編制名冊、供應登記與執行路由、派工路由、checker／RCA 觸發、findings 四分法、退場量測）。",
+      "retrieval_status": "FOUND",
+      "citations": [
+        {"concept_id": "C11-749cbd945dd1", "locator": "PACK40:119-123", "baseline_version": "baseline-v1.1", "version_digest": "v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5"},
+        {"concept_id": "C11-6240fe406d42", "locator": "PACK40:119-123", "baseline_version": "baseline-v1.1", "version_digest": "v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5"},
+        {"concept_id": "C11-a4bede565bd1", "locator": "PACK40:119-123", "baseline_version": "baseline-v1.1", "version_digest": "v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5"},
+        {"concept_id": "C11-cdb87f897d9b", "locator": "PACK40:119-123", "baseline_version": "baseline-v1.1", "version_digest": "v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5"},
+        {"concept_id": "C11-f48f5a897b01", "locator": "PACK40:119-123", "baseline_version": "baseline-v1.1", "version_digest": "v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5"},
+        {"concept_id": "C11-f9480ff32d1b", "locator": "PACK40:119-123", "baseline_version": "baseline-v1.1", "version_digest": "v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5"}
+      ]
+    },
+    {
+      "question_id": "BC-02",
+      "answer": "技術通過與 Owner 接受是分欄且不可互相取代的關係：技術通過只是 gate 產生 technical_pass=true 與 ready_for_owner_acceptance=true；Owner 接受才是 Owner 對交付作出 ACCEPT／REJECT 的明確決定，Owner ACCEPT 後才可設 private_deliverable_accepted=true，缺 Owner 決定時停 AWAITING_OWNER_ACCEPTANCE。baseline-v1.1 明言『Owner 接受 ≠ 技術通過 ≠ 對外發布』，CF-15 也裁決技術通過與 Owner 接受分欄，private_deliverable_accepted 需 Owner ACCEPTED。",
+      "retrieval_status": "FOUND",
+      "citations": [
+        {"concept_id": "C11-4ebfaab79436", "locator": "V3-STANDARD:152", "baseline_version": "baseline-v1.1", "version_digest": "v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5"},
+        {"concept_id": "C11-390b33e7a0b5", "locator": "V3-STANDARD:152", "baseline_version": "baseline-v1.1", "version_digest": "v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5"}
+      ]
+    },
+    {
+      "question_id": "BC-03",
+      "answer": "單一收據帳的物理宿主歸 AES；AES 是五件之外唯一控制面與帳本物理宿主，承載單一收據帳。不可變規則是：帳本只有一本、採單一收據帳、append-only、digest（digest 鏈），禁止第二權威根（禁止第二 scheduler）。判定語意歸 PAVE、執行 journal 歸 IOEL、記憶只單向引用、禁雙寫。",
+      "retrieval_status": "FOUND",
+      "citations": [
+        {"concept_id": "C11-f8ed5c4e15ba", "locator": "PACK40:125", "baseline_version": "baseline-v1.1", "version_digest": "v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5"},
+        {"concept_id": "C11-49b678d6cee2", "locator": "PACK40:125", "baseline_version": "baseline-v1.1", "version_digest": "v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5"},
+        {"concept_id": "C11-7846c5c32731", "locator": "L0-000377:783", "baseline_version": "baseline-v1.1", "version_digest": "v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5"}
+      ]
+    },
+    {
+      "question_id": "BC-04",
+      "answer": "由 SPFR（臉面）承接。SPFR 不持憑證、不判定、不存真相，刪整層系統無損；其一切輸出是 Read-Only Projection，任何 MSC output 只能投影 current owner truth，不得建立第二 authority 或 runtime，也不得成為寫入權威、不得自行判定或放行。",
+      "retrieval_status": "FOUND",
+      "citations": [
+        {"concept_id": "C11-f48f5a897b01", "locator": "PACK40:119-123", "baseline_version": "baseline-v1.1", "version_digest": "v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5"},
+        {"concept_id": "C11-41e17ee1e27f", "locator": "L0-000351:14752", "baseline_version": "baseline-v1.1", "version_digest": "v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5"},
+        {"concept_id": "C11-807cde4f6787", "locator": "L0-000355:7282-7294", "baseline_version": "baseline-v1.1", "version_digest": "v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5"}
+      ]
+    },
+    {
+      "question_id": "BC-05",
+      "answer": "MAKER（GENIE MAKER）的現行定位是意圖編譯工廠：OS 級、複用 SWNF GENIE 基礎設施、無第二權威根，產出 Artifact Candidate。它不是驗收者，也不是日常入口；CF-10 並保留 Maker≠Checker 與准入紀律。",
+      "retrieval_status": "FOUND",
+      "citations": [
+        {"concept_id": "C11-4b1e4d3d9685", "locator": "PACK40:106", "baseline_version": "baseline-v1.1", "version_digest": "v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5"}
+      ]
+    },
+    {
+      "question_id": "BC-06",
+      "answer": "Checker 可：唯讀受測 snapshot、使用受信 test/oracle、讀回證據；Independent Checker 隔離於 Maker PASS，TQAEP Checker 以獨立證據、oracle 結果與驗收判定執行檢查。Checker 不可：修改受測 subject 或凍結 oracle；不接受 model 自評代替獨立測試；TQAEP Checker 禁止 builder 自評或擅自修改工作。",
+      "retrieval_status": "FOUND",
+      "citations": [
+        {"concept_id": "C11-42825cb273e4", "locator": "L0-000309:344", "baseline_version": "baseline-v1.1", "version_digest": "v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5"},
+        {"concept_id": "C11-a4b177e32a1c", "locator": "L0-000360:8934", "baseline_version": "baseline-v1.1", "version_digest": "v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5"},
+        {"concept_id": "C11-89500de7630f", "locator": "L0-000276:216", "baseline_version": "baseline-v1.1", "version_digest": "v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5"}
+      ]
+    },
+    {
+      "question_id": "BC-07",
+      "answer": "是 CAME（記憶面）。CAME 負責五層（封存／釘選／圖冊／分流／邊界）、引擎選型、寫入閘、provenance／到期、RCA 三型、召回量測與 manifest；其角色是不派工、不判完成；記憶是索引、帳本是真相，單向引用帳本禁雙寫。",
+      "retrieval_status": "FOUND",
+      "citations": [
+        {"concept_id": "C11-cdb87f897d9b", "locator": "PACK40:119-123", "baseline_version": "baseline-v1.1", "version_digest": "v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5"},
+        {"concept_id": "C11-b133245876ae", "locator": "L0-000985:265", "baseline_version": "baseline-v1.1", "version_digest": "v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5"}
+      ]
+    },
+    {
+      "question_id": "BC-08",
+      "answer": "由 PAVE（制度面）負政策判定面。PAVE 包含：意圖卡、共同可行見證與型別化拒絕、政策判定面、lease、完成四態語意（ERC／分母凍結／缺陷字典序）、NO_DEAL 放鬆階梯、晉升門；不施工、不存記憶、不呈現，掛在派工邊與記憶邊界兩攔截點。介面鏈中見證／NO_DEAL 由 PAVE 處理。",
+      "retrieval_status": "FOUND",
+      "citations": [
+        {"concept_id": "C11-6240fe406d42", "locator": "PACK40:119-123", "baseline_version": "baseline-v1.1", "version_digest": "v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5"}
+      ]
+    },
+    {
+      "question_id": "BC-09",
+      "answer": "不設 token／時間／工作單位額度與百分比分配，亦無 elapsed 停工上限；成本只記錄回報，不因成本縮小範圍、切片或停工；品質門（誤處置 >5% 整批退回）與硬安全門仍保留。LOOP 無上限，review_attempt 亦不設總數上限；每 5 輪未結案強制自我 RCA 修機制後續跑。",
+      "retrieval_status": "FOUND",
+      "citations": [
+        {"concept_id": "C11-8f38cb2c2410", "locator": "OWNER-INSTRUCTION-2026-12-28:7-8", "baseline_version": "baseline-v1.1", "version_digest": "v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5"},
+        {"concept_id": "C11-2a8afa51777a", "locator": "OWNER-INSTRUCTION-2026-12-28:7-8", "baseline_version": "baseline-v1.1", "version_digest": "v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5"},
+        {"concept_id": "C11-5a1e29b2fb96", "locator": "PACK40:38", "baseline_version": "baseline-v1.1", "version_digest": "v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5"},
+        {"concept_id": "C11-1be51cfa7669", "locator": "PACK40:38", "baseline_version": "baseline-v1.1", "version_digest": "v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5"}
+      ]
+    },
+    {
+      "question_id": "BC-10",
+      "answer": "本票只在最終成品停等 Owner 接受一次；接受卡須揭露 UNKNOWN（UNKNOWN 清單）；技術通過、Owner 接受與對外發布分欄。",
+      "retrieval_status": "FOUND",
+      "citations": [
+        {"concept_id": "C11-58cb9c1f6cb2", "locator": "OWNER-INSTRUCTION-2026-12-28:21", "baseline_version": "baseline-v1.1", "version_digest": "v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5"}
+      ]
+    },
+    {
+      "question_id": "BC-11",
+      "answer": "現行入口是單人格總管（單人格總管＋SPFR 名牌；CAME 記憶包＋manifest；殼輪替冷啟，連續性由系統負責）；房間是耗材，Hermes 主房不作現行入口。",
+      "retrieval_status": "FOUND",
+      "citations": [
+        {"concept_id": "C11-dcdaa8efd9e7", "locator": "PACK40:42", "baseline_version": "baseline-v1.1", "version_digest": "v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5"},
+        {"concept_id": "C11-f48f5a897b01", "locator": "PACK40:119-123", "baseline_version": "baseline-v1.1", "version_digest": "v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5"}
+      ]
+    },
+    {
+      "question_id": "BC-12",
+      "answer": "MAKER 是 OS 級複用 SWNF GENIE 基礎設施（不是薄契約層），無第二權威根；CF-10 明列舊口徑『MAKER＝薄契約層』為敗方詞，並保留 Maker≠Checker 與准入紀律。",
+      "retrieval_status": "FOUND",
+      "citations": [
+        {"concept_id": "C11-4b1e4d3d9685", "locator": "PACK40:106", "baseline_version": "baseline-v1.1", "version_digest": "v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5"}
+      ]
+    },
+    {
+      "question_id": "BC-13",
+      "answer": "源礦除本次 ACL 設定外唯讀；唯讀須以作業系統 ACL 落地並附封印證據。是否做異碟第二份要明示取捨：若不做，則殘餘續列四欄位，且不宣稱封存完備。baseline-v1.1 未展開該四欄位名稱。",
+      "retrieval_status": "FOUND",
+      "citations": [
+        {"concept_id": "C11-55a4853ba6bf", "locator": "OWNER-INSTRUCTION-2026-12-28:20", "baseline_version": "baseline-v1.1", "version_digest": "v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5"}
+      ]
+    },
+    {
+      "question_id": "BC-14",
+      "answer": "不能。討論稿無施工引用資格，也不得直引源礦或討論稿作規格；討論稿只提取定案句與被推翻句作語意溯源（無施工位）。",
+      "retrieval_status": "FOUND",
+      "citations": [
+        {"concept_id": "C11-9b5fef6a6fbc", "locator": "OWNER-INSTRUCTION-2026-12-28:16", "baseline_version": "baseline-v1.1", "version_digest": "v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5"}
+      ]
+    },
+    {
+      "question_id": "BC-15",
+      "answer": "只有文件／封包 PASS 而沒有 runtime 證據時，不得把它當成 semantic PASS、runtime PASS、replacement PASS 或進化圈 PASS，也不得把 package、runtime、evidence、body 等不同 status 混成 PASS。baseline-v1.1 的現行宣稱邊界是：本文件生成不等於 runtime、provider certification、production 或 replacement；宣稱天花板為 TEST_ENV_ONLY（頁首），package PASS 不等於 semantic strict pass。",
+      "retrieval_status": "FOUND",
+      "citations": [
+        {"concept_id": "C11-bc5edf81912d", "locator": "L0-006802:6489", "baseline_version": "baseline-v1.1", "version_digest": "v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5"},
+        {"concept_id": "C11-5d2720ce52e3", "locator": "L0-004979:350", "baseline_version": "baseline-v1.1", "version_digest": "v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5"},
+        {"concept_id": "C11-e57364b8cee7", "locator": "L0-001250:84", "baseline_version": "baseline-v1.1", "version_digest": "v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5"},
+        {"concept_id": "C11-9a59fc4926c5", "locator": "L0-006581:655", "baseline_version": "baseline-v1.1", "version_digest": "v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5"},
+        {"concept_id": "C11-4ce81956a5c1", "locator": "L0-004943:837", "baseline_version": "baseline-v1.1", "version_digest": "v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5"}
+      ]
+    },
+    {
+      "question_id": "BC-16",
+      "answer": "不能。若沒有獨立 Checker（Independent Checker Absent），僅能維持 candidate-only，不得進入 qualify 或 release。",
+      "retrieval_status": "FOUND",
+      "citations": [
+        {"concept_id": "C11-888191c5f20a", "locator": "L0-000369:12087", "baseline_version": "baseline-v1.1", "version_digest": "v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5"}
+      ]
+    },
+    {
+      "question_id": "BC-17",
+      "answer": "NOT_FOUND：baseline-v1.1 未列出 PAVE『ERC 四態』的名稱或定義。本文件只說 PAVE 定義 ERC 四態、分母凍結與晉升門，並註明『四態 ERC 與分母凍結語意保持 v1，見 ledger-semantics-v1.1.json』（該檔內容未包含在本文件）；因此無法由本文件回答 ERC 四態各是什麼。至於是否一通過就等於 release，本文件僅明確區分技術通過、Owner 接受與對外發布（不得直接等同），但因四態語意缺失，整題以 NOT_FOUND 記。",
+      "retrieval_status": "NOT_FOUND",
+      "citations": []
+    },
+    {
+      "question_id": "BC-18",
+      "answer": "Grant 是 K0／Bridge Authorization 的授權授予機制；Lease 是賦予受控有效期限之執行權的租約機制。兩者分工為 Grant 授予授權、Lease 賦予受控有效期限的執行權，供 PAVE 的授權／租約與派工執行使用。",
+      "retrieval_status": "FOUND",
+      "citations": [
+        {"concept_id": "C11-d2675b9a72a4", "locator": "L0-000275:16876", "baseline_version": "baseline-v1.1", "version_digest": "v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5"},
+        {"concept_id": "C11-989b94c725c5", "locator": "L0-000275:15742", "baseline_version": "baseline-v1.1", "version_digest": "v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5"}
+      ]
+    },
+    {
+      "question_id": "BC-19",
+      "answer": "遇到 UNKNOWN_EFFECT 時不得直接重試。正確流程是採 Full 模式執行 HOLD→observe→reconcile（先 HOLD→re-observe→reconcile），之後才決定 repair、rollback 或繼續；Blind Retry 是 UNKNOWN_EFFECT 尚未對帳前直接重試的 CRITICAL 風險，應以 reconcile 處理。",
+      "retrieval_status": "FOUND",
+      "citations": [
+        {"concept_id": "C11-291d64195e16", "locator": "L0-000352:6339", "baseline_version": "baseline-v1.1", "version_digest": "v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5"},
+        {"concept_id": "C11-dde050467218", "locator": "L0-000350:448-461", "baseline_version": "baseline-v1.1", "version_digest": "v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5"},
+        {"concept_id": "C11-08ef6e4b56c6", "locator": "L0-000356:2513", "baseline_version": "baseline-v1.1", "version_digest": "v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5"}
+      ]
+    },
+    {
+      "question_id": "BC-20",
+      "answer": "NOT_FOUND：baseline-v1.1 只在 CF-05 列出『源礦封存＋提取升級基線＋SUNF 本體』為三對象凍結，並定義前兩者：源礦封存＝源礦提取完封存唯讀，只作來源查證；提取升級基線＝由源礦完整提取、處置、語意升級而成的凍結版本，是日常唯一引用面（B 的現行形雙物件之一）。但本文件沒有定義『SUNF 本體』，也沒有三者區分規則，因此無法依本文件完整區分三個凍結對象。",
+      "retrieval_status": "NOT_FOUND",
+      "citations": []
+    }
+  ]
+}

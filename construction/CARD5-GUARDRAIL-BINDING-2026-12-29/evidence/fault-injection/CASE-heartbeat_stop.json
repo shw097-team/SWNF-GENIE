@@ -1,0 +1,42 @@
+{
+  "case": "heartbeat_stop",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "digest": "sha256:296967b69d35875a40739813dddcbb5f3257a47d4d2b315da4a52e9a6026c44d",
+  "enable_gate": {
+    "case": "heartbeat_stop",
+    "eligible_now": false,
+    "fail_closed": true,
+    "full_enforce_enabled": false,
+    "mode_after": "CANARY",
+    "note": "activation gate rejected or errored; no FULL state",
+    "ok": true,
+    "phase": "enable_gate",
+    "status_counts": {
+      "error": 0,
+      "fail": 3,
+      "pass": 26,
+      "skip": 0,
+      "warn": 0
+    }
+  },
+  "generated_at_utc": "2026-12-29T12:22:03Z",
+  "ok": true,
+  "runtime": {
+    "bell_written": true,
+    "case": "heartbeat_stop",
+    "detail": {
+      "as_of": "2026-12-29T15:58:12Z",
+      "triggered_guardrails": [
+        "C5-G09"
+      ]
+    },
+    "fail_safe": true,
+    "full_enforce_enabled": false,
+    "mode_after": "SHADOW",
+    "ok": true,
+    "phase": "runtime",
+    "rollback_receipt_count": 1,
+    "subject_change_receipt_count": 0
+  },
+  "schema": "CARD5_FAULT_INJECTION_CASE/1"
+}

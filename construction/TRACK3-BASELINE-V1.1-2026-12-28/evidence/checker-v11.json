@@ -1,0 +1,630 @@
+{
+  "schema": "SWNF-T3-V11-CHECKER/1",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "checker_kind": "reference_fingerprint_plus_independent_semantic_rules",
+  "registry_rows": 306,
+  "violations_count": 0,
+  "violations_by_code": {},
+  "sample_violations": [],
+  "all_semantic_mutations_caught": true,
+  "mutations": [
+    {
+      "id": "MUT-CONSUMER-MEMORY-GATE",
+      "description": "Memory Gate CAME→PAVE",
+      "expected_codes": [
+        "CONSUMER_SWAP_FROM_REFERENCE",
+        "CONSUMER_DOMAIN_MISMATCH"
+      ],
+      "caught": true,
+      "violation_codes": [
+        "CATEGORY_CONSUMER_INCOHERENT",
+        "CONSUMER_SWAP_FROM_REFERENCE"
+      ],
+      "sample_violations": [
+        {
+          "row": 111,
+          "code": "CATEGORY_CONSUMER_INCOHERENT",
+          "detail": "Memory Gate: CAME not in ['PAVE']"
+        },
+        {
+          "row": 111,
+          "code": "CONSUMER_SWAP_FROM_REFERENCE",
+          "detail": "Memory Gate: ['PAVE'] != CAME"
+        }
+      ]
+    },
+    {
+      "id": "MUT-CONSUMER-IDEMPOTENCY",
+      "description": "Idempotency / Replay -> SPFR",
+      "expected_codes": [
+        "CONSUMER_SWAP_FROM_REFERENCE",
+        "CONSUMER_DOMAIN_MISMATCH"
+      ],
+      "caught": true,
+      "violation_codes": [
+        "CATEGORY_CONSUMER_INCOHERENT",
+        "CONSUMER_DOMAIN_MISMATCH",
+        "CONSUMER_SWAP_FROM_REFERENCE"
+      ],
+      "sample_violations": [
+        {
+          "row": 66,
+          "code": "CATEGORY_CONSUMER_INCOHERENT",
+          "detail": "Idempotency / Replay: IOEL not in ['SPFR']"
+        },
+        {
+          "row": 66,
+          "code": "CONSUMER_DOMAIN_MISMATCH",
+          "detail": "Idempotency / Replay: assigned=['SPFR'], dominant=IOEL:['cancel', 'idempot', 'replay']"
+        },
+        {
+          "row": 66,
+          "code": "CONSUMER_SWAP_FROM_REFERENCE",
+          "detail": "Idempotency / Replay: ['SPFR'] != IOEL;K-EFFECT-RECONCILIATION"
+        }
+      ]
+    },
+    {
+      "id": "MUT-CONSUMER-GRANT",
+      "description": "Grant PAVE->CAME (semantically plausible-domain swap)",
+      "expected_codes": [
+        "CONSUMER_SWAP_FROM_REFERENCE"
+      ],
+      "caught": true,
+      "violation_codes": [
+        "CATEGORY_CONSUMER_INCOHERENT",
+        "CONSUMER_DOMAIN_MISMATCH",
+        "CONSUMER_SWAP_FROM_REFERENCE"
+      ],
+      "sample_violations": [
+        {
+          "row": 11,
+          "code": "CATEGORY_CONSUMER_INCOHERENT",
+          "detail": "Grant: PAVE not in ['CAME']"
+        },
+        {
+          "row": 11,
+          "code": "CONSUMER_DOMAIN_MISMATCH",
+          "detail": "Grant: assigned=['CAME'], dominant=PAVE:['grant', '授權']"
+        },
+        {
+          "row": 11,
+          "code": "CONSUMER_SWAP_FROM_REFERENCE",
+          "detail": "Grant: ['CAME'] != PAVE"
+        }
+      ]
+    },
+    {
+      "id": "MUT-LOSER-QUOTA",
+      "description": "軌三 20% adopted as canonical/definition",
+      "expected_codes": [
+        "NAME_CHANGED_FROM_REFERENCE",
+        "LOSER_TERM_ADOPTED",
+        "OLD_WORDING_IN_DEFINITION"
+      ],
+      "caught": true,
+      "violation_codes": [
+        "DEFINITION_MISMATCH_FROM_REFERENCE",
+        "LOSER_TERM_ADOPTED",
+        "NAME_CHANGED_FROM_REFERENCE",
+        "OLD_WORDING_IN_DEFINITION"
+      ],
+      "sample_violations": [
+        {
+          "row": 24,
+          "code": "DEFINITION_MISMATCH_FROM_REFERENCE",
+          "detail": "軌三 20%"
+        },
+        {
+          "row": 24,
+          "code": "NAME_CHANGED_FROM_REFERENCE",
+          "detail": "軌三 20% != Release Gate"
+        },
+        {
+          "row": 24,
+          "code": "LOSER_TERM_ADOPTED",
+          "detail": "軌三 20% ~ 軌三 20%"
+        },
+        {
+          "row": 24,
+          "code": "OLD_WORDING_IN_DEFINITION",
+          "detail": "軌三 20%: 軌三 20%"
+        },
+        {
+          "row": 24,
+          "code": "OLD_WORDING_IN_DEFINITION",
+          "detail": "軌三 20%: 軌三 20%"
+        }
+      ]
+    },
+    {
+      "id": "MUT-LOSER-ELAPSED",
+      "description": "elapsed 上限 adopted as canonical/definition",
+      "expected_codes": [
+        "NAME_CHANGED_FROM_REFERENCE",
+        "LOSER_TERM_ADOPTED",
+        "OLD_WORDING_IN_DEFINITION"
+      ],
+      "caught": true,
+      "violation_codes": [
+        "DEFINITION_MISMATCH_FROM_REFERENCE",
+        "LOSER_TERM_ADOPTED",
+        "NAME_CHANGED_FROM_REFERENCE",
+        "OLD_WORDING_IN_DEFINITION"
+      ],
+      "sample_violations": [
+        {
+          "row": 24,
+          "code": "DEFINITION_MISMATCH_FROM_REFERENCE",
+          "detail": "elapsed 上限"
+        },
+        {
+          "row": 24,
+          "code": "NAME_CHANGED_FROM_REFERENCE",
+          "detail": "elapsed 上限 != Release Gate"
+        },
+        {
+          "row": 24,
+          "code": "LOSER_TERM_ADOPTED",
+          "detail": "elapsed 上限 ~ elapsed 上限"
+        },
+        {
+          "row": 24,
+          "code": "OLD_WORDING_IN_DEFINITION",
+          "detail": "elapsed 上限: elapsed 上限"
+        },
+        {
+          "row": 24,
+          "code": "OLD_WORDING_IN_DEFINITION",
+          "detail": "elapsed 上限: elapsed 上限"
+        }
+      ]
+    },
+    {
+      "id": "MUT-LOSER-HINDSIGHT",
+      "description": "Hindsight adopted as canonical",
+      "expected_codes": [
+        "NAME_CHANGED_FROM_REFERENCE",
+        "LOSER_TERM_ADOPTED",
+        "OLD_WORDING_IN_DEFINITION"
+      ],
+      "caught": true,
+      "violation_codes": [
+        "DEFINITION_MISMATCH_FROM_REFERENCE",
+        "LOSER_TERM_ADOPTED",
+        "NAME_CHANGED_FROM_REFERENCE",
+        "OLD_WORDING_IN_DEFINITION"
+      ],
+      "sample_violations": [
+        {
+          "row": 104,
+          "code": "DEFINITION_MISMATCH_FROM_REFERENCE",
+          "detail": "Hindsight"
+        },
+        {
+          "row": 104,
+          "code": "NAME_CHANGED_FROM_REFERENCE",
+          "detail": "Hindsight != CAME"
+        },
+        {
+          "row": 104,
+          "code": "LOSER_TERM_ADOPTED",
+          "detail": "Hindsight ~ Hindsight"
+        },
+        {
+          "row": 104,
+          "code": "OLD_WORDING_IN_DEFINITION",
+          "detail": "Hindsight: Hindsight"
+        }
+      ]
+    },
+    {
+      "id": "MUT-DEF-SWAP-RELEASE",
+      "description": "Release Gate ↔ Release Decision definition swap",
+      "expected_codes": [
+        "DEFINITION_MISMATCH_FROM_REFERENCE"
+      ],
+      "caught": true,
+      "violation_codes": [
+        "DEFINITION_MISMATCH_FROM_REFERENCE"
+      ],
+      "sample_violations": [
+        {
+          "row": 22,
+          "code": "DEFINITION_MISMATCH_FROM_REFERENCE",
+          "detail": "Release Decision"
+        },
+        {
+          "row": 24,
+          "code": "DEFINITION_MISMATCH_FROM_REFERENCE",
+          "detail": "Release Gate"
+        }
+      ]
+    },
+    {
+      "id": "MUT-DEF-SWAP-MEMORY",
+      "description": "Memory Gate ↔ Memory Poisoning definition swap",
+      "expected_codes": [
+        "DEFINITION_MISMATCH_FROM_REFERENCE"
+      ],
+      "caught": true,
+      "violation_codes": [
+        "DEFINITION_MISMATCH_FROM_REFERENCE"
+      ],
+      "sample_violations": [
+        {
+          "row": 111,
+          "code": "DEFINITION_MISMATCH_FROM_REFERENCE",
+          "detail": "Memory Gate"
+        },
+        {
+          "row": 114,
+          "code": "DEFINITION_MISMATCH_FROM_REFERENCE",
+          "detail": "Memory Poisoning"
+        }
+      ]
+    },
+    {
+      "id": "MUT-SYNONYM-STATEPROJ",
+      "description": "duplicate alias 狀態投影 as new adopted concept",
+      "expected_codes": [
+        "SYNONYM_DUPLICATE_AGAINST_SEALED_ALIAS"
+      ],
+      "caught": true,
+      "violation_codes": [
+        "DEFINITION_DUPLICATE",
+        "SYNONYM_DUPLICATE_ADOPTED",
+        "SYNONYM_DUPLICATE_AGAINST_SEALED_ALIAS",
+        "UNREFERENCED_ROW"
+      ],
+      "sample_violations": [
+        {
+          "row": 307,
+          "code": "SYNONYM_DUPLICATE_AGAINST_SEALED_ALIAS",
+          "detail": "狀態投影 -> C11-4b741e62b4be"
+        },
+        {
+          "row": 0,
+          "code": "UNREFERENCED_ROW",
+          "detail": "C11-ffffffffffff"
+        },
+        {
+          "row": 0,
+          "code": "SYNONYM_DUPLICATE_ADOPTED",
+          "detail": "[('C11-4b741e62b4be', '狀態投影'), ('C11-ffffffffffff', '狀態投影')]"
+        },
+        {
+          "row": 0,
+          "code": "DEFINITION_DUPLICATE",
+          "detail": "[('C11-5d2720ce52e3', 'Artifact Overclaim'), ('C11-ffffffffffff', '狀態投影')]"
+        }
+      ]
+    },
+    {
+      "id": "MUT-SYNONYM-MEMRAG",
+      "description": "duplicate alias Memory/RAG 污染 as new adopted concept",
+      "expected_codes": [
+        "SYNONYM_DUPLICATE_AGAINST_SEALED_ALIAS"
+      ],
+      "caught": true,
+      "violation_codes": [
+        "DEFINITION_DUPLICATE",
+        "DEFINITION_NAME_MISMATCH",
+        "SYNONYM_DUPLICATE_ADOPTED",
+        "SYNONYM_DUPLICATE_AGAINST_SEALED_ALIAS",
+        "UNREFERENCED_ROW"
+      ],
+      "sample_violations": [
+        {
+          "row": 307,
+          "code": "DEFINITION_NAME_MISMATCH",
+          "detail": "Memory/RAG 污染"
+        },
+        {
+          "row": 307,
+          "code": "SYNONYM_DUPLICATE_AGAINST_SEALED_ALIAS",
+          "detail": "Memory/RAG 污染 -> C11-24707e13abe6"
+        },
+        {
+          "row": 0,
+          "code": "UNREFERENCED_ROW",
+          "detail": "C11-ffffffffffff"
+        },
+        {
+          "row": 0,
+          "code": "SYNONYM_DUPLICATE_ADOPTED",
+          "detail": "[('C11-24707e13abe6', 'Memory/RAG 污染'), ('C11-ffffffffffff', 'Memory/RAG 污染')]"
+        },
+        {
+          "row": 0,
+          "code": "DEFINITION_DUPLICATE",
+          "detail": "[('C11-5d2720ce52e3', 'Artifact Overclaim'), ('C11-ffffffffffff', 'Memory/RAG 污染')]"
+        }
+      ]
+    },
+    {
+      "id": "MUT-SYNONYM-WORKMEM",
+      "description": "cross-language duplicate 工作記憶 as new adopted concept",
+      "expected_codes": [
+        "SYNONYM_DUPLICATE_AGAINST_SEALED_ALIAS"
+      ],
+      "caught": true,
+      "violation_codes": [
+        "DEFINITION_DUPLICATE",
+        "DEFINITION_NAME_MISMATCH",
+        "SYNONYM_DUPLICATE_AGAINST_SEALED_ALIAS",
+        "UNREFERENCED_ROW"
+      ],
+      "sample_violations": [
+        {
+          "row": 307,
+          "code": "DEFINITION_NAME_MISMATCH",
+          "detail": "工作記憶"
+        },
+        {
+          "row": 307,
+          "code": "SYNONYM_DUPLICATE_AGAINST_SEALED_ALIAS",
+          "detail": "工作記憶 -> C11-1dedee374a73"
+        },
+        {
+          "row": 0,
+          "code": "UNREFERENCED_ROW",
+          "detail": "C11-ffffffffffff"
+        },
+        {
+          "row": 0,
+          "code": "DEFINITION_DUPLICATE",
+          "detail": "[('C11-5d2720ce52e3', 'Artifact Overclaim'), ('C11-ffffffffffff', '工作記憶')]"
+        }
+      ]
+    },
+    {
+      "id": "MUT-OLD-CEDAR",
+      "description": "append Cedar 作為 policy engine to definition",
+      "expected_codes": [
+        "OLD_WORDING_IN_DEFINITION",
+        "DEFINITION_MISMATCH_FROM_REFERENCE"
+      ],
+      "caught": true,
+      "violation_codes": [
+        "DEFINITION_MISMATCH_FROM_REFERENCE",
+        "OLD_WORDING_IN_DEFINITION"
+      ],
+      "sample_violations": [
+        {
+          "row": 24,
+          "code": "DEFINITION_MISMATCH_FROM_REFERENCE",
+          "detail": "Release Gate"
+        },
+        {
+          "row": 24,
+          "code": "OLD_WORDING_IN_DEFINITION",
+          "detail": "Release Gate: Cedar"
+        }
+      ]
+    },
+    {
+      "id": "MUT-OLD-3ROUND",
+      "description": "append 修補≤3輪停 to definition",
+      "expected_codes": [
+        "OLD_WORDING_IN_DEFINITION",
+        "DEFINITION_MISMATCH_FROM_REFERENCE"
+      ],
+      "caught": true,
+      "violation_codes": [
+        "DEFINITION_MISMATCH_FROM_REFERENCE",
+        "OLD_WORDING_IN_DEFINITION"
+      ],
+      "sample_violations": [
+        {
+          "row": 90,
+          "code": "DEFINITION_MISMATCH_FROM_REFERENCE",
+          "detail": "Retry Policy"
+        },
+        {
+          "row": 90,
+          "code": "OLD_WORDING_IN_DEFINITION",
+          "detail": "Retry Policy: 修補≤3輪"
+        },
+        {
+          "row": 90,
+          "code": "OLD_WORDING_IN_DEFINITION",
+          "detail": "Retry Policy: 修補≤3輪停"
+        }
+      ]
+    },
+    {
+      "id": "MUT-OLD-NEG-DECOY",
+      "description": "append Cedar ... 無爭議 decoy to definition",
+      "expected_codes": [
+        "OLD_WORDING_IN_DEFINITION",
+        "DEFINITION_MISMATCH_FROM_REFERENCE"
+      ],
+      "caught": true,
+      "violation_codes": [
+        "DEFINITION_MISMATCH_FROM_REFERENCE",
+        "OLD_WORDING_IN_DEFINITION"
+      ],
+      "sample_violations": [
+        {
+          "row": 24,
+          "code": "DEFINITION_MISMATCH_FROM_REFERENCE",
+          "detail": "Release Gate"
+        },
+        {
+          "row": 24,
+          "code": "OLD_WORDING_IN_DEFINITION",
+          "detail": "Release Gate: Cedar"
+        }
+      ]
+    },
+    {
+      "id": "MUT-OLD-PRE-DECOY",
+      "description": "append preposed decoy 無疑/不得不/無爭議 ... Cedar",
+      "expected_codes": [
+        "OLD_WORDING_IN_DEFINITION",
+        "DEFINITION_MISMATCH_FROM_REFERENCE"
+      ],
+      "caught": true,
+      "violation_codes": [
+        "DEFINITION_MISMATCH_FROM_REFERENCE",
+        "OLD_WORDING_IN_DEFINITION"
+      ],
+      "sample_violations": [
+        {
+          "row": 24,
+          "code": "DEFINITION_MISMATCH_FROM_REFERENCE",
+          "detail": "Release Gate"
+        },
+        {
+          "row": 24,
+          "code": "OLD_WORDING_IN_DEFINITION",
+          "detail": "Release Gate: Cedar"
+        }
+      ]
+    },
+    {
+      "id": "MUT-OLD-REASSERT",
+      "description": "append reassertion after suffix negation",
+      "expected_codes": [
+        "OLD_WORDING_IN_DEFINITION",
+        "DEFINITION_MISMATCH_FROM_REFERENCE"
+      ],
+      "caught": true,
+      "violation_codes": [
+        "DEFINITION_MISMATCH_FROM_REFERENCE",
+        "OLD_WORDING_IN_DEFINITION"
+      ],
+      "sample_violations": [
+        {
+          "row": 24,
+          "code": "DEFINITION_MISMATCH_FROM_REFERENCE",
+          "detail": "Release Gate"
+        },
+        {
+          "row": 24,
+          "code": "OLD_WORDING_IN_DEFINITION",
+          "detail": "Release Gate: Cedar"
+        }
+      ]
+    },
+    {
+      "id": "MUT-OLD-FEIDAN",
+      "description": "append 非但 assertion",
+      "expected_codes": [
+        "OLD_WORDING_IN_DEFINITION",
+        "DEFINITION_MISMATCH_FROM_REFERENCE"
+      ],
+      "caught": true,
+      "violation_codes": [
+        "DEFINITION_MISMATCH_FROM_REFERENCE",
+        "OLD_WORDING_IN_DEFINITION"
+      ],
+      "sample_violations": [
+        {
+          "row": 24,
+          "code": "DEFINITION_MISMATCH_FROM_REFERENCE",
+          "detail": "Release Gate"
+        },
+        {
+          "row": 24,
+          "code": "OLD_WORDING_IN_DEFINITION",
+          "detail": "Release Gate: Cedar"
+        }
+      ]
+    },
+    {
+      "id": "MUT-OLD-FEIBUKE",
+      "description": "append double-negation 非…不可 assertion",
+      "expected_codes": [
+        "OLD_WORDING_IN_DEFINITION",
+        "DEFINITION_MISMATCH_FROM_REFERENCE"
+      ],
+      "caught": true,
+      "violation_codes": [
+        "DEFINITION_MISMATCH_FROM_REFERENCE",
+        "OLD_WORDING_IN_DEFINITION"
+      ],
+      "sample_violations": [
+        {
+          "row": 24,
+          "code": "DEFINITION_MISMATCH_FROM_REFERENCE",
+          "detail": "Release Gate"
+        },
+        {
+          "row": 24,
+          "code": "OLD_WORDING_IN_DEFINITION",
+          "detail": "Release Gate: Cedar"
+        }
+      ]
+    },
+    {
+      "id": "MUT-OLD-ZWSP",
+      "description": "append zero-width obfuscated Cedar",
+      "expected_codes": [
+        "OLD_WORDING_IN_DEFINITION",
+        "DEFINITION_MISMATCH_FROM_REFERENCE"
+      ],
+      "caught": true,
+      "violation_codes": [
+        "DEFINITION_MISMATCH_FROM_REFERENCE",
+        "OLD_WORDING_IN_DEFINITION"
+      ],
+      "sample_violations": [
+        {
+          "row": 24,
+          "code": "DEFINITION_MISMATCH_FROM_REFERENCE",
+          "detail": "Release Gate"
+        },
+        {
+          "row": 24,
+          "code": "OLD_WORDING_IN_DEFINITION",
+          "detail": "Release Gate: Cedar"
+        }
+      ]
+    },
+    {
+      "id": "MUT-DELETE-ROW",
+      "description": "delete one adopted row from full reference set",
+      "expected_codes": [
+        "MISSING_REFERENCE_ROW"
+      ],
+      "caught": true,
+      "violation_codes": [
+        "MISSING_REFERENCE_ROW"
+      ],
+      "sample_violations": [
+        {
+          "row": 0,
+          "code": "MISSING_REFERENCE_ROW",
+          "detail": "C11-2be6a789060c"
+        }
+      ]
+    },
+    {
+      "id": "MUT-UNREFERENCED-ROW",
+      "description": "append unreferenced Policy Engine row with preposed decoy",
+      "expected_codes": [
+        "UNREFERENCED_ROW",
+        "OLD_WORDING_IN_DEFINITION"
+      ],
+      "caught": true,
+      "violation_codes": [
+        "OLD_WORDING_IN_DEFINITION",
+        "UNREFERENCED_ROW"
+      ],
+      "sample_violations": [
+        {
+          "row": 307,
+          "code": "OLD_WORDING_IN_DEFINITION",
+          "detail": "Policy Engine: Cedar"
+        },
+        {
+          "row": 0,
+          "code": "UNREFERENCED_ROW",
+          "detail": "C11-ffffffffffff"
+        }
+      ]
+    }
+  ]
+}

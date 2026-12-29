@@ -1,0 +1,33 @@
+{
+  "schema": "TRACK1-S2-TAILSCALE-POLICY/1",
+  "ticket_id": "TRACK1-DAEMON-S2-2026-12-29",
+  "daemon_bind_host": "127.0.0.1",
+  "daemon_port": 18766,
+  "magicdns_name": null,
+  "serve_target": "http://127.0.0.1:18766",
+  "serve_command_template": "tailscale serve --bg --https=443 http://127.0.0.1:18766",
+  "serve_rollback_command": "tailscale serve --https=443 off",
+  "funnel_required_explicit_disabled": true,
+  "identity_header_allowlist": ["Tailscale-User-Login"],
+  "untrusted_identity_headers": ["X-Forwarded-User", "X-User", "X-Tailscale-User", "X-Forwarded-For"],
+  "trust_loopback_alone": false,
+  "trust_host_header": false,
+  "bearer": {
+    "hash_algorithm": "sha256",
+    "compare": "hmac.compare_digest",
+    "hash_only_storage": true,
+    "rotation_activation": "ATOMIC_HASH_REPLACEMENT_NO_RAW_TOKEN_ON_DISK",
+    "distribution": "OWNER_ACTION_SECURE_CHANNEL_ONLY"
+  },
+  "owner_action_classes": {
+    "PC_LOGIN": "Tailscale PC 端登入 tailnet",
+    "GUI_RESTART": "Orca/Tailscale GUI 需要使用者重開或按確認",
+    "VM_APPROVAL": "Muse/VM 端 connector 或 tailnet 批准"
+  },
+  "four_layers": [
+    {"id": "TS-L1", "requirement": "BackendState=Running AND Self.Online=true"},
+    {"id": "TS-L2", "requirement": "serve config exact target + cert ready + Funnel explicitly disabled"},
+    {"id": "TS-L3", "requirement": "Muse-side HTTPS connection to exact MagicDNS name succeeds with TLS verified"},
+    {"id": "TS-L4", "requirement": "serve-injected header identity allowlist AND bearer constant-time, negatives all rejected"}
+  ]
+}

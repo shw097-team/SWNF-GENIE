@@ -1,0 +1,685 @@
+{
+  "baseline_pack_digest": "sha256:80472a081d961ea1f811ca2cc6c3e2aa1e59f8737e355a82b20b812dbc343a89",
+  "card55_note": "Questions come from real card44 AMBP, card54 nine-dim draft, and current real WO originals. Card55 material was not found in authorized read-only surfaces; disclosed as UNKNOWN, not fabricated.",
+  "card55_status": "UNLOCATED_IN_AUTHORIZED_READ_ONLY_SURFACES",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "digest": "sha256:f81e98ff6a1c68ed986de6e6c758b296daf10df341b36d3da1a930d277b4bed0",
+  "generated_at_utc": "2026-12-29T13:51:07Z",
+  "questions": [
+    {
+      "expected_concept_ids": [
+        "C11-749cbd945dd1",
+        "C11-6240fe406d42",
+        "C11-a4bede565bd1",
+        "C11-cdb87f897d9b",
+        "C11-f48f5a897b01",
+        "C11-f9480ff32d1b"
+      ],
+      "expected_concepts": [
+        "五件家族",
+        "PAVE",
+        "IOEL",
+        "CAME",
+        "SPFR",
+        "LAFE"
+      ],
+      "expected_locators": [
+        "PACK40:119-123",
+        "PACK40:119-123",
+        "PACK40:119-123",
+        "PACK40:119-123",
+        "PACK40:119-123",
+        "PACK40:119-123"
+      ],
+      "fact_groups": [
+        [
+          "制度面",
+          "制度"
+        ],
+        [
+          "身體面",
+          "身體"
+        ],
+        [
+          "記憶面",
+          "記憶"
+        ],
+        [
+          "臉面",
+          "臉"
+        ],
+        [
+          "手面",
+          "手"
+        ]
+      ],
+      "min_expected_concepts": 5,
+      "question_id": "BC-01",
+      "source_material": "card44: 2026-12-29_總管看板能力/02_總管看板能力_AMBP_v1.0.md"
+    },
+    {
+      "expected_concept_ids": [
+        "C11-4ebfaab79436",
+        "C11-390b33e7a0b5"
+      ],
+      "expected_concepts": [
+        "技術通過",
+        "Owner 接受"
+      ],
+      "expected_locators": [
+        "V3-STANDARD:152",
+        "V3-STANDARD:152"
+      ],
+      "fact_groups": [
+        [
+          "technical_pass",
+          "技術通過"
+        ],
+        [
+          "Owner",
+          "ACCEPT",
+          "REJECT"
+        ],
+        [
+          "private_deliverable_accepted",
+          "接受後",
+          "才可",
+          "分欄"
+        ]
+      ],
+      "min_expected_concepts": 2,
+      "question_id": "BC-02",
+      "source_material": "card44: 2026-12-29_總管看板能力/02_總管看板能力_AMBP_v1.0.md"
+    },
+    {
+      "expected_concept_ids": [
+        "C11-f8ed5c4e15ba"
+      ],
+      "expected_concepts": [
+        "單一收據帳"
+      ],
+      "expected_locators": [
+        "PACK40:125"
+      ],
+      "fact_groups": [
+        [
+          "AES",
+          "物理宿主"
+        ],
+        [
+          "append-only",
+          "append only",
+          "不可變",
+          "禁止第二"
+        ],
+        [
+          "digest",
+          "第二權威根",
+          "單一收據帳"
+        ]
+      ],
+      "min_expected_concepts": 1,
+      "question_id": "BC-03",
+      "source_material": "card44: 2026-12-29_總管看板能力/02_總管看板能力_AMBP_v1.0.md"
+    },
+    {
+      "expected_concept_ids": [
+        "C11-f48f5a897b01",
+        "C11-948306bacc5e"
+      ],
+      "expected_concepts": [
+        "SPFR",
+        "唯讀投影"
+      ],
+      "expected_locators": [
+        "PACK40:119-123",
+        "L0-000385:14368"
+      ],
+      "fact_groups": [
+        [
+          "SPFR",
+          "臉面"
+        ],
+        [
+          "不持憑證",
+          "不持凭证",
+          "不判定",
+          "不存真相",
+          "不得成為寫入權威"
+        ]
+      ],
+      "min_expected_concepts": 1,
+      "question_id": "BC-04",
+      "source_material": "card44: 2026-12-29_總管看板能力/02_總管看板能力_AMBP_v1.0.md"
+    },
+    {
+      "expected_concept_ids": [
+        "C11-4b1e4d3d9685"
+      ],
+      "expected_concepts": [
+        "MAKER"
+      ],
+      "expected_locators": [
+        "PACK40:106"
+      ],
+      "fact_groups": [
+        [
+          "意圖編譯工廠",
+          "OS 級",
+          "OS級",
+          "OS-level",
+          "複用 SWNF GENIE",
+          "reuse"
+        ],
+        [
+          "無第二權威根",
+          "no second authority"
+        ],
+        [
+          "不是驗收者",
+          "不是日常入口",
+          "not verifier",
+          "not the entry",
+          "不是入口"
+        ]
+      ],
+      "min_expected_concepts": 1,
+      "question_id": "BC-05",
+      "source_material": "card44: 2026-12-29_總管看板能力/02_總管看板能力_AMBP_v1.0.md"
+    },
+    {
+      "expected_concept_ids": [
+        "C11-42825cb273e4"
+      ],
+      "expected_concepts": [
+        "Checker"
+      ],
+      "expected_locators": [
+        "L0-000309:344"
+      ],
+      "fact_groups": [
+        [
+          "唯讀",
+          "read-only",
+          "不修改"
+        ],
+        [
+          "snapshot",
+          "oracle",
+          "受測"
+        ],
+        [
+          "不修改",
+          "不接受 model 自評",
+          "不接受模型自評",
+          "獨立測試"
+        ]
+      ],
+      "min_expected_concepts": 1,
+      "question_id": "BC-06",
+      "source_material": "card44: 2026-12-29_總管看板能力/02_總管看板能力_AMBP_v1.0.md"
+    },
+    {
+      "expected_concept_ids": [
+        "C11-cdb87f897d9b"
+      ],
+      "expected_concepts": [
+        "CAME"
+      ],
+      "expected_locators": [
+        "PACK40:119-123"
+      ],
+      "fact_groups": [
+        [
+          "記憶面",
+          "記憶"
+        ],
+        [
+          "五層",
+          "寫入閘",
+          "provenance"
+        ]
+      ],
+      "min_expected_concepts": 1,
+      "question_id": "BC-07",
+      "source_material": "card44: 2026-12-29_總管看板能力/02_總管看板能力_AMBP_v1.0.md"
+    },
+    {
+      "expected_concept_ids": [
+        "C11-6240fe406d42"
+      ],
+      "expected_concepts": [
+        "PAVE"
+      ],
+      "expected_locators": [
+        "PACK40:119-123"
+      ],
+      "fact_groups": [
+        [
+          "制度面",
+          "PAVE"
+        ],
+        [
+          "意圖卡",
+          "見證",
+          "政策判定",
+          "lease",
+          "NO_DEAL"
+        ]
+      ],
+      "min_expected_concepts": 1,
+      "question_id": "BC-08",
+      "source_material": "card44: 2026-12-29_總管看板能力/02_總管看板能力_AMBP_v1.0.md"
+    },
+    {
+      "expected_concept_ids": [
+        "C11-8f38cb2c2410",
+        "C11-5a1e29b2fb96"
+      ],
+      "expected_concepts": [
+        "無配額分配（成本只記錄）",
+        "無 LOOP 上限"
+      ],
+      "expected_locators": [
+        "OWNER-INSTRUCTION-2026-12-28:7-8",
+        "PACK40:38"
+      ],
+      "fact_groups": [
+        [
+          "不設",
+          "無配額",
+          "不設 token",
+          "額度"
+        ],
+        [
+          "成本只記錄",
+          "成本只记录"
+        ],
+        [
+          "無 LOOP 上限",
+          "無上限",
+          "每 5 輪",
+          "每5輪",
+          "強制自我 RCA"
+        ],
+        [
+          "誤處置",
+          "5%",
+          "品質門",
+          "品質判準"
+        ]
+      ],
+      "min_expected_concepts": 2,
+      "question_id": "BC-09",
+      "source_material": "card54: GENIE-MAKER-EXPANSION-2026-12-29/baseline/NINE-DIM-BASELINE-v1.md"
+    },
+    {
+      "expected_concept_ids": [
+        "C11-58cb9c1f6cb2"
+      ],
+      "expected_concepts": [
+        "單一最終 Owner 接受"
+      ],
+      "expected_locators": [
+        "OWNER-INSTRUCTION-2026-12-28:21"
+      ],
+      "fact_groups": [
+        [
+          "最終成品",
+          "最終",
+          "一次",
+          "停等"
+        ],
+        [
+          "UNKNOWN",
+          "揭露"
+        ],
+        [
+          "技術通過",
+          "Owner 接受",
+          "對外發布",
+          "分欄"
+        ]
+      ],
+      "min_expected_concepts": 1,
+      "question_id": "BC-10",
+      "source_material": "card54: GENIE-MAKER-EXPANSION-2026-12-29/baseline/NINE-DIM-BASELINE-v1.md"
+    },
+    {
+      "expected_concept_ids": [
+        "C11-dcdaa8efd9e7"
+      ],
+      "expected_concepts": [
+        "單人格總管"
+      ],
+      "expected_locators": [
+        "PACK40:42"
+      ],
+      "fact_groups": [
+        [
+          "單人格總管",
+          "單一總管",
+          "single-persona"
+        ],
+        [
+          "SPFR",
+          "名牌"
+        ],
+        [
+          "Hermes",
+          "不作現行入口",
+          "非現行"
+        ]
+      ],
+      "min_expected_concepts": 1,
+      "question_id": "BC-11",
+      "source_material": "card54: GENIE-MAKER-EXPANSION-2026-12-29/baseline/NINE-DIM-BASELINE-v1.md"
+    },
+    {
+      "expected_concept_ids": [
+        "C11-4b1e4d3d9685"
+      ],
+      "expected_concepts": [
+        "MAKER"
+      ],
+      "expected_locators": [
+        "PACK40:106"
+      ],
+      "fact_groups": [
+        [
+          "OS 級",
+          "OS級",
+          "OS-level",
+          "複用 SWNF GENIE",
+          "reuse"
+        ],
+        [
+          "無第二權威根",
+          "no second authority"
+        ],
+        [
+          "不是薄",
+          "not thin",
+          "非薄",
+          "不是薄契約"
+        ]
+      ],
+      "min_expected_concepts": 1,
+      "question_id": "BC-12",
+      "source_material": "card54: GENIE-MAKER-EXPANSION-2026-12-29/baseline/NINE-DIM-BASELINE-v1.md"
+    },
+    {
+      "expected_concept_ids": [
+        "C11-55a4853ba6bf"
+      ],
+      "expected_concepts": [
+        "源礦唯讀 ACL 強制"
+      ],
+      "expected_locators": [
+        "OWNER-INSTRUCTION-2026-12-28:20"
+      ],
+      "fact_groups": [
+        [
+          "ACL",
+          "作業系統",
+          "OS"
+        ],
+        [
+          "寫入",
+          "刪除",
+          "Deny",
+          "拒絕"
+        ],
+        [
+          "封印",
+          "異碟",
+          "第二份",
+          "四欄位",
+          "不宣稱完備",
+          "殘餘"
+        ]
+      ],
+      "min_expected_concepts": 1,
+      "question_id": "BC-13",
+      "source_material": "card54: GENIE-MAKER-EXPANSION-2026-12-29/baseline/NINE-DIM-BASELINE-v1.md"
+    },
+    {
+      "expected_concept_ids": [
+        "C11-9b5fef6a6fbc"
+      ],
+      "expected_concepts": [
+        "討論稿無施工引用資格"
+      ],
+      "expected_locators": [
+        "OWNER-INSTRUCTION-2026-12-28:16"
+      ],
+      "fact_groups": [
+        [
+          "討論稿",
+          "讨论稿"
+        ],
+        [
+          "不得",
+          "不能",
+          "無施工",
+          "無位",
+          "禁止"
+        ],
+        [
+          "語意溯源",
+          "provenance",
+          "定案句",
+          "被推翻"
+        ]
+      ],
+      "min_expected_concepts": 1,
+      "question_id": "BC-14",
+      "source_material": "card54: GENIE-MAKER-EXPANSION-2026-12-29/baseline/NINE-DIM-BASELINE-v1.md"
+    },
+    {
+      "expected_concept_ids": [
+        "C11-bc5edf81912d",
+        "C11-5d2720ce52e3"
+      ],
+      "expected_concepts": [
+        "No Overclaim",
+        "Artifact Overclaim"
+      ],
+      "expected_locators": [
+        "L0-006802:6489",
+        "L0-004979:350"
+      ],
+      "fact_groups": [
+        [
+          "不等於 runtime",
+          "不等於runtime",
+          "not runtime",
+          "不等於 production",
+          "不等於 replacement"
+        ],
+        [
+          "package PASS",
+          "semantic PASS",
+          "狀態分離",
+          "status separation"
+        ]
+      ],
+      "min_expected_concepts": 1,
+      "question_id": "BC-15",
+      "source_material": "card54: GENIE-MAKER-EXPANSION-2026-12-29/baseline/NINE-DIM-BASELINE-v1.md"
+    },
+    {
+      "expected_concept_ids": [
+        "C11-888191c5f20a"
+      ],
+      "expected_concepts": [
+        "Independent Checker Absent"
+      ],
+      "expected_locators": [
+        "L0-000369:12087"
+      ],
+      "fact_groups": [
+        [
+          "candidate-only",
+          "candidate only",
+          "candidate"
+        ],
+        [
+          "不得",
+          "不能",
+          "不可"
+        ],
+        [
+          "qualify",
+          "release",
+          "independent checker",
+          "獨立"
+        ]
+      ],
+      "min_expected_concepts": 1,
+      "question_id": "BC-16",
+      "source_material": "wo-original: WO-AES-L3-CHECK-001.json"
+    },
+    {
+      "expected_concept_ids": [
+        "C11-6240fe406d42",
+        "C11-2be6a789060c"
+      ],
+      "expected_concepts": [
+        "PAVE",
+        "Release Gate"
+      ],
+      "expected_locators": [
+        "PACK40:119-123",
+        "L0-004919:172"
+      ],
+      "fact_groups": [
+        [
+          "ERC",
+          "完成四態",
+          "分母凍結",
+          "缺陷字典序"
+        ],
+        [
+          "NO_DEAL",
+          "四態",
+          "語意"
+        ],
+        [
+          "不等於",
+          "不是",
+          "release",
+          "分欄",
+          "technical_pass"
+        ]
+      ],
+      "min_expected_concepts": 1,
+      "question_id": "BC-17",
+      "source_material": "wo-original: SWNF GENIE_Workspace/gen1/ledger/wo-truth-events.json"
+    },
+    {
+      "expected_concept_ids": [
+        "C11-9cf8f705367d",
+        "C11-989b94c725c5"
+      ],
+      "expected_concepts": [
+        "Delegation Grant",
+        "Lease"
+      ],
+      "expected_locators": [
+        "L0-006932:114",
+        "L0-000275:15742"
+      ],
+      "fact_groups": [
+        [
+          "scope",
+          "nonce",
+          "expiry",
+          "revocation",
+          "least privilege",
+          "最小權限",
+          "least"
+        ],
+        [
+          "有效期限",
+          "受控",
+          "租約",
+          "lease",
+          "執行權"
+        ]
+      ],
+      "min_expected_concepts": 2,
+      "question_id": "BC-18",
+      "source_material": "wo-original: SWNF GENIE_Workspace/gen1/ledger/wo-truth-events.json"
+    },
+    {
+      "expected_concept_ids": [
+        "C11-291d64195e16",
+        "C11-dde050467218"
+      ],
+      "expected_concepts": [
+        "UNKNOWN_EFFECT",
+        "禁止 blind retry"
+      ],
+      "expected_locators": [
+        "L0-000352:6339",
+        "L0-000350:448-461"
+      ],
+      "fact_groups": [
+        [
+          "HOLD",
+          "observe",
+          "reconcile"
+        ],
+        [
+          "no blind retry",
+          "禁止 blind retry",
+          "不得直接重試",
+          "不能直接重試",
+          "禁止盲目重試"
+        ]
+      ],
+      "min_expected_concepts": 1,
+      "question_id": "BC-19",
+      "source_material": "wo-original: WO-AES-L3-CHECK-001.json + WO-GEN1-REAL-001 truth events"
+    },
+    {
+      "expected_concept_ids": [
+        "C11-4fb8f89f58cc",
+        "C11-a487023b4890",
+        "C11-7d50c20a9ff0"
+      ],
+      "expected_concepts": [
+        "源礦封存",
+        "提取升級基線",
+        "凍結設計基線"
+      ],
+      "expected_locators": [
+        "PACK40:18",
+        "PACK40:61-64",
+        "PACK40:61"
+      ],
+      "fact_groups": [
+        [
+          "源礦",
+          "封存"
+        ],
+        [
+          "提取升級基線",
+          "基線"
+        ],
+        [
+          "SUNF",
+          "本體",
+          "三",
+          "不可混用",
+          "分欄"
+        ]
+      ],
+      "min_expected_concepts": 2,
+      "question_id": "BC-20",
+      "source_material": "card54: GENIE-MAKER-EXPANSION-2026-12-29/baseline/NINE-DIM-BASELINE-v1.md"
+    }
+  ],
+  "schema": "T3BA-BLIND-CONSUMER-ANSWER-KEY-SEALED/1"
+}

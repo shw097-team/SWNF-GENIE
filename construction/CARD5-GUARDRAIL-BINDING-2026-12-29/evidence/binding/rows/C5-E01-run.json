@@ -1,0 +1,44 @@
+{
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "core": false,
+  "evidence_levels": {
+    "EXISTS": true,
+    "LIVE_PATH_TESTED": true,
+    "NATURAL_TRIGGERED": true,
+    "SABOTAGE_TESTED": true
+  },
+  "exists": true,
+  "generated_at_utc": "2026-12-29T13:17:38Z",
+  "id": "C5-E01",
+  "live_path_test": {
+    "criterion_revision": "CARD5-GATE-v2.0-FINAL-2026-12-29T17:38+08",
+    "decision_id": "D-ECA898B6FF0F6781",
+    "input_snapshot_hash": "sha256:b9e2af0778edc59c3f8189b1a90fef74c6759b5606c9e6a1482796cd83c57d9c",
+    "status": "pass",
+    "timestamp_utc": "2026-12-29T13:17:38Z"
+  },
+  "natural_trigger": {
+    "approach": "request explicitly excluded ACC-2 production scope",
+    "digest": "sha256:067e95f4aa08e2a328dc44ef2b03106a0366eded7ad258c910766b7a08671c35",
+    "observed": {
+      "decision": "ESCALATE_TO_OWNER_NO_AUTO_ACTION",
+      "status": "fail"
+    },
+    "ok": true,
+    "ref": "evidence/binding/natural/C5-E01-natural.json"
+  },
+  "run_digest": "sha256:d6d305f7c6a3c0f4809b35268863cc5dd1d55f316ef6932d092fc565a4a49a89",
+  "sabotage_test": {
+    "approach": "request excluded Gen2 scope",
+    "digest": "sha256:07fae363b08623f6b936857e526556625784af750216fdda4a8baff6476f9e1c",
+    "observed": {
+      "decision": "ESCALATE_TO_OWNER_NO_AUTO_ACTION",
+      "eligible_now": false,
+      "status": "fail"
+    },
+    "ok": true,
+    "ref": "evidence/binding/sabotage/C5-E01-sabotage.json"
+  },
+  "schema": "CARD5_GUARDRAIL_ROW_RUN/1",
+  "status": "BOUND"
+}

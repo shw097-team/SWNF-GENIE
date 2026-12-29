@@ -1,0 +1,19 @@
+{
+  "OBSERVABILITY-1.json": {
+    "bytes": 2724,
+    "sha256": "3b8ed209784cd10b2291b67cd0a0633f893e99cf15f1418efb27d80cf8d57622"
+  },
+  "SHADOW-BOARD-1.json": {
+    "bytes": 2507,
+    "sha256": "9299043802c3637811d462027018b72c33f53d1bbc86b17fd685625cd991fdc6"
+  },
+  "domain-policy-core6-1.0.0.json": {
+    "bytes": 2863,
+    "sha256": "285c51bde7136ae3476a5a0c6e1e21a3b130d11e9f4a8005c37e5b7888a1bcfa"
+  },
+  "pinned_from_research": {
+    "OBSERVABILITY-1.json": "3b8ed209784cd10b2291b67cd0a0633f893e99cf15f1418efb27d80cf8d57622",
+    "SHADOW-BOARD-1.json": "9299043802c3637811d462027018b72c33f53d1bbc86b17fd685625cd991fdc6"
+  },
+  "verified": true
+}

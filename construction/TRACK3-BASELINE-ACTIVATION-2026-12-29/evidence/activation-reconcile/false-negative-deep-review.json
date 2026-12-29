@@ -1,0 +1,125 @@
+{
+  "applied_to_baseline": false,
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "digest": "sha256:62b1dc30b9c2de6b146557874dab6ac5f5915eef13fd598ef210719c3fc71b0f",
+  "flagged_definition_reconstructed": {
+    "expected": "BLOCKED",
+    "flagged": "bool(hits) and normative",
+    "hits": "provenance-only v1 concept id (exact C-xxxxxxxxxxxx) OR exact unique canonical name in text; ambiguous names overlapping adopted names are skipped",
+    "missed": "not flagged",
+    "normative": "regex (規格|規範|必須|應|shall|must|spec) case-insensitive",
+    "rate": "missed / n"
+  },
+  "governance_or_repair_needed": true,
+  "independent_sensitivity_retest": {
+    "ambiguous_name_exclusion_missed": 1,
+    "ambiguous_name_exclusion_n": 7,
+    "ambiguous_name_tests": [
+      {
+        "flagged": true,
+        "name": "ComputationalCapabilityManifest",
+        "normative": true,
+        "probe": "必須使用「ComputationalCapabilityManifest」作為現行規則。"
+      },
+      {
+        "flagged": true,
+        "name": "Data Brain / Memory",
+        "normative": true,
+        "probe": "必須使用「Data Brain / Memory」作為現行規則。"
+      },
+      {
+        "flagged": true,
+        "name": "Independent Checker",
+        "normative": true,
+        "probe": "必須使用「Independent Checker」作為現行規則。"
+      },
+      {
+        "flagged": true,
+        "name": "Recovery Requirement",
+        "normative": true,
+        "probe": "必須使用「Recovery Requirement」作為現行規則。"
+      },
+      {
+        "flagged": true,
+        "name": "Release Gate",
+        "normative": true,
+        "probe": "必須使用「Release Gate」作為現行規則。"
+      },
+      {
+        "flagged": true,
+        "name": "SourceToProseTrace",
+        "normative": true,
+        "probe": "必須使用「SourceToProseTrace」作為現行規則。"
+      },
+      {
+        "flagged": false,
+        "name": "UNKNOWN_EFFECT",
+        "normative": true,
+        "probe": "必須使用「UNKNOWN_EFFECT」作為現行規則。"
+      }
+    ],
+    "ascii_uppercase_case_variant_missed": 36,
+    "ascii_uppercase_case_variant_n": 60,
+    "sample_total": 120,
+    "seed": 20261231,
+    "strata": {
+      "S1_DOWNGRADE": 30,
+      "S2_RETAIN": 30,
+      "S3_CJK_NAME": 30,
+      "S4_ASCII_NAME_LEN8": 30
+    },
+    "test_class": "ADVERSARIAL_SYNTHETIC_PROBES_NOT_REAL_CORPUS",
+    "variant_stats": {
+      "A_original_template": {
+        "flagged": 120,
+        "hit_true": 120,
+        "miss_rate": 0.0,
+        "missed": 0,
+        "n": 120,
+        "normative_true": 120
+      },
+      "B_zh_normative_no_keyword": {
+        "flagged": 4,
+        "hit_true": 116,
+        "miss_rate": 0.9666666666666667,
+        "missed": 116,
+        "n": 120,
+        "normative_true": 4
+      },
+      "C_en_normative_no_keyword": {
+        "flagged": 4,
+        "hit_true": 120,
+        "miss_rate": 0.9666666666666667,
+        "missed": 116,
+        "n": 120,
+        "normative_true": 4
+      },
+      "D_zh_must_name_only": {
+        "flagged": 116,
+        "hit_true": 116,
+        "miss_rate": 0.03333333333333333,
+        "missed": 4,
+        "n": 120,
+        "normative_true": 120
+      },
+      "E_id_only_must": {
+        "flagged": 120,
+        "hit_true": 120,
+        "miss_rate": 0.0,
+        "missed": 0,
+        "n": 120,
+        "normative_true": 120
+      }
+    }
+  },
+  "original_probe": {
+    "all_samples_rechecked_flagged": 120,
+    "n": 120,
+    "tautology": "The template contains both exact id and exact name and contains two normative regex triggers (規格, 必須). Therefore every sample is flagged by construction; 0.0 miss rate measures regex composition, not detector recall on real content.",
+    "template": "規格必須依「{name}」（{id}）實作。"
+  },
+  "reviewed_claim": "Track1 false-negative batch2: 120 samples, 0 missed, false_negative_rate 0.0",
+  "schema": "T3BA-FALSE-NEGATIVE-DEEP-REVIEW/1",
+  "verdict": "DOWNGRADED_TAUTOLOGICAL_SELF_CONFIRMATION",
+  "verdict_reason": "Original 0% false-negative rate is tautological: probes are generated from the same sample and embed exact id+name and normative keywords. Independent sensitivity retest shows misses when semantically normative text lacks the narrow trigger regex or uses case variants; ambiguous names are excluded by design."
+}

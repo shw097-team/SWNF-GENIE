@@ -1,0 +1,170 @@
+{
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "conflict_register": [
+    {
+      "conflict": "MVP requires real dispatch to one Codex seat while originals say zero dispatch in S0S1 shadow.",
+      "id": "MVP-CONFLICT-01",
+      "original_ref": "parent HANDOFF + ORCA six-verb contract: dispatch/reply/deny_prompt/stop disabled in shadow",
+      "owner_directive_ref": "OWNER-DIRECTIVE-2026-12-29T20:05-MVP",
+      "resolution": "Owner directive prevails only for mvp_mode narrow MVP slice: new REAL_MVP categories require mvp_mode on + per-dispatch Owner approval; S0S1 shadow mode and original REAL activation-gate paths remain deny-only; segment3 takeover/manual paste retirement remain false; activation gate not claimed passed.",
+      "status": "RESOLVED_BY_OWNER_PRECEDENCE_REGISTERED"
+    },
+    {
+      "conflict": "MVP says mvp_mode replaces activation gate as real-dispatch go-live condition for the minimal viable path.",
+      "id": "MVP-CONFLICT-02",
+      "original_ref": "Card31 activation gate is the pre-registered precondition for real dispatch",
+      "owner_directive_ref": "OWNER-DIRECTIVE-2026-12-29T20:05-MVP",
+      "resolution": "mvp_mode implemented as separate switch default off; activation gate remains COMPOSITE_SHADOW / enabled=false and is listed as deferred hardening; no shadow criterion, denominator, enforce state, or canary guardrail changed; MVP does not claim gate passed.",
+      "status": "RESOLVED_BY_OWNER_PRECEDENCE_REGISTERED"
+    },
+    {
+      "conflict": "MVP needs a real Codex seat before activation gate is complete.",
+      "id": "MVP-CONFLICT-03",
+      "original_ref": "dispatch whitelist REAL seats allowed only when activation_allowed",
+      "owner_directive_ref": "OWNER-DIRECTIVE-2026-12-29T20:05-MVP",
+      "resolution": "Added separate seat_type REAL_MVP and categories MVP_CODEX_RESEARCH_DOC / MVP_CODEX_ISOLATED_SMALL_BUILD requiring mvp_mode + per-dispatch Owner approval + single seat + one-at-a-time; existing REAL/REAL_ISOLATED/FAKE categories and caps preserved.",
+      "status": "RESOLVED_IMPLEMENTED_AND_TESTED"
+    },
+    {
+      "conflict": "None: MVP reaffirms; no relaxation.",
+      "id": "MVP-CONFLICT-04",
+      "original_ref": "Owner approval is always Owner, daemon deny-only, never delegated",
+      "owner_directive_ref": "OWNER 20:05/20:12 reaffirmation",
+      "resolution": "Per-dispatch Owner approval event and envelope fields owner_approved/owner_approved_at/owner_approval_id required; missing/mismatched/expired/reused approvals rejected and audited; daemon cannot self-enable or self-approve (journal authority source enforced).",
+      "status": "NO_CONFLICT_REAFFIRMED"
+    },
+    {
+      "conflict": "Parent file records prior state; Owner later authorized segment2 and MVP one real work order.",
+      "id": "MVP-CONFLICT-05",
+      "original_ref": "parent HANDOFF says segment2 awaits Owner authorization and forbids LLM/real dispatch",
+      "owner_directive_ref": "Owner card31 + OWNER-DIRECTIVE-2026-12-29T20:05-MVP",
+      "resolution": "Parent file bytes untouched; authorization recorded as newer Owner directive; one real Codex seat work order executed and journaled with mvp=true, board_card_id, owner approval; zero extra LLM runs; real_spend_usd=0; no parent shadow state rewritten.",
+      "status": "SUPERSEDED_BY_LATER_OWNER_DIRECTIVE_REGISTERED"
+    },
+    {
+      "conflict": "MVP authorizes one real Codex seat work order before activation gate is complete.",
+      "id": "MVP-CONFLICT-06",
+      "original_ref": "Card31 original prohibition: no real-seat dispatch before activation except controlled isolated work order",
+      "owner_directive_ref": "OWNER-DIRECTIVE-2026-12-29T20:05-MVP",
+      "resolution": "Treated as MVP-scope exception explicitly authorized by Owner directive; work order ran in isolated directory partition segment2/mvp/work with per-dispatch Owner approval; recorded separately from controlled isolated drill and fake-seat logic evidence; attempt-1 refused before start, attempt-2 succeeded and board closed; no other real seat dispatched.",
+      "status": "RESOLVED_BY_OWNER_PRECEDENCE_REGISTERED"
+    }
+  ],
+  "generated_at_utc": "2026-12-29T13:55:00Z",
+  "host_authenticity_verified": false,
+  "invariant_clauses_from_originals": [
+    {
+      "clause": "S0S1 mode SHADOW_READ_ONLY, zero dispatch; dispatch/reply/deny_prompt/stop/approve DENIED and journaled; status loopback + dual factor; journal append-only; segment2 pending Owner authorization",
+      "ref": "HANDOFF.md (parent segment0+1)"
+    },
+    {
+      "clause": "Six logical verbs map to Orca 1.4.324; in S0S1 shadow mode dispatch/reply/deny_prompt/stop disabled; wait_events read-only polling; selfcheck fail-closed on version/guide/flags/pipe",
+      "ref": "contracts/ORCA-CLI-1.4.324-SIX-VERB-CONTRACT.md"
+    },
+    {
+      "clause": "CourierTransport exposes read-only methods; mutation verbs never reach transport in shadow; six-verb contract requires explicit task/to/run for dispatch; L1/Hermes replacement keeps journal schema",
+      "ref": "contracts/HOST-INDEPENDENT-INTERFACE.md"
+    },
+    {
+      "clause": "Single entry general manager; approve always Owner not delegated; real gates not relaxed; mvp_mode separate from activation gate; one real work order test with per-dispatch Owner approval",
+      "ref": "Owner 20:05/20:12"
+    }
+  ],
+  "no_cross_endorsement": {
+    "authority_sources_only": [
+      "Owner directives 2026-12-29 20:05 and 20:12",
+      "parent segment0+1 HANDOFF/contracts originals read from disk",
+      "task prompt boundaries"
+    ],
+    "derived_docs_not_used_as_authority": [
+      "HANDOFF.md (this segment)",
+      "FINAL-REPORT.md",
+      "second-seat reviews",
+      "evidence/* in this segment"
+    ]
+  },
+  "owner_directives": [
+    {
+      "id": "OWNER-DIRECTIVE-2026-12-29T20:05-MVP",
+      "issued_local": "2026-12-29T20:05:00+08:00",
+      "summary": [
+        "Add MVP mode, inherit original goal/plan/stop point/authorization boundaries.",
+        "mvp_mode switch separate from activation gate, default off, Owner directive authorizes on.",
+        "Every dispatch requires current Owner approval record (owner_approved + approval time); approve never delegated.",
+        "MVP scope: single Codex seat, one work order at a time, research/documentation/isolated-directory small build; no public push/real spend/credentials/file delete/AES cache change.",
+        "Original construction scope S2-01..05, segment3 prebuild, supervision, activation gate body still completed; activation gate and shadow window become deferred hardening and no longer block MVP.",
+        "One real work order full-chain test; kill switch second-level stop drill; usage instructions in HANDOFF."
+      ]
+    },
+    {
+      "id": "OWNER-DIRECTIVE-2026-12-29T20:12-MVP-BASELINE-COMPARISON",
+      "issued_local": "2026-12-29T20:12:00+08:00",
+      "summary": [
+        "Inherit original goal/plan/stop point/authorization boundaries without reset; only add MVP mode.",
+        "Compare first against segment0+1 HANDOFF/contracts originals and Owner 20:05/20:12 directives: single-entry general manager, approve always Owner not delegated, real gates not relaxed.",
+        "Where MVP design conflicts with originals, Owner directive prevails and conflict is registered.",
+        "Do not cross-endorse derived documents from this room."
+      ]
+    }
+  ],
+  "purpose": "Owner 2026-12-29 20:12 instruction: compare MVP design against segment0+1 HANDOFF/contracts originals and Owner 20:05/20:12 directives; conflicts resolved in favor of Owner directive and registered; no cross-endorsement among derived docs in this room.",
+  "real_gate_not_relaxed_check": {
+    "approve_owner_only": true,
+    "no_aes_cache_modify": true,
+    "no_credential_access": true,
+    "no_enforce_change": true,
+    "no_file_delete": true,
+    "no_multi_seat_or_parallel": true,
+    "no_public_push": true,
+    "no_real_spend": true,
+    "no_segment3_takeover": true,
+    "no_shadow_criteria_change": true,
+    "single_entry_general_manager": true
+  },
+  "schema": "TRACK1-S2-MVP-OWNER-DIRECTIVE-BASELINE-COMPARISON/1",
+  "source_originals": {
+    "EXIT-GATE.json": {
+      "bytes": 4325,
+      "exists": true,
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK1-DAEMON-SHADOW-2026-12-29\\EXIT-GATE.json",
+      "sha256": "2be90dda73c47e2d89b5f961a45b07c83630e5111944696ad1902fcda2a9876e"
+    },
+    "GOAL.md": {
+      "bytes": 2968,
+      "exists": true,
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK1-DAEMON-SHADOW-2026-12-29\\GOAL.md",
+      "sha256": "231720f9f672c26fb5a9bb8e07eb980e0866546e6294efbed460ff221875c7e6"
+    },
+    "HANDOFF.md": {
+      "bytes": 7990,
+      "exists": true,
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK1-DAEMON-SHADOW-2026-12-29\\HANDOFF.md",
+      "sha256": "a4a5d3bd378fb25d9dc7fe240ad963ae0c55ab1e3967f682dab59e78f54906a4"
+    },
+    "PLAN.md": {
+      "bytes": 1966,
+      "exists": true,
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK1-DAEMON-SHADOW-2026-12-29\\PLAN.md",
+      "sha256": "8c86a98e9b20f2987d91a4c1619bfa445e679cdb78dbac2955f531a47fa5ea53"
+    },
+    "contracts/HOST-INDEPENDENT-INTERFACE.md": {
+      "bytes": 2551,
+      "exists": true,
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK1-DAEMON-SHADOW-2026-12-29\\contracts\\HOST-INDEPENDENT-INTERFACE.md",
+      "sha256": "ec0ade9a290b65ab1635ec6ed45c514d0520c7cbfaca74b56fcf41fa0b86e8c0"
+    },
+    "contracts/ORCA-CLI-1.4.324-SIX-VERB-CONTRACT.md": {
+      "bytes": 3604,
+      "exists": true,
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK1-DAEMON-SHADOW-2026-12-29\\contracts\\ORCA-CLI-1.4.324-SIX-VERB-CONTRACT.md",
+      "sha256": "630dec0af8b725751d12ed223d6618a5ad1a31ab9fceed89051d27765a673efc"
+    },
+    "contracts/ORCA-ORCHESTRATION-GUIDE-1.4.324.md": {
+      "bytes": 13429,
+      "exists": true,
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK1-DAEMON-SHADOW-2026-12-29\\contracts\\ORCA-ORCHESTRATION-GUIDE-1.4.324.md",
+      "sha256": "8354f90956be7ae52bf8bb49add927eda6a8e921f1a3f22781dc6383433d87d4"
+    }
+  },
+  "ticket_id": "TRACK1-DAEMON-S2-2026-12-29"
+}

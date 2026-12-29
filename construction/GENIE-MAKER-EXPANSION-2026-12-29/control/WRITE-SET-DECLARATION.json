@@ -1,0 +1,18 @@
+{
+  "ticket": "GENIE-MAKER-EXPANSION-2026-12-29",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "write_root": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\GENIE-MAKER-EXPANSION-2026-12-29",
+  "read_only": [
+    "GENIE MAKER_Workspace/source",
+    "GENIE MAKER_Workspace/research",
+    "TRACK1-GENIE-MAKER-BUILD-2026-12-29/AMBP/AMBP-FULL.md",
+    "TRACK3-BASELINE-V1.1-2026-12-28/baseline-v1.1",
+    "AES_Workspace/AES",
+    "SWNF GENIE_Workspace/research/2026-12-29_總管看板能力"
+  ],
+  "deleted": 0,
+  "moved": 0,
+  "source_mine_modified": 0,
+  "ambp_body_modified": 0,
+  "aes_baseline_modified": 0
+}

@@ -1,0 +1,121 @@
+{
+  "schema": "SWNF-T3-V11-SECOND-SEAT-VERDICT/1",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "round": "round-4-final",
+  "review_mode": "fresh_read_only",
+  "pass": false,
+  "must_pass": {
+    "a": true,
+    "b": false,
+    "c": false,
+    "d": false,
+    "e": true,
+    "f": false,
+    "g": false,
+    "h": false
+  },
+  "concepts_reviewed": 300,
+  "misdisposition_found": 4,
+  "misdisposition_rate": 0.013333333333333334,
+  "findings_count": 9,
+  "findings": [
+    {
+      "id": "R4-01",
+      "severity": "HIGH",
+      "must_pass": "b/c",
+      "status": "FAIL",
+      "concept_ids": "C-c4072953fcd1->C11-f7925fbc668d",
+      "summary": "False synonym merge: v1 Rights / Provenance (D07 authoritative; D08 only consumes IF-006, cannot self-approve) was merged into License / Provenance (unresolved license blocks adoption), and 'Rights / Provenance' was sealed as an alias. Distinct authority-boundary and license-adoption concepts.",
+      "evidence": "baseline-v1.1/concept-map-v1-to-v1.1.tsv; baseline-v1.1/concept-registry-v1.1.tsv C11-f7925fbc668d; baseline-v1.1/concept-aliases-v1.1.tsv; original v1 definitions in baseline-v1/concepts-v1.tsv.",
+      "required_fix": "Re-adjudicate; restore Rights / Provenance as a distinct concept or prove synonymy from raw source. Remove the false alias and rebuild registry/map/doc/traceability."
+    },
+    {
+      "id": "R4-02",
+      "severity": "HIGH",
+      "must_pass": "b/c",
+      "status": "FAIL",
+      "concept_ids": "C-d59679f443ab->C11-022800e65ecc",
+      "summary": "False synonym merge: v1 狀態投影 denotes Manager Status projection (Planning/Running/Hold/Unknown/Verified), while State 投影(State Projection) denotes L1/L2 native state projected to an L0 semantic contract. They were conflated because of the shared Chinese name.",
+      "evidence": "baseline-v1.1/concept-registry-v1.1.tsv; baseline-v1.1/concept-aliases-v1.1.tsv (狀態投影); baseline-v1.1/concept-map-v1-to-v1.1.tsv; original v1 definitions: L0-000385:292 vs L0-006685:116.",
+      "required_fix": "Split the Manager Status projection from State Projection; remove 狀態投影 as an alias of State Projection unless independently evidenced."
+    },
+    {
+      "id": "R4-03",
+      "severity": "HIGH",
+      "must_pass": "b/c",
+      "status": "FAIL",
+      "concept_ids": "C-d18b8a5fa203->C11-cb537b561dbf",
+      "summary": "False synonym merge: v1 產品只投影 ('product only projects shared infrastructure', consumers LAFE;SPFR;K-EVOLUTION-ELIGIBILITY) was merged into 產品投影 (GENIE.md is a product projection, not the product identity; consumer SPFR). Different scope and consumer boundary.",
+      "evidence": "baseline-v1.1/concept-map-v1-to-v1.1.tsv; baseline-v1.1/concept-registry-v1.1.tsv C11-cb537b561dbf; v1 definitions C-d18b8a5fa203 and C-5be17f8e794b.",
+      "required_fix": "Restore 產品只投影 as a distinct concept or document a source-backed adjudication; do not treat it as a synonym of 產品投影."
+    },
+    {
+      "id": "R4-04",
+      "severity": "HIGH",
+      "must_pass": "b/c",
+      "status": "FAIL",
+      "concept_ids": "C-b6b1b1878dc6->C11-807cde4f6787",
+      "summary": "False synonym merge: v1 讀投影 comes from a distinction between '可讀投影' (readable projection) and '可啟動成品' (launchable artifact), but was merged into Read-Only Projection (SBB local lookup read-only, not write authority). '可讀' was conflated with '唯讀'.",
+      "evidence": "baseline-v1.1/concept-registry-v1.1.tsv C11-807cde4f6787; baseline-v1.1/concept-aliases-v1.1.tsv; v1 definition C-b6b1b1878dc6 at L0-000284:53 vs C11-807cde4f6787 at L0-000355:7282.",
+      "required_fix": "Remove 讀投影 from Read-Only Projection and restore or separately adjudicate the readable-projection concept."
+    },
+    {
+      "id": "R4-05",
+      "severity": "HIGH",
+      "must_pass": "a/c/g",
+      "status": "FAIL",
+      "concept_ids": "C11-9fea09832d51,C11-26a58fd93b79",
+      "summary": "Registry aliases still contain a sealed-key collision and generic aliases. Memory(記憶) has aliases=Memory;記憶, while semantic-reference name key 'memory' maps to Data Brain / Memory. Independent check_registry with the shipped reference returns 1 ALIAS_ENTRY_COLLIDES_SEALED_KEY. checker_v11 main() reports 0 only by passing an empty reference for baseline.",
+      "evidence": "Independent read-only execution: check_registry(rows, aliases, semantic-reference.json) -> 1 violation {'code':'ALIAS_ENTRY_COLLIDES_SEALED_KEY','detail':'Memory -> C11-26a58fd93b79'}; registry rows C11-9fea09832d51 and C11-26a58fd93b79; scripts/checker_v11.py main() empty-reference baseline call; registry aliases also retain protocol, 6. Local Requalification, 自動投影, 安全協議, append-only, 勢場語意/梯度, 吸引子.",
+      "required_fix": "Remove true aliases and generic/conflicting aliases from the registry aliases column (or move mapping-only strings to a clearly separate non-alias field); run checker against the full shipped reference and require genuine 0 violations."
+    },
+    {
+      "id": "R4-06",
+      "severity": "HIGH",
+      "must_pass": "f",
+      "status": "FAIL",
+      "concept_ids": "",
+      "summary": "Drift enforcement still has bypasses. negated() treats any 無/未/非 within 16 chars before a loser term as negation, so '無爭議的 Cedar 是現行政策引擎。' plus a valid citation is allowed. Sealed-alias scanning is also skipped for every line starting with '| **', allowing bold table rows to carry sealed aliases.",
+      "evidence": "scripts/09_drift_enforcement.py negated() pre_markers include 無/未/非; alias loop guarded by 'if not line.lstrip().startswith(\"| **\")'; round-3 BAD-DECOY-CEDAR only places 無爭議 after Cedar.",
+      "required_fix": "Replace window-wide negation with term-scoped precise negation; remove blanket bold-table exemption or restrict it to validated canonical registry table rows; add preposed-decoy and bold-table injections."
+    },
+    {
+      "id": "R4-07",
+      "severity": "MEDIUM",
+      "must_pass": "d/h",
+      "status": "FAIL",
+      "concept_ids": "",
+      "summary": "BASELINE-V1.1.md still states 195/195 for name continuity and traceability at lines 489 and 507, contradicting the final 300-concept baseline, 300 registry rows, 300 traceability rows and name-dynamics checked=300.",
+      "evidence": "baseline-v1.1/BASELINE-V1.1.md lines 489 and 507; baseline-v1.1/concept-registry-v1.1.tsv 300 rows; evidence/name-dynamics.json checked=300; evidence/traceability-coverage.json adopted_concepts=300.",
+      "required_fix": "Correct both occurrences to 300/300, regenerate the baseline document and rerun the stale-number lint."
+    },
+    {
+      "id": "R4-08",
+      "severity": "MEDIUM",
+      "must_pass": "d/g",
+      "status": "FAIL",
+      "concept_ids": "C11-49b678d6cee2",
+      "summary": "AES locator PACK40:6 is an integration-source paragraph where AES appears only incidentally ('AES P0 進行中狀態'); it does not support the generic definition. PACK40:22 explicitly defines AES as construction engine and ledger host, and PACK40:125 states the ledger physical host role.",
+      "evidence": "baseline-v1.1/concept-registry-v1.1.tsv C11-49b678d6cee2; PACK40 lines 6, 22, 125; evidence/name-dynamics.json semantic support rule accepts mere name presence.",
+      "required_fix": "Re-anchor AES to a line that actually states its definition/role (e.g. PACK40:22 or 125), rewrite the definition from that source, and strengthen semantic locator support checks beyond name presence."
+    },
+    {
+      "id": "R4-09",
+      "severity": "MEDIUM",
+      "must_pass": "e/d",
+      "status": "WARN",
+      "concept_ids": "CF-01..CF-16",
+      "summary": "conflicts-v1.1.tsv still has True/False in the regression_question column for CF-01..CF-16, although conflict-regression-v1.1.json and conflict-regression-v1.1.tsv now contain real questions, answers and evidence.",
+      "evidence": "baseline-v1.1/conflicts-v1.1.tsv regression_question column; baseline-v1.1/conflict-regression-v1.1.json/tsv.",
+      "required_fix": "Synchronize conflicts-v1.1.tsv with the canonical regression question text or mark the legacy column as unused."
+    }
+  ],
+  "conditions": [
+    "Reject the current v1.1 batch for second-seat pass; do not present it to Owner as accepted.",
+    "Re-adjudicate the four confirmed false merges (Rights / Provenance, 狀態投影, 產品只投影, 讀投影) and rebuild registry, aliases, v1-to-v1.1 map, baseline prose and traceability.",
+    "Remove conflicting/generic aliases from the registry aliases column (including Memory, protocol, 6. Local Requalification, 自動投影, 安全協議, append-only, 勢場語意/梯度, 吸引子) and make the checker pass with the full shipped semantic reference rather than an empty reference.",
+    "Fix drift negation scoping and the bold-table sealed-alias exemption; add preposed 無爭議 decoy and bold table-row injection tests.",
+    "Correct baseline 195/195 statements to 300/300, re-anchor AES to a source line that states its definition, and synchronize conflicts-v1.1.tsv regression questions.",
+    "Rebuild all evidence and rerun a fresh read-only second-seat review; until then claim_ceiling remains TEST_ENV_ONLY and Owner acceptance is not requested."
+  ]
+}

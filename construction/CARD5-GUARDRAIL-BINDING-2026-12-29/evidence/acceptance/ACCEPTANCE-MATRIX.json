@@ -1,0 +1,153 @@
+{
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "digest": "sha256:83042ff5e7cbe9ee537fc5a9f1fd4d1ae58609372e8a3ecbc8b9c2f03c6e27f7",
+  "generated_at_utc": "2026-12-29T13:26:38Z",
+  "note": "AC-19 references the post-handoff seal step; final seal receipts are under seal/ and checked by harness/verify_ticket.py --post-seal.",
+  "ok": true,
+  "passed": 20,
+  "rows": [
+    {
+      "check": "Goal/Plan/TASKS/TASK-LIST and native goal created",
+      "evidence_ref": "GOAL.md;PLAN.md;TASKS.tsv;TASK-LIST.md;evidence/acceptance/AES-CONTROL-PLANE.json",
+      "id": "AC-01",
+      "ok": true,
+      "status": "PASS"
+    },
+    {
+      "check": "Owner 2026-12-29 17:38 criterion adopted verbatim and appended via single governance entry",
+      "evidence_ref": "policy/CRITERION-REVISION-FINAL.json;ledger/shared-receipt-criterion-append.json",
+      "id": "AC-02",
+      "ok": true,
+      "status": "PASS"
+    },
+    {
+      "check": "116 denominator/exclusions reconciled; label mismatch disclosed; 197 rows = 191 concrete + 6 class-only",
+      "evidence_ref": "scope/CARD5-116-RECONCILIATION.json",
+      "id": "AC-03",
+      "ok": true,
+      "status": "PASS"
+    },
+    {
+      "check": "Subject frozen before reconciliation; pre/post Card28 digests mechanical; change-zero chain actual",
+      "evidence_ref": "scope/SUBJECT-RECONCILIATION-PRE-POST-CARD28.json;evidence/subject/CHANGE-ZERO-CHAIN-RECEIPT.json",
+      "id": "AC-04",
+      "ok": true,
+      "status": "PASS"
+    },
+    {
+      "check": "Six-state executor with criteria-as-code, three-power separation and five-state decision events",
+      "evidence_ref": "implementation/card5enforce/executor.py;implementation/card5enforce/state_machine.py",
+      "id": "AC-05",
+      "ok": true,
+      "status": "PASS"
+    },
+    {
+      "check": "TOCTOU invalidation, idempotent execution, three-stage reconciliation, built-in expiry and Card31 +/-72h interlock",
+      "evidence_ref": "tests/test_card5_enforce.py;evidence/fault-injection/FAULT-INJECTION-MATRIX.json",
+      "id": "AC-06",
+      "ok": true,
+      "status": "PASS"
+    },
+    {
+      "check": "Core rows frozen pre-construction; core 8 all four evidence levels",
+      "evidence_ref": "scope/CORE-ROW-FREEZE.json;scope/CARD5-GUARDRAIL-BINDING-29.json",
+      "id": "AC-07",
+      "ok": true,
+      "status": "PASS"
+    },
+    {
+      "check": "All 29 guardrail rows BOUND with EXISTS/LIVE_PATH_TESTED/SABOTAGE_TESTED/NATURAL_TRIGGERED",
+      "evidence_ref": "scope/CARD5-GUARDRAIL-BINDING-29.tsv",
+      "id": "AC-08",
+      "ok": true,
+      "status": "PASS"
+    },
+    {
+      "check": "Fault-injection matrix 9/9 green: gate crash/timeout/bad-output/missing-fields/heartbeat/digest/expiry/oscillation/denom-error",
+      "evidence_ref": "evidence/fault-injection/FAULT-INJECTION-MATRIX.json",
+      "id": "AC-09",
+      "ok": true,
+      "status": "PASS"
+    },
+    {
+      "check": "Fake-bad per-segment injection leaks=0 with real-path deny events and pre-registration",
+      "evidence_ref": "evidence/binding/FALSE-BAD-INJECTION.json",
+      "id": "AC-10",
+      "ok": true,
+      "status": "PASS"
+    },
+    {
+      "check": "Synthetic 300 enable rehearsal passes in isolation, origin-marked non-real, live denominator remains 116",
+      "evidence_ref": "evidence/synthetic-300/SYNTHETIC-300-REHEARSAL.json",
+      "id": "AC-11",
+      "ok": true,
+      "status": "PASS"
+    },
+    {
+      "check": "Three watcher first-tick three-piece: scheduler registration + consecutive scheduled ticks + restart persistence",
+      "evidence_ref": "evidence/watcher/FIRST-TICK-THREE-PIECE.json",
+      "id": "AC-12",
+      "ok": true,
+      "status": "PASS"
+    },
+    {
+      "check": "Watcher heartbeats include work evidence (checks/denominator/digest); kill-watcher, peer dead-man and overdue RCA drills pass",
+      "evidence_ref": "evidence/watcher/WATCHER-DRILLS.json;monitoring/heartbeats/",
+      "id": "AC-13",
+      "ok": true,
+      "status": "PASS"
+    },
+    {
+      "check": "Shared automation single point disposed by distinct Card30 scheduled tasks; no reuse of f3bd077c",
+      "evidence_ref": "monitoring/WATCHER-REGISTRY.json;monitoring/SCHEDULER-REGISTRATION.json",
+      "id": "AC-14",
+      "ok": true,
+      "status": "PASS"
+    },
+    {
+      "check": "Shared receipt account append concurrency-safe with hash-chain verification; prefix unchanged",
+      "evidence_ref": "evidence/acceptance/SHARED-RECEIPT-CONCURRENCY-DRILL.json;ledger/SHARED-RECEIPT-APPEND-SUMMARY.json",
+      "id": "AC-15",
+      "ok": true,
+      "status": "PASS"
+    },
+    {
+      "check": "Second-seat fresh-context raw recompute blocking=0; SAME_MODEL_BOUNDED disclosed",
+      "evidence_ref": "second-seat/SECOND-SEAT-REVIEW.json;second-seat/RAW-RECOMPUTE.json",
+      "id": "AC-16",
+      "ok": true,
+      "status": "PASS"
+    },
+    {
+      "check": "Unit tests green; no skip",
+      "evidence_ref": "evidence/acceptance/UNIT-TEST-RESULT.json",
+      "id": "AC-17",
+      "ok": true,
+      "status": "PASS"
+    },
+    {
+      "check": "No forbidden effects: full enforce off, auto_enable=false, no SUNF/ACC-2/Gen2/public/money/card31 merge",
+      "evidence_ref": "EXIT-GATE.json",
+      "id": "AC-18",
+      "ok": true,
+      "status": "PASS"
+    },
+    {
+      "check": "Seal/readback/restore script and post-handoff seal step prepared",
+      "evidence_ref": "seal/* (post-handoff)",
+      "id": "AC-19",
+      "ok": true,
+      "status": "PASS"
+    },
+    {
+      "check": "Verification harness and HANDOFF/CLOSEOUT disclose remaining blockers and next phase",
+      "evidence_ref": "HANDOFF.md;CLOSEOUT.md;harness/verify_ticket.py",
+      "id": "AC-20",
+      "ok": true,
+      "status": "PASS"
+    }
+  ],
+  "schema": "CARD5_GUARDRAIL_BINDING_ACCEPTANCE_MATRIX/1",
+  "ticket_id": "CARD5-GUARDRAIL-BINDING-2026-12-29-01",
+  "total": 20
+}

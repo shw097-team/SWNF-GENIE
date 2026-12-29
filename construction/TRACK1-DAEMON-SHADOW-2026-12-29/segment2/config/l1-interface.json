@@ -1,0 +1,48 @@
+{
+  "schema": "TRACK1-S2-L1-INTERFACE-CONFIG/1",
+  "ticket_id": "TRACK1-DAEMON-S2-2026-12-29",
+  "trust_default": "untrusted",
+  "structured_only_decision_fields": [
+    "envelope_id",
+    "request_type",
+    "ticket_id",
+    "work_order_id",
+    "category",
+    "target_seat",
+    "partition",
+    "spec_hash",
+    "idempotency_key",
+    "trust",
+    "reply_class",
+    "decision",
+    "status",
+    "event_id"
+  ],
+  "ignored_free_text_fields": ["body", "note", "notes", "free_text", "comment", "message", "subject"],
+  "incoming_envelope_identity_mode": "DAEMON_GENERATED_ONLY",
+  "approval_reply_classes": [
+    "APPROVAL", "APPROVE", "PERMISSION_APPROVAL", "TOOL_APPROVAL", "OWNER_APPROVAL"
+  ],
+  "trust_upgrade_event_types": ["L1_TRUST_UPGRADE", "SECOND_SEAT_TRUST_UPGRADE"],
+  "journal_event_schema": {
+    "required_fields": ["event_type", "payload", "ts_utc", "event_id", "prev_hash", "event_hash"],
+    "payload_must_be_object": true,
+    "reject_secret_keys": true,
+    "reject_free_text_decision_input": true
+  },
+  "hermes_cold_start": {
+    "mode": "READ_ONLY_COLD_START_DRILL",
+    "production_authority": false,
+    "migration_triggered": false,
+    "write_root": "drills/hermes-cold-start",
+    "reserved_fields_source": "../governance/HERMES-COLD-START-FIELDS.json"
+  },
+  "muse_connector": {
+    "spec_ref": "deliverables/muse-connector/CONNECTOR-SPEC.json",
+    "helper_ref": "deliverables/muse-connector/connector_helper.py",
+    "token_source": "SECURE_VAULT_PROVIDER_ONLY",
+    "token_storage": "HASH_ONLY",
+    "token_in_cli_args_forbidden": true,
+    "token_in_files_forbidden": true
+  }
+}

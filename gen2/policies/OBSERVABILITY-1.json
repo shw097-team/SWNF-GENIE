@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "policy_id": "OBSERVABILITY/1",
+  "source": "ledger_events_only",
+  "linear_percentage_allowed": false,
+  "metrics": [
+    {
+      "name": "owner_touches_total",
+      "formula": "distinct owner principal events per calendar month",
+      "writer": "PAVE",
+      "aggregator": "LAFE",
+      "threshold": "monthly_total<=20 and institutional<=6",
+      "automatic_action": "over_threshold_trim_presentation_and_institutional_rca"
+    },
+    {
+      "name": "owner_touches_per_board",
+      "formula": "distinct owner principal events for one board",
+      "writer": "SPFR",
+      "aggregator": "LAFE",
+      "threshold": "<=2 per board",
+      "automatic_action": "over_threshold_rca_do_not_escalate_engineering_decisions"
+    },
+    {
+      "name": "claim_conflicts",
+      "formula": "CLAIM_LOST / (successful_claims + CLAIM_LOST)",
+      "writer": "IOEL",
+      "aggregator": "LAFE",
+      "threshold": "n>=20 and >0.10",
+      "automatic_action": "reduce_active_cap_one_and_rca"
+    },
+    {
+      "name": "stale_reclaims",
+      "formula": "LEASE_EXPIRED_or_reclaim_events / rolling_20_active_attempts",
+      "writer": "IOEL",
+      "aggregator": "LAFE",
+      "threshold": ">2/20 or any stale_token_accepted",
+      "automatic_action": "stale_token_accepted_hard_stop_else_reduce_concurrency_rca"
+    },
+    {
+      "name": "unknown_effects_open",
+      "formula": "count of unreconciled AES effect UNKNOWN",
+      "writer": "AES",
+      "aggregator": "IOEL",
+      "threshold": "==0 required for dispatch",
+      "automatic_action": "block_new_dispatch_until_reconciled"
+    },
+    {
+      "name": "false_accepts",
+      "formula": "accepted cards later revoked by independent checker/auditor",
+      "writer": "Reconciler",
+      "aggregator": "LAFE",
+      "threshold": "max 0",
+      "automatic_action": "hard_stop_revoke_acceptance_block_downstream_rca"
+    },
+    {
+      "name": "false_blocks",
+      "formula": "valid_blocks_by_checker / evaluated_decision_count",
+      "writer": "IndependentChecker",
+      "aggregator": "LAFE",
+      "threshold": "point<=0.05 and wilson95_upper<=0.05 (formal n>=74; alarm n>=40)",
+      "automatic_action": "one_level_minimal_non_safety_relax_then_rca_after_two_windows"
+    },
+    {
+      "name": "gate_wait_age",
+      "formula": "now-GATE_PREPARED for open gates; GATE_DECIDED-GATE_PREPARED for closed gates",
+      "writer": "SPFR",
+      "aggregator": "IOEL",
+      "threshold": "remind once after 24h; never auto-approve",
+      "automatic_action": "reminder_only_no_timeout_acceptance"
+    }
+  ],
+  "forbidden": [
+    "linear progress percentage",
+    "ETA",
+    "vanity counts not tied to a decision",
+    "UNKNOWN counted as PASS"
+  ]
+}

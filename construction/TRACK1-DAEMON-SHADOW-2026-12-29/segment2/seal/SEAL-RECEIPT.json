@@ -1,0 +1,46 @@
+{
+  "archive_bytes": 1142683,
+  "archive_path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK1-DAEMON-SHADOW-2026-12-29\\segment2\\seal\\TRACK1-DAEMON-S2-2026-12-29.zip",
+  "archive_sha256": "de278ded190ec8eaf594d178bc311e688bad40780663bf93b11ad29047f5e62b",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "excluded_final_docs_and_closing_receipt": [
+    "HANDOFF.md",
+    "FINAL-REPORT.md",
+    "EXIT-GATE.json",
+    "evidence/10-SHARED-RECEIPT-CLOSING.json",
+    "seal/**"
+  ],
+  "file_count": 234,
+  "generated_at_utc": "2026-12-29T16:11:27.829Z",
+  "host_authenticity_verified": false,
+  "manifest_digest": "sha256:68526c4acc19b5342533aa12f6abe5b260509cb7d743f6c4cd518cc338371aa8",
+  "manifest_path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK1-DAEMON-SHADOW-2026-12-29\\segment2\\seal\\CONTENT-MANIFEST.json",
+  "manifest_sha256": "9e144476ad45a4ea570bd9135eb40368c27aa1727bfd0ffcb7e8060d6fd90eb3",
+  "no_secret_key_signature_claim": true,
+  "schema": "TRACK1-S2-SEAL-RECEIPT/1",
+  "seal_algorithm": "seal_digest = sha256:sha256(canonical_json({archive_sha256,manifest_digest,file_count}))",
+  "seal_digest": "sha256:d348f84a52c417711544ea8f7775af1e16ef1d06a1c41cf3551ec6ede3135a8b",
+  "snapshots": {
+    "activation-state-snapshot.json": {
+      "bytes": 467,
+      "sha256": "dc59aaa8dc0a177db5c365e99188c10ca89eccb269c9fc88aa3215e24e384771"
+    },
+    "heartbeat-snapshot.json": {
+      "bytes": 347,
+      "sha256": "79aaecae9c6c32c9bc5293a37cb68b2222c685a85c7ec2a4b9e7b5f945dead62"
+    },
+    "journal-snapshot.sqlite": {
+      "bytes": 86016,
+      "sha256": "eea1d1cad18b540cfc8b1a3931f8ddee4e3401e0f9f10cfe0f9108e886bfe7ac"
+    },
+    "real-isolated-dispatch-snapshot.sqlite": {
+      "bytes": 40960,
+      "sha256": "64631460cfe9b58da21759c67a9327a164187a59cb53c811e51c16001acf558d"
+    },
+    "shadow-window-metrics-snapshot.json": {
+      "bytes": 7464,
+      "sha256": "fe94663e98c011789a42065fcda96b23f27f9132c6e1ec35592ededcf06a6b4c"
+    }
+  },
+  "ticket_id": "TRACK1-DAEMON-S2-2026-12-29"
+}

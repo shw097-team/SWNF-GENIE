@@ -1,0 +1,210 @@
+{
+  "change_reason": "Card 30 Owner work order: Card5 guardrail binding maximum scope",
+  "goal_id": "G-CARD5-GUARDRAIL-BINDING-2026-12-29",
+  "plan_id": "P-CARD5-GUARDRAIL-BINDING-R1",
+  "plan_version": 1,
+  "status": "ACTIVE",
+  "tasks": [
+    {
+      "acceptance_ref": "TASKS.tsv#T00",
+      "depends_on": [],
+      "expected": "control plane, native goal, AES binding, live contacts and rollback plan",
+      "id": "T00",
+      "input_digest": "9ee53c21ea8710dd3adf3bf6bbeba9616886c60acd2c7514b008dab09f656c2b",
+      "lane": "main",
+      "lane_id": "main",
+      "rollback_ref": "GOAL.md#停點",
+      "task_id": "T00",
+      "write_scope": [
+        "GOAL.md",
+        "PLAN.md",
+        "TASKS.tsv",
+        "TASK-LIST.md",
+        "control",
+        "config",
+        "harness/build_control_plane.py"
+      ]
+    },
+    {
+      "acceptance_ref": "TASKS.tsv#T01",
+      "depends_on": [
+        "T00"
+      ],
+      "expected": "Owner 17:38 criterion finalized and recorded through single governance entry",
+      "id": "T01",
+      "input_digest": "6b5cac28280c349c94fe6f4fb875933927e786f688c0e78157c07023d948a02d",
+      "lane": "criterion",
+      "lane_id": "criterion",
+      "rollback_ref": "GOAL.md#停點",
+      "task_id": "T01",
+      "write_scope": [
+        "policy",
+        "scope/CARD5-116-RECONCILIATION.json",
+        "harness/build_criterion.py",
+        "ledger/criterion",
+        "evidence/criterion"
+      ]
+    },
+    {
+      "acceptance_ref": "TASKS.tsv#T02",
+      "depends_on": [
+        "T01"
+      ],
+      "expected": "subject identity frozen, Card28 before/after reconciled, change-zero chain tested",
+      "id": "T02",
+      "input_digest": "8b5dcb5137fb2acb744dad18d7a052878554a221d668338c595544a94843fac1",
+      "lane": "subject",
+      "lane_id": "subject",
+      "rollback_ref": "GOAL.md#停點",
+      "task_id": "T02",
+      "write_scope": [
+        "scope/SUBJECT-IDENTITY-FREEZE.json",
+        "scope/SUBJECT-RECONCILIATION-PRE-POST-CARD28.json",
+        "harness/reconcile_subject.py",
+        "evidence/subject"
+      ]
+    },
+    {
+      "acceptance_ref": "TASKS.tsv#T03",
+      "depends_on": [
+        "T02"
+      ],
+      "expected": "six-state full-enforce executor with criteria-as-code and three-power separation",
+      "id": "T03",
+      "input_digest": "93b8816bd263d3b9f0f0cc6dcd21c4235d186ad08285df935ea050f80ca23982",
+      "lane": "executor",
+      "lane_id": "executor",
+      "rollback_ref": "GOAL.md#停點",
+      "task_id": "T03",
+      "write_scope": [
+        "implementation/card5enforce",
+        "tests",
+        "harness/executor_selfcheck.py",
+        "harness/run_control.py"
+      ]
+    },
+    {
+      "acceptance_ref": "TASKS.tsv#T04",
+      "depends_on": [
+        "T03"
+      ],
+      "expected": "core rows frozen before construction and all 29 guardrail rows bound with four-level evidence",
+      "id": "T04",
+      "input_digest": "e2c8b7f840751d0896d93a5ffee548212afb90832d34c5d08c7fb58ce79ffc45",
+      "lane": "binding",
+      "lane_id": "binding",
+      "rollback_ref": "GOAL.md#停點",
+      "task_id": "T04",
+      "write_scope": [
+        "scope/CORE-ROW-FREEZE.json",
+        "scope/CARD5-GUARDRAIL-BINDING-29.json",
+        "scope/CARD5-GUARDRAIL-BINDING-29.tsv",
+        "harness/run_binding_matrix.py",
+        "evidence/binding"
+      ]
+    },
+    {
+      "acceptance_ref": "TASKS.tsv#T05",
+      "depends_on": [
+        "T04"
+      ],
+      "expected": "fault-injection matrix green on gate fail-closed and runtime fail-safe rollback paths",
+      "id": "T05",
+      "input_digest": "0cdd209ba499ee56112f670f3fe75ed0b9e583ecc822137880f0578c2b970edf",
+      "lane": "fault",
+      "lane_id": "fault",
+      "rollback_ref": "GOAL.md#停點",
+      "task_id": "T05",
+      "write_scope": [
+        "harness/run_fault_matrix.py",
+        "harness/run_runtime_drills.py",
+        "evidence/fault-injection"
+      ]
+    },
+    {
+      "acceptance_ref": "TASKS.tsv#T06",
+      "depends_on": [
+        "T03",
+        "T04"
+      ],
+      "expected": "three watchers first-tick three-piece, work-evidence heartbeat, kill/deadman/single-point disposition, overdue RCA",
+      "id": "T06",
+      "input_digest": "cc5c6ad903c2376a86b9fde2f7fe43592e25f68c032a3007bb4527d9f878e8e9",
+      "lane": "watcher",
+      "lane_id": "watcher",
+      "rollback_ref": "GOAL.md#停點",
+      "task_id": "T06",
+      "write_scope": [
+        "harness/watcher_runner.py",
+        "harness/register_scheduled_watchers.py",
+        "harness/deadman.py",
+        "monitoring",
+        "evidence/watcher"
+      ]
+    },
+    {
+      "acceptance_ref": "TASKS.tsv#T07",
+      "depends_on": [
+        "T04",
+        "T05"
+      ],
+      "expected": "fake-bad per-segment injection leaks 0 and synthetic 300 enable rehearsal with origin exclusion",
+      "id": "T07",
+      "input_digest": "95cae1822dd70491762c07d55d20958585a733c8c0ee6494bbb748e476510e98",
+      "lane": "injection",
+      "lane_id": "injection",
+      "rollback_ref": "GOAL.md#停點",
+      "task_id": "T07",
+      "write_scope": [
+        "harness/run_injection_and_synthetic.py",
+        "evidence/binding/FALSE-BAD-INJECTION.json",
+        "evidence/binding/FALSE-BAD-INJECTION.tsv",
+        "evidence/synthetic-300"
+      ]
+    },
+    {
+      "acceptance_ref": "TASKS.tsv#T08",
+      "depends_on": [
+        "T05",
+        "T06",
+        "T07"
+      ],
+      "expected": "fresh-context second-seat raw recompute blocking 0 and acceptance matrix green",
+      "id": "T08",
+      "input_digest": "48eae7e28e1be3450aab47a1787d1c33638889e272fa0b82fe7ad96e4fc6dc60",
+      "lane": "second-seat",
+      "lane_id": "second-seat",
+      "rollback_ref": "GOAL.md#停點",
+      "task_id": "T08",
+      "write_scope": [
+        "harness/verify_ticket.py",
+        "harness/second_seat_recompute.py",
+        "second-seat",
+        "evidence/acceptance"
+      ]
+    },
+    {
+      "acceptance_ref": "TASKS.tsv#T09",
+      "depends_on": [
+        "T08"
+      ],
+      "expected": "concurrent-safe shared ledger append, seal readback restore, handoff and stop point",
+      "id": "T09",
+      "input_digest": "cd9c4f620746d12e031e3eb1b4e0829c3b21560ebbb541760a1ad03611e8aa87",
+      "lane": "closeout",
+      "lane_id": "closeout",
+      "rollback_ref": "GOAL.md#停點",
+      "task_id": "T09",
+      "write_scope": [
+        "harness/append_shared_ledger.py",
+        "harness/seal_and_restore.py",
+        "seal",
+        "ledger",
+        "HANDOFF.md",
+        "CLOSEOUT.md",
+        "EXIT-GATE.json",
+        "LOOP-LOG.md"
+      ]
+    }
+  ]
+}

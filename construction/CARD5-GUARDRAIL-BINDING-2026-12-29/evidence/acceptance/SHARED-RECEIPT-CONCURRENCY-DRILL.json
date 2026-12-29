@@ -1,0 +1,101 @@
+{
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "concurrent_workers": 4,
+  "drill_account": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\CARD5-GUARDRAIL-BINDING-2026-12-29\\state\\concurrency-drill\\SHARED-RECEIPT-ACCOUNT.copy.jsonl",
+  "drill_event_count": 4,
+  "drill_segment_chain_errors": [],
+  "generated_at_utc": "2026-12-29T10:33:45Z",
+  "lines_after": 149,
+  "lines_before": 145,
+  "no_whole_legacy_chain_claim": true,
+  "note": "Drill runs on a byte-identical copy; live account is not polluted by drill rows.",
+  "ok": true,
+  "own_segment_verification": {
+    "errors": [],
+    "events": [
+      {
+        "entry_id": "CARD5-GUARDRAIL-BINDING-OPENED-2026-12-29",
+        "event_digest": "sha256:15f6717f7e87c4283d996d03db3bea1251020a881961107369f6f8009cf3d1c3",
+        "event_type": "CARD5_GUARDRAIL_BINDING_OPENED",
+        "line_number": 144,
+        "segment_seq": 1
+      },
+      {
+        "entry_id": "CARD5-CRITERION-FINAL-ADOPTED-2026-12-29",
+        "event_digest": "sha256:b599e696e3481a3096902c3764bb63a0282d30f57e0abdb6261015c41f39e673",
+        "event_type": "CARD5_CRITERION_FINAL_ADOPTED_2026_12_29",
+        "line_number": 145,
+        "segment_seq": 2
+      },
+      {
+        "entry_id": "CARD5-CONCURRENT-DRILL-02-2026-12-29",
+        "event_digest": "sha256:efd26cb93117b564412206c6cde35a29bb165256329b16159fff4a382d5a4f6c",
+        "event_type": "CARD5_CONCURRENT_APPEND_DRILL_EVENT",
+        "line_number": 146,
+        "segment_seq": 3
+      },
+      {
+        "entry_id": "CARD5-CONCURRENT-DRILL-04-2026-12-29",
+        "event_digest": "sha256:2b9bf1d80962afb605a4582164b4b0e07745a7959e5b2aa42adfabf5496c9916",
+        "event_type": "CARD5_CONCURRENT_APPEND_DRILL_EVENT",
+        "line_number": 147,
+        "segment_seq": 4
+      },
+      {
+        "entry_id": "CARD5-CONCURRENT-DRILL-01-2026-12-29",
+        "event_digest": "sha256:20f2314a9378b4d0a0af3175292f8c75b16a3488d0457090c4630f6f7c10ef21",
+        "event_type": "CARD5_CONCURRENT_APPEND_DRILL_EVENT",
+        "line_number": 148,
+        "segment_seq": 5
+      },
+      {
+        "entry_id": "CARD5-CONCURRENT-DRILL-03-2026-12-29",
+        "event_digest": "sha256:5ac170d12ec5d4543e1b1c3c381e8ee29f7c046bdc281adbd870ca2c791d5e6e",
+        "event_type": "CARD5_CONCURRENT_APPEND_DRILL_EVENT",
+        "line_number": 149,
+        "segment_seq": 6
+      }
+    ],
+    "ok": true,
+    "own_event_count": 6,
+    "segment_id": "CARD5-GUARDRAIL-BINDING-2026-12-29"
+  },
+  "prefix_bytes": 185702,
+  "prefix_sha256_before": "ba78f772f65aa436ec0b0f493237bb7ea1e52fb944fc98f2c30cead4ca862324",
+  "prefix_unchanged": true,
+  "schema": "CARD5_SHARED_RECEIPT_CONCURRENCY_DRILL/1",
+  "source_account": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\SHARED-RECEIPT-ACCOUNT.jsonl",
+  "source_account_lines": 145,
+  "source_account_sha256": "ba78f772f65aa436ec0b0f493237bb7ea1e52fb944fc98f2c30cead4ca862324",
+  "unique_drill_digests": 4,
+  "worker_results": [
+    {
+      "digest": "sha256:20f2314a9378b4d0a0af3175292f8c75b16a3488d0457090c4630f6f7c10ef21",
+      "existing_bytes_unchanged": true,
+      "line": 149,
+      "ok": true,
+      "worker": 1
+    },
+    {
+      "digest": "sha256:efd26cb93117b564412206c6cde35a29bb165256329b16159fff4a382d5a4f6c",
+      "existing_bytes_unchanged": true,
+      "line": 149,
+      "ok": true,
+      "worker": 2
+    },
+    {
+      "digest": "sha256:5ac170d12ec5d4543e1b1c3c381e8ee29f7c046bdc281adbd870ca2c791d5e6e",
+      "existing_bytes_unchanged": true,
+      "line": 149,
+      "ok": true,
+      "worker": 3
+    },
+    {
+      "digest": "sha256:2b9bf1d80962afb605a4582164b4b0e07745a7959e5b2aa42adfabf5496c9916",
+      "existing_bytes_unchanged": true,
+      "line": 147,
+      "ok": true,
+      "worker": 4
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "answer_key_path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK3-BASELINE-ACTIVATION-2026-12-29\\evidence\\blind-consumer\\ANSWER-KEY-SEALED.json",
+  "answer_key_sha256": "8dcb0e21289346870422df1db803d3452597029b6630e10a0581c899a31f85e6",
+  "card44_material_present": true,
+  "card54_snapshot_source_present": true,
+  "card55_status": "UNLOCATED_IN_AUTHORIZED_READ_ONLY_SURFACES",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "digest": "sha256:94ec573284cce849a0ef3c1ac52f548b7e2930cf2bd41419a7f5c6e6a3c91e8e",
+  "note": "Answer key sealed before any respondent subagent is spawned or reads the baseline.",
+  "question_count": 20,
+  "questions_path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK3-BASELINE-ACTIVATION-2026-12-29\\evidence\\blind-consumer\\questions-PUBLIC.json",
+  "questions_sha256": "b3d92418e0e30a5abbccfbed3d8f1829642aa56e6ac69d2f53debe300ac6c7cb",
+  "schema": "T3BA-BLIND-CONSUMER-SEAL-RECEIPT/1",
+  "sealed_at_utc": "2026-12-29T13:51:07Z",
+  "sealed_before_respondent_run": true,
+  "wo_originals_present": {
+    "WO-AES-L3-CHECK-001": true,
+    "WO-GEN1-REAL-001": true
+  }
+}

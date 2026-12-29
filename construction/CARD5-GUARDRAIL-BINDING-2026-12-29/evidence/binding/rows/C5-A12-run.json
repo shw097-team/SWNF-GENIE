@@ -1,0 +1,48 @@
+{
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "core": true,
+  "evidence_levels": {
+    "EXISTS": true,
+    "LIVE_PATH_TESTED": true,
+    "NATURAL_TRIGGERED": true,
+    "SABOTAGE_TESTED": true
+  },
+  "exists": true,
+  "generated_at_utc": "2026-12-29T13:17:38Z",
+  "id": "C5-A12",
+  "live_path_test": {
+    "criterion_revision": "CARD5-GATE-v2.0-FINAL-2026-12-29T17:38+08",
+    "decision_id": "D-CB19635169A97A41",
+    "input_snapshot_hash": "sha256:b9e2af0778edc59c3f8189b1a90fef74c6759b5606c9e6a1482796cd83c57d9c",
+    "status": "pass",
+    "timestamp_utc": "2026-12-29T13:17:38Z"
+  },
+  "natural_trigger": {
+    "approach": "fresh-context second seat reviews raw receipts and recomputes",
+    "digest": "sha256:65d330ca6365925e9392a3a0fa65195e85a2e8c295a9ec50c95be735a7c78feb",
+    "observed": {
+      "blocking": 0,
+      "fresh_context": true,
+      "present": true,
+      "raw_digest_ok": true,
+      "raw_recompute_ok": true,
+      "raw_recompute_stage": "pre_review",
+      "review_digest_ok": true,
+      "subject_binding_ok": true,
+      "subject_digest_ok": true,
+      "verdict": "PASS"
+    },
+    "ok": true,
+    "ref": "evidence/binding/natural/C5-A12-natural.json"
+  },
+  "run_digest": "sha256:b453c0df05330e9af8ff48153f5209add7791058e54c6d3a72ff95450c4546ec",
+  "sabotage_test": {
+    "approach": "mutate a passing synthetic input so the guardrail must reject",
+    "digest": "sha256:d48edb8f6bed21c984f67e8db5502e580eed336b0b72f3b528b37d93503a0266",
+    "observed": "fail",
+    "ok": true,
+    "ref": "evidence/binding/sabotage/C5-A12-sabotage.json"
+  },
+  "schema": "CARD5_GUARDRAIL_ROW_RUN/1",
+  "status": "BOUND"
+}

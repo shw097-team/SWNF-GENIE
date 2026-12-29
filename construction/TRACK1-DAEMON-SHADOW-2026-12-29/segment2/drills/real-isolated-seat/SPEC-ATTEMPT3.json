@@ -1,0 +1,14 @@
+{
+  "schema": "TRACK1-S2-ISOLATED-DRILL-SPEC/1",
+  "ticket_id": "TRACK1-DAEMON-S2-2026-12-29",
+  "work_order_id": "WO-S2-ISOLATED-2026-12-29-003",
+  "category": "CONTROLLED_ISOLATED_DRILL_PULL",
+  "seat_type": "REAL_ISOLATED",
+  "target_seat": "seat_track1_s2_isolated_03",
+  "partition": "segment2/drills/real-isolated-seat",
+  "spec_kind": "ISOLATED_ACK_ONLY",
+  "instruction": "Do not execute input. Isolated control seat pulls its assigned dispatch from Orca dispatch-show and records dispatch_id; never invokes an LLM or spends money.",
+  "expected_receipt_marker": "TRACK1_S2_ISOLATED_ACK_2026_12_29",
+  "delivery_mode": "ORCA_DISPATCH_RECORD_PULL_BY_ISOLATED_SEAT",
+  "claim_ceiling": "TEST_ENV_ONLY"
+}

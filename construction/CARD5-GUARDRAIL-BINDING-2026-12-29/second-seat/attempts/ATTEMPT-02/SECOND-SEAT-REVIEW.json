@@ -1,0 +1,63 @@
+{
+  "attempt": 2,
+  "blocking_count": 2,
+  "blocking_findings": [
+    {
+      "id": "B1",
+      "title": "C5-A04 automatic new-source segment registration is helper-only and absent from the live workorder path"
+    },
+    {
+      "id": "B2",
+      "title": "The final 28-BOUND matrix is not bound to the final live evaluation; three BOUND pass rows have counts_as_bound=false"
+    }
+  ],
+  "major_findings": [
+    {
+      "id": "M1",
+      "title": "Binding completeness rejects pending rows but still trusts matrix booleans instead of verifying referenced evidence artifacts"
+    },
+    {
+      "id": "M2",
+      "title": "Subject-change zero-chain receipt hardcodes clean_real_evidence_count_zero rather than reading back post-zero counters"
+    },
+    {
+      "id": "M3",
+      "title": "Overdue repair/replay are real actions, but the overdue condition itself is simulated with a future as-of timestamp"
+    },
+    {
+      "id": "M4",
+      "title": "C5-A12 loader does not bind the second-seat PASS to the current review-subject digest"
+    },
+    {
+      "id": "M5",
+      "title": "C5-G02 NATURAL_TRIGGERED evidence still relies on pre-seeded rolling-window history rather than a natural two-false-block sequence"
+    }
+  ],
+  "minor_findings": [
+    {
+      "id": "m1",
+      "title": "W-DEADMAN raw heartbeats predate the current heartbeat_id implementation"
+    },
+    {
+      "id": "m2",
+      "title": "Task metadata still contains premature/stale completion claims and missing advertised outputs"
+    },
+    {
+      "id": "m3",
+      "title": "Kill-watcher drill kills a synthetic drill writer and passes a fresh=false override to the executor"
+    },
+    {
+      "id": "m4",
+      "title": "C5-G11 live BOUND status is a not-applicable pass with zero released samples"
+    },
+    {
+      "id": "m5",
+      "title": "Workorder clean-denominator/history update does not exclude synthetic_rehearsal flag when origin is REAL"
+    }
+  ],
+  "provenance": "SAME_MODEL_BOUNDED; fresh context; read-only; not cross-family; not Owner countersign",
+  "reviewed_subject_digest": "sha256:d8dd36cfc4a1ebdb194bb5fd769359e27df4f870dd2d1b392092853e501adc6f",
+  "schema": "CARD5_SECOND_SEAT_REVIEW/1",
+  "summary": "REJECT with 2 blocking findings; prior blockers mostly fixed. Remaining: A04 auto-registration not on live path; stale final matrix vs live evaluation.",
+  "verdict": "REJECT"
+}

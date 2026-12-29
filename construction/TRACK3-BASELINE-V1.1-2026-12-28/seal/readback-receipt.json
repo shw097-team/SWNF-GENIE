@@ -1,0 +1,21 @@
+{
+  "files_checked": 197,
+  "mismatches": [],
+  "mismatch_count": 0,
+  "bytes_checked": 91280249,
+  "seal_digest_recomputed": "sha256:7aa2217438b740c5390271a69c65923e08864e0d43f69e5e82b3eba1bbd830c8",
+  "seal_digest_ok": true,
+  "pack_digest_recomputed": "sha256:80472a081d961ea1f811ca2cc6c3e2aa1e59f8737e355a82b20b812dbc343a89",
+  "pack_digest_recorded": "sha256:80472a081d961ea1f811ca2cc6c3e2aa1e59f8737e355a82b20b812dbc343a89",
+  "pack_digest_ok": true,
+  "ok": true,
+  "schema": "SWNF-T3-V11-SEAL-READBACK/1",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "generated_at_utc": "2026-12-29T00:53:20Z",
+  "source": "local bare remote",
+  "commit": "979d084766775daaf855111e2e2412df89aad796",
+  "tree": "236b8c8fa77d862ff1889fda948a10a1aa4f8234",
+  "tag": "track3-baseline-v1.1-candidate-20261228",
+  "tag_object": "4f8ee4aba131948e0e6a206078d4219ceb9f43f8",
+  "seal_manifest_sha256": "d12b7f79c61cc31170dabdb82b8f0ca416bd7de6432141f4de06ff99bd013f65"
+}

@@ -1,0 +1,490 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/pf0V3WhiE9hsVzqI//Nmdum+tbY</id>
+  <title>arXiv Query: search_query=abs:"task decomposition" AND submittedDate:"202611010000 TO 202612292359"&amp;id_list=&amp;start=0&amp;max_results=15</title>
+  <updated>2026-12-29T11:30:03Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=abs:%22task+decomposition%22+AND+submittedDate:%22202611010000+TO+202612292359%22&amp;start=0&amp;max_results=15&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>15</opensearch:itemsPerPage>
+  <opensearch:totalResults>17</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2612.42163v1</id>
+    <title>Divide and Conquer: Factored-Cognition Control Protocols with Untrusted Decomposition</title>
+    <updated>2026-12-25T14:10:51Z</updated>
+    <link href="https://arxiv.org/abs/2612.42163v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.42163v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Factored cognition is an alignment concept where a task is split into subtasks, each worked on by separate instance of the model with specific roles and limited communication, making it harder to coordinate and implement different parts of an attack. We investigate whether a control protocol with planner-implementers and implementer-implementer separation can improve safety and to what degree does it cost usefulness. We implement two factored cognition-based protocols, Divide&amp;Conquer (D&amp;C) and Divide&amp;Conquer+rewrite, where a planner U receives a task and must commit to a task decomposition and individual subtask plans, which are then given to separate compartmentalized U instances, forcing the planner to trade off between keeping the plan looking innocent and providing the necessary attack guidance and collusion support the implementer agents need. We red team and evaluate our protocols in LinuxArena on 400 tasks and find that using factored cognition successfully improves safety, reaching 96.3% safety at a 1% audit budget compared to the baseline's 88.4%, at the cost of 18.2% relative usefulness. We analyze the model's behavior against our protocol and perform ablations to determine where the protocol's strength comes from and probe its weakpoints.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-25T14:10:51Z</published>
+    <arxiv:comment>Code: https://github.com/team-factored-cognition/control-tower-factorized</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Yonatan Vernik</name>
+    </author>
+    <author>
+      <name>John Fleming</name>
+    </author>
+    <author>
+      <name>Shan Pandya</name>
+    </author>
+    <author>
+      <name>Daniel Phillips</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.30682v1</id>
+    <title>Strategy Discovery, APE-Systems and Provable Separation from Planless LLMs</title>
+    <updated>2026-12-18T13:08:11Z</updated>
+    <link href="https://arxiv.org/abs/2612.30682v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.30682v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The use of intermediate planning steps can significantly enhance the reasoning of LLMs. Two fundamental questions now arise: (1) how can models learn such latent steps when training data lacks explicit annotations or rewards for them, and (2) are these steps necessary at all, or can alternative or scaled training strategies with standard LLMs suffice? These questions are especially critical in scientific discovery, where abstract concepts are to be uncovered from specific solutions, and in long-horizon assistance tasks, where execution traces may mask the coordinating strategy. The key object of interest here is the latent solution strategy that renders a solution easier to generate. Whether a conventional plan, task decomposition, or proof strategy, we refer to such an algorithmic latent variable as a plan. This paper conducts a foundational study on models generating and conditioning on such latent plans.
+  We first formalize the structural gap between planless and planning autoregressive models (such as LRMs with retained chain-of-thought). We prove a strong computational separation between these, showing that planless models cannot solve certain tasks in poly-time that planning models can. This gap cannot be bridged by better training strategies such as curriculum learning, unlike star-graph traversal. Planning models are thus strictly necessary for efficient reasoning.
+  We then address the key challenge of learning latent plans without direct supervision. We introduce Abstractor--Planner--Executor Systems (APEs), which train three LLMs in a coordinated manner to abstract actionable plans from solution traces. We establish a formal separation between APEs and single LLMs: on a clique detection task, APEs learn the target solution distribution in poly-time, whereas poly-sized planless LLMs fail under computational hardness assumptions. Experiments validate this result.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-18T13:08:11Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Colin Sandon</name>
+    </author>
+    <author>
+      <name>Kirill Brilliantov</name>
+    </author>
+    <author>
+      <name>Denys Pushkin</name>
+    </author>
+    <author>
+      <name>Samy Bengio</name>
+    </author>
+    <author>
+      <name>Emmanuel Abbe</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.29497v1</id>
+    <title>Targeted Reinforcement Learning via Agentic Programmatic Exploration</title>
+    <updated>2026-12-17T19:00:00Z</updated>
+    <link href="https://arxiv.org/abs/2612.29497v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.29497v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Long-horizon robot tasks demand diverse skills. Equipping LLM-based coding agents with deep reinforcement learning (RL) could enable hybrid skill libraries that combine modular programs with end-to-end learned policies. However, we observe that agents can overestimate the effectiveness and necessity of RL, invoking it prematurely for overly difficult or trivial tasks, resulting in prolonged training. We present EdgeRunner, an agentic system that uses programmatic exploration to inform task decomposition and RL allocation. Our key insight is that synthesizing and testing programmatic skills reveals task structure that helps agents revise their initial judgments before committing to RL. EdgeRunner first constructs a graph of candidate sub-MDPs through programmatic exploration. If no complete solution emerges within budget, the agent ranks unresolved gaps and generates RL training environments to learn end-to-end bridge policies. The resulting skills are composed to execute the full task. We evaluate EdgeRunner on two simulated tasks across a tabletop arm and a Unitree G1 humanoid, where it achieves performance comparable to or better than that achieved by a human expert. Our experiments show that programmatic exploration guides agents toward targeted RL subproblems. We further demonstrate sim-to-real transfer of the learned skills in a long-horizon whole-body loco-manipulation task.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-17T19:00:00Z</published>
+    <arxiv:comment>6 pages, 2 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Bowen Li</name>
+    </author>
+    <author>
+      <name>Ziyong Ma</name>
+    </author>
+    <author>
+      <name>Matteo Merler</name>
+    </author>
+    <author>
+      <name>Yichao Liang</name>
+    </author>
+    <author>
+      <name>Yifan Lin</name>
+    </author>
+    <author>
+      <name>Qianwei Wang</name>
+    </author>
+    <author>
+      <name>Sebastian Scherer</name>
+    </author>
+    <author>
+      <name>Ruwan Wickramarachchi</name>
+    </author>
+    <author>
+      <name>Jonathan Francis</name>
+    </author>
+    <author>
+      <name>Tom Silver</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.23404v1</id>
+    <title>Decomposing Bimanual Manipulation Tasks via Temporal Action Cohesion</title>
+    <updated>2026-12-14T22:40:50Z</updated>
+    <link href="https://arxiv.org/abs/2612.23404v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.23404v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Learning temporal task constraints from human demonstrations is a fundamental challenge in robot programming by demonstration. They play a key role in learning temporal task structure in long-horizon tasks involving multiple partially dependent steps, and they are essential in bimanual manipulation actions where both arms must be carefully coordinated. A robot must be able to learn this hierarchy of temporal task constraints to be an efficient learner. First, it must understand that a task can be divided into such smaller steps, termed subtasks, and what precedence constraints hold between them. Second, it must learn the intricate temporal constraints within a subtask that allow it to coordinate both arms' movements on a per-subtask basis. Not accounting for this hierarchy leads the robot to having to consider potentially complex relations between each pair of actions in the task instead of learning a separate model per subtask. In this work, we address the problem of task decomposition, which we define as the problem of finding subsets of actions of a task that show high temporal cohesion from multiple demonstrations. We propose two different task decomposition methods, a graph-clustering-based and a matrix-factorization-based method, and show that both identify meaningful subtasks. Both methods are evaluated against an importance- and rule-based baseline with 5 complex tasks from two benchmark datasets.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-14T22:40:50Z</published>
+    <arxiv:comment>The first two authors contributed equally</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Patrick Dormanns</name>
+    </author>
+    <author>
+      <name>Christian Dreher</name>
+    </author>
+    <author>
+      <name>Andre Meixner</name>
+    </author>
+    <author>
+      <name>Tamim Asfour</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.15907v2</id>
+    <title>Prompt2Fly: An LLM and Vision-Language Behavior Tree Framework for Autonomous Aerial Transportation</title>
+    <updated>2026-12-17T07:11:11Z</updated>
+    <link href="https://arxiv.org/abs/2612.15907v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.15907v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Aerial robots are versatile platforms for efficient package transportation in safety-critical scenarios, but reliable long-horizon mission execution requires effective collaboration with human supervisors. Enabling shared autonomy for these aerial systems requires natural-language communication, interpretable task decomposition, and explicit mechanisms for human oversight of safety-critical decisions. To address these challenges, we present Prompt2Fly, a hierarchical framework that combines large language models (LLMs) and vision-language models (VLMs) to translate natural-language commands into executable aerial payload-transportation missions using egocentric robot observations. Prompt2Fly employs an LLM to generate reactive behavior trees grounded in validated aerial transportation behaviors, while extracting task-relevant context to condition VLM-based navigation skills. This architecture combines the semantic reasoning and generalization capabilities of pretrained models with the interpretability and modularity of established planning and control algorithms. We demonstrate Prompt2Fly on cable-suspended payload transportation, where the system's underactuated and coupled payload dynamics introduce multiple challenges. We validate the framework through extensive real-world experiments using onboard cameras and a magnetic pickup mechanism. The system identifies and transports payloads in various environments and under different task specifications. To the best of our knowledge, Prompt2Fly is the first system to demonstrate vision-language-based autonomous payload transportation using slung-load aerial robots.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-09T23:39:12Z</published>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Miguel Gil-Castilla</name>
+    </author>
+    <author>
+      <name>Mrunal Sarvaiya</name>
+    </author>
+    <author>
+      <name>Guillermo Heredia</name>
+    </author>
+    <author>
+      <name>Anibal Ollero</name>
+    </author>
+    <author>
+      <name>Giuseppe Loianno</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.09677v1</id>
+    <title>CLW-HFL: Task-Decomposed Hierarchical Federated Learning for Privacy-Preserving Network Intrusion Detection</title>
+    <updated>2026-12-06T12:30:09Z</updated>
+    <link href="https://arxiv.org/abs/2612.09677v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.09677v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Accurate cyberattack classification is central to network security, yet centralized machine learning requires transmitting sensitive traffic logs to a single server, creating privacy and bandwidth risks. Federated Learning (FL) trains models locally, but hierarchical deployments introduce Non-IID heterogeneity, communication overhead, and convergence challenges that remain poorly understood. We implement and evaluate CLW-HFL, a four-layer hierarchical FL architecture whose core principle is \emph{task decomposition}: the nine attack categories of the UNSW-NB15 benchmark are split across three specialized federated layers, each trained on a non-overlapping subset, while existing privacy components are added as a complementary stage: Secure Aggregation at the router and gateway layers, and Distributed Differential Privacy, Paillier Partial Homomorphic Encryption, and FedAdam on the gateway layer's updates at the Cloud. We evaluate it with a task-partitioned emulation on UNSW-NB15, not on traffic captured at separate network layers. CLW-HFL achieves 0.76\,$\pm$\,0.017 accuracy with oracle routing (upper bound) and 0.70\,$\pm$\,0.014 with a learned MLP routing classifier (90.1\% routing accuracy), surpassing a flat FedAvg baseline (0.65) and matching a centralized baseline (0.70), while transmitting 23.5\% less model-parameter data per round than flat FedAvg (measured). Minority classes (\emph{Worms}, \emph{Analysis}) remain under-detected (F1\,$&lt;$\,0.15). These results report accuracy and communication efficiency for hierarchical federated intrusion detection, and the Cloud-layer behavior under an existing privacy stack.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.NI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-06T12:30:09Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Sepehr Ahmadi</name>
+    </author>
+    <author>
+      <name>Mahmood Ahmadi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.08350v1</id>
+    <title>Synthetic Generation Of Formal-Informal Pairs For Autoformalization Evaluation</title>
+    <updated>2026-12-04T21:53:32Z</updated>
+    <link href="https://arxiv.org/abs/2612.08350v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.08350v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Checking whether an autoformalization preserves the meaning of its source usually requires a human, a language-model judge, or a reference formalization plus proof search. We describe an experimental methodology that avoids this for a controlled class of statements. Deterministic renderers turn a formal statement into several matched natural-language versions. Models are asked to recover the formal statement from one of these versions, and their answers are graded against the original. This allows faithfulness to be measured exactly on text that describes everyday objects and actions, which is closer to specifications and policies than mathematical text is. It also lets us measure how interventions such as task decomposition or inference-time reasoning affect faithfulness, without a judge. We instantiate the methodology with implications between magma equations from the Equational Theories Project, rendered as everyday narratives and as literal descriptions. In preliminary experiments with reasoning disabled, nine models reach 50% accuracy from narratives and 67% from literal descriptions. Having the model first rewrite the narrative literally raises narrative accuracy to 66%. With reasoning enabled, accuracy is near ceiling for small statements, but at ten operations per equation it falls to about 75% on narratives and 81% on literal descriptions for the five models tested.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-04T21:53:32Z</published>
+    <arxiv:comment>16 pages, 6 figures, 1 table. Oren E. Hartstein and Denis F. Lim are equal contributors</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Oren E. Hartstein</name>
+    </author>
+    <author>
+      <name>Denis F. Lim</name>
+    </author>
+    <author>
+      <name>Harsh Soni</name>
+    </author>
+    <author>
+      <name>Ke Zhang</name>
+    </author>
+    <author>
+      <name>Luiza Corpaci</name>
+    </author>
+    <author>
+      <name>Shivam Raval</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.01281v1</id>
+    <title>HarnessNav-0: A Generalizable Agentic Framework for Interactive Vision-Language Navigation</title>
+    <updated>2026-12-01T08:44:41Z</updated>
+    <link href="https://arxiv.org/abs/2612.01281v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.01281v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Interactive navigation requires agents to jointly perform perception, navigation, and interaction in partially observable and state-changing environments. However, existing navigation approaches generally assume static environments or support only limited forms of interaction, restricting their applicability to complex long-horizon tasks. This paper presents HarnessNav-0, a generalizable interactive navigation agent based on a hierarchical Agent-Skill-Robot architecture. The agent layer interprets instructions and observations, maintains a semantic topological graph, and performs progress-aware task decomposition and online replanning. The skill layer dynamically composes reusable skills, while the robot layer translates high-level skill invocations into platform-specific controls. We present extensive results, including comparisons, ablation studies, and real-world experiments. The obtained results establish HarnessNav-0 as an effective framework for long-horizon interactive navigation across diverse scenes and tasks, while achieving success rates of 34.1% and 22.73% on navigation-only and interactive navigation tasks in the interactive navigation benchmark, outperforming the compared models by 13.1% and 12.57%, respectively.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-01T08:44:41Z</published>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Yiei Wang</name>
+    </author>
+    <author>
+      <name>Delun Li</name>
+    </author>
+    <author>
+      <name>Rui Chen</name>
+    </author>
+    <author>
+      <name>Xueyao Wei</name>
+    </author>
+    <author>
+      <name>Xiheng Yu</name>
+    </author>
+    <author>
+      <name>Qi Wang</name>
+    </author>
+    <author>
+      <name>Xingyu Chen</name>
+    </author>
+    <author>
+      <name>Junzhi Yu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.40566v1</id>
+    <title>AeroSkill: From Composable Skills to Long-Horizon Aerial Autonomy</title>
+    <updated>2026-11-30T06:48:42Z</updated>
+    <link href="https://arxiv.org/abs/2611.40566v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.40566v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Complex language-guided tasks often require unmanned aerial vehicles (UAVs) to execute a sequence of flight operations. Each operation has different motion requirements and spatial constraints. Environmental disturbances and accumulated errors can affect individual operations, while state mismatches between operations can compromise subsequent control. To address these challenges, we present AeroSkill, a hierarchical execution framework based on parameterized flight skills. A unified skill representation connects task decomposition, action correction, and progress estimation. The framework converts instructions into skill sequences and uses a lightweight residual adapter to correct base actions during execution. The separate progress estimator guides this residual correction and determines when each skill ends. In addition, we introduce a visually grounded transition policy conditioned on the requirements of the next skill. It uses visual feedback to establish suitable starting states for subsequent skills. This improves the reliability of the transition and supports the continuous execution of complex long-horizon tasks. The framework organizes the pretrained model's control capabilities into reusable skills. By composing these skills, it supports the execution of diverse long-horizon tasks. We evaluate the framework on UAV-Flow and FLIGHT, where it improves the success rate over the baseline by 19.05 points and 11.50 points, respectively. Real-world flights further demonstrate AeroSkill's capability for long-horizon tasks.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-30T06:48:42Z</published>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Wenxiang Huo</name>
+    </author>
+    <author>
+      <name>Kaibo Yang</name>
+    </author>
+    <author>
+      <name>Enze Zhu</name>
+    </author>
+    <author>
+      <name>Shijuexi Wang</name>
+    </author>
+    <author>
+      <name>Xuyang Li</name>
+    </author>
+    <author>
+      <name>Yajie Chai</name>
+    </author>
+    <author>
+      <name>Ran Song</name>
+    </author>
+    <author>
+      <name>Chengxin Liu</name>
+    </author>
+    <author>
+      <name>Xiaoxuan Liu</name>
+    </author>
+    <author>
+      <name>Lei Wang</name>
+    </author>
+    <author>
+      <name>Zhan Chen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.33822v1</id>
+    <title>MetaDecomp: Adaptive Task Decomposition via Meta-Learned Procedural Memory</title>
+    <updated>2026-11-25T05:50:46Z</updated>
+    <link href="https://arxiv.org/abs/2611.33822v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.33822v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Reusing past experience in long-horizon tasks requires more than storing successful procedures: Language agents must distinguish which procedures apply and what work remains as execution progresses. We introduce MetaDecomp, an in-context meta-learning framework for adaptive task decomposition that jointly learns a task-relative state space and reusable procedures. Its outer loop builds procedural memory from successful training executions, representing task progress as abstract states and procedures between states as directed acyclic graphs of operations and dependencies. As new progress distinctions are learned, MetaDecomp revisits historical execution evidence to reassess state assignments and reorganize the procedures they support. With memory fixed at test time, the inner loop refines an initial decomposition and revises it from environmental feedback, combining applicable procedure fragments with task-specific steps missing from memory. Evaluated on ALFWorld and ScienceWorld over three seeds, MetaDecomp achieves the highest mean performance among the compared methods in four of five settings, for example, an 86.3% success rate on ALFWorld with Qwen3-4B. Fixing the initial schema or omitting historical reprojection reduces performance in component ablations. MetaDecomp also uses fewer inference tokens than ReAct and AutoRefine in all five settings. Cross-benchmark analysis identifies a low-performance area where partial coverage degrades success relative to hidden memory; high coverage improves success, while low coverage changes little. Code will be released upon acceptance.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-25T05:50:46Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Ziyi Wang</name>
+    </author>
+    <author>
+      <name>Yixiao He</name>
+    </author>
+    <author>
+      <name>Yichen Wu</name>
+    </author>
+    <author>
+      <name>Ruite Lu</name>
+    </author>
+    <author>
+      <name>Jiayu Wang</name>
+    </author>
+    <author>
+      <name>Ying Wei</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.33411v1</id>
+    <title>Collaborative Language Models for Semantic IoT Data Processing: Validation through Zero-Shot Human Activity Recognition</title>
+    <updated>2026-11-24T20:38:17Z</updated>
+    <link href="https://arxiv.org/abs/2611.33411v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.33411v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Internet of Things (IoT) systems generate low-level sensor observations that are not directly suitable for process analysis and must first be transformed into semantically meaningful events. This paper investigates collaborative language models as a zero-shot semantic abstraction layer for converting such observations into higher-level event and activity labels. We propose a five-stage workflow comprising semantic mapping, semantic aggregation, temporal and contextual aggregation, specialized reasoning, and final event abstraction. The resulting labels and contextual information can subsequently be represented as event records for downstream Process Mining (PM) tasks. The approach is evaluated through Human Activity Recognition on the CASAS Aruba smart home dataset using eleven workflow configurations. The experiments show that collaboration alone does not guarantee improved performance: general-purpose auxiliary SLMs can degrade recognition, whereas assigning complementary specialist roles leads to better results and allows a smaller final classifier to retain much of the performance of a larger model. The selected workflow achieves a macro F1 of 0.643 in the 1.5-day comparison and 0.567 (weighted F1 0.680) in a one-week evaluation. Although trained ML approaches remain more accurate on this dataset, the results demonstrate a different design point: modular semantic event abstraction using off-the-shelf models without task-specific parameter fine-tuning. The findings indicate that the structure of LM collaboration and task decomposition is more important than simply increasing the number of participating models.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.ET" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-24T20:38:17Z</published>
+    <arxiv:comment>13 pages, 1 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Mohsen Shirali</name>
+    </author>
+    <author>
+      <name>Kean Ooi</name>
+    </author>
+    <author>
+      <name>Anna Knab</name>
+    </author>
+    <author>
+      <name>Mohammadreza Fani Sani</name>
+    </author>
+    <author>
+      <name>Estefania Serral</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.23930v1</id>
+    <title>A Hierarchical Onboard Vision-Language-Navigation Framework for Aerial Robots in Complex Environments</title>
+    <updated>2026-11-18T06:21:08Z</updated>
+    <link href="https://arxiv.org/abs/2611.23930v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.23930v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Unmanned Aerial Vehicles (UAVs) are expected to achieve semantic reasoning, intelligent decision-making, and long-horizon navigation under strict onboard constraints. While recent foundation-model-driven approaches have shown promising progress toward this goal, existing methods remain limited by challenges in 3D data availability, trajectory feasibility, long-horizon reasoning, and computational efficiency in complex environments. To bridge these gaps, we propose VLN-AR, a hierarchical vision-language-navigation (VLN) framework for aerial robots. VLN-AR decouples multimodal reasoning and low-level control, enabling structured prediction of 3D pose commands and navigation intentions that are translated into dynamically feasible actions. To mitigate data scarcity and domain gaps, we introduce a fully automated 3D Gaussian Splatting (3DGS)-based pipeline to generate scalable photorealistic UAV navigation data. A progressive three-stage training strategy further enhances grounding, scene reasoning, and complex navigation. In addition, a lightweight cognitive agent improves long-horizon reasoning via memory-aware task decomposition. Finally, we design onboard optimization techniques, including token sparsification and model lightweighting, achieving 7.1x-9.4x speedup while maintaining high navigation performance on resource-limited UAV platforms. Experiments show great improvements over existing methods in both simulation and real-world UAV navigation. Project website: https://wyz000.github.io/VLN-AR/</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-18T06:21:08Z</published>
+    <arxiv:comment>20 pages, 14 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <arxiv:journal_ref>IEEE Transactions on Robotics, 2026</arxiv:journal_ref>
+    <author>
+      <name>Yuze Wu</name>
+    </author>
+    <author>
+      <name>Mo Zhu</name>
+    </author>
+    <author>
+      <name>Xingxing Li</name>
+    </author>
+    <author>
+      <name>Yuheng Du</name>
+    </author>
+    <author>
+      <name>Zhaoqi Wang</name>
+    </author>
+    <author>
+      <name>Yuxin Fan</name>
+    </author>
+    <author>
+      <name>Wenjun Li</name>
+    </author>
+    <author>
+      <name>Kenghou Hoi</name>
+    </author>
+    <author>
+      <name>Zhichao Han</name>
+    </author>
+    <author>
+      <name>Xin Zhou</name>
+    </author>
+    <author>
+      <name>Fei Gao</name>
+    </author>
+    <arxiv:doi>10.1109/TRO.2026.3754505</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/TRO.2026.3754505" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.23509v1</id>
+    <title>GRAFT: Execution-Guided Genetic Recombination for Agent Design</title>
+    <updated>2026-11-17T21:01:08Z</updated>
+    <link href="https://arxiv.org/abs/2611.23509v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.23509v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Automated agent design searches for executable architectures that improve LLM-based agent performance, with evolutionary methods using language-model crossover to recombine promising mechanisms for task decomposition, model coordination, and verification. This search, however, is typically guided by aggregate fitness alone, which hides the instance-level successes and failures behind each score. We introduce Execution Guided Genetic Recombination for Agent Design (GRAFT), which uses aggregate fitness for selection and survival and parent-specific execution evidence to guide semantic crossover with integrated mutation. Its feedback harness reuses bounded samples of successful and failed runs from fitness evaluation, withholding reference answers and requiring no additional task executions. We evaluate GRAFT across six reasoning and programming settings using open-weight optimizer and executor models. It achieves a mean test accuracy of 82.0%, exceeding the strongest baseline by 9.8% points. Controlled ablations show that adding execution evidence improves test accuracy with initialization, search rules, repair policies, and evaluation budgets held fixed. Our results support the value of parent-specific execution evidence for evolutionary agent design.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.NE" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-17T21:01:08Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Sevda Ebrahimi</name>
+    </author>
+    <author>
+      <name>Mohammed Saidul Islam</name>
+    </author>
+    <author>
+      <name>Xiaodan Zhu</name>
+    </author>
+    <author>
+      <name>Elham Dolatabadi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.20997v1</id>
+    <title>OpenMAS-GApp: A Comprehensive Benchmark for Domain-Adaptive Multi-Agent Application Construction</title>
+    <updated>2026-11-16T12:25:56Z</updated>
+    <link href="https://arxiv.org/abs/2611.20997v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.20997v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Constructing multi-agent system (MAS) applications across domains requires translating diverse requirements into executable systems, involving task decomposition, agent and tool selection, and execution organization. Existing studies have explored individual aspects of MAS construction, including agent generation, architecture design, workflow generation, and component selection. However, these methods are often developed and evaluated independently, using different task specifications, component resources, and execution settings. This makes it difficult to compare their construction capabilities or determine how they can be applied to different domains. To address this problem, we propose OpenMAS-GApp, a One-for-All benchmark for MAS application construction across diverse domains. It standardizes task inputs, component resources, construction interfaces, and execution environments to support MAS construction under consistent conditions. Within OpenMAS-GApp, we provide Graph Harness as a reference construction method that derives task dependencies, selects compatible agents and tools, and organizes their interactions into executable graphs. We evaluate construction methods across 19 benchmark datasets under 20 evaluation settings spanning four application types and four professional domains.</summary>
+    <category term="cs.MA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-16T12:25:56Z</published>
+    <arxiv:primary_category term="cs.MA"/>
+    <author>
+      <name>Xunkai Li</name>
+    </author>
+    <author>
+      <name>Kairui Yang</name>
+    </author>
+    <author>
+      <name>Jiaxi Li</name>
+    </author>
+    <author>
+      <name>Yuecong Mao</name>
+    </author>
+    <author>
+      <name>Zekai Chen</name>
+    </author>
+    <author>
+      <name>Xinle Zhang</name>
+    </author>
+    <author>
+      <name>Rong-Hua Li</name>
+    </author>
+    <author>
+      <name>Guoren Wang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.12136v1</id>
+    <title>LHNav: Long-Horizon Humanoid Navigation via Multirate Coordination and Physics-Grounded Action Data</title>
+    <updated>2026-11-09T09:50:53Z</updated>
+    <link href="https://arxiv.org/abs/2611.12136v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.12136v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study humanoid navigation across multiple destinations under long-horizon language instructions. This task is challenging because robots must maintain progress across successive goals while continuously producing natural, stable whole-body motion through confined spaces. However, task decomposition in existing methods does not by itself ensure progress throughout execution, while waypoint-based navigation does not guarantee natural, route-faithful whole-body motion. Our key idea is to organize navigation into three complementary roles operating at different time scales: a Brain for task reasoning, a Cerebellum for local motion generation, and a Brainstem for whole-body execution. We realize this idea in LHNav, an asynchronous system that uses progress and arrival feedback to coordinate navigation goals, VLA motion-token prediction, and whole-body control. To train the Cerebellum for natural, route-faithful motion, we develop a physics-grounded data engine that improves physical tracking of motion references along collision-aware routes and pairs the resulting demonstrations with rendered visual observations. Together, these designs allow task planning to proceed alongside continuous movement and extend single-goal navigation to successive destinations with natural, route-faithful whole-body motion. In simulation, our navigation VLA outperforms OmniNav and DualVLN in single-goal success and motion smoothness, with fewer collisions and falls. Using a VLA trained only on single-goal demonstrations, LHNav achieves a 75.56% success rate on long-horizon navigation tasks. Deployment on the Unitree G1 further demonstrates single-goal navigation and zero-shot long-horizon task execution in real-world environments, including layouts with repositioned objects. Project website: https://robbyant-research.github.io/LHNav/.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-09T09:50:53Z</published>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Xueyang Wang</name>
+    </author>
+    <author>
+      <name>Zehong Shen</name>
+    </author>
+    <author>
+      <name>Dingkun Wei</name>
+    </author>
+    <author>
+      <name>Huaijin Pi</name>
+    </author>
+    <author>
+      <name>Changpeng Wang</name>
+    </author>
+    <author>
+      <name>Xing Zhu</name>
+    </author>
+    <author>
+      <name>Hujun Bao</name>
+    </author>
+    <author>
+      <name>Yujun Shen</name>
+    </author>
+    <author>
+      <name>Xiaowei Zhou</name>
+    </author>
+  </entry>
+</feed>
+

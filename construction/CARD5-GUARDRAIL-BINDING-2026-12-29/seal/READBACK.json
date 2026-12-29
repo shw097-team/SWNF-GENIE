@@ -1,0 +1,12 @@
+{
+  "archive_path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\CARD5-GUARDRAIL-BINDING-2026-12-29\\seal\\SEALED-COPY.zip",
+  "archive_sha256": "a5a1de82680a75e2cd0162a273486405a004a29b43c235fa7c747d6e40573619",
+  "errors": [],
+  "file_count_expected": 265,
+  "file_count_read": 265,
+  "generated_at_utc": "2026-12-29T13:27:21Z",
+  "ok": true,
+  "schema": "CARD5_SEAL_READBACK/1",
+  "seal_digest": "sha256:316acd3bcf6f7ef41464f25cb26fa5dbef00fbc3da81c98cc0c606cb40f7d833",
+  "ticket_id": "CARD5-GUARDRAIL-BINDING-2026-12-29-01"
+}

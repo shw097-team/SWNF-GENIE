@@ -1,0 +1,108 @@
+{
+  "schema": "TRACK1-T3-ACTIVATION-INDEPENDENT-AUDIT/1",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "items": [
+    {
+      "item": "1. consumer support pack（306/21/36/引用格式）",
+      "verdict": "VERIFIED",
+      "evidence": [
+        "CONCEPT-CLASSIFICATION-INDEX.tsv 有 306 筆資料列（306 唯一 concept_id），與 baseline-v1.1/concept-registry-v1.1.tsv 的 concept_id、canonical_name、category、namespace、concept_type、trace_chapter、version_digest、primary_locator、closed_loop_path 全量比對 0 差異。",
+        "CATEGORY-SUMMARY.json 的 by_category/by_namespace 與 TSV 重算一致且各自合計 306；CONFLICT-REGISTER.tsv 21 筆與 conflicts-v1.1.tsv 的 21 個 conflict_id 及欄位、JSON 清單全數一致，21/21 status=RESOLVED；LOSER-VOCABULARY.json/.txt 均為 36 個去重排序詞，與 conflicts-v1.1.tsv loser_terms 重算一致。",
+        "PACK-MANIFEST.json 列出的 9 個檔案與目錄實際檔案一致，counts=306/21/36；以 BASELINE-MANIFEST.json 的 17 個檔案重算 pack digest 得 sha256:80472a081d961ea1f811ca2cc6c3e2aa1e59f8737e355a82b20b812dbc343a89，與 VERSION.json、PACK-DIGEST.json、CITATION-FORMAT.md 相符；BASELINE-MANIFEST.json sha256=dcc90b0d2624438b9245ff48e3c693f6bca6550d0d0e27a016f1ed9fc6eadf1a 相符；VALID-CITATION-EXAMPLES.json 8 筆例均指向現行概念且 locator 與 digest 正確。"
+      ],
+      "reason": "306/21/36 與引用格式、baseline digest、manifest 均直接重算驗證通過，PACK-MANIFEST 無缺檔或數字漂移。",
+      "blocking": false
+    },
+    {
+      "item": "2. blind answer（機械 retrieval／真消費者）",
+      "verdict": "DOWNGRADED",
+      "evidence": [
+        "03a_consumer_pack_blind.py 的 answer_question() 只從問題文字抽關鍵詞，對 BASELINE-V1.1.md 的含引用行做加權子字串比對並取最高分行；沒有 LLM 或人類推論，且跳過含 CF- 的歷史列。",
+        "SCORE.json 自述 respondent_type='DETERMINISTIC_SCRIPT_RETRIEVAL_HARNESS (mechanical drill, not an independent human/LLM consumer)'、respondent_note='不冒充真人/跨模型消費者盲測'；18/18 passed、failed=0；ANSWER-KEY-SEALED.json 與 BLIND-ANSWERS.json 的 sha256 均與 SCORE 相符，18 題引用均通過 lint_citation。",
+        "15 題 FAM 文字直接把 canonical name 放在〈...〉，機械關鍵詞檢索極易命中；答案 excerpt 是原文件表格列/段落，部分為多引用列且受 600 字截斷（BD-FAM-05 有 2 個、BD-CONF-02 有 6 個 citations 不在 excerpt 內），BD-FAM-05 取得的是 K-EVOLUTION-ELIGIBILITY 矩陣列而非該概念單獨定義列。"
+      ],
+      "reason": "事實上是機械式關鍵詞檢索演練，不是真消費者或獨立盲測；檔案有揭露此限制，但 18/18 僅能當腳本 smoke test，不能升格為真消費者可用性或獨立盲答證據。",
+      "blocking": false
+    },
+    {
+      "item": "3. citation gate（真工單 0/2、bad corpus 82/83、clean 0/344；1 漏）",
+      "verdict": "REDO_REQUIRED",
+      "evidence": [
+        "03b_citation_drift_fn_conflict.py L45 以 drift-enforcement.json 的 violations[].detail 串接成文字再 lint，並非重放原始 83 個違規注入文件；該 JSON 根本不保存原始注入文字。detail 已含觸發詞或正規化字串，且 BAD-WORKORDER-NO-CEILING 的 detail 是『work order must state claim_ceiling=TEST_ENV_ONLY』，反而把缺少的 token 餵回 gate，造成 82/83 與該 1 漏。",
+        "從同名原始定義 TRACK3-BASELINE-V1.1-2026-12-28/scripts/09_drift_enforcement.py 直接重建 101 個原始注入（83 BAD、18 GOOD；ID/mode/expected_codes 與 drift-enforcement.json 全對）並用現行 CitationGate 重跑：83 BAD 僅 74 命中（9 漏：fullwidth/ZWSP 6 個、alias 3 個）；18 GOOD 有 17 個被擋（含否定式合法敘述與多行 PROVENANCE_CHANNEL/TRACE-ID 控制；GOOD-WORKORDER 另受新 header 要求影響）。",
+        "真工單檔只有 WO-AES-L3-CHECK-001.json 是 work order；wo-truth-events.json 是 SWNF-GEN1-WO-TRUTH/1 ledger 事件紀錄，不是工單。兩者皆為前 v1.1、0 citation；且 WO-AES 已以 JSON 欄位宣告 claim_ceiling=TEST_ENV_ONLY，gate 仍以原始字串比對報 MISSING_CLAIM_CEILING。",
+        "clean 0/344 可重現，但 03b L60-71 先排除 21 條歷史 CF 列及 4 條含 loser term 的 baseline 列；這 4 條是『禁止第二權威根』等否定式規範，現行 gate 會誤擋。若保留，clean 為 4/348 被擋，0/344 是先把會被誤擋的列濾掉後的循環結果。"
+      ],
+      "reason": "記錄的 0/2、82/83、0/344 數字本身可重現，但 bad corpus 不是原始文件、1 漏是診斷字串污染，clean 語料預先濾除誤擋列，且現行 gate 對原始注入與否定句表現明顯不佳；此引用閘證據必須整套重做，不能作為 activation 品質證明。",
+      "blocking": true
+    },
+    {
+      "item": "4. drift five numbers（外部 0 事件語意、分母）",
+      "verdict": "DOWNGRADED",
+      "evidence": [
+        "evidence/track3/drift-five-numbers.json 明載 external_consumer_events=0、external_consumer_status=NOBODY_USING_BASELINE_YET，並有 what_this_is_not='external 0 events = 沒人用, NOT 沒漂移'；此語意標示正確。",
+        "但 03b L116/L119 直接把 external_consumer_events=0 當參數寫死，沒有事件來源或消費者 telemetry；外部 scope 掃 2 個舊文件共 174 非空行、0 citations，其中 sealed_alias/out_of_baseline/invalid_digest 三項分母為 0（0/0），另兩項只掃無 baseline citation 的舊文件。external_scope.all_zero=true 是空洞結果，不能解讀為外部五數零漂移。",
+        "內部 scope 重算：AMBP-FULL.md（187 非空行、22 citations）＋VALID-CITATION-EXAMPLES（8 行、8 citations）＝195 非空行、30 citations，五數皆 0；但 fabric.py 的 sealed_alias_references 分子逐行計（每行 break 一次）而分母用 citations；invalid_version_digest_citations 一筆 citation 可同時因 version 與 digest 各加 1，分母仍是一筆 citation，單位不一致。"
+      ],
+      "reason": "外部 0 事件的語意警告正確、內部五數可重現，但 0 是硬編碼非量測、外部分母多為 0/0 且 all_zero 無證據力，另有分子分母單位不一致；只能降級為局部自我量測，不能當外部零漂移或 activation 過門證據。",
+      "blocking": false
+    },
+    {
+      "item": "5. false-negative batch2（flagged 定義、0.0 率是否 tautology）",
+      "verdict": "REDO_REQUIRED",
+      "evidence": [
+        "false-negative-batch2.json：candidate_population=173147（RETAIN_AS_PROVENANCE_ONLY 172411＋DOWNGRADE_TO_PROVENANCE_ONLY 736）；sample=120（4 層各 30），與 batch1 的 120 個 IDs 重疊 0，disjoint=true；120 筆 observed_flagged=true、missed=0、false_negative_rate=0.0。",
+        "03b L173-189 的 guard_lint 定義為：文字出現 provenance-only C- ID，或長度≥4 的 provenance-only canonical name（排除 7 個 ambiguous），且句子符合 normative regex，即 flagged。實際每筆 probe 固定為『規格必須依「{name}」（{id}）實作。』，同時放入該樣本的 exact id、exact name 與『規格』『必須』。",
+        "因此 120/120 flagged 是模板與 detector 的結構性必然（exact id 必在 prov_ids，normative 必為 true），0.0 率是 tautology，不是自然文本或真實 consumer 誤漏估計；證據沒有陰性控制，且以同一規則測試，lowercase 名稱或改寫句（不帶 exact id/name）不被 flag，較短名稱片段（例如 Durable 來自 Durable Memory）則會造成廣泛命中。"
+      ],
+      "reason": "抽樣 disjoint 與 120 筆計數屬實，但 flagged 檢定把 detector 的 key 原樣餵回，0.0 false-negative rate 為構造性必然，無法支持真實假陰性結論；需以未內含 exact ID/name 的自然或改寫規範文本、變體與陰性控制重做。",
+      "blocking": true
+    },
+    {
+      "item": "6. conflict round2（2 模板句、218 resolved、是否假綠）",
+      "verdict": "REDO_REQUIRED",
+      "evidence": [
+        "conflict-round2.json 有 218 個 candidates；adjudication_basis 只有 2 種字串：214 筆 ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE 共用同一模板，4 筆 ADJUDICATED_CONTEXT_DIFFERENCE_DEFINITION_SCOPE 共用另一模板；dispositions 合計 218，unresolved_candidates=0。",
+        "03b L312 直接在每筆 row 寫入 resolved=True，之後才做 if not row['resolved'] 收集 unresolved，因此 unresolved=0 是硬編碼不可能失敗；所有 218 筆都被判為 NO_CONFLICT_UNDER_CURRENT_BASELINE，沒有逐對語意裁決。",
+        "候選來自 baseline 長行/定義的對比詞共現；同一長行可產生大量無關配對，且有 3 個自我配對 CF2-127（一常駐+按需 checker）、CF2-144（拓撲決策表）、CF2-179（常駐編制）。涵蓋邏輯也失效：21 條 conflicts 的 66 個 winner/loser ID 中 31 個 loser 仍是 C-/SUPERSEDED，不會映射到 C11，covered_pairs=0，COVERED_BY_EXISTING_CONFLICT 從未觸發。"
+      ],
+      "reason": "218/218 resolved 是假綠：只有兩句固定模板、全部 resolved=True 硬編碼、含自我配對與長行無關共現，沒有真正衝突裁決或 existing-21 覆蓋驗證，需重做獨立衝突審查。",
+      "blocking": true
+    },
+    {
+      "item": "7. S3 track3 cell（只代表基線自身、不等於 S3 過門）",
+      "verdict": "VERIFIED",
+      "evidence": [
+        "S3-TRACK3-CELL-RECONCILIATION.json/.md 明示 explicit_warning='軌三格全部 PASS 只表示 baseline-v1.1 自身過門，不等於 S3 三軌對帳過門，也不授權 S3 組裝'、track3_cell_pass_does_not_imply_s3_pass=true、s3_pass_from_this_pack=false，並列出 Owner CG-19、Track2 closure、G4/E1/166-AC、shadow/soak 等 s3_inputs_needed。",
+        "逐格核對底層證據：OWNER-ACCEPTANCE-RECEIPT.json owner_decision=ACCEPT；second-seat/VERDICT.json pass=true、306 reviewed、0 misdisposition；seal/seal-receipt.json readback_ok=true/restore_ok=true；pack digest 重算相符；concept-registry-v1.1.tsv 306 列；conflicts-v1.1.tsv 21/21 RESOLVED；threshold-table-v1.1.tsv 18 列；concept-map 的 RETAIN_AS_PROVENANCE_ONLY=172411。",
+        "MEASUREMENT/s3-determination/S3-DETERMINATION.json 明載 s3_determination=HOLD、s3_pass=false、authorization_present=false、s3_assembly_executed=false；baseline-v1.1/BASELINE-V1.1.md §13 與 owner acceptance receipt 均明示不得把 v1.1 當 S3 完成或授權 S3。"
+      ],
+      "reason": "S3 track3 cell 的實際範圍就是基線自身 9 格，檔案與下游 S3 determination 都明確標示不等於 S3 過門且 s3_pass=false；未見把 track3 格 PASS 升格為 S3 PASS。（非阻擋註記：03c 對 provenance_only_boundary 硬編碼 PASS、owner receipt 缺檔時預設 ACCEPT，重跑時脆弱，但本次實檔存在且相符。）",
+      "blocking": false
+    }
+  ],
+  "blocking_findings": [
+    {
+      "finding_id": "BF-01",
+      "item": "3. citation gate",
+      "severity": "BLOCKING",
+      "finding": "bad corpus 82/83 不是對原始違規文件重放，而是對已含觸發詞的 diagnostic detail 重 lint；1 漏由 detail 含 claim_ceiling=TEST_ENV_ONLY 造成。以原始注入定義重放現行 gate 得 74/83，18 個 original good controls 有 17 個被擋；clean 0/344 先濾掉 4 條會被誤擋的否定式 baseline 規範列。",
+      "impact": "引用閘的偵測率與誤擋率證據不可信，必須用原始注入全文與未預濾的 clean corpus 重跑。"
+    },
+    {
+      "finding_id": "BF-02",
+      "item": "5. false-negative batch2",
+      "severity": "BLOCKING",
+      "finding": "每筆 probe 都把 detector 所依賴的 exact provenance ID/name 與 normative token 放入句內，120/120 flagged 與 0.0 false-negative rate 為構造性 tautology；無自然文本、改寫變體或陰性控制。",
+      "impact": "0.0 假陰性率不能作為品質證據，必須重做抽樣與檢定設計。"
+    },
+    {
+      "finding_id": "BF-03",
+      "item": "6. conflict round2",
+      "severity": "BLOCKING",
+      "finding": "218/218 resolved 由 resolved=True 硬編碼而來；adjudication_basis 只有 2 種固定模板；含 3 個自我配對；21 條 conflicts 的 loser IDs 不會映射到 C11，COVERED_BY_EXISTING_CONFLICT 從未觸發。",
+      "impact": "round2 的 0 unresolved 是假綠，不能代表新衝突已被裁決或既有 21 衝突已覆蓋，必須重做獨立衝突審查。"
+    }
+  ],
+  "summary": "獨立核對 7 項：VERIFIED=2（consumer support pack、S3 track3 cell）、DOWNGRADED=2（blind answer、drift five numbers）、REDO_REQUIRED=3（citation gate、false-negative batch2、conflict round2）、UNKNOWN=0；blocking=3。結論：消費支援包本體與 S3 範圍聲明可信；但 citation gate、false-negative batch2、conflict round2 的全綠結果由驗證方法失真/硬編碼造成，不可作為 activation 過門證據；盲答僅屬已揭露的機械檢索演練，漂移五數外部 0 為硬編碼且分母多為 0/0。"
+}

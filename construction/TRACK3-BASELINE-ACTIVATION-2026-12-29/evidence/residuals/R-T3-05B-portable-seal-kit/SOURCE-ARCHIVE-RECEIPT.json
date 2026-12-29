@@ -1,0 +1,25 @@
+{
+  "schema": "SWNF-TRACK3-SOURCE-ARCHIVE-RECEIPT/1",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "generated_at_utc": "2026-12-28T15:10:21Z",
+  "seal_status": "SEALED_READONLY_RECEIPT_COMPLETE",
+  "seal_object": "資料庫\\SWNF資料庫 (6,918 L1 IN_SCOPE items = 5,985 files + 933 dirs)",
+  "files_rehashed": 5985,
+  "hash_mismatches": 0,
+  "dirs_checked": 933,
+  "dirs_exist": 933,
+  "tree_digest": "sha256:9d5201473d62d5a556c7d5fe83b93d709e0b18437af8dd19203746febeec5adb",
+  "bytes_total": 757694770,
+  "read_only_evidence": {
+    "source_mutated": false,
+    "write_operations_on_source": 0,
+    "programs_executed_from_source": 0,
+    "access_mode": "READ_ONLY_HASH_REHASH",
+    "note": "源礦全程唯讀；未回寫；未執行其內程式；封存＝清冊＋逐檔 sha256＋邊界雜湊三查。"
+  },
+  "push_readback_restore_drill": "PENDING_AFTER_OWNER_ACCEPTANCE",
+  "binding": {
+    "baseline_pack_digest": "sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5",
+    "owner_acceptance": "PENDING_OWNER"
+  }
+}

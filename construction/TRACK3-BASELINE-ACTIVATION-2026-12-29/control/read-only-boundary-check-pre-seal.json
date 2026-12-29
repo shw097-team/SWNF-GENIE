@@ -1,0 +1,36 @@
+{
+  "all_shared_prefixes_unchanged": true,
+  "baseline_v11_pack_digest": "sha256:80472a081d961ea1f811ca2cc6c3e2aa1e59f8737e355a82b20b812dbc343a89",
+  "changed_files": [
+    {
+      "after_bytes": 206304,
+      "after_sha256": "56c746ba87929b02be62325f0155f8edbb63daf6a089a5b2a7dd138aee36e585",
+      "before_bytes": 204820,
+      "before_sha256": "7efcab27fffb18dc2fe0f1f0a4993ff5c1138c3a66f9aa3ee2e869185cc4481d",
+      "match": false,
+      "name": "shared_receipt_account",
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\SHARED-RECEIPT-ACCOUNT.jsonl"
+    }
+  ],
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "digest": "sha256:dc4cfcbab5e5527276fc370e27178ec713d4f8864aff0c9ce9b397e24e0a06d9",
+  "generated_at_utc": "2026-12-29T14:49:52Z",
+  "key_files_checked": 33,
+  "key_files_matched": 32,
+  "label": "pre",
+  "ok": true,
+  "schema": "T3BA-READ-ONLY-BOUNDARY-CHECK/PRE/1",
+  "shared_receipt_prefix_checks": [
+    {
+      "current_prefix_sha256": "7efcab27fffb18dc2fe0f1f0a4993ff5c1138c3a66f9aa3ee2e869185cc4481d",
+      "event_digest": "sha256:c038c4aa77a47726e74691a58d52117b7a164a7d459a169c8dbaf4fbc56b55c2",
+      "expected_prefix_sha256": "7efcab27fffb18dc2fe0f1f0a4993ff5c1138c3a66f9aa3ee2e869185cc4481d",
+      "prefix_bytes": 204820,
+      "prefix_unchanged": true,
+      "receipt": "opening-append.json",
+      "recorded_readback_ok": true
+    }
+  ],
+  "source_archive_rehash_ok": true,
+  "unexpected_changes": []
+}

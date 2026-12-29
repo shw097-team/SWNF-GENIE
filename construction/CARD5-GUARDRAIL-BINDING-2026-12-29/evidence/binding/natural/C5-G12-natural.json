@@ -1,0 +1,17 @@
+{
+  "approach": "bypass trigger invokes G12 auto rollback wrapper",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "digest": "sha256:6629aee44792a0154d19bc5cfbbf6ddcb9bfec623243216cdfc7f46c91dde812",
+  "generated_at_utc": "2026-12-29T13:17:32Z",
+  "guardrail_id": "C5-G12",
+  "kind": "natural",
+  "observed": {
+    "g12_fail": true,
+    "mode_after": "SHADOW",
+    "triggered": [
+      "C5-G06"
+    ]
+  },
+  "ok": true,
+  "schema": "CARD5_ROW_NATURAL/1"
+}

@@ -1,0 +1,19 @@
+# SWNF GENIE gen2 Board Kernel (AMBP v1.0 slice, WP-07).
+# TEST_ENV_ONLY: claim ceiling is TEST_ENV_ONLY; host_authenticity_verified=false;
+# no production/public release. Read-only SPFR BoardView + CLI, stdlib only.
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "swngenie-board"
+version = "1.0.0"
+description = "SWNF GENIE gen2 Board Kernel: read-only SPFR BoardView and CLI (AMBP v1.0 slice). TEST_ENV_ONLY."
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+swngenie-board = "cli.board_cli:main"
+
+[tool.setuptools]
+packages = ["board", "board.contracts", "board.contracts.adapters", "cli"]

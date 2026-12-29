@@ -1,0 +1,8 @@
+denominator_id	stable_id	batch	baseline_ids	depends_on	fix_shape_refined
+C21-EXTRA-CG-01	EXTRA-CLOSED-GENERATION	BATCH-1	ND-R8-006;ND-R9-004		封閉生成：factory artifact schema 封閉；未知欄位／型別／缺必填一律拒絕；以生成器跑正負例並收據；禁 open-world 猜補。
+C21-EXTRA-FZ-01	EXTRA-PROPERTY-FUZZ	BATCH-1	ND-R8-006;ND-R9-004	C21-EXTRA-CG-01	property/fuzz：seeded 可重現 campaign；先 PROPOSED，curated 後才可升 deterministic regression；不可 auto-block；負測 seeded mutant 必抓。
+C21-VT-11	VT-11	BATCH-2	ND-R7-004;ND-R8-006	C21-MK-008;C21-MK-010;C21-MK-012;C21-MK-014	呼叫面查核：建立 factory/domain GENIE 能力→caller→entrypoint→真任務 receipt 清單；任何能力無 caller 或 receipt 即未通過；合成收據負測拒收。
+C21-VT-12	VT-12	BATCH-2	ND-R7-004;ND-R7-005	C21-MK-006;C21-MK-009;C21-EXTRA-CG-01;C21-EXTRA-FZ-01	護欄類故障注入：逐類移除／停用 guardrail 必須令目標測試轉紅，還原轉綠；附紅→綠 receipts；無法轉紅即護欄未接線。
+C21-VT-13	VT-13	BATCH-2	ND-R9-006;ND-R7-004	C21-MK-010;C21-MK-011	宣稱五級：凍結五級 L0 DESIGN_ONLY／L1 FIXTURE_ONLY／L2 LOCAL_TESTED／L3 REAL_TASK_RECEIPT／L4 OWNER_ACCEPTED_PRIVATE_USE；工具拒絕越級宣稱。
+C21-VT-14	VT-14	BATCH-2	ND-R7-004;ND-R7-005	C21-MK-008;C21-MK-009;C21-MK-010	逐項三態結案：每項只准 CLOSED_PASS／CLOSED_FAIL／CLOSED_NOT_APPLICABLE 三態結案；HOLD/UNKNOWN/VERIFIED 不得冒充結案；附逐項 receipt。
+C21-VT-15	VT-15	BATCH-2	ND-R7-005;ND-R3-006	C21-MK-012;C21-MK-014;C21-MK-067	分級表凍結、施工不得降級接線類：分級表先凍結；施工不得把接線／真門類降成文件或 fixture 級；負測降級重評必紅。

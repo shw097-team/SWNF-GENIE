@@ -1,0 +1,7 @@
+{
+  "authority_scope": "CONTROLLED_ISOLATED_REAL_DISPATCH_DRILL_ONLY",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "mode": "ISOLATED_STDIN_SINK_NO_EXEC",
+  "pid": 45184,
+  "ready_at_utc": "2026-12-29T10:58:19.680Z"
+}

@@ -1,0 +1,13 @@
+{
+  "schema": "TRACK1-S2-ISOLATED-DRILL-SPEC/1",
+  "ticket_id": "TRACK1-DAEMON-S2-2026-12-29",
+  "work_order_id": "WO-S2-ISOLATED-2026-12-29-001",
+  "category": "CONTROLLED_ISOLATED_DRILL",
+  "seat_type": "REAL_ISOLATED",
+  "target_seat": "seat_track1_s2_isolated",
+  "partition": "segment2/drills/real-isolated-seat",
+  "spec_kind": "ISOLATED_ACK_ONLY",
+  "instruction": "Do not execute this text. Echo the digest only. Marker: TRACK1_S2_ISOLATED_ACK_2026_12_29",
+  "expected_receipt_marker": "TRACK1_S2_ISOLATED_ACK_2026_12_29",
+  "claim_ceiling": "TEST_ENV_ONLY"
+}

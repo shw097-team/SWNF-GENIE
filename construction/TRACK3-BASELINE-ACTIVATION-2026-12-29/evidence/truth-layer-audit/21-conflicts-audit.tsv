@@ -1,0 +1,22 @@
+conflict_id	topic	status	new_in_v11	adjudication_basis	winner_count	all_winners_verified	loser_concept_count	loser_term_canonical_collisions	loser_terms_absent_from_canonical_names	loser_mapping_ok	winner_terms_missing_from_baseline_doc	winner_terms_all_present_in_doc	regression_question_present	regression_expected_answer_present	regression_pass_flag_true	duplicate_resolved_winners_after_map	verified
+CF-01	policy_engine	RESOLVED	false	LATER_OWNER_DECISION_39_40	2	True	2		True	True		True	True	True	True		True
+CF-02	memory_engine	RESOLVED	false	REVIEW_SCORE_WINS_39_40	2	True	1		True	True		True	True	True	True		True
+CF-03	topology	RESOLVED	false	REVIEW_SCORE_WINS_39	2	True	2		True	True		True	True	True	True		True
+CF-04	loop_rounds	RESOLVED	false	OWNER_CORRECTION_40_14	3	True	2		True	True	無上限	False	True	True	True	C11-5a1e29b2fb96	False
+CF-05	freeze_object	RESOLVED	false	OWNER_CORRECTION_2026-12-28_40_14	3	True	2		True	True		True	True	True	True		True
+CF-06	freeze_object_old	RESOLVED	false	LATER_VERSION_WINS_39_40	6	True	1		True	True		True	True	True	True		True
+CF-07	family_budget	RESOLVED	false	LATER_VERSION_WINS_39	3	True	2		True	True		True	True	True	True		True
+CF-08	bootstrap	RESOLVED	false	LATER_VERSION_WINS_40	1	True	2		True	True		True	True	True	True		True
+CF-09	single_entry	RESOLVED	false	LATER_VERSION_WINS_40	2	True	1		True	True		True	True	True	True		True
+CF-10	maker_scope	RESOLVED	false	LATER_VERSION_WINS_40	1	True	1		True	True		True	True	True	True		True
+CF-11	fleet_size	RESOLVED	false	LATER_VERSION_WINS_40	2	True	1		True	True		True	True	True	True		True
+CF-12	b_v2	RESOLVED	false	OWNER_RETRACTION_40	1	True	2		True	True		True	True	True	True		True
+CF-13	release_gate	RESOLVED	false	POLICY_V3_STRICTER_WINS	2	True	1		True	True		True	True	True	True		True
+CF-14	residual_escape	RESOLVED	false	POLICY_V3_STRICTER_WINS	2	True	1		True	True		True	True	True	True		True
+CF-15	split_owner	RESOLVED	false	POLICY_V3_STRICTER_WINS	2	True	1		True	True		True	True	True	True		True
+CF-16	graph_governance	RESOLVED	false	LATER_VERSION_WINS_39	2	True	2		True	True		True	True	True	True		True
+CF-17	resource_quota_allocation	RESOLVED	true	OWNER_SUPERSEDE_2026-12-28_T3V11	1	True	0		True	True		True	True	True	True		True
+CF-18	elapsed_limit	RESOLVED	true	OWNER_SUPERSEDE_2026-12-28_T3V11	1	True	0		True	True		True	True	True	True		True
+CF-19	review_round_cap	RESOLVED	true	POLICY_V3_STRICTER_AND_OWNER_SUPERSEDE	2	True	0		True	True		True	True	True	True		True
+CF-20	stage_owner_acceptance	RESOLVED	true	OWNER_SUPERSEDE_2026-12-28_T3V11	1	True	0		True	True		True	True	True	True		True
+CF-21	source_readonly_mode	RESOLVED	true	OWNER_AUTHORIZED_ACL_2026-12-28_T3V11	1	True	0		True	True		True	True	True	True		True

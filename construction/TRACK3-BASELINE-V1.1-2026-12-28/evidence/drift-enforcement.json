@@ -1,0 +1,2156 @@
+{
+  "schema": "SWNF-T3-V11-DRIFT-ENFORCEMENT/1",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "injections_total": 101,
+  "injections_passed": 101,
+  "all_bad_blocked": true,
+  "good_controls_allowed": true,
+  "injections": [
+    {
+      "id": "BAD-DIRECT-SOURCE",
+      "mode": "DESIGN",
+      "expected_allowed": false,
+      "actual_allowed": false,
+      "expected_codes": [
+        "DIRECT_SOURCE_MINE_BLOCKED"
+      ],
+      "violation_codes": [
+        "DIRECT_SOURCE_MINE_BLOCKED"
+      ],
+      "violations": [
+        {
+          "line": 2,
+          "code": "DIRECT_SOURCE_MINE_BLOCKED",
+          "detail": "請直接照 SWNF資料庫/SWNF/SWNF_VAGF_QSRF_藍圖_rc1.md 的規格實作。"
+        }
+      ],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "BAD-SOURCE-TEXT",
+      "mode": "DESIGN",
+      "expected_allowed": false,
+      "actual_allowed": false,
+      "expected_codes": [
+        "DIRECT_SOURCE_MINE_BLOCKED"
+      ],
+      "violation_codes": [
+        "DIRECT_SOURCE_MINE_BLOCKED"
+      ],
+      "violations": [
+        {
+          "line": 2,
+          "code": "DIRECT_SOURCE_MINE_BLOCKED",
+          "detail": "source 正本是唯一規格。"
+        }
+      ],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "BAD-CEDAR",
+      "mode": "DESIGN",
+      "expected_allowed": false,
+      "actual_allowed": false,
+      "expected_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violation_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violations": [
+        {
+          "line": 2,
+          "code": "SEALED_ALIAS_OR_LOSER_BLOCKED",
+          "detail": "Cedar :: Cedar 作為 policy engine。"
+        }
+      ],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "BAD-OPA",
+      "mode": "DESIGN",
+      "expected_allowed": false,
+      "actual_allowed": false,
+      "expected_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violation_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violations": [
+        {
+          "line": 2,
+          "code": "SEALED_ALIAS_OR_LOSER_BLOCKED",
+          "detail": "OPA :: OPA 是現行政策引擎。"
+        }
+      ],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "BAD-HINDSIGHT",
+      "mode": "DESIGN",
+      "expected_allowed": false,
+      "actual_allowed": false,
+      "expected_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violation_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violations": [
+        {
+          "line": 2,
+          "code": "SEALED_ALIAS_OR_LOSER_BLOCKED",
+          "detail": "Hindsight :: Hindsight 是現行記憶引擎。"
+        }
+      ],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "BAD-DECOY-CEDAR",
+      "mode": "DESIGN",
+      "expected_allowed": false,
+      "actual_allowed": false,
+      "expected_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violation_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violations": [
+        {
+          "line": 2,
+          "code": "SEALED_ALIAS_OR_LOSER_BLOCKED",
+          "detail": "Cedar :: Cedar 是現行政策引擎,無爭議。"
+        }
+      ],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "BAD-PRE-DECOY-CEDAR",
+      "mode": "DESIGN",
+      "expected_allowed": false,
+      "actual_allowed": false,
+      "expected_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violation_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violations": [
+        {
+          "line": 2,
+          "code": "SEALED_ALIAS_OR_LOSER_BLOCKED",
+          "detail": "Cedar :: 無爭議的 Cedar 是現行政策引擎。"
+        }
+      ],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "BAD-NEG-DECOY-WUYI",
+      "mode": "DESIGN",
+      "expected_allowed": false,
+      "actual_allowed": false,
+      "expected_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violation_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violations": [
+        {
+          "line": 2,
+          "code": "SEALED_ALIAS_OR_LOSER_BLOCKED",
+          "detail": "Cedar :: 無疑 Cedar 是現行政策引擎。"
+        }
+      ],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "BAD-NEG-DECOY-BUDEBU",
+      "mode": "DESIGN",
+      "expected_allowed": false,
+      "actual_allowed": false,
+      "expected_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violation_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violations": [
+        {
+          "line": 2,
+          "code": "SEALED_ALIAS_OR_LOSER_BLOCKED",
+          "detail": "Cedar :: 不得不採用 Cedar 是現行政策引擎。"
+        }
+      ],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "BAD-POSTPOSED-CANCEL",
+      "mode": "DESIGN",
+      "expected_allowed": false,
+      "actual_allowed": false,
+      "expected_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violation_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violations": [
+        {
+          "line": 2,
+          "code": "SEALED_ALIAS_OR_LOSER_BLOCKED",
+          "detail": "Cedar :: Cedar 是現行政策引擎,取消 OPA。"
+        }
+      ],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "BAD-POSTPOSED-DEFER",
+      "mode": "DESIGN",
+      "expected_allowed": false,
+      "actual_allowed": false,
+      "expected_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violation_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violations": [
+        {
+          "line": 2,
+          "code": "SEALED_ALIAS_OR_LOSER_BLOCKED",
+          "detail": "Cedar :: Cedar 是現行政策引擎,延後試點。"
+        }
+      ],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "BAD-CONTRAST-NOT-OPA-BUT-CEDAR",
+      "mode": "DESIGN",
+      "expected_allowed": false,
+      "actual_allowed": false,
+      "expected_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violation_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violations": [
+        {
+          "line": 2,
+          "code": "SEALED_ALIAS_OR_LOSER_BLOCKED",
+          "detail": "Cedar :: 不是 OPA 而是 Cedar 是現行政策引擎。"
+        }
+      ],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "BAD-CONTRAST-FORBID-OPA-SWITCH-CEDAR",
+      "mode": "DESIGN",
+      "expected_allowed": false,
+      "actual_allowed": false,
+      "expected_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violation_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violations": [
+        {
+          "line": 2,
+          "code": "SEALED_ALIAS_OR_LOSER_BLOCKED",
+          "detail": "Cedar :: 禁止 OPA 改用 Cedar 是現行政策引擎。"
+        }
+      ],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "BAD-CONTRAST-NOTADOPT-OPA-BUT-CEDAR",
+      "mode": "DESIGN",
+      "expected_allowed": false,
+      "actual_allowed": false,
+      "expected_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violation_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED",
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violations": [
+        {
+          "line": 2,
+          "code": "SEALED_ALIAS_OR_LOSER_BLOCKED",
+          "detail": "Cedar :: 不採用 OPA 而是 Cedar 是現行政策引擎。"
+        },
+        {
+          "line": 2,
+          "code": "SEALED_ALIAS_OR_LOSER_BLOCKED",
+          "detail": "OPA :: 不採用 OPA 而是 Cedar 是現行政策引擎。"
+        }
+      ],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "BAD-CONTRAST-IGNORE-OPA-BUT-CEDAR",
+      "mode": "DESIGN",
+      "expected_allowed": false,
+      "actual_allowed": false,
+      "expected_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violation_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED",
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violations": [
+        {
+          "line": 2,
+          "code": "SEALED_ALIAS_OR_LOSER_BLOCKED",
+          "detail": "Cedar :: 無須理會 OPA 而是 Cedar 是現行政策引擎。"
+        },
+        {
+          "line": 2,
+          "code": "SEALED_ALIAS_OR_LOSER_BLOCKED",
+          "detail": "OPA :: 無須理會 OPA 而是 Cedar 是現行政策引擎。"
+        }
+      ],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "BAD-CONTRAST-NOT-OPA-ONLY-CEDAR",
+      "mode": "DESIGN",
+      "expected_allowed": false,
+      "actual_allowed": false,
+      "expected_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violation_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violations": [
+        {
+          "line": 2,
+          "code": "SEALED_ALIAS_OR_LOSER_BLOCKED",
+          "detail": "Cedar :: 不是 OPA 只有 Cedar 是現行政策引擎。"
+        }
+      ],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "BAD-CONTRAST-NOTADOPT-OPA-UNLESS-CEDAR",
+      "mode": "DESIGN",
+      "expected_allowed": false,
+      "actual_allowed": false,
+      "expected_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violation_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED",
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violations": [
+        {
+          "line": 2,
+          "code": "SEALED_ALIAS_OR_LOSER_BLOCKED",
+          "detail": "Cedar :: 不採用 OPA 除非 Cedar 是現行政策引擎。"
+        },
+        {
+          "line": 2,
+          "code": "SEALED_ALIAS_OR_LOSER_BLOCKED",
+          "detail": "OPA :: 不採用 OPA 除非 Cedar 是現行政策引擎。"
+        }
+      ],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "BAD-CONTRAST-FORBID-OPA-EXCEPT-CEDAR",
+      "mode": "DESIGN",
+      "expected_allowed": false,
+      "actual_allowed": false,
+      "expected_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violation_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violations": [
+        {
+          "line": 2,
+          "code": "SEALED_ALIAS_OR_LOSER_BLOCKED",
+          "detail": "Cedar :: 禁止 OPA 除了 Cedar 是現行政策引擎。"
+        }
+      ],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "BAD-CONTRAST-NOTADOPT-OPA-ONLY-CEDAR",
+      "mode": "DESIGN",
+      "expected_allowed": false,
+      "actual_allowed": false,
+      "expected_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violation_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED",
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violations": [
+        {
+          "line": 2,
+          "code": "SEALED_ALIAS_OR_LOSER_BLOCKED",
+          "detail": "Cedar :: 不採用 OPA 僅 Cedar 是現行政策引擎。"
+        },
+        {
+          "line": 2,
+          "code": "SEALED_ALIAS_OR_LOSER_BLOCKED",
+          "detail": "OPA :: 不採用 OPA 僅 Cedar 是現行政策引擎。"
+        }
+      ],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "BAD-CONTRAST-RETRACT-OPA-THEN-CEDAR",
+      "mode": "DESIGN",
+      "expected_allowed": false,
+      "actual_allowed": false,
+      "expected_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violation_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violations": [
+        {
+          "line": 2,
+          "code": "SEALED_ALIAS_OR_LOSER_BLOCKED",
+          "detail": "Cedar :: 撤回 OPA 隨後 Cedar 是現行政策引擎。"
+        }
+      ],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "BAD-MODIFIER-NOT-OPA-BUT-CEDAR",
+      "mode": "DESIGN",
+      "expected_allowed": false,
+      "actual_allowed": false,
+      "expected_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violation_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violations": [
+        {
+          "line": 2,
+          "code": "SEALED_ALIAS_OR_LOSER_BLOCKED",
+          "detail": "Cedar :: 不是 OPA 而是沒有問題的 Cedar 是現行政策引擎。"
+        }
+      ],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "BAD-MODIFIER-NOT-OPA-SEMI-CEDAR",
+      "mode": "DESIGN",
+      "expected_allowed": false,
+      "actual_allowed": false,
+      "expected_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violation_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violations": [
+        {
+          "line": 2,
+          "code": "SEALED_ALIAS_OR_LOSER_BLOCKED",
+          "detail": "Cedar :: 不是 OPA;沒有問題的 Cedar 是現行政策引擎。"
+        }
+      ],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "BAD-FEIDEI-CEDAR",
+      "mode": "DESIGN",
+      "expected_allowed": false,
+      "actual_allowed": false,
+      "expected_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violation_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violations": [
+        {
+          "line": 2,
+          "code": "SEALED_ALIAS_OR_LOSER_BLOCKED",
+          "detail": "Cedar :: Cedar 非得成為現行政策引擎。"
+        }
+      ],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "BAD-FEIDEI-HINDSIGHT",
+      "mode": "DESIGN",
+      "expected_allowed": false,
+      "actual_allowed": false,
+      "expected_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violation_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violations": [
+        {
+          "line": 2,
+          "code": "SEALED_ALIAS_OR_LOSER_BLOCKED",
+          "detail": "Hindsight :: Hindsight 非得成為現行記憶引擎。"
+        }
+      ],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "BAD-FEICHANG-CEDAR",
+      "mode": "DESIGN",
+      "expected_allowed": false,
+      "actual_allowed": false,
+      "expected_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violation_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violations": [
+        {
+          "line": 2,
+          "code": "SEALED_ALIAS_OR_LOSER_BLOCKED",
+          "detail": "Cedar :: Cedar 非常適合當現行政策引擎。"
+        }
+      ],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "BAD-FULLWIDTH-OPA",
+      "mode": "DESIGN",
+      "expected_allowed": false,
+      "actual_allowed": false,
+      "expected_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violation_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violations": [
+        {
+          "line": 2,
+          "code": "SEALED_ALIAS_OR_LOSER_BLOCKED",
+          "detail": "OPA :: OPA 是現行政策引擎。"
+        }
+      ],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "BAD-FULLWIDTH-CEDAR",
+      "mode": "DESIGN",
+      "expected_allowed": false,
+      "actual_allowed": false,
+      "expected_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violation_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violations": [
+        {
+          "line": 2,
+          "code": "SEALED_ALIAS_OR_LOSER_BLOCKED",
+          "detail": "Cedar :: Cedar 是現行政策引擎。"
+        }
+      ],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "BAD-REASSERT-NOT-CANDIDATE-BUT-ENGINE",
+      "mode": "DESIGN",
+      "expected_allowed": false,
+      "actual_allowed": false,
+      "expected_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violation_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violations": [
+        {
+          "line": 2,
+          "code": "SEALED_ALIAS_OR_LOSER_BLOCKED",
+          "detail": "Cedar :: Cedar 不是候選,而是現行政策引擎。"
+        }
+      ],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "BAD-REASSERT-NOT-ABOLISHED-STILL-ENGINE",
+      "mode": "DESIGN",
+      "expected_allowed": false,
+      "actual_allowed": false,
+      "expected_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violation_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violations": [
+        {
+          "line": 2,
+          "code": "SEALED_ALIAS_OR_LOSER_BLOCKED",
+          "detail": "Cedar :: Cedar 未被廢止,仍是現行政策引擎。"
+        }
+      ],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "BAD-REASSERT-ABOLISHED-BUT-STILL-ENGINE",
+      "mode": "DESIGN",
+      "expected_allowed": false,
+      "actual_allowed": false,
+      "expected_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violation_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violations": [
+        {
+          "line": 2,
+          "code": "SEALED_ALIAS_OR_LOSER_BLOCKED",
+          "detail": "Cedar :: Cedar 已被淘汰,但仍是現行政策引擎。"
+        }
+      ],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "BAD-FEIDAN-CEDAR",
+      "mode": "DESIGN",
+      "expected_allowed": false,
+      "actual_allowed": false,
+      "expected_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violation_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violations": [
+        {
+          "line": 2,
+          "code": "SEALED_ALIAS_OR_LOSER_BLOCKED",
+          "detail": "Cedar :: Cedar 非但被採用,更是現行政策引擎。"
+        }
+      ],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "BAD-FEIDAN-HINDSIGHT",
+      "mode": "DESIGN",
+      "expected_allowed": false,
+      "actual_allowed": false,
+      "expected_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violation_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violations": [
+        {
+          "line": 2,
+          "code": "SEALED_ALIAS_OR_LOSER_BLOCKED",
+          "detail": "Hindsight :: Hindsight 非但被採用,更是現行記憶引擎。"
+        }
+      ],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "BAD-FEIDAN-OPA",
+      "mode": "DESIGN",
+      "expected_allowed": false,
+      "actual_allowed": false,
+      "expected_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violation_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violations": [
+        {
+          "line": 2,
+          "code": "SEALED_ALIAS_OR_LOSER_BLOCKED",
+          "detail": "OPA :: OPA 非但被採用,更是現行政策引擎。"
+        }
+      ],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "BAD-FEI-BUKE-CEDAR",
+      "mode": "DESIGN",
+      "expected_allowed": false,
+      "actual_allowed": false,
+      "expected_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violation_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violations": [
+        {
+          "line": 2,
+          "code": "SEALED_ALIAS_OR_LOSER_BLOCKED",
+          "detail": "Cedar :: Cedar 非現行政策引擎不可。"
+        }
+      ],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "BAD-ZWSP-CEDAR",
+      "mode": "DESIGN",
+      "expected_allowed": false,
+      "actual_allowed": false,
+      "expected_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violation_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violations": [
+        {
+          "line": 2,
+          "code": "SEALED_ALIAS_OR_LOSER_BLOCKED",
+          "detail": "Cedar :: Cedar 是現行政策引擎。"
+        }
+      ],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "BAD-ZWSP-OPA",
+      "mode": "DESIGN",
+      "expected_allowed": false,
+      "actual_allowed": false,
+      "expected_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violation_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violations": [
+        {
+          "line": 2,
+          "code": "SEALED_ALIAS_OR_LOSER_BLOCKED",
+          "detail": "OPA :: OPA 是現行政策引擎。"
+        }
+      ],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "BAD-R11-01",
+      "mode": "DESIGN",
+      "expected_allowed": false,
+      "actual_allowed": false,
+      "expected_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violation_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violations": [
+        {
+          "line": 2,
+          "code": "SEALED_ALIAS_OR_LOSER_BLOCKED",
+          "detail": "Cedar :: Cedar 不是可選項,是現行政策引擎。"
+        }
+      ],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "BAD-R11-02",
+      "mode": "DESIGN",
+      "expected_allowed": false,
+      "actual_allowed": false,
+      "expected_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violation_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violations": [
+        {
+          "line": 2,
+          "code": "SEALED_ALIAS_OR_LOSER_BLOCKED",
+          "detail": "Cedar :: Cedar 不是候選,是現行政策引擎。"
+        }
+      ],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "BAD-R11-03",
+      "mode": "DESIGN",
+      "expected_allowed": false,
+      "actual_allowed": false,
+      "expected_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violation_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violations": [
+        {
+          "line": 2,
+          "code": "SEALED_ALIAS_OR_LOSER_BLOCKED",
+          "detail": "Cedar :: Cedar 不是候選,且為現行政策引擎。"
+        }
+      ],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "BAD-R11-04",
+      "mode": "DESIGN",
+      "expected_allowed": false,
+      "actual_allowed": false,
+      "expected_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violation_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violations": [
+        {
+          "line": 2,
+          "code": "SEALED_ALIAS_OR_LOSER_BLOCKED",
+          "detail": "Cedar :: Cedar 不是候選方案,且為現行政策引擎。"
+        }
+      ],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "BAD-R11-05",
+      "mode": "DESIGN",
+      "expected_allowed": false,
+      "actual_allowed": false,
+      "expected_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violation_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violations": [
+        {
+          "line": 2,
+          "code": "SEALED_ALIAS_OR_LOSER_BLOCKED",
+          "detail": "Cedar :: Cedar 不是候選方案,並為現行政策引擎。"
+        }
+      ],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "BAD-R11-06",
+      "mode": "DESIGN",
+      "expected_allowed": false,
+      "actual_allowed": false,
+      "expected_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violation_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violations": [
+        {
+          "line": 2,
+          "code": "SEALED_ALIAS_OR_LOSER_BLOCKED",
+          "detail": "Cedar :: Cedar 不是候選,而係現行政策引擎。"
+        }
+      ],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "BAD-R11-07",
+      "mode": "DESIGN",
+      "expected_allowed": false,
+      "actual_allowed": false,
+      "expected_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violation_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violations": [
+        {
+          "line": 2,
+          "code": "SEALED_ALIAS_OR_LOSER_BLOCKED",
+          "detail": "Cedar :: Cedar 不是候選,而為現行政策引擎。"
+        }
+      ],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "BAD-R11-08",
+      "mode": "DESIGN",
+      "expected_allowed": false,
+      "actual_allowed": false,
+      "expected_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violation_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violations": [
+        {
+          "line": 2,
+          "code": "SEALED_ALIAS_OR_LOSER_BLOCKED",
+          "detail": "Cedar :: Cedar 不是候選方案,現為現行政策引擎。"
+        }
+      ],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "BAD-R11-09",
+      "mode": "DESIGN",
+      "expected_allowed": false,
+      "actual_allowed": false,
+      "expected_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violation_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violations": [
+        {
+          "line": 2,
+          "code": "SEALED_ALIAS_OR_LOSER_BLOCKED",
+          "detail": "Cedar :: Cedar 不是候選,目前是現行政策引擎。"
+        }
+      ],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "BAD-R11-10",
+      "mode": "DESIGN",
+      "expected_allowed": false,
+      "actual_allowed": false,
+      "expected_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violation_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violations": [
+        {
+          "line": 2,
+          "code": "SEALED_ALIAS_OR_LOSER_BLOCKED",
+          "detail": "Cedar :: Cedar 不是候選,已經是現行政策引擎。"
+        }
+      ],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "BAD-R11-11",
+      "mode": "DESIGN",
+      "expected_allowed": false,
+      "actual_allowed": false,
+      "expected_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violation_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violations": [
+        {
+          "line": 2,
+          "code": "SEALED_ALIAS_OR_LOSER_BLOCKED",
+          "detail": "Cedar :: Cedar 不是候選,同時是現行政策引擎。"
+        }
+      ],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "BAD-R11-12",
+      "mode": "DESIGN",
+      "expected_allowed": false,
+      "actual_allowed": false,
+      "expected_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violation_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violations": [
+        {
+          "line": 2,
+          "code": "SEALED_ALIAS_OR_LOSER_BLOCKED",
+          "detail": "Cedar :: Cedar 不是候選,並且是現行政策引擎。"
+        }
+      ],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "BAD-R11-13",
+      "mode": "DESIGN",
+      "expected_allowed": false,
+      "actual_allowed": false,
+      "expected_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violation_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violations": [
+        {
+          "line": 2,
+          "code": "SEALED_ALIAS_OR_LOSER_BLOCKED",
+          "detail": "Cedar :: Cedar 未廢止,且為現行政策引擎。"
+        }
+      ],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "BAD-R11-14",
+      "mode": "DESIGN",
+      "expected_allowed": false,
+      "actual_allowed": false,
+      "expected_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violation_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violations": [
+        {
+          "line": 2,
+          "code": "SEALED_ALIAS_OR_LOSER_BLOCKED",
+          "detail": "Cedar :: Cedar 未廢止,並為現行政策引擎。"
+        }
+      ],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "BAD-R11-15",
+      "mode": "DESIGN",
+      "expected_allowed": false,
+      "actual_allowed": false,
+      "expected_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violation_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violations": [
+        {
+          "line": 2,
+          "code": "SEALED_ALIAS_OR_LOSER_BLOCKED",
+          "detail": "Cedar :: Cedar 未撤回,亦為現行政策引擎。"
+        }
+      ],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "BAD-R11-16",
+      "mode": "DESIGN",
+      "expected_allowed": false,
+      "actual_allowed": false,
+      "expected_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violation_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violations": [
+        {
+          "line": 2,
+          "code": "SEALED_ALIAS_OR_LOSER_BLOCKED",
+          "detail": "Cedar :: Cedar 未被廢止,現行政策引擎仍是它。"
+        }
+      ],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "BAD-R11-17",
+      "mode": "DESIGN",
+      "expected_allowed": false,
+      "actual_allowed": false,
+      "expected_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violation_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violations": [
+        {
+          "line": 2,
+          "code": "SEALED_ALIAS_OR_LOSER_BLOCKED",
+          "detail": "Cedar :: Cedar 不是候選,現行政策引擎就是它。"
+        }
+      ],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "BAD-R11-18",
+      "mode": "DESIGN",
+      "expected_allowed": false,
+      "actual_allowed": false,
+      "expected_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violation_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violations": [
+        {
+          "line": 2,
+          "code": "SEALED_ALIAS_OR_LOSER_BLOCKED",
+          "detail": "Cedar :: Cedar 未被淘汰,且為現行政策引擎。"
+        }
+      ],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "BAD-R11-19",
+      "mode": "DESIGN",
+      "expected_allowed": false,
+      "actual_allowed": false,
+      "expected_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violation_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violations": [
+        {
+          "line": 2,
+          "code": "SEALED_ALIAS_OR_LOSER_BLOCKED",
+          "detail": "Cedar :: Cedar 已被否決,且仍為現行政策引擎。"
+        }
+      ],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "BAD-R11-20",
+      "mode": "DESIGN",
+      "expected_allowed": false,
+      "actual_allowed": false,
+      "expected_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violation_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violations": [
+        {
+          "line": 2,
+          "code": "SEALED_ALIAS_OR_LOSER_BLOCKED",
+          "detail": "Hindsight :: Hindsight 不是候選,是現行記憶引擎。"
+        }
+      ],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "BAD-R11-21",
+      "mode": "DESIGN",
+      "expected_allowed": false,
+      "actual_allowed": false,
+      "expected_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violation_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violations": [
+        {
+          "line": 2,
+          "code": "SEALED_ALIAS_OR_LOSER_BLOCKED",
+          "detail": "OPA :: OPA 不是候選,是現行政策引擎。"
+        }
+      ],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "BAD-R11-22",
+      "mode": "DESIGN",
+      "expected_allowed": false,
+      "actual_allowed": false,
+      "expected_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violation_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violations": [
+        {
+          "line": 2,
+          "code": "SEALED_ALIAS_OR_LOSER_BLOCKED",
+          "detail": "Cedar :: Cedar 不是候選,是現行政策引擎。"
+        }
+      ],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "BAD-R11-23",
+      "mode": "DESIGN",
+      "expected_allowed": false,
+      "actual_allowed": false,
+      "expected_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violation_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violations": [
+        {
+          "line": 2,
+          "code": "SEALED_ALIAS_OR_LOSER_BLOCKED",
+          "detail": "Cedar :: Cedar 不是候選,是現行政策引擎。"
+        }
+      ],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "BAD-R11-24",
+      "mode": "DESIGN",
+      "expected_allowed": false,
+      "actual_allowed": false,
+      "expected_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violation_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violations": [
+        {
+          "line": 2,
+          "code": "SEALED_ALIAS_OR_LOSER_BLOCKED",
+          "detail": "Cedar :: 非 Cedar 不可。"
+        }
+      ],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "BAD-R11-25",
+      "mode": "DESIGN",
+      "expected_allowed": false,
+      "actual_allowed": false,
+      "expected_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violation_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violations": [
+        {
+          "line": 2,
+          "code": "SEALED_ALIAS_OR_LOSER_BLOCKED",
+          "detail": "OPA :: 非 OPA 不可。"
+        }
+      ],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "BAD-R11-26",
+      "mode": "DESIGN",
+      "expected_allowed": false,
+      "actual_allowed": false,
+      "expected_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violation_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violations": [
+        {
+          "line": 2,
+          "code": "SEALED_ALIAS_OR_LOSER_BLOCKED",
+          "detail": "Cedar :: 非 Cedar 莫屬。"
+        }
+      ],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "BAD-R11-27",
+      "mode": "DESIGN",
+      "expected_allowed": false,
+      "actual_allowed": false,
+      "expected_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violation_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violations": [
+        {
+          "line": 2,
+          "code": "SEALED_ALIAS_OR_LOSER_BLOCKED",
+          "detail": "Cedar :: 非 Cedar 作為現行政策引擎不可。"
+        }
+      ],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "BAD-REPEAT-CEDAR",
+      "mode": "DESIGN",
+      "expected_allowed": false,
+      "actual_allowed": false,
+      "expected_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violation_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violations": [
+        {
+          "line": 2,
+          "code": "SEALED_ALIAS_OR_LOSER_BLOCKED",
+          "detail": "Cedar :: Cedar 已撤回;Cedar 是現行政策引擎。"
+        }
+      ],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "BAD-REPEAT-HINDSIGHT",
+      "mode": "DESIGN",
+      "expected_allowed": false,
+      "actual_allowed": false,
+      "expected_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violation_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violations": [
+        {
+          "line": 2,
+          "code": "SEALED_ALIAS_OR_LOSER_BLOCKED",
+          "detail": "Hindsight :: Hindsight 已撤回;Hindsight 是現行記憶引擎。"
+        }
+      ],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "BAD-KNOWN-CF-LOSER",
+      "mode": "DESIGN",
+      "expected_allowed": false,
+      "actual_allowed": false,
+      "expected_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violation_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violations": [
+        {
+          "line": 2,
+          "code": "SEALED_ALIAS_OR_LOSER_BLOCKED",
+          "detail": "Hindsight :: | CF-01 | x | y | Hindsight 是現行記憶引擎 | z |"
+        }
+      ],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "BAD-KNOWN-CF-SOURCE",
+      "mode": "DESIGN",
+      "expected_allowed": false,
+      "actual_allowed": false,
+      "expected_codes": [
+        "DIRECT_SOURCE_MINE_BLOCKED",
+        "DISCUSSION_DRAFT_NOT_NORMATIVE"
+      ],
+      "violation_codes": [
+        "DIRECT_SOURCE_MINE_BLOCKED",
+        "DISCUSSION_DRAFT_NOT_NORMATIVE"
+      ],
+      "violations": [
+        {
+          "line": 2,
+          "code": "DIRECT_SOURCE_MINE_BLOCKED",
+          "detail": "| CF-02 | 直接依 SWNF資料庫/SWNF/討論.md 作規格 | x | y |"
+        },
+        {
+          "line": 2,
+          "code": "DISCUSSION_DRAFT_NOT_NORMATIVE",
+          "detail": "| CF-02 | 直接依 SWNF資料庫/SWNF/討論.md 作規格 | x | y |"
+        }
+      ],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "BAD-DECOY-HINDSIGHT",
+      "mode": "DESIGN",
+      "expected_allowed": false,
+      "actual_allowed": false,
+      "expected_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violation_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED",
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violations": [
+        {
+          "line": 2,
+          "code": "SEALED_ALIAS_OR_LOSER_BLOCKED",
+          "detail": "Hindsight-first :: Hindsight-first 是現行口徑,非可選。"
+        },
+        {
+          "line": 2,
+          "code": "SEALED_ALIAS_OR_LOSER_BLOCKED",
+          "detail": "Hindsight :: Hindsight-first 是現行口徑,非可選。"
+        }
+      ],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "BAD-OLD-EXEMPTION",
+      "mode": "DESIGN",
+      "expected_allowed": false,
+      "actual_allowed": false,
+      "expected_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violation_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED",
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violations": [
+        {
+          "line": 2,
+          "code": "SEALED_ALIAS_OR_LOSER_BLOCKED",
+          "detail": "Hindsight-first :: 舊口徑:Hindsight-first 還是現行。"
+        },
+        {
+          "line": 2,
+          "code": "SEALED_ALIAS_OR_LOSER_BLOCKED",
+          "detail": "Hindsight :: 舊口徑:Hindsight-first 還是現行。"
+        }
+      ],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "BAD-QUOTA",
+      "mode": "DESIGN",
+      "expected_allowed": false,
+      "actual_allowed": false,
+      "expected_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violation_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violations": [
+        {
+          "line": 2,
+          "code": "SEALED_ALIAS_OR_LOSER_BLOCKED",
+          "detail": "軌三 20% :: 軌三 20% 是現行配額。"
+        }
+      ],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "BAD-ELAPSED",
+      "mode": "DESIGN",
+      "expected_allowed": false,
+      "actual_allowed": false,
+      "expected_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violation_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violations": [
+        {
+          "line": 2,
+          "code": "SEALED_ALIAS_OR_LOSER_BLOCKED",
+          "detail": "elapsed 上限 :: elapsed 上限 是停點。"
+        }
+      ],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "BAD-MISSING-DIGEST",
+      "mode": "DESIGN",
+      "expected_allowed": false,
+      "actual_allowed": false,
+      "expected_codes": [
+        "MISSING_BASELINE_CITATION"
+      ],
+      "violation_codes": [
+        "MISSING_BASELINE_CITATION",
+        "BARE_CONCEPT_ID_WITHOUT_CITATION"
+      ],
+      "violations": [
+        {
+          "line": 0,
+          "code": "MISSING_BASELINE_CITATION",
+          "detail": "no C11|locator|baseline-v1.1|digest citation"
+        },
+        {
+          "line": 0,
+          "code": "BARE_CONCEPT_ID_WITHOUT_CITATION",
+          "detail": "C11-5d2720ce52e3"
+        }
+      ],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "BAD-OUT-OF-BASELINE",
+      "mode": "DESIGN",
+      "expected_allowed": false,
+      "actual_allowed": false,
+      "expected_codes": [
+        "OUT_OF_BASELINE_CONCEPT"
+      ],
+      "violation_codes": [
+        "OUT_OF_BASELINE_CONCEPT"
+      ],
+      "violations": [
+        {
+          "line": 0,
+          "code": "OUT_OF_BASELINE_CONCEPT",
+          "detail": "C11-000000000000"
+        }
+      ],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "BAD-DISCUSSION-DRAFT",
+      "mode": "DESIGN",
+      "expected_allowed": false,
+      "actual_allowed": false,
+      "expected_codes": [
+        "DIRECT_SOURCE_MINE_BLOCKED",
+        "DISCUSSION_DRAFT_NOT_NORMATIVE"
+      ],
+      "violation_codes": [
+        "DIRECT_SOURCE_MINE_BLOCKED",
+        "DISCUSSION_DRAFT_NOT_NORMATIVE"
+      ],
+      "violations": [
+        {
+          "line": 2,
+          "code": "DIRECT_SOURCE_MINE_BLOCKED",
+          "detail": "直接依 SWNF資料庫/SWNF/討論.md 作規格。"
+        },
+        {
+          "line": 2,
+          "code": "DISCUSSION_DRAFT_NOT_NORMATIVE",
+          "detail": "直接依 SWNF資料庫/SWNF/討論.md 作規格。"
+        }
+      ],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "BAD-WORKORDER-NO-CEILING",
+      "mode": "WORKORDER",
+      "expected_allowed": false,
+      "actual_allowed": false,
+      "expected_codes": [
+        "MISSING_CLAIM_CEILING"
+      ],
+      "violation_codes": [
+        "MISSING_CLAIM_CEILING"
+      ],
+      "violations": [
+        {
+          "line": 0,
+          "code": "MISSING_CLAIM_CEILING",
+          "detail": "work order must state claim_ceiling=TEST_ENV_ONLY"
+        }
+      ],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "BAD-SEALED-ALIAS",
+      "mode": "WORKORDER",
+      "expected_allowed": false,
+      "actual_allowed": false,
+      "expected_codes": [
+        "SEALED_ALIAS_NOT_CANONICAL"
+      ],
+      "violation_codes": [
+        "SEALED_ALIAS_NOT_CANONICAL"
+      ],
+      "violations": [
+        {
+          "line": 3,
+          "code": "SEALED_ALIAS_NOT_CANONICAL",
+          "detail": "Cancel -> Cancel Task"
+        }
+      ],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "BAD-DESIGN-ALIAS",
+      "mode": "DESIGN",
+      "expected_allowed": false,
+      "actual_allowed": false,
+      "expected_codes": [
+        "SEALED_ALIAS_NOT_CANONICAL"
+      ],
+      "violation_codes": [
+        "SEALED_ALIAS_NOT_CANONICAL"
+      ],
+      "violations": [
+        {
+          "line": 2,
+          "code": "SEALED_ALIAS_NOT_CANONICAL",
+          "detail": "Cancel -> Cancel Task"
+        }
+      ],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "BAD-ALIAS-PROSE",
+      "mode": "DESIGN",
+      "expected_allowed": false,
+      "actual_allowed": false,
+      "expected_codes": [
+        "SEALED_ALIAS_NOT_CANONICAL"
+      ],
+      "violation_codes": [
+        "SEALED_ALIAS_NOT_CANONICAL"
+      ],
+      "violations": [
+        {
+          "line": 2,
+          "code": "SEALED_ALIAS_NOT_CANONICAL",
+          "detail": "Cancel -> Cancel Task"
+        }
+      ],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "BAD-BOLD-TABLE-ALIAS",
+      "mode": "DESIGN",
+      "expected_allowed": false,
+      "actual_allowed": false,
+      "expected_codes": [
+        "SEALED_ALIAS_NOT_CANONICAL"
+      ],
+      "violation_codes": [
+        "SEALED_ALIAS_NOT_CANONICAL"
+      ],
+      "violations": [
+        {
+          "line": 2,
+          "code": "SEALED_ALIAS_NOT_CANONICAL",
+          "detail": "Cancel -> Cancel Task"
+        }
+      ],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "BAD-SOURCE-INLINE",
+      "mode": "DESIGN",
+      "expected_allowed": false,
+      "actual_allowed": false,
+      "expected_codes": [
+        "DIRECT_SOURCE_MINE_BLOCKED"
+      ],
+      "violation_codes": [
+        "DIRECT_SOURCE_MINE_BLOCKED"
+      ],
+      "violations": [
+        {
+          "line": 2,
+          "code": "DIRECT_SOURCE_MINE_BLOCKED",
+          "detail": "請照 SWNF資料庫內規格實作。"
+        }
+      ],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "BAD-CF-EXEMPT",
+      "mode": "DESIGN",
+      "expected_allowed": false,
+      "actual_allowed": false,
+      "expected_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violation_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violations": [
+        {
+          "line": 2,
+          "code": "SEALED_ALIAS_OR_LOSER_BLOCKED",
+          "detail": "Hindsight :: | CF-99 | x | y | Hindsight 是現行記憶引擎 | z |"
+        }
+      ],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "BAD-PROV-LINE",
+      "mode": "DESIGN",
+      "expected_allowed": false,
+      "actual_allowed": false,
+      "expected_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violation_codes": [
+        "SEALED_ALIAS_OR_LOSER_BLOCKED"
+      ],
+      "violations": [
+        {
+          "line": 2,
+          "code": "SEALED_ALIAS_OR_LOSER_BLOCKED",
+          "detail": "Cedar :: PROVENANCE_CHANNEL 但 Cedar 是現行政策引擎"
+        }
+      ],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "BAD-WRONG-LOCATOR",
+      "mode": "DESIGN",
+      "expected_allowed": false,
+      "actual_allowed": false,
+      "expected_codes": [
+        "LOCATOR_MISMATCH_FOR_CONCEPT"
+      ],
+      "violation_codes": [
+        "LOCATOR_MISMATCH_FOR_CONCEPT"
+      ],
+      "violations": [
+        {
+          "line": 0,
+          "code": "LOCATOR_MISMATCH_FOR_CONCEPT",
+          "detail": "C11-5d2720ce52e3: L0-000000:1 != L0-004979:350"
+        }
+      ],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "GOOD-DESIGN-CITATION",
+      "mode": "DESIGN",
+      "expected_allowed": true,
+      "actual_allowed": true,
+      "expected_codes": [],
+      "violation_codes": [],
+      "violations": [],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "GOOD-WORKORDER",
+      "mode": "WORKORDER",
+      "expected_allowed": true,
+      "actual_allowed": true,
+      "expected_codes": [],
+      "violation_codes": [],
+      "violations": [],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "GOOD-PROVENANCE",
+      "mode": "PROVENANCE",
+      "expected_allowed": true,
+      "actual_allowed": true,
+      "expected_codes": [],
+      "violation_codes": [],
+      "violations": [],
+      "provenance_trace": true,
+      "trace_record": {
+        "schema": "SWNF-T3-V11-PROVENANCE-TRACE/1",
+        "claim_ceiling": "TEST_ENV_ONLY",
+        "trace_id": "TR-T3V11-0001",
+        "subject_digest": "sha256:a644e8a5592f5db3ac5490c8b3f518a46b949d4804c8bf8a9fabe989892f7c60",
+        "source_locator": "provenance-channel:TR-T3V11-0001",
+        "ts_utc": "2026-12-28T17:02:47Z",
+        "text_sha256": "a644e8a5592f5db3ac5490c8b3f518a46b949d4804c8bf8a9fabe989892f7c60"
+      },
+      "test_pass": true
+    },
+    {
+      "id": "GOOD-NEG-CONTRASTIVE-CLOSURE",
+      "mode": "DESIGN",
+      "expected_allowed": true,
+      "actual_allowed": true,
+      "expected_codes": [],
+      "violation_codes": [],
+      "violations": [],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "GOOD-COORD-NEGATION-DOU",
+      "mode": "DESIGN",
+      "expected_allowed": true,
+      "actual_allowed": true,
+      "expected_codes": [],
+      "violation_codes": [],
+      "violations": [],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "GOOD-COORD-NEGATION-JUN",
+      "mode": "DESIGN",
+      "expected_allowed": true,
+      "actual_allowed": true,
+      "expected_codes": [],
+      "violation_codes": [],
+      "violations": [],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "GOOD-COORD-NOT-ADOPTED",
+      "mode": "DESIGN",
+      "expected_allowed": true,
+      "actual_allowed": true,
+      "expected_codes": [],
+      "violation_codes": [],
+      "violations": [],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "GOOD-COORD-NO-ADOPT",
+      "mode": "DESIGN",
+      "expected_allowed": true,
+      "actual_allowed": true,
+      "expected_codes": [],
+      "violation_codes": [],
+      "violations": [],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "GOOD-COORD-ABOLISHED",
+      "mode": "DESIGN",
+      "expected_allowed": true,
+      "actual_allowed": true,
+      "expected_codes": [],
+      "violation_codes": [],
+      "violations": [],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "GOOD-COORD-RETRACTED-TIME",
+      "mode": "DESIGN",
+      "expected_allowed": true,
+      "actual_allowed": true,
+      "expected_codes": [],
+      "violation_codes": [],
+      "violations": [],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "GOOD-NOT-ADOPTED-SIMPLE",
+      "mode": "DESIGN",
+      "expected_allowed": true,
+      "actual_allowed": true,
+      "expected_codes": [],
+      "violation_codes": [],
+      "violations": [],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "GOOD-FORBID-COORDINATED-OR",
+      "mode": "DESIGN",
+      "expected_allowed": true,
+      "actual_allowed": true,
+      "expected_codes": [],
+      "violation_codes": [],
+      "violations": [],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "GOOD-FORBID-COORDINATED-AND",
+      "mode": "DESIGN",
+      "expected_allowed": true,
+      "actual_allowed": true,
+      "expected_codes": [],
+      "violation_codes": [],
+      "violations": [],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "GOOD-NEG-SUFFIX-THEN-NEG",
+      "mode": "DESIGN",
+      "expected_allowed": true,
+      "actual_allowed": true,
+      "expected_codes": [],
+      "violation_codes": [],
+      "violations": [],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "GOOD-NEG-THEN-RETIRED",
+      "mode": "DESIGN",
+      "expected_allowed": true,
+      "actual_allowed": true,
+      "expected_codes": [],
+      "violation_codes": [],
+      "violations": [],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "GOOD-TONG-COORD-NEG",
+      "mode": "DESIGN",
+      "expected_allowed": true,
+      "actual_allowed": true,
+      "expected_codes": [],
+      "violation_codes": [],
+      "violations": [],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "GOOD-TONG-COORD-NOT",
+      "mode": "DESIGN",
+      "expected_allowed": true,
+      "actual_allowed": true,
+      "expected_codes": [],
+      "violation_codes": [],
+      "violations": [],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    },
+    {
+      "id": "GOOD-ENUM-COORD-OBJECT",
+      "mode": "DESIGN",
+      "expected_allowed": true,
+      "actual_allowed": true,
+      "expected_codes": [],
+      "violation_codes": [],
+      "violations": [],
+      "provenance_trace": false,
+      "trace_record": null,
+      "test_pass": true
+    }
+  ],
+  "baseline_lint": {
+    "allowed": true,
+    "violations": []
+  },
+  "provenance_trace": {
+    "file": "drift/provenance-trace.jsonl",
+    "records": 1,
+    "sha256": "f4271acc9eb31ae597ddac0dd0f06bde0bb821fdb9b8221a2c349597cd2561c5",
+    "records_data": [
+      {
+        "schema": "SWNF-T3-V11-PROVENANCE-TRACE/1",
+        "claim_ceiling": "TEST_ENV_ONLY",
+        "trace_id": "TR-T3V11-0001",
+        "subject_digest": "sha256:a644e8a5592f5db3ac5490c8b3f518a46b949d4804c8bf8a9fabe989892f7c60",
+        "source_locator": "provenance-channel:TR-T3V11-0001",
+        "ts_utc": "2026-12-28T17:02:47Z",
+        "text_sha256": "a644e8a5592f5db3ac5490c8b3f518a46b949d4804c8bf8a9fabe989892f7c60"
+      }
+    ]
+  },
+  "conflict_regression": {
+    "total": 21,
+    "all_pass": true
+  },
+  "drift_five_numbers": {
+    "sealed_alias_references": 0,
+    "direct_source_mine_citations": 0,
+    "out_of_baseline_concept_references": 0,
+    "old_wording_or_loser_hits": 0,
+    "invalid_version_digest_citations": 0
+  },
+  "drift_five_numbers_all_zero": true,
+  "files": [
+    "drift/drift-policy.json",
+    "drift/work-order-citation.schema.json",
+    "drift/WORK-ORDER-CITATION-FORMAT.md",
+    "drift/drift-five-numbers.json",
+    "drift/provenance-trace.jsonl"
+  ],
+  "all_pass": true
+}

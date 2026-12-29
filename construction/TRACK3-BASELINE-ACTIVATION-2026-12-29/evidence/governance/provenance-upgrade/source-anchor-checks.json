@@ -1,0 +1,868 @@
+{
+  "anchor_verified": 24,
+  "checks": [
+    {
+      "all_machine_gates": {
+        "G1_map_row_provenance_only": true,
+        "G1_source_anchor_verified": true,
+        "G2_not_adopted_by_id": true,
+        "G2_not_adopted_by_name": true,
+        "G2_not_alias_collision": true,
+        "G3_not_conflict_winner_term_exact": true,
+        "G3_not_loser_term": true
+      },
+      "anchor": {
+        "actual_file_sha256": "9c6561914b113d66aee07488d35edbeadd32bb593d7043ae79b0a7d0b5b2f81f",
+        "file_sha_match": true,
+        "recorded_locator_snippet": "Commercial promotion 至少要過四個 gate：一是 **identity/version gate**，所有 product/cohort/experiment/price/package/cost/evidence r",
+        "recorded_snippet_sha256": "9cae32f583be3fc8b297ad1d13d8122af3f943e41bda377d2d659208b852314e",
+        "resolved_path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\資料庫\\SWNF資料庫\\SWOF\\規劃合輯\\【4】SWOF-F_vNext_設計規劃文檔包(0826)\\SWOF-F_vNext_設計規劃文檔包_vol-19.md",
+        "snippet_exact_substring": true,
+        "snippet_sha_match": false,
+        "snippet_sha_mismatch_warning": "v1 locators[0].snippet is exact substring of the original line and file sha256 matches, but stored primary_snippet_sha256 does not equal sha256(recorded snippet); metadata mismatch, not anchor mismatch",
+        "v1_primary_item_id": "L0-007112",
+        "v1_primary_line": "598",
+        "v1_primary_path": "SWNF資料庫/SWOF/規劃合輯/【4】SWOF-F_vNext_設計規劃文檔包(0826)/SWOF-F_vNext_設計規劃文檔包_vol-19.md",
+        "v1_primary_sha256": "9c6561914b113d66aee07488d35edbeadd32bb593d7043ae79b0a7d0b5b2f81f"
+      },
+      "candidate_id": "PROV-UP-0001",
+      "quality": {
+        "flags": [
+          "slash_pair_or_generic"
+        ],
+        "length": 21,
+        "verdict": "HOLD_QUALITY"
+      },
+      "v1_canonical_name": "identity/version gate",
+      "v1_concept_id": "C-ef5bfb194844",
+      "verdict": "HOLD_QUALITY",
+      "verified": true
+    },
+    {
+      "all_machine_gates": {
+        "G1_map_row_provenance_only": true,
+        "G1_source_anchor_verified": true,
+        "G2_not_adopted_by_id": true,
+        "G2_not_adopted_by_name": true,
+        "G2_not_alias_collision": true,
+        "G3_not_conflict_winner_term_exact": true,
+        "G3_not_loser_term": true
+      },
+      "anchor": {
+        "actual_file_sha256": "03dbce362e94c807571a288930f146b4ba1be3328745f3aad496e6710efa24eb",
+        "file_sha_match": true,
+        "recorded_locator_snippet": "| prompt/instruction | hierarchy inversion, hidden instruction, unreviewed edits | authority rank, diff review, injectio",
+        "recorded_snippet_sha256": "4fc02e60308ddd732dd433a7aaca28c68aac939bf37fca0330efb013927fbb52",
+        "resolved_path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\資料庫\\SWNF資料庫\\SWOF\\專業技術文檔\\GENIE\\【3】GENIE系列全產品_實作前開發文檔(0613)\\GENIE系列全產品_DOC-07.md",
+        "snippet_exact_substring": true,
+        "snippet_sha_match": false,
+        "snippet_sha_mismatch_warning": "v1 locators[0].snippet is exact substring of the original line and file sha256 matches, but stored primary_snippet_sha256 does not equal sha256(recorded snippet); metadata mismatch, not anchor mismatch",
+        "v1_primary_item_id": "L0-006765",
+        "v1_primary_line": "734",
+        "v1_primary_path": "SWNF資料庫/SWOF/專業技術文檔/GENIE/【3】GENIE系列全產品_實作前開發文檔(0613)/GENIE系列全產品_DOC-07.md",
+        "v1_primary_sha256": "03dbce362e94c807571a288930f146b4ba1be3328745f3aad496e6710efa24eb"
+      },
+      "candidate_id": "PROV-UP-0002",
+      "quality": {
+        "flags": [
+          "slash_pair_or_generic"
+        ],
+        "length": 18,
+        "verdict": "HOLD_QUALITY"
+      },
+      "v1_canonical_name": "prompt/instruction",
+      "v1_concept_id": "C-720ac191bdbd",
+      "verdict": "HOLD_QUALITY",
+      "verified": true
+    },
+    {
+      "all_machine_gates": {
+        "G1_map_row_provenance_only": true,
+        "G1_source_anchor_verified": true,
+        "G2_not_adopted_by_id": true,
+        "G2_not_adopted_by_name": true,
+        "G2_not_alias_collision": true,
+        "G3_not_conflict_winner_term_exact": true,
+        "G3_not_loser_term": true
+      },
+      "anchor": {
+        "actual_file_sha256": "3252eea2187d1d4d173dd38ded77dd225770c08059591c8878fc7d1b35f2e6fc",
+        "file_sha_match": true,
+        "recorded_locator_snippet": "**可以不再獨立討論「七角」。**",
+        "recorded_snippet_sha256": "c001e77bf7323247f7bdf54d776a65c355d71f8ae6e1922d0e4b75e79afeaeb1",
+        "resolved_path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\資料庫\\SWNF資料庫\\SWNF\\【2】討論／設計原意\\【3】TCA\\【11】TCA-10X_升級討論\\TCA-10X_升級討論-4_10軸和7角.md",
+        "snippet_exact_substring": true,
+        "snippet_sha_match": true,
+        "v1_primary_item_id": "L0-001515",
+        "v1_primary_line": "13",
+        "v1_primary_path": "SWNF資料庫/SWNF/【2】討論／設計原意/【3】TCA/【11】TCA-10X_升級討論/TCA-10X_升級討論-4_10軸和7角.md",
+        "v1_primary_sha256": "3252eea2187d1d4d173dd38ded77dd225770c08059591c8878fc7d1b35f2e6fc"
+      },
+      "candidate_id": "PROV-UP-0003",
+      "quality": {
+        "flags": [
+          "unbalanced_quotes",
+          "sentence_fragment_marker",
+          "meta_or_fragment_phrase"
+        ],
+        "length": 11,
+        "verdict": "REJECT_QUALITY"
+      },
+      "v1_canonical_name": "可以不再獨立討論「七角",
+      "v1_concept_id": "C-451fcb319b7a",
+      "verdict": "REJECT_QUALITY",
+      "verified": true
+    },
+    {
+      "all_machine_gates": {
+        "G1_map_row_provenance_only": true,
+        "G1_source_anchor_verified": true,
+        "G2_not_adopted_by_id": true,
+        "G2_not_adopted_by_name": true,
+        "G2_not_alias_collision": true,
+        "G3_not_conflict_winner_term_exact": true,
+        "G3_not_loser_term": true
+      },
+      "anchor": {
+        "actual_file_sha256": "2391eb0d8407c18226aa9713d5468b0f0eb3b2f2518a022b684809060ad3bb1c",
+        "file_sha_match": true,
+        "recorded_locator_snippet": "## 13.5 Security handoff",
+        "recorded_snippet_sha256": "a5af260a94f1c1fcbfc6dc4968d8219971bd2934e2fb8914be48c649106e94f2",
+        "resolved_path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\資料庫\\SWNF資料庫\\SWOF\\專業技術文檔\\GENIE\\【1】GENIE_設計規劃文檔(0818)\\GENIE_設計規劃文檔_DOC-FF-04_2026-08-18_r2.md",
+        "snippet_exact_substring": true,
+        "snippet_sha_match": true,
+        "v1_primary_item_id": "L0-006721",
+        "v1_primary_line": "2053",
+        "v1_primary_path": "SWNF資料庫/SWOF/專業技術文檔/GENIE/【1】GENIE_設計規劃文檔(0818)/GENIE_設計規劃文檔_DOC-FF-04_2026-08-18_r2.md",
+        "v1_primary_sha256": "2391eb0d8407c18226aa9713d5468b0f0eb3b2f2518a022b684809060ad3bb1c"
+      },
+      "candidate_id": "PROV-UP-0004",
+      "quality": {
+        "flags": [],
+        "length": 16,
+        "verdict": "PASS_QUALITY"
+      },
+      "v1_canonical_name": "Security Handoff",
+      "v1_concept_id": "C-48c0bd75b89b",
+      "verdict": "HOLD_PENDING_SECOND_SEAT_SEMANTIC_REVIEW",
+      "verified": true
+    },
+    {
+      "all_machine_gates": {
+        "G1_map_row_provenance_only": true,
+        "G1_source_anchor_verified": true,
+        "G2_not_adopted_by_id": true,
+        "G2_not_adopted_by_name": true,
+        "G2_not_alias_collision": true,
+        "G3_not_conflict_winner_term_exact": true,
+        "G3_not_loser_term": true
+      },
+      "anchor": {
+        "actual_file_sha256": "00623ecba1bd8fcbddacb08863fe4171b7f2eaccdee94f6cae1b62f46d1d65dc",
+        "file_sha_match": true,
+        "recorded_locator_snippet": "| 現有四庫最新 Commit／CI／Runtime | 本次未重新核證 |",
+        "recorded_snippet_sha256": "1c3759c1c3f12cbbd526094a4a4483f7de18cf72f400c12b2ba60260c1c6357f",
+        "resolved_path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\資料庫\\SWNF資料庫\\SWNF\\SWNF／GENIE MAKER\\SWNF／GENIE MAKER_討論.md",
+        "snippet_exact_substring": true,
+        "snippet_sha_match": true,
+        "v1_primary_item_id": "L0-000310",
+        "v1_primary_line": "5037",
+        "v1_primary_path": "SWNF資料庫/SWNF/SWNF／GENIE MAKER/SWNF／GENIE MAKER_討論.md",
+        "v1_primary_sha256": "00623ecba1bd8fcbddacb08863fe4171b7f2eaccdee94f6cae1b62f46d1d65dc"
+      },
+      "candidate_id": "PROV-UP-0005",
+      "quality": {
+        "flags": [],
+        "length": 24,
+        "verdict": "PASS_QUALITY"
+      },
+      "v1_canonical_name": "現有四庫最新 Commit／CI／Runtime",
+      "v1_concept_id": "C-4472159e080d",
+      "verdict": "HOLD_PENDING_SECOND_SEAT_SEMANTIC_REVIEW",
+      "verified": true
+    },
+    {
+      "all_machine_gates": {
+        "G1_map_row_provenance_only": true,
+        "G1_source_anchor_verified": true,
+        "G2_not_adopted_by_id": true,
+        "G2_not_adopted_by_name": true,
+        "G2_not_alias_collision": true,
+        "G3_not_conflict_winner_term_exact": true,
+        "G3_not_loser_term": true
+      },
+      "anchor": {
+        "actual_file_sha256": "9b45fc0e5169dc0805c94157fc86007f76d6716522c4942211da6cfee5959751",
+        "file_sha_match": true,
+        "recorded_locator_snippet": "| Customer/admin | Policy ref + deny/degrade semantics | Customer/org policy/consent/control | OEMProfile cannot overrid",
+        "recorded_snippet_sha256": "50e9587dc72807d3e075f29c7d342b51b4eb9ec8113536629b2f0a0bc43d14ab",
+        "resolved_path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\資料庫\\SWNF資料庫\\SWOF\\SWOF-F_SWOF-GENIE_All-IW_Pre-Dev_Multi-Packages(0918)\\【1】PI-PKG\\SWOF-F_SWOF-GENIE_All-IW_PI-PKG-11_2026-09-16_r2_FULL_REPAIR_FULL_SUBSTANTIVE_BODY(1).md",
+        "snippet_exact_substring": true,
+        "snippet_sha_match": false,
+        "snippet_sha_mismatch_warning": "v1 locators[0].snippet is exact substring of the original line and file sha256 matches, but stored primary_snippet_sha256 does not equal sha256(recorded snippet); metadata mismatch, not anchor mismatch",
+        "v1_primary_item_id": "L0-003075",
+        "v1_primary_line": "3666",
+        "v1_primary_path": "SWNF資料庫/SWOF/SWOF-F_SWOF-GENIE_All-IW_Pre-Dev_Multi-Packages(0918)/【1】PI-PKG/SWOF-F_SWOF-GENIE_All-IW_PI-PKG-11_2026-09-16_r2_FULL_REPAIR_FULL_SUBSTANTIVE_BODY(1).md",
+        "v1_primary_sha256": "9b45fc0e5169dc0805c94157fc86007f76d6716522c4942211da6cfee5959751"
+      },
+      "candidate_id": "PROV-UP-0006",
+      "quality": {
+        "flags": [
+          "slash_pair_or_generic"
+        ],
+        "length": 14,
+        "verdict": "HOLD_QUALITY"
+      },
+      "v1_canonical_name": "Customer/admin",
+      "v1_concept_id": "C-bfab8fb74e2d",
+      "verdict": "HOLD_QUALITY",
+      "verified": true
+    },
+    {
+      "all_machine_gates": {
+        "G1_map_row_provenance_only": true,
+        "G1_source_anchor_verified": true,
+        "G2_not_adopted_by_id": true,
+        "G2_not_adopted_by_name": true,
+        "G2_not_alias_collision": true,
+        "G3_not_conflict_winner_term_exact": true,
+        "G3_not_loser_term": true
+      },
+      "anchor": {
+        "actual_file_sha256": "f26078fb71b7faea4f182c6781f313889f945e8484b5e2da51b059728b741719",
+        "file_sha_match": true,
+        "recorded_locator_snippet": "| `parent_span_id` | Ref|string | YES | FORBIDDEN; omit when optional | 1 |",
+        "recorded_snippet_sha256": "58a4692c4b83195e0e930a68038dfa8fed2392cabfd3b4910982d1d78e80a913",
+        "resolved_path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\資料庫\\SWNF資料庫\\SWOF\\專業技術文檔\\ASCE\\【5】ASCE_設計規劃文檔\\ASCE_設計規劃文檔_DOC-13_2026-08-18_r2.md",
+        "snippet_exact_substring": true,
+        "snippet_sha_match": true,
+        "v1_primary_item_id": "L0-006688",
+        "v1_primary_line": "1046",
+        "v1_primary_path": "SWNF資料庫/SWOF/專業技術文檔/ASCE/【5】ASCE_設計規劃文檔/ASCE_設計規劃文檔_DOC-13_2026-08-18_r2.md",
+        "v1_primary_sha256": "f26078fb71b7faea4f182c6781f313889f945e8484b5e2da51b059728b741719"
+      },
+      "candidate_id": "PROV-UP-0007",
+      "quality": {
+        "flags": [
+          "field_or_flag_name"
+        ],
+        "length": 14,
+        "verdict": "HOLD_QUALITY"
+      },
+      "v1_canonical_name": "parent_span_id",
+      "v1_concept_id": "C-155e7f7184a0",
+      "verdict": "HOLD_QUALITY",
+      "verified": true
+    },
+    {
+      "all_machine_gates": {
+        "G1_map_row_provenance_only": true,
+        "G1_source_anchor_verified": true,
+        "G2_not_adopted_by_id": true,
+        "G2_not_adopted_by_name": true,
+        "G2_not_alias_collision": true,
+        "G3_not_conflict_winner_term_exact": true,
+        "G3_not_loser_term": true
+      },
+      "anchor": {
+        "actual_file_sha256": "b51c23a14619b88d44478e22a25d221062c0ac996dee1ed027936ce9ca760bae",
+        "file_sha_match": true,
+        "recorded_locator_snippet": "| Multimodal episode storage | **LeRobot Parquet + MP4 pattern** |",
+        "recorded_snippet_sha256": "565113b3576fc8c0790e2d52e873e83908af8d8dfab0d255b1d69e498233ddbb",
+        "resolved_path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\資料庫\\SWNF資料庫\\SWNF\\【2】討論／設計原意\\SWOF設計原意_40\\SWOF設計原意_vol-08.md",
+        "snippet_exact_substring": true,
+        "snippet_sha_match": true,
+        "v1_primary_item_id": "L0-000357",
+        "v1_primary_line": "20330",
+        "v1_primary_path": "SWNF資料庫/SWNF/【2】討論／設計原意/SWOF設計原意_40/SWOF設計原意_vol-08.md",
+        "v1_primary_sha256": "b51c23a14619b88d44478e22a25d221062c0ac996dee1ed027936ce9ca760bae"
+      },
+      "candidate_id": "PROV-UP-0008",
+      "quality": {
+        "flags": [],
+        "length": 26,
+        "verdict": "PASS_QUALITY"
+      },
+      "v1_canonical_name": "Multimodal episode storage",
+      "v1_concept_id": "C-bbd3a4dbb544",
+      "verdict": "HOLD_PENDING_SECOND_SEAT_SEMANTIC_REVIEW",
+      "verified": true
+    },
+    {
+      "all_machine_gates": {
+        "G1_map_row_provenance_only": true,
+        "G1_source_anchor_verified": true,
+        "G2_not_adopted_by_id": true,
+        "G2_not_adopted_by_name": true,
+        "G2_not_alias_collision": true,
+        "G3_not_conflict_winner_term_exact": true,
+        "G3_not_loser_term": true
+      },
+      "anchor": {
+        "actual_file_sha256": "3a86616e8649b9340dc01eca2d6f48220b48fffa44134766879ec5fafa799c1d",
+        "file_sha_match": true,
+        "recorded_locator_snippet": "> **AI → Structured Capabilities**",
+        "recorded_snippet_sha256": "5d2bc5d17d7a8d112c451582a546b6dc43cffe5f49ad6fe986de452f6fce6e8d",
+        "resolved_path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\資料庫\\SWNF資料庫\\SWNF\\【2】討論／設計原意\\SWOF設計原意_40\\SWOF設計原意_vol-22.md",
+        "snippet_exact_substring": true,
+        "snippet_sha_match": true,
+        "v1_primary_item_id": "L0-000371",
+        "v1_primary_line": "25498",
+        "v1_primary_path": "SWNF資料庫/SWNF/【2】討論／設計原意/SWOF設計原意_40/SWOF設計原意_vol-22.md",
+        "v1_primary_sha256": "3a86616e8649b9340dc01eca2d6f48220b48fffa44134766879ec5fafa799c1d"
+      },
+      "candidate_id": "PROV-UP-0009",
+      "quality": {
+        "flags": [],
+        "length": 28,
+        "verdict": "PASS_QUALITY"
+      },
+      "v1_canonical_name": "AI → Structured Capabilities",
+      "v1_concept_id": "C-bf19068c0a4c",
+      "verdict": "HOLD_PENDING_SECOND_SEAT_SEMANTIC_REVIEW",
+      "verified": true
+    },
+    {
+      "all_machine_gates": {
+        "G1_map_row_provenance_only": true,
+        "G1_source_anchor_verified": true,
+        "G2_not_adopted_by_id": true,
+        "G2_not_adopted_by_name": true,
+        "G2_not_alias_collision": true,
+        "G3_not_conflict_winner_term_exact": true,
+        "G3_not_loser_term": true
+      },
+      "anchor": {
+        "actual_file_sha256": "74af2574cbff7320d3bcfcb70e5a56830f3a6ab0a68169977cde6bd1032f9c7b",
+        "file_sha_match": true,
+        "recorded_locator_snippet": "| `lineage_checked` | 來源譜系完成 | privacy / taint check |",
+        "recorded_snippet_sha256": "434d25fefe0c6a2ce098d14e3acdb6e161d6ed10e04b79ae9cd3395c6b2ebc50",
+        "resolved_path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\資料庫\\SWNF資料庫\\SWOF\\SWOF／GENIE\\GENIE\\【4】GENIE_v2.0升級資料\\【4】GENIE-進化池\\【1】進化池_開發討論\\進化池_開發討論-1_Repo-backed Projection Ledger.md",
+        "snippet_exact_substring": true,
+        "snippet_sha_match": true,
+        "v1_primary_item_id": "L0-005022",
+        "v1_primary_line": "148",
+        "v1_primary_path": "SWNF資料庫/SWOF/SWOF／GENIE/GENIE/【4】GENIE_v2.0升級資料/【4】GENIE-進化池/【1】進化池_開發討論/進化池_開發討論-1_Repo-backed Projection Ledger.md",
+        "v1_primary_sha256": "74af2574cbff7320d3bcfcb70e5a56830f3a6ab0a68169977cde6bd1032f9c7b"
+      },
+      "candidate_id": "PROV-UP-0010",
+      "quality": {
+        "flags": [
+          "field_or_flag_name"
+        ],
+        "length": 15,
+        "verdict": "HOLD_QUALITY"
+      },
+      "v1_canonical_name": "lineage_checked",
+      "v1_concept_id": "C-5f31a2d4b696",
+      "verdict": "HOLD_QUALITY",
+      "verified": true
+    },
+    {
+      "all_machine_gates": {
+        "G1_map_row_provenance_only": true,
+        "G1_source_anchor_verified": true,
+        "G2_not_adopted_by_id": true,
+        "G2_not_adopted_by_name": true,
+        "G2_not_alias_collision": true,
+        "G3_not_conflict_winner_term_exact": true,
+        "G3_not_loser_term": true
+      },
+      "anchor": {
+        "actual_file_sha256": "7b11ab51303c0073fdac694cd7831edcd73d991d8118d2e5730680dd6290bef5",
+        "file_sha_match": true,
+        "recorded_locator_snippet": "# 8｜但這份 PREDEV-Δ 應非常薄",
+        "recorded_snippet_sha256": "354aeb69303b79aeb9b1c35209d04efbdc6ee2ad8b30a56df87ecd3963039c8f",
+        "resolved_path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\資料庫\\SWNF資料庫\\SWNF\\【2】討論／設計原意\\SWOF設計原意_40\\SWOF設計原意_vol-02.md",
+        "snippet_exact_substring": true,
+        "snippet_sha_match": true,
+        "v1_primary_item_id": "L0-000351",
+        "v1_primary_line": "19428",
+        "v1_primary_path": "SWNF資料庫/SWNF/【2】討論／設計原意/SWOF設計原意_40/SWOF設計原意_vol-02.md",
+        "v1_primary_sha256": "7b11ab51303c0073fdac694cd7831edcd73d991d8118d2e5730680dd6290bef5"
+      },
+      "candidate_id": "PROV-UP-0011",
+      "quality": {
+        "flags": [
+          "sentence_fragment_marker",
+          "meta_or_fragment_phrase"
+        ],
+        "length": 17,
+        "verdict": "REJECT_QUALITY"
+      },
+      "v1_canonical_name": "但這份 PREDEV-Δ 應非常薄",
+      "v1_concept_id": "C-b0c79352f9d1",
+      "verdict": "REJECT_QUALITY",
+      "verified": true
+    },
+    {
+      "all_machine_gates": {
+        "G1_map_row_provenance_only": true,
+        "G1_source_anchor_verified": true,
+        "G2_not_adopted_by_id": true,
+        "G2_not_adopted_by_name": true,
+        "G2_not_alias_collision": true,
+        "G3_not_conflict_winner_term_exact": true,
+        "G3_not_loser_term": true
+      },
+      "anchor": {
+        "actual_file_sha256": "3a6514ab6690664f4d62d7c5ffdc55af430fa7da70ffcfa2c296428ee31523c4",
+        "file_sha_match": true,
+        "recorded_locator_snippet": "| Runtime / Provider / Release | **NOT_EXECUTED / FAIL_CLOSED** |",
+        "recorded_snippet_sha256": "5c107628605843c1db62b009e1169092972c56de24954a0474e7c3f760c38c58",
+        "resolved_path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\資料庫\\SWNF資料庫\\SWNF\\【2】討論／設計原意\\SWOF設計原意_40\\SWOF設計原意_vol-06.md",
+        "snippet_exact_substring": true,
+        "snippet_sha_match": true,
+        "v1_primary_item_id": "L0-000355",
+        "v1_primary_line": "6473",
+        "v1_primary_path": "SWNF資料庫/SWNF/【2】討論／設計原意/SWOF設計原意_40/SWOF設計原意_vol-06.md",
+        "v1_primary_sha256": "3a6514ab6690664f4d62d7c5ffdc55af430fa7da70ffcfa2c296428ee31523c4"
+      },
+      "candidate_id": "PROV-UP-0012",
+      "quality": {
+        "flags": [
+          "slash_pair_or_generic"
+        ],
+        "length": 26,
+        "verdict": "HOLD_QUALITY"
+      },
+      "v1_canonical_name": "NOT_EXECUTED / FAIL_CLOSED",
+      "v1_concept_id": "C-fb0a432e67be",
+      "verdict": "HOLD_QUALITY",
+      "verified": true
+    },
+    {
+      "all_machine_gates": {
+        "G1_map_row_provenance_only": true,
+        "G1_source_anchor_verified": true,
+        "G2_not_adopted_by_id": true,
+        "G2_not_adopted_by_name": true,
+        "G2_not_alias_collision": true,
+        "G3_not_conflict_winner_term_exact": true,
+        "G3_not_loser_term": true
+      },
+      "anchor": {
+        "actual_file_sha256": "b105daea98edaff8eb77203222855a0e118e731cf90f6333b1fd1c4244f99d0e",
+        "file_sha_match": true,
+        "recorded_locator_snippet": "|r1/legacy name|r2 canonical name|Disposition|No-loss rationale|",
+        "recorded_snippet_sha256": "8a6971787cfbacb852664b7e7199ce1f6f486584e0babdc92ba5077c3f258e02",
+        "resolved_path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\資料庫\\SWNF資料庫\\SWOF\\專業技術文檔\\Hermes_Agent_OS+塔勒布思想\\_10\\塔勒布思想+Hermes_Agent_OS_vol-04.md",
+        "snippet_exact_substring": true,
+        "snippet_sha_match": true,
+        "v1_primary_item_id": "L0-006800",
+        "v1_primary_line": "11468",
+        "v1_primary_path": "SWNF資料庫/SWOF/專業技術文檔/Hermes_Agent_OS+塔勒布思想/_10/塔勒布思想+Hermes_Agent_OS_vol-04.md",
+        "v1_primary_sha256": "b105daea98edaff8eb77203222855a0e118e731cf90f6333b1fd1c4244f99d0e"
+      },
+      "candidate_id": "PROV-UP-0013",
+      "quality": {
+        "flags": [
+          "meta_or_fragment_phrase",
+          "slash_pair_or_generic"
+        ],
+        "length": 14,
+        "verdict": "REJECT_QUALITY"
+      },
+      "v1_canonical_name": "r1/legacy name",
+      "v1_concept_id": "C-aa71cd50b3c7",
+      "verdict": "REJECT_QUALITY",
+      "verified": true
+    },
+    {
+      "all_machine_gates": {
+        "G1_map_row_provenance_only": true,
+        "G1_source_anchor_verified": true,
+        "G2_not_adopted_by_id": true,
+        "G2_not_adopted_by_name": true,
+        "G2_not_alias_collision": true,
+        "G3_not_conflict_winner_term_exact": true,
+        "G3_not_loser_term": true
+      },
+      "anchor": {
+        "actual_file_sha256": "9cd9388d4a601f596006211b441dd84624cffa20ee51ef2a798e170fb5af6edb",
+        "file_sha_match": true,
+        "recorded_locator_snippet": "- **Source-native rationale:** SJ-LEMA component graph seam",
+        "recorded_snippet_sha256": "ea1049cb24274ddbd7d296d686b59941c74e673ab102f51215f5d0d3570f81ff",
+        "resolved_path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\資料庫\\SWNF資料庫\\SWOF\\規劃合輯\\【7】SWOF_設計規劃文檔(0820)\\SWOF_設計規劃文檔_DOC-15_2026-08-20_r2.md",
+        "snippet_exact_substring": true,
+        "snippet_sha_match": true,
+        "v1_primary_item_id": "L0-007152",
+        "v1_primary_line": "2044",
+        "v1_primary_path": "SWNF資料庫/SWOF/規劃合輯/【7】SWOF_設計規劃文檔(0820)/SWOF_設計規劃文檔_DOC-15_2026-08-20_r2.md",
+        "v1_primary_sha256": "9cd9388d4a601f596006211b441dd84624cffa20ee51ef2a798e170fb5af6edb"
+      },
+      "candidate_id": "PROV-UP-0014",
+      "quality": {
+        "flags": [],
+        "length": 23,
+        "verdict": "PASS_QUALITY"
+      },
+      "v1_canonical_name": "Source-native rationale",
+      "v1_concept_id": "C-5598d3e43783",
+      "verdict": "HOLD_PENDING_SECOND_SEAT_SEMANTIC_REVIEW",
+      "verified": true
+    },
+    {
+      "all_machine_gates": {
+        "G1_map_row_provenance_only": true,
+        "G1_source_anchor_verified": true,
+        "G2_not_adopted_by_id": true,
+        "G2_not_adopted_by_name": true,
+        "G2_not_alias_collision": true,
+        "G3_not_conflict_winner_term_exact": true,
+        "G3_not_loser_term": true
+      },
+      "anchor": {
+        "actual_file_sha256": "cf1dfbfc10c8e390af6baef690d3d521ebdb02c9f2a3c158ab9ed0b952ca62a8",
+        "file_sha_match": true,
+        "recorded_locator_snippet": "| L0 Plain LLM | 分析、生成、轉譯、純文字／檔案內任務 | 直接對話 + artifact output | 需要可靠工具、外部狀態或可重複 side-effect | 回到 artifact/read-only resul",
+        "recorded_snippet_sha256": "e4ff49c8a32b7a3579f12f01265cc5cb54776aa11b898a248ea324aaadb20762",
+        "resolved_path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\資料庫\\SWNF資料庫\\SWOF\\專業技術文檔\\GENIE\\【1】GENIE_設計規劃文檔(0818)\\GENIE_設計規劃文檔_DOC-FF-01_2026-08-18_r2.md",
+        "snippet_exact_substring": true,
+        "snippet_sha_match": false,
+        "snippet_sha_mismatch_warning": "v1 locators[0].snippet is exact substring of the original line and file sha256 matches, but stored primary_snippet_sha256 does not equal sha256(recorded snippet); metadata mismatch, not anchor mismatch",
+        "v1_primary_item_id": "L0-006718",
+        "v1_primary_line": "543",
+        "v1_primary_path": "SWNF資料庫/SWOF/專業技術文檔/GENIE/【1】GENIE_設計規劃文檔(0818)/GENIE_設計規劃文檔_DOC-FF-01_2026-08-18_r2.md",
+        "v1_primary_sha256": "cf1dfbfc10c8e390af6baef690d3d521ebdb02c9f2a3c158ab9ed0b952ca62a8"
+      },
+      "candidate_id": "PROV-UP-0015",
+      "quality": {
+        "flags": [
+          "meta_or_fragment_phrase"
+        ],
+        "length": 12,
+        "verdict": "REJECT_QUALITY"
+      },
+      "v1_canonical_name": "L0 Plain LLM",
+      "v1_concept_id": "C-56239984dc9d",
+      "verdict": "REJECT_QUALITY",
+      "verified": true
+    },
+    {
+      "all_machine_gates": {
+        "G1_map_row_provenance_only": true,
+        "G1_source_anchor_verified": true,
+        "G2_not_adopted_by_id": true,
+        "G2_not_adopted_by_name": true,
+        "G2_not_alias_collision": true,
+        "G3_not_conflict_winner_term_exact": true,
+        "G3_not_loser_term": true
+      },
+      "anchor": {
+        "actual_file_sha256": "522b98d0bcec85f2694d948129a6d6c8cd125e466a56643fcac69506266fc159",
+        "file_sha_match": true,
+        "recorded_locator_snippet": "| 5 秒人格敘事 | **強** |",
+        "recorded_snippet_sha256": "30855a9fbe815f91f3d950f9f1e5f10fd9eac4c716fb73ec7075448af6455aab",
+        "resolved_path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\資料庫\\SWNF資料庫\\SWNF\\【2】討論／設計原意\\SWOF設計原意_40\\SWOF設計原意_vol-21.md",
+        "snippet_exact_substring": true,
+        "snippet_sha_match": true,
+        "v1_primary_item_id": "L0-000370",
+        "v1_primary_line": "12933",
+        "v1_primary_path": "SWNF資料庫/SWNF/【2】討論／設計原意/SWOF設計原意_40/SWOF設計原意_vol-21.md",
+        "v1_primary_sha256": "522b98d0bcec85f2694d948129a6d6c8cd125e466a56643fcac69506266fc159"
+      },
+      "candidate_id": "PROV-UP-0016",
+      "quality": {
+        "flags": [],
+        "length": 7,
+        "verdict": "PASS_QUALITY"
+      },
+      "v1_canonical_name": "5 秒人格敘事",
+      "v1_concept_id": "C-fbcf89f328dd",
+      "verdict": "HOLD_PENDING_SECOND_SEAT_SEMANTIC_REVIEW",
+      "verified": true
+    },
+    {
+      "all_machine_gates": {
+        "G1_map_row_provenance_only": true,
+        "G1_source_anchor_verified": true,
+        "G2_not_adopted_by_id": true,
+        "G2_not_adopted_by_name": true,
+        "G2_not_alias_collision": true,
+        "G3_not_conflict_winner_term_exact": true,
+        "G3_not_loser_term": true
+      },
+      "anchor": {
+        "actual_file_sha256": "d200cf606c786659b4aa5e0816c4ef6e73b5d77d5f1f23d28bf48b55fb930955",
+        "file_sha_match": true,
+        "recorded_locator_snippet": "### CASE-DOC12-01｜政策文件進KB",
+        "recorded_snippet_sha256": "1cf42c060dc607fa96befeb8d4267fbb77a0ea3549d6c3d65c7473a5af976005",
+        "resolved_path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\資料庫\\SWNF資料庫\\SWOF\\專業技術文檔\\Hermes_Agent_OS+塔勒布思想\\_10\\塔勒布思想+Hermes_Agent_OS_vol-08.md",
+        "snippet_exact_substring": true,
+        "snippet_sha_match": true,
+        "v1_primary_item_id": "L0-006804",
+        "v1_primary_line": "3995",
+        "v1_primary_path": "SWNF資料庫/SWOF/專業技術文檔/Hermes_Agent_OS+塔勒布思想/_10/塔勒布思想+Hermes_Agent_OS_vol-08.md",
+        "v1_primary_sha256": "d200cf606c786659b4aa5e0816c4ef6e73b5d77d5f1f23d28bf48b55fb930955"
+      },
+      "candidate_id": "PROV-UP-0017",
+      "quality": {
+        "flags": [],
+        "length": 7,
+        "verdict": "PASS_QUALITY"
+      },
+      "v1_canonical_name": "政策文件進KB",
+      "v1_concept_id": "C-010ace58a461",
+      "verdict": "HOLD_PENDING_SECOND_SEAT_SEMANTIC_REVIEW",
+      "verified": true
+    },
+    {
+      "all_machine_gates": {
+        "G1_map_row_provenance_only": true,
+        "G1_source_anchor_verified": true,
+        "G2_not_adopted_by_id": true,
+        "G2_not_adopted_by_name": true,
+        "G2_not_alias_collision": true,
+        "G3_not_conflict_winner_term_exact": true,
+        "G3_not_loser_term": true
+      },
+      "anchor": {
+        "actual_file_sha256": "e3db98261eb6af3309acd9053a7091fcb9d23211d33207b691b432ede1d53958",
+        "file_sha_match": true,
+        "recorded_locator_snippet": "12. SurvivalEvidenceCard",
+        "recorded_snippet_sha256": "35cedcd1185a76e9362179fe7f361a0626515d59f8a308e1f3eee70ce60c8b8f",
+        "resolved_path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\資料庫\\SWNF資料庫\\SWOF\\專業技術文檔\\Hermes_Agent_OS+塔勒布思想\\_10\\塔勒布思想+Hermes_Agent_OS_vol-02.md",
+        "snippet_exact_substring": true,
+        "snippet_sha_match": true,
+        "v1_primary_item_id": "L0-006798",
+        "v1_primary_line": "7777",
+        "v1_primary_path": "SWNF資料庫/SWOF/專業技術文檔/Hermes_Agent_OS+塔勒布思想/_10/塔勒布思想+Hermes_Agent_OS_vol-02.md",
+        "v1_primary_sha256": "e3db98261eb6af3309acd9053a7091fcb9d23211d33207b691b432ede1d53958"
+      },
+      "candidate_id": "PROV-UP-0018",
+      "quality": {
+        "flags": [],
+        "length": 20,
+        "verdict": "PASS_QUALITY"
+      },
+      "v1_canonical_name": "SurvivalEvidenceCard",
+      "v1_concept_id": "C-6c0cb19eddc0",
+      "verdict": "HOLD_PENDING_SECOND_SEAT_SEMANTIC_REVIEW",
+      "verified": true
+    },
+    {
+      "all_machine_gates": {
+        "G1_map_row_provenance_only": true,
+        "G1_source_anchor_verified": true,
+        "G2_not_adopted_by_id": true,
+        "G2_not_adopted_by_name": true,
+        "G2_not_alias_collision": true,
+        "G3_not_conflict_winner_term_exact": true,
+        "G3_not_loser_term": true
+      },
+      "anchor": {
+        "actual_file_sha256": "37695bd95c7254504ba256c42e49da53aeaf65efa834bfb3c4c5329d0c64ddcb",
+        "file_sha_match": true,
+        "recorded_locator_snippet": "## 4.3 本地程式測試：本次發現需要釐清的紀錄差異",
+        "recorded_snippet_sha256": "8eebc198c20b4831a16651e0ab0cfb0f748b720ff51e40aab1780dc1016ea67a",
+        "resolved_path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\資料庫\\SWNF資料庫\\SWNF\\SWNF VAGF／QSRF\\SWNF VAGF／QSRF_討論.md",
+        "snippet_exact_substring": true,
+        "snippet_sha_match": true,
+        "v1_primary_item_id": "L0-000275",
+        "v1_primary_line": "9386",
+        "v1_primary_path": "SWNF資料庫/SWNF/SWNF VAGF／QSRF/SWNF VAGF／QSRF_討論.md",
+        "v1_primary_sha256": "37695bd95c7254504ba256c42e49da53aeaf65efa834bfb3c4c5329d0c64ddcb"
+      },
+      "candidate_id": "PROV-UP-0019",
+      "quality": {
+        "flags": [
+          "sentence_fragment_marker",
+          "meta_or_fragment_phrase",
+          "colon_label_or_fragment"
+        ],
+        "length": 20,
+        "verdict": "REJECT_QUALITY"
+      },
+      "v1_canonical_name": "本地程式測試：本次發現需要釐清的紀錄差異",
+      "v1_concept_id": "C-23fd0ccd4b7f",
+      "verdict": "REJECT_QUALITY",
+      "verified": true
+    },
+    {
+      "all_machine_gates": {
+        "G1_map_row_provenance_only": true,
+        "G1_source_anchor_verified": true,
+        "G2_not_adopted_by_id": true,
+        "G2_not_adopted_by_name": true,
+        "G2_not_alias_collision": true,
+        "G3_not_conflict_winner_term_exact": true,
+        "G3_not_loser_term": true
+      },
+      "anchor": {
+        "actual_file_sha256": "3a86616e8649b9340dc01eca2d6f48220b48fffa44134766879ec5fafa799c1d",
+        "file_sha_match": true,
+        "recorded_locator_snippet": "2. REAL POLICY / ENTERPRISE JTBD",
+        "recorded_snippet_sha256": "06de06c08e06346ba888b11db3fa933ac3c0ab5a7b00b0d2dac2eea7e1ac9174",
+        "resolved_path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\資料庫\\SWNF資料庫\\SWNF\\【2】討論／設計原意\\SWOF設計原意_40\\SWOF設計原意_vol-22.md",
+        "snippet_exact_substring": true,
+        "snippet_sha_match": true,
+        "v1_primary_item_id": "L0-000371",
+        "v1_primary_line": "5356",
+        "v1_primary_path": "SWNF資料庫/SWNF/【2】討論／設計原意/SWOF設計原意_40/SWOF設計原意_vol-22.md",
+        "v1_primary_sha256": "3a86616e8649b9340dc01eca2d6f48220b48fffa44134766879ec5fafa799c1d"
+      },
+      "candidate_id": "PROV-UP-0020",
+      "quality": {
+        "flags": [
+          "slash_pair_or_generic"
+        ],
+        "length": 29,
+        "verdict": "HOLD_QUALITY"
+      },
+      "v1_canonical_name": "REAL POLICY / ENTERPRISE JTBD",
+      "v1_concept_id": "C-25123ae345a2",
+      "verdict": "HOLD_QUALITY",
+      "verified": true
+    },
+    {
+      "all_machine_gates": {
+        "G1_map_row_provenance_only": true,
+        "G1_source_anchor_verified": true,
+        "G2_not_adopted_by_id": true,
+        "G2_not_adopted_by_name": true,
+        "G2_not_alias_collision": true,
+        "G3_not_conflict_winner_term_exact": true,
+        "G3_not_loser_term": true
+      },
+      "anchor": {
+        "actual_file_sha256": "e8674b1bf304cdb925103a5b5aec5d8cf974d5103680b035ae58d5f827f8dc2f",
+        "file_sha_match": true,
+        "recorded_locator_snippet": "| 「語意愛＝共贏飛輪」作最高價值函數 | **概念 9/10** | **若工程化 8/10；若只寫哲學條文 3/10** | 必須形式化 |",
+        "recorded_snippet_sha256": "0cba345db7c0f4dae995a0704bef9daa899a7de753139ad0cfcfed7131dca099",
+        "resolved_path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\資料庫\\SWNF資料庫\\SWNF\\【2】討論／設計原意\\SWOF設計原意_40\\SWOF設計原意_vol-09.md",
+        "snippet_exact_substring": true,
+        "snippet_sha_match": true,
+        "v1_primary_item_id": "L0-000358",
+        "v1_primary_line": "21750",
+        "v1_primary_path": "SWNF資料庫/SWNF/【2】討論／設計原意/SWOF設計原意_40/SWOF設計原意_vol-09.md",
+        "v1_primary_sha256": "e8674b1bf304cdb925103a5b5aec5d8cf974d5103680b035ae58d5f827f8dc2f"
+      },
+      "candidate_id": "PROV-UP-0021",
+      "quality": {
+        "flags": [
+          "unbalanced_quotes",
+          "sentence_fragment_marker",
+          "meta_or_fragment_phrase"
+        ],
+        "length": 16,
+        "verdict": "REJECT_QUALITY"
+      },
+      "v1_canonical_name": "語意愛＝共贏飛輪」作最高價值函數",
+      "v1_concept_id": "C-e9b02e4ae4a5",
+      "verdict": "REJECT_QUALITY",
+      "verified": true
+    },
+    {
+      "all_machine_gates": {
+        "G1_map_row_provenance_only": true,
+        "G1_source_anchor_verified": true,
+        "G2_not_adopted_by_id": true,
+        "G2_not_adopted_by_name": true,
+        "G2_not_alias_collision": true,
+        "G3_not_conflict_winner_term_exact": true,
+        "G3_not_loser_term": true
+      },
+      "anchor": {
+        "actual_file_sha256": "9d8ba3053bdaacf206161dfa0796fc09fcdc6ca1fe8a19899d7c4b26125ae6bb",
+        "file_sha_match": true,
+        "recorded_locator_snippet": "| DDD-09 | MCP、Skills、插件、Actions 與標準化能力介面 | Architecture × Assurance | 52 | 把外部能力包裝成可被 Agent 穩定使用的介面：MCP client/server、s",
+        "recorded_snippet_sha256": "7b3a935918adc923023c5eada4500eafe1c88b0d5e7d84004aefee915375c965",
+        "resolved_path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\資料庫\\SWNF資料庫\\SWOF\\SWOF／GENIE\\GENIE\\【4】GENIE_v2.0升級資料\\【2】GENIE-MAKER\\GENIE-MAKER_技術資料庫\\【4】AI產品經理_專業技術文檔\\AI產品經理_專業技術文檔_DOC-00.md",
+        "snippet_exact_substring": true,
+        "snippet_sha_match": false,
+        "snippet_sha_mismatch_warning": "v1 locators[0].snippet is exact substring of the original line and file sha256 matches, but stored primary_snippet_sha256 does not equal sha256(recorded snippet); metadata mismatch, not anchor mismatch",
+        "v1_primary_item_id": "L0-004997",
+        "v1_primary_line": "213",
+        "v1_primary_path": "SWNF資料庫/SWOF/SWOF／GENIE/GENIE/【4】GENIE_v2.0升級資料/【2】GENIE-MAKER/GENIE-MAKER_技術資料庫/【4】AI產品經理_專業技術文檔/AI產品經理_專業技術文檔_DOC-00.md",
+        "v1_primary_sha256": "9d8ba3053bdaacf206161dfa0796fc09fcdc6ca1fe8a19899d7c4b26125ae6bb"
+      },
+      "candidate_id": "PROV-UP-0022",
+      "quality": {
+        "flags": [],
+        "length": 7,
+        "verdict": "PASS_QUALITY"
+      },
+      "v1_canonical_name": "標準化能力介面",
+      "v1_concept_id": "C-ea528330a93b",
+      "verdict": "HOLD_PENDING_SECOND_SEAT_SEMANTIC_REVIEW",
+      "verified": true
+    },
+    {
+      "all_machine_gates": {
+        "G1_map_row_provenance_only": true,
+        "G1_source_anchor_verified": true,
+        "G2_not_adopted_by_id": true,
+        "G2_not_adopted_by_name": true,
+        "G2_not_alias_collision": true,
+        "G3_not_conflict_winner_term_exact": true,
+        "G3_not_loser_term": true
+      },
+      "anchor": {
+        "actual_file_sha256": "ae161bfba91adac3744e73bd9db4ce6e2b2621825d92fe1399d2ba9f4209128f",
+        "file_sha_match": true,
+        "recorded_locator_snippet": "# 6. 對「AI 專案經理」的最終修正",
+        "recorded_snippet_sha256": "75dabfa1e4d3ffe8b30a804ee2e54772e75bfcdaf1b110caf0d9d9dce52b08c5",
+        "resolved_path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\資料庫\\SWNF資料庫\\SWNF\\【2】討論／設計原意\\【2】ASCE\\【5】ASCE-6A_2.0\\【10】新版本中，「AI 專案經理」不是新角色，而是主人格核 + 六軸治理 + HES6 分形拓撲在專案任務上的一種運作模式.md",
+        "snippet_exact_substring": true,
+        "snippet_sha_match": true,
+        "v1_primary_item_id": "L0-000995",
+        "v1_primary_line": "312",
+        "v1_primary_path": "SWNF資料庫/SWNF/【2】討論／設計原意/【2】ASCE/【5】ASCE-6A_2.0/【10】新版本中，「AI 專案經理」不是新角色，而是主人格核 + 六軸治理 + HES6 分形拓撲在專案任務上的一種運作模式.md",
+        "v1_primary_sha256": "ae161bfba91adac3744e73bd9db4ce6e2b2621825d92fe1399d2ba9f4209128f"
+      },
+      "candidate_id": "PROV-UP-0023",
+      "quality": {
+        "flags": [
+          "sentence_fragment_marker",
+          "meta_or_fragment_phrase"
+        ],
+        "length": 15,
+        "verdict": "REJECT_QUALITY"
+      },
+      "v1_canonical_name": "對「AI 專案經理」的最終修正",
+      "v1_concept_id": "C-b7f8fbd05894",
+      "verdict": "REJECT_QUALITY",
+      "verified": true
+    },
+    {
+      "all_machine_gates": {
+        "G1_map_row_provenance_only": true,
+        "G1_source_anchor_verified": true,
+        "G2_not_adopted_by_id": true,
+        "G2_not_adopted_by_name": true,
+        "G2_not_alias_collision": true,
+        "G3_not_conflict_winner_term_exact": true,
+        "G3_not_loser_term": true
+      },
+      "anchor": {
+        "actual_file_sha256": "f6d04f5781b17050ea1b6aa0a7a099670a5e705003e35b826e7af6948279746b",
+        "file_sha_match": true,
+        "recorded_locator_snippet": "| B2 | **SQLite WAL** | cross-session coordination store | BP-02 / external_capability.candidate | `external.pattern` | ",
+        "recorded_snippet_sha256": "4d9b45f8b76988137d9da70636109eed01a1f5f8bacb1144ef1f96e2d7e6c885",
+        "resolved_path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\資料庫\\SWNF資料庫\\SWNF\\【2】討論／設計原意\\SWOF設計原意_40\\SWOF設計原意_vol-10.md",
+        "snippet_exact_substring": true,
+        "snippet_sha_match": false,
+        "snippet_sha_mismatch_warning": "v1 locators[0].snippet is exact substring of the original line and file sha256 matches, but stored primary_snippet_sha256 does not equal sha256(recorded snippet); metadata mismatch, not anchor mismatch",
+        "v1_primary_item_id": "L0-000359",
+        "v1_primary_line": "11349",
+        "v1_primary_path": "SWNF資料庫/SWNF/【2】討論／設計原意/SWOF設計原意_40/SWOF設計原意_vol-10.md",
+        "v1_primary_sha256": "f6d04f5781b17050ea1b6aa0a7a099670a5e705003e35b826e7af6948279746b"
+      },
+      "candidate_id": "PROV-UP-0024",
+      "quality": {
+        "flags": [],
+        "length": 10,
+        "verdict": "PASS_QUALITY"
+      },
+      "v1_canonical_name": "SQLite WAL",
+      "v1_concept_id": "C-7dcad01c5a07",
+      "verdict": "HOLD_PENDING_SECOND_SEAT_SEMANTIC_REVIEW",
+      "verified": true
+    }
+  ],
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "digest": "sha256:8a6d02528c8bb487e7279c494f1bcade21dec6b935b6c852905a00917e900564",
+  "n": 24,
+  "schema": "T3BA-PROVENANCE-SOURCE-ANCHOR-CHECKS/1"
+}

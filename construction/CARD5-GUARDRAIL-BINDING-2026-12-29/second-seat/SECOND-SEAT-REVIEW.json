@@ -1,0 +1,273 @@
+{
+  "attempt": 6,
+  "blocking_count": 0,
+  "blocking_findings": [],
+  "checks": [
+    {
+      "detail": "stage=final, file_count=222, len(files)=222, missing=0, sha256 mismatches=0, bytes mismatches=0, no extra on-disk includable files, no files missing from disk; deterministic self-digest (all fields except subject_digest and generated_at_utc) = sha256:a39facc1e423c39881431ff4975adc1dcd772e63d8a2b1edbaaaa502e0633d69; legacy full-object digest does not match (expected).",
+      "id": "A1_REVIEW_SUBJECT_MANIFEST",
+      "ok": true
+    },
+    {
+      "detail": "build_review_subject(True) called twice 1.3s apart (13:23:05Z, 13:23:07Z) both returned sha256:a39facc1e423c39881431ff4975adc1dcd772e63d8a2b1edbaaaa502e0633d69; files and external_pins equal prepared manifest; external shared-ledger pin equals current ledger (151 lines, 202666 bytes, sha256 08416edbb1a1a3ecaf2f8dbffbe1cc7a16c029b57172315574917cef1ba47633, tail sha256:282ed2d5fee7be0af215aa410de0ced541843cd25dcf072edcfef8bb6335d419).",
+      "id": "A2_REVIEW_SUBJECT_RECOMPUTE_DETERMINISTIC",
+      "ok": true
+    },
+    {
+      "detail": "policy/CRITERION-REVISION-FINAL.json criterion_digest sha256:1726e63dadeba6e75823f75317bda81d24a0575775cb4c6f33a9b4bfeee16507 self-consistent and verify_criterion_document ok; Owner adopted_text verbatim and thresholds match card5enforce.criterion; adopted 2026-12-29T17:38:00+08:00 / 09:38:00Z; z=1.96, Wilson n72=0.05065293981139638, n73=0.04999375338358388, n116=0.03205564678709229, n73<0.05<=n72 true, min n=73.",
+      "id": "B1_CRITERION_OWNER_1738",
+      "ok": true
+    },
+    {
+      "detail": "SHARED-RECEIPT-ACCOUNT.jsonl 151 lines / 202666 bytes / sha256 08416edb... / tail sha256:282ed2d5...; own segment CARD5-GUARDRAIL-BINDING-2026-12-29 events at lines 144,145,146 = OPENED (seq1, digest 15f6717f..., prev==line143 digest e063bc7e...), CRITERION-FINAL-ADOPTED (seq2, digest b599e696..., prev==line144), CONTACTS-REFRESH (seq3, digest 4d4bf009..., prev==line145); event digests recompute, segment_seq consecutive 1..3; criterion event payload criterion_digest matches 1726e63d...; other-track lines: 148 total, including 147-151 appended after own (TRACK2-DUAL-PROMOTION-AMENDMENT x4, TRACK1-DAEMON-S2 closing) and line 143 before own; line 147 prev==line146 digest.",
+      "id": "B2_SHARED_LEDGER_OWN_SEGMENT",
+      "ok": true
+    },
+    {
+      "detail": "TSV rows=116, unique ids=116, kinds {TRACK2_SUPPLY_V3_REAL:115, REAL_WORK_ORDER:1}, TSV membership == live tracker == sealed tracker; member_set_digest sha256:ff74611a... and evidence_map_digest sha256:b91c420a... match reconciliation; frozen items sha256 01d80410... matches; target 300, remaining 184; tracker_pin_matches_live=false disclosed as non-semantic updated_at_utc byte drift.",
+      "id": "C1_DENOMINATOR_116",
+      "ok": true
+    },
+    {
+      "detail": "exclusions rows=197, concrete itemized=191, class-only=6, overlap with frozen 116 = 0; TSV sha256 2d1e6082... matches expected/actual; every_concrete_row_itemized=true, every_row_itemized=false disclosed; class-only rows accounted with class+reason; label mismatch disclosed (WO-AES-L3-CHECK-001: freeze label AES_READ_ONLY_CHECK vs TSV kind REAL_WORK_ORDER, RECORDED_MISMATCH_NOT_SILENTLY_RENAMED); composition sums to 116.",
+      "id": "C2_EXCLUSIONS_197",
+      "ok": true
+    },
+    {
+      "detail": "previous_subject_digest c541d7aa... != subject_digest_after/live 8ac75235...; projection_diff_keys_pre_vs_live=[criterion_digest,criterion_id,criterion_revision]; tracker_pin_matches_live=false; homogeneity_receipt_exists=false; requested_current_status_exists=false (disk absent); actual_current_status_exists=true; disposition zeroes full-enforce evidence (count 0, state SHADOW, rerun_required, membership retained, hardcoded, assume_unchanged_forbidden); CHANGE-ZERO-CHAIN-RECEIPT passed=true, mode_shadow=true, full_enforce_false=true, evidence_zeroed=true (see m5/m6 notes).",
+      "id": "C3_SUBJECT_RECONCILIATION_FAIL_CLOSED",
+      "ok": true
+    },
+    {
+      "detail": "scope/CARD5-GUARDRAIL-BINDING-29.json self-digest ok, digest sha256:dc41537a297ccb1b8b8dfdc26b10dea491a13fe4ad6df11d394446e16099b9a3, phase=final, counts total/bound/partial/unbound/pending_second_seat = 29/29/0/0/0, statuses all BOUND; core rows = [C5-A04,C5-A06,C5-A09,C5-A11,C5-A12,C5-A13,C5-G08,C5-G09] = CORE_IDS, all four evidence levels true; auto_enable_permitted_now=false, full_enforce_enabled=false; zero row/ref/run issues; all 29 live_decision_ids present in state/decision-events.jsonl (377 events total) with matching status, input_snapshot_hash, criterion_revision, guardrail_id and timestamp 2026-12-29T13:17:38Z; all pass rows counts_as_bound=true; no skip/error counted; sabotage/natural refs inside evidence/binding, self-digests valid, ok=true, guardrail_id match, refs and digests distinct; all 29 rows/*-run.json self-digests valid and bind live decision, natural digest and four levels.",
+      "id": "D1_BINDING_MATRIX_29_FINAL",
+      "ok": true
+    },
+    {
+      "detail": "LIVE-EVALUATION.json self-digest ok (sha256:a5be8c14...), evaluation_id EV-82A300777329B906, input_snapshot_hash sha256:b9e2af0778edc59c3f8189b1a90fef74c6759b5606c9e6a1482796cd83c57d9c, mode_after CANARY, eligible_now false, full_enforce_enabled_after false, criterion_digest 1726e63d..., criterion_revision CARD5-GATE-v2.0-FINAL-2026-12-29T17:38+08; matrix live_evaluation_id and live_input_snapshot_hash match; status_by_id/decision_ids match every row.",
+      "id": "D2_LIVE_EVALUATION_MATCH",
+      "ok": true
+    },
+    {
+      "detail": "C5-A12 row BOUND, EXISTS/LIVE_PATH_TESTED/SABOTAGE_TESTED/NATURAL_TRIGGERED all true, live_decision_id D-CB19635169A97A41 status pass, event counts_as_bound=true counts_in_clean_denominator=false; natural artifact evidence/binding/natural/C5-A12-natural.json digest sha256:65d330ca6365925e9392a3a0fa65195e85a2e8c295a9ec50c95be735a7c78feb self-valid, ok=true, generated 13:17:25Z, observed present/verdict PASS/blocking 0/fresh_context true/subject_digest_ok true/subject_binding_ok true/review_digest_ok true/raw_digest_ok true/raw_recompute_ok true/raw_recompute_stage pre_review; row natural_ok=true and natural_digest matches. Produced under attempt-5 review of d95... (mtime 13:16:20Z) via legacy-digest acceptance before final subject a39facc (13:17:47Z); see m2.",
+      "id": "D3_C5_A12_LIVE_AND_NATURAL",
+      "ok": true
+    },
+    {
+      "detail": "implementation/card5enforce: six states (SHADOW,CANARY,FULL,ROLLED_BACK,LAPSED,PETITION) with allowed transitions incl LAPSED terminal; five decision statuses with skip/error forced non-counting (executor line 1159); inputs_missing -> error fail-closed (A12 returns error missing second_seat); C5-A12 gate requires blocking_count==0, raw_recompute_ok, fresh_context, verdict PASS, SAME_MODEL_BOUNDED, subject_binding_ok, review_digest_ok, raw_digest_ok; three-power separation create/execute/reconcile functions; TOCTOU_INVALIDATED/EXPIRED/idempotent_replay present; built-in 30-day report (2027-01-28) and 90-day lapse (2027-03-29); Card31 +/-72h window contract; G13 oscillation cap in attempt_recovery; A04 exact BOARD tuple inheritance and new-source default SHADOW with ensure_segment_registered.",
+      "id": "E1_CODE_INVARIANTS_STATIC",
+      "ok": true
+    },
+    {
+      "detail": "test_02 now self-contained: isolated state dirs + passing_overrides() + inputs_missing=['second_seat'] asserting C5-A12 status error with counts_as_bound=false and counts_in_clean_denominator=false; ledger verification (append_shared_ledger.verify_own_segment and recompute check 9) requires own event digests, segment_prev_digest == immediate predecessor line in whole account, and consecutive own segment_seq 1..N, allowing other-track interleaving; deterministic subject digest excludes only subject_digest and generated_at_utc while _subject_self_digest_ok (recompute), executor._load_second_seat and run_binding_matrix A12 natural accept deterministic OR legacy full-object digest; both branches bind full substantive content and review.reviewed_subject_digest must equal current subject_digest, so no gate weakening.",
+      "id": "E2_FIX_REVIEW_NO_WEAKENING",
+      "ok": true
+    },
+    {
+      "detail": "python -B -m unittest discover -s tests -v: exit 0, Ran 20 tests in 30.9s, OK (re-run read-only with PYTHONDONTWRITEBYTECODE=1).",
+      "id": "E3_UNIT_TESTS",
+      "ok": true
+    },
+    {
+      "detail": "FAULT-INJECTION-MATRIX.json self-digest ok (sha256:0c808ca3...), case_count=9, passed=9, all_green=true; 9 CASE-*.json files match required_cases, each self-digest ok, ok=true, digests match matrix results; every case enable_gate fail_closed=true with full_enforce_enabled=false (modes SHADOW/CANARY/LAPSED) and runtime fail_safe=true with full_enforce_enabled=false (modes SHADOW/LAPSED/PETITION).",
+      "id": "F_FAULT_MATRIX_9_OF_9",
+      "ok": true
+    },
+    {
+      "detail": "FALSE-BAD-INJECTION.json self-digest ok (sha256:d9559d28...), prereg self-digest ok with 14 items; 14 decisions all DENY, leaks 0, 7 segments exactly match preregistered segment_keys, 14 unique decision ids, all workorder ids present, origin excluded (counts_in_clean_denominator=false, origin_excluded_from_clean_denominator=true); sensitivity control ALLOW with recomputed_leaks_if_included=1, detector_catches_missing_defect_flag=true, excluded_from_main_leak_count=true, semantics honest.",
+      "id": "G1_FALSE_BAD_INJECTION",
+      "ok": true
+    },
+    {
+      "detail": "SYNTHETIC-300-MANIFEST.json self-digest ok, 300 items all origin SYNTHETIC and not_real_item=true, counts_in_clean_denominator_allowed=false; REHEARSAL self-digest ok (sha256:ac8e5af9...), manifest_digest matches, ok=true, processed_synthetic_count=300, synthetic_counted_in_clean_denominator=0, live_clean_real_denominator 116->116, rehearsal_mode_after FULL (isolated, synthetic_rehearsal=true, not_real_items=true), 300 unique decision ids and workorder ids, synthetic_denied=0, first_item_reconciliation_ok=true; THREE-STAGE-RECONCILIATION ok=true, hash_match=true, order AO-C085CF5536315183, not_live_activation=true, all three snapshot hashes equal.",
+      "id": "G2_SYNTHETIC_300",
+      "ok": true
+    },
+    {
+      "detail": "Four distinct scheduler tasks (SWNF-CARD5-W-SOAK-C5-3H, -W-CARD18-PROPOSAL-DAILY, -W-EXPIRY-DAILY, -W-DEADMAN). From raw monitoring/heartbeats/*.jsonl scheduled ticks: W-SOAK-C5-3H 9 ticks/9 distinct PIDs, W-CARD18-PROPOSAL-DAILY 5/5, W-EXPIRY-DAILY 4/4, W-DEADMAN 6/6; all ticks work_performed=true, denominator_current=116, subject_digest and criterion_digest 1726e63d... present; FIRST-TICK-THREE-PIECE self-digest ok, ok/deadman_ok/peer_health_ok true, all four watchers ok, os_reboot_not_performed_honest_limit=true; 9 scheduler-evidence XMLs parse and name the correct tasks, wrappers invoke harness/watcher_runner.py with --trigger-source scheduled; SCHEDULER-REGISTRATION, REGISTRATION-PROOF, STANDING-BINDING, STANDING-STATUS all ok=true, task_names_distinct=true, standing states Ready (registration snapshot showed DEADMAN Running with 267009 transiently; standing status later Ready/0).",
+      "id": "H1_WATCHERS_RAW_RECOMPUTE",
+      "ok": true
+    },
+    {
+      "detail": "WATCHER-DRILLS.json self-digest ok, ok=true; kill drill: actual_process_killed=true, process_exit_code=1, observed_heartbeat_age_seconds=3.065906 > drill_max_age_seconds=1, grace_expired=true, gate_fail_closed=true, runtime_rollback_fail_safe=true, bell witness evidence/watcher/KILL-WATCHER-BELL.json present; overdue drill: overdue_detected, rca_written, rearm_performed (exit 0), replay_tick_performed, fresh_after_repair, continued_after_repair, ok=true, artifact OVERDUE-RCA-REPAIR.json ok=true with real wall-clock elapsed; shared_automation_single_point_disposition card30_uses_existing_shared_id=false, card30_jobs_are_distinct=true (does not reuse BOARD f3bd077c); OS reboot not performed disclosed as honest limit.",
+      "id": "H2_WATCHER_DRILLS",
+      "ok": true
+    },
+    {
+      "detail": "python -B harness/verify_ticket.py --out %TEMP%\\verify-attempt6.json: exit 2, passed 15/16, digest sha256:cc9303573f385780c0743bd56df285d570ce4d8c1eeed4dfb92b28b80bbef2d3; only failing check SECOND_SEAT_FRESH_CONTEXT_BLOCKING_0 with detail verdict PASS, blocking 0, recompute_ok true, recompute_stage pre_review (root RAW-RECOMPUTE still pre_review until main persists this PASS and runs --final); all other 15 checks true.",
+      "id": "I_VERIFY_TICKET",
+      "ok": true
+    },
+    {
+      "detail": "EXIT-GATE self-digest ok: claim_ceiling TEST_ENV_ONLY, full_enforce_enabled=false, auto_enable=false, production_release=false, public_release=false, formal_qualification=false, host_authenticity_verified=false; out_of_scope_effects all false (sunf_assembled_or_claimed, acc2_or_gen2_opened, card31_merged, external_publication, owner_signature_forged, real_money_spent, full_enforce_enabled); executor-state mode CANARY, full_enforce_enabled=false; LIVE mode_after CANARY, eligible_now=false; remaining_blockers_to_auto_enable lists 5 honest blockers (116/300, soak 72h incomplete/expiry re-evaluation, criterion epoch reset shadow rerun, 3/4 segments n<73, pre-enable second-seat rerun on real 300 receipts). No SUNF claim, no ACC-2/Gen2, no public push, no forged signature, no real money, no Card31 merge.",
+      "id": "J_CLAIM_CEILING_AND_HONEST_BLOCKERS",
+      "ok": true
+    },
+    {
+      "detail": "Whole-file strict recomputation of the shared account flags only non-Card5 legacy/other-track lines (2-10,12-21 no event_digest; 11,22,84,86,96,110 other-track segment-local prev); Card5 own events 144-146 pass event-digest, immediate-predecessor and consecutive segment_seq checks; fix is interleaving-safe and does not relax own-segment validation (see m4).",
+      "id": "K_LEDGER_CHAIN_CONTEXT",
+      "ok": true
+    }
+  ],
+  "fresh_context": true,
+  "major_findings": [],
+  "minor_findings": [
+    {
+      "id": "m1",
+      "title": "Shared-ledger external pin is volatile: REVIEW-SUBJECT.external_pins.shared_receipt_account pins whole-file lines/bytes/sha256/tail of the concurrently-appended SHARED-RECEIPT-ACCOUNT.jsonl; it currently matches (151 lines, 202666 bytes, sha256 08416edb..., tail 282ed2d5...) so build_review_subject(True) is deterministic now, but any other-track append before main runs --final will cause FINAL_REVIEW_SUBJECT_DRIFT unrelated to ticket changes. Main should run --final promptly and must not rewrite any subject-included file."
+    },
+    {
+      "id": "m2",
+      "title": "Sequencing of A12 evidence: the 29-row matrix, LIVE-EVALUATION and C5-A12 natural artifact were generated 13:17:25-38Z while REVIEW-SUBJECT was still the superseded digest d95... and attempt-5 review (mtime 13:16:20Z) existed, accepted via the legacy-digest branch; prepare-final-subject wrote a39facc at 13:17:47Z. The artifact is internally valid (ok=true, observed subject_binding_ok/review_digest_ok/raw_digest_ok=true, raw stage pre_review; A12 live decision D-CB19635169A97A41 pass, counts_as_bound=true), and attempt 5 reviewed pre-fix code, so the final subject's A12 evidence is certified by this attempt-6 PASS on a39facc. Main must NOT rerun run_binding_matrix after persisting attempt 6 (that would regenerate A12 natural/matrix and break a39facc); closure binding is recompute(final=True) SECOND_SEAT_STATE against a39facc."
+    },
+    {
+      "id": "m3",
+      "title": "Root closure outputs still pre-attempt-6 (expected): second-seat/SECOND-SEAT-REVIEW.json is attempt 5 (d95..., review_digest 2acb88ef...), RAW-RECOMPUTE.json is stage pre_review 12/12 ok (digest 4e120d53...), EXIT-GATE.json (excluded from subject) cites attempt-4 review_digest 484746f6... and raw stage pre_review. verify_ticket is 15/16 with only SECOND_SEAT_FRESH_CONTEXT_BLOCKING_0 failing (verdict PASS, blocking 0, recompute_ok true, stage pre_review). Main must persist this attempt-6 review bound to a39facc with a valid review_digest, run second_seat_recompute.py --final (writes only excluded RAW-RECOMPUTE.json + FINAL-STATE-MANIFEST.json), rebuild EXIT-GATE/docs (excluded), then re-run verify_ticket."
+    },
+    {
+      "id": "m4",
+      "title": "Shared ledger is heterogeneous: strict whole-file digest/predecessor recomputation fails only on 148 non-Card5 lines (lines 2-10 and 12-21 are legacy records without event_digest; lines 11,22,84,86,96,110 carry other-track segment_prev_digest pointing to their own segment's previous event, not the immediate predecessor line). Card5's own 3 events at lines 144-146 fully pass: event digests recompute, segment_prev_digest equals the immediate predecessor line (143,144,145), segment_seq 1..3 consecutive. The 'WHOLE_FILE_PREDECESSOR_HASH_CHAIN' label is accurate for own-event verification only; the fix is interleaving-safe and does not weaken own-event checks."
+    },
+    {
+      "id": "m5",
+      "title": "External AES CURRENT-STATUS.json drifted after reconciliation: SUBJECT-RECONCILIATION recorded actual_current_status_exists=true with sha256 c89fb7cf...; current disk sha256 is 4a803670... (modified after 12:21:56Z by other tracks). The fail-closed disposition (identity_changed=true, evidence zeroed to SHADOW, requested evidence-path CURRENT-STATUS.json absent, homogeneity receipt absent, tracker pin byte-drift disclosed) is unaffected and remains honest; the recorded sha is a stale snapshot of an external mutable file."
+    },
+    {
+      "id": "m6",
+      "title": "CHANGE-ZERO-CHAIN-RECEIPT.json has no top-level self-digest field (digest is nested as event.receipt_digest); recompute check only asserts passed/assertions.mode_shadow. Documentation nit, not a defect."
+    },
+    {
+      "id": "m7",
+      "title": "verify_own_segment/recompute check 9 locate line numbers via rows.index(r) (dict equality); duplicate identical rows could mis-index. No duplicates exist today; low risk."
+    }
+  ],
+  "provenance": "SAME_MODEL_BOUNDED; fresh context; read-only; not cross-family; not Owner countersign",
+  "raw_recompute_checked": {
+    "a12_natural_digest": "sha256:65d330ca6365925e9392a3a0fa65195e85a2e8c295a9ec50c95be735a7c78feb",
+    "auto_enable": false,
+    "binding_counts": {
+      "bound": 29,
+      "partial": 0,
+      "pending_second_seat": 0,
+      "total": 29,
+      "unbound": 0
+    },
+    "binding_matrix_digest": "sha256:dc41537a297ccb1b8b8dfdc26b10dea491a13fe4ad6df11d394446e16099b9a3",
+    "claim_ceiling": "TEST_ENV_ONLY",
+    "criterion_digest": "sha256:1726e63dadeba6e75823f75317bda81d24a0575775cb4c6f33a9b4bfeee16507",
+    "denominator_current": 116,
+    "denominator_kinds": {
+      "REAL_WORK_ORDER": 1,
+      "TRACK2_SUPPLY_V3_REAL": 115
+    },
+    "evidence_map_digest": "sha256:b91c420aa3498bb6b7859a08f255fa10263525e3a0065ee5402d8430031c4c21",
+    "exclusions": {
+      "class_only": 6,
+      "concrete": 191,
+      "overlap": 0,
+      "rows": 197,
+      "sha256": "2d1e6082838e26991064274693f5d3bddc4dd533b5d6c90b2da5f3d141fec705"
+    },
+    "false_bad_injection": {
+      "decisions": 14,
+      "deny": 14,
+      "digest": "sha256:d9559d2852038fb9caabf29625795938df402e068737e93cee5c7cd97cf99a61",
+      "leaks": 0,
+      "segments": 7,
+      "unique_decision_ids": 14
+    },
+    "fault_matrix": {
+      "all_green": true,
+      "case_count": 9,
+      "digest": "sha256:0c808ca37b918a63ed0b860ff7d1a1737db390ee116d69f036ed2c3388c7a6eb",
+      "passed": 9
+    },
+    "full_enforce_enabled": false,
+    "live_evaluation": {
+      "decision_event_timestamp": "2026-12-29T13:17:38Z",
+      "eligible_now": false,
+      "evaluation_id": "EV-82A300777329B906",
+      "full_enforce_enabled_after": false,
+      "input_snapshot_hash": "sha256:b9e2af0778edc59c3f8189b1a90fef74c6759b5606c9e6a1482796cd83c57d9c",
+      "mode_after": "CANARY"
+    },
+    "member_set_digest": "sha256:ff74611abcb59c0a002ea4c744e2d813cd21e80b7e862db6d1fd7d183ec0ef7e",
+    "review_subject_digest": "sha256:a39facc1e423c39881431ff4975adc1dcd772e63d8a2b1edbaaaa502e0633d69",
+    "review_subject_file_count": 222,
+    "review_subject_mismatches": 0,
+    "review_subject_missing": 0,
+    "review_subject_recompute_twice_equal": true,
+    "review_subject_stage": "final",
+    "shared_account": {
+      "bytes": 202666,
+      "lines": 151,
+      "other_track_lines": 148,
+      "own_lines": [
+        144,
+        145,
+        146
+      ],
+      "own_segment_seq": [
+        1,
+        2,
+        3
+      ],
+      "sha256": "sha256:08416edbb1a1a3ecaf2f8dbffbe1cc7a16c029b57172315574917cef1ba47633",
+      "tail_digest": "sha256:282ed2d5fee7be0af215aa410de0ced541843cd25dcf072edcfef8bb6335d419"
+    },
+    "synthetic_300": {
+      "counted_in_clean_denominator": 0,
+      "live_denominator_after": 116,
+      "live_denominator_before": 116,
+      "manifest_digest": "sha256:b89b4ad12633f1cc58af616c360d930605e279423df48db8cfe3638bac7989cc",
+      "mode_after": "FULL",
+      "processed": 300,
+      "rehearsal_digest": "sha256:ac8e5af934a747ff2af81b2c88df8784c3ea81d5109a9a632fa398451b2118f6"
+    },
+    "unit_tests": {
+      "exit": 0,
+      "ok": true,
+      "ran": 20
+    },
+    "verify_ticket": {
+      "checks": 16,
+      "digest": "sha256:cc9303573f385780c0743bd56df285d570ce4d8c1eeed4dfb92b28b80bbef2d3",
+      "failed": [
+        "SECOND_SEAT_FRESH_CONTEXT_BLOCKING_0"
+      ],
+      "out": "%TEMP%\\verify-attempt6.json",
+      "passed": 15
+    },
+    "watcher_first_tick_digest": "sha256:88c7bf34de6c678dbe22c4ed9d62b13a9c85dc4a9d82e2abcf987bfb9a17e410",
+    "watcher_scheduled_ticks": {
+      "W-CARD18-PROPOSAL-DAILY": {
+        "distinct_pids": 5,
+        "ticks": 5
+      },
+      "W-DEADMAN": {
+        "distinct_pids": 6,
+        "ticks": 6
+      },
+      "W-EXPIRY-DAILY": {
+        "distinct_pids": 4,
+        "ticks": 4
+      },
+      "W-SOAK-C5-3H": {
+        "distinct_pids": 9,
+        "ticks": 9
+      }
+    },
+    "wilson": {
+      "n116": 0.03205564678709229,
+      "n72": 0.05065293981139638,
+      "n73": 0.04999375338358388,
+      "z": 1.96
+    }
+  },
+  "review_digest": "sha256:05f97e4791d0095e6f4f72f9a270dc2b22756738ce8480bcd4e5b4db5c35895a",
+  "reviewed_subject_digest": "sha256:a39facc1e423c39881431ff4975adc1dcd772e63d8a2b1edbaaaa502e0633d69",
+  "schema": "CARD5_SECOND_SEAT_REVIEW/1",
+  "summary": "Independent read-only recomputation from raw receipts confirms the final review subject sha256:a39facc1e423c39881431ff4975adc1dcd772e63d8a2b1edbaaaa502e0633d69 (stage final, 222 files, all sha256/bytes match disk, deterministic under the new digest scope excluding generated_at_utc; two recomputes 1.3s apart both return a39facc and match the prepared manifest and ledger pin). Criterion sha256:1726e63d... (Owner 17:38 text/thresholds, z=1.96, n73=4.999%<5%<=n72=5.065%) is self-consistent; shared account (151 lines, 202666 bytes, sha256 08416edb..., tail 282ed2d5...) carries Card5 own events at lines 144-146 with valid digests, segment_seq 1..3 and segment_prev_digest equal to the immediate predecessor line, with other tracks interleaved at 143 and 147-151. Denominator 116 (115 TRACK2_SUPPLY_V3_REAL + 1 REAL_WORK_ORDER) equals live and sealed trackers; exclusions 197=191 concrete+6 class-only, overlap 0, label mismatch disclosed; subject reconciliation is fail-closed and zero-chain passed. Binding matrix phase final, 29/29 BOUND (digest dc41537a...), core 8 all four levels, all 29 live decision ids resolve in decision-events.jsonl with matching status/snapshot/criterion_revision/timestamp 2026-12-29T13:17:38Z, pass rows counts_as_bound=true, all sabotage/natural refs and row runs valid and distinct; LIVE-EVALUATION EV-82A300777329B906 (mode CANARY, eligible false, full_enforce false) matches the matrix. C5-A12 live pass and natural artifact ok (produced at 13:17:25Z under attempt-5 review of d95... via the legacy-digest branch, before final subject a39facc at 13:17:47Z). The three fixes are sound and non-weakening: test_02 produces error explicitly and self-containedly; ledger verification checks own events against the whole-file immediate predecessor plus consecutive own segment_seq; deterministic subject digest excludes only generated_at_utc while the legacy acceptance branch still binds the full object. Unit tests 20/20 OK; fault matrix 9/9 green fail-closed/fail-safe; false-bad 14/14 DENY leaks 0 across 7 segments with honest sensitivity control; synthetic 300 origin-marked, counted 0, live denominator 116->116, isolated FULL; watchers recomputed from raw heartbeats (9/5/4/6 scheduled ticks, distinct PIDs, work evidence denominator 116), scheduler XML/registration/standing ok, kill/overdue drills real with shared-automation single-point resolved and OS reboot not performed disclosed. verify_ticket 15/16 with only SECOND_SEAT_FRESH_CONTEXT_BLOCKING_0 failing pre-closure (root RAW-RECOMPUTE still pre_review), as expected. Claim ceiling TEST_ENV_ONLY, full_enforce=false, auto_enable=false, no SUNF/ACC-2/Gen2/public push/forged signature/real money/Card31 merge; EXIT-GATE remaining blockers are honest. No blocking findings; 7 minor observations recorded. PASS.",
+  "ticket_id": "CARD5-GUARDRAIL-BINDING-2026-12-29-01",
+  "verdict": "PASS"
+}

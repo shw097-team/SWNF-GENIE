@@ -1,0 +1,282 @@
+{
+  "change_reason": "Card31 Owner work order TRACK1-DAEMON-S2-2026-12-29: segment 2 maximum scope",
+  "goal_id": "G-TRACK1-DAEMON-S2-2026-12-29",
+  "plan_id": "track1-daemon-s2-plan-r1",
+  "plan_version": 1,
+  "status": "ACTIVE",
+  "tasks": [
+    {
+      "acceptance_ref": "TASKS.tsv#S00",
+      "depends_on": [],
+      "expected": "control plane and host binding",
+      "id": "S00",
+      "input_digest": "227a20af19314acb1d1f75c6668dc09d30e0f25a24c228143c050afc2e731a88",
+      "lane": "main",
+      "lane_id": "main",
+      "rollback_ref": "GOAL.md#不做",
+      "task_id": "S00",
+      "write_scope": [
+        "GOAL.md",
+        "PLAN.md",
+        "TASKS.tsv",
+        "TASK-LIST.md",
+        "config/goal-card.json",
+        "config/execplan.json",
+        "config/host-binding.json",
+        "evidence/00-PREFLIGHT-FREEZE.json",
+        "evidence/NATIVE-GOAL-RECEIPT.json",
+        "evidence/AES-PLAN-VALIDATE.json",
+        "evidence/AES-PLAN-IMPORT.json"
+      ]
+    },
+    {
+      "acceptance_ref": "TASKS.tsv#S01",
+      "depends_on": [],
+      "expected": "activation criteria pre-registered and opening receipt recorded",
+      "id": "S01",
+      "input_digest": "5ffd47151be29a8b148985b4037bc8dd806dd87e11e5383f1b0eaddfd94e677f",
+      "lane": "gate-prereg",
+      "lane_id": "gate-prereg",
+      "rollback_ref": "GOAL.md#不做",
+      "task_id": "S01",
+      "write_scope": [
+        "config/activation-criteria.json",
+        "governance/EXTERNAL-WRITES.json",
+        "evidence/00-SHARED-RECEIPT-OPENING.json",
+        "state/opening-payload.json"
+      ]
+    },
+    {
+      "acceptance_ref": "TASKS.tsv#S02",
+      "depends_on": [
+        "S00"
+      ],
+      "expected": "S2-01 partition dispatch, idempotency, crash zero redispatch, approval boundary",
+      "id": "S02",
+      "input_digest": "6d192ffad02c022a00965fc899f2119ac3ed696c40ef797ac36f74403470073a",
+      "lane": "s201-dispatch",
+      "lane_id": "s201-dispatch",
+      "rollback_ref": "GOAL.md#不做",
+      "task_id": "S02",
+      "write_scope": [
+        "src/courier2/dispatch.py",
+        "src/courier2/approval.py",
+        "tests/test_s201_dispatch.py",
+        "tests/test_s201_approval.py",
+        "config/dispatch-whitelist.json",
+        "evidence/09-FAKE-SEAT-CRASH-ZERO-REDISPATCH.json"
+      ]
+    },
+    {
+      "acceptance_ref": "TASKS.tsv#S03",
+      "depends_on": [
+        "S00"
+      ],
+      "expected": "S2-02 L1 interface, connector helper, Hermes cold-start drill",
+      "id": "S03",
+      "input_digest": "6285ec0a977742a9c22ddd5f3584a3180fd54cfadcee1c8bf371b5812bffd1d1",
+      "lane": "s202-l1",
+      "lane_id": "s202-l1",
+      "rollback_ref": "GOAL.md#不做",
+      "task_id": "S03",
+      "write_scope": [
+        "src/courier2/l1.py",
+        "tests/test_s202_l1.py",
+        "deliverables/muse-connector",
+        "drills/hermes-cold-start",
+        "evidence/09-HERMES-COLD-START-DRILL.json"
+      ]
+    },
+    {
+      "acceptance_ref": "TASKS.tsv#S04",
+      "depends_on": [
+        "S00"
+      ],
+      "expected": "S2-03 stable buckets, mutual exclusion, single denominator account",
+      "id": "S04",
+      "input_digest": "3beee3d7b2b071118a92096ede28589a744bcff989d24217fcc9ffda0204c15c",
+      "lane": "s203-canary",
+      "lane_id": "s203-canary",
+      "rollback_ref": "GOAL.md#不做",
+      "task_id": "S04",
+      "write_scope": [
+        "src/courier2/canary.py",
+        "tests/test_s203_canary.py"
+      ]
+    },
+    {
+      "acceptance_ref": "TASKS.tsv#S05",
+      "depends_on": [
+        "S02"
+      ],
+      "expected": "S2-04 reconciliation-first recovery and no re-execution",
+      "id": "S05",
+      "input_digest": "34fb5c3ec825f64897ff6d6442fe3dfecece8166369a16ff1bcc92caf22b0067",
+      "lane": "s204-reconcile",
+      "lane_id": "s204-reconcile",
+      "rollback_ref": "GOAL.md#不做",
+      "task_id": "S05",
+      "write_scope": [
+        "src/courier2/reconcile.py",
+        "tests/test_s204_reconcile.py"
+      ]
+    },
+    {
+      "acceptance_ref": "TASKS.tsv#S06",
+      "depends_on": [
+        "S00"
+      ],
+      "expected": "S2-05 Tailscale plane RCA, four-layer acceptance, auth negatives, token hashes",
+      "id": "S06",
+      "input_digest": "e232542295259c11b76922832528049fbb27826779233e76d7572752f7f5f6cd",
+      "lane": "s205-tailscale",
+      "lane_id": "s205-tailscale",
+      "rollback_ref": "GOAL.md#不做",
+      "task_id": "S06",
+      "write_scope": [
+        "src/courier2/tailscale.py",
+        "tests/test_s205_tailscale.py",
+        "evidence/05-TAILSCALE-RCA.json",
+        "evidence/05-TAILSCALE-FOUR-LAYERS.json"
+      ]
+    },
+    {
+      "acceptance_ref": "TASKS.tsv#S07",
+      "depends_on": [
+        "S02",
+        "S05"
+      ],
+      "expected": "standing supervision service shape, singleton replay, heartbeat alert, retention, Orca repin",
+      "id": "S07",
+      "input_digest": "9feecb1efd12c0d211b2983f7739b5a8ed9c60e75476a0141bb0c1a309479934",
+      "lane": "supervision",
+      "lane_id": "supervision",
+      "rollback_ref": "GOAL.md#不做",
+      "task_id": "S07",
+      "write_scope": [
+        "src/courier2/supervision.py",
+        "tests/test_s207_supervision.py",
+        "deliverables/winsw/AES-Track1-CourierDaemon-S2.xml",
+        "evidence/06-SUPERVISION-DRILL.json"
+      ]
+    },
+    {
+      "acceptance_ref": "TASKS.tsv#S08",
+      "depends_on": [
+        "S05"
+      ],
+      "expected": "segment 3 wait_events prebuild and drill without takeover",
+      "id": "S08",
+      "input_digest": "14d321e32a9618872f9a6aed73cd7690a642d5dc357e2d0210a9995f4bc39461",
+      "lane": "s3-wait-events",
+      "lane_id": "s3-wait-events",
+      "rollback_ref": "GOAL.md#不做",
+      "task_id": "S08",
+      "write_scope": [
+        "src/courier2/wait_events.py",
+        "tests/test_s208_wait_events.py",
+        "evidence/07-WAIT-EVENTS-DRILL.json"
+      ]
+    },
+    {
+      "acceptance_ref": "TASKS.tsv#S09",
+      "depends_on": [
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S08"
+      ],
+      "expected": "automatic activation gate, shadow window, fault injection, kill switch",
+      "id": "S09",
+      "input_digest": "c5bf2c5fc219779bf25a21a1f0dfcf54f4b9bd1a7408f62aeae18acc94e2a3de",
+      "lane": "activation-gate",
+      "lane_id": "activation-gate",
+      "rollback_ref": "GOAL.md#不做",
+      "task_id": "S09",
+      "write_scope": [
+        "src/courier2/activation_gate.py",
+        "tests/test_s209_gate.py",
+        "evidence/08-ACTIVATION-GATE.json",
+        "evidence/08-FAULT-INJECTION.json",
+        "evidence/08-KILL-SWITCH.json"
+      ]
+    },
+    {
+      "acceptance_ref": "TASKS.tsv#S10",
+      "depends_on": [
+        "S02",
+        "S09"
+      ],
+      "expected": "separated fake logic drill and controlled isolated real dispatch",
+      "id": "S10",
+      "input_digest": "ab9fd21053543f19900aeb3bfff9aa169deac14afae81ba526cb271bba8e8f04",
+      "lane": "real-seat-drill",
+      "lane_id": "real-seat-drill",
+      "rollback_ref": "GOAL.md#不做",
+      "task_id": "S10",
+      "write_scope": [
+        "drills/real-isolated-seat",
+        "evidence/09-REAL-SEAT-ISOLATED-DISPATCH.json",
+        "evidence/09-FAKE-SEAT-CRASH-ZERO-REDISPATCH.json"
+      ]
+    },
+    {
+      "acceptance_ref": "TASKS.tsv#S11",
+      "depends_on": [
+        "S10"
+      ],
+      "expected": "prohibited surface and adversarial negatives all rejected",
+      "id": "S11",
+      "input_digest": "ce1c82d0e606063f0cb91b90449eef67bc5f25e215a04e7ebe613adcd70a3046",
+      "lane": "adversarial",
+      "lane_id": "adversarial",
+      "rollback_ref": "GOAL.md#不做",
+      "task_id": "S11",
+      "write_scope": [
+        "tests/test_s211_adversarial.py",
+        "evidence/09-ADVERSARIAL-NEGATIVES.json"
+      ]
+    },
+    {
+      "acceptance_ref": "TASKS.tsv#S12",
+      "depends_on": [
+        "S11"
+      ],
+      "expected": "independent second-seat review blocking zero with same-model bounded marker",
+      "id": "S12",
+      "input_digest": "afa68a4f99586b4f66b0b6b43d00a19024fc9321c4a9ec60580e7824b915da9e",
+      "lane": "second-seat",
+      "lane_id": "second-seat",
+      "rollback_ref": "GOAL.md#不做",
+      "task_id": "S12",
+      "write_scope": [
+        "second-seat",
+        "evidence/09-SECOND-SEAT.json"
+      ]
+    },
+    {
+      "acceptance_ref": "TASKS.tsv#S13",
+      "depends_on": [
+        "S12"
+      ],
+      "expected": "seal readback restore, handoff, exit gate, shared receipt close, stop point",
+      "id": "S13",
+      "input_digest": "428e147a1f4f1fc26b2d6cbc4c90c1b33754c6d376d2c75f7eeb440ecaf1447f",
+      "lane": "closeout",
+      "lane_id": "closeout",
+      "rollback_ref": "GOAL.md#不做",
+      "task_id": "S13",
+      "write_scope": [
+        "seal",
+        "HANDOFF.md",
+        "FINAL-REPORT.md",
+        "EXIT-GATE.json",
+        "LOOP-LOG.md",
+        "evidence/10-SHARED-RECEIPT-CLOSING.json"
+      ]
+    }
+  ]
+}

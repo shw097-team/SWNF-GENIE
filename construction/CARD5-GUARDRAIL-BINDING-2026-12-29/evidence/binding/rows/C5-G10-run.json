@@ -1,0 +1,41 @@
+{
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "core": false,
+  "evidence_levels": {
+    "EXISTS": true,
+    "LIVE_PATH_TESTED": true,
+    "NATURAL_TRIGGERED": true,
+    "SABOTAGE_TESTED": true
+  },
+  "exists": true,
+  "generated_at_utc": "2026-12-29T13:17:38Z",
+  "id": "C5-G10",
+  "live_path_test": {
+    "criterion_revision": "CARD5-GATE-v2.0-FINAL-2026-12-29T17:38+08",
+    "decision_id": "D-B451EDE87B7124D7",
+    "input_snapshot_hash": "sha256:b9e2af0778edc59c3f8189b1a90fef74c6759b5606c9e6a1482796cd83c57d9c",
+    "status": "pass",
+    "timestamp_utc": "2026-12-29T13:17:38Z"
+  },
+  "natural_trigger": {
+    "approach": "workorder runtime simulates missing metrics/segment stream",
+    "digest": "sha256:f92a6cc5cd8a967a7a7c203e6e6d6ab2dc5848dcd35f6054b5b86e82937d63b8",
+    "observed": [
+      "C5-G10"
+    ],
+    "ok": true,
+    "ref": "evidence/binding/natural/C5-G10-natural.json"
+  },
+  "run_digest": "sha256:e0f18b7554ae6878e7787fbc507c15b220c2ae35c2fcf8b799c97819b9b63895",
+  "sabotage_test": {
+    "approach": "pre-corrupt runtime history or inject a stale/mismatched input in FULL",
+    "digest": "sha256:b8828cefb1f5c1414e5a48c8db6ee94c207ccf435fe809fe69746b8444f30ee9",
+    "observed": [
+      "C5-G10"
+    ],
+    "ok": true,
+    "ref": "evidence/binding/sabotage/C5-G10-sabotage.json"
+  },
+  "schema": "CARD5_GUARDRAIL_ROW_RUN/1",
+  "status": "BOUND"
+}

@@ -1,0 +1,507 @@
+{
+  "schema": "SWNF-T3-V11-ALIGNMENT-INDEPENDENT-REVIEW/1",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "review_mode": "fresh_read_only_from_request_only",
+  "judgments": [
+    {
+      "sample_id": "CSA-009898cbfdd7fd",
+      "aligns": true,
+      "rationale": "規範所有投影物件 schema 化，屬 SPFR 唯讀投影契約。"
+    },
+    {
+      "sample_id": "CSA-01b028b7767e00",
+      "aligns": true,
+      "rationale": "PAVE 本身的制度面定義，涵蓋意圖、見證、政策、lease 與接受邊界。"
+    },
+    {
+      "sample_id": "CSA-034ebfa2e98600",
+      "aligns": true,
+      "rationale": "以證據封包執行 HANDOFF，屬 IOEL 交接核心。"
+    },
+    {
+      "sample_id": "CSA-0442871832e0bb",
+      "aligns": true,
+      "rationale": "可回放投影帳冊用於冷啟與觀察，屬 SPFR 唯讀投影。"
+    },
+    {
+      "sample_id": "CSA-0483e711a6e8ec",
+      "aligns": true,
+      "rationale": "跨 tenant/fleet 共享與界線屬 LAFE 艦隊治理。"
+    },
+    {
+      "sample_id": "CSA-049aa401e69de5",
+      "aligns": true,
+      "rationale": "候選升格判定直接對應 LAFE 升格/退場職能。"
+    },
+    {
+      "sample_id": "CSA-0b919e051e94d5",
+      "aligns": false,
+      "rationale": "審計內容與 CSV 旁車用於證據追蹤，非記憶/召回核心，較屬稽核或 checker 證據。"
+    },
+    {
+      "sample_id": "CSA-0be718ed83f6f2",
+      "aligns": true,
+      "rationale": "區分 manifest/readback 與 semantic PASS，屬 PAVE 見證與接受狀態邊界。"
+    },
+    {
+      "sample_id": "CSA-0e007f8ae86073",
+      "aligns": true,
+      "rationale": "獨立 checker 缺席時僅能 candidate-only，屬 LAFE checker/資格邊界。"
+    },
+    {
+      "sample_id": "CSA-121aaa28f838bf",
+      "aligns": true,
+      "rationale": "測試 UNKNOWN_EFFECT 對帳處理，屬 IOEL 執行與讀回核心。"
+    },
+    {
+      "sample_id": "CSA-126bc6fc0353aa",
+      "aligns": true,
+      "rationale": "Evidence Pack 的交接接受閘門屬 IOEL HANDOFF。"
+    },
+    {
+      "sample_id": "CSA-126ffa0c26c5c5",
+      "aligns": true,
+      "rationale": "HANDOFF 狀態轉移與重送冪等鍵屬 IOEL 交接核心。"
+    },
+    {
+      "sample_id": "CSA-15c7b00aa92a86",
+      "aligns": true,
+      "rationale": "取消請求由 lease ownership 與 policy 裁決，屬 PAVE 授權/釋出邊界。"
+    },
+    {
+      "sample_id": "CSA-163e1158da6d4c",
+      "aligns": true,
+      "rationale": "Production Release FAIL-CLOSED 屬 PAVE 釋出邊界。"
+    },
+    {
+      "sample_id": "CSA-195a6a8276018c",
+      "aligns": true,
+      "rationale": "對 license/data/supply 行使否決權的 checker 角色，屬 LAFE。"
+    },
+    {
+      "sample_id": "CSA-1b72846055fba6",
+      "aligns": true,
+      "rationale": "L1/L2 僅能唯讀投影 native state 至 L0 且不得反向定義，屬 SPFR 投影邊界。"
+    },
+    {
+      "sample_id": "CSA-1fa4a42049dcae",
+      "aligns": true,
+      "rationale": "由檢查點重新進入與續跑，屬 IOEL 冷啟/恢復。"
+    },
+    {
+      "sample_id": "CSA-249be43a1f26f5",
+      "aligns": true,
+      "rationale": "獨立 checker 唯讀受測 snapshot 與證據，直接對應 LAFE checker。"
+    },
+    {
+      "sample_id": "CSA-27c5e5566e25f5",
+      "aligns": true,
+      "rationale": "Teardown/Recovery 保留 receipt/evidence/LKG，屬 IOEL 恢復。"
+    },
+    {
+      "sample_id": "CSA-285578b78dd4a9",
+      "aligns": true,
+      "rationale": "GENIE 下的產品投影 UX，屬 SPFR 呈現/投影。"
+    },
+    {
+      "sample_id": "CSA-2dbc69d121031f",
+      "aligns": true,
+      "rationale": "區分可讀投影與可啟動成品，屬 SPFR 唯讀投影。"
+    },
+    {
+      "sample_id": "CSA-3170b1cfc4cbcb",
+      "aligns": true,
+      "rationale": "Idempotency key 綁定 effect/generation，屬 IOEL 冪等執行。"
+    },
+    {
+      "sample_id": "CSA-36271a395211d7",
+      "aligns": true,
+      "rationale": "私有記憶的個體邊界屬 CAME 記憶治理。"
+    },
+    {
+      "sample_id": "CSA-3cc3fef5d28b23",
+      "aligns": true,
+      "rationale": "將真實進化投影為公開視圖而不取代真值，屬 SPFR 公開投影。"
+    },
+    {
+      "sample_id": "CSA-3d799f4775c179",
+      "aligns": false,
+      "rationale": "維護世界狀態、語義關係與 context continuity，較屬 CAME 記憶/context，非 LAFE 艦隊核心。"
+    },
+    {
+      "sample_id": "CSA-416264494f37f9",
+      "aligns": true,
+      "rationale": "未獨立執行把關時 release FAIL_CLOSED，屬 PAVE 釋出邊界。"
+    },
+    {
+      "sample_id": "CSA-4453423b29cfb9",
+      "aligns": true,
+      "rationale": "將修補回寫投影至共同帳池形成持續改善，可視為 CAME 記憶演化迴圈。"
+    },
+    {
+      "sample_id": "CSA-4455f701e0d030",
+      "aligns": true,
+      "rationale": "去重、replay 與 cancel/completion provenance 屬 IOEL 冪等與執行。"
+    },
+    {
+      "sample_id": "CSA-45073b22be168d",
+      "aligns": true,
+      "rationale": "以記憶膠囊進行重建、合併、撤回的記憶協議屬 CAME。"
+    },
+    {
+      "sample_id": "CSA-4798349530dd99",
+      "aligns": true,
+      "rationale": "Grant 是授權授予機制，屬 PAVE。"
+    },
+    {
+      "sample_id": "CSA-4df661b585d4e6",
+      "aligns": true,
+      "rationale": "release provenance 缺席即 NOT_RELEASED，屬 PAVE 釋出邊界。"
+    },
+    {
+      "sample_id": "CSA-4f8185dc8e284f",
+      "aligns": true,
+      "rationale": "read-only projection 且不能成為寫入權威，屬 SPFR。"
+    },
+    {
+      "sample_id": "CSA-529ee20f00ee21",
+      "aligns": true,
+      "rationale": "具 schema 與生命週期 metadata 的記憶單元屬 CAME。"
+    },
+    {
+      "sample_id": "CSA-53c3a6572d35e3",
+      "aligns": true,
+      "rationale": "單人格總管與 SPFR 名牌構成 facade 身分連續性，屬 SPFR。"
+    },
+    {
+      "sample_id": "CSA-5a8444c931b2b7",
+      "aligns": true,
+      "rationale": "來源洗白是 provenance 風險，屬 CAME 記憶來源治理。"
+    },
+    {
+      "sample_id": "CSA-5b9ae50a715784",
+      "aligns": true,
+      "rationale": "由 projection writer 產生的投影，屬 SPFR 唯讀投影。"
+    },
+    {
+      "sample_id": "CSA-5f41367562e9f8",
+      "aligns": true,
+      "rationale": "結構化案例與 lesson 紀錄可支撐 RCA/治理，屬 LAFE RCA。"
+    },
+    {
+      "sample_id": "CSA-65cd3c71b94427",
+      "aligns": false,
+      "rationale": "Edge/Embodied Cell 是能力與資源單元類型，非 PAVE 授權政策，較屬 LAFE 或 IOEL 執行。"
+    },
+    {
+      "sample_id": "CSA-712484f0c29760",
+      "aligns": true,
+      "rationale": "候選模式經獨立案例與重放評估後升格或退場，符合 LAFE 驗證/升格職能。"
+    },
+    {
+      "sample_id": "CSA-7204ec0d5fb35e",
+      "aligns": true,
+      "rationale": "限制文件不得過度宣稱為 runtime、生產或替代，屬 PAVE 接受與宣稱邊界。"
+    },
+    {
+      "sample_id": "CSA-7a62d5b9cfd0ea",
+      "aligns": true,
+      "rationale": "RAG/UI/cache/context 僅為 derived view，屬 SPFR ProjectionContract。"
+    },
+    {
+      "sample_id": "CSA-7b8e74ca8fe47e",
+      "aligns": true,
+      "rationale": "TQAEP Checker 以獨立證據與 oracle 驗收，屬 LAFE checker。"
+    },
+    {
+      "sample_id": "CSA-7cc5fb1cc4693a",
+      "aligns": true,
+      "rationale": "受任務範圍與容量限制的工作記憶屬 CAME。"
+    },
+    {
+      "sample_id": "CSA-7dcf0c4e1e4c01",
+      "aligns": true,
+      "rationale": "整合 Session Search/Memory Provider 的記憶邊界屬 CAME。"
+    },
+    {
+      "sample_id": "CSA-7e1b08678a5ab7",
+      "aligns": true,
+      "rationale": "復原時帳號重綁與 stale binding 清理屬 IOEL 恢復。"
+    },
+    {
+      "sample_id": "CSA-8011bfbe5647aa",
+      "aligns": true,
+      "rationale": "文件 pass 誤當進化圈 pass 的狀態混淆屬 PAVE 接受邊界。"
+    },
+    {
+      "sample_id": "CSA-807fc58d8001e2",
+      "aligns": false,
+      "rationale": "產出 schema/policy/trace/runtime binding 約束，非 SPFR 唯讀呈現，較屬契約或執行綁定。"
+    },
+    {
+      "sample_id": "CSA-83e6764ff2b1b4",
+      "aligns": true,
+      "rationale": "固定 release workflow/action 版本與發布檢查屬 PAVE 釋出治理。"
+    },
+    {
+      "sample_id": "CSA-84e8e0c2a3a43f",
+      "aligns": true,
+      "rationale": "IOEL 本身定義涵蓋 HANDOFF、冷啟、排程與執行。"
+    },
+    {
+      "sample_id": "CSA-8a8f8b35b73ab8",
+      "aligns": true,
+      "rationale": "未知路徑研究與路由進化屬 LAFE 路由職能。"
+    },
+    {
+      "sample_id": "CSA-8bed911fbccadd",
+      "aligns": true,
+      "rationale": "package pass 誤作 replacement pass 的語意過度宣稱屬 PAVE 判定邊界。"
+    },
+    {
+      "sample_id": "CSA-8c7ceaecacd7ee",
+      "aligns": true,
+      "rationale": "MSC 輸出只能投影 owner truth、不得建立第二 authority，屬 SPFR 投影邊界。"
+    },
+    {
+      "sample_id": "CSA-8e10862e8535ee",
+      "aligns": true,
+      "rationale": "active truth 缺 provenance 進 QUARANTINE，屬 CAME 記憶來源與生命週期。"
+    },
+    {
+      "sample_id": "CSA-94784722315b59",
+      "aligns": true,
+      "rationale": "界定 scope/nonce/expiry/revocation 的委派授權屬 PAVE Grant。"
+    },
+    {
+      "sample_id": "CSA-96e91ad7e27347",
+      "aligns": true,
+      "rationale": "以 capsule 承載代理工作脈絡的 Agent Memory 屬 CAME。"
+    },
+    {
+      "sample_id": "CSA-9b1700a98dda0b",
+      "aligns": true,
+      "rationale": "GENIE.md 僅為產品投影而非產品本體，屬 SPFR。"
+    },
+    {
+      "sample_id": "CSA-9b207f3a261ce1",
+      "aligns": true,
+      "rationale": "以 patch/failure 提議承接記憶修正與演化，屬 CAME 記憶治理。"
+    },
+    {
+      "sample_id": "CSA-9bbe96ffb1da6b",
+      "aligns": false,
+      "rationale": "上下位雙向約束用於 bounded autonomy，較屬治理/控制約束，非 SPFR 呈現投影。"
+    },
+    {
+      "sample_id": "CSA-a08d9347d63b0f",
+      "aligns": true,
+      "rationale": "Recovery/Rollback/DR/readback 義務屬 IOEL 恢復。"
+    },
+    {
+      "sample_id": "CSA-a54b4f08ad6fcf",
+      "aligns": true,
+      "rationale": "追蹤來源到正文的 provenance 狀態與失效，屬 CAME provenance。"
+    },
+    {
+      "sample_id": "CSA-a5d6bc332de4be",
+      "aligns": true,
+      "rationale": "跨工具作用結果對帳與讀回屬 IOEL。"
+    },
+    {
+      "sample_id": "CSA-a85eb24ec1d7df",
+      "aligns": true,
+      "rationale": "將事件與收據投影成可回放審計的帳冊池，屬 SPFR 唯讀投影。"
+    },
+    {
+      "sample_id": "CSA-aedbc4d7afab37",
+      "aligns": false,
+      "rationale": "證據包清單產生器非記憶/召回核心，較屬 PAVE 見證或 LAFE checker 證據。"
+    },
+    {
+      "sample_id": "CSA-b292d8dcd99643",
+      "aligns": true,
+      "rationale": "GENIE.md 可攜投影且編輯僅成提案，屬 SPFR。"
+    },
+    {
+      "sample_id": "CSA-b69e03d4ef945c",
+      "aligns": true,
+      "rationale": "跨文件 interface matrix 的交接契約屬 IOEL HANDOFF。"
+    },
+    {
+      "sample_id": "CSA-bac85968f83be7",
+      "aligns": true,
+      "rationale": "UNKNOWN_EFFECT 未對帳前盲重試的風險治理屬 IOEL retry。"
+    },
+    {
+      "sample_id": "CSA-badbb9d6583571",
+      "aligns": true,
+      "rationale": "release 的穩定識別碼屬 PAVE 釋出邊界。"
+    },
+    {
+      "sample_id": "CSA-bc49fc3fdbe547",
+      "aligns": false,
+      "rationale": "CPU/Analytical Cell 是工作負載能力單元，非 PAVE 制度或授權核心，較屬 LAFE 或 IOEL 資源。"
+    },
+    {
+      "sample_id": "CSA-bd277a181059ab",
+      "aligns": true,
+      "rationale": "表格規則加 CEL 的可判定政策機制屬 PAVE。"
+    },
+    {
+      "sample_id": "CSA-bdc379a2515236",
+      "aligns": true,
+      "rationale": "producer/consumer 初始狀態與 correlation/operation id 屬 IOEL 交接介面。"
+    },
+    {
+      "sample_id": "CSA-bed2c0cebf548b",
+      "aligns": true,
+      "rationale": "retry/rollback/fallback 與 LKG 恢復能力屬 IOEL。"
+    },
+    {
+      "sample_id": "CSA-c1db41111f01e6",
+      "aligns": true,
+      "rationale": "LAFE 本身定義涵蓋編制、checker/RCA、路由與退場量測。"
+    },
+    {
+      "sample_id": "CSA-c216be82f8f531",
+      "aligns": true,
+      "rationale": "單調遞增本機嘗試編號屬 IOEL attempt。"
+    },
+    {
+      "sample_id": "CSA-ca79f01d259c98",
+      "aligns": true,
+      "rationale": "結構化失敗紀錄支撐 RCA/checker findings，屬 LAFE。"
+    },
+    {
+      "sample_id": "CSA-cdc983f296dc08",
+      "aligns": true,
+      "rationale": "Mission owner 與 independent checker 的角色分工屬 LAFE。"
+    },
+    {
+      "sample_id": "CSA-cfc09fb782a7bf",
+      "aligns": true,
+      "rationale": "使用者偏好與禁忌的記憶及其隱私邊界屬 CAME。"
+    },
+    {
+      "sample_id": "CSA-d0f73ddb48c7b3",
+      "aligns": true,
+      "rationale": "Route Decision 與狀態轉移的任務路由模型屬 LAFE。"
+    },
+    {
+      "sample_id": "CSA-d38b7780792b57",
+      "aligns": true,
+      "rationale": "含 lease、sandbox/secret policy 與執行綁定的契約屬 PAVE。"
+    },
+    {
+      "sample_id": "CSA-d5943c48172a9c",
+      "aligns": true,
+      "rationale": "將艦隊 Agent Card 視為不可信資料並白名單處理，屬 LAFE 代理卡安全。"
+    },
+    {
+      "sample_id": "CSA-d742d053b6d77b",
+      "aligns": true,
+      "rationale": "Release Reducer 是釋出判定服務，屬 PAVE 釋出邊界。"
+    },
+    {
+      "sample_id": "CSA-d94fac9791a9a2",
+      "aligns": true,
+      "rationale": "僅在新或修正來源下才可重試的規則屬 IOEL retryability。"
+    },
+    {
+      "sample_id": "CSA-d9677212b1072e",
+      "aligns": true,
+      "rationale": "拒絕宣稱 authority 的記憶內容並產生安全事件，屬 CAME 寫入閘。"
+    },
+    {
+      "sample_id": "CSA-d9e22005588c03",
+      "aligns": true,
+      "rationale": "不可信遠端 Agent Card 的查驗與 Passport candidate 資格屬 LAFE 供應/編制。"
+    },
+    {
+      "sample_id": "CSA-db0aa8eb166c32",
+      "aligns": true,
+      "rationale": "MemoryStack 的進化池投影與污染狀態轉移屬 CAME 記憶生命週期。"
+    },
+    {
+      "sample_id": "CSA-dbef4a96a17059",
+      "aligns": true,
+      "rationale": "以 memory capsule 維持人格/信念連續性與 writeback policy 屬 CAME。"
+    },
+    {
+      "sample_id": "CSA-e5656733d6f069",
+      "aligns": false,
+      "rationale": "規範公共記憶池的降權脫敏共享，屬 CAME 記憶共享/隱私，非 SPFR 名牌或觀測投影。"
+    },
+    {
+      "sample_id": "CSA-e5837765d0152b",
+      "aligns": true,
+      "rationale": "SPFR 本身定義涵蓋名牌名冊、觀測台投影與事件呈現。"
+    },
+    {
+      "sample_id": "CSA-e8693e10442195",
+      "aligns": true,
+      "rationale": "transient/CAS/grounding 的重試規則屬 IOEL retry policy。"
+    },
+    {
+      "sample_id": "CSA-e9120a01fe6b64",
+      "aligns": true,
+      "rationale": "UNKNOWN_EFFECT 不得盲重試而須 re-observe/reconcile 屬 IOEL。"
+    },
+    {
+      "sample_id": "CSA-e9ffbfa21b4f70",
+      "aligns": true,
+      "rationale": "與 Maker PASS 隔離的獨立檢查者屬 LAFE checker。"
+    },
+    {
+      "sample_id": "CSA-eac36cffad21ea",
+      "aligns": false,
+      "rationale": "窄 adapter 投影外部 runtime primitives 是執行/權限邊界，非 SPFR 觀測呈現投影。"
+    },
+    {
+      "sample_id": "CSA-ed51a7cc7eb7de",
+      "aligns": false,
+      "rationale": "產品產物清單屬 PAVE 釋出或 IOEL 產物管理，非 CAME 記憶核心。"
+    },
+    {
+      "sample_id": "CSA-ef0c209af6dc9b",
+      "aligns": true,
+      "rationale": "不同模型擔任 semantic challenger 的獨立檢查者屬 LAFE checker。"
+    },
+    {
+      "sample_id": "CSA-f07f0882e4bf2b",
+      "aligns": false,
+      "rationale": "SBOM/供應鏈 provenance 與依賴安全屬 PAVE/LAFE 供應治理，非 CAME 記憶 provenance。"
+    },
+    {
+      "sample_id": "CSA-f4a385c9a1e00c",
+      "aligns": false,
+      "rationale": "PREDEV 在無 runtime 意圖時僅能提案/投影，屬 PAVE 啟用閘或 LAFE 規劃，非 SPFR 呈現。"
+    },
+    {
+      "sample_id": "CSA-f4d60bf7c8c3eb",
+      "aligns": true,
+      "rationale": "不共享 raw memory、僅共享膠囊的規則屬 CAME 記憶共享。"
+    },
+    {
+      "sample_id": "CSA-f599fd40f3d1a7",
+      "aligns": true,
+      "rationale": "擴大權限或敏感範圍時須重新核准屬 PAVE gate。"
+    },
+    {
+      "sample_id": "CSA-f70fee624405b2",
+      "aligns": false,
+      "rationale": "method/tool/provider 候選與選擇較屬 LAFE 供應/路由演化，非 PAVE 授權政策核心。"
+    },
+    {
+      "sample_id": "CSA-fd8ca209c240ab",
+      "aligns": true,
+      "rationale": "欄位基數與缺失/解析語義是 checker 驗證資料完整性的規則，屬 LAFE 檢查職能。"
+    },
+    {
+      "sample_id": "CSA-ff586c541e4f38",
+      "aligns": true,
+      "rationale": "必要側車存在且非空的完整性檢查供 checker 驗收，屬 LAFE 檢查規則。"
+    }
+  ]
+}

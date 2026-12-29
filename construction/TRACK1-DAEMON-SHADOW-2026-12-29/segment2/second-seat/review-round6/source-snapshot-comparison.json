@@ -1,0 +1,17 @@
+{
+  "added": [],
+  "after": {
+    "file_count": 753,
+    "total_bytes": 12375389
+  },
+  "before": {
+    "file_count": 753,
+    "total_bytes": 12375389
+  },
+  "changed": [],
+  "db_sha256": "3ae41a45fc3ce76f92b1c8e8145ed7ab6e39ef3471c6090594287d3cb945e597",
+  "identical": true,
+  "note": "Two transient SQLite WAL sidecars (state/journal.sqlite-wal 0 bytes, state/journal.sqlite-shm 32KiB) were materialised by a read-only mode=ro open of the WAL-mode live journal during inspection; they are excluded from REVIEW-SUBJECT and were removed after verifying the 0-byte WAL and that state/journal.sqlite bytes never changed (sha256 3ae41a45fc3ce76f92b1c8e8145ed7ab6e39ef3471c6090594287d3cb945e597 before and after). Later live-journal reads in the probe use a temp copy only.",
+  "removed": [],
+  "schema": "second-seat.review-round6.source-snapshot-comparison.v1"
+}

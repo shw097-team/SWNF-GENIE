@@ -1,0 +1,41 @@
+{
+  "account": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\CARD5-GUARDRAIL-BINDING-2026-12-29\\state\\concurrency-drill\\SHARED-RECEIPT-ACCOUNT.copy.jsonl",
+  "after_line_count": 149,
+  "already_present": false,
+  "attempt": 2,
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "event": {
+    "actor": "codex-main-card5-guardrail-binding-2026-12-29",
+    "claim_ceiling": "TEST_ENV_ONLY",
+    "entry_id": "CARD5-CONCURRENT-DRILL-03-2026-12-29",
+    "event_digest": "sha256:5ac170d12ec5d4543e1b1c3c381e8ee29f7c046bdc281adbd870ca2c791d5e6e",
+    "event_type": "CARD5_CONCURRENT_APPEND_DRILL_EVENT",
+    "host_authenticity_verified": false,
+    "payload": {
+      "claim_ceiling": "TEST_ENV_ONLY",
+      "drill": "CONCURRENT_APPEND_CARD21_PARALLEL",
+      "ticket": "CARD5-GUARDRAIL-BINDING-2026-12-29-01",
+      "worker": 3
+    },
+    "schema": "SWNF_SHARED_RECEIPT_EVENT_V1",
+    "segment_id": "CARD5-GUARDRAIL-BINDING-2026-12-29",
+    "segment_prev_digest": "sha256:20f2314a9378b4d0a0af3175292f8c75b16a3488d0457090c4630f6f7c10ef21",
+    "segment_seq": 6,
+    "ticket_id": "CARD5-GUARDRAIL-BINDING-2026-12-29-01",
+    "track": "BOARD",
+    "track_id": "card5-guardrail-binding-2026-12-29",
+    "ts_local": "2026-12-29T18:33:45+08:00",
+    "ts_utc": "2026-12-29T10:33:45Z"
+  },
+  "event_digest_valid": true,
+  "existing_bytes_unchanged": true,
+  "existing_line_count": 148,
+  "idempotent_no_write": false,
+  "mode": "file_byte_lock_read_tail_append_fsync_readback",
+  "ok": true,
+  "predecessor_chain_ok": true,
+  "prefix_len_before": 188258,
+  "prefix_sha256_before": "c6d75611802df67cd5731b42f19e7fea428168787f45d18998c02d6aabe467b6",
+  "readback_found": true,
+  "schema": "CARD5_SHARED_RECEIPT_APPEND_RESULT/1"
+}

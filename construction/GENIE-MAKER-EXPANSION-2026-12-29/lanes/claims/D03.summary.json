@@ -1,0 +1,49 @@
+{
+  "chunks": [
+    {
+      "chunk_id": "D03",
+      "start_line": 4801,
+      "end_line": 7200,
+      "lines_read": 2400,
+      "subwindows": 8,
+      "claims_count": 50,
+      "status": "DONE"
+    }
+  ],
+  "total_claims": 50,
+  "quote_validation": {
+    "checked": 50,
+    "passed": 50,
+    "failed": 0
+  },
+  "notes": "D03 覆蓋 source 討論 4801-7200（12-07 22:23 第五回合尾段＋12-07 23:19 第六回合 SWOF/SWNF 重新鑑定前半）；全段屬 Owner 2026-12-29 18:23/18:24 戰略更正之前，已逐筆以現行錨點重判法位。OVERTURNED/EXPLICIT_DISCARD 集中於：薄型產品改造（4855、6545）、MAKER 接入 Product Compiler（4864）、Hermes-first 宿主序（4969）、技能/成本預算配額語系（6093、6327）。UNDECIDED：FUO-B MAKER 工件（4877）、Hermes Curator 與 Hindsight 工具級選型（5503、5654，須與現行共識對帳）。保留現行意圖：單一入口、零裁決友善 UX、Fabric 治理、Semantic-World-native、真門／promotion 權威、世界—行動閉環、多尺度能力重用。",
+  "claim_type_counts": {
+    "POSITION": 7,
+    "REQUIREMENT": 3,
+    "CONFLICT": 5,
+    "INTENT": 3,
+    "UX": 2,
+    "TECH": 5,
+    "METRIC": 2,
+    "PAIN": 2,
+    "GOVERNANCE": 9,
+    "FUNCTION": 5,
+    "BOUNDARY": 3,
+    "WORKFLOW": 1,
+    "GOAL": 2,
+    "CAPABILITY": 1
+  },
+  "legal_position_counts": {
+    "CURRENT": 41,
+    "OVERTURNED": 6,
+    "UNDECIDED": 3
+  },
+  "gaps": [
+    "D03 區段無『CANDIDATE_ONLY』『HANDED_OFF』『腳手架過驗拆除』『真多人格』『資源配額分工』明文；最接近者為 6801 之 Candidate-only 一詞（與 TQAEP 併列）及 6093/6327 之預算/資源上限提案，未另立重複 claim。",
+    "D03 區段無 VT-11~15 或封閉生成/fuzz 相關條文；亦無 AMBP-FULL C-19 LAFE 額度帳對應文字（該矛盾見 AMBP-FULL 本體，不在本礦段）。",
+    "5848-5874 capability_slot yaml 為多行區塊，僅以 5878 一行為錨點代表，區塊內 resource_budget 衝突記於該筆 notes。",
+    "部分長表格（4967-4986、5336 表、6340-6360、6693-6717）僅取代表列為錨點，其餘列未逐列成 claim。",
+    "本段所有日期均為 2026-12-07（研究基準 2026 年 12 月 7 日）；無 12-29 18:23/18:24 後文本。",
+    "原始行 7200 止於多尺度重用表（Profile 列），該表續於 7201 之後（D 後續 lane 範圍），未越界抽取。"
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "declaration": "GENIE family L2 slice; ledger belongs to AES; gen2 is transitional residence not second truth; before S1 activation board event log is sole truth; shadow reconciles and reports disagreements only",
+  "files": [
+    {
+      "exists": true,
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\SWNF GENIE_Workspace\\gen2\\OWNERSHIP-AND-TRUTH.md",
+      "role": "ownership_and_truth",
+      "sha256": "653e77f24bf5d99422cc937cf17d626d12222da7f043671ab55f72807aa3793b"
+    },
+    {
+      "exists": true,
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\SWNF GENIE_Workspace\\gen2\\INTERFACE-MANIFEST.json",
+      "role": "interface_contract_manifest",
+      "sha256": "2a8d3bcc7d049e71c56af6c4899bcdd3cd3d898b64cf7fefc42e420cf09ccb9d"
+    },
+    {
+      "exists": true,
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\SWNF GENIE_Workspace\\gen2\\MERGE-BACK-TRIGGERS.md",
+      "role": "merge_back_triggers",
+      "sha256": "bf2f552fc95820e93f3edc1a92f2215536c0450f4b4b7547083b316370c201cc"
+    },
+    {
+      "exists": true,
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\SWNF GENIE_Workspace\\gen2\\EXIT-REPORT.md",
+      "role": "exit_report",
+      "sha256": "a651447bf777474e9baf2ff31a6252a992b0ac7e51b755698738533644bd79e2"
+    },
+    {
+      "exists": true,
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\SWNF GENIE_Workspace\\research\\2026-12-29_總管看板能力\\02_總管看板能力_AMBP_v1.0.md",
+      "role": "ambp_v1_0",
+      "sha256": "4d18c4c226172c248076cc537fe590070a12c1af4b67b0dda1f69b6216fd7bc8"
+    },
+    {
+      "exists": true,
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\SWNF GENIE_Workspace\\research\\2026-12-29_總管看板能力\\bundle\\bundle.json",
+      "role": "bundle_json",
+      "sha256": "84e03106b1bd95164cd33a894dddee5c700ffe2dca82befa1d56a279616edab9"
+    },
+    {
+      "exists": true,
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\SWNF GENIE_Workspace\\research\\2026-12-29_總管看板能力\\bundle\\dag.tsv",
+      "role": "bundle_dag",
+      "sha256": "b20aaa5811b79a22dc14b3ff020d14e1de8e92bf55c4cbcf5bc4e258c32b0bbe"
+    },
+    {
+      "exists": true,
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\SWNF GENIE_Workspace\\research\\2026-12-29_總管看板能力\\policies\\SHADOW-BOARD-1.json",
+      "role": "shadow_policy",
+      "sha256": "9299043802c3637811d462027018b72c33f53d1bbc86b17fd685625cd991fdc6"
+    },
+    {
+      "exists": true,
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\SWNF GENIE_Workspace\\research\\2026-12-29_總管看板能力\\policies\\OBSERVABILITY-1.json",
+      "role": "observability_policy",
+      "sha256": "3b8ed209784cd10b2291b67cd0a0633f893e99cf15f1418efb27d80cf8d57622"
+    },
+    {
+      "exists": true,
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\SWNF GENIE_Workspace\\research\\2026-12-29_總管看板能力\\TRACEABILITY-MATRIX.tsv",
+      "role": "traceability_matrix",
+      "sha256": "3ee04a854e586bb67074cf0595b411d0a71e1f3943dd43b187fbf5ef601f2ab2"
+    },
+    {
+      "exists": true,
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\SWNF GENIE_Workspace\\research\\2026-12-29_總管看板能力\\ACCEPTANCE-MATRIX.tsv",
+      "role": "acceptance_matrix",
+      "sha256": "c4c12da0be00dbfeb84174496c5c08ef36f51b2552cd4ec442788b45d98e62bf"
+    },
+    {
+      "exists": true,
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\SWNF GENIE_Workspace\\gen1\\HANDOFF.md",
+      "role": "gen1_handoff_readonly",
+      "sha256": "1968d81e17cef032d7f05399e00d17113002ed3f526e503401521f7f0c0e69c6"
+    },
+    {
+      "exists": true,
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\SWNF GENIE_Workspace\\gen1\\MODULE-CONTRACT.md",
+      "role": "gen1_module_contract_readonly",
+      "sha256": "7976e42748bedbaab7d6107a084ad00b05a7e9193d765f69b137824dae203ecf"
+    },
+    {
+      "exists": true,
+      "path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\SWNF GENIE_Workspace\\gen2\\policies\\domain-policy-core6-1.0.0.json",
+      "role": "local_domain_policy_pack",
+      "sha256": "285c51bde7136ae3476a5a0c6e1e21a3b130d11e9f4a8005c37e5b7888a1bcfa"
+    }
+  ],
+  "generated_at": "2026-12-29T14:05:44Z",
+  "host_authenticity_verified": false,
+  "receipt_type": "OWNERSHIP-RECONCILIATION/1",
+  "result": "PASS"
+}

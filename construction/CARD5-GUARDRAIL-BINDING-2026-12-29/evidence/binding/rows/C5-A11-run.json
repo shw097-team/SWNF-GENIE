@@ -1,0 +1,42 @@
+{
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "core": true,
+  "evidence_levels": {
+    "EXISTS": true,
+    "LIVE_PATH_TESTED": true,
+    "NATURAL_TRIGGERED": true,
+    "SABOTAGE_TESTED": true
+  },
+  "exists": true,
+  "generated_at_utc": "2026-12-29T13:17:38Z",
+  "id": "C5-A11",
+  "live_path_test": {
+    "criterion_revision": "CARD5-GATE-v2.0-FINAL-2026-12-29T17:38+08",
+    "decision_id": "D-81BFD95A8B6E2F08",
+    "input_snapshot_hash": "sha256:b9e2af0778edc59c3f8189b1a90fef74c6759b5606c9e6a1482796cd83c57d9c",
+    "status": "pass",
+    "timestamp_utc": "2026-12-29T13:17:38Z"
+  },
+  "natural_trigger": {
+    "approach": "actually kill drill heartbeat process; grace expires",
+    "digest": "sha256:a62c305cf5f687e5308ce78f0107ec9c9fe71ed1d29bc9de060a2c279d095bea",
+    "observed": {
+      "a11_status": "fail",
+      "eligible_now": false,
+      "g09_status": "fail",
+      "mode_after": "CANARY"
+    },
+    "ok": true,
+    "ref": "evidence/binding/natural/C5-A11-natural.json"
+  },
+  "run_digest": "sha256:bdc1f9dd1c23ae414a8545a2dcbd724f2de7019c6c3fa1394dc8f6eaeaf6e9c3",
+  "sabotage_test": {
+    "approach": "mutate a passing synthetic input so the guardrail must reject",
+    "digest": "sha256:e8b9326155f467c1647fb16204c797a032c611b4d554be3b90f0789299988906",
+    "observed": "fail",
+    "ok": true,
+    "ref": "evidence/binding/sabotage/C5-A11-sabotage.json"
+  },
+  "schema": "CARD5_GUARDRAIL_ROW_RUN/1",
+  "status": "BOUND"
+}

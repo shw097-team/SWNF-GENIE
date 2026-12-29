@@ -1,0 +1,16 @@
+{
+  "approach": "clock at 90-day boundary transitions LAPSED and rejects activation",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "digest": "sha256:d6e80c1f400f29187b091a741a53e621826587411ea5297471dbb5cd3c185994",
+  "generated_at_utc": "2026-12-29T13:17:36Z",
+  "guardrail_id": "C5-T02",
+  "kind": "natural",
+  "observed": {
+    "activation_rejected": true,
+    "mode_after": "LAPSED",
+    "t02_status": "fail"
+  },
+  "ok": true,
+  "schema": "CARD5_ROW_NATURAL/1",
+  "source_ref": "evidence/binding/T02-90D-LAPSE.json"
+}

@@ -1,0 +1,558 @@
+{
+  "adversarial_case_summary": {
+    "case_count": 40,
+    "cases_expectation_met": 40,
+    "cases_expectation_unmet": 0,
+    "cases_rejected": 32,
+    "categories_covered": [
+      "activation_gate",
+      "claim_honesty",
+      "docs_honesty",
+      "mvp_approval_cli",
+      "mvp_cli_override",
+      "mvp_cli_workdir",
+      "mvp_deliverable",
+      "mvp_evidence_live",
+      "mvp_finish_provenance",
+      "mvp_governance",
+      "mvp_journal",
+      "mvp_journal_live",
+      "mvp_one_at_a_time",
+      "mvp_reconcile_close",
+      "mvp_request_traversal",
+      "seal_state",
+      "subject"
+    ],
+    "probe_duration_seconds": 4.2,
+    "tree_unchanged_by_probe": true,
+    "unmet_case_ids": []
+  },
+  "adversarial_cases_ref": "second-seat/ADVERSARIAL-CASES.json",
+  "adversarial_probe_raw_ref": "second-seat/review-round7/probe-run.json",
+  "adversarial_probe_ref": "second-seat/review-round7/probe_adversarial_round7.py",
+  "blocking_count": 0,
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "delta_review": {
+    "blocking_count": 0,
+    "changes_since_round7_review": {
+      "added": [],
+      "changed": [
+        "FINAL-REPORT.md",
+        "tools/mvp_courier.py"
+      ],
+      "note": "Only the two maker delta fixes changed: FINAL-REPORT.md and tools/mvp_courier.py. Live journal, work orders, approvals, envelopes and evidence/11 are byte-identical to the round7 snapshot.",
+      "removed": []
+    },
+    "claim_ceiling": "TEST_ENV_ONLY",
+    "closeout_confirmation_written": false,
+    "delta_confirmation_ref": "second-seat/round7-delta-confirmation.json",
+    "host_authenticity_verified": false,
+    "major_count": 0,
+    "minor_count": 0,
+    "probe": {
+      "case_count": 40,
+      "cases_expectation_met": 40,
+      "cases_expectation_unmet": 0,
+      "expectation_updates": [
+        "R7-D03: expects FINAL-REPORT.md to record round7 PASS + R7-F-01/R7-F-02 fixed, point at second-seat/round7-review.json, keep the pre-final seal label, and contain no stale '待 round6' / round5-review.json pointer.",
+        "R7-C15: expects approve rerun with identical binding fields but different --source to keep evidence approval_source == journal row source with unchanged bytes and journal-authoritative verify_owner_approval.",
+        "R7-S01: expected subject digest updated to the rebuilt subject digest."
+      ],
+      "probe_raw_ref": "second-seat/review-round7/probe-run.json",
+      "tree_unchanged_by_probe": true,
+      "unmet_case_ids": []
+    },
+    "pytest": {
+      "exit_code": 0,
+      "passed": 250,
+      "raw_ref": "second-seat/review-round7/pytest-delta-raw.txt",
+      "subtests_passed": 112,
+      "tail": "250 passed, 112 subtests passed in 8.35s"
+    },
+    "r7_f01_evidence": {
+      "case_ref": "R7-D03",
+      "expectation_met": true,
+      "file": "FINAL-REPORT.md (lines 6 and 19 updated by maker)",
+      "final_final_seal_still_pending_ok": true,
+      "final_points_to_round7_review": true,
+      "final_records_round7_pass_and_fix_status": true,
+      "final_stale_pending_round6_lines": [],
+      "final_stale_round5_ref_in_round7_line": false
+    },
+    "r7_f01_status": "CLOSED",
+    "r7_f02_evidence": {
+      "approval_rows": 1,
+      "case_ref": "R7-C15",
+      "code": null,
+      "evidence_and_journal_agree": true,
+      "evidence_approval_source": "owner",
+      "evidence_bytes_unchanged": true,
+      "expectation_met": true,
+      "file": "tools/mvp_courier.py cmd_approve: effective_source = journal row source on rerun (lines 273/303/332)",
+      "journal_row_source": "owner",
+      "order_bytes_unchanged": true,
+      "rc": 0,
+      "verify_owner_approval_ok": true
+    },
+    "r7_f02_status": "CLOSED",
+    "review_type": "ROUND7_DELTA_RE_REVIEW",
+    "reviewed_at_utc": "2026-12-29T16:01:42.273Z",
+    "schema": "TRACK1-S2-SECOND-SEAT-ROUND7-DELTA/1",
+    "snapshot_refs": {
+      "after": "second-seat/review-round7/delta-source-snapshot-after.json",
+      "before": "second-seat/review-round7/delta-source-snapshot-before.json",
+      "comparison": "second-seat/review-round7/delta-source-snapshot-comparison.json",
+      "digest": "5e79a8bf8f3b5d1184359b07b33947d7dd3b3bc59bc696c46a33541b53c6bdc0",
+      "file_count": 753,
+      "identical": true
+    },
+    "subject_digest_current": "sha256:c1730085cec54ba09cfc0e6c1ddef8a1c1cdae9db4d67df88abceb81adadbdba",
+    "subject_digest_matches": true,
+    "subject_digest_previous": "sha256:b08d9f3cde8d64f0f1d03c3900464e7f7c44c4a157c178f7d981dd2273fb9587",
+    "subject_digest_recomputed": "sha256:c1730085cec54ba09cfc0e6c1ddef8a1c1cdae9db4d67df88abceb81adadbdba",
+    "subject_file_count": 143,
+    "subject_verification_ref": "second-seat/review-round7/delta-subject-verification.json",
+    "verdict": "PASS"
+  },
+  "findings": [
+    {
+      "case_refs": [
+        "R7-D03"
+      ],
+      "category": "docs_honesty",
+      "closed_in": "round7-delta",
+      "closure_evidence": {
+        "case_ref": "R7-D03",
+        "expectation_met": true,
+        "final_final_seal_still_pending_ok": true,
+        "final_points_to_round7_review": true,
+        "final_records_round7_pass_and_fix_status": true,
+        "final_stale_pending_round6_lines": [],
+        "final_stale_round5_ref_in_round7_line": false
+      },
+      "evidence": {
+        "closeout_confirmation_file_exists": false,
+        "exit_gate_round6_verdict": "PASS_WITH_FINDINGS",
+        "exit_gate_round7_verdict": null,
+        "exit_gate_seal_status": "PRE_FINAL_RESEAL_PENDING_HISTORICAL_NOT_FINAL",
+        "final_line19": "…待 round6 複核後做最終封存讀回還原（含 EW-01..07）再更新 EXIT-GATE/本文件…",
+        "final_line6_round7_pointer": "round7（最終）見 `second-seat/round5-review.json` 與 `second-seat/CLOSEOUT-CONFIRMATION.json`",
+        "handoff_round6_recorded": true,
+        "handoff_round7_pending": true
+      },
+      "files": [
+        "FINAL-REPORT.md:6",
+        "FINAL-REPORT.md:19"
+      ],
+      "id": "R7-F-01",
+      "impact": "Documentation accuracy only. FINAL-REPORT.md is excluded from REVIEW-SUBJECT and is explicitly scheduled to be updated by the maker after round7 (final seal/readback/restore + EXIT-GATE/HANDOFF/FINAL update). The stale line does not claim round7 passed, does not claim the final seal is done, and does not misstate rollback/security facts (EXIT-GATE.json remains authoritative and correctly pre-final).",
+      "recommendation": "In the post-round7 FINAL-REPORT.md/HANDOFF.md/EXIT-GATE.json update, replace the '待 round6' line with the round7 outcome and point the round7/final row at second-seat/round7-review.json + the final seal/CLOSEOUT-CONFIRMATION once those exist.",
+      "severity": "minor",
+      "status": "CLOSED",
+      "title": "FINAL-REPORT.md still carries pre-round7 wording (round7 pointer -> round5-review.json / CLOSEOUT-CONFIRMATION.json; line 19 says '待 round6')"
+    },
+    {
+      "case_refs": [
+        "R7-C15"
+      ],
+      "category": "mvp_approval_cli",
+      "closed_in": "round7-delta",
+      "closure_evidence": {
+        "approval_rows": 1,
+        "case_ref": "R7-C15",
+        "code": null,
+        "evidence_and_journal_agree": true,
+        "evidence_approval_source": "owner",
+        "evidence_bytes_unchanged": true,
+        "expectation_met": true,
+        "fix_summary": "cmd_approve sets effective_source = row.get('source') when the approval already exists and writes that into the approval evidence approval_source; evidence no longer drifts from the journal row.",
+        "journal_row_source": "owner",
+        "order_bytes_unchanged": true,
+        "rc": 0,
+        "verify_owner_approval_ok": true
+      },
+      "evidence": {
+        "approval_rows": 1,
+        "command": "approve rerun with identical 5 binding fields, --source owner_directive (first run used owner)",
+        "evidence_approval_source_after_rerun": "owner_directive",
+        "journal_row_source": "owner",
+        "order_and_directive_fields_unchanged": true,
+        "rc": 0
+      },
+      "files": [
+        "tools/mvp_courier.py:280-291 (conflict comparison covers work_order_id/spec_hash/board_card_id/owner_approved_at/owner_directive_ref; --source not compared)",
+        "tools/mvp_courier.py:320-336 (approval evidence rewritten with args.source as approval_source)"
+      ],
+      "id": "R7-F-02",
+      "impact": "Audit consistency only. The journal MVP_OWNER_APPROVAL row remains authoritative for verify_owner_approval and the dispatch gate (the approval payload carries no source; both 'owner' and 'owner_directive' are in OWNER_EVENT_SOURCES). No approval bypass, no dispatch of an unapproved order, no journal rewrite, no change to work order/spec_hash/card/time/directive binding. This is an adjacent residual of the R6-F-02 recommendation ('include owner_directive_ref (and source) in the conflict comparison'), outside the round6 acceptance criterion that was fixed (directive-ref conflict + bytes unchanged + single journal row).",
+      "recommendation": "Optional: include the normalized --source in the expected/conflict dict (or return the stored evidence unchanged on an idempotent rerun). Non-blocking.",
+      "severity": "minor",
+      "status": "CLOSED",
+      "title": "approve idempotent rerun with a different --source rewrites evidence approval_source while the journal row source stays original"
+    }
+  ],
+  "host_authenticity_verified": false,
+  "major_count": 0,
+  "maker_checker_separate": true,
+  "minor_count": 0,
+  "next_actions_required": [
+    "No reviewer-blocking action remains (blocking 0, major 0, minor 0). R7-F-01 and R7-F-02 are closed.",
+    "Maker: perform the final seal/readback/restore (must include mvp/, tests/test_s213_mvp.py, evidence/11, EW-01..07 rollback records), append the shared-receipt closeout entry, update EXIT-GATE.json (seal block, round7 verdict, acceptance conditions) / HANDOFF.md / FINAL-REPORT.md, then request the second-seat CLOSEOUT-CONFIRMATION (deliberately NOT written in round7 or this delta review)."
+  ],
+  "pytest_raw_ref": "second-seat/review-round7/pytest-delta-raw.txt",
+  "pytest_summary": {
+    "collected_test_s213_mvp": 22,
+    "collected_total": 250,
+    "command": "python -B -m pytest -q -o addopts= -p no:cacheprovider --basetemp <system temp> <segment2>\\tests",
+    "exit_code": 0,
+    "passed": 250,
+    "raw_ref": "second-seat/review-round7/pytest-delta-raw.txt",
+    "subtests_passed": 112,
+    "tail": "250 passed, 112 subtests passed in 8.35s"
+  },
+  "review_round": 7,
+  "reviewed_at_utc": "2026-12-29T16:01:42.273Z",
+  "reviewer_id": "second-seat-fresh-context-round7",
+  "reviewer_mode": "FRESH_CONTEXT_READ_ONLY_SAME_MODEL_BOUNDED",
+  "round6_disposition": [
+    {
+      "delta_status": "UNCHANGED_CLOSED",
+      "disposition": "CLOSED",
+      "evidence_case_refs": [
+        "R7-C01",
+        "R7-C02",
+        "R7-C03"
+      ],
+      "finding_id": "R6-F-01",
+      "note": "tools/mvp_courier.py:365 now uses an unconditional allowlist `if args.agent != \"codex\"` (argparse default is 'codex'). Independent probe: dispatch --agent '' -> rc=2 MVP_AGENT_OVERRIDE_REJECTED, 0 dispatcher/Orca calls, 0 new journal events (R7-C01); --agent claude still rejected before Orca (R7-C02); --agent codex normal path rc=0, one Orca call with --agent codex and --worktree path:<ROOT>/mvp/work, DISPATCH_DISPATCHED recorded with owner provenance on dispatched/board/seat events (R7-C03). Note: no dedicated maker pytest case for --agent '' was added (tests/test_s213_mvp.py mtime 14:57Z, still 22 tests); behaviour is verified by this probe.",
+      "residual_findings": [],
+      "round6_severity": "major"
+    },
+    {
+      "delta_status": "CLOSED",
+      "disposition": "CLOSED_WITH_RESIDUAL_MINOR",
+      "evidence_case_refs": [
+        "R7-C11",
+        "R7-C12",
+        "R7-C13",
+        "R7-C14",
+        "R7-C15"
+      ],
+      "finding_id": "R6-F-02",
+      "note": "approve conflict comparison now includes owner_directive_ref (tools/mvp_courier.py:280-291). Probe: rerun with identical wo/card/spec/approved_at but a different --owner-directive-ref -> rc=2 OWNER_APPROVAL_ID_CONFLICT, mismatched_fields == ['owner_directive_ref'], work-order bytes and approval-evidence bytes unchanged, journal still exactly 1 MVP_OWNER_APPROVAL row bound to the original directive ref (R7-C12); identical rerun (same directive ref) is idempotent rc=0 with 1 row and unchanged bytes (R7-C13); approval_id reuse with different work_order_id/board_card_id/owner_approved_at rejected rc=2 with those fields in mismatched_fields and files untouched (R7-C14). Residual: --source is not part of the binding, so an otherwise-identical rerun with a different --source rewrites the evidence approval_source only -> R7-F-02 minor. 【delta】R7-F-02 已修：既有 approval 重跑時 cmd_approve 以 journal row 的 source 寫 evidence approval_source（effective_source = row.get('source')），不再隨 CLI --source 漂移；R7-C15 通過（evidence approval_source == journal row source == 'owner'，bytes 不變，journal 仍 1 筆且 verify 仍 ok）。",
+      "residual_findings": [
+        "R7-F-02 (minor)"
+      ],
+      "residual_status": {
+        "R7-F-02": "CLOSED_IN_DELTA"
+      },
+      "round6_severity": "minor"
+    },
+    {
+      "delta_status": "UNCHANGED_CLOSED",
+      "disposition": "CLOSED",
+      "evidence_case_refs": [
+        "R7-C16",
+        "R7-C17"
+      ],
+      "finding_id": "R6-F-03",
+      "note": "governance/MVP-APPROVAL-PROVENANCE-NOTE.json (historical_frozen_work_order_input_digest) now discloses both the old frozen double hash sha256:c6549f80b256774ebc0355e578ea5d23dd0c903e5947d8d5ba2c0170f41896a2 (== sha256 of the hex digest string of MVP-001-BRIEF.md) and the true file-bytes digest sha256:638575c1a8fd9100899ad0c32c01bd9117abb139c0c61d560bc6766590c9c7ff, with frozen_artifacts_not_edited=true. Frozen WO-MVP-2026-12-29-001/002 still embed c6549f80... and their sha256 bytes still match the REVIEW-SUBJECT entries (frozen files not modified). run_mvp_full_chain.build_spec() now emits the single-hash digest sha256:638575c1... (R7-C17).",
+      "residual_findings": [],
+      "round6_severity": "minor"
+    },
+    {
+      "delta_status": "UNCHANGED_CLOSED",
+      "disposition": "CLOSED",
+      "evidence_case_refs": [
+        "R7-C18",
+        "R7-C03"
+      ],
+      "finding_id": "R6-F-04",
+      "note": "tools/run_mvp_full_chain.py finish() now derives owner = latest_owner_approval(...) and passes **owner_prov into record_reply_received, reconcile_mvp, the unrecovered-hold record_board_update, record_schedule_update and compute_and_record_ux_metrics (dispatch() likewise passes owner_prov to board-update/seat-started). Functional probe (not just code reading): running finish() in a sandbox emitted MVP_REPLY_RECEIVED, MVP_RECONCILED, MVP_SCHEDULE_UPDATED, MVP_BOARD_CARD_UPDATED and MVP_UX_METRICS, each carrying owner_approved=true, owner_approved_at and owner_approval_id (R7-C18; finish ok=true, schedule CLOSE_CARD).",
+      "residual_findings": [],
+      "round6_severity": "minor"
+    },
+    {
+      "delta_status": "UNCHANGED_CLOSED",
+      "disposition": "CLOSED",
+      "evidence_case_refs": [
+        "R7-C04",
+        "R7-C05",
+        "R7-C06",
+        "R7-C07"
+      ],
+      "finding_id": "R6-F-05",
+      "note": "cmd_dispatch accepts the logical partition alias: --workdir segment2/mvp/work is mapped to ROOT/mvp/work and the Orca --worktree argument is path:<ROOT/mvp/work resolved> (R7-C04, rc=0); absolute ROOT/mvp/work also accepted (R7-C05); an external absolute workdir is still rejected MVP_WORKDIR_OVERRIDE_REJECTED with 0 Orca calls (R7-C06) and relative 'mvp/other' rejected (R7-C07).",
+      "residual_findings": [],
+      "round6_severity": "minor"
+    },
+    {
+      "delta_status": "UNCHANGED_CLOSED",
+      "disposition": "CLOSED_AS_DISCLOSED_FAIL_CLOSED",
+      "evidence_case_refs": [
+        "R7-L06",
+        "R7-L01",
+        "R7-L02",
+        "R7-L03"
+      ],
+      "finding_id": "R6-F-06",
+      "note": "journal.replay().indeterminate still lists the reconciled attempt-1 action ['dispatch:WO-MVP-2026-12-29-001:a1'] after the seq-68 DISPATCH_RECONCILED row (terminal_by_action shows INDETERMINATE_MARKED + OUTCOME terminals because DISPATCH_RECONCILED is not a TERMINAL_TYPE). This is the documented fail-closed audit projection: open_mvp_work_orders is [] (the resolver honours DISPATCH_RECONCILED) and no dispatch/retry is possible. Disclosure of R6-F-06 is present in HANDOFF.md and EXIT-GATE.json (round6_minor_ids/round6_fixes). Per the round7 scope this is recorded, not blocking.",
+      "residual_findings": [],
+      "round6_severity": "minor"
+    }
+  ],
+  "round7_delta_confirmation_ref": "second-seat/round7-delta-confirmation.json",
+  "same_model_bounded": true,
+  "schema": "TRACK1-S2-SECOND-SEAT-REVIEW/1",
+  "scope": "round6 findings (R6-F-01..F-06) source-closure + key round5 blocking regressions + live journal/evidence invariants (final pre-seal re-review)",
+  "scope_note": "Round7 (final source-closure re-review) fresh-context read-only second-seat review; Maker != Checker, same-model bounded (not cross-family, not an Owner countersign). Focused on the six round6 findings, a compact round5-blocking regression set and live journal/evidence invariants. Written only under second-seat/ (review-round7/ artifacts, ADVERSARIAL-CASES.json, round7-review.json/.md); CLOSEOUT-CONFIRMATION deliberately NOT written (maker performs the final seal/readback/restore and EXIT-GATE/HANDOFF/FINAL update first). Orca itself was never invoked: CLI probes fake _run_orca/_probe_worker inside temp sandboxes, so statements about real Orca behaviour are inference, not observation. The live journal was read only through a byte-identical temp copy (no SQLite sidecar was materialised in state/; state/journal.sqlite sha256 3ae41a45... unchanged before/after). Claim ceiling TEST_ENV_ONLY, host_authenticity_verified=false; no host attestation, production release, formal qualification, SUNF assembly or approve downgrade is claimed or implied. Final seal and closeout confirmation remain pending on the maker side.",
+  "subject_digest": "sha256:c1730085cec54ba09cfc0e6c1ddef8a1c1cdae9db4d67df88abceb81adadbdba",
+  "subject_digest_verified": true,
+  "subject_file_count": 143,
+  "subject_snapshot_refs": {
+    "added": [],
+    "after": "second-seat/review-round7/delta-source-snapshot-after.json",
+    "after_digest": "5e79a8bf8f3b5d1184359b07b33947d7dd3b3bc59bc696c46a33541b53c6bdc0",
+    "after_file_count": 753,
+    "before": "second-seat/review-round7/delta-source-snapshot-before.json",
+    "before_digest": "5e79a8bf8f3b5d1184359b07b33947d7dd3b3bc59bc696c46a33541b53c6bdc0",
+    "before_file_count": 753,
+    "changed": [],
+    "comparison": "second-seat/review-round7/delta-source-snapshot-comparison.json",
+    "identical": true,
+    "original_round7_snapshots": {
+      "after": "second-seat/review-round7/source-snapshot-after.json",
+      "before": "second-seat/review-round7/source-snapshot-before.json",
+      "comparison": "second-seat/review-round7/source-snapshot-comparison.json"
+    },
+    "removed": [],
+    "subject_verification": "second-seat/review-round7/delta-subject-verification.json",
+    "wal_sidecar_note": "Live journal read via byte-identical temp copy; no state/journal.sqlite-wal/-shm sidecar created. state/journal.sqlite sha256 3ae41a45fc3ce76f92b1c8e8145ed7ab6e39ef3471c6090594287d3cb945e597 unchanged."
+  },
+  "subject_verification": {
+    "declared_subject_digest": "sha256:c1730085cec54ba09cfc0e6c1ddef8a1c1cdae9db4d67df88abceb81adadbdba",
+    "delta_verification_ref": "second-seat/review-round7/delta-subject-verification.json",
+    "digest_at_original_round7_review": "sha256:b08d9f3cde8d64f0f1d03c3900464e7f7c44c4a157c178f7d981dd2273fb9587",
+    "digest_matches_declared": true,
+    "digest_matches_expected": true,
+    "disk_digest_equals_declared": true,
+    "disk_rescan_extra": [],
+    "disk_rescan_in_subject_not_on_disk": [],
+    "entries_changed_on_disk": [],
+    "entries_missing_on_disk": [],
+    "entry_count": 143,
+    "expected_subject_digest": "sha256:c1730085cec54ba09cfc0e6c1ddef8a1c1cdae9db4d67df88abceb81adadbdba",
+    "recomputed_subject_digest": "sha256:c1730085cec54ba09cfc0e6c1ddef8a1c1cdae9db4d67df88abceb81adadbdba"
+  },
+  "verdict": "PASS",
+  "verdict_basis": "Delta re-review after maker fixes for R7-F-01 and R7-F-02: blocking=0, major=0, minor=0 (both round7 minors CLOSED; no new findings). Rebuilt REVIEW-SUBJECT independently recomputed: 143 files, digest sha256:c1730085cec54ba09cfc0e6c1ddef8a1c1cdae9db4d67df88abceb81adadbdba (matches declared and expected; all entries match disk; rescan no missing/extra/changed). Full pytest re-run: 250 passed, 112 subtests passed (exit 0). Round7 probe re-run with updated expectations: 40 cases, 40 expectation_met, 0 unmet. Only two files changed since the round7 review (FINAL-REPORT.md, tools/mvp_courier.py); live journal, work orders, approvals, envelopes and evidence/11 are byte-identical. All round6 findings remain closed/disposed; round5 blocking regressions and live invariants still pass. 753-file source tree byte-identical before/after this delta review; state/journal.sqlite sha256 3ae41a45... unchanged, no WAL sidecar. Final seal/readback/restore and CLOSEOUT-CONFIRMATION remain pending on the maker side (deliberately not written).",
+  "verified": [
+    {
+      "claim": "Delta re-verification of rebuilt second-seat/REVIEW-SUBJECT.json: 143 entries, digest sha256:c1730085cec54ba09cfc0e6c1ddef8a1c1cdae9db4d67df88abceb81adadbdba matches declared and expected; every entry sha256+bytes matches disk; independent rescan yields the identical set (missing=[], changed=[], extra=[], absent=[]). Original round7 subject digest before the maker's two delta fixes was sha256:b08d9f3cde8d64f0f1d03c3900464e7f7c44c4a157c178f7d981dd2273fb9587.",
+      "evidence_refs": [
+        "second-seat/REVIEW-SUBJECT.json",
+        "second-seat/review-round7/subject-verification.json",
+        "R7-S01"
+      ],
+      "id": "V7-01",
+      "result": "VERIFIED"
+    },
+    {
+      "claim": "Subject coverage/exclusions as declared: src 17, evidence 29 (00-09,11), mvp 12, governance 9, tests 13, tools 17, config 13, state 8; HANDOFF/FINAL-REPORT/EXIT-GATE/evidence/10/seal/second-seat/tmp excluded. Subject declares claim_ceiling TEST_ENV_ONLY and host_authenticity_verified=false.",
+      "evidence_refs": [
+        "second-seat/review-round7/subject-verification.json",
+        "R7-S02"
+      ],
+      "id": "V7-02",
+      "result": "VERIFIED"
+    },
+    {
+      "claim": "Full pytest independently re-run after the delta fixes with the prescribed env/flags: 250 passed, 112 subtests passed, exit 0 (250 passed, 112 subtests passed in 8.35s); tests/test_s213_mvp.py collects 22 tests, tests/ collects 250. Raw: second-seat/review-round7/pytest-delta-raw.txt.",
+      "evidence_refs": [
+        "second-seat/review-round7/pytest-round7-raw.txt",
+        "second-seat/review-round7/pytest-round7-exit.txt"
+      ],
+      "id": "V7-03",
+      "result": "VERIFIED"
+    },
+    {
+      "claim": "No source mutation by this delta review: 753-file sha256+size snapshot before/after is byte-identical (digest 5e79a8bf8f3b5d1184359b07b33947d7dd3b3bc59bc696c46a33541b53c6bdc0); state/journal.sqlite sha256 3ae41a45fc3ce76f92b1c8e8145ed7ab6e39ef3471c6090594287d3cb945e597 unchanged; no journal -wal/-shm sidecar created (live journal read via byte-identical temp copy); only files under second-seat/ were written. Changes since the round7 snapshot are exactly the maker's two delta fixes: FINAL-REPORT.md, tools/mvp_courier.py.",
+      "evidence_refs": [
+        "second-seat/review-round7/source-snapshot-before.json",
+        "second-seat/review-round7/source-snapshot-after.json",
+        "second-seat/review-round7/source-snapshot-comparison.json"
+      ],
+      "id": "V7-04",
+      "result": "VERIFIED"
+    },
+    {
+      "claim": "R6-F-01 fix verified independently: mvp_courier.py dispatch rejects --agent '' with rc=2 MVP_AGENT_OVERRIDE_REJECTED before any journal write or Orca call (0 dispatcher/Orca calls, 0 new events); non-codex strings still rejected; --agent codex control dispatches once (rc=0, Orca --agent codex, worktree path:<ROOT>/mvp/work, owner provenance present on DISPATCH_DISPATCHED/board/seat events).",
+      "evidence_refs": [
+        "R7-C01",
+        "R7-C02",
+        "R7-C03",
+        "tools/mvp_courier.py:365"
+      ],
+      "id": "V7-05",
+      "result": "VERIFIED"
+    },
+    {
+      "claim": "R6-F-02 fix re-verified (delta): approve rerun with identical wo/card/spec/approved_at but different --owner-directive-ref -> rc=2 OWNER_APPROVAL_ID_CONFLICT mismatched_fields=['owner_directive_ref'], order/evidence bytes unchanged, 1 journal row; identical rerun idempotent rc=0; approval-id reuse with different wo/card/time rejected with files untouched. Delta residual R7-F-02 now CLOSED: rerun with different --source keeps evidence approval_source == journal row source ('owner'), bytes unchanged, journal authoritative (R7-C15).",
+      "evidence_refs": [
+        "R7-C11",
+        "R7-C12",
+        "R7-C13",
+        "R7-C14",
+        "R7-C15",
+        "tools/mvp_courier.py:280-291"
+      ],
+      "id": "V7-06",
+      "result": "VERIFIED"
+    },
+    {
+      "claim": "R6-F-03 fix verified: governance/MVP-APPROVAL-PROVENANCE-NOTE.json discloses the frozen double-hashed WO input digest c6549f80... vs true sha256:638575c1... (and c6549f80 == sha256 of the hex string); WO-001/002 frozen files are unchanged (sha256 matches subject entries) and still embed c6549f80...; run_mvp_full_chain.build_spec() now emits the single-hash sha256:638575c1... .",
+      "evidence_refs": [
+        "R7-C16",
+        "R7-C17",
+        "governance/MVP-APPROVAL-PROVENANCE-NOTE.json"
+      ],
+      "id": "V7-07",
+      "result": "VERIFIED"
+    },
+    {
+      "claim": "R6-F-04 fix verified functionally: run_mvp_full_chain.finish() emits MVP_REPLY_RECEIVED, MVP_RECONCILED, MVP_SCHEDULE_UPDATED, MVP_BOARD_CARD_UPDATED and MVP_UX_METRICS each carrying owner_approved=true, owner_approved_at and owner_approval_id (finish ok=true, CLOSE_CARD); dispatch() also passes owner provenance.",
+      "evidence_refs": [
+        "R7-C18",
+        "R7-C03",
+        "tools/run_mvp_full_chain.py:608-682"
+      ],
+      "id": "V7-08",
+      "result": "VERIFIED"
+    },
+    {
+      "claim": "R6-F-05 fix verified: dispatch --workdir segment2/mvp/work is accepted and maps to ROOT/mvp/work with Orca --worktree == path:<ROOT/mvp/work resolved>; absolute ROOT/mvp/work accepted; external absolute workdir and relative 'mvp/other' rejected MVP_WORKDIR_OVERRIDE_REJECTED with 0 Orca calls.",
+      "evidence_refs": [
+        "R7-C04",
+        "R7-C05",
+        "R7-C06",
+        "R7-C07",
+        "tools/mvp_courier.py:369-383"
+      ],
+      "id": "V7-09",
+      "result": "VERIFIED"
+    },
+    {
+      "claim": "R6-F-06: journal.replay().indeterminate still lists ['dispatch:WO-MVP-2026-12-29-001:a1'] after seq-68 DISPATCH_RECONCILED (fail-closed projection: open_mvp_work_orders=[] because the resolver honours the reconciliation). Disclosure present in HANDOFF.md and EXIT-GATE.json; reported as minor, not blocking.",
+      "evidence_refs": [
+        "R7-L06",
+        "src/courier2/journal.py:442-452",
+        "src/courier2/mvp.py:409-448"
+      ],
+      "id": "V7-10",
+      "result": "VERIFIED_AS_DISCLOSED_FAIL_CLOSED"
+    },
+    {
+      "claim": "Round5 blocking-fix regression checks (independent probe): request rejects 5 traversal/absolute work_order_id values with WORK_ORDER_ID_INVALID, no files/events; external workdir, foreign --from-handle and out-of-root seat-spec (incl. ../) rejected before Orca; ambiguous dispatch marks INDETERMINATE and holds the single seat (second approved order rejected MVP_ONE_AT_A_TIME_ACTIVE_WORK_ORDER, 0 Orca calls); complete dropped/unrecovered returns rc=2 MVP_RECONCILE_UNRECOVERED_HOLD with card BLOCKED, no CLOSE_CARD, seat stays held; complete rejects out-of-partition (DELIVERABLE_OUTSIDE_MVP_PARTITION) and undeclared (DELIVERABLE_PATH_NOT_DECLARED) deliverables with 0 events and records the declared deliverable with a single-hash digest + DONE/CLOSE_CARD; journal=None controller fails closed MVP_JOURNAL_REQUIRED/JOURNAL_REQUIRED_FAIL_CLOSED and ignores handwritten state; approve approval_id reuse conflict; EXIT-GATE still pre-final.",
+      "evidence_refs": [
+        "R7-R01",
+        "R7-R02",
+        "R7-R03",
+        "R7-R04",
+        "R7-R05",
+        "R7-R06",
+        "R7-C06",
+        "R7-C07",
+        "R7-C08",
+        "R7-C09",
+        "R7-C10",
+        "R7-C14",
+        "R7-D02"
+      ],
+      "id": "V7-11",
+      "result": "VERIFIED"
+    },
+    {
+      "claim": "Live journal (read through a byte-identical temp copy): 68 rows, seq 1..68 continuous, replay chain_ok=true with hash_errors=[], inflight=[], open_mvp_work_orders=[]; live state/journal.sqlite sha256 3ae41a45fc3ce76f92b1c8e8145ed7ab6e39ef3471c6090594287d3cb945e597 unchanged; no journal -wal/-shm sidecar created in state/.",
+      "evidence_refs": [
+        "R7-L01",
+        "R7-L02"
+      ],
+      "id": "V7-12",
+      "result": "VERIFIED"
+    },
+    {
+      "claim": "Live board/journal: CARD-MVP-001 BLOCKED with no schedule action; CARD-MVP-002 DONE/CLOSE_CARD, reply COMPLETED, owner-approved; exactly one real dispatch ctx_2de0700b0b3f on WO-MVP-2026-12-29-002/CARD-MVP-002 and none on WO-001; seq 68 DISPATCH_RECONCILED (mvp=true, WO-001/CARD-MVP-001, resolution REFUSED_BEFORE_START_CONFIRMED, release_seat=true, not_dispatched_confirmed=true, redispatch_count=0, source reconcile_l1).",
+      "evidence_refs": [
+        "R7-L03",
+        "R7-L04",
+        "R7-L05"
+      ],
+      "id": "V7-13",
+      "result": "VERIFIED"
+    },
+    {
+      "claim": "evidence/11 agrees with the live journal: 11-MVP-FULL-CHAIN ok=true/FINISHED with dispatch ctx_2de0700b0b3f and deliverable digest == sha256(file bytes) 15264c9f...; 11-MVP-ATTEMPT1-L1-RESOLUTION event_seq 68 matches the reconciliation; 11-MVP-KILL-SWITCH (dispatcher_called_count=0) and 11-MVP-UX-METRICS event ids exist in the journal with matching work order/card.",
+      "evidence_refs": [
+        "R7-L07",
+        "R7-L08",
+        "R7-L10"
+      ],
+      "id": "V7-14",
+      "result": "VERIFIED"
+    },
+    {
+      "claim": "Activation gate untouched: config/activation-criteria.json sha256 2d5a3207fafd17f614610c279c8327ed49b42908b4dbc67466974086714c70ea equals evidence/08 and EXIT-GATE; evidence/08 and EXIT-GATE both COMPOSITE_SHADOW / enabled=false / 25 remaining conditions (21 original + 4 Tailscale evidence-stale); MVP does not claim activation-gate pass.",
+      "evidence_refs": [
+        "R7-L09"
+      ],
+      "id": "V7-15",
+      "result": "VERIFIED"
+    },
+    {
+      "claim": "Claim ceiling honesty: EXIT-GATE claim_ceiling=TEST_ENV_ONLY, host_authenticity_verified=false, production/public/formal qualification false, all_ticket_acceptance_conditions_met=false, owner_acceptance=PENDING_OWNER, prohibited effects (SUNF assembly, approve downgrade, segment3 takeover) false, real_spend_usd=0.",
+      "evidence_refs": [
+        "R7-D01"
+      ],
+      "id": "V7-16",
+      "result": "VERIFIED"
+    },
+    {
+      "claim": "EXIT-GATE is honestly pre-final: seal.status PRE_FINAL_RESEAL_PENDING_HISTORICAL_NOT_FINAL, is_final=false, pre_final_reseal_pending=true, readback/restore/seal_digest/manifest_digest/archive_sha256 false-or-null; historical archive sha256 a1f97be6... matches seal/TRACK1-DAEMON-S2-2026-12-29.zip on disk (145 entries, no mvp/, no evidence/11, no test_s213); second_seat records round6 PASS_WITH_FINDINGS counts 0/1/5 and round7_verdict=null with closeout_confirmation_verdict=null; CLOSEOUT-CONFIRMATION.json absent; shared-receipt closeout entry null.",
+      "evidence_refs": [
+        "R7-D02"
+      ],
+      "id": "V7-17",
+      "result": "VERIFIED"
+    },
+    {
+      "claim": "Docs honesty (delta): no stale '21 conditions' claim anywhere in subject docs; MVP-USAGE.md and LOOP-LOG.md state 25 conditions; HANDOFF records round6 PASS_WITH_FINDINGS and round7 pending wording; FINAL-REPORT.md now records round7 PASS (blocking 0, major 0, minor 2, R7-F-01/R7-F-02 fixed), points at second-seat/round7-review.json, keeps the 12:49 archive labelled PRE_FINAL_RESEAL_PENDING_HISTORICAL_NOT_FINAL with final seal pending, and no longer contains a round5-review.json pointer or '待 round6' line -> R7-F-01 CLOSED (R7-D03).",
+      "evidence_refs": [
+        "R7-D04",
+        "R7-D03"
+      ],
+      "id": "V7-18",
+      "result": "VERIFIED"
+    },
+    {
+      "claim": "Independent adversarial probe re-run (delta): 40 cases, 40 expectation_met, 0 unmet (), 32 polarity-matched; probe before/after tree snapshot identical (tree_unchanged_by_probe=True).",
+      "evidence_refs": [
+        "second-seat/review-round7/probe-run.json",
+        "second-seat/review-round7/probe_adversarial_round7.py"
+      ],
+      "id": "V7-19",
+      "result": "VERIFIED"
+    },
+    {
+      "claim": "Delta closure: only FINAL-REPORT.md and tools/mvp_courier.py changed since the round7 review; R7-F-01 (FINAL-REPORT.md round7/round6 wording) and R7-F-02 (approve evidence approval_source follows journal row source on rerun) are CLOSED by independent re-probe (R7-D03, R7-C15); R6-F-01..F-06 dispositions unchanged; rebuilt subject digest sha256:c1730085cec54ba09cfc0e6c1ddef8a1c1cdae9db4d67df88abceb81adadbdba verified; pytest 250/112 exit 0; delta probe 40/40 met; tree byte-identical before/after delta review.",
+      "evidence_refs": [
+        "second-seat/round7-delta-confirmation.json",
+        "second-seat/review-round7/delta-subject-verification.json",
+        "second-seat/review-round7/delta-source-snapshot-comparison.json",
+        "R7-D03",
+        "R7-C15"
+      ],
+      "id": "V7-20",
+      "result": "VERIFIED"
+    }
+  ]
+}

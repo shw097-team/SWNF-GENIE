@@ -1,0 +1,6 @@
+batch	count	scope	window	entry	exit
+BATCH-0	0	分母對帳，不施工（本票）	2026-12-29（本票）	CARD21 closeout＋baseline v1	73 frozen; orphan 0; second seat blocking=0
+BATCH-1	55	地基（16）＋封閉生成/fuzz（2）＋37 核銷（withdrawn 已外計，不計入 55 列）	2027-01-02..2027-01-05（Owner 12/31 前接受）	Owner accepts delta/research; prereg 1/15 rows	call-surface receipt; 37 writeoff closure; CG/FZ green; no open blocker
+BATCH-2	5	VT-11..15 驗收形狀（不重研設計）	2027-01-06..2027-01-07	BATCH-1 foundation receipts	5/5 verified; fault injection red→green; five-level scale frozen; three-state closure
+BATCH-3	13	其餘 13 列實質主體（宿主／policy amendments／EDL/評估）	2027-01-08..2027-01-24	BATCH-1/2 and 1/12 gate	real task receipts; no HOLD/UNKNOWN as legal exit; true gates untouched
+BATCH-4	0	真門批（enforce/SUNF 組裝/發布/真錢/憑證）—本批 0 列；另次 Owner 授權	TBD_AFTER_OWNER_GATE	Owner gate authorization	separate gate receipts; not part of current 1/31 denominator

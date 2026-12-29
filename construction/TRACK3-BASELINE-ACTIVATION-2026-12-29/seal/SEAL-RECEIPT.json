@@ -1,0 +1,20 @@
+{
+  "archive_bytes": 1731495,
+  "archive_path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK3-BASELINE-ACTIVATION-2026-12-29\\seal\\TRACK3-BASELINE-ACTIVATION-2026-12-29.zip",
+  "archive_sha256": "c6c6ce467b6932147ca540fa88d2da2541fdcfbb6a9a067b53aa5d5d36ae461d",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "content_digest": "sha256:a2437c4dc76f10cb7dc79f7a857ef9ff58e9b657eaa7b14f106bdeffd35fd3e4",
+  "content_manifest_path": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK3-BASELINE-ACTIVATION-2026-12-29\\seal\\CONTENT-MANIFEST.json",
+  "content_manifest_sha256": "83853623f67ff7cd3e590900ef29e2c5a28d1b7db89b9bcb3375554e6eedb1c1",
+  "digest": "sha256:cc941c72f7e8fbc85f311a3ce97c620773ee61685d718c608befd2f2527abc18",
+  "file_count": 124,
+  "generated_at_utc": "2026-12-29T14:49:54Z",
+  "readback_ok": true,
+  "readback_ref": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK3-BASELINE-ACTIVATION-2026-12-29\\seal\\READBACK.json",
+  "reporting_only_external_publication": false,
+  "restore_ok": true,
+  "restore_ref": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK3-BASELINE-ACTIVATION-2026-12-29\\seal\\RESTORE-DRILL.json",
+  "schema": "T3BA-SEAL-RECEIPT/MAIN/1",
+  "seal_digest": "sha256:4b58904940cbde1192c1735f521f13fe07b833d3168b2f851e178e43b01a19ad",
+  "seal_mode": "main"
+}

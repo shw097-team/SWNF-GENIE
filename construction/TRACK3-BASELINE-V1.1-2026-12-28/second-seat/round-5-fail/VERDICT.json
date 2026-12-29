@@ -1,0 +1,111 @@
+{
+  "schema": "SWNF-T3-V11-SECOND-SEAT-VERDICT/1",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "round": "round-5-final",
+  "review_mode": "fresh_read_only",
+  "pass": false,
+  "must_pass": {
+    "a": false,
+    "b": false,
+    "c": false,
+    "d": false,
+    "e": false,
+    "f": false,
+    "g": false,
+    "h": false
+  },
+  "concepts_reviewed": 304,
+  "misdisposition_found": 1,
+  "misdisposition_rate": 0.003289473684210526,
+  "findings_count": 8,
+  "findings": [
+    {
+      "id": "R5-01",
+      "severity": "HIGH",
+      "must_pass": "b/c",
+      "status": "FAIL",
+      "concept_ids": "C-d1667e36eda7->C11-9fea09832d51 (should be C11-28ec5e03daee Agent Memory)",
+      "summary": "Confirmed false merge: v1 記憶 (Agent Memory/Providers, personal work context, SWNDF+MemoryStack) is mapped to Memory(記憶) (governed semantic memory with memory ledger/lineage), while Agent Memory exists separately at C11-28ec5e03daee and the curation reason itself says duplicate of Agent Memory. The override is hard-coded in 04_curate_v11.py MERGE_TARGET_NAME_OVERRIDE.",
+      "evidence": "state/curation-decisions.tsv row C-d1667e36eda7; baseline-v1.1/concept-map-v1-to-v1.1.tsv MERGE_INTO C11-9fea09832d51; baseline-v1.1/concept-registry-v1.1.tsv rows C11-9fea09832d51 and C11-28ec5e03daee; v1 concepts C-d1667e36eda7 at L0-000275:473 and C-24a0ae3192bf at L0-000902:704; scripts/04_curate_v11.py lines 126 and 168-171.",
+      "required_fix": "Re-adjudicate C-d1667e36eda7 to Agent Memory C11-28ec5e03daee (or restore separately with explicit rationale), remove the wrong target override, rebuild concept-map/registry/aliases/doc/traceability/evidence, and add a target-name versus reason/target-existence consistency rule."
+    },
+    {
+      "id": "R5-02",
+      "severity": "HIGH",
+      "must_pass": "a",
+      "status": "FAIL",
+      "concept_ids": "",
+      "summary": "Checker mutation discrimination is incomplete: with the full shipped semantic reference, adding an unreferenced row named Policy Engine whose aligned definition contains the preposed-decoy old wording '無爭議的 Cedar 是現行政策引擎' returns 0 violations; deleting a row also returns 0. There is no reference-set completeness or unreferenced-row rejection, and negated() still treats any 無/未/非 within 16 chars before a term as negation.",
+      "evidence": "Read-only execution of scripts/checker_v11.py check_registry(rows, aliases, full semantic reference): baseline 304 rows -> 0; built-in 14 mutations -> 14 caught; independently added row C11-ffffffffffff Policy Engine with definition 'Policy Engine 是現行政策引擎：無爭議的 Cedar 是現行政策引擎。' -> 0 violations; 303-row deletion -> 0 violations. scripts/checker_v11.py check_registry/negated.",
+      "required_fix": "Require exact reference-set/ID coverage (reject unreferenced extra rows and missing rows); replace the window-based negation with term-scoped precise negation; add unreferenced-row, row-deletion and preposed-decoy regression mutations."
+    },
+    {
+      "id": "R5-03",
+      "severity": "HIGH",
+      "must_pass": "f",
+      "status": "FAIL",
+      "concept_ids": "",
+      "summary": "Drift enforcement remains bypassable. negated() still treats any negation marker in a 4/12-character prefix or 16-character suffix as negating the term, so positive assertions with a nearby decoy pass. R4-06's exact '無爭議的 Cedar' and bold-table cases are blocked, but the mechanism is not term-scoped.",
+      "evidence": "Read-only execution of the exact check_text logic from scripts/09_drift_enforcement.py with valid citations: '無疑 Cedar 是現行政策引擎。' allowed=true; '不得不採用 Cedar 是現行政策引擎。' allowed=true; 'Cedar 是現行政策引擎，取消 OPA。' allowed=true; 'Cedar 是現行政策引擎，延後試點。' allowed=true. scripts/09_drift_enforcement.py negated().",
+      "required_fix": "Make negation strictly term-scoped and clause-local so unrelated negations or postposed clauses cannot exempt a loser term; add regression cases for the four bypasses above and rerun all bad injections, good controls and baseline lint."
+    },
+    {
+      "id": "R5-04",
+      "severity": "HIGH",
+      "must_pass": "e",
+      "status": "FAIL",
+      "concept_ids": "CF-01,CF-02,CF-10,CF-12,CF-13",
+      "summary": "Conflict regression pass=true is structural rather than an answer-correctness score. 06_conflict_search.py sets ok=(status==RESOLVED and bool(matched) and not loser_hits) and generates actual_answer from winner definitions, without comparing it to expected_answer. Multiple actual answers omit the decisive expected content, so 21/21 PASS is not substantiated.",
+      "evidence": "scripts/06_conflict_search.py lines 212-234; baseline-v1.1/conflict-regression-v1.1.json/tsv. Examples: CF-12 expected 'Owner 更正撤回：B 不原地升級、A 收待驗件' but actual only '源礦封存（...）'; CF-10 expected 'MAKER OS 級複用 SWNF GENIE 基礎設施、無第二權威根' but actual only a generic Maker role definition; CF-13 expected PA trusted-pin verification and external evidence but actual omits both; CF-01/CF-02 omit Cedar/OPA and Hindsight dispositions.",
+      "required_fix": "Score actual_answer against canonical expected_answer with answer-level criteria, or record a genuine independent reviewer answer per conflict; do not mark pass from winner-id existence and loser absence alone; synchronize the JSON/TSV pass fields. The separate blind-answer 14/14 result remains valid."
+    },
+    {
+      "id": "R5-05",
+      "severity": "HIGH",
+      "must_pass": "d/g",
+      "status": "FAIL",
+      "concept_ids": "C11-643da3ce338f,C11-45a4524bf2fa,C11-59f8f7cdc7f1,C11-56ed3d144071,C11-9e1db863677d",
+      "summary": "Semantic locator support still accepts mere name/heading presence. R4-08 only re-anchored AES; 08_name_dynamics.py still sets semantic_ok = name_in or token_overlap>=2. Several definitions are cited to a standalone label, heading or pain-point mention rather than the defining line.",
+      "evidence": "scripts/08_name_dynamics.py semantic_ok rule; raw lines: C11-643da3ce338f ComputationalCapabilityManifest at L0-000354:2283 is only the label 'ComputationalCapabilityManifest'; C11-45a4524bf2fa 六維語意傳輸記憶協議 at L0-001002:28 is only the name label (explanatory context at line 22); C11-59f8f7cdc7f1 記憶引擎 at L0-000278:41 is a pain-point row about users being forced to learn the memory engine, not the registry definition '統籌記憶封裝、投影與生命週期'; C11-56ed3d144071 冷啟動投影帳冊 at L0-001077:162 is only '這就是你說的「冷啟動投影帳冊」。'; C11-9e1db863677d Provider Currentness Rule at L0-000360:10329 is a Markdown heading with details on subsequent lines.",
+      "required_fix": "Strengthen the locator test to reject title/name-only or incidental-mention lines and require the cited line (or declared adjacent line range) to contain the defining semantics; re-anchor these rows and rerun locator/name-dynamics regression."
+    },
+    {
+      "id": "R5-06",
+      "severity": "MEDIUM",
+      "must_pass": "d/h",
+      "status": "FAIL",
+      "concept_ids": "C11-5d2720ce52e3 (example of 222 affected rows)",
+      "summary": "Traceability chapter metadata is stale. concept-registry-v1.1.tsv trace_chapter uses wrong chapter numbers for six categories (PAVE=4, IOEL=5, CAME=6, SPFR=7, LAFE=8, KERNEL=9) while the final baseline places them in §3-§8; 222 rows are off by one. BASELINE-V1.1.md line 27 also points to §10 for the 21 conflicts although they are in §9.",
+      "evidence": "baseline-v1.1/concept-registry-v1.1.tsv trace_chapter counts: PAVE 47, IOEL 46, CAME 39, SPFR 34, LAFE 24, KERNEL 32 (222 rows); baseline-v1.1/BASELINE-V1.1.md headings §3 PAVE, §4 IOEL, §5 CAME, §6 SPFR, §7 LAFE, §8 Kernel, §9 conflicts; traceability-matrix-v1.1.tsv location uses the correct §3/§4/§5/§6/§7/§8. BASELINE-V1.1.md line 27 says '完整 21 條衝突見 §10'.",
+      "required_fix": "Generate trace_chapter and cross-references from the final document headings, rebuild registry/doc, and add a chapter-number/cross-reference lint."
+    },
+    {
+      "id": "R5-07",
+      "severity": "MEDIUM",
+      "must_pass": "d/h",
+      "status": "FAIL",
+      "concept_ids": "",
+      "summary": "Final governance and interface artifacts still carry stale counts: 195 adopted concepts and 11/11 drift injections, contradicting 304 concepts, 304/304 traceability and 26/26 drift injections. The generating scripts still hard-code the old counts, so this is not a one-file typo.",
+      "evidence": "governance/PROOF-STRENGTH-MATRIX.tsv T05 '195 有效收養', T07 '追溯 195/195', T08 '注入 11/11 過'; interfaces/S3.md line 12 'concept-registry-v1.1.tsv（195 有效收養）'; scripts/10_governance_tables.py lines 70/72/73, scripts/19_reports.py line 141, scripts/20_shared_receipt.py line 43; current evidence shows 304 concepts and 26 injections.",
+      "required_fix": "Replace all hard-coded old counts with values derived from the registry/evidence (304, 304/304, 26/26), regenerate the affected artifacts, and add a stale-number scan over governance/interfaces."
+    },
+    {
+      "id": "R5-08",
+      "severity": "LOW",
+      "must_pass": "c",
+      "status": "FAIL",
+      "concept_ids": "C11-4401321368b8",
+      "summary": "Normalized alias duplication remains: concept-aliases-v1.1.tsv has 91 rows but 90 distinct alias_norm values; 'engineering projection' and 'engineering_projection' both normalize to 'engineeringprojection' and target the same concept C11-4401321368b8.",
+      "evidence": "baseline-v1.1/concept-aliases-v1.1.tsv rows for engineering projection and engineering_projection; independent normalization gives both 'engineeringprojection'; no multi-target/canonical collision, but the normalized alias is duplicated.",
+      "required_fix": "Keep one true alias row or explicitly separate normalized-key and spelling-variant fields; ensure normalized true aliases are unique."
+    }
+  ],
+  "conditions": [
+    "Reject the current baseline-v1.1 for second-seat pass; do not present it to Owner as accepted; claim_ceiling remains TEST_ENV_ONLY.",
+    "Fix R5-01 by re-adjudicating C-d1667e36eda7 記憶 to Agent Memory C11-28ec5e03daee (or restoring it separately) and rebuild concept-map, registry, aliases, baseline prose, traceability and evidence.",
+    "Fix R5-02/R5-03 by adding reference-set completeness and unreferenced-row checks, making checker and drift negation term-scoped, and adding the disclosed decoy/deletion regressions.",
+    "Fix R5-04 by scoring conflict actual answers against expected answers rather than passing on winner-id existence and loser absence; keep the separate 14/14 blind-answer result.",
+    "Fix R5-05/R5-06/R5-07/R5-08 by re-anchoring name/heading-only locators, dynamically correcting trace_chapter and cross-references, replacing stale 195/11-11 counts in governance/interfaces, and deduplicating normalized aliases.",
+    "After all repairs, rerun D three-checks, rule-scan, checker, drift, conflict regression, blind answer and traceability, then request a fresh read-only second-seat review; do not submit to Owner before that pass."
+  ]
+}

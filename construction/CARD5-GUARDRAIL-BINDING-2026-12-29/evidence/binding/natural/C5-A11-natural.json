@@ -1,0 +1,17 @@
+{
+  "approach": "actually kill drill heartbeat process; grace expires",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "digest": "sha256:a62c305cf5f687e5308ce78f0107ec9c9fe71ed1d29bc9de060a2c279d095bea",
+  "generated_at_utc": "2026-12-29T13:17:24Z",
+  "guardrail_id": "C5-A11",
+  "kind": "natural",
+  "observed": {
+    "a11_status": "fail",
+    "eligible_now": false,
+    "g09_status": "fail",
+    "mode_after": "CANARY"
+  },
+  "ok": true,
+  "schema": "CARD5_ROW_NATURAL/1",
+  "source_ref": "evidence/watcher/KILL-WATCHER-DRILL.json"
+}

@@ -1,0 +1,30 @@
+id	phase	title	core	prior_status	requirement_digest
+C5-A01	activation	clean 真件 >=300 且確認誤擋 0	false	PARTIAL	sha256:53fcc53c4124693bf18b02c427dc68e6c2d83f688eba38043207475aff792a57
+C5-A02	activation	分母凍結、排除件逐件入帳、300 時不重吵	false	PARTIAL	sha256:d4e6a941184f32cdcf993e29e8d32452e1687137bc40db488ec2dfb50986e21d
+C5-A03	activation	1 件確認誤擋即不啟用、RCA 重計	false	PARTIAL	sha256:c91a8e43320ee0fb6f6af59f5512682d40d48110a19dc579ba69b4928e6254fb
+C5-A04	activation	每段 workorder_type/source/rule n>=73 且誤擋 0；新來源自動建段 SHADOW	true	UNBOUND	sha256:4b4d58a85ad8e082b7d2259c3b06a9e08c39d393fbb2408360f22a98d192b782
+C5-A05	activation	subject digest 釘死且相符	false	PARTIAL	sha256:431f548effa54b2c79ecfc8972f2088783f1535af49f230f91743a3787c82595
+C5-A06	activation	模型/基線/規則/工具/判準任一變更→證據歸零回 SHADOW	true	PARTIAL	sha256:ab5207912944a381e825143a80223f297bf3c359590dfa376536df84735923ec
+C5-A07	activation	soak 72h 期間 clean>=30、護欄零觸發、到期重判通過	false	UNBOUND	sha256:6ba8fc5e396e81998cfb8b6a5327a6b2a893f28099d334318cb8df50c46e1773
+C5-A08	activation	繞過 0、假完成 0	false	PARTIAL	sha256:fa63b831b67efb9b0a08de86dee6b42426871308988c3df1de2450e53cf950cc
+C5-A09	activation	假壞件分段注入覆蓋完整、漏放 0	true	UNBOUND	sha256:b7df1fa2c6a773643b5b32b4e732195b282c09d3644f3129eeb687552fa82327
+C5-A10	activation	告警與回滾演練重跑通過	false	PARTIAL	sha256:41bb55f625396d7701f006198072a7dc0189fba1bb3794e2afa3d8e34c20bc60
+C5-A11	activation	具名 watcher 心跳入帳；中斷 fail-closed 退 SHADOW 並通知	true	PARTIAL	sha256:415995697e7a1041e1e974d7e982c074897bbeaaac2b398776f75d4bd572d36e
+C5-A12	activation	啟用前第二席 fresh-context 原始收據重算 blocking 0	true	UNBOUND	sha256:889f06978938cf41b3d6f2a66d5b67014d41277f4f0cea5dd987260515c628e2
+C5-A13	activation	全驗才自動啟用，只報不問；卡31錯開窗；到期內建	true	UNBOUND	sha256:0bc9a3bd1770c9756d2b6e1c72cdac0bb83ecfc30de8c0b5d59dd62ebd9e4266
+C5-G01	guardrail	確認誤擋→自動回 SHADOW	false	PARTIAL	sha256:f1debac0fb12811010e46e9949e78d8ad31ce93f4c6a12e3375a08404f176ada
+C5-G02	guardrail	滾動 50 件誤擋 >=2→回 SHADOW	false	PARTIAL	sha256:e852304f3e8f77142bd4b70b0dd0017121b662ea7f5d1ea95c9929e59f149966
+C5-G03	guardrail	n>=30 且誤擋率 >2%→回 SHADOW	false	PARTIAL	sha256:9cc21b99ebefa6cec0b88cce1f377d10c14d5a56a22c1775e89741648d98f381
+C5-G04	guardrail	同規則連續擋 >=3→回 SHADOW	false	PARTIAL	sha256:007a82d15524d3b2ff2b7ae3487d2799802cafb4b2135a3b6fe72a2845701c4b
+C5-G05	guardrail	LOOP 停滯→回 SHADOW	false	PARTIAL	sha256:c09fc346b5b78658304ccbd40f38cfa18c49bc0fe4b820d5289f421282c55d80
+C5-G06	guardrail	繞過 >0 或假完成 >0→回 SHADOW	false	PARTIAL	sha256:d2df41fb2cd4abccc1e45a5e4013b779d0e427f561c6001866d94cfc069bdc22
+C5-G07	guardrail	未攔或無告警→回 SHADOW	false	PARTIAL	sha256:fdffc4a89f7b6c995d3e94a273eeda9d2703851abddc58f45411d3c7912472e7
+C5-G08	guardrail	digest 不符→回 SHADOW 並歸零	true	PARTIAL	sha256:1350e9678bddd2627da0e25f38ae0c70723a336f92e4f79fb60f8467f91123c6
+C5-G09	guardrail	監看心跳中斷→回 SHADOW＋收據＋通知	true	PARTIAL	sha256:c279c7f1605e15d4e4a4e493acf39ced8a1672ccd0f5636b293c999a13f755f0
+C5-G10	guardrail	三率與分段計量停止或缺失→回 SHADOW	false	PARTIAL	sha256:ca4767d5e6c1df42b6428c95da8a08aa5c8f721ad034f2b8018e299aa0734a0c
+C5-G11	guardrail	放行每 5 件抽查；隱藏缺陷→回 SHADOW	false	PARTIAL	sha256:a5aa2351df6268e9cd86e0c3bbb594356b2e83a5fa64c2714e4f9d94fee775e4
+C5-G12	guardrail	任一 G01..G11 觸發→自動回 SHADOW＋不可變回滾收據＋只報通知	false	PARTIAL	sha256:06df7095ca58d6c4120974eb1a1f16a534b84972044d5e02ec3fa99c1eea8df4
+C5-G13	guardrail	回滾後自動恢復需同判準全過，含震盪上限	false	UNBOUND	sha256:3d42903a42e8b1ff48157785884fcda76464a54dcbdb1db4a1de5ee2d67930c5
+C5-T01	time	30 天未達標自動呈報狀態轉換	false	UNBOUND	sha256:5fe357cc1b9fa1437e3b40846cf2876a0be9f6cc5f14b84d73aeb3c930fa02a8
+C5-T02	time	90 天未觸發自動失效轉換；啟用檢查拒絕	false	UNBOUND	sha256:3859f82a2bdcfb6de4e3b85e204c751397d020feb73c32cd330685dadce1c09b
+C5-E01	scope	排除類別自動升級 Owner、不自動動作	false	PARTIAL	sha256:aa622aa732d00467c7e5b1751ac2c420312db4d0390390d676169c4b5fb3c76d

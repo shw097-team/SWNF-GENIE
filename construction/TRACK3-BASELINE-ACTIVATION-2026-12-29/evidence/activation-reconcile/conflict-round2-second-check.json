@@ -1,0 +1,295 @@
+{
+  "schema": "T3BA-CONFLICT-ROUND2-SECOND-CHECK/1",
+  "source_sample_schema": "T3BA-CONFLICT-ROUND2-INDEPENDENT-SAMPLE/1",
+  "sample_digest": "sha256:d3ce846282208527c07dcca0b6a21ac8f41f1d569897e3e2f93d4ccc18fe6031",
+  "n": 30,
+  "results": [
+    {
+      "candidate_id": "CF2-077",
+      "name_a": "Read-Only Anti-Downgrade Binding",
+      "name_b": "Binding",
+      "verdict": "NO_CONFLICT_IN_CURRENT_BASELINE",
+      "reason": "非真矛盾且屬不同 scope：Read-Only Anti-Downgrade Binding 在 SPFR 端限制唯讀投影降級，定義明言不是新 tool registry，identity／disposition／current truth 仍歸 GRP-05 canonical writer；Binding 則是 Kernel 依條件選擇實作供應者的綁定機制。前者是唯讀防降級約束，後者是供應者綁定機制，兩者可同時成立。",
+      "existing_conflict_id_if_any": null,
+      "evidence_quote": "DEF_A: Read-Only Anti-Downgrade Binding：read-only anti-downgrade binding；不是新 tool registry；identity／disposition／current truth 仍由 GRP-05 canonical writer 掌握。 || DEF_B: Binding 是依目前條件選擇適合實作供應者的綁定機制。"
+    },
+    {
+      "candidate_id": "CF2-189",
+      "name_a": "Memory Object",
+      "name_b": "記憶治理",
+      "verdict": "NO_CONFLICT_IN_CURRENT_BASELINE",
+      "reason": "不同 scope 的互補關係：Memory Object 是帶 schema 與 lifecycle metadata 的記憶治理單元，屬被治理的資料對象；記憶治理則以 FailureCard、KnowledgeNote、SkillPatchProposal 與 MemoryPatchProposal 承接記憶修正與演化提議，屬治理程序。對象與程序可並存，非真矛盾。",
+      "existing_conflict_id_if_any": null,
+      "evidence_quote": "DEF_A: Memory Object 是帶有 schema 與 lifecycle metadata 的記憶治理單元,不是裸文本。 || DEF_B: 記憶治理：以 FailureCard、KnowledgeNote、SkillPatchProposal 與 MemoryPatchProposal 承接記憶修正與演化提議的治理機制。"
+    },
+    {
+      "candidate_id": "CF2-208",
+      "name_a": "Grant",
+      "name_b": "Does Not Self-Grant(不得自我授予)",
+      "verdict": "NO_CONFLICT_IN_CURRENT_BASELINE",
+      "reason": "同屬 PAVE 授權治理但非真矛盾：Grant 是 K0/Bridge Authorization 的授權授予機制；Does Not Self-Grant 僅禁止狀態自我授予，要求修復後由 fresh independent substantive audit 驗證全部 post-repair gates 才取得資格。正式 Grant 與禁止自授並不互斥。",
+      "existing_conflict_id_if_any": null,
+      "evidence_quote": "DEF_A: Grant 是 K0/Bridge Authorization 的授權授予機制。 || DEF_B: Does Not Self-Grant（不得自我授予）：does not self-grant this state；becomes eligible only after a fresh independent substantive audit verifies all post-repair gates。"
+    },
+    {
+      "candidate_id": "CF2-210",
+      "name_a": "PromotionDecision",
+      "name_b": "Binding",
+      "verdict": "NO_CONFLICT_IN_CURRENT_BASELINE",
+      "reason": "不同 scope 且定義已明示區分：PromotionDecision 是唯一可改 lifecycle 的 explicit authority receipt，並明言不是 Gate 或 RuntimeBinding；Binding 是依目前條件選擇適合實作供應者的綁定機制。升格權限收據與執行期供應者綁定分屬不同層次，無真矛盾。",
+      "existing_conflict_id_if_any": null,
+      "evidence_quote": "DEF_A: PromotionDecision 是升格的明確權限收據（explicit authority receipt），也是 DOC-13 capability promotion 唯一可改 lifecycle 的 authority act；它不是 Gate，也不是 RuntimeBinding。 || DEF_B: Binding 是依目前條件選擇適合實作供應者的綁定機制。"
+    },
+    {
+      "candidate_id": "CF2-188",
+      "name_a": "Agent Card",
+      "name_b": "LAFE",
+      "verdict": "NO_CONFLICT_IN_CURRENT_BASELINE",
+      "reason": "sample 的 LAFE line 244 context 只提供章節背景，兩者屬不同 scope：Agent Card 是 untrusted remote descriptor，可轉 Passport candidate 並依 issuer／endpoint／local qualification 查驗；LAFE 是受帳本管轄的手面、編制名冊與執行路由邊界。描述符安全查驗不否定 LAFE 的執行職責。",
+      "existing_conflict_id_if_any": null,
+      "evidence_quote": "DEF_A: Agent Card 是 untrusted remote descriptor；可轉為 Passport candidate；依 JCS/JWS if present、issuer／endpoint／local qualification 查驗。 || DEF_B: LAFE（Ledger-governed Agent Fleet Execution）：手面；編制名冊、供應登記與執行路由、派工路由、checker／RCA 觸發、findings 四分法、退場量測；不擁有記憶／政策／監控備份選型；受帳本管轄非擁有帳本。"
+    },
+    {
+      "candidate_id": "CF2-079",
+      "name_a": "Output 只能投影",
+      "name_b": "Projection Stale(投影陳舊)",
+      "verdict": "NO_CONFLICT_IN_CURRENT_BASELINE",
+      "reason": "sample 指向同一 SPFR line 323 投影 context，兩者方向一致而非矛盾：Output 只能投影要求 MSC output 只投影 current owner truth，不得建立第二 authority 或 runtime；Projection Stale 進一步規定 stale 時須 invalidate／refresh、不得把 stale rights 當 authorization 並 rebuild projection。後者是前者在陳舊狀態下的失效規則。",
+      "existing_conflict_id_if_any": null,
+      "evidence_quote": "DEF_A: 任何 MSC output 只能投影 current owner truth,不得建立第二 authority 或 runtime。 || DEF_B: Projection Stale（投影陳舊）：投影 stale 時須 invalidate／refresh；不得把 stale rights 當作 authorization；並 rebuild projection。"
+    },
+    {
+      "candidate_id": "CF2-062",
+      "name_a": "Attempt",
+      "name_b": "Idempotency / Replay",
+      "verdict": "NO_CONFLICT_IN_CURRENT_BASELINE",
+      "reason": "同一 baseline line 330 的 IOEL 執行 context 下屬不同機制：Attempt 是單調遞增的本機嘗試編號；Idempotency / Replay 按 remote id + generation 去重，處理 stream/resubscribe 與 cancel/completion race 的 provenance。嘗試編號與去重重放規則可並存，無矛盾。",
+      "existing_conflict_id_if_any": null,
+      "evidence_quote": "DEF_A: Attempt 是單調遞增的本機嘗試編號（monotonic local attempt number）。 || DEF_B: Idempotency / Replay：task/message/artifact 按 remote id + generation 去重;stream/resubscribe 只重建 remote observation,cancel/completion race 兩者皆保留 provenance,且不把 cancel ACK 解讀成 rollback。"
+    },
+    {
+      "candidate_id": "CF2-209",
+      "name_a": "PromotionDecision",
+      "name_b": "CROSS_SESSION_HANDOFF/2",
+      "verdict": "NO_CONFLICT_IN_CURRENT_BASELINE",
+      "reason": "sample 指向同一 IOEL line 325 的演化資格 context，兩者角色互補：CROSS_SESSION_HANDOFF/2 定義跨工作階段交接契約與 ACTIVE_WITH_OWNER_REMAP 狀態；PromotionDecision 是唯一可改 lifecycle 的 authority receipt，不是 Gate 或 RuntimeBinding。交接契約不取代升格收據，無真矛盾。",
+      "existing_conflict_id_if_any": null,
+      "evidence_quote": "DEF_A: PromotionDecision 是升格的明確權限收據（explicit authority receipt），也是 DOC-13 capability promotion 唯一可改 lifecycle 的 authority act；它不是 Gate，也不是 RuntimeBinding。 || DEF_B: CROSS_SESSION_HANDOFF/2：BP-03／BP-06 的跨工作階段交接契約以 os://command 執行並採 ACTIVE_WITH_OWNER_REMAP 狀態。"
+    },
+    {
+      "candidate_id": "CF2-119",
+      "name_a": "共同契約",
+      "name_b": "Qualification Requirements",
+      "verdict": "NO_CONFLICT_IN_CURRENT_BASELINE",
+      "reason": "sample 指向 Kernel line 269 context，兩者層次不同：共同契約把 Kernel 責任收斂於 Host-neutral Semantic Core、Authority、Mission、ONE ECP、ONE TQAEP；Qualification Requirements 是產品成果、Native E2E、Checker 與 Release 須滿足的資格門檻。共同契約與資格門檻互補，非真矛盾。",
+      "existing_conflict_id_if_any": null,
+      "evidence_quote": "DEF_A: 將 Kernel 責任收斂於 Host-neutral Semantic Core、Authority、Mission、ONE ECP、ONE TQAEP 等共同契約。 || DEF_B: Qualification Requirements 是產品成果、Native E2E、Checker 與 Release 必須滿足的資格門檻。"
+    },
+    {
+      "candidate_id": "CF2-122",
+      "name_a": "PAVE",
+      "name_b": "IOEL",
+      "verdict": "NO_CONFLICT_IN_CURRENT_BASELINE",
+      "reason": "同一 baseline line 17 的單一 control plane context 明定五面分工而非五套系統：PAVE 擁有意圖卡、見證、政策判定、lease、ERC 與晉升門；IOEL 擁有 L1/L2/L3 骨架、層間契約、HANDOFF 與執行。兩者職權分離且共同受一本收據帳約束，非真矛盾。",
+      "existing_conflict_id_if_any": null,
+      "evidence_quote": "DEF_A: PAVE（Paved-path Authorization with Verifiable Evidence）：制度面；擁有意圖卡、共同可行見證與型別化拒絕、政策判定面、lease、完成四態語意（ERC／分母凍結／缺陷字典序）、NO_DEAL 放鬆階梯、晉升門；不施工、不存記憶、不呈現，掛派工邊＋記憶邊界兩攔截點。 || DEF_B: IOEL（Interaction–Orchestration–Execution, Ledger-governed）：身體面；三層骨架（L1 總管接待／L2 JIT 副房殼零權限／L3 工作房施工）、層間契約、HANDOFF、殼輪替冷啟、排程與自維護執行；不判完成、不定政策、不擁有各件引擎選型。"
+    },
+    {
+      "candidate_id": "CF2-191",
+      "name_a": "Lease",
+      "name_b": "EXECUTION_BINDING/1",
+      "verdict": "NO_CONFLICT_IN_CURRENT_BASELINE",
+      "reason": "同一 baseline line 315 的 IOEL context 下是包含與協作關係：Lease 賦予受控有效期限的執行權；EXECUTION_BINDING/1 則把 lease 與 instruction、qualified runtime adapter、sandbox/egress/secrets policy、checkpoint/cancel channel 一併納入執行綁定契約。Lease 是執行綁定的組成部分，兩者不衝突。",
+      "existing_conflict_id_if_any": null,
+      "evidence_quote": "DEF_A: Lease 是賦予受控有效期限之執行權的租約機制。 || DEF_B: EXECUTION_BINDING/1：定義 instruction、qualified runtime adapter、ModelExecutionProfile、workspace/branch、lease、sandbox/egress/secrets policy 與 checkpoint/cancel channel 的執行綁定契約。"
+    },
+    {
+      "candidate_id": "CF2-057",
+      "name_a": "無 elapsed 停工上限（成本只記錄）",
+      "name_b": "無配額分配（成本只記錄）",
+      "verdict": "NO_CONFLICT_IN_CURRENT_BASELINE",
+      "reason": "同一 baseline line 11 的 Owner supersede context 下兩者同向：兩者都要求成本只記錄、不設 token／時間／工作單位額度與百分比分配、不因成本縮小範圍或停工，分別是 CF-18 與 CF-17 的現行勝方口徑。這是同一現行政策的不同側面，不是互相對立；CF-17/CF-18 的舊敵方是配額池與 elapsed 上限，不是彼此。",
+      "existing_conflict_id_if_any": null,
+      "evidence_quote": "DEF_A: 無 elapsed 停工上限（成本只記錄）：不設 token／時間／工作單位額度與百分比分配；成本只記錄回報，不因成本縮小範圍、切片或停工；品質門與硬安全門仍保留。 || DEF_B: 無配額分配（成本只記錄）：不設 token／時間／工作單位額度與百分比分配；成本只記錄回報，不因成本縮小範圍、切片或停工；誤處置 >5% 整批退回屬品質判準保留，與分配額度不同。"
+    },
+    {
+      "candidate_id": "CF2-061",
+      "name_a": "Attempt",
+      "name_b": "EXECUTION_BINDING/1",
+      "verdict": "NO_CONFLICT_IN_CURRENT_BASELINE",
+      "reason": "sample 指向 IOEL lines 315/330 context，兩者不同層次：Attempt 是單調遞增的本機嘗試編號；EXECUTION_BINDING/1 定義 instruction、qualified runtime adapter、ModelExecutionProfile、workspace/branch、lease 與 sandbox 等執行綁定契約。Attempt 受執行綁定約束而非與之對立。",
+      "existing_conflict_id_if_any": null,
+      "evidence_quote": "DEF_A: Attempt 是單調遞增的本機嘗試編號（monotonic local attempt number）。 || DEF_B: EXECUTION_BINDING/1：定義 instruction、qualified runtime adapter、ModelExecutionProfile、workspace/branch、lease、sandbox/egress/secrets policy 與 checkpoint/cancel channel 的執行綁定契約。"
+    },
+    {
+      "candidate_id": "CF2-138",
+      "name_a": "表格+CEL",
+      "name_b": "CEL",
+      "verdict": "NO_CONFLICT_IN_CURRENT_BASELINE",
+      "reason": "sample 指向同一 CF-01 現行勝方 line 341，兩者是整體與組成部分：表格+CEL 由表格規則與 CEL 表達式共同構成 PAVE 唯一執法面，CEL 是其中政策表達能力。CF-01 的衝突是舊 Cedar/OPA 對現行表格+CEL，並非 CEL 對表格+CEL，故非真矛盾。",
+      "existing_conflict_id_if_any": null,
+      "evidence_quote": "DEF_A: 表格+CEL：PAVE 中以表格化規則搭配 CEL 表達式共同描述可判定政策的機制。 || DEF_B: CEL：與表格規則共同構成 PAVE 唯一執法面（表格＋CEL）的政策表達式能力。"
+    },
+    {
+      "candidate_id": "CF2-025",
+      "name_a": "FTS5",
+      "name_b": "CAME",
+      "verdict": "NO_CONFLICT_IN_CURRENT_BASELINE",
+      "reason": "sample 指向同一 CF-02 現行勝方 line 342，兩者是元件與記憶面架構：CAME 是五層記憶架構並負責引擎選型，FTS5 是其中一期採用的 SQLite 全文檢索索引元件。CF-02 是 Hindsight 對 CAME 五層＋FTS5 的取代關係，並非 FTS5 與 CAME 互相衝突。",
+      "existing_conflict_id_if_any": null,
+      "evidence_quote": "DEF_A: FTS5：SWNF 最新藍圖採用的 SQLite 全文檢索索引元件，與 SQLite、Git、受控檔案及按需 Ontology 同列；外部記憶系統視為可替換的檢索／記憶供應者。 || DEF_B: CAME（Context-Atlas-Memory-Engine，GBRAIN 資料腦技術實現）：記憶面；五層（封存／釘選／圖冊／分流／邊界）、引擎選型、寫入閘、provenance／到期、RCA 三型、召回量測、manifest；不派工、不判完成；單向引用帳本禁雙寫。"
+    },
+    {
+      "candidate_id": "CF2-117",
+      "name_a": "源礦唯讀 ACL 強制",
+      "name_b": "基線整包不可變（Additive）",
+      "verdict": "NO_CONFLICT_IN_CURRENT_BASELINE",
+      "reason": "sample 指向 line 10 的 additive 邊界 context，兩者保護對象不同：源礦唯讀 ACL 強制要求源礦以 OS ACL 唯讀落地並附封印證據；基線整包不可變（Additive）要求 v1 bytes 與整包不可變、變更依版本治理分級。CF-21 只覆蓋舊無 ACL 對現行 ACL，ACL 與 additive 不可變可同時成立。",
+      "existing_conflict_id_if_any": null,
+      "evidence_quote": "DEF_A: 源礦除本次 ACL 設定外唯讀；唯讀須以作業系統 ACL 落地並附封印證據；是否異碟第二份明示取捨（不做則殘餘續列四欄位，不宣稱封存完備）。 || DEF_B: 基線整包不可變（Additive）：整包不可變，變更須依版本治理分級。"
+    },
+    {
+      "candidate_id": "CF2-148",
+      "name_a": "拓撲決策表",
+      "name_b": "常駐編制",
+      "verdict": "NO_CONFLICT_IN_CURRENT_BASELINE",
+      "reason": "sample 指向同一 CF-03 現行勝方 context（lines 244/343），兩者分屬互補層次：拓撲決策表管每任務編譯最小拓撲（預設單席＋原生 subagents）；常駐編制管常駐部件總量 ≤4、一期 3 與按件預算不挪用。CF-03 的舊敵方是拓撲編譯與無總量預算，當前兩概念並不互斥。",
+      "existing_conflict_id_if_any": null,
+      "evidence_quote": "DEF_A: 拓撲決策表：編制三層中的拓撲層，每任務編譯最小拓撲（預設單席＋原生 subagents）。 || DEF_B: 常駐編制：常駐部件總量 ≤4、一期 3；按件預算不挪用，超額在本件內砍舊換新。"
+    },
+    {
+      "candidate_id": "CF2-161",
+      "name_a": "任務路由與狀態模型",
+      "name_b": "Security/Rights Checker",
+      "verdict": "NO_CONFLICT_IN_CURRENT_BASELINE",
+      "reason": "sample 的 LAFE line 244 context 只表示同章節共現，兩者屬不同 scope：任務路由與狀態模型以 Route Decision 描述所選路徑與狀態轉移；Security/Rights Checker 是對 license、data 與 supply 行使否決權的 product-scope 檢查角色。路由語意模型與安全否決角色可同時存在。",
+      "existing_conflict_id_if_any": null,
+      "evidence_quote": "DEF_A: 任務路由與狀態模型：以 Route Decision 描述任務所選路徑與狀態轉移的任務路由狀態模型。 || DEF_B: Security/Rights Checker 是對 license、data 與 supply 行使否決權的檢查角色,其作用範圍為 product scope。"
+    },
+    {
+      "candidate_id": "CF2-024",
+      "name_a": "Unknown Effect Fixture",
+      "name_b": "LAFE",
+      "verdict": "NO_CONFLICT_IN_CURRENT_BASELINE",
+      "reason": "sample 的 LAFE line 244 context 只是共同背景，兩者不同 scope：Unknown Effect Fixture 是誘導 lost／ambiguous receipt 以測試 UNKNOWN_EFFECT 的測試夾具；LAFE 是受帳本管轄的手面，負責編制名冊、執行路由與 checker/RCA 觸發。測試夾具並非 LAFE 的替代或否定。",
+      "existing_conflict_id_if_any": null,
+      "evidence_quote": "DEF_A: Unknown Effect Fixture 透過誘導 lost 或 ambiguous receipt 來測試 UNKNOWN_EFFECT 處理。 || DEF_B: LAFE（Ledger-governed Agent Fleet Execution）：手面；編制名冊、供應登記與執行路由、派工路由、checker／RCA 觸發、findings 四分法、退場量測；不擁有記憶／政策／監控備份選型；受帳本管轄非擁有帳本。"
+    },
+    {
+      "candidate_id": "CF2-045",
+      "name_a": "Failure Card",
+      "name_b": "按件預算",
+      "verdict": "NO_CONFLICT_IN_CURRENT_BASELINE",
+      "reason": "sample 的 LAFE line 244 context 只是章節背景，兩者分屬記錄機制與預算規則：Failure Card 針對錯誤資料、鏈上失敗或 registry mismatch 建立結構化失敗記錄；按件預算按件編列、超額在本件內砍舊換新且不准挪用他件額度。失敗記錄與按件預算不互相否定。",
+      "existing_conflict_id_if_any": null,
+      "evidence_quote": "DEF_A: 針對錯誤資料、鏈上失敗或 registry mismatch 建立結構化 failure card 的失敗記錄機制。 || DEF_B: 按件預算：部件預算按件編列，超額在本件內砍舊換新、不准挪用他件額度；合計常駐 ≤4、第一期 3，分配為 PAVE 0／IOEL ≤2／CAME ≤1／SPFR 0／LAFE ≤1。"
+    },
+    {
+      "candidate_id": "CF2-212",
+      "name_a": "Different-Model Checker",
+      "name_b": "LAFE",
+      "verdict": "NO_CONFLICT_IN_CURRENT_BASELINE",
+      "reason": "sample 的 LAFE line 244 context 只是章節背景，兩者是角色與執行面：Different-Model Checker 以不同模型擔任 semantic challenger 並固定精確版本或 commit，是獨立檢查者；LAFE 是受帳本管轄的編制與執行路由手面。檢查角色由 LAFE 觸發但不與 LAFE 衝突。",
+      "existing_conflict_id_if_any": null,
+      "evidence_quote": "DEF_A: Different-Model Checker 以不同模型擔任 semantic challenger,作為 FABRIC Assurance 與 Commander 下的獨立檢查者,並固定精確版本或 commit。 || DEF_B: LAFE（Ledger-governed Agent Fleet Execution）：手面；編制名冊、供應登記與執行路由、派工路由、checker／RCA 觸發、findings 四分法、退場量測；不擁有記憶／政策／監控備份選型；受帳本管轄非擁有帳本。"
+    },
+    {
+      "candidate_id": "CF2-037",
+      "name_a": "Audit Sidecars",
+      "name_b": "Agent Card",
+      "verdict": "NO_CONFLICT_IN_CURRENT_BASELINE",
+      "reason": "sample 的 line 244 context 僅為 LAFE 背景，兩者用途與安全地位不同：Audit Sidecars 以 source_id、item_id、target_anchor 與 decision 承載審計內容及 CSV rows 供證據追蹤；Agent Card 是 untrusted remote descriptor，可轉 Passport candidate 並須查驗。審計旁車與遠端描述符無真矛盾。",
+      "existing_conflict_id_if_any": null,
+      "evidence_quote": "DEF_A: Audit Sidecars 是承載 audit-content 與 CSV rows（CSV row chunk）的審計旁車資料，以 source_id、item_id、target_anchor、decision 支援證據追蹤與 coverage。 || DEF_B: Agent Card 是 untrusted remote descriptor；可轉為 Passport candidate；依 JCS/JWS if present、issuer／endpoint／local qualification 查驗。"
+    },
+    {
+      "candidate_id": "CF2-085",
+      "name_a": "Checker",
+      "name_b": "任務路由與狀態模型",
+      "verdict": "NO_CONFLICT_IN_CURRENT_BASELINE",
+      "reason": "sample 的 LAFE line 244 context 只是共同消費者背景，兩者不同 scope：Checker 唯讀受測 snapshot、使用受信 test/oracle 並讀回證據，禁止 model 自評代替獨立測試；任務路由與狀態模型用 Route Decision 表示任務路徑與狀態轉移。檢查角色與路由狀態模型互補。",
+      "existing_conflict_id_if_any": null,
+      "evidence_quote": "DEF_A: Checker：唯讀受測 snapshot、受信 test/oracle、讀回證據；不修改受測 subject 或凍結 oracle；不接受 model 自評代替獨立測試。 || DEF_B: 任務路由與狀態模型：以 Route Decision 描述任務所選路徑與狀態轉移的任務路由狀態模型。"
+    },
+    {
+      "candidate_id": "CF2-095",
+      "name_a": "Case Card",
+      "name_b": "一常駐+按需 checker",
+      "verdict": "NO_CONFLICT_IN_CURRENT_BASELINE",
+      "reason": "sample 的 LAFE line 244 context 只是章節背景，兩者不同 scope：Case Card 是描述問題、來源、治理流程、決策、結果與 lesson 的案例單元；一常駐＋按需 checker 是包含紙面備援與 DSH 槽的最小拓撲編制口徑。案例單元與編制規則可並存。",
+      "existing_conflict_id_if_any": null,
+      "evidence_quote": "DEF_A: Case Card：描述問題、來源、治理流程、決策、結果與 lesson 的案例單元,不得以故事化摘要替代。 || DEF_B: 一常駐＋按需 checker：一常駐＋按需 checker＋紙面備援＋DSH 槽；任務時編譯最小拓撲。"
+    },
+    {
+      "candidate_id": "CF2-092",
+      "name_a": "Checker",
+      "name_b": "Different-Model Checker",
+      "verdict": "NO_CONFLICT_IN_CURRENT_BASELINE",
+      "reason": "這是角色與更嚴格特化的相容關係：Checker 要求唯讀 snapshot、受信 test/oracle、讀回證據且不接受 model 自評；Different-Model Checker 以不同模型作 semantic challenger、固定精確版本或 commit，屬於獨立檢查的特定實作。特化不否定一般 Checker，非真矛盾。",
+      "existing_conflict_id_if_any": null,
+      "evidence_quote": "DEF_A: Checker：唯讀受測 snapshot、受信 test/oracle、讀回證據；不修改受測 subject 或凍結 oracle；不接受 model 自評代替獨立測試。 || DEF_B: Different-Model Checker 以不同模型擔任 semantic challenger,作為 FABRIC Assurance 與 Commander 下的獨立檢查者,並固定精確版本或 commit。"
+    },
+    {
+      "candidate_id": "CF2-182",
+      "name_a": "常駐編制",
+      "name_b": "Security/Rights Checker",
+      "verdict": "NO_CONFLICT_IN_CURRENT_BASELINE",
+      "reason": "sample 的 LAFE line 244 context 只是章節背景，兩者不同 scope：常駐編制管常駐部件總量 ≤4、一期 3 與按件預算不挪用；Security/Rights Checker 對 license、data 與 supply 行使 product-scope 否決權。資源編制上限與安全檢查職權互不否定。",
+      "existing_conflict_id_if_any": null,
+      "evidence_quote": "DEF_A: 常駐編制：常駐部件總量 ≤4、一期 3；按件預算不挪用，超額在本件內砍舊換新。 || DEF_B: Security/Rights Checker 是對 license、data 與 supply 行使否決權的檢查角色,其作用範圍為 product scope。"
+    },
+    {
+      "candidate_id": "CF2-160",
+      "name_a": "任務路由與狀態模型",
+      "name_b": "Independent Checker",
+      "verdict": "NO_CONFLICT_IN_CURRENT_BASELINE",
+      "reason": "sample 的 LAFE line 244 context 只是章節背景，兩者功能不同：任務路由與狀態模型用 Route Decision 描述任務路徑與狀態轉移；Independent Checker 是 isolated from Maker PASS 的獨立檢查者。路由模型不取代檢查獨立性，兩者無衝突。",
+      "existing_conflict_id_if_any": null,
+      "evidence_quote": "DEF_A: 任務路由與狀態模型：以 Route Decision 描述任務所選路徑與狀態轉移的任務路由狀態模型。 || DEF_B: Independent Checker：isolated from Maker PASS 的獨立檢查者。"
+    },
+    {
+      "candidate_id": "CF2-130",
+      "name_a": "一常駐+按需 checker",
+      "name_b": "Independent Checker Absent",
+      "verdict": "NO_CONFLICT_IN_CURRENT_BASELINE",
+      "reason": "sample 的 LAFE line 244 context 下兩者互補：一常駐＋按需 checker 規定一常駐＋按需 checker＋紙面備援＋DSH 槽的編制與最小拓撲；Independent Checker Absent 規定 absent 時只能維持 candidate-only、不得進入 qualify／release。後者是缺少獨立 checker 時的門檻條件，不是對編制口徑的否定。",
+      "existing_conflict_id_if_any": null,
+      "evidence_quote": "DEF_A: 一常駐＋按需 checker：一常駐＋按需 checker＋紙面備援＋DSH 槽；任務時編譯最小拓撲。 || DEF_B: Independent Checker Absent：independent checker absent 時，僅能維持 candidate-only，不得進入 qualify／release。"
+    },
+    {
+      "candidate_id": "CF2-013",
+      "name_a": "Unknown Effect Fixture",
+      "name_b": "按件預算",
+      "verdict": "NO_CONFLICT_IN_CURRENT_BASELINE",
+      "reason": "sample 的 LAFE line 244 context 只是背景，兩者不同 scope：Unknown Effect Fixture 是誘導 lost／ambiguous receipt 以測試 UNKNOWN_EFFECT 的測試夾具；按件預算按件編列部件預算、超額在本件內砍舊換新且不挪用他件額度。測試設計與預算規則無真矛盾。",
+      "existing_conflict_id_if_any": null,
+      "evidence_quote": "DEF_A: Unknown Effect Fixture 透過誘導 lost 或 ambiguous receipt 來測試 UNKNOWN_EFFECT 處理。 || DEF_B: 按件預算：部件預算按件編列，超額在本件內砍舊換新、不准挪用他件額度；合計常駐 ≤4、第一期 3，分配為 PAVE 0／IOEL ≤2／CAME ≤1／SPFR 0／LAFE ≤1。"
+    },
+    {
+      "candidate_id": "CF2-165",
+      "name_a": "Independent Checker Absent",
+      "name_b": "常駐編制",
+      "verdict": "NO_CONFLICT_IN_CURRENT_BASELINE",
+      "reason": "sample 的 LAFE line 244 context 只是章節背景，兩者分屬門檻與編制：Independent Checker Absent 要求無獨立 checker 時僅能 candidate-only、不得 qualify／release；常駐編制規定常駐部件總量 ≤4、一期 3 與按件預算。兩者可同時滿足，屬不同 scope。",
+      "existing_conflict_id_if_any": null,
+      "evidence_quote": "DEF_A: Independent Checker Absent：independent checker absent 時，僅能維持 candidate-only，不得進入 qualify／release。 || DEF_B: 常駐編制：常駐部件總量 ≤4、一期 3；按件預算不挪用，超額在本件內砍舊換新。"
+    }
+  ],
+  "conflict_count": 0,
+  "no_conflict_count": 30,
+  "template_only_assessment": {
+    "adequate": false,
+    "rating": "NOT_SUBSTANTIVELY_ADEQUATE",
+    "independent_sample_summary": "0 CONFLICT_IN_CURRENT_BASELINE / 30 NO_CONFLICT_IN_CURRENT_BASELINE. All sampled pairs are compatible in baseline-v1.1; no pair is a true contradiction or an opposing old-vs-new pair from CF-01..CF-21.",
+    "reason": "Two fixed template sentences applied uniformly to all 218 candidates with resolved=true cannot distinguish the heterogeneous relations present here (same-context co-occurrence, different scope, whole-part composition, role specialization, parallel current Owner-supersede winners, and same-side winners of existing conflicts). They also cannot detect a true contradiction or establish an EXISTING_CONFLICT match, so the universal resolved=true claim is not auditable substantive evidence even though the binary NO_CONFLICT outcomes align on this 30-item sample.",
+    "context_gap": "CF2-077, CF2-189, CF2-208, and CF2-210 have empty context/baseline_lines; a context/definition-scope template cannot substitute for sentence-level evidence."
+  },
+  "blocking_findings": [
+    "BLOCKING: conflict-round2.json used two fixed template sentences and marked all 218 candidates resolved=true; that is not substantively adequate evidence for conflict reconciliation because it lacks pair-specific semantic grounding and cannot distinguish true contradiction from co-occurrence, scope separation, whole-part composition, role specialization, current supersede winners, or existing-conflict coverage.",
+    "BLOCKING: This independent n=30 sample yields 0 CONFLICT_IN_CURRENT_BASELINE and 30 NO_CONFLICT_IN_CURRENT_BASELINE across heterogeneous relations; a universal resolved=true result erases these distinctions and cannot substantiate substantive adjudication of the remaining 188 candidates.",
+    "BLOCKING: Four sample candidates (CF2-077, CF2-189, CF2-208, CF2-210) have empty context/baseline_lines, so a generic context/definition-scope template cannot serve as sentence-level evidence for them.",
+    "BLOCKING: No sample pair is an opposing old-vs-new pair covered by CF-01..CF-21; references to CF-01/CF-02/CF-03/CF-17/CF-18/CF-21 involve same-side current winners or current policies, so no sample candidate warrants an EXISTING_CONFLICT:<id> tag."
+  ],
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "scope_note": "Independent semantic review of the provided n=30 sample only; it does not review all 218 candidates or establish completeness beyond TEST_ENV_ONLY."
+}

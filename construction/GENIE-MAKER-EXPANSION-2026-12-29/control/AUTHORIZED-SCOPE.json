@@ -1,0 +1,60 @@
+{
+  "scope_id": "GENIE-MAKER-EXPANSION-2026-12-29-READONLY-MINE",
+  "status": "RESOLVED",
+  "owner_authority": "Owner 2026-12-29 擴編授權（18:23/18:24 戰略更正後）",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "unlimited_by_owner": true,
+  "read_only": true,
+  "budget": {
+    "wall": 1000000000,
+    "token": 1000000000,
+    "cost": 1000000000,
+    "retry": 1000000000,
+    "subagent": 1000000000,
+    "experiment": 1000000000
+  },
+  "authorized_sources": [
+    {
+      "id": "SRC-DISCUSSION",
+      "path": "C:/Projects/Agent_Workspace/E12 & SUNF-VNMCE_Workspace/SWNF_Workspace/GENIE MAKER_Workspace/source/SWNF／GENIE MAKER_討論.md",
+      "role": "canonical-original-mine",
+      "read_only": true
+    },
+    {
+      "id": "SRC-BLUEPRINT",
+      "path": "C:/Projects/Agent_Workspace/E12 & SUNF-VNMCE_Workspace/SWNF_Workspace/GENIE MAKER_Workspace/source/SWNF／GENIE MAKER_自舉開發_藍圖.md",
+      "role": "canonical-original-mine",
+      "read_only": true
+    },
+    {
+      "id": "SRC-AES-DISCUSSION",
+      "path": "C:/Projects/Agent_Workspace/E12 & SUNF-VNMCE_Workspace/SWNF_Workspace/GENIE MAKER_Workspace/source/GENIE MAKER x AES_討論-1.md",
+      "role": "canonical-original-mine",
+      "read_only": true
+    },
+    {
+      "id": "RESEARCH-INDEX",
+      "path": "C:/Projects/Agent_Workspace/E12 & SUNF-VNMCE_Workspace/SWNF_Workspace/GENIE MAKER_Workspace/research",
+      "role": "index-and-reconciliation-baseline",
+      "read_only": true
+    },
+    {
+      "id": "AMBP-FULL",
+      "path": "C:/Projects/Agent_Workspace/E12 & SUNF-VNMCE_Workspace/SWNF_Workspace/TRACK1-GENIE-MAKER-BUILD-2026-12-29/AMBP/AMBP-FULL.md",
+      "role": "current-ambp-errata-target",
+      "read_only": true
+    },
+    {
+      "id": "BASELINE-V1.1",
+      "path": "C:/Projects/Agent_Workspace/E12 & SUNF-VNMCE_Workspace/SWNF_Workspace/TRACK3-BASELINE-V1.1-2026-12-28/baseline-v1.1/BASELINE-V1.1.md",
+      "role": "design-baseline-reference",
+      "read_only": true
+    },
+    {
+      "id": "MAKER-QUEUE",
+      "path": "C:/Projects/Agent_Workspace/AES_Workspace/CARD21-B-LEDGER-2026-12-29/queues/MAKER-INPUT-QUEUE.tsv",
+      "role": "queue-carrier-truth",
+      "read_only": true
+    }
+  ]
+}

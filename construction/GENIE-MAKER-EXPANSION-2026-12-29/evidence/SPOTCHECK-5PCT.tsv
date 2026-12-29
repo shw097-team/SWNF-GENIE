@@ -1,0 +1,101 @@
+lane_id	claim_id	source_file	line_start	line_end	quote_sha256	quote_len	anchor_valid	claim_excerpt
+A05	A05-C015	GENIE MAKER x AES_討論-1.md	9404	9404	5821d3d0da81ac73fa09ea7a2df084e450e9346d3cfb189467fa97db4f12097d	65	PASS	AES Tuned 僅管理合法訂閱下憑證切換與配置一致性，不利用多 API Key 輪替規避 OpenCode Go 訂閱配額；此為外部供應商配額，非 MAKER 內部配額分工。
+A05	A05-C043	GENIE MAKER x AES_討論-1.md	10668	10686	0ded65eea2315b308b5c7d83ef29b2fce0464425a15533953950d6e3dff9dc59	31	PASS	工程選型採已核定版本鎖定，不無條件追最新版；保留本機 LKG 回復基線，Desktop 與 Hermes 所呼叫的 Codex 版本須獨立盤點與留證。
+A05	A05-C044	GENIE MAKER x AES_討論-1.md	10749	10793	53cd8840fc053d1c9f589d75b2c68f05e4929285969f26ed1283e783657b9980	44	PASS	MVP 是正式可交付版本；以真實 AES 任務做調校前後配對比較，發布要求必要工程能力、安全與權限無退化，且至少取得明確協作或效率增益證據，不預先承諾 20/30/50%。
+A06	A06-012	GENIE MAKER x AES_討論-1.md	11218	11225	ba5c477d0b6bd14918a0fdddb2ffc85d83539244abb6ff83dcc226a0698b1a40	23	PASS	DeepSeek V4.1 Flash 1214 的兩個 Model ID 必須區分：deepseek-v4.1-flash 與 deepseek-v4.1-flash-fast；v0.1 僅以 Standard Flash 為預設，Fas
+A06	A06-023	GENIE MAKER x AES_討論-1.md	12051	12074	55cd948cfdbb16612ab5107b67ba48f2b8746086f9393f6827f24f00cfcfe040	73	PASS	Hermes 端驗收須確認 Hermes 實際呼叫的 Codex Binary，而非互動 PowerShell 的 codex --version；並查 executable、使用者、CODEX_HOME、Profile／參數覆寫、API 
+A06	A06-043	GENIE MAKER x AES_討論-1.md	12152	12163	1d2a26a7cfa1d5cb83645ed9f334459489f6b55785526d84d492e0d78a983259	30	PASS	單人單機不需四個 Lane 常駐；研究與唯讀工作可平行，本機正式配置更新必須由單一寫入者執行。
+A12	A12-A01-C01-032	GENIE MAKER x AES_討論-1.md	241	241	888b886f6217f4b6ce585445bb9a5d280363aa8ec3eeede40e139f14068328dc	36	PASS	12/26 研究把 MAKER 執行宿主序寫成 Hermes-first、DSH 候選、Codex 專業 Builder。
+A12	A12-A01-C01-056	GENIE MAKER x AES_討論-1.md	424	424	509e4961da15701d6969cbf7a6b545ec135a331aabf503444a8779d4074c9cff	67	PASS	避免第二套 ECP：工程 BUILD 由 AES 主導執行契約，SWNF/GENIE 管理上層產品 Mission/語意身分/權限/成果，以型別化 Request/Receipt/Handoff 串接。
+A12	A12-A01-C02-013	GENIE MAKER x AES_討論-1.md	571	571	5ef9837a4824139563ca142da56d4144aa0c8588bd152000d0e28084cb06bfb8	40	PASS	工程 Intent Ledger 與保真 → PA-ASES＋AES 承接。
+A12	A12-A01-C02-018	GENIE MAKER x AES_討論-1.md	577	577	c6ab0e740038c5e8b7aaae06fd834c9a232bc1670e2d640f0074bb75afd2265e	44	PASS	工程執行及 Effect 收據 → AES＋Native Codex/FDE 承接。
+A12	A12-A01-C02-019	GENIE MAKER x AES_討論-1.md	578	578	56415a5f2941786d25fead134c20a53fba30cf500844b1f88f17605388bd2aeb	42	PASS	工程 Oracle、FSAR、驗收 → AES＋PA Assurance 承接。
+A12	A12-A01-C02-033	GENIE MAKER x AES_討論-1.md	673	673	e12f6e058c32796c0bdc0a2dc8f80aa8d316e2beebb00b55359739e5c2c72774	53	PASS	優先序 P0：AES v1.1.0 作為工程 Provider Baseline，採用既有工程功能。
+A12	A12-A01-C02-054	GENIE MAKER x AES_討論-1.md	663	663	368422ce9fb4e11d0e5a341194bb68fa7ecb9466a5d2272d30bf92842ab4d604	15	PASS	Hermes 仍為使用者產品宿主候選（後續軌），AES 成為首選工程建造引擎。
+A12	A12-A01-C03-009	GENIE MAKER x AES_討論-1.md	942	942	6c949af1ede1ab025a1ad1d70fbcc1a0dfab5d2415c7244f577962d204aabdc9	30	PASS	裁決：凍結 AES v1.1.0 全棧全內鏈（高度推薦）。
+A12	A12-A01-C04-008	GENIE MAKER x AES_討論-1.md	1403	1403	6fda0f411526668f7231f8c40a88521784b247cfc57d8094d44e21326fb303a5	32	PASS	提案把 Hermes Coordinator 設為唯一 Owner 互動入口。
+A12	A12-A01-C04-010	GENIE MAKER x AES_討論-1.md	1434	1434	9faff5ea0d6ff40c28abdfe31f9795855c50e9bbab9cc7e04a094fe7652efaeb	29	PASS	全系統驗收模式：多項客觀測試平行執行＋單一驗收權威。
+A12	A12-A01-C04-020	GENIE MAKER x AES_討論-1.md	1516	1516	ab10e3d9443cd01ccffc84ec406f158579a690816ff298214c7e59c7fe757cb0	64	PASS	不是刪除 AES 全部功能，而是以成熟原生能力替換原為特定 Harness 自建的機制。
+A12	A12-A01-C04-032	GENIE MAKER x AES_討論-1.md	1607	1607	c366eba23cb85cce4d6b27f72b05463c56df9b833629a52fc1f3449f3d138384	53	PASS	第二級按缺口採用：pytest/Vitest 作 Python/TypeScript 客觀測試，復用現有測試生態。
+A12	A12-A02-C06-001	GENIE MAKER x AES_討論-1.md	2205	2205	a3d706951050e4fb61b86b3f60d015e03fed45baf231e337f5c8ce59e9b99b63	50	PASS	將兩個大型工程問題分階段（先產品化/語意/調派移植，再施工宿主移植）比一次全面重構更符合降低變更範圍原則。
+A12	A12-A02-C06-010	GENIE MAKER x AES_討論-1.md	2280	2280	4772ac5aa56e35fca34e8eb5fe76d318516a9a45c0bbb53baac8157c9c14969a	60	PASS	官方 Coding Agent Benchmark 使用 Claude Code Harness，非 DSH/Codex 對照。
+A12	A12-A02-C07-021	GENIE MAKER x AES_討論-1.md	2828	2828	fff80a1e36a19c13e9f575fd513d7a6ce618f53041fe9d78bb1ed5886e619f22	32	PASS	評估：雙 Harness 客觀對照評估必要性高、價值性高、可落地性高。
+A12	A12-A02-C07-043	GENIE MAKER x AES_討論-1.md	2958	2958	f3dbbc4aa01b03000a6074dbed3d38082b10d19dcdfed6184295dbcde9377c3b	77	PASS	Shared Core 雙宿主、H&C 長期保留、確定性 Profile 路由、D01-D20 均為本次候選工程決策，尚未經使用者正式核准。
+A12	A12-A02-C07-051	GENIE MAKER x AES_討論-1.md	3023	3023	1e0bbe009006ad2d6c3404ac95bf2adfe326c92f8223a19f2bdb77cbac620365	22	PASS	Owner 第四回合提問：Codex Harness 專為 OpenAI 模型撰寫，使用 DeepSeek 模型是否有摩擦稅？在自家 DSH 是否更低摩擦/更強？
+A12	A12-A02-C08-009	GENIE MAKER x AES_討論-1.md	3193	3193	ba69aef483677ba0707caba94e79bc3ed8c9e19b4c245487d4b0c828354e8cc5	51	PASS	即使模型完全相同，錯誤 Harness 接線仍會造成額外成本、工具能力損失及工程失敗。
+A12	A12-A02-C08-039	GENIE MAKER x AES_討論-1.md	3430	3430	6e8b8ff9615ee89b88fb4ffdc6336e80e473f10e59bc1b4af4bf26556307c386	13	PASS	摩擦稅第一類 Protocol Friction（API/SSE/工具呼叫格式/能力宣告）已有官方低摩擦方案：Native Responses API+專屬 Model Catalog，避免本地轉接。
+A12	A12-A02-C09-004	GENIE MAKER x AES_討論-1.md	3570	3570	942a41d2abf34a1d6a9660ad314b246ce5b6828dbf623b5ae00998064a46c747	47	PASS	外部輪子總表：DSH Native Adapter 深層模型整合列 P1 H&D 採用。
+A12	A12-A02-C09-007	GENIE MAKER x AES_討論-1.md	3573	3573	ba9d43a554bda5ac655b3e571fb5874faaec98d5643338d61598993635dc2aa2	51	PASS	外部輪子總表：Codex-to-DSH MCP Bridge 列 P3 僅參考。
+A12	A12-A02-C09-012	GENIE MAKER x AES_討論-1.md	3597	3597	69563e6f7ac1b63770eb531787fa34fdce3b2c06e1b8fc900226fd6c7d2f4416	32	PASS	1214 自 12/14 發布至研究日僅 12 天。
+A12	A12-A02-C09-023	GENIE MAKER x AES_討論-1.md	3669	3669	5f795a56f759259de2d499a8ecdd56043de2238cf90124782f8c0e3fb294c2b0	23	PASS	不推薦工程鏈的重複讀取、重複推理、重複拆解及多重上下文消耗。
+A12	A12-A02-C09-035	GENIE MAKER x AES_討論-1.md	3857	3857	055e1a5b2ae58a1f4ccdafdf1bcc66e0c7dd6d0fe5252a6581cb5afb16c59ba7	18	PASS	推理策略：客觀測試執行以工具為主。
+A12	A12-A02-C10-003	GENIE MAKER x AES_討論-1.md	4003	4003	8662c5449b56bcf1d4e31f41dd2e07f63a186ba2cf92ba9346a8ae8a5e738279	38	PASS	工程定性評估：Model Identity Receipt 必要性高、價值性高、可落地性高。
+A12	A12-A02-C10-033	GENIE MAKER x AES_討論-1.md	4194	4194	52292a99ed64d8c41a4d0db68f306bbda888de3e5b7c787b8bd0a691e31bd533	74	PASS	本回合方法修正：不以 AES 資產復用優勢直接判 Codex 較好，獨立鑑定兩組合在公開技術社群的實際地位。
+A12	A12-A02-C10-036	GENIE MAKER x AES_討論-1.md	4216	4216	eb26c804a6cf18e41c492f9ece54b3517f228b5848275f9fa21cb9859989b2fc	36	PASS	裁決：Codex 通用工程生態成熟度較具優勢（證據強度高）。
+A12	A12-A02-C10-051	GENIE MAKER x AES_討論-1.md	4342	4342	817b879beef64c771003c14e50557761fc1052acd5807e1ccf62e8e62763b4b3	70	PASS	HN 228 points/132 comments 只能列 DSH 整體技術熱度，不能全歸 DSH+1214 專屬熱度（討論含多模型如 GLM）。
+A34	A34-C02-010	GENIE MAKER x AES_討論-1.md	4932	4932	38d91e33b460f1260b5a3d65d5df4eacae96c6f39b97468e793aed5d2282a892	81	PASS	原報告支持把工程收斂與鏈路優化作 H&C 重構前獨立階段。
+A34	A34-C02-036	GENIE MAKER x AES_討論-1.md	5212	5219	acce243477ab6e90714c842edca6e267369a279d4e8bb8ef0e51c3e8739f30b1	42	PASS	凍結基線須涵蓋 Git、Provider、Harness、Capability、Workflow、Toolchain、Performance 及 Assurance 八類。
+A34	A34-C03-033	GENIE MAKER x AES_討論-1.md	5499	5508	658e39ba474e93a3e247a5a69939d44b18114a86241d0caf8286ffcba5b309d4	28	PASS	不預先建造通用 LLM Gateway、Agent Framework、Workflow Engine、Vector DB、Session Engine、完整 Observability Platform、Multi-Agent Orche
+A34	A34-C04-010	GENIE MAKER x AES_討論-1.md	5828	5828	b055978d19d6e6eb258d6bc79bb73185ce97f62f350c493d7f239f39dacb2351	48	PASS	Roadmap 不應擴張成八套獨立工程框架；每一 Wave 只是不同施工目的及驗收邊界。
+A34	A34-C04-027	GENIE MAKER x AES_討論-1.md	5970	5970	49c5b6b74715479e069bfca92f2d41d2af1a4a9f955abeac0321a8df5661be63	67	PASS	原報告推薦順序為先調校施工工具、再收斂工程體系、最後產品架構重構。
+A34	A34-C05-009	GENIE MAKER x AES_討論-1.md	6205	6205	1bec7f3cbfc67b9f9f2d2818f32d15b37740067402e8faaa27894a115041ca13	37	PASS	採用 Native Capability Reuse。
+A34	A34-C05-024	GENIE MAKER x AES_討論-1.md	6242	6242	916cc6fb777738711edbd48a7ad20fa503b37fbd18463a6be986b561e6a5b10f	18	PASS	保留 RealUse Dogfood。
+A34	A34-C05-027	GENIE MAKER x AES_討論-1.md	6252	6252	0176cac59cb46164d2cf24b64b33beee16b6e94ce66207a1076d16e0b7415140	98	PASS	Greenfield 原意是保留原意、需求、功能、責任與定位，但不強制承襲歷史物理實作、舊技術選型及所有施工形式。
+A34	A34-C05-038	GENIE MAKER x AES_討論-1.md	6459	6473	052df5c2e48b7bfc75ca8486c780ac07007780e919df862a871b863cc8c34611	27	PASS	原規劃在 AES Converged 的大部分工作並未取消，而是重新分配至後續重構期間及目標系統收斂階段。
+A34	A34-C06-039	GENIE MAKER x AES_討論-1.md	6841	6841	fc210acfba2022b529f607b84db44769e9bd082ea4f824205a6128577c263f10	55	PASS	高信心是對工程策略及施工順序的推薦信心，不是宣稱已取得比較實驗證明。
+A34	A34-C07-010	GENIE MAKER x AES_討論-1.md	7101	7101	dd1bca666bdb75b21ac967057d8f4540d678ba1481bbcc7ffbf2bb1609f9110a	32	PASS	保留 Single Canonical Writer。
+A34	A34-C07-018	GENIE MAKER x AES_討論-1.md	7124	7124	264434d5f7ba5c6dc0330d3cfa8c3b3046c5b68dd8f5de9cf86bdbcdfbbdac56	47	PASS	不重複造輪子，應復用 DeepSeek 官方方案與 Codex 原生能力。
+A34	A34-C07-035	GENIE MAKER x AES_討論-1.md	7273	7273	d189cfbb3d661b9d5d0fcd3d0d8c716bedb862f78a427a29c6dc2e69e146645e	48	PASS	推理深度增加不等於程式碼品質必然增加；模型效率提升也不等於所有工程品質維度同步提升。
+A34	A34-C07-040	GENIE MAKER x AES_討論-1.md	7299	7299	c6bc619a60d0c9156400340fca53b0b337f4be1bebf4c4f98147cec4bd6d3383	180	PASS	DeepSeek 官方 12 月 14 日 Coding Benchmark 使用 Claude Code 而非 Codex/AES，不能當成 AES Tuned 實測效能。
+A34	A34-C08-007	GENIE MAKER x AES_討論-1.md	7529	7529	42cfb277c978b9a0b4caf628a2c247ae8321e1d1e39e076997cdd7ca9b630aef	32	PASS	目錄回傳的模型版本屬供應商宣告證據，不是模型權重密碼學認證。
+A34	A34-C08-010	GENIE MAKER x AES_討論-1.md	7543	7543	d999cca6fa8836c778a70b102012d4ce7f0df884a2378f8ab14079bb8b51111d	27	PASS	DeepSeek 1214 專屬 Model Catalog 是整個調校最重要的項目之一。
+A34	A34-C08-013	GENIE MAKER x AES_討論-1.md	7579	7579	33f64349058c7474ca6b062be4b2336e0780fc787d3bc03df0cc19a53329fb0a	98	PASS	把 supports_parallel_tool_calls 設為 true 只告知 Codex 可用模式，不會讓不支援的 Gateway 自動取得能力。
+A34	A34-C08-017	GENIE MAKER x AES_討論-1.md	7622	7622	a7e105234248ece207ebf9e1c96d02b16844b7ce4b18eebb7eb15c23a627e5d5	33	PASS	不應自行重寫全部模型目錄，也不應盲目保留原廠專屬工具及服務宣告。
+A34	A34-C09-013	GENIE MAKER x AES_討論-1.md	7977	7977	97e1b9ca14add4ff090fe81c6a4159aca9668769e35f523ee5271f3aa4f53fdf	31	PASS	不覆寫 evidence/r19 既有封存證據。
+A34	A34-C09-022	GENIE MAKER x AES_討論-1.md	8035	8035	db68d0b61bd7b3527b24446b6018730f8b656751daddac4e900077d4f8cb5586	67	PASS	T2 調校 Reasoning、Code Mode、Apply Patch、Context、Session、Cache、原生工具及平行施工。
+A34	A34-C09-028	GENIE MAKER x AES_討論-1.md	8107	8107	386259c6b8c5942671019b620318a060fc1c4fa6fbe467f63db92fc493201ab3	59	PASS	AES r19 文件保留歷史驗證中的 78 項狀態誠實性紀錄，不得被調校施工刪除或改寫為 PASS。
+A34	A34-C09-054	GENIE MAKER x AES_討論-1.md	8344	8344	7be8d3d5a19db533265fef753bea30ede63b792c8fa4aeeae260ee812cf57151	33	PASS	不將新增通用 Gateway 作為前置。
+A34	A34-C10-001	GENIE MAKER x AES_討論-1.md	8374	8376	5f40b6a57d189c48ffd8ec58a0c8d32745e84c42a307cdd365b60cbc3f990954	39	PASS	Codex Native Tuned 採 High Default、Low Fast、Max On-demand；使用 Native Tools、JIT Context、Controlled Parallelism。
+A34	A34-C10-010	GENIE MAKER x AES_討論-1.md	8434	8434	d7e278836c59c0d83c1ed741bf92b726c685bb72b324877c88b9b72005b3d7d3	54	PASS	AES Tuned 應是一項小而有效的施工工具最佳化工程，而不是另一個大型產品開發專案。
+B12	B12-C018	SWNF／GENIE MAKER_自舉開發_藍圖.md	82	82	e0401ff8328970dc0f0be29248e54f4e3765fbddd34693b9ee1681aadd3f2e08	15	PASS	根因：多個 Scheduler、Session、tool registry 自認權威，造成多 Agent 越權或重複施工。
+B12	B12-C033	SWNF／GENIE MAKER_自舉開發_藍圖.md	184	184	7cf4f5d8340fe2ed0afbd65da0eedfe7d8042577669976ff51a7b2af0b71498a	38	PASS	語意世界資料層以 Python typed model＋SQLite/FTS5＋files/Git 為候選；不造 DB/graph/vector engine。
+B12	B12-C083	SWNF／GENIE MAKER_自舉開發_藍圖.md	1373	1373	71329e9c8cb7ffe361662a86f737f6755d62adb078194fc5731a36515d1303fd	47	PASS	Owner B08 要求重構同時達到最小自建工程量、最多現有原生能力復用、符合最新 AI 趨勢與語意世界原生技術。
+B12	B12-C097	SWNF／GENIE MAKER_自舉開發_藍圖.md	1887	1887	ba754a017bd16478ed735ce83a6c0f5fd96703a470fdb609d65759030e84dfee	42	PASS	附錄 D.1 稱 MAKER 為產品編譯使用面，不擅自增加第十二 PRODUCT；本地 Creator 早期、市場化後續。
+B12	B12-C099	SWNF／GENIE MAKER_自舉開發_藍圖.md	1901	1935	2dc86821a503eaf1c62ec555e2bc220a6619d7ef67c93584e478c0390687fdd3	36	PASS	MVP 核心能力代表含 CAP-MISSION-PREDEV 需求到施工契約、CAP-SBB、CAP-CONTEXT、CAP-MEMORY、CAP-EVIDENCE、CAP-QUAL、CAP-SUPERVISION、CAP-RUIN、CAP
+B12	B12-C101	SWNF／GENIE MAKER_自舉開發_藍圖.md	1939	1964	75f5b0103251e10beed44c127d31db2765ae47f9fe85d7f787e91fda1cb97641	47	PASS	附錄 D.3 列 18 個 Platform ID、30 個 Runtime Unit，但同一物理模組可承接多個 logical kinds，不要求 18 平台或 30 程序。
+D03	D03-014	SWNF／GENIE MAKER_討論.md	5189	5189	4fcdf7bce4e79ca7aeaa39254fe7fdcfcf56a88b3035ec1e6a56c26de83501d6	111	PASS	研究裁決：將 SWOF 優先實作為可動態納入不同 Agent Harness 的 Fabric 治理體系，比直接開發功能龐大的 GENIE App 更符合 SWOF 深層設計原意；但不得承諾永不出現狀態污染或維護失敗。
+D03	D03-044	SWNF／GENIE MAKER_討論.md	6858	6858	f6454ebbb73d3b3cae8489361bb22805c41bcd9e6d382f86290aa3d222c4cf8f	77	PASS	Owner 12/7 23:19 質疑：前回合是否只以 Agent Harness 角度思考，忽略原本「AI 語意世界.原生.FABRIC」的設計原意、功能、目標與架構優勢；並追問 SWOF 是否改名 SWNF、民眾接觸單位與實際工作單位（
+D03	D03-050	SWNF／GENIE MAKER_討論.md	7187	7187	7a4349e0628630495b73bc1048b2648bf916a1e658db11ca6ed85ee9076bb762	43	PASS	能力原子化與多尺度重用：外部 Agent Harness 不必永遠以完整產品形態納入，可按完整產品（Hermes Desktop）、完整 Runtime（Codex Harness）、子系統（Memory OS）、Engine（Pi 類 A
+D04	D04-008	SWNF／GENIE MAKER_討論.md	7432	7445	02104a5fbcafb4cab5f59e94170ea7bd5ab4c78fea3c2230492a7e47b53b5d31	24	PASS	原生 Fabric 八必要特徵：World-first、Capability-first、Semantic Composition、Evidence-governed、Provider-neutral、JIT Materialization
+D04	D04-038	SWNF／GENIE MAKER_討論.md	8915	8971	77da915634a175f0e65f939fd0d9bcf4b845e02267a02babec7f0edf51a6b78b	110	PASS	Hindsight 1.3 從 Memory 延伸到 Knowledge Banks（Memory/Knowledge、Retrieval/rerank、Multimodal、API/SDK/CLI/MCP）；應列 PD06 複合資料能力 
+D04	D04-048	SWNF／GENIE MAKER_討論.md	9479	9513	e88fbb006a2aea95a268827acec757906d2af1ddf589858bd41ff2cb685c22e3	42	PASS	優先重用標準：MCP（Tool/Resource/外部功能）、Agent Skills（可攜技能）、Skills over MCP（動態發現載入候選）、A2A（跨 Agent/Runtime 交接）、AG-UI（UI 事件投影）、JSON 
+D12	D12-C001	SWNF／GENIE MAKER_討論.md	13	13	af7f0434331f908aaa3414a810ba3e2b4723b940394c0f28699e42f0b0f2e1d1	73	PASS	研究母體要求對 SWOF 的設計原意、需求、痛點、功能、技術選型、目標與要求進行研究分析、交叉比對與鑑定評估，並產出完整報告，構成九維基線抽取的方法論來源。
+D12	D12-C022	SWNF／GENIE MAKER_討論.md	647	647	e20f774b0de7b22ffc0f6331a3c459cb50aa333273dad95820d51bcec2b4f1b9	60	PASS	舊版把 Hermes Desktop 列為後續 MVP 推薦桌面基座與高優先候選，屬 Hermes-first 宿主序。
+D12	D12-C065	SWNF／GENIE MAKER_討論.md	2701	2711	c255e65be7a7527f8431a5965036a2b7a4d2ce9a4969e628a7137c5daef00118	46	PASS	GENIE 應消費既有 HG-KSEOS（控制平面）、SBL（Build／Test／Repair）、Fabric（Runtime／Capability）、PIPD-LS-SP（施工契約）、SWOF Repo（既有契約、程式、效果與證據），不
+D12	D12-C068	SWNF／GENIE MAKER_討論.md	2801	2813	654f1c689e7829062f03477a0d4e5151ecd816eb483111c5b5b1a9dc2879312b	45	PASS	本地 Creator 治理應按風險分級：先配置與合格元件、再宣告式面板、确有必要才生成可執行插件；字體放大與安裝可執行系統命令插件不應承擔相同治理成本，但快速更新也不能成為任意程式碼取得主 Renderer、憑證或完整 OS 權限的理由。
+D12	D12-C098	SWNF／GENIE MAKER_討論.md	4125	4137	6092e87f50f92e343fd47f612baf48ece2e9c57b288a43838fc80d298a4414e9	28	PASS	跨 Agent 協作的核心價值，不是再建一份聊天紀錄庫，而是讓 GPT 研究、Claude Code 修改、Hermes 分析等不同工作仍共享同一個主權語意世界及正式任務（Mission、Source、State、Rights、Eviden
+D12	D12-C108	SWNF／GENIE MAKER_討論.md	4534	4544	c55f04de2ccf4a4a95e2e4dedd3ad086aedab0237bee7a3ba7939e4994a5f3f4	46	PASS	五種工程路線為 A 直接使用、B 設定及插件、C 薄型產品整合、D 受控 Fork、E 完全自主重建；建議 C 為主要目標、B 為優先實現方式、D 為必要補充，不建議直接選 E。
+D56	D56-D05-018	SWNF／GENIE MAKER_討論.md	10116	10132	21a3019a0cf0ef9e389d6fc6ab0ade47c2ff72ae3c27b3c1703a3659d92803b2	24	PASS	Owner 明確界定全系統為唯一、單人、單機 Owner，要求快速迭代、Native E2E 自主執行閉環、無人值守高自動化長任務，並適當重用外部現成能力以降低自建工程量。
+D56	D56-D05-044	SWNF／GENIE MAKER_討論.md	11361	11397	cac53365b3484f1a7b69367cd25204047f69ae7d4862f82cc85a3fb87f9644fe	24	PASS	治理深度應按「工作目的/成果成熟度 × 實際作用風險」裁決；四種工程 Profile 不是四套治理系統，正式 PD13 安全、權限及 Claim Ceiling 不因較輕量配置失效；Claim Ceiling 讓系統可誠實宣稱 Local 
+D56	D56-D05-059	SWNF／GENIE MAKER_討論.md	11981	12000	93a6c1a964360a2156357faf792a17ed3f46aa0a07230539c3ebdc6c07698e76	48	PASS	LangChain、LangGraph、Langfuse 值得導入但不能全部強制使用；三者都必須服從原有 SWNF 語意契約，不應建立第二個正式世界、記憶系統、工作控制面或驗收權威。
+D56	D56-D06-010	SWNF／GENIE MAKER_討論.md	12304	12304	4a3a8b7c769d44b187f0bd5e287dcd7b86cc59796b887402476a25fd99040527	179	PASS	GENIE 早期 DOC-FF-05 將 MAKER 定位為產品及工件編譯器而非另一個 Coding Agent，vol-37 進一步區分 MAKER Compiler、工程 Agent 與獨立 Checker。
+D56	D56-D06-026	SWNF／GENIE MAKER_討論.md	12813	12847	3330f4a7c572200198c8a136fd6e8d55fdb017de3e8442aa977ae461e9c77bce	42	PASS	ESM/ESMM 重構為 Typed Semantic Capability Composition，不先建完整專屬語意虛擬機；Semantic Program 宣告目標、輸入、輸出、限制及必要能力（Research/Knowledge/A
+D56	D56-D06-041	SWNF／GENIE MAKER_討論.md	13432	13452	5672f9dd1b5519b0e7697f42d0bad732915133fe9f22066f709a4bf77572a751	36	PASS	自舉/DOGFOOD 採隔離版本飛輪：用目前可用 vN 製作 vN+1，必要驗證通過才切換，失敗保留原版本；研究警告整體重寫 Harness 可能過度擬合及破壞模組，故初次 Greenfield 重構後，一旦有真實可用版本，AI 自我改善不
+D78	D78-D07-C01-25	SWNF／GENIE MAKER_討論.md	14856	14874	f592407ad2ed88eded206e3e316212e2b96905cfd09820b8994afb994430bd7a	44	PASS	MAKER 初期四模式為 COMPOSE、BUILD、IMPORT、EVOLVE；首版先完成 COMPOSE 與 BUILD 最小閉環。
+D78	D78-D07-C01-29	SWNF／GENIE MAKER_討論.md	14469	14477	467ad0ba978c1dda7763a811e1995f5b9463bc6042fc54752c3bfd2d55bfd878	17	PASS	概念 UI 將 MAKER 工作流表示為研究→編譯→施工→驗證，並以候選版本施工作為狀態示例。
+D78	D78-D07-C02-09	SWNF／GENIE MAKER_討論.md	15019	15019	39184e3694218a3d41913868b49475e9a0be41abb6b1972a841d908c9ea40c83	74	PASS	PA-ASES 若已擁有工程 Job 控制權，Hermes 不應同時替同一 Job 做另一套自主 Retry、DAG 調度與恢復。
+D78	D78-D07-C02-29	SWNF／GENIE MAKER_討論.md	15181	15205	45335068a856f6b3220c60c87166756ee342084d5e3d48604b86d1331030d03c	23	PASS	首版外部輪子優先重用 Hermes Desktop/Webapp/UI Kit/Plugin SDK/Agent/Skills/Delegation/Routines/SessionDB、PA-ASES、OpenSpec、Codex、SQL
+D78	D78-D07-C03-24	SWNF／GENIE MAKER_討論.md	15683	15687	ce316695900731ff4d1f1bcddcdf77efd4940d54a6eb10a1ca8840292ee9bb60	92	PASS	REA 對 SWNF 最有價值的角色是 Architecture Recovery、Behavior Discovery、Dependency Investigation、Evidence Collection，而非承諾全部自動變成可用插件
+D78	D78-D07-C04-11	SWNF／GENIE MAKER_討論.md	15936	15970	b7311399294a9b298390dde6d8d4af2aaec5bd8bdc85c621ea6e3067549fe2a9	11	PASS	Graph-Composed GENIE APP 概念將 World Navigation、Conversation、MAKER、Artifacts、Mission/Progress、Capabilities、Composable UI H
+D78	D78-D07-C04-35	SWNF／GENIE MAKER_討論.md	16267	16271	a2e0b5a9fb579bbad6de2207e41db6083d7d4c4ec07d4ef48e4f81c86cb4fa8c	39	PASS	直接抽取合併可能造成同一工作有兩套 Session State、Retry Controller、Tool Registry、事件模型與權限判斷，形成 State Pollution 與工程膨脹。
+D78	D78-D07-C05-22	SWNF／GENIE MAKER_討論.md	16576	16576	3b0c9f273e253df819da6acf1011154802194f2b64c616b71f5b31a7f0e4c873	33	PASS	REA 不應被用來繞過原生服務授權、憑證控制或商業產品的使用限制。
+D78	D78-D07-C05-23	SWNF／GENIE MAKER_討論.md	16580	16586	b5bd374a73dcf244fb927e6291ee186e258d219c9d63ce659c224c817075ec21	44	PASS	MVP 策略：現在導入方法、保留架構接線，但不要現在完成全量 Harness 解構。
+D78	D78-D08-C01-06	SWNF／GENIE MAKER_討論.md	16843	16843	7f9b8982b387d20ded99b8c7e5a0150e252f16a419b807b066849128ed8e3e3f	21	PASS	不需要把所有工作都提高至正式產品發布等級。
+D78	D78-D08-C01-27	SWNF／GENIE MAKER_討論.md	17101	17104	902007e40bad208ebd606da7fca28febb81b94985a2dc599d8ce830235191383	36	PASS	助理以「Hermes 先取得可用成果，再由 MAKER 自舉移植至 DSH」為候選主線，重核產品依賴、跨宿主插件兼容與現成 Coding/移植/驗證/長任務恢復工具，重點是避免做出兩套 GENIE。
+D78	D78-D08-C02-18	SWNF／GENIE MAKER_討論.md	17441	17441	a51ace87e68e9ff970cd8c60a8a0f0c9bacb9fa7921e7b0335501dd69869b5ca	65	PASS	報告稱 Hermes-first 價值是早取得產品成果、DSH-compatible 價值是未來架構自由度；其中 Hermes-first 初期順序已被 12-29 Muse L1 定案取代。
+D78	D78-D08-C03-10	SWNF／GENIE MAKER_討論.md	17848	17856	3a555b8613cf56a3971b671a9aba048f5ba09e7e009dec4d47bb8175c8aa631e	13	PASS	對外 GENIE MAKER 是使用者唯一產品製作入口，底層由 SWNF Execution/Authority/Evidence 真正執行、測試、停止、恢復、版本與效果控制。
+D78	D78-D08-C03-18	SWNF／GENIE MAKER_討論.md	17919	17934	3528ffd90fd473e279c1a3b28cb0e8d98bc7f611045eed9f88bc94bf08ef8bb9	41	PASS	建議方法組合：FDE、Vertical Slice、Walking Skeleton、Spec-driven、TDD/ATDD、Characterization Tests、Ports & Adapters、Branch by Abstra
+D78	D78-D08-C03-34	SWNF／GENIE MAKER_討論.md	18050	18078	21069dbd78b8c7254d07f4072ca27ea5ac03d5dbc9683645c9c89f9a7788bb82	25	PASS	單機部署建議包含 OWNER LOCAL COMPUTER、SWNF/GENIE Core 單一共用模組化核心、按需 Codex/PA-ASES/REA Worker、隔離 DSH Compatibility Workspace 與 Loc
+D78	D78-D08-C03-38	SWNF／GENIE MAKER_討論.md	18096	18096	d60aab0fcc3b98c77974764daa52f650f7bc7d2ecd527e24cdc2d32e779dc026	20	PASS	Windows 條件表列「模型服務額度及成本控制」為必要；與現行無配額相衝突，固定額度不採，真錢/付費與成本真門仍保留。
+D78	D78-D08-C03-51	SWNF／GENIE MAKER_討論.md	18247	18251	5983276db6ae802f97c943be2e000f77c4443e0620fe952d0a61c907dd0ff362	75	PASS	真正有價值的移植成果不是 DSH 顯示 MAKER UI，而是 DSH 版 MAKER 能消費同一 SWNF 世界、同一 Artifact、執行同類工作並真正製作下一個 GENIE。
+D78	D78-D08-C04-21	SWNF／GENIE MAKER_討論.md	18407	18411	3d7d50df519f2592990b10d48f616646d1c813438edea6bba3113c054fd25e50	37	PASS	不建議在未施工前宣稱節省 80%/90% 工時；應比較三種真實成本與未來維護成本。

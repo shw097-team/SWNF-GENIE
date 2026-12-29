@@ -1,0 +1,63 @@
+{
+  "as_of_utc": "2026-12-29T10:43:29Z",
+  "checks": {
+    "card31_interlock_ok": true,
+    "denominator": "116/300",
+    "expiry_due_flags": {
+      "lapse_90d_at_utc": "2027-03-29T00:00:00Z",
+      "lapse_90d_due": false,
+      "report_30d_at_utc": "2027-01-28T00:00:00Z",
+      "report_30d_due": false
+    },
+    "peer_heartbeat_checks": {
+      "W-CARD18-PROPOSAL-DAILY": {
+        "age_seconds": 31.188718,
+        "fresh": true,
+        "grace_seconds": 300,
+        "last_heartbeat_utc": "2026-12-29T10:42:58Z",
+        "max_age_seconds": 108000,
+        "reason": "FRESH",
+        "trigger_source": "scheduled",
+        "watcher_id": "W-CARD18-PROPOSAL-DAILY"
+      },
+      "W-SOAK-C5-3H": {
+        "age_seconds": 36.188718,
+        "fresh": true,
+        "grace_seconds": 120,
+        "last_heartbeat_utc": "2026-12-29T10:42:53Z",
+        "max_age_seconds": 14400,
+        "reason": "FRESH",
+        "trigger_source": "scheduled",
+        "watcher_id": "W-SOAK-C5-3H"
+      }
+    },
+    "peer_heartbeat_failures": [],
+    "this_run_checks": [
+      "live_denominator_read",
+      "subject_digest_compare",
+      "criterion_digest_compare",
+      "expiry_30d_90d_recompute",
+      "peer_deadman_w_soak_and_w_card18"
+    ]
+  },
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "criterion_digest": "sha256:1726e63dadeba6e75823f75317bda81d24a0575775cb4c6f33a9b4bfeee16507",
+  "criterion_revision": "CARD5-GATE-v2.0-FINAL-2026-12-29T17:38+08",
+  "denominator_current": 116,
+  "denominator_target": 300,
+  "elapsed_ms": 31.16,
+  "heartbeat_at_utc": "2026-12-29T10:43:29Z",
+  "heartbeat_digest": "sha256:82dbac205b49d4564960f9c5c4e8599c59a84ac8d00f64b4cf36158018510d81",
+  "heartbeat_id": "HB-F324D2135EA13653",
+  "input_snapshot_hash": "sha256:d4fa2f08e26536c09272327de699ce8f4e51ee2fa18fbf0884c627ea8603d6e7",
+  "kind": "CARD5_WATCHER_HEARTBEAT",
+  "pid": 31576,
+  "scheduler_kind": "WINDOWS_TASK_SCHEDULER",
+  "scheduler_task": "SWNF-CARD5-W-EXPIRY-DAILY",
+  "schema": "CARD5_WATCHER_HEARTBEAT/1",
+  "status": "OK",
+  "subject_digest": "sha256:8ac7523580a7201a72c79c9095ba105ae9e8ca4eeaf1cee2e343c202684c6f0e",
+  "trigger_source": "scheduled",
+  "watcher_id": "W-EXPIRY-DAILY",
+  "work_performed": true
+}

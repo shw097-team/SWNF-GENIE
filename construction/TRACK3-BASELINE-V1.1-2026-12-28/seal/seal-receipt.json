@@ -1,0 +1,21 @@
+{
+  "schema": "SWNF-T3-V11-SEAL-RECEIPT/1",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "generated_at_utc": "2026-12-29T00:53:22Z",
+  "seal_digest": "sha256:7aa2217438b740c5390271a69c65923e08864e0d43f69e5e82b3eba1bbd830c8",
+  "seal_manifest_sha256": "d12b7f79c61cc31170dabdb82b8f0ca416bd7de6432141f4de06ff99bd013f65",
+  "file_count": 197,
+  "bytes_total": 91280249,
+  "commit": "979d084766775daaf855111e2e2412df89aad796",
+  "tree": "236b8c8fa77d862ff1889fda948a10a1aa4f8234",
+  "tag": "track3-baseline-v1.1-candidate-20261228",
+  "tag_object": "4f8ee4aba131948e0e6a206078d4219ceb9f43f8",
+  "local_bare_remote": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\TRACK3-BASELINE-V1.1-2026-12-28\\seal\\local-remote.git",
+  "external_publication": false,
+  "readback_ok": true,
+  "restore_ok": true,
+  "rto_seconds": 0.611,
+  "readback_receipt": "seal/readback-receipt.json",
+  "restore_receipt": "seal/restore-drill-receipt.json",
+  "status": "SEALED_READBACK_RESTORE_PASS_PENDING_OWNER_ACCEPTANCE"
+}

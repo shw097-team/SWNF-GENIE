@@ -1,0 +1,20 @@
+{
+  "digest": "sha256:3bd7298f752a012368c4bd0c00b3cbfa9b252373282166f5f29de03fecfd6979",
+  "execution_receipt_present": true,
+  "first_item_decision_present": true,
+  "hash_match": true,
+  "hashes": {
+    "execution_snapshot_hash": "sha256:59f5e8b0a86b38e13a54021933fa1945012ab0131fa30895b4444015d0ea406d",
+    "first_item_snapshot_hash": "sha256:59f5e8b0a86b38e13a54021933fa1945012ab0131fa30895b4444015d0ea406d",
+    "order_snapshot_hash": "sha256:59f5e8b0a86b38e13a54021933fa1945012ab0131fa30895b4444015d0ea406d"
+  },
+  "mismatch_action": null,
+  "not_live_activation": true,
+  "ok": true,
+  "order_id": "AO-C085CF5536315183",
+  "order_ids_match": true,
+  "order_present": true,
+  "schema": "CARD5_THREE_STAGE_RECONCILIATION/1",
+  "synthetic_rehearsal": true,
+  "timestamp_utc": "2026-12-29T12:22:14Z"
+}

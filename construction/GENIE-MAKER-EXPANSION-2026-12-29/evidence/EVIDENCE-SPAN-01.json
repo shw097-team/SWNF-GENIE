@@ -1,0 +1,48 @@
+{
+  "ok": true,
+  "schema_version": 1,
+  "runtime_module_version": "0.9.0",
+  "runtime_module_sha256": "805ab1f5dd13aba9922eed2027fbd6ea9095fb11c60138f39980a1e24db2d187",
+  "semantic_pass": false,
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "host_authenticity_verified": false,
+  "verification_scope": "STRUCTURAL_DECLARED_QUOTE_BOUND_NOT_SEMANTIC_TRUTH",
+  "kind": "KnowledgeCLIReceipt",
+  "command": "knowledge evidence-span",
+  "receipt": {
+    "schema": "aes.knowledge.receipt.v1",
+    "operation": "verify_evidence_span",
+    "decision": "ALLOW",
+    "claim_ceiling": "TEST_ENV_ONLY",
+    "host_authenticity_verified": false,
+    "semantic_pass": false,
+    "kind": "CKRSEvidenceSpanReceipt",
+    "ok": true,
+    "schema_version": 1,
+    "error_code": null,
+    "errors": [],
+    "details": [],
+    "verified_spans": [
+      {
+        "label": "evidence-span",
+        "verified": true,
+        "basis": "QUOTE_EXACT_SUBSTRING_IN_RAW_BYTES_WITH_SPAN_AND_SHA256",
+        "quote_sha256": "20d9a70089cd65fcd270b291966abbc5af7e50bfead1614845e62f8ca47ab006",
+        "raw_sha256": "00623ecba1bd8fcbddacb08863fe4171b7f2eaccdee94f6cae1b62f46d1d65dc",
+        "raw_path": "override:evidence-span",
+        "locator": "SWNF／GENIE MAKER_討論.md:5127",
+        "start_line": 5127,
+        "end_line": 5127,
+        "atom_id": null,
+        "projection_id": null
+      }
+    ],
+    "semantic_truth": false,
+    "verification_scope": "STRUCTURAL_DECLARED_QUOTE_BOUND_NOT_SEMANTIC_TRUTH",
+    "structural_claim_ceiling": "STRUCTURAL_DECLARED_QUOTE_BOUND_NOT_SEMANTIC_TRUTH",
+    "receipt_digest": "182c99c617969dcf7efee7cc00b39ca25eb7d8dcfff68f0d838a81a288fac5bc"
+  },
+  "decision": "ALLOW",
+  "errors": [],
+  "semantic_review": null
+}

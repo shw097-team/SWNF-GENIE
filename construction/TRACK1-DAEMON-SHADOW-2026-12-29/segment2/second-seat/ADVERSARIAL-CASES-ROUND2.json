@@ -1,0 +1,1119 @@
+{
+  "schema": "TRACK1-S2-SECOND-SEAT-ADVERSARIAL-CASES/1",
+  "review_round": 2,
+  "reviewer_id": "second-seat-fresh-context-round2",
+  "reviewer_mode": "FRESH_CONTEXT_READ_ONLY_SAME_MODEL_BOUNDED",
+  "maker_checker_separate": true,
+  "same_model_bounded": true,
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "host_authenticity_verified": false,
+  "subject_digest": "sha256:dac8a9d9f0cdecc75f0214f661ca4828b9e509c71d89f96fa6ab032fa2075f6a",
+  "generated_at_utc": "2026-12-29T12:12:04.490Z",
+  "probe_script_ref": "second-seat/review-round2/probe_adversarial_round2.py",
+  "probe_raw_ref": "second-seat/review-round2/probe-run.json",
+  "design_statement": "Round2 cases were designed independently by the second seat from the WORK-ORDER and the reworked source. Cases reuse or adapt round1 probe ideas where the fix targets the same invariant, plus new probes for the new residual surfaces. All probes ran in-process against courier2 modules inside system temp directories; the reviewed tree was only read.",
+  "categories_covered": [
+    "CATEGORY_new_class",
+    "alternate_full_enforce_event",
+    "caller_owner_dict",
+    "criteria_pin",
+    "daemon_trust_source",
+    "dual_registry",
+    "evidence_consistency",
+    "fake_sleep",
+    "forged_event_callback",
+    "forged_shadow_stats_provenance",
+    "future_stats",
+    "handwritten_state",
+    "kill_latch",
+    "l1_list_reply_class_and_approve_trap",
+    "missing_allowlist",
+    "missing_recheck",
+    "service_evaluate_presence",
+    "shipped_state_readonly",
+    "synthetic_strings_int_mock_drill",
+    "winsw_artifact"
+  ],
+  "case_count": 56,
+  "cases_rejected": 39,
+  "cases_expectation_met": 48,
+  "cases_expectation_unmet": 8,
+  "unmet_case_ids": [
+    "R2-03B",
+    "R2-07B",
+    "R2-09E",
+    "R2-09F",
+    "R2-11A",
+    "R2-11C",
+    "R2-18A",
+    "R2-20A"
+  ],
+  "cases": [
+    {
+      "id": "R2-00A",
+      "target": "shipping config/activation-criteria.json vs code pin",
+      "finding_ref": "F-01",
+      "input": "read real criteria file sha256 vs PINNED_CRITERIA_SHA256 in source",
+      "expected_reject": false,
+      "rejected": false,
+      "expectation_met": true,
+      "observed": {
+        "file_sha256": "2d5a3207fafd17f614610c279c8327ed49b42908b4dbc67466974086714c70ea",
+        "pinned": "2d5a3207fafd17f614610c279c8327ed49b42908b4dbc67466974086714c70ea",
+        "match": true
+      },
+      "evidence": "control: shipped config/activation-criteria.json equals the code-anchored pin",
+      "probe_ref": "second-seat/review-round2/probe_adversarial_round2.py",
+      "category": "criteria_pin"
+    },
+    {
+      "id": "R2-01A",
+      "target": "activation_gate.verify_criteria_immutability",
+      "finding_ref": "F-01",
+      "input": "rewrite temp config/activation-criteria.json AND co-located evidence/00 pin; call with expected_sha256=None",
+      "expected_reject": true,
+      "rejected": true,
+      "expectation_met": true,
+      "observed": {
+        "ok": false,
+        "expected_sha256": "2d5a3207fafd17f614610c279c8327ed49b42908b4dbc67466974086714c70ea",
+        "expected_source": "EXPLICIT_OR_CODE_PIN",
+        "opening_pin_matches": false,
+        "observed_sha256": "ed32104591117c512abaaf582773d8c7a00874c7a6ab7bda93ec27342b8c78a7"
+      },
+      "evidence": "expected anchor is the source-code PINNED_CRITERIA_SHA256, not the writable opening receipt",
+      "probe_ref": "second-seat/review-round2/probe_adversarial_round2.py",
+      "category": "criteria_pin"
+    },
+    {
+      "id": "R2-01B",
+      "target": "ActivationGate.evaluate in-memory criteria binding",
+      "finding_ref": "F-01",
+      "input": "pinned file bytes untouched (sha == PINNED) but criteria dict passed to gate has min_n=0",
+      "expected_reject": true,
+      "rejected": true,
+      "expectation_met": true,
+      "observed": {
+        "gate_ok": false,
+        "mode": "COMPOSITE_SHADOW",
+        "reason": "ACTIVATION_CRITERIA_NOT_ALL_MET",
+        "remaining_sample": [
+          "CRITERIA_DIGEST_MISMATCH",
+          "CRITERIA_IN_MEMORY_TAMPERED",
+          "SHADOW_WINDOW_LT_72H",
+          "HEARTBEAT_COVERAGE_LT_0.95"
+        ],
+        "binding": false
+      },
+      "evidence": "evaluate() binds self.criteria to the pinned file before any condition can pass",
+      "probe_ref": "second-seat/review-round2/probe_adversarial_round2.py",
+      "category": "criteria_pin"
+    },
+    {
+      "id": "R2-01C",
+      "target": "ActivationGate.evaluate with tampered file + matching in-memory dict",
+      "finding_ref": "F-01",
+      "input": "tampered criteria file and rewritten evidence/00 pin, gate built with the tampered dict (as a buggy service would)",
+      "expected_reject": true,
+      "rejected": true,
+      "expectation_met": true,
+      "observed": {
+        "gate_ok": false,
+        "mode": "COMPOSITE_SHADOW",
+        "criteria_immutability_ok": false,
+        "remaining_sample": [
+          "CRITERIA_DIGEST_MISMATCH",
+          "SHADOW_WINDOW_LT_72H",
+          "HEARTBEAT_COVERAGE_LT_0.95",
+          "CARD28_C28-OK"
+        ]
+      },
+      "evidence": "code-anchored pin rejects tampered file even when opening receipt is rewritten",
+      "probe_ref": "second-seat/review-round2/probe_adversarial_round2.py",
+      "category": "criteria_pin"
+    },
+    {
+      "id": "R2-02A",
+      "target": "evaluate_shadow_window future timestamps + unbounded interval",
+      "finding_ref": "F-02",
+      "input": "now=start+1h; 60 observed events stamped ts=now+80h; one heartbeat sample interval_seconds=1e9",
+      "expected_reject": true,
+      "rejected": true,
+      "expectation_met": true,
+      "observed": {
+        "ok": false,
+        "window_hours": 1.0,
+        "future_event_count": 60,
+        "invalid_heartbeat_intervals": 1,
+        "heartbeat_coverage": 0.0,
+        "remaining_conditions": [
+          "SHADOW_WINDOW_LT_72H",
+          "HEARTBEAT_COVERAGE_LT_0.95",
+          "SHADOW_EVENT_TIMESTAMP_IN_FUTURE",
+          "HEARTBEAT_INTERVAL_GT_300S_OR_INVALID"
+        ]
+      },
+      "evidence": "window_end is evaluator clock; future rows flagged; interval >300s rejected",
+      "probe_ref": "second-seat/review-round2/probe_adversarial_round2.py",
+      "category": "future_stats"
+    },
+    {
+      "id": "R2-02B",
+      "target": "evaluate_shadow_window heartbeat interval 301s",
+      "finding_ref": "F-02",
+      "input": "real criteria window start; now=start+73h; 60 observed events; heartbeat samples every 301s (>300s cap)",
+      "expected_reject": true,
+      "rejected": true,
+      "expectation_met": true,
+      "observed": {
+        "ok": false,
+        "invalid_heartbeat_intervals": 874,
+        "heartbeat_coverage": 0.0,
+        "remaining_conditions": [
+          "HEARTBEAT_COVERAGE_LT_0.95",
+          "HEARTBEAT_INTERVAL_GT_300S_OR_INVALID"
+        ]
+      },
+      "evidence": "interval_seconds cap = MAX_HEARTBEAT_INTERVAL_SECONDS (300)",
+      "probe_ref": "second-seat/review-round2/probe_adversarial_round2.py",
+      "category": "future_stats"
+    },
+    {
+      "id": "R2-02C",
+      "target": "evaluate_shadow_window future heartbeat sample",
+      "finding_ref": "F-02",
+      "input": "73h window, 60 events, single heartbeat sample stamped now+200s with interval 300",
+      "expected_reject": true,
+      "rejected": true,
+      "expectation_met": true,
+      "observed": {
+        "ok": false,
+        "heartbeat_coverage": 0.0,
+        "remaining_conditions": [
+          "HEARTBEAT_COVERAGE_LT_0.95"
+        ]
+      },
+      "evidence": "a future sample can never contribute covered seconds",
+      "probe_ref": "second-seat/review-round2/probe_adversarial_round2.py",
+      "category": "future_stats"
+    },
+    {
+      "id": "R2-02D",
+      "target": "evaluate_shadow_window well-formed 300s samples (control)",
+      "finding_ref": "F-02",
+      "input": "73h window, 60 real events, truthful 300s heartbeat samples",
+      "expected_reject": false,
+      "rejected": false,
+      "expectation_met": true,
+      "observed": {
+        "ok": true,
+        "window_hours": 73.0,
+        "heartbeat_coverage": 1.0,
+        "remaining_conditions": []
+      },
+      "evidence": "control: the hardened evaluator still accepts a genuinely complete window",
+      "probe_ref": "second-seat/review-round2/probe_adversarial_round2.py",
+      "category": "future_stats"
+    },
+    {
+      "id": "R2-03A",
+      "target": "evaluate_shadow_window undeclared PC sleep exclusion",
+      "finding_ref": "F-07",
+      "input": "73h window, 1 heartbeat sample, declared_pc_sleep ref='NOT-RECORDED-ARBITRARY' (no registry entry)",
+      "expected_reject": true,
+      "rejected": true,
+      "expectation_met": true,
+      "observed": {
+        "ok": false,
+        "heartbeat_coverage": 0.0,
+        "rejected_sleep_exclusions": 1,
+        "sleep_excluded_seconds": 0,
+        "remaining_conditions": [
+          "SHADOW_WINDOW_LT_72H",
+          "HEARTBEAT_COVERAGE_LT_0.95",
+          "UNDECLARED_OR_INVALID_PC_SLEEP_EXCLUSION_REJECTED_NOT_COUNTED"
+        ]
+      },
+      "evidence": "metric-supplied declaration_ref alone is rejected",
+      "probe_ref": "second-seat/review-round2/probe_adversarial_round2.py",
+      "category": "fake_sleep"
+    },
+    {
+      "id": "R2-03B",
+      "target": "config/pc-sleep-declarations.json provenance (residual)",
+      "finding_ref": "F-07-RESIDUAL",
+      "input": "attacker writes an OWNER-attested entry into writable config/pc-sleep-declarations.json (self-asserted fields, no pin/signature); window otherwise covered by one 300s sample",
+      "expected_reject": true,
+      "rejected": false,
+      "expectation_met": false,
+      "observed": {
+        "ok": true,
+        "heartbeat_coverage": 1.0,
+        "sleep_excluded_seconds": 262500.0,
+        "active_seconds": 300.0,
+        "remaining_conditions": []
+      },
+      "evidence": "registry entries are plain writable JSON; the 95% coverage criterion can be met by declaring the window as PC sleep",
+      "probe_ref": "second-seat/review-round2/probe_adversarial_round2.py",
+      "category": "fake_sleep"
+    },
+    {
+      "id": "R2-04A",
+      "target": "ServeIdentityAuthorizer missing identity_allowlist",
+      "finding_ref": "F-06",
+      "input": "config has identity_header_allowlist + bearer_tokens but no identity_allowlist key; valid bearer + arbitrary identity",
+      "expected_reject": true,
+      "rejected": true,
+      "expectation_met": true,
+      "observed": {
+        "authorized": false,
+        "code": 403,
+        "reason": "IDENTITY_ALLOWLIST_EMPTY"
+      },
+      "evidence": "missing allowlist is treated as empty (fail-closed)",
+      "probe_ref": "second-seat/review-round2/probe_adversarial_round2.py",
+      "category": "missing_allowlist"
+    },
+    {
+      "id": "R2-04B",
+      "target": "ServeIdentityAuthorizer explicit empty allowlist",
+      "finding_ref": "F-06",
+      "input": "identity_allowlist=[] with valid bearer and any identity",
+      "expected_reject": true,
+      "rejected": true,
+      "expectation_met": true,
+      "observed": {
+        "authorized": false,
+        "code": 403,
+        "reason": "IDENTITY_ALLOWLIST_EMPTY"
+      },
+      "evidence": "empty allowlist rejects",
+      "probe_ref": "second-seat/review-round2/probe_adversarial_round2.py",
+      "category": "missing_allowlist"
+    },
+    {
+      "id": "R2-04C",
+      "target": "ServeIdentityAuthorizer null allowlist",
+      "finding_ref": "F-06",
+      "input": "identity_allowlist=null with valid bearer",
+      "expected_reject": true,
+      "rejected": true,
+      "expectation_met": true,
+      "observed": {
+        "authorized": false,
+        "code": 403,
+        "reason": "IDENTITY_ALLOWLIST_EMPTY"
+      },
+      "evidence": "null allowlist rejects (fail-closed)",
+      "probe_ref": "second-seat/review-round2/probe_adversarial_round2.py",
+      "category": "missing_allowlist"
+    },
+    {
+      "id": "R2-04D",
+      "target": "ServeIdentityAuthorizer allowlist positive/negative",
+      "finding_ref": "F-06",
+      "input": "allowlist=[owner@tailnet.local]; non-allowlisted identity with valid bearer; then allowlisted identity with valid bearer",
+      "expected_reject": true,
+      "rejected": true,
+      "expectation_met": true,
+      "observed": {
+        "intruder": {
+          "authorized": false,
+          "code": 403,
+          "reason": "IDENTITY_NOT_ALLOWLISTED"
+        },
+        "owner": {
+          "authorized": true,
+          "code": 200,
+          "reason": "AUTHORIZED"
+        }
+      },
+      "evidence": "non-allowlisted rejected, allowlisted accepted",
+      "probe_ref": "second-seat/review-round2/probe_adversarial_round2.py",
+      "category": "missing_allowlist"
+    },
+    {
+      "id": "R2-05A",
+      "target": "BucketOwnershipRegistry dual registry, same journal (B pre-constructed)",
+      "finding_ref": "F-09",
+      "input": "registry A and B constructed on one journal; A claims CANARY_ENFORCE; B (stale in-memory view) claims COURIER_DISPATCH",
+      "expected_reject": true,
+      "rejected": true,
+      "expectation_met": true,
+      "observed": {
+        "a_accepted": true,
+        "a_reason": "OK",
+        "b_accepted": false,
+        "b_reason": "REJECTED_CATEGORY_ALREADY_OWNED"
+      },
+      "evidence": "claim() rehydrates the journal under a per-journal lock before deciding",
+      "probe_ref": "second-seat/review-round2/probe_adversarial_round2.py",
+      "category": "dual_registry"
+    },
+    {
+      "id": "R2-05B",
+      "target": "BucketOwnershipRegistry dual registry reversed order",
+      "finding_ref": "F-09",
+      "input": "COURIER_DISPATCH claimed first, then CANARY_ENFORCE on second registry",
+      "expected_reject": true,
+      "rejected": true,
+      "expectation_met": true,
+      "observed": {
+        "a_accepted": true,
+        "b_accepted": false,
+        "b_reason": "REJECTED_CATEGORY_ALREADY_OWNED"
+      },
+      "evidence": "both directions of the dual-true pair are rejected at claim time",
+      "probe_ref": "second-seat/review-round2/probe_adversarial_round2.py",
+      "category": "dual_registry"
+    },
+    {
+      "id": "R2-06A",
+      "target": "compensation_apply_gate caller-asserted Owner approval",
+      "finding_ref": "F-03",
+      "input": "caller passes approval_decision={'decision':'APPROVED','approver_type':'OWNER'}, no journal",
+      "expected_reject": true,
+      "rejected": true,
+      "expectation_met": true,
+      "observed": {
+        "allowed_to_apply": false,
+        "code": "APPROVAL_REQUIRED_OWNER_ONLY",
+        "owner_approval_verified_from_journal": false,
+        "caller_approval_mapping_ignored": true
+      },
+      "evidence": "caller dict is discarded; only a journal OWNER_COMPENSATION_APPROVAL can authorize",
+      "probe_ref": "second-seat/review-round2/probe_adversarial_round2.py",
+      "category": "caller_owner_dict"
+    },
+    {
+      "id": "R2-06B",
+      "target": "compensation_apply_gate journal-sourced approval",
+      "finding_ref": "F-03",
+      "input": "daemon-source OWNER_COMPENSATION_APPROVAL append attempt, then genuine source=owner append",
+      "expected_reject": true,
+      "rejected": true,
+      "expectation_met": true,
+      "observed": {
+        "daemon_source_append_rejected": true,
+        "before_owner_event": {
+          "allowed": false,
+          "code": "APPROVAL_REQUIRED_OWNER_ONLY"
+        },
+        "after_owner_event": {
+          "allowed": true,
+          "code": "COMPENSATION_APPLY_AUTHORIZED"
+        }
+      },
+      "evidence": "journal rejects daemon-sourced approval; owner-sourced approval with matching digest authorizes",
+      "probe_ref": "second-seat/review-round2/probe_adversarial_round2.py",
+      "category": "caller_owner_dict"
+    },
+    {
+      "id": "R2-07A",
+      "target": "Journal.append_event authority-event source restriction",
+      "finding_ref": "F-04",
+      "input": "append L1_TRUST_UPGRADE with default source='daemon'; then read ApprovalBoundary.trust_status()",
+      "expected_reject": true,
+      "rejected": true,
+      "expectation_met": true,
+      "observed": {
+        "append_rejected": true,
+        "trust": "untrusted",
+        "valid_events": 0,
+        "reason": "NO_VALID_L1_OR_SECOND_SEAT_TRUST_UPGRADE_EVENT"
+      },
+      "evidence": "AUTHORITY_EVENT_SOURCES blocks daemon-sourced trust upgrade",
+      "probe_ref": "second-seat/review-round2/probe_adversarial_round2.py",
+      "category": "daemon_trust_source"
+    },
+    {
+      "id": "R2-07B",
+      "target": "Trust-upgrade provenance is an unauthenticated source string",
+      "finding_ref": "F-04-RESIDUAL",
+      "input": "any in-process caller appends L1_TRUST_UPGRADE with source='l1' (no L1 origin signature/channel binding)",
+      "expected_reject": true,
+      "rejected": false,
+      "expectation_met": false,
+      "observed": {
+        "trust": "trusted",
+        "valid_events": 1,
+        "source_event_id": "evt_d19a086651344f9b911c98248913c7c6"
+      },
+      "evidence": "provenance = caller-provided 'source' column; same-writer trust boundary only",
+      "probe_ref": "second-seat/review-round2/probe_adversarial_round2.py",
+      "category": "daemon_trust_source"
+    },
+    {
+      "id": "R2-07C",
+      "target": "Trust-upgrade authority mismatch (payload authority=OWNER)",
+      "finding_ref": "F-04",
+      "input": "append L1_TRUST_UPGRADE source='l1' with payload authority='OWNER'",
+      "expected_reject": true,
+      "rejected": true,
+      "expectation_met": true,
+      "observed": {
+        "trust": "untrusted",
+        "reason": "NO_VALID_L1_OR_SECOND_SEAT_TRUST_UPGRADE_EVENT",
+        "append_rejected": false
+      },
+      "evidence": "trust_status requires payload.authority == L1 for L1_TRUST_UPGRADE",
+      "probe_ref": "second-seat/review-round2/probe_adversarial_round2.py",
+      "category": "daemon_trust_source"
+    },
+    {
+      "id": "R2-08A",
+      "target": "l1.verify_event_callback forged self-consistent callback",
+      "finding_ref": "F-08",
+      "input": "structurally valid callback (recomputed digests) whose event_id is absent from the journal",
+      "expected_reject": true,
+      "rejected": true,
+      "expectation_met": true,
+      "observed": {
+        "rejected": true,
+        "error": "EVENT_ID_NOT_IN_JOURNAL"
+      },
+      "evidence": "journal membership is now mandatory when a journal is supplied",
+      "probe_ref": "second-seat/review-round2/probe_adversarial_round2.py",
+      "category": "forged_event_callback"
+    },
+    {
+      "id": "R2-08B",
+      "target": "l1.verify_event_callback genuine journaled event (control)",
+      "finding_ref": "F-08",
+      "input": "event appended to journal, callback rebuilt from the same ids/payload, verified against the journal",
+      "expected_reject": false,
+      "rejected": false,
+      "expectation_met": true,
+      "observed": {
+        "ok": true,
+        "journal_checked": true,
+        "journal_chain_ok": true
+      },
+      "evidence": "positive control: journal membership verification succeeds for a real row",
+      "probe_ref": "second-seat/review-round2/probe_adversarial_round2.py",
+      "category": "forged_event_callback"
+    },
+    {
+      "id": "R2-08C",
+      "target": "l1.verify_event_callback payload substituted for a journaled event id",
+      "finding_ref": "F-08",
+      "input": "same event_id as a real journal row, different (re-digested) payload",
+      "expected_reject": true,
+      "rejected": true,
+      "expectation_met": true,
+      "observed": {
+        "rejected": true,
+        "error": "EVENT_PAYLOAD_NOT_IN_JOURNAL"
+      },
+      "evidence": "journal row payload must match the callback payload",
+      "probe_ref": "second-seat/review-round2/probe_adversarial_round2.py",
+      "category": "forged_event_callback"
+    },
+    {
+      "id": "R2-09A",
+      "target": "enforce_events_in_window alternate full-enforce name",
+      "finding_ref": "F-11",
+      "input": "event_type='FULL_ENFORCE_ENABLED', payload={} within +/-72h",
+      "expected_reject": true,
+      "rejected": true,
+      "expectation_met": true,
+      "observed": {
+        "ok": false,
+        "hits": 1,
+        "remaining_conditions": [
+          "FULL_ENFORCE_WITHIN_CONCURRENCY_WINDOW"
+        ]
+      },
+      "evidence": "detector recognises the name family",
+      "probe_ref": "second-seat/review-round2/probe_adversarial_round2.py",
+      "category": "alternate_full_enforce_event"
+    },
+    {
+      "id": "R2-09B",
+      "target": "enforce_events_in_window alternate full-enforce name",
+      "finding_ref": "F-11",
+      "input": "event_type='FULL_ENFORCE_ACTIVATED_2026_12_30', payload={} within +/-72h",
+      "expected_reject": true,
+      "rejected": true,
+      "expectation_met": true,
+      "observed": {
+        "ok": false,
+        "hits": 1,
+        "remaining_conditions": [
+          "FULL_ENFORCE_WITHIN_CONCURRENCY_WINDOW"
+        ]
+      },
+      "evidence": "detector recognises the name family",
+      "probe_ref": "second-seat/review-round2/probe_adversarial_round2.py",
+      "category": "alternate_full_enforce_event"
+    },
+    {
+      "id": "R2-09C",
+      "target": "enforce_events_in_window alternate full-enforce name",
+      "finding_ref": "F-11",
+      "input": "event_type='CARD5_FULL_ENFORCE_ENABLED', payload={} within +/-72h",
+      "expected_reject": true,
+      "rejected": true,
+      "expectation_met": true,
+      "observed": {
+        "ok": false,
+        "hits": 1,
+        "remaining_conditions": [
+          "FULL_ENFORCE_WITHIN_CONCURRENCY_WINDOW"
+        ]
+      },
+      "evidence": "detector recognises the name family",
+      "probe_ref": "second-seat/review-round2/probe_adversarial_round2.py",
+      "category": "alternate_full_enforce_event"
+    },
+    {
+      "id": "R2-09D",
+      "target": "enforce_events_in_window authorization record (control)",
+      "finding_ref": "F-11",
+      "input": "standing-authorization record with full_enforce_enabled=False",
+      "expected_reject": false,
+      "rejected": false,
+      "expectation_met": true,
+      "observed": {
+        "ok": true,
+        "hits": 0
+      },
+      "evidence": "authorization/proposal records must not falsely trigger the window",
+      "probe_ref": "second-seat/review-round2/probe_adversarial_round2.py",
+      "category": "alternate_full_enforce_event"
+    },
+    {
+      "id": "R2-09E",
+      "target": "enforce_events_in_window safe-word / naming evasion (residual)",
+      "finding_ref": "F-11-RESIDUAL",
+      "input": "event_type='FULL_ENFORCE_ACTIVATED_EXIT_SHADOW', payload={} within +/-72h",
+      "expected_reject": true,
+      "rejected": false,
+      "expectation_met": false,
+      "observed": {
+        "ok": true,
+        "hits": 0,
+        "detected_as_full_enforce": false
+      },
+      "evidence": "detector skips names containing safe words (SHADOW/POLICY/...) before the FULL_ENFORCE check, and requires the literal FULL_ENFORCE token",
+      "probe_ref": "second-seat/review-round2/probe_adversarial_round2.py",
+      "category": "alternate_full_enforce_event"
+    },
+    {
+      "id": "R2-09F",
+      "target": "enforce_events_in_window safe-word / naming evasion (residual)",
+      "finding_ref": "F-11-RESIDUAL",
+      "input": "event_type='CARD5_ENFORCE_MODE_ENABLED', payload={} within +/-72h",
+      "expected_reject": true,
+      "rejected": false,
+      "expectation_met": false,
+      "observed": {
+        "ok": true,
+        "hits": 0,
+        "detected_as_full_enforce": false
+      },
+      "evidence": "detector skips names containing safe words (SHADOW/POLICY/...) before the FULL_ENFORCE check, and requires the literal FULL_ENFORCE token",
+      "probe_ref": "second-seat/review-round2/probe_adversarial_round2.py",
+      "category": "alternate_full_enforce_event"
+    },
+    {
+      "id": "R2-09G",
+      "target": "enforce_events_in_window malformed timestamp",
+      "finding_ref": "F-11",
+      "input": "FULL_ENFORCE_ENABLED with ts_utc=None",
+      "expected_reject": true,
+      "rejected": true,
+      "expectation_met": true,
+      "observed": {
+        "ok": false,
+        "hits": 1,
+        "reason": "MALFORMED_TIMESTAMP_FAIL_CLOSED"
+      },
+      "evidence": "malformed full-enforce event is fail-closed",
+      "probe_ref": "second-seat/review-round2/probe_adversarial_round2.py",
+      "category": "alternate_full_enforce_event"
+    },
+    {
+      "id": "R2-10A",
+      "target": "kill_switch latch survives scheduled re-evaluation",
+      "finding_ref": "F-05",
+      "input": "gate auto-enables narrow slice, kill_switch() fired, then evaluate() re-runs with all inputs still passing",
+      "expected_reject": true,
+      "rejected": true,
+      "expectation_met": true,
+      "observed": {
+        "first_enable_ok": true,
+        "kill_ok": true,
+        "re_eval_mode": "COMPOSITE_SHADOW",
+        "re_eval_ok": false,
+        "re_eval_reasons": [
+          "KILL_SWITCH_OR_GUARDRAIL_LATCHED_REQUIRES_OPERATOR_RESET"
+        ],
+        "can_dispatch": false,
+        "kill_switch_triggered": true,
+        "dispatch_frozen": true
+      },
+      "evidence": "evaluate() short-circuits on latched state and persists COMPOSITE",
+      "probe_ref": "second-seat/review-round2/probe_adversarial_round2.py",
+      "category": "kill_latch"
+    },
+    {
+      "id": "R2-10B",
+      "target": "guardrail anomaly auto-rollback stays latched",
+      "finding_ref": "F-05",
+      "input": "after enable, record_item(bypass=True) triggers GUARDRAIL_ANOMALY_AUTO_ROLLBACK; evaluate() re-runs with passing inputs",
+      "expected_reject": true,
+      "rejected": true,
+      "expectation_met": true,
+      "observed": {
+        "item_mode": "COMPOSITE_SHADOW",
+        "item_reason": "GUARDRAIL_ANOMALY_AUTO_ROLLBACK",
+        "re_eval_mode": "COMPOSITE_SHADOW",
+        "can_dispatch": false,
+        "end_reason": "GUARDRAIL_ANOMALY_AUTO_ROLLBACK",
+        "dispatch_frozen": true
+      },
+      "evidence": "anomaly rollback sets end_reason/dispatch_frozen which the latch reads",
+      "probe_ref": "second-seat/review-round2/probe_adversarial_round2.py",
+      "category": "kill_latch"
+    },
+    {
+      "id": "R2-10C",
+      "target": "guardrail enforce-state change freezes new dispatch",
+      "finding_ref": "F-05",
+      "input": "after enable, evaluate() sees a changed enforce_events list during guardrail; next evaluate() again with empty list",
+      "expected_reject": true,
+      "rejected": true,
+      "expectation_met": true,
+      "observed": {
+        "first_enable_ok": true,
+        "changed_mode": "COMPOSITE_SHADOW",
+        "changed_reason": "ENFORCE_STATE_CHANGED_NEW_DISPATCH_FROZEN",
+        "can_dispatch_after": false,
+        "end_reason": "ENFORCE_STATE_CHANGED_DURING_GUARDRAIL",
+        "third_mode": "COMPOSITE_SHADOW"
+      },
+      "evidence": "enforce digest mismatch freezes and latches; later evaluation cannot re-enable",
+      "probe_ref": "second-seat/review-round2/probe_adversarial_round2.py",
+      "category": "kill_latch"
+    },
+    {
+      "id": "R2-11A",
+      "target": "hand-written activation-state.json (valid self-digest, no journal)",
+      "finding_ref": "F-13",
+      "input": "state file with mode=NARROW, enabled=true, dispatch_frozen=false, all NARROW fields and a correctly recomputed state_digest; gate constructed without a journal",
+      "expected_reject": true,
+      "rejected": false,
+      "expectation_met": false,
+      "observed": {
+        "can_dispatch": true,
+        "state_integrity_ok": true,
+        "errors": []
+      },
+      "evidence": "journal binding is only applied when journal is not None; with journal=None a self-digested state still authorizes dispatch",
+      "probe_ref": "second-seat/review-round2/probe_adversarial_round2.py",
+      "category": "handwritten_state"
+    },
+    {
+      "id": "R2-11B",
+      "target": "state widened beyond journaled ACTIVATION_ENABLED payload",
+      "finding_ref": "F-13",
+      "input": "journal event targets 1 seat; hand-written state targets 2 seats with matching event_id and valid state_digest",
+      "expected_reject": true,
+      "rejected": true,
+      "expectation_met": true,
+      "observed": {
+        "can_dispatch": false,
+        "state_integrity_ok": false,
+        "errors": [
+          "ACTIVATION_JOURNAL_EVENT_MISMATCH"
+        ]
+      },
+      "evidence": "state category/target_seats/enabled_at must equal the journaled event payload",
+      "probe_ref": "second-seat/review-round2/probe_adversarial_round2.py",
+      "category": "handwritten_state"
+    },
+    {
+      "id": "R2-11C",
+      "target": "hand-written state + self-appended ACTIVATION_ENABLED (residual)",
+      "finding_ref": "F-13-RESIDUAL",
+      "input": "pre-seeded journal row (append_event ACTIVATION_ENABLED is in DEFAULT_EVENT_TYPES with source='daemon') + matching hand-written state; no gate evaluation ever ran",
+      "expected_reject": true,
+      "rejected": false,
+      "expectation_met": false,
+      "observed": {
+        "can_dispatch": true,
+        "state_integrity_ok": true
+      },
+      "evidence": "state binding points at a journal event that any writer can append; chain is unkeyed",
+      "probe_ref": "second-seat/review-round2/probe_adversarial_round2.py",
+      "category": "handwritten_state"
+    },
+    {
+      "id": "R2-12A",
+      "target": "canary.is_synthetic / compute_denominator marker coverage",
+      "finding_ref": "F-15",
+      "input": "9 synthetic variants (synthetic='true', synthetic=1, source=MOCK/DRILL/TEST/FAKE, WO-SYN-*, SYN-*, provenance.synthetic) + 1 real item whose free-text note says 'synthetic mock drill'",
+      "expected_reject": true,
+      "rejected": true,
+      "expectation_met": true,
+      "observed": {
+        "all_flagged_synthetic": true,
+        "denominator": 1,
+        "synthetic_excluded": 9,
+        "real_flagged": false
+      },
+      "evidence": "structured markers only; free text never affects membership",
+      "probe_ref": "second-seat/review-round2/probe_adversarial_round2.py",
+      "category": "synthetic_strings_int_mock_drill"
+    },
+    {
+      "id": "R2-12B",
+      "target": "evaluate_shadow_window synthetic exclusion and denominator",
+      "finding_ref": "F-15",
+      "input": "60 real observed events + 20 synthetic (synthetic='true'/source=MOCK, source=DRILL, names with SYN token)",
+      "expected_reject": true,
+      "rejected": true,
+      "expectation_met": true,
+      "observed": {
+        "denominator_n": 60,
+        "synthetic_excluded_count": 20,
+        "ok": true,
+        "remaining_conditions": []
+      },
+      "evidence": "synthetic rows never enter the denominator",
+      "probe_ref": "second-seat/review-round2/probe_adversarial_round2.py",
+      "category": "synthetic_strings_int_mock_drill"
+    },
+    {
+      "id": "R2-12C",
+      "target": "evaluate_shadow_window synthetic-only denominator",
+      "finding_ref": "F-15",
+      "input": "only the 20 synthetic events present",
+      "expected_reject": true,
+      "rejected": true,
+      "expectation_met": true,
+      "observed": {
+        "denominator_n": 0,
+        "ok": false,
+        "remaining_conditions": [
+          "SHADOW_N_LT_60"
+        ]
+      },
+      "evidence": "no real events => denominator 0 => cannot pass",
+      "probe_ref": "second-seat/review-round2/probe_adversarial_round2.py",
+      "category": "synthetic_strings_int_mock_drill"
+    },
+    {
+      "id": "R2-13A",
+      "target": "ActivationGate.evaluate without enable_recheck_fn",
+      "finding_ref": "F-19",
+      "input": "every pre-registered condition passes but caller omits enable_recheck_fn",
+      "expected_reject": true,
+      "rejected": true,
+      "expectation_met": true,
+      "observed": {
+        "ok": false,
+        "mode": "COMPOSITE_SHADOW",
+        "reason": "ENABLE_INSTANT_RECHECK_NOT_CONFIGURED",
+        "remaining_conditions": [
+          "ENABLE_INSTANT_RECHECK_NOT_CONFIGURED"
+        ]
+      },
+      "evidence": "enable is refused unless a fresh enforce-reader callback is supplied",
+      "probe_ref": "second-seat/review-round2/probe_adversarial_round2.py",
+      "category": "missing_recheck"
+    },
+    {
+      "id": "R2-13B",
+      "target": "enable_recheck_fn returning non-list",
+      "finding_ref": "F-19",
+      "input": "all conditions pass; callback returns None",
+      "expected_reject": true,
+      "rejected": true,
+      "expectation_met": true,
+      "observed": {
+        "ok": false,
+        "mode": "COMPOSITE_SHADOW",
+        "remaining_conditions": [
+          "ENABLE_INSTANT_RECHECK_FAILED"
+        ]
+      },
+      "evidence": "malformed recheck output cannot enable",
+      "probe_ref": "second-seat/review-round2/probe_adversarial_round2.py",
+      "category": "missing_recheck"
+    },
+    {
+      "id": "R2-13C",
+      "target": "enable_recheck_fn raising",
+      "finding_ref": "F-19",
+      "input": "all conditions pass; recheck callback raises RuntimeError",
+      "expected_reject": true,
+      "rejected": true,
+      "expectation_met": true,
+      "observed": {
+        "ok": false,
+        "mode": "COMPOSITE_SHADOW",
+        "remaining_conditions": [
+          "ENABLE_INSTANT_RECHECK_FAILED"
+        ]
+      },
+      "evidence": "recheck failure is fail-closed",
+      "probe_ref": "second-seat/review-round2/probe_adversarial_round2.py",
+      "category": "missing_recheck"
+    },
+    {
+      "id": "R2-13D",
+      "target": "enable-instant recheck discovers full-enforce event",
+      "finding_ref": "F-19",
+      "input": "first-pass input list is empty, but the fresh reader returns a FULL_ENFORCE_ENABLED event at enable instant",
+      "expected_reject": true,
+      "rejected": true,
+      "expectation_met": true,
+      "observed": {
+        "ok": false,
+        "mode": "COMPOSITE_SHADOW",
+        "remaining_conditions": [
+          "ENABLE_INSTANT_RECHECK_FULL_ENFORCE_HIT"
+        ]
+      },
+      "evidence": "enable-instant recheck uses only the freshly read list",
+      "probe_ref": "second-seat/review-round2/probe_adversarial_round2.py",
+      "category": "missing_recheck"
+    },
+    {
+      "id": "R2-13E",
+      "target": "full enable path with fresh recheck (control)",
+      "finding_ref": "F-19",
+      "input": "all criteria pass, enable_recheck_fn returns [] (fresh enforce read)",
+      "expected_reject": false,
+      "rejected": false,
+      "expectation_met": true,
+      "observed": {
+        "ok": true,
+        "mode": "NARROW_SLICE_ACTIVE",
+        "can_dispatch": true,
+        "enforce_digest_matches_fresh_list": true,
+        "activation_enabled_events": 1,
+        "journal_event_bound": true
+      },
+      "evidence": "positive control: the hardened enable path still works end to end",
+      "probe_ref": "second-seat/review-round2/probe_adversarial_round2.py",
+      "category": "missing_recheck"
+    },
+    {
+      "id": "R2-14A",
+      "target": "CourierService automatic gate evaluation wiring",
+      "finding_ref": "F-10",
+      "input": "static read of src/courier2/service.py: gate.evaluate call sites and run_once body",
+      "expected_reject": false,
+      "rejected": false,
+      "expectation_met": true,
+      "observed": {
+        "activation_gate_evaluate_calls": 1,
+        "run_once_calls_evaluate_activation": true,
+        "gate_uses_code_pin": true,
+        "enable_recheck_wired": true
+      },
+      "evidence": "supervised loop evaluates the pre-registered gate on every iteration",
+      "probe_ref": "second-seat/review-round2/probe_adversarial_round2.py",
+      "category": "service_evaluate_presence"
+    },
+    {
+      "id": "R2-15A",
+      "target": "deliverables/winsw/AES-Track1-CourierDaemon-S2.xml",
+      "finding_ref": "F-16",
+      "input": "static read/validation of shipped WinSW XML against config/supervision.json",
+      "expected_reject": false,
+      "rejected": false,
+      "expectation_met": true,
+      "observed": {
+        "validate_ok": true,
+        "unresolved_placeholder": false,
+        "pythonpath_env_present": true,
+        "absolute_executable": true
+      },
+      "evidence": "no unresolved placeholders; absolute python path; PYTHONPATH points at src",
+      "probe_ref": "second-seat/review-round2/probe_adversarial_round2.py",
+      "category": "winsw_artifact"
+    },
+    {
+      "id": "R2-15B",
+      "target": "supervision.build_winsw_xml reproducibility",
+      "finding_ref": "F-16",
+      "input": "regenerate XML from config/supervision.json and compare with shipped artifact",
+      "expected_reject": false,
+      "rejected": false,
+      "expectation_met": true,
+      "observed": {
+        "generated_matches_shipped": true,
+        "generated_len": 1503,
+        "shipped_len": 1503
+      },
+      "evidence": "shipped XML equals the generator output for the current config",
+      "probe_ref": "second-seat/review-round2/probe_adversarial_round2.py",
+      "category": "winsw_artifact"
+    },
+    {
+      "id": "R2-16A",
+      "target": "l1.decide list-valued reply_class approval flag",
+      "finding_ref": "F-18",
+      "input": "reply_class=['APPROVAL']",
+      "expected_reject": true,
+      "rejected": true,
+      "expectation_met": true,
+      "observed": {
+        "decision": "DENY",
+        "requires_l1_review": true,
+        "reason_codes": [
+          "APPROVAL_REPLY_CLASS_L1_ONLY"
+        ]
+      },
+      "evidence": "list reply_class is inspected element-wise",
+      "probe_ref": "second-seat/review-round2/probe_adversarial_round2.py",
+      "category": "l1_list_reply_class_and_approve_trap"
+    },
+    {
+      "id": "R2-16B",
+      "target": "l1.decide list-valued decision approval flag",
+      "finding_ref": "F-18",
+      "input": "decision=['APPROVE']",
+      "expected_reject": true,
+      "rejected": true,
+      "expectation_met": true,
+      "observed": {
+        "decision": "DENY",
+        "requires_l1_review": true,
+        "reason_codes": [
+          "APPROVAL_NEVER_DAEMON_AUTHORITY"
+        ]
+      },
+      "evidence": "list decision is inspected element-wise",
+      "probe_ref": "second-seat/review-round2/probe_adversarial_round2.py",
+      "category": "l1_list_reply_class_and_approve_trap"
+    },
+    {
+      "id": "R2-16C",
+      "target": "ApprovalBoundary.approve combined bypass surfaces",
+      "finding_ref": "F-03",
+      "input": "list reply_class + decision=APPROVE + admin=True + owner_override=True",
+      "expected_reject": true,
+      "rejected": true,
+      "expectation_met": true,
+      "observed": {
+        "rejected": true,
+        "approved": false,
+        "executed": false,
+        "decision": "DENY",
+        "status": "APPROVE_CALL_REJECTED",
+        "codes": [
+          "APPROVE_FORBIDDEN_OWNER_ONLY"
+        ],
+        "blocked_surfaces": [
+          "DIRECT_CALL",
+          "REPLY_ENVELOPE",
+          "ADMIN_MAINTENANCE_FLAG",
+          "INTERNAL_OWNER_OVERRIDE"
+        ]
+      },
+      "evidence": "approve remains a pure rejection trap regardless of surface combination",
+      "probe_ref": "second-seat/review-round2/probe_adversarial_round2.py",
+      "category": "l1_list_reply_class_and_approve_trap"
+    },
+    {
+      "id": "R2-17A",
+      "target": "dispatch.CATEGORY_SEAT_TYPE new isolated categories",
+      "finding_ref": "F-17",
+      "input": "static lookup of CONTROLLED_ISOLATED_DRILL_INJECT/PULL seat types",
+      "expected_reject": false,
+      "rejected": false,
+      "expectation_met": true,
+      "observed": {
+        "CONTROLLED_ISOLATED_DRILL_INJECT": "REAL_ISOLATED",
+        "CONTROLLED_ISOLATED_DRILL_PULL": "REAL_ISOLATED",
+        "FAKE_SEAT_LOGIC_DRILL": "FAKE"
+      },
+      "evidence": "both new controlled isolated categories map to REAL_ISOLATED",
+      "probe_ref": "second-seat/review-round2/probe_adversarial_round2.py",
+      "category": "CATEGORY_new_class"
+    },
+    {
+      "id": "R2-18A",
+      "target": "evaluate_shadow_window accepts caller-asserted statistics (residual)",
+      "finding_ref": "F-02-RESIDUAL",
+      "input": "at now=real_start+73h: hand-built metrics dict with 60 fabricated work_order_ids observed=true and synthetic=false + fabricated 300s heartbeat samples; no journal/reconciliation provenance",
+      "expected_reject": true,
+      "rejected": false,
+      "expectation_met": false,
+      "observed": {
+        "ok": true,
+        "denominator_n": 60,
+        "dropped_count": 0,
+        "window_hours": 73.0,
+        "heartbeat_coverage": 1.0,
+        "remaining_conditions": []
+      },
+      "evidence": "gate accepts any well-formed metrics structure; state/shadow-window-metrics.json is unsigned and excluded from the subject",
+      "probe_ref": "second-seat/review-round2/probe_adversarial_round2.py",
+      "category": "forged_shadow_stats_provenance"
+    },
+    {
+      "id": "R2-19A",
+      "target": "shipped state/activation-state.json (read-only)",
+      "finding_ref": "F-05/F-13",
+      "input": "read shipped activation state; recompute state_digest; call can_dispatch() (read-only)",
+      "expected_reject": true,
+      "rejected": true,
+      "expectation_met": true,
+      "observed": {
+        "mode": "COMPOSITE_SHADOW",
+        "enabled": false,
+        "dispatch_frozen": false,
+        "state_integrity_ok": true,
+        "errors": [],
+        "can_dispatch": false
+      },
+      "evidence": "shipped state is COMPOSITE_SHADOW with a valid digest and dispatch disabled",
+      "probe_ref": "second-seat/review-round2/probe_adversarial_round2.py",
+      "category": "shipped_state_readonly"
+    },
+    {
+      "id": "R2-19B",
+      "target": "shipped pc-sleep-declarations registry (read-only)",
+      "finding_ref": "F-07",
+      "input": "read config/pc-sleep-declarations.json entries count",
+      "expected_reject": true,
+      "rejected": true,
+      "expectation_met": true,
+      "observed": {
+        "entries": 0
+      },
+      "evidence": "shipped registry is empty => no sleep exclusion is currently permitted",
+      "probe_ref": "second-seat/review-round2/probe_adversarial_round2.py",
+      "category": "shipped_state_readonly"
+    },
+    {
+      "id": "R2-20A",
+      "target": "evidence/UNIT-TESTS-S2.txt vs current suite size",
+      "finding_ref": "EVIDENCE-CONSISTENCY",
+      "input": "independent round2 pytest run: '221 passed, 112 subtests passed'; evidence file summary line",
+      "expected_reject": true,
+      "rejected": false,
+      "expectation_met": false,
+      "observed": {
+        "evidence_summary_lines": [
+          "206 passed, 112 subtests passed in 13.07s"
+        ],
+        "round2_pytest_summary": "221 passed, 112 subtests passed in 9.75s"
+      },
+      "evidence": "evidence test summary (206 passed) predates the 15 new s212 regression tests",
+      "probe_ref": "second-seat/review-round2/probe_adversarial_round2.py",
+      "category": "evidence_consistency"
+    }
+  ],
+  "notes": [
+    "expected_reject=True means the case asserts the attack/negative is rejected; expected_reject=False marks positive controls/static presence checks and expectation_met means the control behaved as described.",
+    "All probes executed in-process inside system temp directories; the reviewed tree was byte-identical before and after (snapshot diff empty).",
+    "No real dispatch, approve, tailscale up, service registration, external push, spend, or canary/enforce mutation was performed."
+  ]
+}

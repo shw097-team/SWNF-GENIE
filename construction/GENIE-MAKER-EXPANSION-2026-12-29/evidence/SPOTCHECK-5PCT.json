@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "kind": "CLAIM_ANCHOR_SPOTCHECK_5PCT",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "seed": 20261229,
+  "method": "deterministic-stratified-by-lane-5pct",
+  "total_claims": 1938,
+  "sample_size": 100,
+  "sample_pct": 5.16,
+  "checked": 100,
+  "passed": 100,
+  "failed": 0,
+  "all_pass": true,
+  "output": "evidence/SPOTCHECK-5PCT.tsv"
+}
