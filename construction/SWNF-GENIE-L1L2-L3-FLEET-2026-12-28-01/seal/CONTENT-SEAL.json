@@ -1,15 +1,15 @@
 {
   "schema": "SWNF_FLEET_CONTENT_SEAL_V1",
-  "created_at_utc": "2026-12-28T18:34:14Z",
+  "created_at_utc": "2026-12-29T00:33:40Z",
   "path_roots": [
     "fleet/l1l2-lite",
     "fleet/seat3-opencode",
     "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01"
   ],
   "manifest_path": "<AES_WORKSPACE>\\construction\\SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01\\seal\\REMOTE-MANIFEST.sha256",
-  "manifest_sha256": "4e4ce1c558f00924706cd74c000754ea37838719848f5faf3392168a41a56896",
-  "manifest_entries": 357,
-  "sealed_bytes": 2534751,
+  "manifest_sha256": "d7e2c6acb2b8702432a70da12a06fd4e1274b8374180952d3ae3f83d49988f4e",
+  "manifest_entries": 358,
+  "sealed_bytes": 2544859,
   "excluded_state_files": [
     "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/control/aes-state.db",
     "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T02/seat2-cli/claude-config/",
@@ -1273,7 +1273,7 @@
     ".db",
     ".sqlite"
   ],
-  "tree_canonical_sha256": "c45279dc0ac813104760ad01a0408e4faf590d3a7f027bae52716567171b4755",
+  "tree_canonical_sha256": "a6b74a19767494b4be10b281748f38e310fb7be0e3e0621276a618719b188f82",
   "excluded_from_remote": [
     "fleet/seat3-opencode/runtime/",
     "fleet/seat3-opencode/vendor/opencode/node_modules/",
@@ -1288,8 +1288,8 @@
   ],
   "archive": {
     "path": "<AES_WORKSPACE>\\construction\\SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01\\seal\\SWNF-GENIE-L1L2-L3-FLEET-2026-12-28.tar.gz",
-    "sha256": "6280863ccff9acd366cb44905cafcafcd16e23a6a8a722c365c2043b3ad7aa79",
-    "bytes": 459319
+    "sha256": "5c9e1389c3e60a76b4e27eb0f690e011d41c7da50d26ad3ff4e370cf62faf856",
+    "bytes": 461734
   },
   "vendor_pins": {
     "included_in_git_remote": false,
@@ -1345,11 +1345,11 @@
       }
     ]
   },
-  "secret_scan_sha256": "37865164267f8fbebda9b324f34784458347473c1d6b6dc8aac977da4fafb034",
-  "restore_drill_sha256": "49ac3897062e3031f97cc2a098f5e8466d4f3e7937518057066877cb8c39d972",
+  "secret_scan_sha256": "5dfe0667d9d3d64e2b1d760afbaec35fd28ec2f3dd10c3f0d8d6048a5934dd9b",
+  "restore_drill_sha256": "8b25066b6e530d919ba6437883ef38998a7132c147680e60b12c124ef9222a19",
   "remote_publish_scope": {
     "destination": "https://github.com/shw097-team/AES.git",
-    "branch": "research/swnf-genie-l1l2-l3-fleet-2026-12-29-final-r3",
+    "branch": "research/swnf-genie-l1l2-l3-fleet-2026-12-29-final-r4",
     "main_or_tag_modified": false,
     "owner_grant_basis": "Owner instruction in this thread for seal/push/readback; not host-attested",
     "remote_visibility": "UNVERIFIED_NOT_CHECKED"

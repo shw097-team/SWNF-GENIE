@@ -1,16 +1,16 @@
 {
   "schema": "SWNF_PUBLIC_REPO_FINAL_READBACK_V1",
-  "created_at_utc": "2026-12-28T18:16:35Z",
+  "created_at_utc": "2026-12-28T18:36:24Z",
   "repo_url": "https://github.com/shw097-team/SWNF-GENIE",
-  "public_commit": "3473eccf9984f5103438868eb6f221516c5d5966",
-  "public_tree": "2d0ee2b532441c1fa5e4e6adc80860339953df6b",
-  "readback_head": "3473eccf9984f5103438868eb6f221516c5d5966",
-  "readback_tree": "2d0ee2b532441c1fa5e4e6adc80860339953df6b",
+  "public_commit": "8c5c700204fcbdc479c12c9fd8003213ebbe0d8a",
+  "public_tree": "ad934b1072cf661e6aa0a9c267b73b121d1d637b",
+  "readback_head": "8c5c700204fcbdc479c12c9fd8003213ebbe0d8a",
+  "readback_tree": "ad934b1072cf661e6aa0a9c267b73b121d1d637b",
   "commit_match": true,
   "tree_match": true,
   "manifest_check": {
     "pin_ok": true,
-    "manifest_entries": 327,
+    "manifest_entries": 360,
     "missing": [],
     "mismatched": [],
     "extra": [],
@@ -18,7 +18,7 @@
   },
   "secret_scan": {
     "ok": true,
-    "files_scanned": 329,
+    "files_scanned": 362,
     "hits": 0,
     "exclusion_hits": 0
   },
@@ -66,6 +66,14 @@
     {
       "name": "seal_manifest_binding",
       "test": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/tests/test_seal_manifest_binding.py",
+      "exit_code": 0,
+      "tests_ran": 2,
+      "expected_tests": 2,
+      "ok": true
+    },
+    {
+      "name": "review_subject_zero_byte",
+      "test": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/tests/test_review_subject_zero_byte.py",
       "exit_code": 0,
       "tests_ran": 2,
       "expected_tests": 2,

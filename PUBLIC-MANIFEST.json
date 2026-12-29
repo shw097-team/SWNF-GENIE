@@ -2,12 +2,12 @@
   "schema": "SWNF_PUBLIC_REPO_MANIFEST_V1",
   "repo": "shw097-team/SWNF-GENIE",
   "repo_url": "https://github.com/shw097-team/SWNF-GENIE",
-  "created_at_utc": "2026-12-28T18:36:13Z",
+  "created_at_utc": "2026-12-29T00:36:24Z",
   "claim_ceiling": "TEST_ENV_ONLY",
   "host_authenticity_verified": false,
   "note": "Public manifest covers sanitized export files; historical receipt/seal raw hashes are provenance only.",
-  "file_count": 360,
-  "total_public_bytes": 2914219,
+  "file_count": 362,
+  "total_public_bytes": 2929185,
   "sanitization_replacements": 695,
   "excluded_counts_by_reason": {
     "excluded_duplicate_review_subject": 124,
@@ -46,7 +46,7 @@
     {
       "path": "EXCLUDED-MANIFEST.json",
       "bytes": 1084,
-      "public_sha256": "8fb33877e106cc8302c6f1848e6b9a57534490d18846658bd53c0a47d9ba3068",
+      "public_sha256": "58730f403d5f8cf1a127c7ca906785612b26568e198116cfb3523cf9efe55e48",
       "raw_sha256": null,
       "derived": true,
       "replacements": 0,
@@ -64,7 +64,7 @@
     {
       "path": "PUBLIC-SECRET-SCAN.json",
       "bytes": 1045,
-      "public_sha256": "92c8749dd64f2f51fd1aaaecbcf65272f3ec2166cac6fc35614a17aff4739029",
+      "public_sha256": "61a8e5f5426e953ff617860b01cc63129ee0c6fce04d753b09d38632c6c92fc5",
       "raw_sha256": null,
       "derived": true,
       "replacements": 0,
@@ -72,8 +72,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 4001,
-      "public_sha256": "012613fade467f3573db39587ae0b9f7e19ec09db9b023ea33e157bfd73cd243",
+      "bytes": 4286,
+      "public_sha256": "823896fd9f4121ffbb4f137e1a1edbd18df70f9948e764f51982540ad4485bfb",
       "raw_sha256": null,
       "derived": true,
       "replacements": 0,
@@ -90,45 +90,45 @@
     },
     {
       "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/CLOSEOUT.md",
-      "bytes": 8107,
-      "public_sha256": "e8ebe24a42062d7e923785f98172ccfd7a1a9f65d2226e1cb2ad5a41cae8af07",
-      "raw_sha256": "e8ebe24a42062d7e923785f98172ccfd7a1a9f65d2226e1cb2ad5a41cae8af07",
+      "bytes": 8425,
+      "public_sha256": "29159f85de3297adae6afdd2214390db0ec6ff4d3b03dc41f84de419e8a3ab33",
+      "raw_sha256": "29159f85de3297adae6afdd2214390db0ec6ff4d3b03dc41f84de419e8a3ab33",
       "derived": false,
       "replacements": 0,
       "source": "sanitized_export"
     },
     {
       "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/GOAL.md",
-      "bytes": 7509,
-      "public_sha256": "846d6c17caef0aff3e3192c0e42358ac84e811c4534c283597312a56c573c552",
-      "raw_sha256": "846d6c17caef0aff3e3192c0e42358ac84e811c4534c283597312a56c573c552",
+      "bytes": 7929,
+      "public_sha256": "ed4eaf98a78b2522f3d6221e48ca346c255394b5c26eddad926e94801781bdef",
+      "raw_sha256": "ed4eaf98a78b2522f3d6221e48ca346c255394b5c26eddad926e94801781bdef",
       "derived": false,
       "replacements": 0,
       "source": "sanitized_export"
     },
     {
       "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/HANDOFF.md",
-      "bytes": 8181,
-      "public_sha256": "486b37b9ed30ea46445c99253b3aea9e70c54e8318152f3d4cd665473deae3c6",
-      "raw_sha256": "486b37b9ed30ea46445c99253b3aea9e70c54e8318152f3d4cd665473deae3c6",
+      "bytes": 8784,
+      "public_sha256": "85eda31515e74e59152ef98ba765e2ae8debd096500cbccaaecf76f742e239e1",
+      "raw_sha256": "85eda31515e74e59152ef98ba765e2ae8debd096500cbccaaecf76f742e239e1",
       "derived": false,
       "replacements": 0,
       "source": "sanitized_export"
     },
     {
       "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/PLAN.md",
-      "bytes": 7023,
-      "public_sha256": "56a71df293c082d7460b5bc2ca7ec1eb355a9b1aad141c929e94d67144764c1b",
-      "raw_sha256": "250f40d44089351e0878c8d2e75763ff5b1451b5ccb3c1bd493c9b8340074590",
+      "bytes": 7668,
+      "public_sha256": "24b4c42d7925e987b1d0742bec931214f0c1d128843be4a9b0700fb99d539916",
+      "raw_sha256": "27c2d7231c6192aa5fb952f4e60342efe22d5cc6471c057b5fad0066e1317409",
       "derived": true,
       "replacements": 1,
       "source": "sanitized_export"
     },
     {
       "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/TASK-LIST.md",
-      "bytes": 2691,
-      "public_sha256": "f57e3c942dae607acb5d5c1a8460383a6866a5d04c4ea3ba6085d89a0b70eefd",
-      "raw_sha256": "f57e3c942dae607acb5d5c1a8460383a6866a5d04c4ea3ba6085d89a0b70eefd",
+      "bytes": 3081,
+      "public_sha256": "fbb091a019558fc3101f0eed16dd16a817e55c452af7ec551530251ef53292b3",
+      "raw_sha256": "fbb091a019558fc3101f0eed16dd16a817e55c452af7ec551530251ef53292b3",
       "derived": false,
       "replacements": 0,
       "source": "sanitized_export"
@@ -189,10 +189,10 @@
     },
     {
       "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/control/DAG.json",
-      "bytes": 2606,
-      "public_sha256": "3bacf901b834b45cffafbf2de700c4b059f45c6e99b6ef10f350d1aeb80ab63f",
-      "raw_sha256": "3bacf901b834b45cffafbf2de700c4b059f45c6e99b6ef10f350d1aeb80ab63f",
-      "derived": false,
+      "bytes": 2694,
+      "public_sha256": "e6d9824f7b9b3bf9552d69c7412ef55c41c5308bccb704f12d71d4f069517b66",
+      "raw_sha256": "f44a2f420bac97874e9f9a49977e258afb436412c5f86e31fa475cc6af9615a1",
+      "derived": true,
       "replacements": 0,
       "source": "sanitized_export"
     },
@@ -216,9 +216,18 @@
     },
     {
       "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/control/LOOP-LOG.jsonl",
-      "bytes": 5610,
-      "public_sha256": "f28bfb0f544003457022ff43dff0fa6dd9df4136841300e5c3639f64c9d9151c",
-      "raw_sha256": "4950aa1e7808dbdda46aefe6f50d3301d819f873ba9bc8f1a15344154f1f89dc",
+      "bytes": 6015,
+      "public_sha256": "2419f2b7b0f37cc097a484cc76e697a0e420f623356cc72e058eb04692fde799",
+      "raw_sha256": "317cf3dea29de9f2ff5c535c91eb98159bf6ed1465d565f4daa8ffd3a1a7a0d6",
+      "derived": true,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/control/OWNER-ACCEPTANCE-2026-12-29.json",
+      "bytes": 1889,
+      "public_sha256": "df9398643f9e1c6971f1e499648715dfe5c5f008848a304e13af131291eb6c69",
+      "raw_sha256": "a06f3a98ccd6295d6fb1e0eac7badad1646d8c842a24bcd2e420979ca19bf72f",
       "derived": true,
       "replacements": 0,
       "source": "sanitized_export"
@@ -252,10 +261,10 @@
     },
     {
       "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/control/jit-state.json",
-      "bytes": 684,
-      "public_sha256": "74e3bbad451b3791b19796b35d81d8aa09f7bd9c53f3ad2d08955209bcee21d9",
-      "raw_sha256": "74e3bbad451b3791b19796b35d81d8aa09f7bd9c53f3ad2d08955209bcee21d9",
-      "derived": false,
+      "bytes": 837,
+      "public_sha256": "d5d11bb372ab41fe87ba89c8e69fbab8721ca94dfb15afb01034c1ad99db97c8",
+      "raw_sha256": "556dcbf54b0e30bb6145f434eec3cdf14326fc2d15e668e1607a2b59a37ec38a",
+      "derived": true,
       "replacements": 0,
       "source": "sanitized_export"
     },
@@ -936,9 +945,9 @@
     },
     {
       "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T06/L1-PROJECTION-VERIFY.json",
-      "bytes": 3627,
-      "public_sha256": "7768153185f2f20a881682c974db7d2e000e1417a3ce8b42686aa48532d1cb36",
-      "raw_sha256": "4c5a875f7f779bc95070e79d94c95f577936d14946e8609d9e771c0521b3f732",
+      "bytes": 3027,
+      "public_sha256": "87144d43c20e7cabfb101e2edbbef75b80fb01463e95e685cc421756b9e35066",
+      "raw_sha256": "e5617711350ee02981557de8c9ba0efe678fa140e791f7845cde9aeab3510bdf",
       "derived": true,
       "replacements": 16,
       "source": "sanitized_export"
@@ -955,8 +964,8 @@
     {
       "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T06/REGRESSION-TESTS.json",
       "bytes": 11025,
-      "public_sha256": "877a7d7bb10f60ca7ab76ada119f7a4fac03af62c69e774655f497e096eee467",
-      "raw_sha256": "370b6852f9b5514ef57a9bdbd93a45938d555cbfff11bbdba82fa0de24cd9806",
+      "public_sha256": "0789998919d576d9a86ba5478b1f1b91247b3c7d0e7b06b423ae7d73b7665d6a",
+      "raw_sha256": "c3396ddb6e0f13d25c23e88fefed2bb49d1ae8319a90aae8e43de23e74263fff",
       "derived": true,
       "replacements": 12,
       "source": "sanitized_export"
@@ -982,17 +991,17 @@
     {
       "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T06/SIX-RECEIPTS-AUDIT.json",
       "bytes": 4895,
-      "public_sha256": "0ad4256d89d9f98d71e2bbafde1e2788322fd91a12334614dbe11b7c4baa83ef",
-      "raw_sha256": "44ec9aa5b9830fa40df7cc069423106da72ab56e452ad89c300f21fe98fc27c1",
+      "public_sha256": "3b65ea7aa5d59fcc6c50725eb8021271c976ad4b7bbc26ee0abe7a0ce815fda4",
+      "raw_sha256": "b99bea33075d030574bc7c97575b390057cab30a034081a1758846a1844c957e",
       "derived": true,
       "replacements": 6,
       "source": "sanitized_export"
     },
     {
       "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T06/T06-TASK-RECEIPT.json",
-      "bytes": 13813,
-      "public_sha256": "64135d6681bea9281c54d1fee3425a7149cf281a5fdbfd6348b1a5ad785ba4c2",
-      "raw_sha256": "d9124a9ce7aed9013ed1c1ffb382c8daa032ff145243bbacde8e993ff64b9576",
+      "bytes": 14031,
+      "public_sha256": "c1e8782c758ddb120da116575d82f4bd96e16493e722b5b16f7568ed32701d2e",
+      "raw_sha256": "e9740a69dee055364b0a038db82aaff942d382e161c146f31c21f4b8cba9c2a2",
       "derived": true,
       "replacements": 12,
       "source": "sanitized_export"
@@ -2241,9 +2250,9 @@
     },
     {
       "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/evidence/T11/T11-TASK-RECEIPT.json",
-      "bytes": 5511,
-      "public_sha256": "e270184a9579605e3cfe771694b9933a372a2c90660d723e2dbfd7bb4c338536",
-      "raw_sha256": "95a4361e96feee7ca98db25ce3f44530cca5ac3d18cd7e49923aece9ad6bcac2",
+      "bytes": 5750,
+      "public_sha256": "1196c8ba5dd6e64d1f6274e9f1afc7a94c1e00acfd4c4ffbe5efd405c9672196",
+      "raw_sha256": "9225110bd1d7d9b9b9dc6b6133eef24d47118bbc7244a8e15dce0ed06051a63b",
       "derived": true,
       "replacements": 1,
       "source": "sanitized_export"
@@ -2403,9 +2412,9 @@
     },
     {
       "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/harness/build_public_repo.py",
-      "bytes": 20331,
-      "public_sha256": "b4c7a2c811c97db903c76ab344baa9f4add51ff2bc97339b8aa4d1b7d8c567ba",
-      "raw_sha256": "31bf775db61fa9f5d6b255f4273a18bdc3ce424c9ed53476a0e9ec0d90c6177f",
+      "bytes": 20616,
+      "public_sha256": "70ae46abd5d3106c002fcbe13846496e5375307a4b1acfa54e69338cf4d57702",
+      "raw_sha256": "8a74802f54baaebec5b03bd5bd742c57e1bed779b600050d8579f93156429a56",
       "derived": true,
       "replacements": 2,
       "source": "sanitized_export"
@@ -2502,9 +2511,9 @@
     },
     {
       "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/harness/finalize_t06.py",
-      "bytes": 21637,
-      "public_sha256": "9ab243ad8d64ed941ef3ce117e7196f9d9ba698297523ecc12249541a075fcb3",
-      "raw_sha256": "9ab243ad8d64ed941ef3ce117e7196f9d9ba698297523ecc12249541a075fcb3",
+      "bytes": 21867,
+      "public_sha256": "0f39d28c77897cc7eec0ae79104915a90e0b1e54df49f4cbd3341778aecb4f65",
+      "raw_sha256": "0f39d28c77897cc7eec0ae79104915a90e0b1e54df49f4cbd3341778aecb4f65",
       "derived": false,
       "replacements": 0,
       "source": "sanitized_export"
@@ -2538,9 +2547,9 @@
     },
     {
       "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/harness/finalize_t11.py",
-      "bytes": 19763,
-      "public_sha256": "6bdec930f4a63d0ad6cc2ed486819c676a81c236110a34470f24dc171b990f2a",
-      "raw_sha256": "6bdec930f4a63d0ad6cc2ed486819c676a81c236110a34470f24dc171b990f2a",
+      "bytes": 23293,
+      "public_sha256": "135f2e75e397e6c25ab6d477566c99d64c071454e664084ce7d20aaebb6d10da",
+      "raw_sha256": "135f2e75e397e6c25ab6d477566c99d64c071454e664084ce7d20aaebb6d10da",
       "derived": false,
       "replacements": 0,
       "source": "sanitized_export"
@@ -2583,9 +2592,9 @@
     },
     {
       "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/harness/refresh_public_repo.py",
-      "bytes": 7826,
-      "public_sha256": "f902bd4ab68e1ab5de547c18eba76f414c27923cea823d058ebad016356e2918",
-      "raw_sha256": "f902bd4ab68e1ab5de547c18eba76f414c27923cea823d058ebad016356e2918",
+      "bytes": 7967,
+      "public_sha256": "1e433f601b3f18b6561aa852ea9271f23d8e64639b8c031fc2fd60ffea2c609a",
+      "raw_sha256": "1e433f601b3f18b6561aa852ea9271f23d8e64639b8c031fc2fd60ffea2c609a",
       "derived": false,
       "replacements": 0,
       "source": "sanitized_export"
@@ -2683,35 +2692,44 @@
     {
       "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/seal/CONTENT-SEAL.json",
       "bytes": 179262,
-      "public_sha256": "d199930198db2f1a8101308d3a5d07580802ae86621af7c8b08ca728f484b223",
-      "raw_sha256": "c253e6d03bd95b85770526e0a037ffe60f5696795751cd3505f4b9f0670b2422",
+      "public_sha256": "4dca21e3e441d2192f6553a24bb232c0405d1b9431d5412025ecbacb0ba1b08d",
+      "raw_sha256": "08fb3e20ee14f0b5a45b459e8e07b49b2e1fad52f3805123c37392ef44f39bc2",
       "derived": true,
       "replacements": 10,
       "source": "sanitized_export"
     },
     {
+      "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/seal/OWNER-ACCEPTANCE-ADDENDUM.json",
+      "bytes": 4016,
+      "public_sha256": "c0d209e8408385aabfebb88f54aee5ecd9a9e4f15e627ef3ef5230d4091df78f",
+      "raw_sha256": "c0d209e8408385aabfebb88f54aee5ecd9a9e4f15e627ef3ef5230d4091df78f",
+      "derived": false,
+      "replacements": 0,
+      "source": "sanitized_export"
+    },
+    {
       "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/seal/POST-PUSH-ATTESTATION.json",
-      "bytes": 4771,
-      "public_sha256": "91ba4a7a38cd663de481562845790654eec1088707c1e1cde52e0c16fa0d6f8e",
-      "raw_sha256": "91ba4a7a38cd663de481562845790654eec1088707c1e1cde52e0c16fa0d6f8e",
+      "bytes": 4900,
+      "public_sha256": "1ff1a960a5a1804fded262855d29554dca4bb58d0d42e39e9d28f3bb1da28041",
+      "raw_sha256": "1ff1a960a5a1804fded262855d29554dca4bb58d0d42e39e9d28f3bb1da28041",
       "derived": false,
       "replacements": 0,
       "source": "sanitized_export"
     },
     {
       "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/seal/PUBLIC-REPO-FINAL-READBACK.json",
-      "bytes": 2380,
-      "public_sha256": "264f401d5a0b18de303d3b83e844a7776ef23f284174f18fecff71c3f7c905a6",
-      "raw_sha256": "264f401d5a0b18de303d3b83e844a7776ef23f284174f18fecff71c3f7c905a6",
+      "bytes": 2631,
+      "public_sha256": "e4ddeb42d9796dcfec673a5d8dff4583780fa2a7d77dcae049ec2c32cb2cc562",
+      "raw_sha256": "e4ddeb42d9796dcfec673a5d8dff4583780fa2a7d77dcae049ec2c32cb2cc562",
       "derived": false,
       "replacements": 0,
       "source": "sanitized_export"
     },
     {
       "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/seal/REMOTE-MANIFEST.sha256",
-      "bytes": 55374,
-      "public_sha256": "4e4ce1c558f00924706cd74c000754ea37838719848f5faf3392168a41a56896",
-      "raw_sha256": "4e4ce1c558f00924706cd74c000754ea37838719848f5faf3392168a41a56896",
+      "bytes": 55533,
+      "public_sha256": "d7e2c6acb2b8702432a70da12a06fd4e1274b8374180952d3ae3f83d49988f4e",
+      "raw_sha256": "d7e2c6acb2b8702432a70da12a06fd4e1274b8374180952d3ae3f83d49988f4e",
       "derived": false,
       "replacements": 0,
       "source": "sanitized_export"
@@ -2719,8 +2737,8 @@
     {
       "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/seal/REMOTE-READBACK.json",
       "bytes": 1370,
-      "public_sha256": "2ac54f707899993c974fb49b04bdba7bcb7f0a3d82c115d09499c4554daa5c05",
-      "raw_sha256": "2ac54f707899993c974fb49b04bdba7bcb7f0a3d82c115d09499c4554daa5c05",
+      "public_sha256": "c16a41480d8cbf1bfc02cfb23c51ae21a9961fc44dc701c065f9c7b1206460c8",
+      "raw_sha256": "c16a41480d8cbf1bfc02cfb23c51ae21a9961fc44dc701c065f9c7b1206460c8",
       "derived": false,
       "replacements": 0,
       "source": "sanitized_export"
@@ -2728,8 +2746,8 @@
     {
       "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/seal/RESTORE-DRILL.json",
       "bytes": 4018,
-      "public_sha256": "49ac3897062e3031f97cc2a098f5e8466d4f3e7937518057066877cb8c39d972",
-      "raw_sha256": "49ac3897062e3031f97cc2a098f5e8466d4f3e7937518057066877cb8c39d972",
+      "public_sha256": "8b25066b6e530d919ba6437883ef38998a7132c147680e60b12c124ef9222a19",
+      "raw_sha256": "8b25066b6e530d919ba6437883ef38998a7132c147680e60b12c124ef9222a19",
       "derived": false,
       "replacements": 0,
       "source": "sanitized_export"
@@ -2737,8 +2755,8 @@
     {
       "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/seal/SEAL-BUILD-RESULT.json",
       "bytes": 188288,
-      "public_sha256": "da4cc48b98450b2bf70bee4d6b27369e96f4c0a5c6619ed5b23e35ab3298e440",
-      "raw_sha256": "de54440caacb008f7b9d5e15d212b61d0c7356928d1902280f206b9f4c2294bd",
+      "public_sha256": "b5cffc2115b2ad18b7de8ab716a8ac5330bdece82813809cc9966225318979ab",
+      "raw_sha256": "c45ee39c65ffeccb6a326a6282c4f38d4ae49759d83bb37f6788a11a7db147af",
       "derived": true,
       "replacements": 1,
       "source": "sanitized_export"
@@ -2746,8 +2764,8 @@
     {
       "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/seal/SECRET-SCAN.json",
       "bytes": 311,
-      "public_sha256": "37865164267f8fbebda9b324f34784458347473c1d6b6dc8aac977da4fafb034",
-      "raw_sha256": "37865164267f8fbebda9b324f34784458347473c1d6b6dc8aac977da4fafb034",
+      "public_sha256": "5dfe0667d9d3d64e2b1d760afbaec35fd28ec2f3dd10c3f0d8d6048a5934dd9b",
+      "raw_sha256": "5dfe0667d9d3d64e2b1d760afbaec35fd28ec2f3dd10c3f0d8d6048a5934dd9b",
       "derived": false,
       "replacements": 0,
       "source": "sanitized_export"
@@ -2772,9 +2790,9 @@
     },
     {
       "path": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/seal/T11-FINAL-ATTESTATION.json",
-      "bytes": 6662,
-      "public_sha256": "529393c9c4caa87b15ae002b1e69076d6fe81946e256378400e05c97478b5a1e",
-      "raw_sha256": "529393c9c4caa87b15ae002b1e69076d6fe81946e256378400e05c97478b5a1e",
+      "bytes": 6881,
+      "public_sha256": "d3f31133efea7ef92f7b85ded68313898ce4208e1803c3f7f9d878d57d575b76",
+      "raw_sha256": "d3f31133efea7ef92f7b85ded68313898ce4208e1803c3f7f9d878d57d575b76",
       "derived": false,
       "replacements": 0,
       "source": "sanitized_export"
@@ -3006,18 +3024,18 @@
     },
     {
       "path": "fleet/l1l2-lite/projection/CONFLICTS.jsonl",
-      "bytes": 9890,
-      "public_sha256": "4107deb15f01d2f162f5fca7825cb59e24290d3444d563093fb71824f3be01b6",
-      "raw_sha256": "def76311bc3949066a3fb2e7be9b617710e83458f2800b7c21643928ad67319d",
+      "bytes": 10320,
+      "public_sha256": "6ed37bf8a48f1d7f0fc005a63161cd166f3639733d8f42c2b2677279afa8e2b4",
+      "raw_sha256": "bb0e76080e4c95a190465107e92d014844aa6a22e5a368e16117d67b8261cb44",
       "derived": true,
       "replacements": 0,
       "source": "sanitized_export"
     },
     {
       "path": "fleet/l1l2-lite/projection/COORDINATION.md",
-      "bytes": 6072,
-      "public_sha256": "d73bfc68e8c70a27aaff09ff869267554719bd5aeff1a826beffba7b8939fec8",
-      "raw_sha256": "23e89c4f15e9329b806caced8411500a9f960177ac0d3f64b0e9c30d2162d97b",
+      "bytes": 6166,
+      "public_sha256": "59e1d67fb91fc58442cfeb7641904c8eb8c1b192803de2ac421548029c479eba",
+      "raw_sha256": "a8113c19e106a57a058ac7ae0924fb8c324f903c099984ec75f7aa97f3863c2f",
       "derived": true,
       "replacements": 1,
       "source": "sanitized_export"
@@ -3025,8 +3043,8 @@
     {
       "path": "fleet/l1l2-lite/projection/CURRENT.json",
       "bytes": 665,
-      "public_sha256": "8a2f9e36c8c822f1b210fdd1728a3c9dec9b2feeaefa3b0ecb9934025aa12f3b",
-      "raw_sha256": "0e811ce2c9f486945fa8d790192ccc195c706a5da86f49c9dadc7f6579eb7e79",
+      "public_sha256": "595ea968381aa5f11c72009459b31c7425b8575b532d4b3a99084be4ce5fac0a",
+      "raw_sha256": "dfb84ee5038d8ae039ddbedb8711b923bf07250854f598c56e0ca56e8ac7984c",
       "derived": true,
       "replacements": 1,
       "source": "sanitized_export"
@@ -3034,17 +3052,17 @@
     {
       "path": "fleet/l1l2-lite/projection/PROJECTION.digest.json",
       "bytes": 676,
-      "public_sha256": "338309517ab7995161ee674ef6ff1e5d5e4c87cdfd9417f4730e54b2cd4a7f10",
-      "raw_sha256": "338309517ab7995161ee674ef6ff1e5d5e4c87cdfd9417f4730e54b2cd4a7f10",
+      "public_sha256": "6851e6c5107fbf53a25590e4e47bef17f26d2d96e0c876db85d33cdf0419caff",
+      "raw_sha256": "6851e6c5107fbf53a25590e4e47bef17f26d2d96e0c876db85d33cdf0419caff",
       "derived": false,
       "replacements": 0,
       "source": "sanitized_export"
     },
     {
       "path": "fleet/l1l2-lite/projection/PROJECTION.jsonl",
-      "bytes": 28645,
-      "public_sha256": "e4389822ad9fc9723930eab7f9cf13371faa08c3aaceaa245ee310708134c098",
-      "raw_sha256": "e4389822ad9fc9723930eab7f9cf13371faa08c3aaceaa245ee310708134c098",
+      "bytes": 29074,
+      "public_sha256": "9038bebd423d165b371f517ed01ff6a2bde7556c45be58a58d6fb45e23282185",
+      "raw_sha256": "9038bebd423d165b371f517ed01ff6a2bde7556c45be58a58d6fb45e23282185",
       "derived": false,
       "replacements": 0,
       "source": "sanitized_export"

@@ -1,19 +1,21 @@
 {
   "schema": "SWNF_T11_FINAL_ATTESTATION_V1",
-  "created_at_utc": "2026-12-28T18:35:52Z",
+  "created_at_utc": "2026-12-29T00:36:07Z",
   "claim_ceiling": "TEST_ENV_ONLY",
   "host_authenticity_verified": false,
   "formal_qualification": false,
   "production_release": false,
-  "owner_acceptance": "PENDING_OWNER",
+  "owner_acceptance": "ACCEPTED_BY_OWNER_2026-12-29",
+  "owner_acceptance_date": "2026-12-29",
+  "owner_acceptance_record": "control/OWNER-ACCEPTANCE-2026-12-29.json",
   "not_pass_or_closed": true,
   "final_seal": {
-    "branch": "research/swnf-genie-l1l2-l3-fleet-2026-12-29-final-r3",
-    "commit": "692ff5a4d8f6fab80bc042a49ba0b1c8a033dc7f",
-    "tree": "4fd37c532f419e113a9f8acf6469d6a7c43be421",
-    "manifest_sha256": "4e4ce1c558f00924706cd74c000754ea37838719848f5faf3392168a41a56896",
-    "manifest_entries": 357,
-    "tree_canonical_sha256": "c45279dc0ac813104760ad01a0408e4faf590d3a7f027bae52716567171b4755",
+    "branch": "research/swnf-genie-l1l2-l3-fleet-2026-12-29-final-r4",
+    "commit": "b11ffec3f8b879d4cbbb48eecffe014172968845",
+    "tree": "ea71470abad749c99d05c5b9cf411af2857852f5",
+    "manifest_sha256": "d7e2c6acb2b8702432a70da12a06fd4e1274b8374180952d3ae3f83d49988f4e",
+    "manifest_entries": 358,
+    "tree_canonical_sha256": "a6b74a19767494b4be10b281748f38e310fb7be0e3e0621276a618719b188f82",
     "remote_readback_ok": true,
     "main_unchanged": true,
     "seal_checks_passed": 18,
@@ -21,7 +23,7 @@
   },
   "restore_drill": {
     "ok": true,
-    "manifest_entries": 357,
+    "manifest_entries": 358,
     "archive_member_set_matches_manifest": true,
     "tests": [
       {
@@ -85,7 +87,7 @@
     "4_public_repo": {
       "url": "https://github.com/shw097-team/SWNF-GENIE",
       "initial_commit": "fcd8ed10dfb864d72789961e585bce0f5367dbb0",
-      "final_public_commit": "3473eccf9984f5103438868eb6f221516c5d5966",
+      "final_public_commit": "8c5c700204fcbdc479c12c9fd8003213ebbe0d8a",
       "final_public_readback_ok": true,
       "status": "PUBLIC_REPO_PUSHED_AND_READBACK_VERIFIED",
       "receipt": "evidence/T10/T10-TASK-RECEIPT.json",
@@ -93,8 +95,8 @@
     },
     "5_final_seal": {
       "status": "EXECUTED_AND_READBACK_VERIFIED",
-      "branch": "research/swnf-genie-l1l2-l3-fleet-2026-12-29-final-r3",
-      "commit": "692ff5a4d8f6fab80bc042a49ba0b1c8a033dc7f",
+      "branch": "research/swnf-genie-l1l2-l3-fleet-2026-12-29-final-r4",
+      "commit": "b11ffec3f8b879d4cbbb48eecffe014172968845",
       "receipt": "seal/SEAL-BUILD-RESULT.json"
     }
   },
@@ -118,9 +120,9 @@
       "id": "remote_readback_ok_main_unchanged",
       "ok": true,
       "detail": {
-        "commit": "692ff5a4d8f6fab80bc042a49ba0b1c8a033dc7f",
-        "branch": "research/swnf-genie-l1l2-l3-fleet-2026-12-29-final-r3",
-        "manifest_entries": 357
+        "commit": "b11ffec3f8b879d4cbbb48eecffe014172968845",
+        "branch": "research/swnf-genie-l1l2-l3-fleet-2026-12-29-final-r4",
+        "manifest_entries": 358
       }
     },
     {
@@ -148,15 +150,15 @@
       "id": "manifest_matches_content_seal",
       "ok": true,
       "detail": {
-        "manifest_sha256": "4e4ce1c558f00924706cd74c000754ea37838719848f5faf3392168a41a56896",
-        "content_seal_manifest_sha256": "4e4ce1c558f00924706cd74c000754ea37838719848f5faf3392168a41a56896"
+        "manifest_sha256": "d7e2c6acb2b8702432a70da12a06fd4e1274b8374180952d3ae3f83d49988f4e",
+        "content_seal_manifest_sha256": "d7e2c6acb2b8702432a70da12a06fd4e1274b8374180952d3ae3f83d49988f4e"
       }
     },
     {
       "id": "secret_scan_clean",
       "ok": true,
       "detail": {
-        "files_scanned": 357,
+        "files_scanned": 358,
         "hits": 0
       }
     },
@@ -164,19 +166,19 @@
       "id": "chronology_receipts_before_seal_outputs",
       "ok": true,
       "detail": {
-        "t06_created_at_utc": "2026-12-28T18:30:46Z",
+        "t06_created_at_utc": "2026-12-29T00:33:15Z",
         "t07_created_at_utc": "2026-12-28T18:30:37Z",
-        "t11_created_at_utc": "2026-12-28T18:31:28Z",
-        "seal_created_at_utc": "2026-12-28T18:34:14Z"
+        "t11_created_at_utc": "2026-12-29T00:33:23Z",
+        "seal_created_at_utc": "2026-12-29T00:33:40Z"
       }
     },
     {
       "id": "public_final_readback_ok",
       "ok": true,
       "detail": {
-        "public_commit": "3473eccf9984f5103438868eb6f221516c5d5966",
-        "public_tree": "2d0ee2b532441c1fa5e4e6adc80860339953df6b",
-        "manifest_entries": 327
+        "public_commit": "8c5c700204fcbdc479c12c9fd8003213ebbe0d8a",
+        "public_tree": "ad934b1072cf661e6aa0a9c267b73b121d1d637b",
+        "manifest_entries": 360
       }
     }
   ],
@@ -186,5 +188,5 @@
     "global_residual_append_executed": false,
     "append_package_ready": true
   },
-  "claim_limit": "TEST_ENV_ONLY; no formal qualification, production/public release, Owner acceptance, L1/L2 bodies, OMP enablement, or tri-track completion claimed."
+  "claim_limit": "TEST_ENV_ONLY; no formal qualification, production/public release, L1/L2 bodies, OMP enablement, or tri-track completion claimed. Owner 2026-12-29 accepted the TEST_ENV_ONLY closure; acceptance does not change residuals or claim ceiling."
 }

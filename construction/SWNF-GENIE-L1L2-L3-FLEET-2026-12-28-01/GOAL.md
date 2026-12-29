@@ -7,7 +7,8 @@
   1. L2 對 AES 票預設開啟、每票必過；跳層只留給非 AES 的單一明確票；L2 只拆到票級／席位級，不指揮 AES 內部 lane；Task 3 dogfood 改用真 AES 工單並記碰觸次數作手工 L2 成本證據。
   2. 新增「OMP 隔離試跑」任務：自有目錄安裝釘版 omp，只驗 headless 喚出→假契約＋薄投影→typed HANDOFF→乾淨退出；不常駐、不派三軌、不佔 Go/checker 優先序；試跑通不等於啟用。
 - **證明強度**：`PRIVATE-ENOUGH-STANDARD-v3`（Owner 本次指定；檔案 SHA-256 `3f1abb48267978863c60d8bc82511255822b2cd17b4cc55744a7969e9941d05e`）；機械分級 S/M/L，unknown→S；施工方不自批降級。
-- **宣稱上限**：`TEST_ENV_ONLY`；`host_authenticity_verified=false`；`formal_qualification=false`；`production_release=false`；`public_release=false`；`private_deliverable_accepted=false`；`owner_acceptance=PENDING_OWNER`。
+- **宣稱上限**：`TEST_ENV_ONLY`；`host_authenticity_verified=false`；`formal_qualification=false`；`production_release=false`；`public_release=false`；`private_deliverable_accepted=false`；`owner_acceptance=ACCEPTED_BY_OWNER_2026-12-29`。
+- **Owner 2026-12-29 結案接受**：Owner 接受本票（簡易搭起 L1~L3）結案，併入現行 goal/plan/TASKS，不重開、不重做；T00–T11 完成、公開 repo `shw097-team/SWNF-GENIE` 已上推讀回、殘餘六筆照帳到期、宣稱上限 `TEST_ENV_ONLY` 不變。接受紀錄：`control/OWNER-ACCEPTANCE-2026-12-29.json`；封存增補摘要：`seal/OWNER-ACCEPTANCE-ADDENDUM.json`。
 - **AES 釘版**：穩定版 AES 1.1.2／AMBP `2026.12.26-r20-ckrs-0.9.0-fullstack-promotion`；四組 tree 指紋以 `fleet/seat2-claude-code/mount/aes-stable-1.1.2` 封存掛載為準（aes 766／ckrs 58／blueprint-compiler 60／fde-stack 62 檔）。P1 封存前不寫 `fleet/seat2-claude-code` 與 AES 本體；P1 封存後做一次 delta 重驗，舊判定失效、數據分段。
 
 ## 意圖錨點（不可漂移）

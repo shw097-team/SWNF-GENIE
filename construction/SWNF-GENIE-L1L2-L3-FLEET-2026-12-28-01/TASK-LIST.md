@@ -23,3 +23,5 @@
 3. P1 封存／交接狀態唯讀重查迴圈持續（不寫 P1／AES 本體）。
 4. 公開 repo `shw097-team/SWNF-GENIE` 去識別、secret-scan 後上推，fresh clone 讀回＋測試＋收據入帳。
 5. 最終封存＋非 force 上推＋遠端讀回＋還原演練；`HANDOFF.md`／`CLOSEOUT.md` 結案版；不代簽 Owner 驗收。
+
+**Owner 2026-12-29 結案接受**：Owner 接受本票（簡易搭起 L1~L3）結案，併入現行 goal/plan/TASKS，不重開不重做；`owner_acceptance=ACCEPTED_BY_OWNER_2026-12-29`；T00–T11 完成、公開 repo `shw097-team/SWNF-GENIE` 已上推讀回、殘餘六筆照帳到期、宣稱上限 `TEST_ENV_ONLY` 不變。接受紀錄：`control/OWNER-ACCEPTANCE-2026-12-29.json`。

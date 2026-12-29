@@ -22,6 +22,10 @@ import common as C  # noqa: E402
 
 L1L2_CLI = C.L1L2_DIR / "l1l2.py"
 SEAL = C.CONSTRUCTION / "seal"
+OWNER_ACCEPTANCE = "ACCEPTED_BY_OWNER_2026-12-29"
+OWNER_ACCEPTANCE_DATE = "2026-12-29"
+OWNER_ACCEPTANCE_RECORD = "control/OWNER-ACCEPTANCE-2026-12-29.json"
+SEAL_EVENT_TYPE = "T11_FINAL_SEAL_READY_S6_OWNER_ACCEPTED"
 
 
 def read(p: Path) -> dict[str, Any]:
@@ -58,8 +62,9 @@ def pre() -> int:
     t10 = read(C.EVIDENCE / "T10" / "T10-TASK-RECEIPT.json")
     t06 = read(C.EVIDENCE / "T06" / "T06-TASK-RECEIPT.json")
     budget = read(C.CONTROL / "GOAL-BUDGET-CLEARANCE-RECHECK.json")
+    accept = read(C.CONTROL / "OWNER-ACCEPTANCE-2026-12-29.json")
 
-    event_type = "T11_FINAL_SEAL_READY_S5"
+    event_type = SEAL_EVENT_TYPE
     ledger_event = None
     if not any(e.get("event_type") == event_type for e in C.own_segment_events()):
         ledger_event = C.append_shared_event(event_type, {
@@ -70,7 +75,9 @@ def pre() -> int:
             "t09_status": t09.get("status"),
             "t10_status": t10.get("status"),
             "t06_status": t06.get("status"),
-            "note": "Final T11 pre-seal receipt for the post-round-7 closure seal (S5).",
+            "owner_acceptance": OWNER_ACCEPTANCE,
+            "owner_acceptance_date": OWNER_ACCEPTANCE_DATE,
+            "note": "Owner 2026-12-29 accepted closure (TEST_ENV_ONLY); T11 pre-seal receipt for the supplemental seal (S6).",
         }, task_id="T11")
     proj = projection()
     seg = C.verify_shared_segment()
@@ -121,9 +128,14 @@ def pre() -> int:
         ), "detail": {"recheck_ref": "control/GOAL-BUDGET-CLEARANCE-RECHECK.json",
                       "tokenBudget_present": budget.get("codex_goal_observed", {}).get("tokenBudget_present"),
                       "remainingTokens": budget.get("codex_goal_observed", {}).get("remainingTokens")}},
-        {"id": "claim_ceiling_test_env_only_no_owner_acceptance_self_signed", "ok": True,
-         "detail": {"claim_ceiling": C.CLAIM_CEILING, "owner_acceptance": "PENDING_OWNER",
-                    "not_pass_or_closed": True}},
+        {"id": "claim_ceiling_test_env_only_owner_acceptance_recorded", "ok": bool(
+            accept.get("schema") == "SWNF_OWNER_ACCEPTANCE_V1"
+            and (accept.get("owner_acceptance") or {}).get("current") == OWNER_ACCEPTANCE
+            and (accept.get("owner_acceptance") or {}).get("accepted_date") == OWNER_ACCEPTANCE_DATE
+            and accept.get("claim_ceiling") == C.CLAIM_CEILING
+        ), "detail": {"claim_ceiling": C.CLAIM_CEILING, "owner_acceptance": OWNER_ACCEPTANCE,
+                      "owner_acceptance_date": OWNER_ACCEPTANCE_DATE,
+                      "record": OWNER_ACCEPTANCE_RECORD}},
     ]
     passed = sum(1 for c in checks if c["ok"])
     receipt = {
@@ -148,9 +160,11 @@ def pre() -> int:
         "host_authenticity_verified": False,
         "formal_qualification": False,
         "production_release": False,
-        "owner_acceptance": "PENDING_OWNER",
+        "owner_acceptance": OWNER_ACCEPTANCE,
+        "owner_acceptance_date": OWNER_ACCEPTANCE_DATE,
+        "owner_acceptance_record": OWNER_ACCEPTANCE_RECORD,
         "not_pass_or_closed": True,
-        "note": "Pre-final-seal T11 receipt; the seal outputs that follow prove execution. TEST_ENV_ONLY, not PASS/CLOSED, no Owner acceptance signed.",
+        "note": "Pre-supplemental-seal T11 receipt. Owner accepted closure on 2026-12-29 (TEST_ENV_ONLY); the seal outputs that follow prove the supplemental seal.",
     }
     rp = C.EVIDENCE / "T11" / "T11-TASK-RECEIPT.json"
     C.write_json(rp, receipt)
@@ -174,6 +188,7 @@ def post() -> int:
     t09 = read(C.EVIDENCE / "T09" / "T09-TASK-RECEIPT.json")
     t10 = read(C.EVIDENCE / "T10" / "T10-TASK-RECEIPT.json")
     t11 = read(C.EVIDENCE / "T11" / "T11-TASK-RECEIPT.json")
+    accept = read(C.CONTROL / "OWNER-ACCEPTANCE-2026-12-29.json")
 
     chronology = bool(
         t06.get("created_at_utc") and cs.get("created_at_utc")
@@ -209,7 +224,9 @@ def post() -> int:
         "claim_ceiling": C.CLAIM_CEILING,
         "host_authenticity_verified": False,
         "not_pass_or_closed": True,
-        "owner_acceptance": "PENDING_OWNER",
+        "owner_acceptance": OWNER_ACCEPTANCE,
+        "owner_acceptance_date": OWNER_ACCEPTANCE_DATE,
+        "owner_acceptance_record": OWNER_ACCEPTANCE_RECORD,
         "seal_build_ok": build.get("ok"),
         "seal_checks_passed": sum(1 for c in build.get("checks", []) if c.get("ok")),
         "seal_checks_total": len(build.get("checks", [])),
@@ -255,7 +272,9 @@ def post() -> int:
         "host_authenticity_verified": False,
         "formal_qualification": False,
         "production_release": False,
-        "owner_acceptance": "PENDING_OWNER",
+        "owner_acceptance": OWNER_ACCEPTANCE,
+        "owner_acceptance_date": OWNER_ACCEPTANCE_DATE,
+        "owner_acceptance_record": OWNER_ACCEPTANCE_RECORD,
         "not_pass_or_closed": True,
         "final_seal": {
             "branch": rb.get("branch"), "commit": rb.get("content_commit"), "tree": rb.get("content_tree"),
@@ -315,9 +334,41 @@ def post() -> int:
             "global_residual_append_executed": False,
             "append_package_ready": True,
         },
-        "claim_limit": "TEST_ENV_ONLY; no formal qualification, production/public release, Owner acceptance, L1/L2 bodies, OMP enablement, or tri-track completion claimed.",
+        "claim_limit": "TEST_ENV_ONLY; no formal qualification, production/public release, L1/L2 bodies, OMP enablement, or tri-track completion claimed. Owner 2026-12-29 accepted the TEST_ENV_ONLY closure; acceptance does not change residuals or claim ceiling.",
     }
     C.write_json(SEAL / "T11-FINAL-ATTESTATION.json", attest)
+    addendum = {
+        "schema": "SWNF_OWNER_ACCEPTANCE_ADDENDUM_V1",
+        "created_at_utc": C.utc_now(),
+        "ticket_id": C.COMMISSION_ID,
+        "goal_id": C.GOAL_ID,
+        "owner_decision_date": OWNER_ACCEPTANCE_DATE,
+        "owner_acceptance": OWNER_ACCEPTANCE,
+        "accepted_scope": "Owner 2026-12-29 accepted the SWNF GENIE L1~L3 lite closure at TEST_ENV_ONLY; T00–T11 complete, public repo pushed and read back, six residuals tracked per ledger due dates, claim ceiling TEST_ENV_ONLY unchanged.",
+        "owner_acceptance_record": OWNER_ACCEPTANCE_RECORD,
+        "supersedes_status_tokens": "owner_acceptance=PENDING_OWNER inside receipts/attestations issued before 2026-12-29 remains as sealed history; for current status this acceptance supersedes it (no historical receipt rewritten).",
+        "acceptance_record_sha256": C.sha256_file(C.CONTROL / "OWNER-ACCEPTANCE-2026-12-29.json"),
+        "seal_supplement": {
+            "branch": rb.get("branch"), "commit": rb.get("content_commit"), "tree": rb.get("content_tree"),
+            "manifest_sha256": cs.get("manifest_sha256"), "manifest_entries": cs.get("manifest_entries"),
+            "tree_canonical_sha256": cs.get("tree_canonical_sha256"),
+            "remote_readback_ok": rb.get("remote_readback_ok"), "main_unchanged": rb.get("main_unchanged"),
+            "seal_checks_passed": post_doc["seal_checks_passed"], "seal_checks_total": post_doc["seal_checks_total"],
+        },
+        "public_repo": {
+            "url": "https://github.com/shw097-team/SWNF-GENIE",
+            "public_commit_last_readback": pub.get("public_commit"),
+            "final_readback_ok": pub.get("ok"),
+            "readback_receipt": "seal/PUBLIC-REPO-FINAL-READBACK.json",
+        },
+        "owner_acceptance_record_snapshot": accept,
+        "claim_ceiling": C.CLAIM_CEILING,
+        "host_authenticity_verified": False,
+        "formal_qualification": False,
+        "production_release": False,
+        "note": "Additive Owner-acceptance addendum to the final seal; completion stops here. Owner acceptance is limited to the TEST_ENV_ONLY closure.",
+    }
+    C.write_json(SEAL / "OWNER-ACCEPTANCE-ADDENDUM.json", addendum)
     print(json.dumps({"post_seal_ok": post_ok, "failed": [c["id"] for c in checks if not c["ok"]],
                       "final_commit": rb.get("content_commit"), "branch": rb.get("branch"),
                       "manifest_sha256": cs.get("manifest_sha256"),

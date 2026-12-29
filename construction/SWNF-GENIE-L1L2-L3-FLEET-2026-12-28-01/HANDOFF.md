@@ -3,9 +3,10 @@
 - **Ticket**：`SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01`
 - **Goal / Plan**：`SWNF-GENIE-L1L2-L3-FLEET-2026-12-28` / `P-SWNF-GENIE-L1L2-L3-FLEET-R3`
 - **宣稱上限**：`TEST_ENV_ONLY`；`host_authenticity_verified=false`；`formal_qualification=false`；`production_release=false`
-- **狀態**：`FINAL_CLOSURE_TEST_ENV_ONLY_OWNER_ACCEPTANCE_PENDING`。**不是 PASS、不是 CLOSED、不是 Owner 驗收**；Owner acceptance 維持 `PENDING_OWNER`。
+- **狀態**：`FINAL_CLOSURE_TEST_ENV_ONLY_OWNER_ACCEPTED_2026-12-29`。Owner 已於 2026-12-29 接受本票（簡易搭起 L1~L3）結案（`owner_acceptance=ACCEPTED_BY_OWNER_2026-12-29`）；宣稱上限維持 `TEST_ENV_ONLY`，不構成正式資格、production/public release 或 L1/L2 本體已建。
 - **公開 repo**：[`shw097-team/SWNF-GENIE`](https://github.com/shw097-team/SWNF-GENIE)（已建 public、去識別、secret-scan 通過；公開檔驗證以 repo root 的 `PUBLIC-MANIFEST.json`／`.sha256` 為準，T10 receipt 見 `evidence/T10/`）
 - **Owner 2026-12-29 定案**：不設 token／時間／工作單位額度；control files 無 budget/quota 欄位；成本只記帳回報；先前 Codex goal tokenBudget 已由 Owner reset 後清除（`control/OWNER-CORRECTION-2026-12-29-BUDGET.json`）。
+- **Owner 2026-12-29 結案接受**：Owner 接受本票（簡易搭起 L1~L3）結案，併入現行 goal/plan/TASKS，不重開不重做；T00–T11 完成、公開 repo [`shw097-team/SWNF-GENIE`](https://github.com/shw097-team/SWNF-GENIE) 已上推讀回、殘餘六筆照帳到期、宣稱上限 `TEST_ENV_ONLY` 不變（`control/OWNER-ACCEPTANCE-2026-12-29.json`、`seal/OWNER-ACCEPTANCE-ADDENDUM.json`）。
 
 ## 五項結案條件對照
 
@@ -53,4 +54,4 @@
 2. 任何共用帳新事件後：`l1l2.py project` → `verify-projection`。
 3. OMP 正式調度、第三席常態派工、擴張艦隊或正式發布，需另行 Owner 授權。
 
-**本票已達 TEST_ENV_ONLY 結案狀態；不代簽 Owner 驗收，不再自行擴張。**
+**本票已達 TEST_ENV_ONLY 結案狀態，Owner 2026-12-29 已接受結案；封存增補＋上推讀回完成即停，不再自行擴張。**

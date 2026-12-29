@@ -143,7 +143,9 @@ def main() -> int:
         "ok": ok,
         "claim_ceiling": C.CLAIM_CEILING,
         "host_authenticity_verified": False,
-        "owner_acceptance": "PENDING_OWNER",
+        "owner_acceptance": "ACCEPTED_BY_OWNER_2026-12-29",
+        "owner_acceptance_date": "2026-12-29",
+        "owner_acceptance_record": "control/OWNER-ACCEPTANCE-2026-12-29.json",
         "note": "Derived public repo refreshed after final seal; this readback receipt is post-push and stored under seal/ (outside the public manifest).",
     }
     out = C.CONSTRUCTION / "seal" / "PUBLIC-REPO-FINAL-READBACK.json"

@@ -4,7 +4,8 @@
 > `SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01` construction ticket.
 >
 > **Claim ceiling: `TEST_ENV_ONLY`** · `host_authenticity_verified=false` ·
-> `owner_acceptance=PENDING_OWNER` · **not PASS/CLOSED**.
+> `owner_acceptance=ACCEPTED_BY_OWNER_2026-12-29` · Owner accepted closure on
+> 2026-12-29 (TEST_ENV_ONLY; not formal qualification or production/public release).
 
 ## What this is
 
@@ -54,7 +55,10 @@ and receipts; **trial pass does not mean enabled**.
 - P1 was still `HOLD_PARTIAL_CONVERGENCE_DELIVERY` with unresolved external review
   and Gate A conditions at the last evidenced recheck. Global residual append is
   gated; this public export does not claim P1 or AES-body convergence.
-- No Owner acceptance is signed by this repository or its constructors.
+- Owner accepted this ticket's TEST_ENV_ONLY closure on 2026-12-29
+  (`control/OWNER-ACCEPTANCE-2026-12-29.json`); this repository and its
+  constructors do not self-sign any formal qualification, production/public
+  release, or additional acceptance.
 
 ## Sanitization and evidence integrity
 

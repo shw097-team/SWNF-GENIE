@@ -5,11 +5,11 @@
   "generated_from_ledger_only": true,
   "projection_is_truth": false,
   "ledger_path": "<E12_SWNF_WORKSPACE>\\SHARED-RECEIPT-ACCOUNT.jsonl",
-  "ledger_event_count": 68,
-  "ledger_head_digest": "sha256:a7f6bee2f82aa9c73abf5a0a845431091d9c4d7062b3a6013a24a89abcdab017",
+  "ledger_event_count": 69,
+  "ledger_head_digest": "sha256:f04964f668c522af5d57ed2aedaa52745862eb29693836dc5eea44c245799268",
   "ledger_chain_errors": [],
-  "projection_entries_digest": "e4389822ad9fc9723930eab7f9cf13371faa08c3aaceaa245ee310708134c098",
-  "projection_entry_count": 68,
+  "projection_entries_digest": "9038bebd423d165b371f517ed01ff6a2bde7556c45be58a58d6fb45e23282185",
+  "projection_entry_count": 69,
   "claim_ceiling": "TEST_ENV_ONLY",
   "host_authenticity_verified": false
 }

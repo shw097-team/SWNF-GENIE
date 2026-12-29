@@ -2,7 +2,7 @@
   "schema": "SWNF_T06_CLOSEOUT_RECEIPT_V1",
   "task_id": "T06",
   "grade": "S",
-  "created_at_utc": "2026-12-28T18:30:46Z",
+  "created_at_utc": "2026-12-29T00:33:15Z",
   "title": "T06 closeout: six receipts audit, four-column residuals, seal/readback/restore drill, HANDOFF, plain closeout",
   "status": "DONE_WITH_P1_GATED_RESIDUAL_APPEND_PACKAGE_READY",
   "ok": true,
@@ -10,7 +10,9 @@
   "host_authenticity_verified": false,
   "formal_qualification": false,
   "production_release": false,
-  "owner_acceptance": "PENDING_OWNER",
+  "owner_acceptance": "ACCEPTED_BY_OWNER_2026-12-29",
+  "owner_acceptance_date": "2026-12-29",
+  "owner_acceptance_record": "control/OWNER-ACCEPTANCE-2026-12-29.json",
   "not_pass_or_closed": true,
   "status_reasons": [],
   "open_external_conditions": [
@@ -151,16 +153,16 @@
       "id": "l1_projection_verified_current",
       "ok": true,
       "detail": {
-        "core_digest": "7015f2ef5555be83bd6dbc069482951be9590a2f7ad29d38426e218a6b48ce11",
-        "canonical_ledger_event_count": 67
+        "core_digest": "307cf933903478b3e5429d8bfb8384f6fd21f22c3a4143ea4e77ac3aefce8598",
+        "canonical_ledger_event_count": 68
       }
     },
     {
       "id": "handoff_closeout_and_residual_docs_present",
       "ok": true,
       "detail": {
-        "HANDOFF.md": "486b37b9ed30ea46445c99253b3aea9e70c54e8318152f3d4cd665473deae3c6",
-        "CLOSEOUT.md": "e8ebe24a42062d7e923785f98172ccfd7a1a9f65d2226e1cb2ad5a41cae8af07",
+        "HANDOFF.md": "85eda31515e74e59152ef98ba765e2ae8debd096500cbccaaecf76f742e239e1",
+        "CLOSEOUT.md": "29159f85de3297adae6afdd2214390db0ec6ff4d3b03dc41f84de419e8a3ab33",
         "RESIDUALS-FOUR-COLUMNS.md": "96d957e2a742ae658e6261bb96f863e5dabf64c7cd403f5d12108647be82b489"
       }
     },
@@ -170,7 +172,7 @@
       "detail": {
         "status": "DONE_WITH_P1_GATED_RESIDUAL_APPEND_PACKAGE_READY",
         "claim_ceiling": "TEST_ENV_ONLY",
-        "owner_acceptance": "PENDING_OWNER",
+        "owner_acceptance": "ACCEPTED_BY_OWNER_2026-12-29",
         "local_predicate_tokens_note": "T01/T04/T05 local PASS_* tokens are test labels, not ticket-level PASS/CLOSED; see EVIDENCE-RIGOR-NOTES.json."
       }
     }
@@ -194,12 +196,12 @@
     "six_receipts_audit": {
       "path": "<AES_WORKSPACE>\\construction\\SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01\\evidence\\T06\\SIX-RECEIPTS-AUDIT.json",
       "bytes": 5069,
-      "sha256": "44ec9aa5b9830fa40df7cc069423106da72ab56e452ad89c300f21fe98fc27c1"
+      "sha256": "b99bea33075d030574bc7c97575b390057cab30a034081a1758846a1844c957e"
     },
     "regression_tests": {
       "path": "<AES_WORKSPACE>\\construction\\SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01\\evidence\\T06\\REGRESSION-TESTS.json",
       "bytes": 12003,
-      "sha256": "370b6852f9b5514ef57a9bdbd93a45938d555cbfff11bbdba82fa0de24cd9806"
+      "sha256": "c3396ddb6e0f13d25c23e88fefed2bb49d1ae8319a90aae8e43de23e74263fff"
     },
     "p1_delta": {
       "path": "<AES_WORKSPACE>\\construction\\SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01\\evidence\\T06\\P1-DELTA.json",
@@ -228,18 +230,18 @@
     },
     "projection_verify": {
       "path": "<AES_WORKSPACE>\\construction\\SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01\\evidence\\T06\\L1-PROJECTION-VERIFY.json",
-      "bytes": 4441,
-      "sha256": "4c5a875f7f779bc95070e79d94c95f577936d14946e8609d9e771c0521b3f732"
+      "bytes": 3841,
+      "sha256": "e5617711350ee02981557de8c9ba0efe678fa140e791f7845cde9aeab3510bdf"
     },
     "handoff": {
       "path": "<AES_WORKSPACE>\\construction\\SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01\\HANDOFF.md",
-      "bytes": 8181,
-      "sha256": "486b37b9ed30ea46445c99253b3aea9e70c54e8318152f3d4cd665473deae3c6"
+      "bytes": 8784,
+      "sha256": "85eda31515e74e59152ef98ba765e2ae8debd096500cbccaaecf76f742e239e1"
     },
     "closeout": {
       "path": "<AES_WORKSPACE>\\construction\\SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01\\CLOSEOUT.md",
-      "bytes": 8107,
-      "sha256": "e8ebe24a42062d7e923785f98172ccfd7a1a9f65d2226e1cb2ad5a41cae8af07"
+      "bytes": 8425,
+      "sha256": "29159f85de3297adae6afdd2214390db0ec6ff4d3b03dc41f84de419e8a3ab33"
     },
     "ledger_event": {
       "appended": false,
@@ -334,7 +336,7 @@
         "ts_local": "2026-12-29T01:58:38+08:00",
         "ts_utc": "2026-12-28T17:58:38Z"
       },
-      "segment_event_count": 67
+      "segment_event_count": 68
     },
     "residual_append_package": {
       "path": "<AES_WORKSPACE>\\construction\\SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01\\evidence\\T08\\T08-TASK-RECEIPT.json",
@@ -352,5 +354,5 @@
     ],
     "note": "seal/** is excluded from the sealed remote manifest to avoid self-reference; read these outputs for the final non-force push/readback/restore result."
   },
-  "note": "T00-T05 six receipts are present. T08 residual-append package is ready/tested but not executed while P1 clean handoff remains gated. Status is a TEST_ENV_ONLY closeout, not PASS/CLOSED or Owner acceptance."
+  "note": "T00-T05 six receipts are present. T08 residual-append package is ready/tested but not executed while P1 clean handoff remains gated. Owner accepted closure on 2026-12-29 (TEST_ENV_ONLY); the constructor does not self-sign PASS/CLOSED, formal qualification, or production release."
 }

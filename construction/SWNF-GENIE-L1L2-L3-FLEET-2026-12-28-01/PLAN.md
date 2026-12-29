@@ -61,7 +61,13 @@
 2. T07（Seat2 獨立複核）與 T08（殘餘 append 包）併行；T07 finding 修補後回歸再送複核，blocking 未歸零不得進結案。
 3. T08 以 public-package 可移植寫法產出，P1 乾淨交接才對 AES 全域殘餘帳執行；P1 未交接時保留預檢／冪等／負測收據。
 4. T10 製作公開發佈樹（去除本機絕對路徑／憑證／vendor node_modules），secret scan 與負測通過，才建立 `shw097-team/SWNF-GENIE` 公開 repo 並上推；
-5. T11 最終封存與讀回；`UNVERIFIED`／`HOLD` 不得作結案出口；Owner 驗收欄位維持 PENDING，不代簽。
+5. T11 最終封存與讀回；`UNVERIFIED`／`HOLD` 不得作結案出口；施工方不代簽 Owner 驗收（Owner 已於 2026-12-29 接受結案，見下節）。
+
+### Owner 2026-12-29 結案接受（併入現行 plan／tasks，不重開不重做）
+
+- 接受事實：T00–T11 完成、公開 repo `shw097-team/SWNF-GENIE` 已上推讀回、殘餘六筆照帳到期、宣稱上限 `TEST_ENV_ONLY` 不變。
+- 狀態更新：`owner_acceptance` 由 `PENDING_OWNER` → `ACCEPTED_BY_OWNER_2026-12-29`（Owner 接受日期 2026-12-29）；紀錄見 `control/OWNER-ACCEPTANCE-2026-12-29.json`。
+- 動作（完成即停）：同步 `HANDOFF.md`／`CLOSEOUT.md`／公開 repo README 狀態行；封存增補＋非 force 上推讀回；不重開、不重做已完成項。
 
 ### 憑證與公開衛生
 

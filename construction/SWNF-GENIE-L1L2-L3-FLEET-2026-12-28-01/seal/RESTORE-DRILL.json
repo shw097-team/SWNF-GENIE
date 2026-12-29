@@ -1,14 +1,14 @@
 {
   "schema": "SWNF_SEAL_RESTORE_DRILL_V1",
-  "run_at_utc": "2026-12-28T18:34:13Z",
-  "archive_sha256": "6280863ccff9acd366cb44905cafcafcd16e23a6a8a722c365c2043b3ad7aa79",
-  "manifest_entries": 357,
-  "archive_member_count": 357,
+  "run_at_utc": "2026-12-29T00:33:38Z",
+  "archive_sha256": "5c9e1389c3e60a76b4e27eb0f690e011d41c7da50d26ad3ff4e370cf62faf856",
+  "manifest_entries": 358,
+  "archive_member_count": 358,
   "archive_member_set_matches_manifest": true,
   "missing": [],
   "mismatched": [],
-  "restored_tree_canonical_sha256": "c45279dc0ac813104760ad01a0408e4faf590d3a7f027bae52716567171b4755",
-  "expected_tree_canonical_sha256": "c45279dc0ac813104760ad01a0408e4faf590d3a7f027bae52716567171b4755",
+  "restored_tree_canonical_sha256": "a6b74a19767494b4be10b281748f38e310fb7be0e3e0621276a618719b188f82",
+  "expected_tree_canonical_sha256": "a6b74a19767494b4be10b281748f38e310fb7be0e3e0621276a618719b188f82",
   "restored_files_match": true,
   "tree_digest_match": true,
   "tests": [
@@ -20,7 +20,7 @@
       "ok": true,
       "output_channel": "stderr",
       "stdout_tail": "",
-      "stderr_tail": "ault_on_even_single_clear (fleet.l1l2-lite.tests.test_l1l2.LabelRoutingTests.test_aes_default_on_even_single_clear) ... ok\ntest_aes_direct_bypass_rejected (fleet.l1l2-lite.tests.test_l1l2.LabelRoutingTests.test_aes_direct_bypass_rejected) ... ok\ntest_decision_authority_must_be_aes_plus_seat2 (fleet.l1l2-lite.tests.test_l1l2.LabelRoutingTests.test_decision_authority_must_be_aes_plus_seat2) ... ok\ntest_l2_cannot_judge_completion (fleet.l1l2-lite.tests.test_l1l2.LabelRoutingTests.test_l2_cannot_judge_completion) ... ok\ntest_new_owner_gate_forbidden (fleet.l1l2-lite.tests.test_l1l2.LabelRoutingTests.test_new_owner_gate_forbidden) ... ok\ntest_non_aes_not_single_clear_goes_l2 (fleet.l1l2-lite.tests.test_l1l2.LabelRoutingTests.test_non_aes_not_single_clear_goes_l2) ... ok\ntest_non_aes_single_clear_direct (fleet.l1l2-lite.tests.test_l1l2.LabelRoutingTests.test_non_aes_single_clear_direct) ... ok\n\n----------------------------------------------------------------------\nRan 14 tests in 0.245s\n\nOK\n"
+      "stderr_tail": "ault_on_even_single_clear (fleet.l1l2-lite.tests.test_l1l2.LabelRoutingTests.test_aes_default_on_even_single_clear) ... ok\ntest_aes_direct_bypass_rejected (fleet.l1l2-lite.tests.test_l1l2.LabelRoutingTests.test_aes_direct_bypass_rejected) ... ok\ntest_decision_authority_must_be_aes_plus_seat2 (fleet.l1l2-lite.tests.test_l1l2.LabelRoutingTests.test_decision_authority_must_be_aes_plus_seat2) ... ok\ntest_l2_cannot_judge_completion (fleet.l1l2-lite.tests.test_l1l2.LabelRoutingTests.test_l2_cannot_judge_completion) ... ok\ntest_new_owner_gate_forbidden (fleet.l1l2-lite.tests.test_l1l2.LabelRoutingTests.test_new_owner_gate_forbidden) ... ok\ntest_non_aes_not_single_clear_goes_l2 (fleet.l1l2-lite.tests.test_l1l2.LabelRoutingTests.test_non_aes_not_single_clear_goes_l2) ... ok\ntest_non_aes_single_clear_direct (fleet.l1l2-lite.tests.test_l1l2.LabelRoutingTests.test_non_aes_single_clear_direct) ... ok\n\n----------------------------------------------------------------------\nRan 14 tests in 0.265s\n\nOK\n"
     },
     {
       "test": "construction/SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01/tests/test_checker_common.py",
@@ -40,7 +40,7 @@
       "ok": true,
       "output_channel": "stderr",
       "stdout_tail": "",
-      "stderr_tail": "test_active_manifest_binds_all_delivered_files (construction.SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01.tests.test_seal_manifest_binding.SealManifestBindingTests.test_active_manifest_binds_all_delivered_files) ... ok\ntest_negative_mismatch_and_missing_are_detected (construction.SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01.tests.test_seal_manifest_binding.SealManifestBindingTests.test_negative_mismatch_and_missing_are_detected) ... ok\n\n----------------------------------------------------------------------\nRan 2 tests in 0.055s\n\nOK\n"
+      "stderr_tail": "test_active_manifest_binds_all_delivered_files (construction.SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01.tests.test_seal_manifest_binding.SealManifestBindingTests.test_active_manifest_binds_all_delivered_files) ... ok\ntest_negative_mismatch_and_missing_are_detected (construction.SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01.tests.test_seal_manifest_binding.SealManifestBindingTests.test_negative_mismatch_and_missing_are_detected) ... ok\n\n----------------------------------------------------------------------\nRan 2 tests in 0.061s\n\nOK\n"
     }
   ],
   "ok": true,

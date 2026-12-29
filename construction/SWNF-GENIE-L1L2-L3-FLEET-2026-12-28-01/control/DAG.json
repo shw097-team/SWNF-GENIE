@@ -133,8 +133,9 @@
     ],
     "unverified_or_hold_is_valid_exit": false,
     "claim_ceiling": "TEST_ENV_ONLY",
-    "owner_acceptance": "PENDING_OWNER"
+    "owner_acceptance": "ACCEPTED_BY_OWNER_2026-12-29"
   },
-  "updated_at_utc": "2026-12-28T18:12:25Z",
-  "continuation": "OWNER-2026-12-29"
+  "updated_at_utc": "2026-12-29T00:31:46Z",
+  "continuation": "OWNER-2026-12-29",
+  "owner_acceptance_record": "control/OWNER-ACCEPTANCE-2026-12-29.json"
 }

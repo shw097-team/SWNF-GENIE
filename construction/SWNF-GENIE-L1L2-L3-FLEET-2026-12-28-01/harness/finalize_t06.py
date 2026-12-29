@@ -414,7 +414,7 @@ def main() -> int:
             "detail": {
                 "status": "DONE_WITH_P1_GATED_RESIDUAL_APPEND_PACKAGE_READY",
                 "claim_ceiling": C.CLAIM_CEILING,
-                "owner_acceptance": "PENDING_OWNER",
+                "owner_acceptance": "ACCEPTED_BY_OWNER_2026-12-29",
                 "local_predicate_tokens_note": "T01/T04/T05 local PASS_* tokens are test labels, not ticket-level PASS/CLOSED; see EVIDENCE-RIGOR-NOTES.json.",
             },
         },
@@ -448,7 +448,9 @@ def main() -> int:
         "host_authenticity_verified": False,
         "formal_qualification": False,
         "production_release": False,
-        "owner_acceptance": "PENDING_OWNER",
+        "owner_acceptance": "ACCEPTED_BY_OWNER_2026-12-29",
+        "owner_acceptance_date": "2026-12-29",
+        "owner_acceptance_record": "control/OWNER-ACCEPTANCE-2026-12-29.json",
         "not_pass_or_closed": True,
         "status_reasons": status_reasons,
         "open_external_conditions": open_external_conditions,
@@ -485,7 +487,7 @@ def main() -> int:
             ],
             "note": "seal/** is excluded from the sealed remote manifest to avoid self-reference; read these outputs for the final non-force push/readback/restore result.",
         },
-        "note": "T00-T05 six receipts are present. T08 residual-append package is ready/tested but not executed while P1 clean handoff remains gated. Status is a TEST_ENV_ONLY closeout, not PASS/CLOSED or Owner acceptance.",
+        "note": "T00-T05 six receipts are present. T08 residual-append package is ready/tested but not executed while P1 clean handoff remains gated. Owner accepted closure on 2026-12-29 (TEST_ENV_ONLY); the constructor does not self-sign PASS/CLOSED, formal qualification, or production release.",
     }
     C.write_json(C.EVIDENCE / "T06" / "T06-TASK-RECEIPT.json", receipt)
     print(json.dumps({

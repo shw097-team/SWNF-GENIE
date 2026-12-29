@@ -2,7 +2,7 @@
   "schema": "SWNF_T11_TASK_RECEIPT_V1",
   "task_id": "T11",
   "grade": "S",
-  "created_at_utc": "2026-12-28T18:31:28Z",
+  "created_at_utc": "2026-12-29T00:33:23Z",
   "status": "FINAL_SEAL_READY_PRE_SEAL_CHECKS_GREEN",
   "ok": true,
   "checks_passed": 10,
@@ -63,19 +63,19 @@
       "detail": {
         "status": "DONE_WITH_P1_GATED_RESIDUAL_APPEND_PACKAGE_READY",
         "checks": "11/11",
-        "sha256": "d9124a9ce7aed9013ed1c1ffb382c8daa032ff145243bbacde8e993ff64b9576"
+        "sha256": "e9740a69dee055364b0a038db82aaff942d382e161c146f31c21f4b8cba9c2a2"
       }
     },
     {
       "id": "closing_docs_present",
       "ok": true,
       "detail": {
-        "GOAL.md": "846d6c17caef0aff3e3192c0e42358ac84e811c4534c283597312a56c573c552",
-        "PLAN.md": "250f40d44089351e0878c8d2e75763ff5b1451b5ccb3c1bd493c9b8340074590",
+        "GOAL.md": "ed4eaf98a78b2522f3d6221e48ca346c255394b5c26eddad926e94801781bdef",
+        "PLAN.md": "27c2d7231c6192aa5fb952f4e60342efe22d5cc6471c057b5fad0066e1317409",
         "TASKS.tsv": "c17b5b032f949351276876f5cecce5bb46141110ed67253835ed994f5564e397",
-        "TASK-LIST.md": "f57e3c942dae607acb5d5c1a8460383a6866a5d04c4ea3ba6085d89a0b70eefd",
-        "HANDOFF.md": "486b37b9ed30ea46445c99253b3aea9e70c54e8318152f3d4cd665473deae3c6",
-        "CLOSEOUT.md": "e8ebe24a42062d7e923785f98172ccfd7a1a9f65d2226e1cb2ad5a41cae8af07"
+        "TASK-LIST.md": "fbb091a019558fc3101f0eed16dd16a817e55c452af7ec551530251ef53292b3",
+        "HANDOFF.md": "85eda31515e74e59152ef98ba765e2ae8debd096500cbccaaecf76f742e239e1",
+        "CLOSEOUT.md": "29159f85de3297adae6afdd2214390db0ec6ff4d3b03dc41f84de419e8a3ab33"
       }
     },
     {
@@ -94,15 +94,15 @@
       "id": "ledger_segment_chain_valid_and_projection_current",
       "ok": true,
       "detail": {
-        "segment_event_count": 68,
-        "head_digest": "sha256:a7f6bee2f82aa9c73abf5a0a845431091d9c4d7062b3a6013a24a89abcdab017",
+        "segment_event_count": 69,
+        "head_digest": "sha256:f04964f668c522af5d57ed2aedaa52745862eb29693836dc5eea44c245799268",
         "projection": {
           "project_exit": 0,
           "verify_exit": 0,
           "project_ok": true,
           "verify_ok": true,
-          "expected_core_digest": "307cf933903478b3e5429d8bfb8384f6fd21f22c3a4143ea4e77ac3aefce8598",
-          "canonical_ledger_event_count": 68
+          "expected_core_digest": "62f83ee8656b50d4778616ea6421ed7a04f3e55dbc687422d279e2542523ec88",
+          "canonical_ledger_event_count": 69
         }
       }
     },
@@ -116,27 +116,28 @@
       }
     },
     {
-      "id": "claim_ceiling_test_env_only_no_owner_acceptance_self_signed",
+      "id": "claim_ceiling_test_env_only_owner_acceptance_recorded",
       "ok": true,
       "detail": {
         "claim_ceiling": "TEST_ENV_ONLY",
-        "owner_acceptance": "PENDING_OWNER",
-        "not_pass_or_closed": true
+        "owner_acceptance": "ACCEPTED_BY_OWNER_2026-12-29",
+        "owner_acceptance_date": "2026-12-29",
+        "record": "control/OWNER-ACCEPTANCE-2026-12-29.json"
       }
     }
   ],
   "ledger_event": {
-    "event_type": "T11_FINAL_SEAL_READY_S5",
-    "event_digest": "sha256:a7f6bee2f82aa9c73abf5a0a845431091d9c4d7062b3a6013a24a89abcdab017",
-    "segment_seq": 68
+    "event_type": "T11_FINAL_SEAL_READY_S6_OWNER_ACCEPTED",
+    "event_digest": "sha256:f04964f668c522af5d57ed2aedaa52745862eb29693836dc5eea44c245799268",
+    "segment_seq": 69
   },
   "projection_verify": {
     "project_exit": 0,
     "verify_exit": 0,
     "project_ok": true,
     "verify_ok": true,
-    "expected_core_digest": "307cf933903478b3e5429d8bfb8384f6fd21f22c3a4143ea4e77ac3aefce8598",
-    "canonical_ledger_event_count": 68
+    "expected_core_digest": "62f83ee8656b50d4778616ea6421ed7a04f3e55dbc687422d279e2542523ec88",
+    "canonical_ledger_event_count": 69
   },
   "seal_alignment": {
     "pre_seal": true,
@@ -146,7 +147,9 @@
   "host_authenticity_verified": false,
   "formal_qualification": false,
   "production_release": false,
-  "owner_acceptance": "PENDING_OWNER",
+  "owner_acceptance": "ACCEPTED_BY_OWNER_2026-12-29",
+  "owner_acceptance_date": "2026-12-29",
+  "owner_acceptance_record": "control/OWNER-ACCEPTANCE-2026-12-29.json",
   "not_pass_or_closed": true,
-  "note": "Pre-final-seal T11 receipt; the seal outputs that follow prove execution. TEST_ENV_ONLY, not PASS/CLOSED, no Owner acceptance signed."
+  "note": "Pre-supplemental-seal T11 receipt. Owner accepted closure on 2026-12-29 (TEST_ENV_ONLY); the seal outputs that follow prove the supplemental seal."
 }

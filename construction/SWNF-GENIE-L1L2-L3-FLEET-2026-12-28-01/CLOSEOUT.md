@@ -1,6 +1,6 @@
 # CLOSEOUT（白話，結案版）— SWNF GENIE L1~L2 lite × L3 艦隊成軍
 
-**狀態**：`FINAL_CLOSURE_TEST_ENV_ONLY_OWNER_ACCEPTANCE_PENDING`。這是 `TEST_ENV_ONLY` 的施工結案，**不是 PASS、不是 CLOSED、不是 Owner 驗收**；Owner acceptance 仍 `PENDING_OWNER`。
+**狀態**：`FINAL_CLOSURE_TEST_ENV_ONLY_OWNER_ACCEPTED_2026-12-29`。這是 `TEST_ENV_ONLY` 的施工結案，Owner 已於 2026-12-29 接受結案（`owner_acceptance=ACCEPTED_BY_OWNER_2026-12-29`）；宣稱上限維持 `TEST_ENV_ONLY`，不構成正式資格、production/public release 或 L1/L2 本體已建。接受紀錄：`control/OWNER-ACCEPTANCE-2026-12-29.json`；封存增補摘要：`seal/OWNER-ACCEPTANCE-ADDENDUM.json`。
 
 ## 做了什麼
 
@@ -55,4 +55,4 @@
 
 ## 不宣稱
 
-**不宣稱 PASS／CLOSED、不宣稱 Owner 已驗收、不宣稱正式資格或 production/public release、不宣稱 L1/L2 本體已建、不宣稱 OMP 已啟用、不宣稱三軌或 P1 完成。** 宣稱上限就是 `TEST_ENV_ONLY`。
+**不自行宣稱 PASS／CLOSED、不宣稱正式資格或 production/public release、不宣稱 L1/L2 本體已建、不宣稱 OMP 已啟用、不宣稱三軌或 P1 完成。** Owner 2026-12-29 已接受本票結案（限 `TEST_ENV_ONLY` 施工結案）；宣稱上限就是 `TEST_ENV_ONLY`；殘餘六筆仍照帳到期。
