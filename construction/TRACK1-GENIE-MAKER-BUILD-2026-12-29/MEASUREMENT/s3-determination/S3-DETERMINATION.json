@@ -1,0 +1,70 @@
+{
+  "authoritative_note": "Track3 格 PASS 只表示 baseline-v1.1 自身過門；S3 過門需 S3 輸入齊備且 Owner 授權（CG-19）且實體組裝驗收另跑。",
+  "authorization_present": false,
+  "cells": {
+    "track1": {
+      "acceptance_36_of_36": "PASS",
+      "ambp_full": "PASS",
+      "checker_blind_hidden": "PASS",
+      "implementation": "PASS",
+      "maker_formal_return": "PASS",
+      "real_supply_shadow": "PASS"
+    },
+    "track2": {
+      "e1_holon_real_run": "HOLD",
+      "formal_166_ac": "HOLD",
+      "g4_anchor_status": "HOLD",
+      "supply_v3_effective_n_83": "PASS",
+      "supply_v3_envelope_finalized": "PASS",
+      "track2_closure_final_handoff_exit_gate": "HOLD"
+    },
+    "track3": {
+      "baseline_v1_1_owner_accepted": "PASS",
+      "concept_registry_306": "PASS",
+      "conflicts_21_resolved": "PASS",
+      "drift_enforcement_core": "PASS",
+      "pack_digest_recomputed": "PASS",
+      "provenance_only_boundary": "PASS",
+      "seal_readback_restore": "PASS",
+      "second_seat_checker": "PASS",
+      "thresholds_18": "PASS"
+    }
+  },
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "determination_reason": "S3 PASS requires all three tracks' required cells + S3 gaps closed + Owner authorization (CG-19). At this snapshot Track3 cell is all PASS (306/21/seal/second-seat) but Track3 cell PASS is NOT S3 pass; Track2 closure final handoff/EXIT-GATE is absent and G4/E1/166-AC gaps remain; Owner authorization is absent. Therefore the final S3 determination is HOLD (not PASS), with the above blockers/gaps.",
+  "digest": "sha256:beefab6b259215ca1ec40eb50890c9d879e510b3568fe99f8fac028faaa24650",
+  "generated_at_utc": "2026-12-29T02:28:16Z",
+  "inputs": {
+    "track1_hidden_checker": "PASS",
+    "track1_maker_formal": "PASS",
+    "track1_shadow_decision": "PASS",
+    "track2_closure_finalized_at_snapshot": false,
+    "track2_manifest_sha256": "92db40b087a211d2bd62c2fd205212c8785fd89461c58aa0290e7f739d81ed53",
+    "track2_supply_receipt_effective_n": 83,
+    "track3_baseline_version": "baseline-v1.1",
+    "track3_pack_digest": "sha256:80472a081d961ea1f811ca2cc6c3e2aa1e59f8737e355a82b20b812dbc343a89"
+  },
+  "s3_assembly_executed": false,
+  "s3_blockers": [
+    "OWNER_AUTHORIZATION_CG19_ABSENT",
+    "TRACK2_CLOSURE_HANDOFF_EXIT_GATE_ABSENT_AT_SNAPSHOT"
+  ],
+  "s3_determination": "HOLD",
+  "s3_pass": false,
+  "s3_required_gaps": [
+    "G4 four mechanisms remain DESIGN_ONLY without strong anchors",
+    "E1 HOLON real run NOT_RUN (0/12 + 0/4)",
+    "Formal 166 AC NOT_RUN; 12 OPEN_HOLD open",
+    "value-field/terms/V5.5 gaps remain in Track2 closure",
+    "ACC-2 enforce not enabled (owner gate)",
+    "soak elapsed = 0; no real external consumer traffic yet"
+  ],
+  "schema": "GENIEFULL-S3-THREE-TRACK-CELL-RECONCILIATION/1",
+  "track3_cell_all_pass": true,
+  "track3_cell_pass_does_not_imply_s3_pass": true,
+  "what_would_change_to_pass": [
+    "Owner grants S3 assembly authorization (CG-19) with scope",
+    "Track2 closure finalizes HANDOFF/EXIT-GATE and closes or types G4/E1/formal-AC gaps",
+    "ACC-2 enforce readiness accepted by Owner; real shadow & soak windows met"
+  ]
+}

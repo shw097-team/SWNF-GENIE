@@ -1,0 +1,10 @@
+id	target_track	issue	evidence	action_requested	status	recheck_trigger
+RQ-01	軌二	supply-v3 於本票消費期間多次原地重生（b3896e1d→8b618b95→92db40b0；envelope 同步更新；3 snapshots）	evidence/recheck-loop/TRACK2-RECHECK-LOG.jsonl	請在 closure 封存後公告最終 manifest sha 並避免未通知原地重生；本票已重跑 shadow 綁現行 manifest	OPEN	manifest sha 再變時重跑 shadow
+RQ-02	軌二	track2-closure-2026-12-29 根目錄無 HANDOFF/EXIT-GATE（快照時未最終結案）	MEASUREMENT/s3-determination/S3-DETERMINATION.json	完成 closure 最終 HANDOFF/EXIT-GATE 並封存	OPEN	檔案出現且 S3 重新對帳
+RQ-03	AES / L1~L3	2 個真工單（WO-AES-L3-CHECK-001、WO-GEN1-REAL-001 truth events）citation lint 0/2 合規（前 v1.1 格式）	evidence/track3/citation-gate.json	把真工單遷移到 WO-CITATION-V1（baseline_version/version_digest/concept_id/locator/claim_ceiling）	OPEN	重跑 lint 2/2 allowed
+RQ-04	L1~L3 / AES	T6 C2 判定 UNVERIFIED；本票唯讀重查 Seat2 MANIFEST.sha256 兩路徑均存在 → C2 PASS	MEASUREMENT/l1l3-c2-recheck/C2-RECHECK.json	L1~L3 owner 把 C2 複驗結果入 T6 證據（本票未改 fleet）	OPEN	T6 證據更新並引用本票 receipt
+RQ-05	L1~L3 / AES	R-FLEET-01 補送觸發：P1 已 converged（all five true）但 P2 IN_PROGRESS；T08 未執行（寫邊界外）	MEASUREMENT/l1l3-c2-recheck/RFLEET-TRIGGER-RECHECK.json	P2 穩定後由 L1~L3 owner 以 pinned signer＋independent acceptor 執行 T08 補送＋delta	OPEN	T08 execute receipt + 全域殘餘入帳
+RQ-06	軌三	R-T3-02 token UNKNOWN、R-T3-04 172,411 PROVENANCE_ONLY 未逐條人審、R-T3-05B 無異碟副本（皆 open）	TRACK3-BASELINE-V1.1-2026-12-28 evidence/residual-ledger-v1.1.json	Track3 版本治理批次處理；本票未改基線	OPEN	Track3 下次治理批次
+RQ-07	AES	P2 IN_PROGRESS，AES subject 仍變動；本票只記快照 pin	evidence/recheck-loop/RECHECK-SUMMARY.json	P2 closeout 後重讀 AES 指紋並 delta 重驗	OPEN	CURRENT-STATUS 指向新 closeout
+RQ-08	Owner（授權門）	ACC-2 enforce 啟用、S3 實際組裝（CG-19）、異碟授權目標未給	MEASUREMENT/acc2-readiness/ACTIVATION-REQUEST-PACK.md; S3-DETERMINATION.json	由 Owner 一次決定；本票不代簽、不啟用	OPEN_PENDING_OWNER	Owner 回覆
+RQ-09	Owner	Gen1 owner_acceptance=PENDING_OWNER 併入本票接受卡一次呈請	ACCEPTANCE-CARD.md	Owner ACCEPT/REJECT 本票與 Gen1 交付	OPEN_PENDING_OWNER	Owner 決定

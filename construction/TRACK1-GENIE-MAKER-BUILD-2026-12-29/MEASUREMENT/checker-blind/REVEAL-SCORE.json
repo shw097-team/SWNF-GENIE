@@ -1,0 +1,25 @@
+{
+  "answer_key_sha256": "6a8a17bcde5a1731d0433255511e937ff5030d33b8e95e127bdee9fdbd7e7480",
+  "bad_detected": 30,
+  "bad_detection_rate": 1.0,
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "clean_false_positive": 0,
+  "clean_false_positive_rate": 0.0,
+  "clean_fp_wilson95": {
+    "lower": 0.0,
+    "upper": 0.113517091390478
+  },
+  "hidden_set_sha256": "541169785cb82cdb0cc84372093cdb5d9151ffe5d2bc6f8b98913b5fc82f3d0a",
+  "misclassified": [],
+  "n_bad": 30,
+  "n_clean": 30,
+  "n_total": 60,
+  "revealed_after_predictions_frozen": true,
+  "schema": "TRACK1-HIDDEN-REVEAL-SCORE/1",
+  "thresholds": {
+    "bad_detection_min": 1.0,
+    "clean_fp_max": 0.05,
+    "n_min_for_upper_le_5pct": 60
+  },
+  "verdict": "PASS"
+}

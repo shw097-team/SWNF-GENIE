@@ -1,0 +1,20 @@
+{
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "gen1_receipt": "CLOSEOUT-OWNER-ACCEPT-2026-12-29/GEN1-OWNER-ACCEPTANCE-RECEIPT.json",
+  "narrative_docs_are_excluded_from_sealed_archive": true,
+  "narrative_docs_updated": {
+    "ACCEPTANCE-CARD.md": "e798cf04f04887ccfa66dd09211af6870f8aa8588815a90b7f03bdc388a3c409",
+    "CLOSEOUT.md": "3a32b6dde248adffe13563a0621ba44a1c99b7768eac4bb2b734865428ec4249",
+    "EXIT-GATE.json": "d95fd3eac8e5269fb9f0bc964c030666b29383e488b9c1ff714624c2d299afe6",
+    "FINAL-REPORT.md": "0bba9751f030d003bece84a8c4333d1ff0eb2003aa14fe4bf897781e014dbd07",
+    "HANDOFF.md": "ce48a89049db6807da62b34f407d68062f63080c37f3c785f661f27160b2100a"
+  },
+  "owner_acceptance": "OWNER_ACCEPTED",
+  "owner_acceptance_receipt": "CLOSEOUT-OWNER-ACCEPT-2026-12-29/OWNER-ACCEPTANCE-RECEIPT.json",
+  "private_deliverable_accepted": true,
+  "recorded_at_utc": "2026-12-29T02:54:01Z",
+  "schema": "TRACK1-ACCEPTANCE-STATUS-SYNC/1",
+  "sealed_bytes_unchanged_after": true,
+  "sealed_bytes_unchanged_before": true,
+  "sealed_receipt_digest": "sha256:747702d8239725f8da266f6beead8d5f379b50f7b59b7c6d2ce21ed8cd6d55dc"
+}

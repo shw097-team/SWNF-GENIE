@@ -1,0 +1,95 @@
+{
+  "baseline_v1_1_bytes_modified": false,
+  "caveats": [
+    "Owner 2026-12-29 additive instruction is the authority for incorporating these requirements; research docs are candidate specs only.",
+    "CAME is a data-brain engine under GENIE governance; not control plane, not MAKER, not acceptor.",
+    "Research-source conceptual details beyond the nine rules/claim schema (e.g., full 78-item matrix, provider ABI, MMO) are intentionally not inherited."
+  ],
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "claim_schema": {
+    "file": "evidence/gbrain/CLAIM-SCHEMA.json",
+    "required_fields": [
+      "claim_id",
+      "claim",
+      "source",
+      "legal_position",
+      "valid_from",
+      "confidence",
+      "status",
+      "scope",
+      "generation",
+      "recorded_at",
+      "support_set",
+      "intent_binding_id"
+    ],
+    "source_legal_position_valid_time_confidence_status_present": true
+  },
+  "gbrain_came_inheritance_pass": true,
+  "gen1_thin_core_boundary": {
+    "acceptance_case": "ACC-42",
+    "gen1_thin_came_is_not_full_inheritance": true,
+    "missing_fields_on_thin": [
+      "claim_id",
+      "claim",
+      "legal_position",
+      "valid_from",
+      "confidence",
+      "status",
+      "scope",
+      "generation",
+      "recorded_at",
+      "support_set",
+      "intent_binding_id"
+    ],
+    "thin_full_inheritance": false
+  },
+  "internal_semantic_model_reconciliation": {
+    "acceptance_case": "ACC-41",
+    "authority_self_resolved": false,
+    "auto_merged": false,
+    "demo": "evidence/gbrain/RECONCILIATION-DEMO.json",
+    "protocol": true
+  },
+  "multi_temporal_authority": {
+    "acceptance_case": "ACC-39",
+    "same_epoch_double_active_conflict_typed": true,
+    "supersession_chain_preserved": true,
+    "valid_time_plus_recorded_time": true
+  },
+  "naming_chain": [
+    {
+      "authority_over_engine": false,
+      "level": "CONCEPT_MATRIX",
+      "name": "SWNDF 語意世界資料場",
+      "role": "概念母體；不定義真相、不施工"
+    },
+    {
+      "authority_over_engine": false,
+      "level": "PRODUCT_SURFACE",
+      "name": "GBRAIN 資料腦",
+      "role": "GENIE 產品面；給使用者看的資料腦"
+    },
+    {
+      "authority_over_engine": false,
+      "level": "TECH_IMPLEMENTATION",
+      "name": "CAME — Context Atlas Memory Engine",
+      "role": "可落地技術實現；給施工與驗收看的引擎"
+    }
+  ],
+  "naming_chain_three_names_one_body": true,
+  "schema": "TRACK1-GBRAIN-CAME-INHERITANCE-VERDICT/1",
+  "source_docs": "evidence/gbrain/SOURCE-LOCATORS.json",
+  "swndf_nine_rules": {
+    "all_pass": true,
+    "matrix": "evidence/gbrain/NINE-RULES-MATRIX.tsv",
+    "passed": 9,
+    "total": 9
+  },
+  "unverified_not_written": {
+    "acceptance_case": "ACC-40",
+    "candidate_stage_not_authoritative": true,
+    "external_wheel_truth_write_banned": true,
+    "unverified_write_refused": true
+  },
+  "verdict": "FULL_INHERITANCE_IMPLEMENTED_IN_OWN_DIR"
+}

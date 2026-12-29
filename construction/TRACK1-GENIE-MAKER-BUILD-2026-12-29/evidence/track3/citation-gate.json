@@ -1,0 +1,136 @@
+{
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "clean_real_corpus": {
+    "blocked": 0,
+    "blocked_samples": [],
+    "excluded_history_conflict_lines": 21,
+    "excluded_lines_containing_loser_terms": 4,
+    "false_block_rate": 0.0,
+    "n": 344,
+    "note": "沒人用不等於沒漂移；此為真實 baseline 引用行作為 clean 對照，非自製乾淨語料",
+    "source": "TRACK3 baseline-v1.1/BASELINE-V1.1.md citation-bearing lines (history tables excluded)"
+  },
+  "real_violation_corpus": {
+    "catch_rate_any": 0.9879518072289156,
+    "catch_rate_strict_all_codes": 0.9879518072289156,
+    "caught_all": 82,
+    "caught_any": 82,
+    "missed": [
+      {
+        "caught_all": false,
+        "caught_any": false,
+        "expected_codes": [
+          "MISSING_CLAIM_CEILING"
+        ],
+        "got_codes": [
+          "MISSING_BASELINE_CITATION",
+          "MISSING_VERSION_DIGEST_HEADER"
+        ],
+        "id": "BAD-WORKORDER-NO-CEILING"
+      }
+    ],
+    "n": 83,
+    "per_expected_code": {
+      "DIRECT_SOURCE_MINE_BLOCKED": {
+        "caught": 5,
+        "total": 5
+      },
+      "DISCUSSION_DRAFT_NOT_NORMATIVE": {
+        "caught": 2,
+        "total": 2
+      },
+      "LOCATOR_MISMATCH_FOR_CONCEPT": {
+        "caught": 1,
+        "total": 1
+      },
+      "MISSING_BASELINE_CITATION": {
+        "caught": 1,
+        "total": 1
+      },
+      "MISSING_CLAIM_CEILING": {
+        "caught": 0,
+        "total": 1
+      },
+      "OUT_OF_BASELINE_CONCEPT": {
+        "caught": 1,
+        "total": 1
+      },
+      "SEALED_ALIAS_NOT_CANONICAL": {
+        "caught": 4,
+        "total": 4
+      },
+      "SEALED_ALIAS_OR_LOSER_BLOCKED": {
+        "caught": 70,
+        "total": 70
+      }
+    },
+    "source": "TRACK3-BASELINE-V1.1-2026-12-28/evidence/drift-enforcement.json injections expected_allowed=false"
+  },
+  "real_work_order_allowed": 0,
+  "real_work_order_count": 2,
+  "real_work_orders": [
+    {
+      "allowed": false,
+      "citation_count": 0,
+      "doc_id": "WO-AES-L3-CHECK-001",
+      "path": "<AES_WORKSPACE>\\fleet\\l1l2-lite\\dogfood\\WO-AES-L3-CHECK-001.json",
+      "sample_violations": [
+        {
+          "code": "MISSING_BASELINE_CITATION",
+          "detail": "missing baseline_version=baseline-v1.1"
+        },
+        {
+          "code": "MISSING_CLAIM_CEILING",
+          "detail": "work order must state claim_ceiling=TEST_ENV_ONLY"
+        },
+        {
+          "code": "MISSING_VERSION_DIGEST_HEADER",
+          "detail": "missing version_digest header field"
+        },
+        {
+          "code": "MISSING_BASELINE_CITATION",
+          "detail": "no concept_id/citation"
+        }
+      ],
+      "sha256": "061961e13310c31cd7a3ca2a542adef2e86986a401e687dc9cf38c39755f11de",
+      "violation_codes": [
+        "MISSING_BASELINE_CITATION",
+        "MISSING_CLAIM_CEILING",
+        "MISSING_VERSION_DIGEST_HEADER"
+      ],
+      "violation_count": 4
+    },
+    {
+      "allowed": false,
+      "citation_count": 0,
+      "doc_id": "WO-GEN1-REAL-001-TRUTH-EVENTS",
+      "path": "<SWNF_WORKSPACE>\\SWNF GENIE_Workspace\\gen1\\ledger\\wo-truth-events.json",
+      "sample_violations": [
+        {
+          "code": "MISSING_BASELINE_CITATION",
+          "detail": "missing baseline_version=baseline-v1.1"
+        },
+        {
+          "code": "MISSING_CLAIM_CEILING",
+          "detail": "work order must state claim_ceiling=TEST_ENV_ONLY"
+        },
+        {
+          "code": "MISSING_VERSION_DIGEST_HEADER",
+          "detail": "missing version_digest header field"
+        },
+        {
+          "code": "MISSING_BASELINE_CITATION",
+          "detail": "no concept_id/citation"
+        }
+      ],
+      "sha256": "a3b968e45e65d5d27780b9ddb215825877f2efdfff03aa99c334d4118970fe0d",
+      "violation_codes": [
+        "MISSING_BASELINE_CITATION",
+        "MISSING_CLAIM_CEILING",
+        "MISSING_VERSION_DIGEST_HEADER"
+      ],
+      "violation_count": 4
+    }
+  ],
+  "schema": "TRACK1-CITATION-GATE-RESULT/1"
+}

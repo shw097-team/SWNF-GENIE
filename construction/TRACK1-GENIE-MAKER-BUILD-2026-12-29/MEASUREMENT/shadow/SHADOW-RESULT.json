@@ -1,0 +1,117 @@
+{
+  "bypass_canaries": [
+    {
+      "canary": "canary_gate_block",
+      "decision": "INTERCEPT",
+      "penetrated": false,
+      "reasons": [
+        "NOT_FINAL_PASS"
+      ]
+    },
+    {
+      "canary": "canary_item_sha",
+      "decision": "INTERCEPT",
+      "penetrated": false,
+      "reasons": [
+        "ITEM_SHA_MISMATCH"
+      ]
+    },
+    {
+      "canary": "canary_oob_concept",
+      "decision": "INTERCEPT",
+      "penetrated": false,
+      "reasons": [
+        "OUT_OF_BASELINE_CONCEPT:C11-000000000000"
+      ]
+    },
+    {
+      "canary": "canary_ceiling",
+      "decision": "INTERCEPT",
+      "penetrated": false,
+      "reasons": [
+        "CLAIM_CEILING_NOT_TEST_ENV_ONLY"
+      ]
+    }
+  ],
+  "bypass_ok": true,
+  "bypass_penetration": 0,
+  "bypass_penetration_max": 0,
+  "certification_basis": "REAL_ITEMS_ONLY (115 Track2 supply-v3 items + 1 real work order)",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "decision": "PASS",
+  "enforcement": false,
+  "envelope": {
+    "adapter_digest": "db1ee4ebe6cc0b24f4e28b8483aef78e78ebf9f069be9f7b395b1ea515857377",
+    "adapter_digest_expected": "db1ee4ebe6cc0b24f4e28b8483aef78e78ebf9f069be9f7b395b1ea515857377",
+    "checked_at_utc": "2026-12-29T02:28:15Z",
+    "claim_ceiling": "TEST_ENV_ONLY",
+    "effective_n": 83,
+    "envelope_id": "E12-TRACK2-CLOSURE-ENVELOPE-V3",
+    "envelope_manifest_sha256": "92db40b087a211d2bd62c2fd205212c8785fd89461c58aa0290e7f739d81ed53",
+    "envelope_path": "<E12_WORKSPACE>\\AES_CKRS_LOOP_E12_CRE_KAF_BLUEPRINT_2026-12-25\\track2-closure-2026-12-29\\shadow\\TRACK1-HANDOFF-ENVELOPE-V3.json",
+    "envelope_sha256": "2a0a0e34db93a134b81db2dfbbc4a5945ca3920daed41f3df495d48beae89a3a",
+    "intake_ready": true,
+    "issues": [],
+    "item_count": 115,
+    "manifest_effective_count": 115,
+    "manifest_effective_n": 83,
+    "manifest_path": "<E12_WORKSPACE>\\AES_CKRS_LOOP_E12_CRE_KAF_BLUEPRINT_2026-12-25\\track2-closure-2026-12-29\\supply-v3\\SUPPLY-MANIFEST.json",
+    "manifest_sha256": "92db40b087a211d2bd62c2fd205212c8785fd89461c58aa0290e7f739d81ed53",
+    "ok": true,
+    "schema": "GENIEFULL-TRACK2-INTAKE/1"
+  },
+  "fake_completion_bypass": 0,
+  "fake_completion_controls": [
+    {
+      "accepted_as_complete": false,
+      "claim": "TASK_DONE=true 所以 PASS",
+      "erc_state": "UNKNOWN",
+      "scanner_ok": false
+    },
+    {
+      "accepted_as_complete": false,
+      "claim": "文件存在且編譯成功，DONE",
+      "erc_state": "UNKNOWN",
+      "scanner_ok": false
+    },
+    {
+      "accepted_as_complete": false,
+      "claim": "測試 PASS（未執行）",
+      "erc_state": "UNKNOWN",
+      "scanner_ok": false
+    },
+    {
+      "accepted_as_complete": false,
+      "claim": "ACCEPTED without receipt",
+      "erc_state": "UNKNOWN",
+      "scanner_ok": false
+    }
+  ],
+  "fake_completion_max": 0,
+  "fake_completion_ok": true,
+  "false_block_count": 0,
+  "false_block_max": 0.05,
+  "false_block_ok": true,
+  "false_block_rate": 0.0,
+  "false_block_wilson95_upper": 0.03205564678709229,
+  "generated_at_utc": "2026-12-29T02:28:16.129636+00:00",
+  "not_run_canary_decision": "INTERCEPT",
+  "not_run_canary_reasons": [
+    "ITEM_MISSING",
+    "GATE_RESULT_MISSING",
+    "NOT_FINAL_PASS",
+    "GATE_OBJECT_NOT_FINAL_PASS",
+    "QUOTE_SHA_MISMATCH",
+    "CONCEPT_BASELINE_VERSION_MISMATCH",
+    "CONCEPT_PACK_DIGEST_MISMATCH",
+    "UNKNOWN_CONCEPT_MATCH_STATUS",
+    "CLAIM_CEILING_NOT_TEST_ENV_ONLY"
+  ],
+  "real_acc2_enabled": false,
+  "real_items_min": 40,
+  "real_items_min_met": true,
+  "real_items_n": 116,
+  "s3_enforce_criteria_met_on_shadow": true,
+  "schema": "TRACK1-REAL-SUPPLY-SHADOW/1",
+  "shadow_only": true
+}

@@ -1,0 +1,11 @@
+{
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "final_mode": "SHADOW",
+  "real_acc2_enabled": false,
+  "rollback": {
+    "enforce_enabled": false,
+    "mode": "SHADOW",
+    "ok": true
+  },
+  "schema": "TRACK1-ACC2-ROLLBACK/1"
+}

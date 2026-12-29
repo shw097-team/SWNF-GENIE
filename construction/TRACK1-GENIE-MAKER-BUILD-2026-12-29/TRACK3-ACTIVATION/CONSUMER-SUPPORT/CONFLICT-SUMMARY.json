@@ -1,0 +1,9 @@
+{
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "conflicts_total": 21,
+  "schema": "TRACK1-T3-CONFLICT-SUMMARY/1",
+  "statuses": {
+    "RESOLVED": 21
+  },
+  "unresolved": 0
+}

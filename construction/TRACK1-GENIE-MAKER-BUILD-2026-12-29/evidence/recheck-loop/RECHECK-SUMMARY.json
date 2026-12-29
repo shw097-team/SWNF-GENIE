@@ -1,0 +1,72 @@
+{
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "generated_at_utc": "2026-12-29T02:28:16.380401+00:00",
+  "inputs_changed_since_start": [
+    {
+      "before": "b3896e1d03e855e5378aca3818ccc46fbe48aa27ac85e109823adbefcab7fcbf",
+      "name": "T2_SUPPLY_MANIFEST",
+      "now": "92db40b087a211d2bd62c2fd205212c8785fd89461c58aa0290e7f739d81ed53",
+      "path": "<E12_WORKSPACE>\\AES_CKRS_LOOP_E12_CRE_KAF_BLUEPRINT_2026-12-25\\track2-closure-2026-12-29\\supply-v3\\SUPPLY-MANIFEST.json"
+    },
+    {
+      "before": "2736cf7382aef8791b96c5aaae7d988442c2d782ca82f4c7769f69b210d066f9",
+      "name": "T2_SUPPLY_RECEIPT",
+      "now": "6dc1a75c8e9e02d62a473f5217b66c0341c6b8e4bea069993e230fb5d24563f3",
+      "path": "<E12_WORKSPACE>\\AES_CKRS_LOOP_E12_CRE_KAF_BLUEPRINT_2026-12-25\\track2-closure-2026-12-29\\supply-v3\\SUPPLY-RECEIPT.json"
+    },
+    {
+      "before": "354f1c4c06cf8c68f2834955f785725393447240ecc768c3364aad9862b4de2b",
+      "name": "T2_ENVELOPE_V3",
+      "now": "2a0a0e34db93a134b81db2dfbbc4a5945ca3920daed41f3df495d48beae89a3a",
+      "path": "<E12_WORKSPACE>\\AES_CKRS_LOOP_E12_CRE_KAF_BLUEPRINT_2026-12-25\\track2-closure-2026-12-29\\shadow\\TRACK1-HANDOFF-ENVELOPE-V3.json"
+    },
+    {
+      "before": "a9998f7624ee9fb7f88c39b3828eac0ad38a08d20474736c57037ff3ae3b6aa3",
+      "name": "T2_S3_HANDOFF",
+      "now": "a1b611038cfce944951ffd42fc0f556ee9fe451f6aa235cad1858a5c2d148d9a",
+      "path": "<E12_WORKSPACE>\\AES_CKRS_LOOP_E12_CRE_KAF_BLUEPRINT_2026-12-25\\track2-closure-2026-12-29\\s3-prep\\S3-HANDOFF.md"
+    }
+  ],
+  "inputs_unchanged_count": 38,
+  "next_recheck": "re-evaluate Track2 supply-v3 manifest/receipt/envelope and AES/P2 subject before any promotion; re-run shadow if manifest sha changes again",
+  "read_only_inputs_pinned": 42,
+  "schema": "TRACK1-RECHECK-SUMMARY/1",
+  "track2_current": {
+    "adapter_digest": "db1ee4ebe6cc0b24f4e28b8483aef78e78ebf9f069be9f7b395b1ea515857377",
+    "checked_at_utc": "2026-12-29T02:28:16.380401+00:00",
+    "effective_n": 83,
+    "envelope_manifest_sha256": "92db40b087a211d2bd62c2fd205212c8785fd89461c58aa0290e7f739d81ed53",
+    "envelope_ok": true,
+    "envelope_sha256": "2a0a0e34db93a134b81db2dfbbc4a5945ca3920daed41f3df495d48beae89a3a",
+    "issues": [],
+    "item_count": 115,
+    "manifest_sha256": "92db40b087a211d2bd62c2fd205212c8785fd89461c58aa0290e7f739d81ed53",
+    "status": "RECHECK_OK_FINALIZED"
+  },
+  "track2_moving_target_observed": true,
+  "track2_note": "Track2 supply-v3 was regenerated in place more than once; each observed manifest sha is kept in TRACK2-RECHECK-LOG.jsonl; shadow re-run must bind to the manifest sha current at rerun; no write to Track2.",
+  "track2_snapshots_observed": [
+    {
+      "checked_at_utc": "2026-12-29T01:40:00Z",
+      "manifest_sha256": "b3896e1d03e855e5378aca3818ccc46fbe48aa27ac85e109823adbefcab7fcbf",
+      "status": "SNAPSHOT_01_INTAKE_OK"
+    },
+    {
+      "checked_at_utc": "2026-12-29T01:53:51.168890+00:00",
+      "manifest_sha256": "8b618b9510013ce7738e29c53ed3fd8fee2aeb1d34135bfc8f7bb9e62f956820",
+      "status": "RECHECK_OK_FINALIZED"
+    },
+    {
+      "checked_at_utc": "2026-12-29T02:13:34.148620+00:00",
+      "manifest_sha256": "92db40b087a211d2bd62c2fd205212c8785fd89461c58aa0290e7f739d81ed53",
+      "status": "RECHECK_OK_FINALIZED"
+    }
+  ],
+  "upstream_status": {
+    "current_handoff": "construction/AES-P2-UPGRADE-2026-12-29-01/HANDOFF.md",
+    "p1_baseline_tag": "v1.1.2-p1-20261228-converged",
+    "p1_closeout_has_all_five_true": true,
+    "p2_revision": "2026.12.29-p2-upgrade",
+    "p2_state": "IN_PROGRESS"
+  }
+}

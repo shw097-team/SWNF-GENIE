@@ -1,0 +1,9 @@
+{
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "next_check_condition": "recheck when real wall clock elapses or new real supply/consumer events arrive",
+  "planned_hours": 72,
+  "schema": "TRACK1-SOAK-RECHECK-SCHEDULE/1",
+  "soak_complete": false,
+  "window_minutes": 180,
+  "windows_planned": 24
+}

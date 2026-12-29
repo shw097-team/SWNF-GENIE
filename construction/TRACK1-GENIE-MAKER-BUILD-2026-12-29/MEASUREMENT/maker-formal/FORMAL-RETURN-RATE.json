@@ -1,0 +1,24 @@
+{
+  "accepted": 20,
+  "channel": "TRACK1_FULL_MAKER_GATE_LOCAL_REVIEW_OF_REAL_GEN1_MEASUREMENT_ROWS",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "created_at_utc": "2026-12-29T02:28:16Z",
+  "formal_pass": true,
+  "label": "SAME_MODEL_BOUNDED_LOCAL_FULL_MAKER_GATE",
+  "n": 20,
+  "not_claimed": "not OS-level ARTIFICIAL qualification; not external AES runtime ledger",
+  "one_pass_rate": 1.0,
+  "one_pass_wilson95": {
+    "lower": 0.8388698745050668,
+    "upper": 0.9999999999999999
+  },
+  "return_rate": 0.0,
+  "return_rate_wilson95": {
+    "lower": 1.1102230246251565e-16,
+    "upper": 0.16113012549493322
+  },
+  "returned": 0,
+  "schema": "GENIEFULL-MAKER-FORMAL-RETURN-SUMMARY/1",
+  "source": "real Gen1 ACC-1 measurement maker cases (20) read-only",
+  "status": "PASS"
+}

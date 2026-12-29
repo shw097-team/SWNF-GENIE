@@ -1,0 +1,15 @@
+{
+  "archive_bytes": 421277,
+  "archive_path": "seal/TRACK1-GENIE-MAKER-BUILD-2026-12-29.zip",
+  "archive_sha256": "04afd60464a6dad23c084d80b853a4d001aeabee283d1bac4599e46384dcb920",
+  "bytes_total": 1476297,
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "content_manifest_sha256": "8fe370a866f79597dec8b194e3f75797e14b5f2689f21af25310c331e210c6c5",
+  "external_publication": false,
+  "file_count": 177,
+  "off_disk_copy": "NOT_DONE_NO_AUTHORIZED_TARGET_RESIDUAL_R-T1-09",
+  "schema": "TRACK1-SEAL-RECEIPT/1",
+  "seal_digest": "sha256:2670f7c8ad6b012abf57a4539f2fcf4f3d6357d2cc379d87d6f21aacf46d6e12",
+  "sealed_at_utc": "2026-12-29T02:34:03.942505+00:00",
+  "ticket_id": "TRACK1-GENIE-MAKER-BUILD-2026-12-29"
+}

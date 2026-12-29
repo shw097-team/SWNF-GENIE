@@ -1,0 +1,10 @@
+task_id	title	grade	status	owner	depends_on	acceptance	evidence
+C01	Owner 接受入帳（本票）	S	DONE	main	-	Owner 原話/時間/ACCEPTED/private_deliverable_accepted=true 入 additive 收據	OWNER-ACCEPTANCE-RECEIPT.json
+C02	Gen1 待接受一次呈請入帳	S	DONE	main	C01	Gen1 owner_acceptance 入帳且 Gen1 bytes 未改	GEN1-OWNER-ACCEPTANCE-RECEIPT.json
+C03	封存不變重驗	S	DONE	main	C01	既有 archive/manifest 177 檔 0 mismatch；不重寫封存	ACCEPTANCE-RESEAL-READBACK.json
+C04	narrative 狀態同步	S	DONE	main	C01	HANDOFF/FINAL-REPORT/ACCEPTANCE-CARD/CLOSEOUT/EXIT-GATE 狀態 OWNER_ACCEPTED、private=true，S3 HOLD/殘餘不變	ACCEPTANCE-STATUS-SYNC.json
+C05	去識別公開匯出＋README 索引＋public manifest	S	DONE	main	C04	export tree built; 0 Windows local paths/secrets; README links valid	public-export/**; PUBLIC-EXPORT-SCAN.json
+C06	上推前全量 secret scan	S	DONE	main	C05	0 hits / 0 exclusion hits / actual token checked zero match	SECRET-SCAN-PRE-PUSH.json
+C07	公開 repo additive commit + non-force push	S	DONE	main	C06	existing L1~L3 unchanged; only new dir added; push main ok	PUBLIC-PUSH-RECEIPT.json
+C08	fresh-clone 讀回驗證	S	DONE	main	C07	commit/tree match; manifest 0 diff; secret scan 0; README links ok; L1~L3 unchanged	FRESH-CLONE-READBACK.json
+C09	closeout 收據＋共用收據 append＋最終驗證	S	DONE	main	C08	shared segment appended existing bytes unchanged; EXIT-GATE 17/17; sealed 177 unchanged	CLOSEOUT-RECEIPT.json; state/closeout-shared-receipt-append.json; FINAL-CLOSEOUT-VERIFICATION.json

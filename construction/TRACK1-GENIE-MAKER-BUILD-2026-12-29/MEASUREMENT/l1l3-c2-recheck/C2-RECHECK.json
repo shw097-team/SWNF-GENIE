@@ -1,0 +1,32 @@
+{
+  "both_present": true,
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "manifest_path": "<AES_WORKSPACE>\\fleet\\seat2-claude-code\\MANIFEST.sha256",
+  "manifest_sha256": "552eacdc59fd57f6a9606a113af9e8e11d6f220c6a7cf4d9acba87bb34514b51",
+  "recheck_note": "T6 seat3 was denied external_directory read; Track1 re-read the real manifest read-only and verified both required paths are present.",
+  "recheck_reason": "COVERAGE_FULL_AND_TAKEOVER_RECORDED",
+  "recheck_status": "PASS",
+  "schema": "TRACK1-L1L3-T6-C2-RECHECK/1",
+  "t6_prior_reason": "The target MANIFEST.sha256 could not be grepped or read: every Grep/Read attempt was denied by the harness external_directory permission because the fleet path is outside the permitted read surface, and no copy exists under subject_dir.",
+  "t6_prior_verdict": "UNVERIFIED",
+  "takeover_receipt": {
+    "takeover_recorded": true,
+    "trigger_recorded": true
+  },
+  "target_hits": [
+    {
+      "line": 33,
+      "line_sha256": "1218ce7e84fe96e7b39a6c2ebfe712e4973fe62dd15020408bc6ca950067f97f",
+      "path": "first-show-2026-12-28/FOUR-TESTS-RECEIPT.json"
+    },
+    {
+      "line": 20,
+      "line_sha256": "bd6accb6cfe0153076904f8f6a1662aa9dbb4612857dac6f3a8a1cf689edcf18",
+      "path": "countersigns/P0-R7-R2-COUNTERSIGN-2026-12-28.json"
+    }
+  ],
+  "targets": [
+    "first-show-2026-12-28/FOUR-TESTS-RECEIPT.json",
+    "countersigns/P0-R7-R2-COUNTERSIGN-2026-12-28.json"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "excluded_narrative_docs": [
+    "ACCEPTANCE-CARD.md",
+    "CLOSEOUT.md",
+    "COST-LEDGER.json",
+    "EXIT-GATE.json",
+    "FINAL-REPORT.md",
+    "HANDOFF.md",
+    "README.md",
+    "REPAIR-QUEUE.tsv",
+    "RESIDUAL-LEDGER.json",
+    "SCOPE-RECONCILIATION.md",
+    "UNKNOWN-DISCLOSURE.md"
+  ],
+  "excluded_post_seal_dynamic": [
+    "state/shared-receipt-append.json"
+  ],
+  "included_roots": [
+    "IMPLEMENTATION/",
+    "tests/",
+    "harness/",
+    "AMBP/",
+    "evidence/",
+    "TRACK3-ACTIVATION/",
+    "MEASUREMENT/",
+    "GOVERNANCE/",
+    "second-seat/",
+    "state/",
+    "GOAL.md",
+    "PLAN.md",
+    "TASKS.tsv",
+    "TASK-LIST.md",
+    "MUST-PASS-FREEZE.json",
+    "MUST-PASS-FREEZE-ADDENDUM-01-GBRAIN.json"
+  ],
+  "reason": "narrative docs cite final seal digest and are attested post-seal by seal/POST-SEAL-NARRATIVE-MANIFEST.json",
+  "schema": "TRACK1-SEAL-SCOPE/1",
+  "seal_dir_excluded": true
+}

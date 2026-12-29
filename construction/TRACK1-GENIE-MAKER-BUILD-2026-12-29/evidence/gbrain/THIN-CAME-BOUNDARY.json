@@ -1,0 +1,46 @@
+{
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "full_gbrain_claim_check": {
+    "claim_ceiling": "TEST_ENV_ONLY",
+    "claim_created": false,
+    "full_inheritance": true,
+    "gen1_thin_core_is_not_full_inheritance": true,
+    "missing_fields": [],
+    "note": "Gen1 CAME thin-core lacks legal_position/confidence/valid-time/multi-temporal claim schema; cannot be claimed as full GBRAIN inheritance.",
+    "schema": "GBRAIN-THIN-INHERITANCE-CHECK/1"
+  },
+  "gen1_thin_check": {
+    "claim_ceiling": "TEST_ENV_ONLY",
+    "claim_created": false,
+    "full_inheritance": false,
+    "gen1_thin_core_is_not_full_inheritance": true,
+    "missing_fields": [
+      "claim_id",
+      "claim",
+      "legal_position",
+      "valid_from",
+      "confidence",
+      "status",
+      "scope",
+      "generation",
+      "recorded_at",
+      "support_set",
+      "intent_binding_id"
+    ],
+    "note": "Gen1 CAME thin-core lacks legal_position/confidence/valid-time/multi-temporal claim schema; cannot be claimed as full GBRAIN inheritance.",
+    "schema": "GBRAIN-THIN-INHERITANCE-CHECK/1"
+  },
+  "gen1_thin_record_example": {
+    "content": "body",
+    "id": 1,
+    "provenance": "p",
+    "shared": true,
+    "source": "s",
+    "source_as_of": "2026-12-28T00:00:00Z",
+    "state": "SHARED_ACCEPTED",
+    "title": "thin memory",
+    "ttl_days": 30
+  },
+  "schema": "TRACK1-GBRAIN-THIN-BOUNDARY/1",
+  "verdict": "GEN1_CAME_THIN_CORE_CANNOT_BE_CLAIMED_AS_FULL_GBRAIN_INHERITANCE"
+}

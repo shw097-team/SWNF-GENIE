@@ -1,0 +1,1876 @@
+{
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "created_at_utc": "2026-12-29T03:03:57Z",
+  "directory": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29",
+  "excluded_counts_by_reason": {
+    "excluded_closure_harness_and_staging": 1,
+    "excluded_seal_raw_archive_and_readback_copies": 1,
+    "excluded_segment:cache": 18
+  },
+  "file_count": 206,
+  "files": [
+    {
+      "bytes": 5462,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/ACCEPTANCE-CARD.md",
+      "public_sha256": "e798cf04f04887ccfa66dd09211af6870f8aa8588815a90b7f03bdc388a3c409",
+      "raw_sha256": "e798cf04f04887ccfa66dd09211af6870f8aa8588815a90b7f03bdc388a3c409",
+      "replacements": 0,
+      "source": "ticket_root"
+    },
+    {
+      "bytes": 8881,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/AMBP/ACCEPTANCE-CASES.tsv",
+      "public_sha256": "4f2fb540d80786d20ef96dbec1d73f72e762e87860cfb864e0c9d3e68d5aaedf",
+      "raw_sha256": "4f2fb540d80786d20ef96dbec1d73f72e762e87860cfb864e0c9d3e68d5aaedf",
+      "replacements": 0,
+      "source": "ticket/AMBP"
+    },
+    {
+      "bytes": 6277,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/AMBP/ADDENDUM-01-GBRAIN-CAME.md",
+      "public_sha256": "e5c0391c8c4ecc1c27531616fda2a6d1e8a226154d9281185fe47dd419005018",
+      "raw_sha256": "e5c0391c8c4ecc1c27531616fda2a6d1e8a226154d9281185fe47dd419005018",
+      "replacements": 0,
+      "source": "ticket/AMBP"
+    },
+    {
+      "bytes": 28924,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/AMBP/AMBP-FULL.md",
+      "public_sha256": "721497e6e423fb415fc59278875a55973273414e472a9f878787c80d1b8c79e9",
+      "raw_sha256": "721497e6e423fb415fc59278875a55973273414e472a9f878787c80d1b8c79e9",
+      "replacements": 0,
+      "source": "ticket/AMBP"
+    },
+    {
+      "bytes": 9141,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/AMBP/CLAUSES.tsv",
+      "public_sha256": "0ae8d850ccbaecb9c773bd5e4f993b0509519aa17eb3e8f84b2e6c3beff8a006",
+      "raw_sha256": "0ae8d850ccbaecb9c773bd5e4f993b0509519aa17eb3e8f84b2e6c3beff8a006",
+      "replacements": 0,
+      "source": "ticket/AMBP"
+    },
+    {
+      "bytes": 10017,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/AMBP/TRACEABILITY-MATRIX.tsv",
+      "public_sha256": "3db939490a5e3f64bd27604c226e34070ec8459b18c8ca2a081a0b7de1b00492",
+      "raw_sha256": "3db939490a5e3f64bd27604c226e34070ec8459b18c8ca2a081a0b7de1b00492",
+      "replacements": 0,
+      "source": "ticket/AMBP"
+    },
+    {
+      "bytes": 635,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/CLOSEOUT-OWNER-ACCEPT-2026-12-29/ACCEPTANCE-RESEAL-READBACK.json",
+      "public_sha256": "6c5d787f9402bd4a07e6b8aed07497ff76f433148bb23ba0651ca75376562e06",
+      "raw_sha256": "6c5d787f9402bd4a07e6b8aed07497ff76f433148bb23ba0651ca75376562e06",
+      "replacements": 0,
+      "source": "closure_receipt"
+    },
+    {
+      "bytes": 1140,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/CLOSEOUT-OWNER-ACCEPT-2026-12-29/ACCEPTANCE-STATUS-SYNC.json",
+      "public_sha256": "1575696fb597bd8133251f740e6d768c45885352f5e549bbf66b54189170f9be",
+      "raw_sha256": "1575696fb597bd8133251f740e6d768c45885352f5e549bbf66b54189170f9be",
+      "replacements": 0,
+      "source": "closure_receipt"
+    },
+    {
+      "bytes": 1216,
+      "derived": true,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/CLOSEOUT-OWNER-ACCEPT-2026-12-29/GEN1-OWNER-ACCEPTANCE-RECEIPT.json",
+      "public_sha256": "040b808a0167285e6cc9261530df77d2388d9c5f6fbe8b3d0a60296b4cbf598b",
+      "raw_sha256": "da54c10bc1a253c1dd2f350081ec6665683aeee3eb70805caeef6938e490ed3b",
+      "replacements": 1,
+      "source": "closure_receipt"
+    },
+    {
+      "bytes": 1368,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/CLOSEOUT-OWNER-ACCEPT-2026-12-29/GOAL.md",
+      "public_sha256": "feeb6b89630abaed037d02bb4e0e2fcebcbbcc59e1bb5264547d8798887375c4",
+      "raw_sha256": "feeb6b89630abaed037d02bb4e0e2fcebcbbcc59e1bb5264547d8798887375c4",
+      "replacements": 0,
+      "source": "closure_receipt"
+    },
+    {
+      "bytes": 1242,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/CLOSEOUT-OWNER-ACCEPT-2026-12-29/OWNER-ACCEPTANCE-RECEIPT.json",
+      "public_sha256": "0a180c4d0f5d6489084faddf4648f86587244ccf23ef52d692f8340d0f49c332",
+      "raw_sha256": "0a180c4d0f5d6489084faddf4648f86587244ccf23ef52d692f8340d0f49c332",
+      "replacements": 0,
+      "source": "closure_receipt"
+    },
+    {
+      "bytes": 1524,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/CLOSEOUT-OWNER-ACCEPT-2026-12-29/PLAN.md",
+      "public_sha256": "58005208c1556d400b5f3df63c6cad046a919e652dd17097715a31e6912cc864",
+      "raw_sha256": "58005208c1556d400b5f3df63c6cad046a919e652dd17097715a31e6912cc864",
+      "replacements": 0,
+      "source": "closure_receipt"
+    },
+    {
+      "bytes": 699,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/CLOSEOUT-OWNER-ACCEPT-2026-12-29/TASK-LIST.md",
+      "public_sha256": "f42aa7d69878ae93eb64bc57cc8b0ef2be043d968e9d0b3750b2ccc9ff747698",
+      "raw_sha256": "f42aa7d69878ae93eb64bc57cc8b0ef2be043d968e9d0b3750b2ccc9ff747698",
+      "replacements": 0,
+      "source": "closure_receipt"
+    },
+    {
+      "bytes": 1568,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/CLOSEOUT-OWNER-ACCEPT-2026-12-29/TASKS.tsv",
+      "public_sha256": "bf846d68f8790265ad4bd6a2785dc3ab31cf8e3f207fe175cb2cb93ede6dc913",
+      "raw_sha256": "bf846d68f8790265ad4bd6a2785dc3ab31cf8e3f207fe175cb2cb93ede6dc913",
+      "replacements": 0,
+      "source": "closure_receipt"
+    },
+    {
+      "bytes": 405,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/CLOSEOUT.md",
+      "public_sha256": "3a32b6dde248adffe13563a0621ba44a1c99b7768eac4bb2b734865428ec4249",
+      "raw_sha256": "3a32b6dde248adffe13563a0621ba44a1c99b7768eac4bb2b734865428ec4249",
+      "replacements": 0,
+      "source": "ticket_root"
+    },
+    {
+      "bytes": 678,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/COST-LEDGER.json",
+      "public_sha256": "9b97a3be06edcc141c22fe65d463a107f76fb167b4ad24e2e4e48919ae1979b3",
+      "raw_sha256": "9b97a3be06edcc141c22fe65d463a107f76fb167b4ad24e2e4e48919ae1979b3",
+      "replacements": 0,
+      "source": "ticket_root"
+    },
+    {
+      "bytes": 915,
+      "derived": true,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/EXCLUDED-MANIFEST.json",
+      "public_sha256": "9dd27c187dc52dfc1acea1e01723bf17cdd80c112a2ce41a2b702a80d5aeed39",
+      "raw_sha256": null,
+      "replacements": 0,
+      "source": "generated"
+    },
+    {
+      "bytes": 2526,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/EXIT-GATE.json",
+      "public_sha256": "d95fd3eac8e5269fb9f0bc964c030666b29383e488b9c1ff714624c2d299afe6",
+      "raw_sha256": "d95fd3eac8e5269fb9f0bc964c030666b29383e488b9c1ff714624c2d299afe6",
+      "replacements": 0,
+      "source": "ticket_root"
+    },
+    {
+      "bytes": 1238,
+      "derived": true,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/EXPORT-NOTE.md",
+      "public_sha256": "498997a2af5f8ec78f72af1b7b1dc18ddac00eb92bb3c3a5c107f2f2925060f4",
+      "raw_sha256": null,
+      "replacements": 0,
+      "source": "generated"
+    },
+    {
+      "bytes": 6025,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/FINAL-REPORT.md",
+      "public_sha256": "0bba9751f030d003bece84a8c4333d1ff0eb2003aa14fe4bf897781e014dbd07",
+      "raw_sha256": "0bba9751f030d003bece84a8c4333d1ff0eb2003aa14fe4bf897781e014dbd07",
+      "replacements": 0,
+      "source": "ticket_root"
+    },
+    {
+      "bytes": 5204,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/GOAL.md",
+      "public_sha256": "e90fffe39abd8857ad3d692eadfc959bab6660fa48d4f77f8507eb0238644e1e",
+      "raw_sha256": "e90fffe39abd8857ad3d692eadfc959bab6660fa48d4f77f8507eb0238644e1e",
+      "replacements": 0,
+      "source": "ticket_root"
+    },
+    {
+      "bytes": 1269,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/GOVERNANCE/CANDIDATE-v1.1+track1-001/ACTIVATION-RECORD.json",
+      "public_sha256": "d130f15b9586a39c63dd3aaaf30a88daae37366ab38425d54c5435be82d7ccbb",
+      "raw_sha256": "d130f15b9586a39c63dd3aaaf30a88daae37366ab38425d54c5435be82d7ccbb",
+      "replacements": 0,
+      "source": "ticket/GOVERNANCE"
+    },
+    {
+      "bytes": 2375,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/GOVERNANCE/CANDIDATE-v1.1+track1-001/CANDIDATE.json",
+      "public_sha256": "522c72269f53dc2227ea663a0c72037c4a756cffa15c7b0716f9e7341ae5e79d",
+      "raw_sha256": "522c72269f53dc2227ea663a0c72037c4a756cffa15c7b0716f9e7341ae5e79d",
+      "replacements": 0,
+      "source": "ticket/GOVERNANCE"
+    },
+    {
+      "bytes": 345,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/GOVERNANCE/CANDIDATE-v1.1+track1-001/DIFF.md",
+      "public_sha256": "01d61f0648509f5666eefb3411d465f6d772346788a3392b111ee176fde6829a",
+      "raw_sha256": "01d61f0648509f5666eefb3411d465f6d772346788a3392b111ee176fde6829a",
+      "replacements": 0,
+      "source": "ticket/GOVERNANCE"
+    },
+    {
+      "bytes": 656,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/GOVERNANCE/CANDIDATE-v1.1+track1-001/FLYWHEEL-EVENT.json",
+      "public_sha256": "472272925f33961a53d64d230348776fdbfb1734328033a2c10d43a6b65229b1",
+      "raw_sha256": "472272925f33961a53d64d230348776fdbfb1734328033a2c10d43a6b65229b1",
+      "replacements": 0,
+      "source": "ticket/GOVERNANCE"
+    },
+    {
+      "bytes": 327,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/GOVERNANCE/CANDIDATE-v1.1+track1-001/MANIFEST.json",
+      "public_sha256": "c6448f7c668d24d6dcfcd81adc6e4746cda62a3d3aa7d6f82e61572d13136fc0",
+      "raw_sha256": "c6448f7c668d24d6dcfcd81adc6e4746cda62a3d3aa7d6f82e61572d13136fc0",
+      "replacements": 0,
+      "source": "ticket/GOVERNANCE"
+    },
+    {
+      "bytes": 478,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/GOVERNANCE/CANDIDATE-v1.1+track1-001/PROPOSAL.md",
+      "public_sha256": "5080f7d908e5d9c6bd2e2cc654e49ce7da18f270a3b45e145dc4aa249d084e1e",
+      "raw_sha256": "5080f7d908e5d9c6bd2e2cc654e49ce7da18f270a3b45e145dc4aa249d084e1e",
+      "replacements": 0,
+      "source": "ticket/GOVERNANCE"
+    },
+    {
+      "bytes": 157,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/GOVERNANCE/CANDIDATE-v1.1+track1-001/ROLLBACK.md",
+      "public_sha256": "ec0e690941da677704503ad03d3d005ec421b204304132d525fdc4c3bef917c6",
+      "raw_sha256": "ec0e690941da677704503ad03d3d005ec421b204304132d525fdc4c3bef917c6",
+      "replacements": 0,
+      "source": "ticket/GOVERNANCE"
+    },
+    {
+      "bytes": 2349,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/GOVERNANCE/CANDIDATE-v1.1+track1-001/SECOND-SEAT-REVIEW.json",
+      "public_sha256": "ac7515a7620a51dccb3a0571a762a242380c69f3d86ff0267431736737e4d54b",
+      "raw_sha256": "ac7515a7620a51dccb3a0571a762a242380c69f3d86ff0267431736737e4d54b",
+      "replacements": 0,
+      "source": "ticket/GOVERNANCE"
+    },
+    {
+      "bytes": 7566,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/HANDOFF.md",
+      "public_sha256": "ce48a89049db6807da62b34f407d68062f63080c37f3c785f661f27160b2100a",
+      "raw_sha256": "ce48a89049db6807da62b34f407d68062f63080c37f3c785f661f27160b2100a",
+      "replacements": 0,
+      "source": "ticket_root"
+    },
+    {
+      "bytes": 425,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/IMPLEMENTATION/geniefull/__init__.py",
+      "public_sha256": "acd257edbd561c77fea5c24e1c343182340a6ab40982815c3785d7d529a49ad3",
+      "raw_sha256": "acd257edbd561c77fea5c24e1c343182340a6ab40982815c3785d7d529a49ad3",
+      "replacements": 0,
+      "source": "ticket/IMPLEMENTATION"
+    },
+    {
+      "bytes": 7142,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/IMPLEMENTATION/geniefull/came.py",
+      "public_sha256": "835d4f40d071d6c1fe01983b1c6478fa61b9717563a33492d5afd9274d598bf7",
+      "raw_sha256": "835d4f40d071d6c1fe01983b1c6478fa61b9717563a33492d5afd9274d598bf7",
+      "replacements": 0,
+      "source": "ticket/IMPLEMENTATION"
+    },
+    {
+      "bytes": 4132,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/IMPLEMENTATION/geniefull/common.py",
+      "public_sha256": "65ac9af8b92f96b0831c87974ea9c9db4cb0566d325efb42cefc08c78c425649",
+      "raw_sha256": "65ac9af8b92f96b0831c87974ea9c9db4cb0566d325efb42cefc08c78c425649",
+      "replacements": 0,
+      "source": "ticket/IMPLEMENTATION"
+    },
+    {
+      "bytes": 22555,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/IMPLEMENTATION/geniefull/fabric.py",
+      "public_sha256": "9c177c215214b14af13847589c0ae4fa1a75770db7d71f2ad55bf5cb93c62e74",
+      "raw_sha256": "9c177c215214b14af13847589c0ae4fa1a75770db7d71f2ad55bf5cb93c62e74",
+      "replacements": 0,
+      "source": "ticket/IMPLEMENTATION"
+    },
+    {
+      "bytes": 26372,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/IMPLEMENTATION/geniefull/gbrain.py",
+      "public_sha256": "a6968f0a1ddefaa7a51d93fa833725789e5e1883cc7c6895e4f779f6562bf3fa",
+      "raw_sha256": "a6968f0a1ddefaa7a51d93fa833725789e5e1883cc7c6895e4f779f6562bf3fa",
+      "replacements": 0,
+      "source": "ticket/IMPLEMENTATION"
+    },
+    {
+      "bytes": 4233,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/IMPLEMENTATION/geniefull/governance.py",
+      "public_sha256": "2e59c20a7093a7325ec001886f2e6dac33c48498728179bcc66a3a7a7f5ce8a9",
+      "raw_sha256": "2e59c20a7093a7325ec001886f2e6dac33c48498728179bcc66a3a7a7f5ce8a9",
+      "replacements": 0,
+      "source": "ticket/IMPLEMENTATION"
+    },
+    {
+      "bytes": 8997,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/IMPLEMENTATION/geniefull/ioel.py",
+      "public_sha256": "31de01ebb35f27115fdfae0c8f6e56731ff366872d2ec4b6b1112fa971682348",
+      "raw_sha256": "31de01ebb35f27115fdfae0c8f6e56731ff366872d2ec4b6b1112fa971682348",
+      "replacements": 0,
+      "source": "ticket/IMPLEMENTATION"
+    },
+    {
+      "bytes": 6253,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/IMPLEMENTATION/geniefull/l1l2l3.py",
+      "public_sha256": "da72f3164e121f4c2a2f0199d44b605724e4a95d11eea0288c86b77e0cfbdb64",
+      "raw_sha256": "da72f3164e121f4c2a2f0199d44b605724e4a95d11eea0288c86b77e0cfbdb64",
+      "replacements": 0,
+      "source": "ticket/IMPLEMENTATION"
+    },
+    {
+      "bytes": 4799,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/IMPLEMENTATION/geniefull/lafe.py",
+      "public_sha256": "9e8ee9fc0f5cae30b4b20300dfcf36e5013583fdf2c1ace87e3a38d7d4664248",
+      "raw_sha256": "9e8ee9fc0f5cae30b4b20300dfcf36e5013583fdf2c1ace87e3a38d7d4664248",
+      "replacements": 0,
+      "source": "ticket/IMPLEMENTATION"
+    },
+    {
+      "bytes": 7947,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/IMPLEMENTATION/geniefull/maker.py",
+      "public_sha256": "7fc876a53ab36fe16a6b0f6939aee8cd3ae9b95faf6ca10ab1c2951bea519528",
+      "raw_sha256": "7fc876a53ab36fe16a6b0f6939aee8cd3ae9b95faf6ca10ab1c2951bea519528",
+      "replacements": 0,
+      "source": "ticket/IMPLEMENTATION"
+    },
+    {
+      "bytes": 14302,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/IMPLEMENTATION/geniefull/pave.py",
+      "public_sha256": "b39d3c75a7f63409350a53cbacd481687a7abf5ecd5e51bd140828833196b41a",
+      "raw_sha256": "b39d3c75a7f63409350a53cbacd481687a7abf5ecd5e51bd140828833196b41a",
+      "replacements": 0,
+      "source": "ticket/IMPLEMENTATION"
+    },
+    {
+      "bytes": 3457,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/IMPLEMENTATION/geniefull/receipts.py",
+      "public_sha256": "012a237841ea0f5b993a9e7af06e898d4398e5aabde1ee7b4d8fe554bec17324",
+      "raw_sha256": "012a237841ea0f5b993a9e7af06e898d4398e5aabde1ee7b4d8fe554bec17324",
+      "replacements": 0,
+      "source": "ticket/IMPLEMENTATION"
+    },
+    {
+      "bytes": 6642,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/IMPLEMENTATION/geniefull/s3.py",
+      "public_sha256": "eb45b7c6074b689318d927f101cdc2737ecaff587c3b1b917c8e88b278f34a24",
+      "raw_sha256": "eb45b7c6074b689318d927f101cdc2737ecaff587c3b1b917c8e88b278f34a24",
+      "replacements": 0,
+      "source": "ticket/IMPLEMENTATION"
+    },
+    {
+      "bytes": 3307,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/IMPLEMENTATION/geniefull/spfr.py",
+      "public_sha256": "26d812599ad4df71cfd9cabd59a838692fdb173c1509bff0a131cfc760a6c4f5",
+      "raw_sha256": "26d812599ad4df71cfd9cabd59a838692fdb173c1509bff0a131cfc760a6c4f5",
+      "replacements": 0,
+      "source": "ticket/IMPLEMENTATION"
+    },
+    {
+      "bytes": 525,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/MEASUREMENT/acc2-readiness/ACTIVATION-REQUEST-PACK.md",
+      "public_sha256": "e02f5c249f744b1e68b89c5959552120965a0ad4dd44ac47d0782ab0cdce1588",
+      "raw_sha256": "e02f5c249f744b1e68b89c5959552120965a0ad4dd44ac47d0782ab0cdce1588",
+      "replacements": 0,
+      "source": "ticket/MEASUREMENT"
+    },
+    {
+      "bytes": 575,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/MEASUREMENT/acc2-readiness/CANARY-ALERT.json",
+      "public_sha256": "0c177412ca51ba7076a0e3fc3c4b9f4e3052cc4ae5c953809f700425f22b151e",
+      "raw_sha256": "0c177412ca51ba7076a0e3fc3c4b9f4e3052cc4ae5c953809f700425f22b151e",
+      "replacements": 0,
+      "source": "ticket/MEASUREMENT"
+    },
+    {
+      "bytes": 1683,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/MEASUREMENT/acc2-readiness/DRILL-RECEIPT.json",
+      "public_sha256": "2ce2e3c742b46d0c0eb3b2e21962fa3497ffc00dc75bc1e03279d760906c0d03",
+      "raw_sha256": "2ce2e3c742b46d0c0eb3b2e21962fa3497ffc00dc75bc1e03279d760906c0d03",
+      "replacements": 0,
+      "source": "ticket/MEASUREMENT"
+    },
+    {
+      "bytes": 232,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/MEASUREMENT/acc2-readiness/ROLLBACK-RECEIPT.json",
+      "public_sha256": "cccbbef7c424cfefd4174af0aaaa0978446216701e9c208195164663f065b831",
+      "raw_sha256": "cccbbef7c424cfefd4174af0aaaa0978446216701e9c208195164663f065b831",
+      "replacements": 0,
+      "source": "ticket/MEASUREMENT"
+    },
+    {
+      "bytes": 7112,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/MEASUREMENT/checker-blind/ANSWER-KEY-SEALED.json",
+      "public_sha256": "6a8a17bcde5a1731d0433255511e937ff5030d33b8e95e127bdee9fdbd7e7480",
+      "raw_sha256": "6a8a17bcde5a1731d0433255511e937ff5030d33b8e95e127bdee9fdbd7e7480",
+      "replacements": 0,
+      "source": "ticket/MEASUREMENT"
+    },
+    {
+      "bytes": 26104,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/MEASUREMENT/checker-blind/HIDDEN-SET.json",
+      "public_sha256": "541169785cb82cdb0cc84372093cdb5d9151ffe5d2bc6f8b98913b5fc82f3d0a",
+      "raw_sha256": "541169785cb82cdb0cc84372093cdb5d9151ffe5d2bc6f8b98913b5fc82f3d0a",
+      "replacements": 0,
+      "source": "ticket/MEASUREMENT"
+    },
+    {
+      "bytes": 7154,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/MEASUREMENT/checker-blind/PREDICTIONS.json",
+      "public_sha256": "d819955d8b112968e5cda72ed1bb6956fdeda1aeb8516ab9274a67f0b4b64eff",
+      "raw_sha256": "d819955d8b112968e5cda72ed1bb6956fdeda1aeb8516ab9274a67f0b4b64eff",
+      "replacements": 0,
+      "source": "ticket/MEASUREMENT"
+    },
+    {
+      "bytes": 441,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/MEASUREMENT/checker-blind/RESEAL-RECEIPT.json",
+      "public_sha256": "1319e49abfcab233821e3c7dffc137ca3ccb6a61b6ac02dc365ae23a09a8b4fe",
+      "raw_sha256": "1319e49abfcab233821e3c7dffc137ca3ccb6a61b6ac02dc365ae23a09a8b4fe",
+      "replacements": 0,
+      "source": "ticket/MEASUREMENT"
+    },
+    {
+      "bytes": 736,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/MEASUREMENT/checker-blind/REVEAL-SCORE.json",
+      "public_sha256": "be26d7f01355a10991abe223e17120939e53d3316b3b1d6fd51eece151632a5b",
+      "raw_sha256": "be26d7f01355a10991abe223e17120939e53d3316b3b1d6fd51eece151632a5b",
+      "replacements": 0,
+      "source": "ticket/MEASUREMENT"
+    },
+    {
+      "bytes": 368,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/MEASUREMENT/checker-blind/SEAL-RECEIPT.json",
+      "public_sha256": "a865947244c02683106540957644b0db21be6f774538a9c33dbe1d74827ebe1b",
+      "raw_sha256": "a865947244c02683106540957644b0db21be6f774538a9c33dbe1d74827ebe1b",
+      "replacements": 0,
+      "source": "ticket/MEASUREMENT"
+    },
+    {
+      "bytes": 1456,
+      "derived": true,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/MEASUREMENT/l1l3-c2-recheck/C2-RECHECK.json",
+      "public_sha256": "d5c40c5082a447b461a7a46187349f3720a430d3f1bf23b3f4448393f7ffe149",
+      "raw_sha256": "a1b15d87dee1e8222588db6be4382d7397d45c294894b107b8f44e51ac444190",
+      "replacements": 1,
+      "source": "ticket/MEASUREMENT"
+    },
+    {
+      "bytes": 1195,
+      "derived": true,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/MEASUREMENT/l1l3-c2-recheck/RFLEET-TRIGGER-RECHECK.json",
+      "public_sha256": "c507983067524e894da7c2348e67a293a56ce6d16904684a06038e062525fd78",
+      "raw_sha256": "aa145f226aab8e36dae1d2c392994f8b43e9cdbaedb9d172b2727fb064cd9cad",
+      "replacements": 1,
+      "source": "ticket/MEASUREMENT"
+    },
+    {
+      "bytes": 793,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/MEASUREMENT/maker-formal/FORMAL-RETURN-RATE.json",
+      "public_sha256": "0f5a97b1c3e71eeb9173b67769eb64aaa4a58816e79e0164ff8d23d04f2f5045",
+      "raw_sha256": "0f5a97b1c3e71eeb9173b67769eb64aaa4a58816e79e0164ff8d23d04f2f5045",
+      "replacements": 0,
+      "source": "ticket/MEASUREMENT"
+    },
+    {
+      "bytes": 354,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/MEASUREMENT/maker-formal/FORMAL-RETURN-RATE.md",
+      "public_sha256": "df06f52b03206d5e8736149d80b1889fb0b6d1d73ef00273914313a62e4fbda9",
+      "raw_sha256": "df06f52b03206d5e8736149d80b1889fb0b6d1d73ef00273914313a62e4fbda9",
+      "replacements": 0,
+      "source": "ticket/MEASUREMENT"
+    },
+    {
+      "bytes": 10961,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/MEASUREMENT/maker-formal/SUBMISSIONS.jsonl",
+      "public_sha256": "e91655880004a580ac94fba5b0643952d84af67b36e11f475bd13e3d877211bf",
+      "raw_sha256": "e91655880004a580ac94fba5b0643952d84af67b36e11f475bd13e3d877211bf",
+      "replacements": 0,
+      "source": "ticket/MEASUREMENT"
+    },
+    {
+      "bytes": 3211,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/MEASUREMENT/s3-determination/S3-DETERMINATION.json",
+      "public_sha256": "fe0da3a02c64c194616be5d7c667532e58714dc896fcb1032bb6cecf360601c5",
+      "raw_sha256": "fe0da3a02c64c194616be5d7c667532e58714dc896fcb1032bb6cecf360601c5",
+      "replacements": 0,
+      "source": "ticket/MEASUREMENT"
+    },
+    {
+      "bytes": 755,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/MEASUREMENT/s3-determination/S3-DETERMINATION.md",
+      "public_sha256": "c5be1aa6853d45e91a8d15248bd55db6b66410436b325e793bd202f7b24fe491",
+      "raw_sha256": "c5be1aa6853d45e91a8d15248bd55db6b66410436b325e793bd202f7b24fe491",
+      "replacements": 0,
+      "source": "ticket/MEASUREMENT"
+    },
+    {
+      "bytes": 446,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/MEASUREMENT/shadow/SHADOW-REPORT.md",
+      "public_sha256": "3d80f24853740e7422bcbe2ecd2aef6f283afd855eb880d1f9274e70dcc2456a",
+      "raw_sha256": "3d80f24853740e7422bcbe2ecd2aef6f283afd855eb880d1f9274e70dcc2456a",
+      "replacements": 0,
+      "source": "ticket/MEASUREMENT"
+    },
+    {
+      "bytes": 3760,
+      "derived": true,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/MEASUREMENT/shadow/SHADOW-RESULT.json",
+      "public_sha256": "d24fc9eb320bc9708e157116ff459fdfe6f9af26409b42e10b9dbc37dda083cb",
+      "raw_sha256": "e9399a3e7247fddc1134ae09a9788a0bb31f4b954fbd3ff24949b337fd62acd6",
+      "replacements": 1,
+      "source": "ticket/MEASUREMENT"
+    },
+    {
+      "bytes": 446,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/MEASUREMENT/shadow/SNAPSHOT-01-b3896e1d/SHADOW-REPORT.md",
+      "public_sha256": "7d222dddd5778914dea521ffe9520782303bd9bb08e8c43299ece769d5d310f9",
+      "raw_sha256": "7d222dddd5778914dea521ffe9520782303bd9bb08e8c43299ece769d5d310f9",
+      "replacements": 0,
+      "source": "ticket/MEASUREMENT"
+    },
+    {
+      "bytes": 3760,
+      "derived": true,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/MEASUREMENT/shadow/SNAPSHOT-01-b3896e1d/SHADOW-RESULT.json",
+      "public_sha256": "87eaeb01165d4ece6dd62a50d347c7975ac58fd1aad3d7340f0dccfc9e14150c",
+      "raw_sha256": "c0fa66a4d94c92f01e6e25a8111213f3275f72a6d8d6add9f01cf3c9dc132019",
+      "replacements": 1,
+      "source": "ticket/MEASUREMENT"
+    },
+    {
+      "bytes": 566,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/MEASUREMENT/shadow/SNAPSHOT-01-b3896e1d/SNAPSHOT.json",
+      "public_sha256": "09fc997151c9c45f7131096a5dcb18d40f8156f834a1afa1cb372f4e1c88bbb1",
+      "raw_sha256": "09fc997151c9c45f7131096a5dcb18d40f8156f834a1afa1cb372f4e1c88bbb1",
+      "replacements": 0,
+      "source": "ticket/MEASUREMENT"
+    },
+    {
+      "bytes": 22109,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/MEASUREMENT/shadow/SNAPSHOT-01-b3896e1d/shadow-events.jsonl",
+      "public_sha256": "001f0a6cccb3919f6c42a9762a672212d1f7be23669ec7e0345ac5acb59d127c",
+      "raw_sha256": "001f0a6cccb3919f6c42a9762a672212d1f7be23669ec7e0345ac5acb59d127c",
+      "replacements": 0,
+      "source": "ticket/MEASUREMENT"
+    },
+    {
+      "bytes": 22109,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/MEASUREMENT/shadow/shadow-events.jsonl",
+      "public_sha256": "001f0a6cccb3919f6c42a9762a672212d1f7be23669ec7e0345ac5acb59d127c",
+      "raw_sha256": "001f0a6cccb3919f6c42a9762a672212d1f7be23669ec7e0345ac5acb59d127c",
+      "replacements": 0,
+      "source": "ticket/MEASUREMENT"
+    },
+    {
+      "bytes": 658,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/MEASUREMENT/soak/FIRST-WINDOW-RECEIPT.json",
+      "public_sha256": "17dcc10d5742001f6115aa71e113a4102d2b668e4f92484a7eb5bd7fdf858e8f",
+      "raw_sha256": "17dcc10d5742001f6115aa71e113a4102d2b668e4f92484a7eb5bd7fdf858e8f",
+      "replacements": 0,
+      "source": "ticket/MEASUREMENT"
+    },
+    {
+      "bytes": 301,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/MEASUREMENT/soak/RECHECK-SCHEDULE.json",
+      "public_sha256": "ca603b773f0017a693f53127a10446e68102bd57b3a79db6a80e8a2b32d1a545",
+      "raw_sha256": "ca603b773f0017a693f53127a10446e68102bd57b3a79db6a80e8a2b32d1a545",
+      "replacements": 0,
+      "source": "ticket/MEASUREMENT"
+    },
+    {
+      "bytes": 713,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/MEASUREMENT/soak/STATION.json",
+      "public_sha256": "a7b559c6192c6897aefaaa0ff08e97195eb497c50aa273a736169fb5292cd560",
+      "raw_sha256": "a7b559c6192c6897aefaaa0ff08e97195eb497c50aa273a736169fb5292cd560",
+      "replacements": 0,
+      "source": "ticket/MEASUREMENT"
+    },
+    {
+      "bytes": 8622,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/MEASUREMENT/unknown-residual/RESIDUAL-DISPOSITION.tsv",
+      "public_sha256": "ef676de4da00b64150d7894367fd49f37ca398d2fc8900c8e2a94e7a6c4ce48a",
+      "raw_sha256": "ef676de4da00b64150d7894367fd49f37ca398d2fc8900c8e2a94e7a6c4ce48a",
+      "replacements": 0,
+      "source": "ticket/MEASUREMENT"
+    },
+    {
+      "bytes": 1010,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/MEASUREMENT/unknown-residual/SUMMARY.json",
+      "public_sha256": "cb0731faf94d57a8490c7257d4b3def2488addbb30373e48770a3fe44423c624",
+      "raw_sha256": "cb0731faf94d57a8490c7257d4b3def2488addbb30373e48770a3fe44423c624",
+      "replacements": 0,
+      "source": "ticket/MEASUREMENT"
+    },
+    {
+      "bytes": 4729,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/MEASUREMENT/unknown-residual/UNKNOWN-DISPOSITION.tsv",
+      "public_sha256": "ef9ca04bab5c8700d2350f9b6892b000b799a0134f4c4d21b09e0ec9dcf7cb82",
+      "raw_sha256": "ef9ca04bab5c8700d2350f9b6892b000b799a0134f4c4d21b09e0ec9dcf7cb82",
+      "replacements": 0,
+      "source": "ticket/MEASUREMENT"
+    },
+    {
+      "bytes": 1502,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/MUST-PASS-FREEZE-ADDENDUM-01-GBRAIN.json",
+      "public_sha256": "fd325a8ec433a8432bd6c208f3f9c1cc7e85c8ba2b4c19b991b0fdc01fe4f880",
+      "raw_sha256": "fd325a8ec433a8432bd6c208f3f9c1cc7e85c8ba2b4c19b991b0fdc01fe4f880",
+      "replacements": 0,
+      "source": "ticket_root"
+    },
+    {
+      "bytes": 5052,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/MUST-PASS-FREEZE.json",
+      "public_sha256": "e7303a806cea3c61ca13b42bae001846c1428ee0ca481e6f5235cebc1576c867",
+      "raw_sha256": "e7303a806cea3c61ca13b42bae001846c1428ee0ca481e6f5235cebc1576c867",
+      "replacements": 0,
+      "source": "ticket_root"
+    },
+    {
+      "bytes": 4120,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/PLAN.md",
+      "public_sha256": "83a5ecc60536406e3190d96c1b0f5807ce0cffea00b3f3cf1dac2dd18d12d936",
+      "raw_sha256": "83a5ecc60536406e3190d96c1b0f5807ce0cffea00b3f3cf1dac2dd18d12d936",
+      "replacements": 0,
+      "source": "ticket_root"
+    },
+    {
+      "bytes": 1068,
+      "derived": true,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/PUBLIC-SECRET-SCAN.json",
+      "public_sha256": "4f0c52130ea6b673822e660fa7c8af0602e35a6280ef685961be1dac81216e2d",
+      "raw_sha256": null,
+      "replacements": 0,
+      "source": "generated"
+    },
+    {
+      "bytes": 7418,
+      "derived": true,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/README.md",
+      "public_sha256": "59b2928d4dbcfc64f478787e00475aff46d3ab6f37934f574abba86c99211637",
+      "raw_sha256": null,
+      "replacements": 0,
+      "source": "generated"
+    },
+    {
+      "bytes": 2500,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/REPAIR-QUEUE.tsv",
+      "public_sha256": "cb717d721a8d3aafa8ab4285aac4877fcd6374c6a77591ad420a3995ec932a5d",
+      "raw_sha256": "cb717d721a8d3aafa8ab4285aac4877fcd6374c6a77591ad420a3995ec932a5d",
+      "replacements": 0,
+      "source": "ticket_root"
+    },
+    {
+      "bytes": 10782,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/RESIDUAL-LEDGER.json",
+      "public_sha256": "b9c286a2976e25f45f380b0e8274e195bddf0008a27a649f48a4a0174f09219e",
+      "raw_sha256": "b9c286a2976e25f45f380b0e8274e195bddf0008a27a649f48a4a0174f09219e",
+      "replacements": 0,
+      "source": "ticket_root"
+    },
+    {
+      "bytes": 7046,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/SCOPE-RECONCILIATION.md",
+      "public_sha256": "744717fc7e1d08d2dfa40fc47292e2ef8b7f1ec567f05952cbdfd69b55c02517",
+      "raw_sha256": "744717fc7e1d08d2dfa40fc47292e2ef8b7f1ec567f05952cbdfd69b55c02517",
+      "replacements": 0,
+      "source": "ticket_root"
+    },
+    {
+      "bytes": 1832,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/TASK-LIST.md",
+      "public_sha256": "ab3099fc28d3eb40de5ef7f3666fd0e21cc66cf0500b55c3c190132645a5a619",
+      "raw_sha256": "ab3099fc28d3eb40de5ef7f3666fd0e21cc66cf0500b55c3c190132645a5a619",
+      "replacements": 0,
+      "source": "ticket_root"
+    },
+    {
+      "bytes": 5420,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/TASKS.tsv",
+      "public_sha256": "1b502f21db595d7dd9fb562605fad28f9f6d73ef386c42fb8196681609062670",
+      "raw_sha256": "1b502f21db595d7dd9fb562605fad28f9f6d73ef386c42fb8196681609062670",
+      "replacements": 0,
+      "source": "ticket_root"
+    },
+    {
+      "bytes": 341,
+      "derived": true,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/TRACK3-ACTIVATION/BLIND-ANSWER-DRILL/ANSWER-KEY-SEAL.RECEIPT.json",
+      "public_sha256": "88c387fd7f07ea94ce9c1d5aa030db552a40a3d5ccd070d0cdb7af66f5f55090",
+      "raw_sha256": "750dd56c687d8fe779e3beba44e5ae85db360f388533999185a3229722575b7b",
+      "replacements": 1,
+      "source": "ticket/TRACK3-ACTIVATION"
+    },
+    {
+      "bytes": 5823,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/TRACK3-ACTIVATION/BLIND-ANSWER-DRILL/ANSWER-KEY-SEALED.json",
+      "public_sha256": "418ce55c29caf82f3b70e2bbd45c9cb4482f914500bfbbcb70698853c1f4b73c",
+      "raw_sha256": "418ce55c29caf82f3b70e2bbd45c9cb4482f914500bfbbcb70698853c1f4b73c",
+      "replacements": 0,
+      "source": "ticket/TRACK3-ACTIVATION"
+    },
+    {
+      "bytes": 18156,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/TRACK3-ACTIVATION/BLIND-ANSWER-DRILL/BLIND-ANSWERS.json",
+      "public_sha256": "bd7e0b1da7851b528500dfe81a88b42ef6f5d76d0b67420b5b5423a6d5de5dcc",
+      "raw_sha256": "bd7e0b1da7851b528500dfe81a88b42ef6f5d76d0b67420b5b5423a6d5de5dcc",
+      "replacements": 0,
+      "source": "ticket/TRACK3-ACTIVATION"
+    },
+    {
+      "bytes": 3097,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/TRACK3-ACTIVATION/BLIND-ANSWER-DRILL/QUESTIONS.json",
+      "public_sha256": "bc518a6300805bbe4cdf64f2396bfe4c6f93ba103d90d85832e922ff28decc31",
+      "raw_sha256": "bc518a6300805bbe4cdf64f2396bfe4c6f93ba103d90d85832e922ff28decc31",
+      "replacements": 0,
+      "source": "ticket/TRACK3-ACTIVATION"
+    },
+    {
+      "bytes": 4823,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/TRACK3-ACTIVATION/BLIND-ANSWER-DRILL/SCORE.json",
+      "public_sha256": "fee2b5843221cb62bea87ad5eda49818dfc98f5feb78cb874cd38c8fa0f474ce",
+      "raw_sha256": "fee2b5843221cb62bea87ad5eda49818dfc98f5feb78cb874cd38c8fa0f474ce",
+      "replacements": 0,
+      "source": "ticket/TRACK3-ACTIVATION"
+    },
+    {
+      "bytes": 55657,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/TRACK3-ACTIVATION/CONFLICT-REGRESSION-ROUND2.tsv",
+      "public_sha256": "9802938c285b548d47c627b0df0dfe841a50b072272b57c7ea15c883aa9b7853",
+      "raw_sha256": "9802938c285b548d47c627b0df0dfe841a50b072272b57c7ea15c883aa9b7853",
+      "replacements": 0,
+      "source": "ticket/TRACK3-ACTIVATION"
+    },
+    {
+      "bytes": 485,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/TRACK3-ACTIVATION/CONSUMER-SUPPORT/CATEGORY-SUMMARY.json",
+      "public_sha256": "1ff7eeb6fe2ef4336ba80100aa2698b2cd039ec708bc05e59a085955c4ce0eaf",
+      "raw_sha256": "1ff7eeb6fe2ef4336ba80100aa2698b2cd039ec708bc05e59a085955c4ce0eaf",
+      "replacements": 0,
+      "source": "ticket/TRACK3-ACTIVATION"
+    },
+    {
+      "bytes": 898,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/TRACK3-ACTIVATION/CONSUMER-SUPPORT/CITATION-FORMAT.md",
+      "public_sha256": "201c35c79d64cc14271c03684c8c4af210a00233549d26a7eec29f8f1db723fe",
+      "raw_sha256": "201c35c79d64cc14271c03684c8c4af210a00233549d26a7eec29f8f1db723fe",
+      "replacements": 0,
+      "source": "ticket/TRACK3-ACTIVATION"
+    },
+    {
+      "bytes": 86945,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/TRACK3-ACTIVATION/CONSUMER-SUPPORT/CONCEPT-CLASSIFICATION-INDEX.tsv",
+      "public_sha256": "535cc60dad4f564bdbe84375fc465711d8b25a310541108e560e6175fc5eb8d1",
+      "raw_sha256": "535cc60dad4f564bdbe84375fc465711d8b25a310541108e560e6175fc5eb8d1",
+      "replacements": 0,
+      "source": "ticket/TRACK3-ACTIVATION"
+    },
+    {
+      "bytes": 5927,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/TRACK3-ACTIVATION/CONSUMER-SUPPORT/CONFLICT-REGISTER.tsv",
+      "public_sha256": "53ef7223f686e77330a4ba3f72d2a498dad1379e2581367638b105d17938a356",
+      "raw_sha256": "53ef7223f686e77330a4ba3f72d2a498dad1379e2581367638b105d17938a356",
+      "replacements": 0,
+      "source": "ticket/TRACK3-ACTIVATION"
+    },
+    {
+      "bytes": 176,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/TRACK3-ACTIVATION/CONSUMER-SUPPORT/CONFLICT-SUMMARY.json",
+      "public_sha256": "ab7baf7f034fd5a80ba1df5d4b88096096aa7f0507aeb6197cd0b739232a2b85",
+      "raw_sha256": "ab7baf7f034fd5a80ba1df5d4b88096096aa7f0507aeb6197cd0b739232a2b85",
+      "replacements": 0,
+      "source": "ticket/TRACK3-ACTIVATION"
+    },
+    {
+      "bytes": 1053,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/TRACK3-ACTIVATION/CONSUMER-SUPPORT/LOSER-VOCABULARY.json",
+      "public_sha256": "d3d11f71fa971405d03b3ab8e22fd4ffec7c5a6825210fc728c827bf8b8db94b",
+      "raw_sha256": "d3d11f71fa971405d03b3ab8e22fd4ffec7c5a6825210fc728c827bf8b8db94b",
+      "replacements": 0,
+      "source": "ticket/TRACK3-ACTIVATION"
+    },
+    {
+      "bytes": 618,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/TRACK3-ACTIVATION/CONSUMER-SUPPORT/LOSER-VOCABULARY.txt",
+      "public_sha256": "115cde762c3fa35d40170de113843f7fba78074775ebf0ee46780c0a314c8d9e",
+      "raw_sha256": "115cde762c3fa35d40170de113843f7fba78074775ebf0ee46780c0a314c8d9e",
+      "replacements": 0,
+      "source": "ticket/TRACK3-ACTIVATION"
+    },
+    {
+      "bytes": 504,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/TRACK3-ACTIVATION/CONSUMER-SUPPORT/PACK-MANIFEST.json",
+      "public_sha256": "7e82a663d7a06ac83f9835818949586d636d8cf343c42e35117ebb6fafcd26c2",
+      "raw_sha256": "7e82a663d7a06ac83f9835818949586d636d8cf343c42e35117ebb6fafcd26c2",
+      "replacements": 0,
+      "source": "ticket/TRACK3-ACTIVATION"
+    },
+    {
+      "bytes": 1218,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/TRACK3-ACTIVATION/CONSUMER-SUPPORT/VALID-CITATION-EXAMPLES.json",
+      "public_sha256": "c02eff38347e652f1facbd778363408dfcf215dd6c27a3a5f7e141d833abf15b",
+      "raw_sha256": "c02eff38347e652f1facbd778363408dfcf215dd6c27a3a5f7e141d833abf15b",
+      "replacements": 0,
+      "source": "ticket/TRACK3-ACTIVATION"
+    },
+    {
+      "bytes": 2747,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/TRACK3-ACTIVATION/FALSE-NEGATIVE-BATCH2-MANIFEST.json",
+      "public_sha256": "bdc3731dc0204225bd8f3f70b91fd0790cce6b041d412f2a907d8e51071bb969",
+      "raw_sha256": "bdc3731dc0204225bd8f3f70b91fd0790cce6b041d412f2a907d8e51071bb969",
+      "replacements": 0,
+      "source": "ticket/TRACK3-ACTIVATION"
+    },
+    {
+      "bytes": 2232,
+      "derived": true,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/TRACK3-ACTIVATION/S3-TRACK3-CELL-RECONCILIATION.json",
+      "public_sha256": "175d64630c4e392dea5cb3a385658021f63186f95900c84c391a963fe73e00a9",
+      "raw_sha256": "5b61bd8addcc39c937d476280d488736317395877366298bea3a7713c5cf02f3",
+      "replacements": 1,
+      "source": "ticket/TRACK3-ACTIVATION"
+    },
+    {
+      "bytes": 656,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/TRACK3-ACTIVATION/S3-TRACK3-CELL-RECONCILIATION.md",
+      "public_sha256": "dfdfa9a0eb9a273f95bf1ddc5776925cfd01fea807364110309324abb524836c",
+      "raw_sha256": "dfdfa9a0eb9a273f95bf1ddc5776925cfd01fea807364110309324abb524836c",
+      "replacements": 0,
+      "source": "ticket/TRACK3-ACTIVATION"
+    },
+    {
+      "bytes": 4612,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/TRACK3-ACTIVATION/drift-five-numbers.json",
+      "public_sha256": "0706bc392151eb897f7db6eca25191b2c3c235a23af8e2b3201607e66b088dd9",
+      "raw_sha256": "0706bc392151eb897f7db6eca25191b2c3c235a23af8e2b3201607e66b088dd9",
+      "replacements": 0,
+      "source": "ticket/TRACK3-ACTIVATION"
+    },
+    {
+      "bytes": 1889,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/UNKNOWN-DISCLOSURE.md",
+      "public_sha256": "55aaa86d0cb351702b8103a1c756f1b0d2ca5327bd9d6505f0ccfa9df10e50de",
+      "raw_sha256": "55aaa86d0cb351702b8103a1c756f1b0d2ca5327bd9d6505f0ccfa9df10e50de",
+      "replacements": 0,
+      "source": "ticket_root"
+    },
+    {
+      "bytes": 1018,
+      "derived": true,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/evidence/acceptance/ACC-01.json",
+      "public_sha256": "22b015936bc0e731200b5538d870320610a0fcb96f837eda380be064a41541c2",
+      "raw_sha256": "ae18bdea73639e519e8fb48966f5581644111e0cf0b80e0b1911c4635267f36a",
+      "replacements": 2,
+      "source": "ticket/evidence"
+    },
+    {
+      "bytes": 1022,
+      "derived": true,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/evidence/acceptance/ACC-02.json",
+      "public_sha256": "4f0d8a27e352fc05250d0ea31b878647e595aa71df881e1b36709a967be2a24d",
+      "raw_sha256": "4e6c395936ef04e9b27ac6681b868d3c92081dd6dddc226cf3555b1476445461",
+      "replacements": 2,
+      "source": "ticket/evidence"
+    },
+    {
+      "bytes": 1039,
+      "derived": true,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/evidence/acceptance/ACC-03.json",
+      "public_sha256": "0a753c0b84f4196a5260c570b8ef4e3cba6909aa1ed74fd1e3ca236bf979b801",
+      "raw_sha256": "584306bbb5c140a88cf3165b002d64066ffd1fd002ed7623acc38f158aae08b6",
+      "replacements": 2,
+      "source": "ticket/evidence"
+    },
+    {
+      "bytes": 1029,
+      "derived": true,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/evidence/acceptance/ACC-04.json",
+      "public_sha256": "2e996114766ab2567bb3bdd4258ffaa9b22b849f22bdc2f8fe5e79c1aa9e3536",
+      "raw_sha256": "eb1321f328f0ad29f2ece53f4cbc6e6928c1876f61579c40e441181cf515c19f",
+      "replacements": 2,
+      "source": "ticket/evidence"
+    },
+    {
+      "bytes": 1030,
+      "derived": true,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/evidence/acceptance/ACC-05.json",
+      "public_sha256": "985681306a80f87f72a236583970a757e5f5f87e607e6cd736184a4f49e137a1",
+      "raw_sha256": "59532d3de44411a8c5aff0bf309e05540cb65226558d03ba01f88d79bf31ff69",
+      "replacements": 2,
+      "source": "ticket/evidence"
+    },
+    {
+      "bytes": 1028,
+      "derived": true,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/evidence/acceptance/ACC-06.json",
+      "public_sha256": "a7b39c59ceb63cb930dfd05b961a32d7871ac8c86996869d1690fa960d9a872c",
+      "raw_sha256": "6e20e505c8ca9c95f7eb71b89f594491450f0a0c414cd9fd3f8376b607c8e309",
+      "replacements": 2,
+      "source": "ticket/evidence"
+    },
+    {
+      "bytes": 1027,
+      "derived": true,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/evidence/acceptance/ACC-07.json",
+      "public_sha256": "fa26280fb7c04d2cb13b3e532487037c5bb2892c082fca16fa805af1bd653386",
+      "raw_sha256": "cb9a461c9b3504b7c956129259d904c714af40cf1edae70c4cd5ee8d3d58a73e",
+      "replacements": 2,
+      "source": "ticket/evidence"
+    },
+    {
+      "bytes": 1019,
+      "derived": true,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/evidence/acceptance/ACC-08.json",
+      "public_sha256": "e831c376222dd7b51a499077af705060907d6a29e7c63ae9434b031422732e47",
+      "raw_sha256": "867cefb879646af7f1a6f25baa79dd100972477bbddb8eeb40e07b2b1edbb6fb",
+      "replacements": 2,
+      "source": "ticket/evidence"
+    },
+    {
+      "bytes": 1031,
+      "derived": true,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/evidence/acceptance/ACC-09.json",
+      "public_sha256": "4e6801831fe3833579b1280763c94bab6ba7913fca17119acc7071e2d6b84b17",
+      "raw_sha256": "4da760ed4aab4d248174037e39174ca5fcab60d72f52278531193b4720707b22",
+      "replacements": 2,
+      "source": "ticket/evidence"
+    },
+    {
+      "bytes": 1028,
+      "derived": true,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/evidence/acceptance/ACC-10.json",
+      "public_sha256": "e902a8386fdb3e9ade89b5051e9abfb03ceaad781cdeafe501061a712dedd901",
+      "raw_sha256": "f086803b4b239b447f7f46b04e8a9fbc1b4241a12b571b9acc92175eaebe5e91",
+      "replacements": 2,
+      "source": "ticket/evidence"
+    },
+    {
+      "bytes": 1022,
+      "derived": true,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/evidence/acceptance/ACC-11.json",
+      "public_sha256": "9e204beca80a15a8bbc3722b99fee79fc4f235f455d98973fb7b1f8e7e4e1856",
+      "raw_sha256": "e145e8a1477e4eff1a69516f2727d342bf75eea2a1333f8cda21694249b941bc",
+      "replacements": 2,
+      "source": "ticket/evidence"
+    },
+    {
+      "bytes": 1025,
+      "derived": true,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/evidence/acceptance/ACC-12.json",
+      "public_sha256": "4af78065e9b32de449a54a709af29742bfb7d3cd34edd15042cf3b59b87ce329",
+      "raw_sha256": "f4682b856d51be59650c5e183993480087d79c6e5eed7c52fe55371f4de97226",
+      "replacements": 2,
+      "source": "ticket/evidence"
+    },
+    {
+      "bytes": 1030,
+      "derived": true,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/evidence/acceptance/ACC-13.json",
+      "public_sha256": "0cfcfde66a9179de68598f9af61e1529baa11e4fc9202ed8e97e5919fd51a7c1",
+      "raw_sha256": "4c05d3870abd2d7e94dea043c35ccddd38d1d9412454b4b554dbbfc446d38638",
+      "replacements": 2,
+      "source": "ticket/evidence"
+    },
+    {
+      "bytes": 1014,
+      "derived": true,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/evidence/acceptance/ACC-14.json",
+      "public_sha256": "167e921a8711c60953a7e063bea724a8c55795a2a84cd10276d5690db799d94b",
+      "raw_sha256": "c8138fba33c725993f312560e3b96c31c08f9c5f2163dba0f5e15ceeb321148b",
+      "replacements": 2,
+      "source": "ticket/evidence"
+    },
+    {
+      "bytes": 1034,
+      "derived": true,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/evidence/acceptance/ACC-15.json",
+      "public_sha256": "55416501e02023338a81f8691a3af265646ea4ecb026b90a9f9364a99137993c",
+      "raw_sha256": "65b8287669e869c31b8923f9215b5fc5ecb6e54f98ee7200b3f7cd4c57300d49",
+      "replacements": 2,
+      "source": "ticket/evidence"
+    },
+    {
+      "bytes": 1028,
+      "derived": true,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/evidence/acceptance/ACC-16.json",
+      "public_sha256": "f0f810f6ec94f905fc509d6bd7a72867870736740db146ca1e0097e753997d47",
+      "raw_sha256": "d8d7f48aa6b443dac2cb2b905a139a1cae337e980964f91aa044326f67ed6e8d",
+      "replacements": 2,
+      "source": "ticket/evidence"
+    },
+    {
+      "bytes": 1022,
+      "derived": true,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/evidence/acceptance/ACC-17.json",
+      "public_sha256": "eadfd57413bae6fa3e1496373541ee952ab17e4df54b10b011a7bac247a0b0b2",
+      "raw_sha256": "35ee72776b7bed221ca098efbf476a4792a99f4eca14b2a7713199298a92f4dc",
+      "replacements": 2,
+      "source": "ticket/evidence"
+    },
+    {
+      "bytes": 1022,
+      "derived": true,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/evidence/acceptance/ACC-18.json",
+      "public_sha256": "0d08551b1ceb65b673525a5c1c3afbbe999de35a20f3a34a9dd3687da01db0a8",
+      "raw_sha256": "f9adc724860c1a7514ee02863b825831c8343ff5aae490adecefe2763be3f317",
+      "replacements": 2,
+      "source": "ticket/evidence"
+    },
+    {
+      "bytes": 1027,
+      "derived": true,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/evidence/acceptance/ACC-19.json",
+      "public_sha256": "a1586c7732fc02e6e26e23b2fbc77b00ca59cc55aef912b2734de85edd60eaab",
+      "raw_sha256": "dee3ff187e85a122b5d1ed0599e0b1aea30b27d10b52143e3433df9b4eaf0c68",
+      "replacements": 2,
+      "source": "ticket/evidence"
+    },
+    {
+      "bytes": 1024,
+      "derived": true,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/evidence/acceptance/ACC-20.json",
+      "public_sha256": "34e1c305ddee6d9022ab84bc89fe27a6417694a334a568e5b53154a4f817c456",
+      "raw_sha256": "4c2c8bc9afa0f9d6ece959e40e51e0d2f4fbe56968c8decf49d948819097f621",
+      "replacements": 2,
+      "source": "ticket/evidence"
+    },
+    {
+      "bytes": 1029,
+      "derived": true,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/evidence/acceptance/ACC-21.json",
+      "public_sha256": "06073a3a974cf44abd3e03c2f1d8574943c4849f4fd7a179aa33ee394e5a2bac",
+      "raw_sha256": "d2e84b973d42e649840d15f01c172a7d9988b7fdb3dbb911dcc6898a4736f440",
+      "replacements": 2,
+      "source": "ticket/evidence"
+    },
+    {
+      "bytes": 1029,
+      "derived": true,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/evidence/acceptance/ACC-22.json",
+      "public_sha256": "354d252b94a210179861a51bf81d3d3e938f98cc0bca86f7f6262f5bd88c293b",
+      "raw_sha256": "259f835fa8da0a767f740d79d5871f6959d6b9da90510a422fa51d702b82f621",
+      "replacements": 2,
+      "source": "ticket/evidence"
+    },
+    {
+      "bytes": 1023,
+      "derived": true,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/evidence/acceptance/ACC-23.json",
+      "public_sha256": "d5a2617448d37343a3f172edb8941604e54d444f4af990f6ccc71a077f85bd96",
+      "raw_sha256": "ff0450d8de75908aa12932bc5c1f2a3ef8c9b835d43e563bbc63395fb454fae4",
+      "replacements": 2,
+      "source": "ticket/evidence"
+    },
+    {
+      "bytes": 1019,
+      "derived": true,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/evidence/acceptance/ACC-24.json",
+      "public_sha256": "2ce54b318b448144cc48f0bd2b32e54190134ebfc15c50e3024fafc7fd1e3704",
+      "raw_sha256": "d6b82135e89cc9e9320be67786632505e0c4790afa54db8aa92dde7f9c6b92cd",
+      "replacements": 2,
+      "source": "ticket/evidence"
+    },
+    {
+      "bytes": 1023,
+      "derived": true,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/evidence/acceptance/ACC-25.json",
+      "public_sha256": "9ffd8abaaad7756b2924b4ae32b5ea82a2540d116d55a05835e8257d95310b59",
+      "raw_sha256": "4ac0c00cc5466405eceab744a6339be6b3362f3f0f79b1484eb6753c0fb86ad8",
+      "replacements": 2,
+      "source": "ticket/evidence"
+    },
+    {
+      "bytes": 1028,
+      "derived": true,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/evidence/acceptance/ACC-26.json",
+      "public_sha256": "7741f6379829109c287ebcf31fb1bf9f410f22d2a4dcfe0d5677dc29dd39e7e7",
+      "raw_sha256": "9ab1ad716faa78385fbd288a6cbb2d1dd2700d6847f560a37fb0ea5346024c56",
+      "replacements": 2,
+      "source": "ticket/evidence"
+    },
+    {
+      "bytes": 1023,
+      "derived": true,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/evidence/acceptance/ACC-27.json",
+      "public_sha256": "7606481ad0b0cbd5a541e8f94f9e7c6d96e7baacc15cac1f3c4780875f3b8ae8",
+      "raw_sha256": "2352c45b925ce6a7983e07b07611875493c5fc64cf4ce084d44a8861338d98e3",
+      "replacements": 2,
+      "source": "ticket/evidence"
+    },
+    {
+      "bytes": 1030,
+      "derived": true,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/evidence/acceptance/ACC-28.json",
+      "public_sha256": "0fabbe0c8eb28f196c39fcdb83e0244877b52eb0067d0802f369ed2c99305fa7",
+      "raw_sha256": "059a49103c4a8da3afaf0013b85794c0acc22fb2d32794c54ed26f349af967ad",
+      "replacements": 2,
+      "source": "ticket/evidence"
+    },
+    {
+      "bytes": 1040,
+      "derived": true,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/evidence/acceptance/ACC-29.json",
+      "public_sha256": "f74324a073fb08ba803efda53d0a34de13b93626e8214671dd55e9c34a768cbe",
+      "raw_sha256": "1174c937a067a6da551da987346475bb8766fe54a7bc83747a6e1e12e7d68329",
+      "replacements": 2,
+      "source": "ticket/evidence"
+    },
+    {
+      "bytes": 1014,
+      "derived": true,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/evidence/acceptance/ACC-30.json",
+      "public_sha256": "6af08a71d46be4a0e2c9f429133e5379025219141233754cbd8f840baca026f6",
+      "raw_sha256": "0b82f2d7d115505036fa55edafb02b287ba0d7cb4468c570ebe936834aad8ca5",
+      "replacements": 2,
+      "source": "ticket/evidence"
+    },
+    {
+      "bytes": 1038,
+      "derived": true,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/evidence/acceptance/ACC-31.json",
+      "public_sha256": "6d713515c551164ac0bda5cb73c177e19fb17e130b834a593a1b6e1a8d04d9a3",
+      "raw_sha256": "f04d032d1e2f64da3ea2c1bab91bcceabd3eaf9e1849f6151c8666fc8339ee48",
+      "replacements": 2,
+      "source": "ticket/evidence"
+    },
+    {
+      "bytes": 1020,
+      "derived": true,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/evidence/acceptance/ACC-32.json",
+      "public_sha256": "1102070ae48b65e3d3ddaf152ec766f847381cd22cf944775fbbc87269443543",
+      "raw_sha256": "9e44770db962864464754a3346f73e8ea9164d4344e9c08dfeb10193bfc15201",
+      "replacements": 2,
+      "source": "ticket/evidence"
+    },
+    {
+      "bytes": 1029,
+      "derived": true,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/evidence/acceptance/ACC-33.json",
+      "public_sha256": "fb7cdfdcc85d1e9dfd64ffe64f2924e253b95c0b5cc6dbcc215cbd59e42dc829",
+      "raw_sha256": "0614956bbb731e0223a3e39405115ce5d096063a8c674099a613e5e91938bdb4",
+      "replacements": 2,
+      "source": "ticket/evidence"
+    },
+    {
+      "bytes": 1026,
+      "derived": true,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/evidence/acceptance/ACC-34.json",
+      "public_sha256": "23807b307caffbf56dd1834888095d12eefd9cf5af06e53900e1ea77059e9440",
+      "raw_sha256": "8ebbe2fce2efa8b6e85547077ca822c30e28cdaca623afa2fcbfa58352b44a65",
+      "replacements": 2,
+      "source": "ticket/evidence"
+    },
+    {
+      "bytes": 1035,
+      "derived": true,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/evidence/acceptance/ACC-35.json",
+      "public_sha256": "3c179c7974e86b0b2370026f466e7a0b789e178e9bb347a95a3f85de6e3a0929",
+      "raw_sha256": "c97e6481691bac41effcd587928a2c08de3fb3c9fa1df131b23a1918e39954d6",
+      "replacements": 2,
+      "source": "ticket/evidence"
+    },
+    {
+      "bytes": 1011,
+      "derived": true,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/evidence/acceptance/ACC-36.json",
+      "public_sha256": "6853ead509a8e135ae68a137bfe643093e9c1be52a052cc43658c737795a2883",
+      "raw_sha256": "c54141c6008423a31d99662c3927c1ad71fda5bc40f1d759bca2332ed0c806c7",
+      "replacements": 2,
+      "source": "ticket/evidence"
+    },
+    {
+      "bytes": 1037,
+      "derived": true,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/evidence/acceptance/ACC-37.json",
+      "public_sha256": "57f837de46bfbfe8164862bd92db3432f4d1f003b92371afd4302c7986682650",
+      "raw_sha256": "2a46cf5dc1aab619eff402f1c7722d33017322a76829e2d17a736ba97254e099",
+      "replacements": 2,
+      "source": "ticket/evidence"
+    },
+    {
+      "bytes": 1014,
+      "derived": true,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/evidence/acceptance/ACC-38.json",
+      "public_sha256": "345fe00793a09fa0bf238e9cc5bd95b89ee7dc010efc624b4bc51bcd3f48115a",
+      "raw_sha256": "aa7628f60150845f79ed07b9aa027d138c766037261b70123842dd9f9a15490c",
+      "replacements": 2,
+      "source": "ticket/evidence"
+    },
+    {
+      "bytes": 1019,
+      "derived": true,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/evidence/acceptance/ACC-39.json",
+      "public_sha256": "f7e2e6f1fcb0dc3546ebfc5b90de04d4015dcddd23b6a6d36b05cca5e10e6cbf",
+      "raw_sha256": "cb332cbc191f5ea4b71609d48ef06f207e17b32929391aee7649be11a271cd17",
+      "replacements": 2,
+      "source": "ticket/evidence"
+    },
+    {
+      "bytes": 1040,
+      "derived": true,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/evidence/acceptance/ACC-40.json",
+      "public_sha256": "5444fd6209ddf5d3267e450c8c735b1db2ca767d996020ff6cf3f9bcf4e02ba8",
+      "raw_sha256": "e2b777122bdb4c18f58e7f9ec85d9d7c865137dd66f200c913cee626dea445d7",
+      "replacements": 2,
+      "source": "ticket/evidence"
+    },
+    {
+      "bytes": 1033,
+      "derived": true,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/evidence/acceptance/ACC-41.json",
+      "public_sha256": "865bbfa3693aa5396088ce3f6f84ae3095dcf5819fe7f30a4e41e47f24a073cd",
+      "raw_sha256": "c222f9e1e62054222680c15c7a96c98365b46a89eee908b2b8e3bd799fd673f0",
+      "replacements": 2,
+      "source": "ticket/evidence"
+    },
+    {
+      "bytes": 1033,
+      "derived": true,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/evidence/acceptance/ACC-42.json",
+      "public_sha256": "9038cedd2376ea67ae3078912c1c2db77b1e5b4fd214940165c8df015704d91c",
+      "raw_sha256": "584e9e422b4fec86a218c18ecbf2671f68a236d02b802045beab450ab811659d",
+      "replacements": 2,
+      "source": "ticket/evidence"
+    },
+    {
+      "bytes": 0,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/evidence/acceptance/PYTEST-RAW.stderr.txt",
+      "public_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "replacements": 0,
+      "source": "ticket/evidence"
+    },
+    {
+      "bytes": 4393,
+      "derived": true,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/evidence/acceptance/PYTEST-RAW.stdout.txt",
+      "public_sha256": "5e62001a0c81ce02c351cca4f69b735e58f9048b4e345470d627e7c8b5e3bd95",
+      "raw_sha256": "129d736d33e576f061220eb318136ab318f41bfdfab5cc01b729e2b876ef7fb8",
+      "replacements": 2,
+      "source": "ticket/evidence"
+    },
+    {
+      "bytes": 667,
+      "derived": true,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/evidence/acceptance/SUMMARY.json",
+      "public_sha256": "08bd94d0c4a6206c0a47085d3c0b54816adb74a6ebbfc4c28781dbdefa3830ae",
+      "raw_sha256": "28af61c0ccf7de8c2256195358cc2066cfda658228c3e0e4665ba6ee7cc0785b",
+      "replacements": 2,
+      "source": "ticket/evidence"
+    },
+    {
+      "bytes": 1398,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/evidence/gbrain/CLAIM-SCHEMA.json",
+      "public_sha256": "2cfe2cdc3c4c0ed9dae7bcc594b7b1b10ddacc4a47794cb04c0d9cb20128c887",
+      "raw_sha256": "2cfe2cdc3c4c0ed9dae7bcc594b7b1b10ddacc4a47794cb04c0d9cb20128c887",
+      "replacements": 0,
+      "source": "ticket/evidence"
+    },
+    {
+      "bytes": 3395,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/evidence/gbrain/DELTA-REVALIDATION.json",
+      "public_sha256": "2be3d64b2f8d9283d50559e088fbb62bc79b9e158d56b84d83aaecc864d96f45",
+      "raw_sha256": "2be3d64b2f8d9283d50559e088fbb62bc79b9e158d56b84d83aaecc864d96f45",
+      "replacements": 0,
+      "source": "ticket/evidence"
+    },
+    {
+      "bytes": 3044,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/evidence/gbrain/INHERITANCE-VERDICT.json",
+      "public_sha256": "b392b2222ca622138756657615df93a818bcc9d71f73d27739c86f0c3d9df12e",
+      "raw_sha256": "b392b2222ca622138756657615df93a818bcc9d71f73d27739c86f0c3d9df12e",
+      "replacements": 0,
+      "source": "ticket/evidence"
+    },
+    {
+      "bytes": 2037,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/evidence/gbrain/NINE-RULES-MATRIX.tsv",
+      "public_sha256": "846d6df73d9df8b776060e4478656ce211f08ee74c9c101b11343d0a499ab08c",
+      "raw_sha256": "846d6df73d9df8b776060e4478656ce211f08ee74c9c101b11343d0a499ab08c",
+      "replacements": 0,
+      "source": "ticket/evidence"
+    },
+    {
+      "bytes": 2225,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/evidence/gbrain/RECONCILIATION-DEMO.json",
+      "public_sha256": "da032beb5ab0aee40a88d1c821ac4d905c871b118ec89780d0ffb7985a2d32cf",
+      "raw_sha256": "da032beb5ab0aee40a88d1c821ac4d905c871b118ec89780d0ffb7985a2d32cf",
+      "replacements": 0,
+      "source": "ticket/evidence"
+    },
+    {
+      "bytes": 1720,
+      "derived": true,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/evidence/gbrain/SOURCE-LOCATORS.json",
+      "public_sha256": "608d6de0fdd2c7b49c1e6e86415ce5144de090eb87b80fcb8fcae154ed40e1bd",
+      "raw_sha256": "936bdf8a9ed70dec3423bfaeb86d6bb51ca20f8d91477df7ea4dec7d36100e7f",
+      "replacements": 1,
+      "source": "ticket/evidence"
+    },
+    {
+      "bytes": 1505,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/evidence/gbrain/THIN-CAME-BOUNDARY.json",
+      "public_sha256": "14edd51b76d829e512077756685abdcad4f2e1859a8bdff06aa831ee578a4dd0",
+      "raw_sha256": "14edd51b76d829e512077756685abdcad4f2e1859a8bdff06aa831ee578a4dd0",
+      "replacements": 0,
+      "source": "ticket/evidence"
+    },
+    {
+      "bytes": 2993,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/evidence/implementation-receipt.json",
+      "public_sha256": "d22a2fff6fb25582c8a38e8bbb00b4cc07cf42cea07e7b3a94c27e1718c05ca8",
+      "raw_sha256": "d22a2fff6fb25582c8a38e8bbb00b4cc07cf42cea07e7b3a94c27e1718c05ca8",
+      "replacements": 0,
+      "source": "ticket/evidence"
+    },
+    {
+      "bytes": 12264,
+      "derived": true,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/evidence/input-pins.json",
+      "public_sha256": "1d37ea20e194a17d6046d330041227f23c579377cfe391a7cb37564b00764c5b",
+      "raw_sha256": "4820035d00d3aa814e99bf171aa174a0a3fdee92add4145bc6e0e7bb2f49bd2c",
+      "replacements": 3,
+      "source": "ticket/evidence"
+    },
+    {
+      "bytes": 12264,
+      "derived": true,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/evidence/read-only-inputs-before.json",
+      "public_sha256": "1d37ea20e194a17d6046d330041227f23c579377cfe391a7cb37564b00764c5b",
+      "raw_sha256": "4820035d00d3aa814e99bf171aa174a0a3fdee92add4145bc6e0e7bb2f49bd2c",
+      "replacements": 3,
+      "source": "ticket/evidence"
+    },
+    {
+      "bytes": 3645,
+      "derived": true,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/evidence/recheck-loop/RECHECK-SUMMARY.json",
+      "public_sha256": "5df7676ec834afbf36712eb0128af99f55e9e7f850b51e8d4806ad05740d35c2",
+      "raw_sha256": "fe589042ee04b6f62b70b98d6f12f08eeeb763cef9a92a8dd490fd4d898d98f2",
+      "replacements": 1,
+      "source": "ticket/evidence"
+    },
+    {
+      "bytes": 1643,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/evidence/recheck-loop/TRACK2-RECHECK-LOG.jsonl",
+      "public_sha256": "62fee702fba9be9eb3e0e2b9f8289aa2996586892321acce025e2e828749d494",
+      "raw_sha256": "62fee702fba9be9eb3e0e2b9f8289aa2996586892321acce025e2e828749d494",
+      "replacements": 0,
+      "source": "ticket/evidence"
+    },
+    {
+      "bytes": 4823,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/evidence/track3/blind-answer.json",
+      "public_sha256": "fee2b5843221cb62bea87ad5eda49818dfc98f5feb78cb874cd38c8fa0f474ce",
+      "raw_sha256": "fee2b5843221cb62bea87ad5eda49818dfc98f5feb78cb874cd38c8fa0f474ce",
+      "replacements": 0,
+      "source": "ticket/evidence"
+    },
+    {
+      "bytes": 4099,
+      "derived": true,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/evidence/track3/citation-gate.json",
+      "public_sha256": "433b75ceae0a6c46269734fa352868d3a29a9011fd861901634a3a6de06b5034",
+      "raw_sha256": "aa0fa8157a4439018e758792584b21772de00244f0c838c71eb068cad65ebee0",
+      "replacements": 2,
+      "source": "ticket/evidence"
+    },
+    {
+      "bytes": 297793,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/evidence/track3/conflict-round2.json",
+      "public_sha256": "1663e3ce1b618a442569d63bde55688973c97b74e0e6649299daffa81fb8e31f",
+      "raw_sha256": "1663e3ce1b618a442569d63bde55688973c97b74e0e6649299daffa81fb8e31f",
+      "replacements": 0,
+      "source": "ticket/evidence"
+    },
+    {
+      "bytes": 4612,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/evidence/track3/drift-five-numbers.json",
+      "public_sha256": "0706bc392151eb897f7db6eca25191b2c3c235a23af8e2b3201607e66b088dd9",
+      "raw_sha256": "0706bc392151eb897f7db6eca25191b2c3c235a23af8e2b3201607e66b088dd9",
+      "replacements": 0,
+      "source": "ticket/evidence"
+    },
+    {
+      "bytes": 88610,
+      "derived": true,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/evidence/track3/false-negative-batch2.json",
+      "public_sha256": "a1a74ac099d640173d7b75f36bd55d5d20458028fa042554b4c577c70851e85d",
+      "raw_sha256": "819b1c5bdec3d4c43a649697a25967308cab61e86d6451c8a2f141606849ef49",
+      "replacements": 1,
+      "source": "ticket/evidence"
+    },
+    {
+      "bytes": 3877,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/harness/00_input_pins.py",
+      "public_sha256": "0a98d5bdf3812e7e1dce5cca3fcdaaab41d9d389cf3654f0295adbdbd0402b1e",
+      "raw_sha256": "0a98d5bdf3812e7e1dce5cca3fcdaaab41d9d389cf3654f0295adbdbd0402b1e",
+      "replacements": 0,
+      "source": "ticket/harness"
+    },
+    {
+      "bytes": 9842,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/harness/01_write_ambp_tables.py",
+      "public_sha256": "1c7de515a01cc0df07fa676eee5eeaf6587714679ed76765b88edfe360cbff93",
+      "raw_sha256": "1c7de515a01cc0df07fa676eee5eeaf6587714679ed76765b88edfe360cbff93",
+      "replacements": 0,
+      "source": "ticket/harness"
+    },
+    {
+      "bytes": 3574,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/harness/02_acceptance_run.py",
+      "public_sha256": "9c918595255b95a6bbe3b8243b24f7ebb60056cf0f8ddee0c60b18c366461ecc",
+      "raw_sha256": "9c918595255b95a6bbe3b8243b24f7ebb60056cf0f8ddee0c60b18c366461ecc",
+      "replacements": 0,
+      "source": "ticket/harness"
+    },
+    {
+      "bytes": 11934,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/harness/03a_consumer_pack_blind.py",
+      "public_sha256": "c151e20f1a47b5f27d7ff524d13a411209284a34cc56da78be434e8647018caf",
+      "raw_sha256": "c151e20f1a47b5f27d7ff524d13a411209284a34cc56da78be434e8647018caf",
+      "replacements": 0,
+      "source": "ticket/harness"
+    },
+    {
+      "bytes": 20034,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/harness/03b_citation_drift_fn_conflict.py",
+      "public_sha256": "bae5cf92e6916c3987adbc2aa9c80c1a70b94c94c982ed0794d9c1db04205590",
+      "raw_sha256": "bae5cf92e6916c3987adbc2aa9c80c1a70b94c94c982ed0794d9c1db04205590",
+      "replacements": 0,
+      "source": "ticket/harness"
+    },
+    {
+      "bytes": 9622,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/harness/03c_s3_track3_cell_and_governance.py",
+      "public_sha256": "76759ac560c0c2f08781fabef221d0f5ccac2b7125e651e79722858d769e706b",
+      "raw_sha256": "76759ac560c0c2f08781fabef221d0f5ccac2b7125e651e79722858d769e706b",
+      "replacements": 0,
+      "source": "ticket/harness"
+    },
+    {
+      "bytes": 11230,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/harness/03d_gbrain_evidence.py",
+      "public_sha256": "2cc1726055174ae47e26b354247d494204a4d4015aa1474188cf9cdf40656d69",
+      "raw_sha256": "2cc1726055174ae47e26b354247d494204a4d4015aa1474188cf9cdf40656d69",
+      "replacements": 0,
+      "source": "ticket/harness"
+    },
+    {
+      "bytes": 33888,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/harness/04_measurement_gates.py",
+      "public_sha256": "ca5e9b1418f0b4044dc4d1838af5edf937c0b59d64c46da55a15ecf5a42507c9",
+      "raw_sha256": "ca5e9b1418f0b4044dc4d1838af5edf937c0b59d64c46da55a15ecf5a42507c9",
+      "replacements": 0,
+      "source": "ticket/harness"
+    },
+    {
+      "bytes": 4696,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/harness/05_recheck_loop.py",
+      "public_sha256": "08134c63400a0a2b13a515b91f67e2915076984550b35e5bef92c92e7fb2de5a",
+      "raw_sha256": "08134c63400a0a2b13a515b91f67e2915076984550b35e5bef92c92e7fb2de5a",
+      "replacements": 0,
+      "source": "ticket/harness"
+    },
+    {
+      "bytes": 48125,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/harness/06_finalize_reports.py",
+      "public_sha256": "61f4eff01e930b7a8813d280fcdd3676d703e8d7b3a7d4cff1bb5bca49c1df08",
+      "raw_sha256": "61f4eff01e930b7a8813d280fcdd3676d703e8d7b3a7d4cff1bb5bca49c1df08",
+      "replacements": 0,
+      "source": "ticket/harness"
+    },
+    {
+      "bytes": 7900,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/harness/07_seal_and_readback.py",
+      "public_sha256": "d56ea7399d5c169316541cd8f4bed6eb6a120351ec509ca6f0f4cc603057ea06",
+      "raw_sha256": "d56ea7399d5c169316541cd8f4bed6eb6a120351ec509ca6f0f4cc603057ea06",
+      "replacements": 0,
+      "source": "ticket/harness"
+    },
+    {
+      "bytes": 15530,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/harness/08_shared_receipt_append.py",
+      "public_sha256": "d139c7e53af182d174f9780c827eb94faab7dd92705f8bfb5363dc84b33266e1",
+      "raw_sha256": "d139c7e53af182d174f9780c827eb94faab7dd92705f8bfb5363dc84b33266e1",
+      "replacements": 0,
+      "source": "ticket/harness"
+    },
+    {
+      "bytes": 7209,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/harness/09_final_audit.py",
+      "public_sha256": "7d394dbbd5faf3758c99b7a7b24bc9bfff1d99489ad21414b4c37c518148dc08",
+      "raw_sha256": "7d394dbbd5faf3758c99b7a7b24bc9bfff1d99489ad21414b4c37c518148dc08",
+      "replacements": 0,
+      "source": "ticket/harness"
+    },
+    {
+      "bytes": 2833,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/harness/lib.py",
+      "public_sha256": "83dee114f4639ccd1007f773ffea72a25340131c5fdddd3eb5dd14ffb8bb6041",
+      "raw_sha256": "83dee114f4639ccd1007f773ffea72a25340131c5fdddd3eb5dd14ffb8bb6041",
+      "replacements": 0,
+      "source": "ticket/harness"
+    },
+    {
+      "bytes": 107,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/seal/ARCHIVE.sha256",
+      "public_sha256": "71d7aacf0a61ec4cbe91c8b1cb6c4ffca1b9f297937f46187742cf2faa7fca6a",
+      "raw_sha256": "71d7aacf0a61ec4cbe91c8b1cb6c4ffca1b9f297937f46187742cf2faa7fca6a",
+      "replacements": 0,
+      "source": "ticket/seal_meta"
+    },
+    {
+      "bytes": 31664,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/seal/CONTENT-MANIFEST.json",
+      "public_sha256": "8fe370a866f79597dec8b194e3f75797e14b5f2689f21af25310c331e210c6c5",
+      "raw_sha256": "8fe370a866f79597dec8b194e3f75797e14b5f2689f21af25310c331e210c6c5",
+      "replacements": 0,
+      "source": "ticket/seal_meta"
+    },
+    {
+      "bytes": 1914,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/seal/POST-SEAL-NARRATIVE-MANIFEST.json",
+      "public_sha256": "23c63b841a5f17fc399bf837d7b3c16e774d90066f87e7435cfd269d6ce0abce",
+      "raw_sha256": "23c63b841a5f17fc399bf837d7b3c16e774d90066f87e7435cfd269d6ce0abce",
+      "replacements": 0,
+      "source": "ticket/seal_meta"
+    },
+    {
+      "bytes": 1346,
+      "derived": true,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/seal/POST-SEAL-SHARED-APPEND.json",
+      "public_sha256": "0a862c77eb15e9c6c1a9b85139eae39808d8e52f3ac02403d91ccfbfbe91ad25",
+      "raw_sha256": "40d5302019aa8d58722ced6816044bf0b1b768c4ae3c1de7550cb254722eeb5d",
+      "replacements": 1,
+      "source": "ticket/seal_meta"
+    },
+    {
+      "bytes": 310,
+      "derived": true,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/seal/READBACK.json",
+      "public_sha256": "9f87124072e4c1c57be9756232451adb5f87fecae8bcf5d4a89cdf977f46e802",
+      "raw_sha256": "8207f40a28cc84d51cc34790fb00014a61600f9d874fc23f0b7f7fa0db4bf84e",
+      "replacements": 1,
+      "source": "ticket/seal_meta"
+    },
+    {
+      "bytes": 851,
+      "derived": true,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/seal/RESTORE-DRILL.json",
+      "public_sha256": "26b94dd469169bc76d135bff3db854433563ab03b622c3694632cf1b2b251ace",
+      "raw_sha256": "ee6e1c307e0e819900dc0ddb360e437db95a1105dbfb0fd53ed3e1345365ce2d",
+      "replacements": 3,
+      "source": "ticket/seal_meta"
+    },
+    {
+      "bytes": 719,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/seal/SEAL-RECEIPT.json",
+      "public_sha256": "efd5728a33e93709474fd7e3c5f3a387691d52519dae6745701fc53dd40b505b",
+      "raw_sha256": "efd5728a33e93709474fd7e3c5f3a387691d52519dae6745701fc53dd40b505b",
+      "replacements": 0,
+      "source": "ticket/seal_meta"
+    },
+    {
+      "bytes": 991,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/seal/SEAL-SCOPE.json",
+      "public_sha256": "aa16429b4119ebbb7f314cd9e942d9ad59637da7af96b5f94c950d147817c4e1",
+      "raw_sha256": "aa16429b4119ebbb7f314cd9e942d9ad59637da7af96b5f94c950d147817c4e1",
+      "replacements": 0,
+      "source": "ticket/seal_meta"
+    },
+    {
+      "bytes": 538,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/seal/SEAL-SUMMARY.md",
+      "public_sha256": "a43e990f2d7e77dba4758e4fd04a4c27449d46a87cbc5a7e2923de99fdabda28",
+      "raw_sha256": "a43e990f2d7e77dba4758e4fd04a4c27449d46a87cbc5a7e2923de99fdabda28",
+      "replacements": 0,
+      "source": "ticket/seal_meta"
+    },
+    {
+      "bytes": 2349,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/second-seat/CANDIDATE-VERDICT.json",
+      "public_sha256": "8c9eb041ac42e8d2926e03420686448d9f301ced47691ba00c6eb3c4bf69e8cb",
+      "raw_sha256": "8c9eb041ac42e8d2926e03420686448d9f301ced47691ba00c6eb3c4bf69e8cb",
+      "replacements": 0,
+      "source": "ticket/second-seat"
+    },
+    {
+      "bytes": 5854,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/second-seat/REVIEW-BRIEF.md",
+      "public_sha256": "f235a5393d287de5bc6883e45c0151e3c889c6c7d55dfb5482790c83d7f0613e",
+      "raw_sha256": "f235a5393d287de5bc6883e45c0151e3c889c6c7d55dfb5482790c83d7f0613e",
+      "replacements": 0,
+      "source": "ticket/second-seat"
+    },
+    {
+      "bytes": 2237,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/second-seat/round-1/CANDIDATE-VERDICT-B.json",
+      "public_sha256": "bd4546877c2bca7b36b84d30d059d3e527e3dcad6ec37a0b116667a68e74e432",
+      "raw_sha256": "bd4546877c2bca7b36b84d30d059d3e527e3dcad6ec37a0b116667a68e74e432",
+      "replacements": 0,
+      "source": "ticket/second-seat"
+    },
+    {
+      "bytes": 20777,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/second-seat/round-1/VERDICT-A.json",
+      "public_sha256": "fb39e453f3ce8618d7f81dd166c21af0b57610ca291b3f4a6bc858c7e690af46",
+      "raw_sha256": "fb39e453f3ce8618d7f81dd166c21af0b57610ca291b3f4a6bc858c7e690af46",
+      "replacements": 0,
+      "source": "ticket/second-seat"
+    },
+    {
+      "bytes": 21087,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/second-seat/round-1/VERDICT-A.md",
+      "public_sha256": "a205487872c50f48ded025c6bfae23278c9c89a2c89336604077f585f8ddac8e",
+      "raw_sha256": "a205487872c50f48ded025c6bfae23278c9c89a2c89336604077f585f8ddac8e",
+      "replacements": 0,
+      "source": "ticket/second-seat"
+    },
+    {
+      "bytes": 30108,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/second-seat/round-1/VERDICT-B.json",
+      "public_sha256": "a40e240d56b24b46a854acf61c0b2dac1a8aad38085c7c2b22f300aa4284d8f2",
+      "raw_sha256": "a40e240d56b24b46a854acf61c0b2dac1a8aad38085c7c2b22f300aa4284d8f2",
+      "replacements": 0,
+      "source": "ticket/second-seat"
+    },
+    {
+      "bytes": 9957,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/second-seat/round-1/VERDICT-B.md",
+      "public_sha256": "14b96282392f910b9529a64c72f520d58cb292a43a2262a62162af754b270f82",
+      "raw_sha256": "14b96282392f910b9529a64c72f520d58cb292a43a2262a62162af754b270f82",
+      "replacements": 0,
+      "source": "ticket/second-seat"
+    },
+    {
+      "bytes": 18930,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/second-seat/round-2/VERDICT-A.json",
+      "public_sha256": "cef1d89df13f3d7491cdf9d40c0524bbbb42086d0bf8376f9611f03575f94c19",
+      "raw_sha256": "cef1d89df13f3d7491cdf9d40c0524bbbb42086d0bf8376f9611f03575f94c19",
+      "replacements": 0,
+      "source": "ticket/second-seat"
+    },
+    {
+      "bytes": 17746,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/second-seat/round-2/VERDICT-A.md",
+      "public_sha256": "cccea5d7dd5d25ee2d4866ef6450f72fb78854c1e5c48694212264637d0baadb",
+      "raw_sha256": "cccea5d7dd5d25ee2d4866ef6450f72fb78854c1e5c48694212264637d0baadb",
+      "replacements": 0,
+      "source": "ticket/second-seat"
+    },
+    {
+      "bytes": 18344,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/second-seat/round-2/VERDICT-B.json",
+      "public_sha256": "f9cb57055b7e5d64956f2b889f828ea639d871ebafc375af71b8bff52eb13850",
+      "raw_sha256": "f9cb57055b7e5d64956f2b889f828ea639d871ebafc375af71b8bff52eb13850",
+      "replacements": 0,
+      "source": "ticket/second-seat"
+    },
+    {
+      "bytes": 8488,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/second-seat/round-2/VERDICT-B.md",
+      "public_sha256": "7b57b0936e20501c2140965104695a21d4718ac2cc0c952ab7e4d55962e6dcda",
+      "raw_sha256": "7b57b0936e20501c2140965104695a21d4718ac2cc0c952ab7e4d55962e6dcda",
+      "replacements": 0,
+      "source": "ticket/second-seat"
+    },
+    {
+      "bytes": 12867,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/second-seat/round-3/VERDICT-A.json",
+      "public_sha256": "f21e03bc85a1fd162bfdf4cac64c034223e3295010b1903115c549a7a8098593",
+      "raw_sha256": "f21e03bc85a1fd162bfdf4cac64c034223e3295010b1903115c549a7a8098593",
+      "replacements": 0,
+      "source": "ticket/second-seat"
+    },
+    {
+      "bytes": 12322,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/second-seat/round-3/VERDICT-A.md",
+      "public_sha256": "2cedc67e67fa85948a207dd3dbadf6d85f6ace86bdd52ec37d83115999a53ed4",
+      "raw_sha256": "2cedc67e67fa85948a207dd3dbadf6d85f6ace86bdd52ec37d83115999a53ed4",
+      "replacements": 0,
+      "source": "ticket/second-seat"
+    },
+    {
+      "bytes": 12160,
+      "derived": true,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/second-seat/round-3/VERDICT-B.json",
+      "public_sha256": "7734f03c6e9e6f6fec8a3fca4d8d0c2a239254a90a22be45de005b8378682ec0",
+      "raw_sha256": "b778faf83973753c5a9079c8bc7e9d172b1238465f8d3382da5fe6a141625ddf",
+      "replacements": 2,
+      "source": "ticket/second-seat"
+    },
+    {
+      "bytes": 5667,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/second-seat/round-3/VERDICT-B.md",
+      "public_sha256": "8923a431398c72aa55e5e59c514dfcc327411bcd2fc0385c9328295202267c05",
+      "raw_sha256": "8923a431398c72aa55e5e59c514dfcc327411bcd2fc0385c9328295202267c05",
+      "replacements": 0,
+      "source": "ticket/second-seat"
+    },
+    {
+      "bytes": 176,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/tests/conftest.py",
+      "public_sha256": "5772f7d840bfd96ffd4f6b2518e31c16c3d22c719dbc99895c21694e4212418e",
+      "raw_sha256": "5772f7d840bfd96ffd4f6b2518e31c16c3d22c719dbc99895c21694e4212418e",
+      "replacements": 0,
+      "source": "ticket/tests"
+    },
+    {
+      "bytes": 30969,
+      "derived": false,
+      "path": "construction/TRACK1-GENIE-MAKER-BUILD-2026-12-29/tests/test_full_acceptance.py",
+      "public_sha256": "b507278b634db26ff809f977bf2de1ac431fd6c7026bdf21b4e17bac761d2b35",
+      "raw_sha256": "b507278b634db26ff809f977bf2de1ac431fd6c7026bdf21b4e17bac761d2b35",
+      "replacements": 0,
+      "source": "ticket/tests"
+    }
+  ],
+  "host_authenticity_verified": false,
+  "note": "Public manifest covers sanitized export files; historical receipt/seal raw hashes are provenance only.",
+  "owner_acceptance": "OWNER_ACCEPTED",
+  "repo": "shw097-team/SWNF-GENIE",
+  "repo_url": "https://github.com/shw097-team/SWNF-GENIE",
+  "sanitization_replacements": 113,
+  "schema": "TRACK1_PUBLIC_EXPORT_MANIFEST_V1",
+  "ticket_id": "TRACK1-GENIE-MAKER-BUILD-2026-12-29",
+  "total_public_bytes": 1563665
+}

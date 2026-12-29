@@ -1,0 +1,58 @@
+{
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "files": [
+    {
+      "bytes": 7566,
+      "path": "HANDOFF.md",
+      "sha256": "ce48a89049db6807da62b34f407d68062f63080c37f3c785f661f27160b2100a"
+    },
+    {
+      "bytes": 5462,
+      "path": "ACCEPTANCE-CARD.md",
+      "sha256": "e798cf04f04887ccfa66dd09211af6870f8aa8588815a90b7f03bdc388a3c409"
+    },
+    {
+      "bytes": 6025,
+      "path": "FINAL-REPORT.md",
+      "sha256": "0bba9751f030d003bece84a8c4333d1ff0eb2003aa14fe4bf897781e014dbd07"
+    },
+    {
+      "bytes": 405,
+      "path": "CLOSEOUT.md",
+      "sha256": "3a32b6dde248adffe13563a0621ba44a1c99b7768eac4bb2b734865428ec4249"
+    },
+    {
+      "bytes": 7046,
+      "path": "SCOPE-RECONCILIATION.md",
+      "sha256": "744717fc7e1d08d2dfa40fc47292e2ef8b7f1ec567f05952cbdfd69b55c02517"
+    },
+    {
+      "bytes": 2500,
+      "path": "REPAIR-QUEUE.tsv",
+      "sha256": "cb717d721a8d3aafa8ab4285aac4877fcd6374c6a77591ad420a3995ec932a5d"
+    },
+    {
+      "bytes": 1889,
+      "path": "UNKNOWN-DISCLOSURE.md",
+      "sha256": "55aaa86d0cb351702b8103a1c756f1b0d2ca5327bd9d6505f0ccfa9df10e50de"
+    },
+    {
+      "bytes": 10782,
+      "path": "RESIDUAL-LEDGER.json",
+      "sha256": "b9c286a2976e25f45f380b0e8274e195bddf0008a27a649f48a4a0174f09219e"
+    },
+    {
+      "bytes": 678,
+      "path": "COST-LEDGER.json",
+      "sha256": "9b97a3be06edcc141c22fe65d463a107f76fb167b4ad24e2e4e48919ae1979b3"
+    },
+    {
+      "bytes": 2526,
+      "path": "EXIT-GATE.json",
+      "sha256": "d95fd3eac8e5269fb9f0bc964c030666b29383e488b9c1ff714624c2d299afe6"
+    }
+  ],
+  "note": "post-seal narrative docs only; sealed archive+manifest bytes untouched; refreshed after Owner acceptance sync before public export",
+  "schema": "TRACK1-POST-SEAL-NARRATIVE-MANIFEST/1",
+  "seal_digest": "sha256:2670f7c8ad6b012abf57a4539f2fcf4f3d6357d2cc379d87d6f21aacf46d6e12"
+}

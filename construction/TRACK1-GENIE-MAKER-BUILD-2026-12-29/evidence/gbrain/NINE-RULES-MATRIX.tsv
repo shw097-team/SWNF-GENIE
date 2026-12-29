@@ -1,0 +1,10 @@
+rule_id	swndf_rule	came_enforcement	selfcheck_ok
+SWNDF-R1	Context＝derived projection；Memory＝durable state：主房脈絡是組裝視圖不是真相。	GBrainStore.project_as_view() 唯讀；durable claims 不被 projection 改寫	True
+SWNDF-R2	Checkpoint→Dehydrate→Rehydrate→Revalidate：保留來源指標、只壓衍生敘事、回來先 revalidate、永不還原舊對話當 canonical。	checkpoint()/rehydrate() 標 canonical=false 並強制 revalidate	True
+SWNDF-R3	Current-state/supersession：原子取代鏈、舊定案不復活、禁 silent last-write-wins、同 epoch 雙 ACTIVE 明示衝突不偷選。	supersede() 保留舊帳；as_of() 隱藏 superseded；detect_conflicts() 回報同 epoch 雙 ACTIVE	True
+SWNDF-R4	Semantic Interest/AOI＋token_budget：只撈任務相關局部視圖、預過濾後水合、不收全世界。	query_budget() 依 token_budget 截取且 world_not_injected=true	True
+SWNDF-R5	LLM Wiki 編譯層＋RAG 檢索層分工：WIKI 是編譯後長期知識（非真相），檢索只管當下拿什麼。	wiki_projection() 標 compiled=true/truth=false；query 走 claims	True
+SWNDF-R6	檢索複雜度階梯 R0–R9＋升級量測閘：Exact→ripgrep→FTS5/BM25 先行；向量／圖／GraphRAG 未過量測不啟用。	retrieval_ladder() 預設只啟 EXACT/FTS5_BM25，VECTOR/GRAPH 需 gate	True
+SWNDF-R7	Candidate writeback＋owner admission＋雙寫禁令：未驗收不入共享記憶；外部記憶輪子只回候選／投影，不得同為真相寫入者。	write_claim() 無 accepted ERC 拒寫；write_from_external_wheel() 永久拒絕	True
+SWNDF-R8	Steward 維護面分離：維護是 JIT 角色、無 canonical authority、提議者不得自驗破壞性變更、升降留收據。	steward_propose() 無 canonical authority；steward_self_verify() 拒絕	True
+SWNDF-R9	SourceRoot 最小握手：原文留原地，只存索引／指紋／游標，查找走封存不走脈絡。	source_root_handshake() 回 original_stays_in_place=true/canonical_text_moved=false	True

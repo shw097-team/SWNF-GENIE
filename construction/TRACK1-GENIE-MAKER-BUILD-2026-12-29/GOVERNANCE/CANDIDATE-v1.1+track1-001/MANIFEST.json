@@ -1,0 +1,13 @@
+{
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "files": [
+    "ACTIVATION-RECORD.json",
+    "CANDIDATE.json",
+    "DIFF.md",
+    "FLYWHEEL-EVENT.json",
+    "PROPOSAL.md",
+    "ROLLBACK.md",
+    "SECOND-SEAT-REVIEW.json"
+  ],
+  "subject_digest": "sha256:1c52247d88910d8e36eebc9eea0cac2e76d8aabe2362e3038293e93eb63d1c4f"
+}

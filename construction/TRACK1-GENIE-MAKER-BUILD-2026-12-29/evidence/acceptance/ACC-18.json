@@ -1,0 +1,31 @@
+{
+  "case_id": "ACC-18",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "command": [
+    "<PYTHON>",
+    "-B",
+    "-m",
+    "pytest",
+    "-v",
+    "-o",
+    "addopts=",
+    "-p",
+    "no:cacheprovider",
+    "tests/test_full_acceptance.py"
+  ],
+  "created_at_utc": "2026-12-29T02:28:09Z",
+  "cwd": "<TICKET_ROOT>",
+  "exit_code": 0,
+  "observed_outcome": {
+    "ok": true,
+    "outcome": "PASSED",
+    "test_nodeid": "tests/test_full_acceptance.py::test_acc_18_lafe_seat_roles_read_only_enforced"
+  },
+  "raw_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "raw_stdout_sha256": "129d736d33e576f061220eb318136ab318f41bfdfab5cc01b729e2b876ef7fb8",
+  "receipt_digest": "sha256:fc67776fbeba83743395c441b133b3f12cd40d5851d3d8da55a9d2383a8a57a0",
+  "schema": "GENIEFULL-EXECUTED-RECEIPT/1",
+  "subject_digest": "sha256:140655d71b86c9a1a05cbe7e98185f5095cd72c39e9a1f79f5902366de80d332",
+  "verifier": "track1-harness/02_acceptance_run",
+  "verifier_verdict": "PASS"
+}

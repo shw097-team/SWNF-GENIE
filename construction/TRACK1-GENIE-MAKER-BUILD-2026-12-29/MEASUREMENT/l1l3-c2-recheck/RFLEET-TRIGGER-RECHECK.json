@@ -1,0 +1,17 @@
+{
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "current_p1_clean_claim": true,
+  "current_p1_closeout_report": "<AES_WORKSPACE>\\construction\\AES-P1-UPGRADE-2026-12-28-01\\CLOSEOUT-REPORT.md",
+  "current_p1_closeout_sha256": "53ac395ec02d830a8a8ee08305d6330a1d079f55a17f0c35e19d57a23a2426dc",
+  "current_status_p1_baseline_tag": "v1.1.2-p1-20261228-converged",
+  "current_status_p2_revision": "2026.12.29-p2-upgrade",
+  "p2_state": "IN_PROGRESS (AES-P2-UPGRADE-2026-12-29-01 HANDOFF says IN_PROGRESS)",
+  "prior_t09_last_overall_state": "HOLD_PARTIAL_CONVERGENCE_DELIVERY",
+  "prior_t09_p1_clean_delta_basis_confirmed": false,
+  "r_fleet_01_trigger_now_met": true,
+  "r_fleet_02_to_06_status": "UNCHANGED_OPEN (M-level residuals, not self-accepted)",
+  "repair_queue_action": "L1-L3 owner: after P2 settles, re-run delta against current AES subject, then execute T08 residual-append with pinned signer + independent acceptor; do not self-accept.",
+  "schema": "TRACK1-RFLEET-TRIGGER-RECHECK/1",
+  "t08_append_executed": false,
+  "t08_append_not_executed_reason": "would write AES ledger outside Track1 write boundary; hand off to L1-L3/AES residual owner with independent acceptor"
+}

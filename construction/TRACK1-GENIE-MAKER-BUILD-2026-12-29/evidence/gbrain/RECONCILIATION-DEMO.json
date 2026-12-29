@@ -1,0 +1,70 @@
+{
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "concepts_source": "baseline-v1.1 CAME concepts (read-only)",
+  "consistent_demo": {
+    "authority_self_resolved": false,
+    "auto_merged": false,
+    "claim_ceiling": "TEST_ENV_ONLY",
+    "claims": 1,
+    "concepts": 1,
+    "conflicts": [],
+    "conflicts_count": 0,
+    "definition_mismatch": [],
+    "definition_mismatch_count": 0,
+    "digest": "sha256:f3e2aaf6a87ea94eb171eeb97d7fef99e7b1ee53c9118b9d01c577ee8af245ef",
+    "engine_model_version": "CAME-GBRAIN/1.0",
+    "matched": [
+      {
+        "claim_id": "CL-RECON-CONSISTENT",
+        "concept_id": "C11-077e849f0206"
+      }
+    ],
+    "matched_count": 1,
+    "missing_concept_binding": [],
+    "missing_concept_binding_count": 0,
+    "requires_independent_adjudication": false,
+    "schema": "GBRAIN-INTERNAL-MODEL-RECONCILIATION/1",
+    "status": "CONSISTENT",
+    "unreferenced_concepts_count": 0
+  },
+  "divergent_demo": {
+    "authority_self_resolved": false,
+    "auto_merged": false,
+    "claim_ceiling": "TEST_ENV_ONLY",
+    "claims": 2,
+    "concepts": 3,
+    "conflicts": [
+      {
+        "claim_a": "CL-RECON-1",
+        "claim_b": "CL-RECON-2",
+        "generation": 1,
+        "resolution": "EXPLICIT_CONFLICT_NOT_AUTO_PICKED",
+        "scope": "GBRAIN/CAME"
+      }
+    ],
+    "conflicts_count": 1,
+    "definition_mismatch": [],
+    "definition_mismatch_count": 0,
+    "digest": "sha256:b15d5bd79b039d11810e4e4dc0fb7f11e0aa6dc740cc591c233c4c994f349985",
+    "engine_model_version": "CAME-GBRAIN/1.0",
+    "matched": [
+      {
+        "claim_id": "CL-RECON-1",
+        "concept_id": "C11-077e849f0206"
+      },
+      {
+        "claim_id": "CL-RECON-2",
+        "concept_id": "C11-0d00e5ac1bd7"
+      }
+    ],
+    "matched_count": 2,
+    "missing_concept_binding": [],
+    "missing_concept_binding_count": 0,
+    "requires_independent_adjudication": true,
+    "schema": "GBRAIN-INTERNAL-MODEL-RECONCILIATION/1",
+    "status": "DIVERGENT",
+    "unreferenced_concepts_count": 1
+  },
+  "note": "no silent merge; no self-resolved authority; divergence requires independent adjudication",
+  "schema": "TRACK1-GBRAIN-RECONCILIATION-DEMO/1"
+}

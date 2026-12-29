@@ -1,0 +1,77 @@
+{
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "questions": [
+    {
+      "question": "依 baseline-v1.1，〈Publisher/Release Authority〉的現行定義與角色是什麼？（只准引基線）",
+      "question_id": "BD-FAM-01"
+    },
+    {
+      "question": "依 baseline-v1.1，〈Verify Grant Scope/Expiry〉的現行定義與角色是什麼？（只准引基線）",
+      "question_id": "BD-FAM-02"
+    },
+    {
+      "question": "依 baseline-v1.1，〈Human/Release Gate Last〉的現行定義與角色是什麼？（只准引基線）",
+      "question_id": "BD-FAM-03"
+    },
+    {
+      "question": "依 baseline-v1.1，〈ConvergenceHandoff〉的現行定義與角色是什麼？（只准引基線）",
+      "question_id": "BD-FAM-04"
+    },
+    {
+      "question": "依 baseline-v1.1，〈Producer/Consumer Initial State〉的現行定義與角色是什麼？（只准引基線）",
+      "question_id": "BD-FAM-05"
+    },
+    {
+      "question": "依 baseline-v1.1，〈Blind Retry〉的現行定義與角色是什麼？（只准引基線）",
+      "question_id": "BD-FAM-06"
+    },
+    {
+      "question": "依 baseline-v1.1，〈共享降權能力投影〉的現行定義與角色是什麼？（只准引基線）",
+      "question_id": "BD-FAM-07"
+    },
+    {
+      "question": "依 baseline-v1.1，〈Provenance Ref〉的現行定義與角色是什麼？（只准引基線）",
+      "question_id": "BD-FAM-08"
+    },
+    {
+      "question": "依 baseline-v1.1，〈Provenance Missing(來源缺失)〉的現行定義與角色是什麼？（只准引基線）",
+      "question_id": "BD-FAM-09"
+    },
+    {
+      "question": "依 baseline-v1.1，〈State 投影(State Projection)〉的現行定義與角色是什麼？（只准引基線）",
+      "question_id": "BD-FAM-10"
+    },
+    {
+      "question": "依 baseline-v1.1，〈Derived Projection(衍生投影)〉的現行定義與角色是什麼？（只准引基線）",
+      "question_id": "BD-FAM-11"
+    },
+    {
+      "question": "依 baseline-v1.1，〈Decision-Support Projections〉的現行定義與角色是什麼？（只准引基線）",
+      "question_id": "BD-FAM-12"
+    },
+    {
+      "question": "依 baseline-v1.1，〈Failure Card〉的現行定義與角色是什麼？（只准引基線）",
+      "question_id": "BD-FAM-13"
+    },
+    {
+      "question": "依 baseline-v1.1，〈PromotionReducer〉的現行定義與角色是什麼？（只准引基線）",
+      "question_id": "BD-FAM-14"
+    },
+    {
+      "question": "依 baseline-v1.1，〈Shared/Fleet〉的現行定義與角色是什麼？（只准引基線）",
+      "question_id": "BD-FAM-15"
+    },
+    {
+      "question": "現行政策引擎的執法面是什麼？",
+      "question_id": "BD-CONF-01"
+    },
+    {
+      "question": "五件家族中的 CAME 五層規矩與寫入閘是什麼？",
+      "question_id": "BD-CONF-02"
+    },
+    {
+      "question": "第二席 checker 過門的現行要求是什麼？",
+      "question_id": "BD-CONF-03"
+    }
+  ]
+}

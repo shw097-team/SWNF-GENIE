@@ -1,0 +1,59 @@
+{
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "explicit_warning": "軌三格全部 PASS 只表示 baseline-v1.1 自身過門，不等於 S3 三軌對帳過門，也不授權 S3 組裝。",
+  "generated_at_utc": "2026-12-29T01:45:09.551999+00:00",
+  "pack_id": "TRACK1-S3-TRACK3-CELL-2026-12-29",
+  "s3_inputs_needed": [
+    "Owner 明確授權實際 S3 組裝（CG-19）",
+    "軌二 closure 最終 HANDOFF/EXIT-GATE（本票快照時未見）",
+    "Track2 宣告之 G4 錨點、E1 真跑、166 正式 AC、value-field/術語/V5.5 等缺口處置",
+    "真供件 shadow 跨出 Track1 後的獨立誤擋判定與 soak"
+  ],
+  "s3_pass_from_this_pack": false,
+  "schema": "TRACK1-S3-TRACK3-CELL-RECONCILIATION/1",
+  "track3_cell_all_pass": true,
+  "track3_cell_pass_does_not_imply_s3_pass": true,
+  "track3_cells": {
+    "baseline_v1_1_owner_accepted": {
+      "evidence": "<SWNF_WORKSPACE>\\TRACK3-BASELINE-V1.1-2026-12-28\\evidence\\post-acceptance\\OWNER-ACCEPTANCE-RECEIPT.json",
+      "status": "PASS"
+    },
+    "concept_registry_306": {
+      "count": 306,
+      "status": "PASS"
+    },
+    "conflicts_21_resolved": {
+      "count": 21,
+      "status": "PASS"
+    },
+    "drift_enforcement_core": {
+      "bad_blocked": true,
+      "good_allowed": true,
+      "status": "PASS"
+    },
+    "pack_digest_recomputed": {
+      "computed": "sha256:80472a081d961ea1f811ca2cc6c3e2aa1e59f8737e355a82b20b812dbc343a89",
+      "declared": "sha256:80472a081d961ea1f811ca2cc6c3e2aa1e59f8737e355a82b20b812dbc343a89",
+      "manifest_matches_version": true,
+      "manifest_sha256": "dcc90b0d2624438b9245ff48e3c693f6bca6550d0d0e27a016f1ed9fc6eadf1a",
+      "status": "PASS"
+    },
+    "provenance_only_boundary": {
+      "note": "PROVENANCE_ONLY 172,411 explicitly forbidden as spec; not independently human-reviewed",
+      "provenance_only_forbidden_as_spec": 172411,
+      "status": "PASS"
+    },
+    "seal_readback_restore": {
+      "evidence": "seal/seal-receipt.json",
+      "status": "PASS"
+    },
+    "second_seat_checker": {
+      "evidence": "second-seat/VERDICT.json",
+      "status": "PASS"
+    },
+    "thresholds_18": {
+      "count": 18,
+      "status": "PASS"
+    }
+  }
+}

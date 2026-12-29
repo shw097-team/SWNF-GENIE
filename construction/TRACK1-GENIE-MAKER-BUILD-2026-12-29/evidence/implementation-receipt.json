@@ -1,0 +1,94 @@
+{
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "clauses": 42,
+  "module_count": 14,
+  "modules": [
+    {
+      "bytes": 425,
+      "lines": 10,
+      "path": "IMPLEMENTATION/geniefull/__init__.py",
+      "sha256": "acd257edbd561c77fea5c24e1c343182340a6ab40982815c3785d7d529a49ad3"
+    },
+    {
+      "bytes": 7142,
+      "lines": 171,
+      "path": "IMPLEMENTATION/geniefull/came.py",
+      "sha256": "835d4f40d071d6c1fe01983b1c6478fa61b9717563a33492d5afd9274d598bf7"
+    },
+    {
+      "bytes": 4132,
+      "lines": 137,
+      "path": "IMPLEMENTATION/geniefull/common.py",
+      "sha256": "65ac9af8b92f96b0831c87974ea9c9db4cb0566d325efb42cefc08c78c425649"
+    },
+    {
+      "bytes": 22555,
+      "lines": 417,
+      "path": "IMPLEMENTATION/geniefull/fabric.py",
+      "sha256": "9c177c215214b14af13847589c0ae4fa1a75770db7d71f2ad55bf5cb93c62e74"
+    },
+    {
+      "bytes": 26372,
+      "lines": 472,
+      "path": "IMPLEMENTATION/geniefull/gbrain.py",
+      "sha256": "a6968f0a1ddefaa7a51d93fa833725789e5e1883cc7c6895e4f779f6562bf3fa"
+    },
+    {
+      "bytes": 4233,
+      "lines": 97,
+      "path": "IMPLEMENTATION/geniefull/governance.py",
+      "sha256": "2e59c20a7093a7325ec001886f2e6dac33c48498728179bcc66a3a7a7f5ce8a9"
+    },
+    {
+      "bytes": 8997,
+      "lines": 183,
+      "path": "IMPLEMENTATION/geniefull/ioel.py",
+      "sha256": "31de01ebb35f27115fdfae0c8f6e56731ff366872d2ec4b6b1112fa971682348"
+    },
+    {
+      "bytes": 6253,
+      "lines": 159,
+      "path": "IMPLEMENTATION/geniefull/l1l2l3.py",
+      "sha256": "da72f3164e121f4c2a2f0199d44b605724e4a95d11eea0288c86b77e0cfbdb64"
+    },
+    {
+      "bytes": 4799,
+      "lines": 113,
+      "path": "IMPLEMENTATION/geniefull/lafe.py",
+      "sha256": "9e8ee9fc0f5cae30b4b20300dfcf36e5013583fdf2c1ace87e3a38d7d4664248"
+    },
+    {
+      "bytes": 7947,
+      "lines": 179,
+      "path": "IMPLEMENTATION/geniefull/maker.py",
+      "sha256": "7fc876a53ab36fe16a6b0f6939aee8cd3ae9b95faf6ca10ab1c2951bea519528"
+    },
+    {
+      "bytes": 14302,
+      "lines": 351,
+      "path": "IMPLEMENTATION/geniefull/pave.py",
+      "sha256": "b39d3c75a7f63409350a53cbacd481687a7abf5ecd5e51bd140828833196b41a"
+    },
+    {
+      "bytes": 3457,
+      "lines": 81,
+      "path": "IMPLEMENTATION/geniefull/receipts.py",
+      "sha256": "012a237841ea0f5b993a9e7af06e898d4398e5aabde1ee7b4d8fe554bec17324"
+    },
+    {
+      "bytes": 6642,
+      "lines": 156,
+      "path": "IMPLEMENTATION/geniefull/s3.py",
+      "sha256": "eb45b7c6074b689318d927f101cdc2737ecaff587c3b1b917c8e88b278f34a24"
+    },
+    {
+      "bytes": 3307,
+      "lines": 81,
+      "path": "IMPLEMENTATION/geniefull/spfr.py",
+      "sha256": "26d812599ad4df71cfd9cabd59a838692fdb173c1509bff0a131cfc760a6c4f5"
+    }
+  ],
+  "schema": "TRACK1-IMPLEMENTATION-RECEIPT/1",
+  "subject_digest": "sha256:140655d71b86c9a1a05cbe7e98185f5095cd72c39e9a1f79f5902366de80d332",
+  "total_lines": 2607
+}

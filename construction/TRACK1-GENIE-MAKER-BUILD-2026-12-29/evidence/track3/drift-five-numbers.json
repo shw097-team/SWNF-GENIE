@@ -1,0 +1,146 @@
+{
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "external_consumer_events": 0,
+  "external_consumer_status": "NOBODY_USING_BASELINE_YET",
+  "external_scope": {
+    "all_zero": true,
+    "baseline_version": "baseline-v1.1",
+    "citations_denominator": 0,
+    "claim_ceiling": "TEST_ENV_ONLY",
+    "consumer_note": "外部消費者事件=0：標『沒人用』，不得把 0 冒充『沒漂移』",
+    "consumer_status": "NOBODY_USING_BASELINE_YET",
+    "denominators": {
+      "direct_source_mine_citations": {
+        "denominator": 174,
+        "numerator": 0,
+        "unit": "lines"
+      },
+      "invalid_version_digest_citations": {
+        "denominator": 0,
+        "numerator": 0,
+        "unit": "citations"
+      },
+      "old_wording_or_loser_hits": {
+        "denominator": 174,
+        "numerator": 0,
+        "unit": "lines"
+      },
+      "out_of_baseline_concept_references": {
+        "denominator": 0,
+        "numerator": 0,
+        "unit": "citations"
+      },
+      "sealed_alias_references": {
+        "denominator": 0,
+        "numerator": 0,
+        "unit": "citations"
+      }
+    },
+    "documents_scanned": 2,
+    "external_consumer_events": 0,
+    "five_numbers": {
+      "direct_source_mine_citations": 0,
+      "invalid_version_digest_citations": 0,
+      "old_wording_or_loser_hits": 0,
+      "out_of_baseline_concept_references": 0,
+      "sealed_alias_references": 0
+    },
+    "generated_at_utc": "2026-12-29T02:28:10Z",
+    "non_empty_lines_denominator": 174,
+    "open_residual_for_scope": 0,
+    "pack_digest": "sha256:80472a081d961ea1f811ca2cc6c3e2aa1e59f8737e355a82b20b812dbc343a89",
+    "per_document": [
+      {
+        "allowed": false,
+        "citation_count": 0,
+        "doc_id": "WO-AES-L3-CHECK-001",
+        "line_count": 17,
+        "violation_codes": [
+          "MISSING_BASELINE_CITATION",
+          "MISSING_CLAIM_CEILING",
+          "MISSING_VERSION_DIGEST_HEADER"
+        ]
+      },
+      {
+        "allowed": false,
+        "citation_count": 0,
+        "doc_id": "WO-GEN1-REAL-001-TRUTH-EVENTS",
+        "line_count": 157,
+        "violation_codes": [
+          "MISSING_BASELINE_CITATION",
+          "MISSING_CLAIM_CEILING",
+          "MISSING_VERSION_DIGEST_HEADER"
+        ]
+      }
+    ],
+    "schema": "GENIEFULL-DRIFT-FIVE-NUMBERS/1"
+  },
+  "internal_scope": {
+    "all_zero": true,
+    "baseline_version": "baseline-v1.1",
+    "citations_denominator": 30,
+    "claim_ceiling": "TEST_ENV_ONLY",
+    "consumer_note": "外部消費者事件=0：標『沒人用』，不得把 0 冒充『沒漂移』",
+    "consumer_status": "NOBODY_USING_BASELINE_YET",
+    "denominators": {
+      "direct_source_mine_citations": {
+        "denominator": 195,
+        "numerator": 0,
+        "unit": "lines"
+      },
+      "invalid_version_digest_citations": {
+        "denominator": 30,
+        "numerator": 0,
+        "unit": "citations"
+      },
+      "old_wording_or_loser_hits": {
+        "denominator": 195,
+        "numerator": 0,
+        "unit": "lines"
+      },
+      "out_of_baseline_concept_references": {
+        "denominator": 30,
+        "numerator": 0,
+        "unit": "citations"
+      },
+      "sealed_alias_references": {
+        "denominator": 30,
+        "numerator": 0,
+        "unit": "citations"
+      }
+    },
+    "documents_scanned": 2,
+    "external_consumer_events": 0,
+    "five_numbers": {
+      "direct_source_mine_citations": 0,
+      "invalid_version_digest_citations": 0,
+      "old_wording_or_loser_hits": 0,
+      "out_of_baseline_concept_references": 0,
+      "sealed_alias_references": 0
+    },
+    "generated_at_utc": "2026-12-29T02:28:10Z",
+    "non_empty_lines_denominator": 195,
+    "open_residual_for_scope": 0,
+    "pack_digest": "sha256:80472a081d961ea1f811ca2cc6c3e2aa1e59f8737e355a82b20b812dbc343a89",
+    "per_document": [
+      {
+        "allowed": true,
+        "citation_count": 22,
+        "doc_id": "TRACK1-AMBP-FULL",
+        "line_count": 248,
+        "violation_codes": []
+      },
+      {
+        "allowed": true,
+        "citation_count": 8,
+        "doc_id": "TRACK1-CONSUMER-SUPPORT-EXAMPLES",
+        "line_count": 8,
+        "violation_codes": []
+      }
+    ],
+    "schema": "GENIEFULL-DRIFT-FIVE-NUMBERS/1"
+  },
+  "period": "2026-12-29 first period",
+  "schema": "TRACK1-DRIFT-FIVE-NUMBERS-FIRST-PERIOD/1",
+  "what_this_is_not": "external 0 events = 沒人用, NOT 沒漂移; five numbers below are computed over Track1 internal docs with explicit denominators"
+}

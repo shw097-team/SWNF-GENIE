@@ -1,0 +1,8 @@
+{
+  "answer_key_path": "<TICKET_ROOT>\\TRACK3-ACTIVATION\\BLIND-ANSWER-DRILL\\ANSWER-KEY-SEALED.json",
+  "answer_key_sha256": "418ce55c29caf82f3b70e2bbd45c9cb4482f914500bfbbcb70698853c1f4b73c",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "questions": 18,
+  "schema": "TRACK1-BLIND-ANSWER-KEY-SEAL-RECEIPT/1",
+  "sealed_before_run": true
+}

@@ -1,0 +1,15 @@
+{
+  "archive_sha256": "04afd60464a6dad23c084d80b853a4d001aeabee283d1bac4599e46384dcb920",
+  "archive_unchanged": true,
+  "checked_at_utc": "2026-12-29T02:54:01Z",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "content_manifest_unchanged": true,
+  "files_checked": 177,
+  "mismatches": [],
+  "missing": [],
+  "new_seal_created": false,
+  "note": "no re-archive/re-sign; acceptance proof verifies existing sealed archive+manifest bytes are unchanged",
+  "schema": "TRACK1-ACCEPTANCE-RESEAL-READBACK/1",
+  "seal_digest": "sha256:2670f7c8ad6b012abf57a4539f2fcf4f3d6357d2cc379d87d6f21aacf46d6e12",
+  "sealed_bytes_unchanged": true
+}

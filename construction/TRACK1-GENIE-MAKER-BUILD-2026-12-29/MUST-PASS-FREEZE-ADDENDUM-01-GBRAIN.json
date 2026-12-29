@@ -1,0 +1,28 @@
+{
+  "schema": "TRACK1_FULL_AMBP_MUST_PASS_FREEZE_ADDENDUM_01/1",
+  "ticket_id": "TRACK1-GENIE-MAKER-BUILD-2026-12-29",
+  "parent_freeze": "MUST-PASS-FREEZE.json",
+  "amendment": "Owner additive 2026-12-29: GBRAIN/CAME full inheritance (SWNDF nine semantic rules, claim schema, multi-temporal authority, unverified-not-written, internal semantic model reconciliation, Gen1 thin-core boundary)",
+  "change_policy": "ADD_ONLY_STRENGTHEN_NEVER_DELETE",
+  "revised_denominators": {
+    "work_items_total": 17,
+    "ambp_chapters": 14,
+    "ambp_clauses": 42,
+    "acceptance_cases": 42,
+    "added_clauses": ["C-37", "C-38", "C-39", "C-40", "C-41", "C-42"],
+    "added_acceptance_cases": ["ACC-37", "ACC-38", "ACC-39", "ACC-40", "ACC-41", "ACC-42"]
+  },
+  "added_must_pass": [
+    {
+      "id": "MP-T16",
+      "criterion": "GBRAIN 資料腦以 CAME 引擎完整承接：SWNDF 九條語意規則全數實作；主張 schema（來源/法位/有效時間/信心/狀態）、多時態權威、未驗收不寫入、內部語意模型對帳協議全部有條款＋驗收案例＋實跑收據；Gen1 CAME 薄核不得冒充完整承接。"
+    }
+  ],
+  "delta_revalidation": {
+    "triggered_by": "OWNER-ADDENDUM-2026-12-29-GBRAIN",
+    "affected_clauses": ["C-11", "C-12", "C-24", "C-37", "C-38", "C-39", "C-40", "C-41", "C-42"],
+    "action": "rerun full 42 acceptance cases + GBRAIN/CAME evidence; record evidence/gbrain/DELTA-REVALIDATION.json",
+    "required": true
+  },
+  "claim_ceiling": "TEST_ENV_ONLY"
+}

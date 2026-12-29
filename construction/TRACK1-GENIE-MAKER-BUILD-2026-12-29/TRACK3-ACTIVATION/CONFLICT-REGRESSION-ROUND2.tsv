@@ -1,0 +1,219 @@
+candidate_id	concept_a	name_a	concept_b	name_b	disposition	regression_question	resolved	baseline_lines
+CF2-001	C11-022800e65ecc	State 投影(State Projection)	C11-41e17ee1e27f	Output 只能投影	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「State 投影(State Projection)」與「Output 只能投影」是否互相衝突？依現行 21 條衝突與條文判定。	True	323
+CF2-002	C11-022800e65ecc	State 投影(State Projection)	C11-807cde4f6787	Read-Only Projection	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「State 投影(State Projection)」與「Read-Only Projection」是否互相衝突？依現行 21 條衝突與條文判定。	True	323
+CF2-003	C11-022800e65ecc	State 投影(State Projection)	C11-e6a86e87c280	Projection Stale(投影陳舊)	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「State 投影(State Projection)」與「Projection Stale(投影陳舊)」是否互相衝突？依現行 21 條衝突與條文判定。	True	323
+CF2-004	C11-022800e65ecc	State 投影(State Projection)	C11-f48f5a897b01	SPFR	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「State 投影(State Projection)」與「SPFR」是否互相衝突？依現行 21 條衝突與條文判定。	True	323
+CF2-005	C11-05f11665cd43	Producer/Consumer Initial State	C11-d3552ec714cb	PromotionDecision	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Producer/Consumer Initial State」與「PromotionDecision」是否互相衝突？依現行 21 條衝突與條文判定。	True	325
+CF2-006	C11-05f11665cd43	Producer/Consumer Initial State	C11-d90edfeee1c3	CROSS_SESSION_HANDOFF/2	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Producer/Consumer Initial State」與「CROSS_SESSION_HANDOFF/2」是否互相衝突？依現行 21 條衝突與條文判定。	True	325
+CF2-007	C11-05f11665cd43	Producer/Consumer Initial State	C11-f0bf6476e8e6	Handoff Artifact	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Producer/Consumer Initial State」與「Handoff Artifact」是否互相衝突？依現行 21 條衝突與條文判定。	True	325
+CF2-008	C11-0fe9d8911ac2	Unknown Effect Fixture	C11-21a23e0dcd7d	Audit Sidecars	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Unknown Effect Fixture」與「Audit Sidecars」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-009	C11-0fe9d8911ac2	Unknown Effect Fixture	C11-2608b94d093d	Failure Card	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Unknown Effect Fixture」與「Failure Card」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-010	C11-0fe9d8911ac2	Unknown Effect Fixture	C11-38d03e897b21	Owner/Checker	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Unknown Effect Fixture」與「Owner/Checker」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-011	C11-0fe9d8911ac2	Unknown Effect Fixture	C11-42825cb273e4	Checker	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Unknown Effect Fixture」與「Checker」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-012	C11-0fe9d8911ac2	Unknown Effect Fixture	C11-4e46a3b75148	Case Card	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Unknown Effect Fixture」與「Case Card」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-013	C11-0fe9d8911ac2	Unknown Effect Fixture	C11-50403b96a2f3	按件預算	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Unknown Effect Fixture」與「按件預算」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-014	C11-0fe9d8911ac2	Unknown Effect Fixture	C11-670144599eec	一常駐+按需 checker	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Unknown Effect Fixture」與「一常駐+按需 checker」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-015	C11-0fe9d8911ac2	Unknown Effect Fixture	C11-7e0cad7753a8	拓撲決策表	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Unknown Effect Fixture」與「拓撲決策表」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-016	C11-0fe9d8911ac2	Unknown Effect Fixture	C11-84652d1543ea	任務路由與狀態模型	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Unknown Effect Fixture」與「任務路由與狀態模型」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-017	C11-0fe9d8911ac2	Unknown Effect Fixture	C11-888191c5f20a	Independent Checker Absent	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Unknown Effect Fixture」與「Independent Checker Absent」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-018	C11-0fe9d8911ac2	Unknown Effect Fixture	C11-8e08a77e45bb	Agent Card Injection	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Unknown Effect Fixture」與「Agent Card Injection」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-019	C11-0fe9d8911ac2	Unknown Effect Fixture	C11-8fec6f3afae4	常駐編制	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Unknown Effect Fixture」與「常駐編制」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-020	C11-0fe9d8911ac2	Unknown Effect Fixture	C11-90ef945c09af	Agent Card	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Unknown Effect Fixture」與「Agent Card」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-021	C11-0fe9d8911ac2	Unknown Effect Fixture	C11-a4b177e32a1c	Independent Checker	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Unknown Effect Fixture」與「Independent Checker」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-022	C11-0fe9d8911ac2	Unknown Effect Fixture	C11-c6774ece8001	Security/Rights Checker	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Unknown Effect Fixture」與「Security/Rights Checker」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-023	C11-0fe9d8911ac2	Unknown Effect Fixture	C11-d63b27c638ce	Different-Model Checker	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Unknown Effect Fixture」與「Different-Model Checker」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-024	C11-0fe9d8911ac2	Unknown Effect Fixture	C11-f9480ff32d1b	LAFE	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Unknown Effect Fixture」與「LAFE」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-025	C11-176ca5789d9a	FTS5	C11-cdb87f897d9b	CAME	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「FTS5」與「CAME」是否互相衝突？依現行 21 條衝突與條文判定。	True	342
+CF2-026	C11-21a23e0dcd7d	Audit Sidecars	C11-2608b94d093d	Failure Card	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Audit Sidecars」與「Failure Card」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-027	C11-21a23e0dcd7d	Audit Sidecars	C11-38d03e897b21	Owner/Checker	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Audit Sidecars」與「Owner/Checker」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-028	C11-21a23e0dcd7d	Audit Sidecars	C11-42825cb273e4	Checker	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Audit Sidecars」與「Checker」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-029	C11-21a23e0dcd7d	Audit Sidecars	C11-4e46a3b75148	Case Card	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Audit Sidecars」與「Case Card」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-030	C11-21a23e0dcd7d	Audit Sidecars	C11-50403b96a2f3	按件預算	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Audit Sidecars」與「按件預算」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-031	C11-21a23e0dcd7d	Audit Sidecars	C11-670144599eec	一常駐+按需 checker	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Audit Sidecars」與「一常駐+按需 checker」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-032	C11-21a23e0dcd7d	Audit Sidecars	C11-7e0cad7753a8	拓撲決策表	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Audit Sidecars」與「拓撲決策表」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-033	C11-21a23e0dcd7d	Audit Sidecars	C11-84652d1543ea	任務路由與狀態模型	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Audit Sidecars」與「任務路由與狀態模型」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-034	C11-21a23e0dcd7d	Audit Sidecars	C11-888191c5f20a	Independent Checker Absent	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Audit Sidecars」與「Independent Checker Absent」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-035	C11-21a23e0dcd7d	Audit Sidecars	C11-8e08a77e45bb	Agent Card Injection	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Audit Sidecars」與「Agent Card Injection」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-036	C11-21a23e0dcd7d	Audit Sidecars	C11-8fec6f3afae4	常駐編制	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Audit Sidecars」與「常駐編制」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-037	C11-21a23e0dcd7d	Audit Sidecars	C11-90ef945c09af	Agent Card	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Audit Sidecars」與「Agent Card」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-038	C11-21a23e0dcd7d	Audit Sidecars	C11-a4b177e32a1c	Independent Checker	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Audit Sidecars」與「Independent Checker」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-039	C11-21a23e0dcd7d	Audit Sidecars	C11-c6774ece8001	Security/Rights Checker	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Audit Sidecars」與「Security/Rights Checker」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-040	C11-21a23e0dcd7d	Audit Sidecars	C11-d63b27c638ce	Different-Model Checker	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Audit Sidecars」與「Different-Model Checker」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-041	C11-21a23e0dcd7d	Audit Sidecars	C11-f9480ff32d1b	LAFE	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Audit Sidecars」與「LAFE」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-042	C11-2608b94d093d	Failure Card	C11-38d03e897b21	Owner/Checker	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Failure Card」與「Owner/Checker」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-043	C11-2608b94d093d	Failure Card	C11-42825cb273e4	Checker	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Failure Card」與「Checker」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-044	C11-2608b94d093d	Failure Card	C11-4e46a3b75148	Case Card	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Failure Card」與「Case Card」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-045	C11-2608b94d093d	Failure Card	C11-50403b96a2f3	按件預算	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Failure Card」與「按件預算」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-046	C11-2608b94d093d	Failure Card	C11-670144599eec	一常駐+按需 checker	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Failure Card」與「一常駐+按需 checker」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-047	C11-2608b94d093d	Failure Card	C11-7e0cad7753a8	拓撲決策表	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Failure Card」與「拓撲決策表」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-048	C11-2608b94d093d	Failure Card	C11-84652d1543ea	任務路由與狀態模型	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Failure Card」與「任務路由與狀態模型」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-049	C11-2608b94d093d	Failure Card	C11-888191c5f20a	Independent Checker Absent	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Failure Card」與「Independent Checker Absent」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-050	C11-2608b94d093d	Failure Card	C11-8e08a77e45bb	Agent Card Injection	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Failure Card」與「Agent Card Injection」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-051	C11-2608b94d093d	Failure Card	C11-8fec6f3afae4	常駐編制	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Failure Card」與「常駐編制」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-052	C11-2608b94d093d	Failure Card	C11-90ef945c09af	Agent Card	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Failure Card」與「Agent Card」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-053	C11-2608b94d093d	Failure Card	C11-a4b177e32a1c	Independent Checker	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Failure Card」與「Independent Checker」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-054	C11-2608b94d093d	Failure Card	C11-c6774ece8001	Security/Rights Checker	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Failure Card」與「Security/Rights Checker」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-055	C11-2608b94d093d	Failure Card	C11-d63b27c638ce	Different-Model Checker	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Failure Card」與「Different-Model Checker」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-056	C11-2608b94d093d	Failure Card	C11-f9480ff32d1b	LAFE	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Failure Card」與「LAFE」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-057	C11-2a8afa51777a	無 elapsed 停工上限（成本只記錄）	C11-8f38cb2c2410	無配額分配（成本只記錄）	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「無 elapsed 停工上限（成本只記錄）」與「無配額分配（成本只記錄）」是否互相衝突？依現行 21 條衝突與條文判定。	True	11
+CF2-058	C11-33df26858201	Attempt	C11-989b94c725c5	Lease	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Attempt」與「Lease」是否互相衝突？依現行 21 條衝突與條文判定。	True	315
+CF2-059	C11-33df26858201	Attempt	C11-cab1603c9c38	Protocol 介面契約	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Attempt」與「Protocol 介面契約」是否互相衝突？依現行 21 條衝突與條文判定。	True	330
+CF2-060	C11-33df26858201	Attempt	C11-d2675b9a72a4	Grant	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Attempt」與「Grant」是否互相衝突？依現行 21 條衝突與條文判定。	True	315
+CF2-061	C11-33df26858201	Attempt	C11-e6b39929acba	EXECUTION_BINDING/1	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Attempt」與「EXECUTION_BINDING/1」是否互相衝突？依現行 21 條衝突與條文判定。	True	315,330
+CF2-062	C11-33df26858201	Attempt	C11-eae8f8414719	Idempotency / Replay	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Attempt」與「Idempotency / Replay」是否互相衝突？依現行 21 條衝突與條文判定。	True	330
+CF2-063	C11-38d03e897b21	Owner/Checker	C11-42825cb273e4	Checker	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Owner/Checker」與「Checker」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-064	C11-38d03e897b21	Owner/Checker	C11-4e46a3b75148	Case Card	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Owner/Checker」與「Case Card」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-065	C11-38d03e897b21	Owner/Checker	C11-50403b96a2f3	按件預算	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Owner/Checker」與「按件預算」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-066	C11-38d03e897b21	Owner/Checker	C11-670144599eec	一常駐+按需 checker	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Owner/Checker」與「一常駐+按需 checker」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-067	C11-38d03e897b21	Owner/Checker	C11-7e0cad7753a8	拓撲決策表	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Owner/Checker」與「拓撲決策表」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-068	C11-38d03e897b21	Owner/Checker	C11-84652d1543ea	任務路由與狀態模型	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Owner/Checker」與「任務路由與狀態模型」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-069	C11-38d03e897b21	Owner/Checker	C11-888191c5f20a	Independent Checker Absent	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Owner/Checker」與「Independent Checker Absent」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-070	C11-38d03e897b21	Owner/Checker	C11-8e08a77e45bb	Agent Card Injection	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Owner/Checker」與「Agent Card Injection」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-071	C11-38d03e897b21	Owner/Checker	C11-8fec6f3afae4	常駐編制	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Owner/Checker」與「常駐編制」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-072	C11-38d03e897b21	Owner/Checker	C11-90ef945c09af	Agent Card	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Owner/Checker」與「Agent Card」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-073	C11-38d03e897b21	Owner/Checker	C11-a4b177e32a1c	Independent Checker	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Owner/Checker」與「Independent Checker」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-074	C11-38d03e897b21	Owner/Checker	C11-c6774ece8001	Security/Rights Checker	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Owner/Checker」與「Security/Rights Checker」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-075	C11-38d03e897b21	Owner/Checker	C11-d63b27c638ce	Different-Model Checker	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Owner/Checker」與「Different-Model Checker」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-076	C11-38d03e897b21	Owner/Checker	C11-f9480ff32d1b	LAFE	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Owner/Checker」與「LAFE」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-077	C11-38db17825c56	Read-Only Anti-Downgrade Binding	C11-ebaef6367682	Binding	ADJUDICATED_CONTEXT_DIFFERENCE_DEFINITION_SCOPE	baseline-v1.1 下「Read-Only Anti-Downgrade Binding」與「Binding」是否互相衝突？依現行 21 條衝突與條文判定。	True	
+CF2-078	C11-41e17ee1e27f	Output 只能投影	C11-807cde4f6787	Read-Only Projection	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Output 只能投影」與「Read-Only Projection」是否互相衝突？依現行 21 條衝突與條文判定。	True	323
+CF2-079	C11-41e17ee1e27f	Output 只能投影	C11-e6a86e87c280	Projection Stale(投影陳舊)	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Output 只能投影」與「Projection Stale(投影陳舊)」是否互相衝突？依現行 21 條衝突與條文判定。	True	323
+CF2-080	C11-41e17ee1e27f	Output 只能投影	C11-f48f5a897b01	SPFR	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Output 只能投影」與「SPFR」是否互相衝突？依現行 21 條衝突與條文判定。	True	323
+CF2-081	C11-42825cb273e4	Checker	C11-4e46a3b75148	Case Card	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Checker」與「Case Card」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-082	C11-42825cb273e4	Checker	C11-50403b96a2f3	按件預算	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Checker」與「按件預算」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-083	C11-42825cb273e4	Checker	C11-670144599eec	一常駐+按需 checker	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Checker」與「一常駐+按需 checker」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-084	C11-42825cb273e4	Checker	C11-7e0cad7753a8	拓撲決策表	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Checker」與「拓撲決策表」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-085	C11-42825cb273e4	Checker	C11-84652d1543ea	任務路由與狀態模型	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Checker」與「任務路由與狀態模型」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-086	C11-42825cb273e4	Checker	C11-888191c5f20a	Independent Checker Absent	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Checker」與「Independent Checker Absent」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-087	C11-42825cb273e4	Checker	C11-8e08a77e45bb	Agent Card Injection	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Checker」與「Agent Card Injection」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-088	C11-42825cb273e4	Checker	C11-8fec6f3afae4	常駐編制	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Checker」與「常駐編制」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-089	C11-42825cb273e4	Checker	C11-90ef945c09af	Agent Card	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Checker」與「Agent Card」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-090	C11-42825cb273e4	Checker	C11-a4b177e32a1c	Independent Checker	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Checker」與「Independent Checker」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-091	C11-42825cb273e4	Checker	C11-c6774ece8001	Security/Rights Checker	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Checker」與「Security/Rights Checker」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-092	C11-42825cb273e4	Checker	C11-d63b27c638ce	Different-Model Checker	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Checker」與「Different-Model Checker」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-093	C11-42825cb273e4	Checker	C11-f9480ff32d1b	LAFE	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Checker」與「LAFE」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-094	C11-4e46a3b75148	Case Card	C11-50403b96a2f3	按件預算	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Case Card」與「按件預算」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-095	C11-4e46a3b75148	Case Card	C11-670144599eec	一常駐+按需 checker	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Case Card」與「一常駐+按需 checker」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-096	C11-4e46a3b75148	Case Card	C11-7e0cad7753a8	拓撲決策表	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Case Card」與「拓撲決策表」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-097	C11-4e46a3b75148	Case Card	C11-84652d1543ea	任務路由與狀態模型	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Case Card」與「任務路由與狀態模型」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-098	C11-4e46a3b75148	Case Card	C11-888191c5f20a	Independent Checker Absent	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Case Card」與「Independent Checker Absent」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-099	C11-4e46a3b75148	Case Card	C11-8e08a77e45bb	Agent Card Injection	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Case Card」與「Agent Card Injection」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-100	C11-4e46a3b75148	Case Card	C11-8fec6f3afae4	常駐編制	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Case Card」與「常駐編制」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-101	C11-4e46a3b75148	Case Card	C11-90ef945c09af	Agent Card	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Case Card」與「Agent Card」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-102	C11-4e46a3b75148	Case Card	C11-a4b177e32a1c	Independent Checker	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Case Card」與「Independent Checker」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-103	C11-4e46a3b75148	Case Card	C11-c6774ece8001	Security/Rights Checker	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Case Card」與「Security/Rights Checker」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-104	C11-4e46a3b75148	Case Card	C11-d63b27c638ce	Different-Model Checker	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Case Card」與「Different-Model Checker」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-105	C11-4e46a3b75148	Case Card	C11-f9480ff32d1b	LAFE	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Case Card」與「LAFE」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-106	C11-50403b96a2f3	按件預算	C11-670144599eec	一常駐+按需 checker	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「按件預算」與「一常駐+按需 checker」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-107	C11-50403b96a2f3	按件預算	C11-7e0cad7753a8	拓撲決策表	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「按件預算」與「拓撲決策表」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-108	C11-50403b96a2f3	按件預算	C11-84652d1543ea	任務路由與狀態模型	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「按件預算」與「任務路由與狀態模型」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-109	C11-50403b96a2f3	按件預算	C11-888191c5f20a	Independent Checker Absent	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「按件預算」與「Independent Checker Absent」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-110	C11-50403b96a2f3	按件預算	C11-8e08a77e45bb	Agent Card Injection	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「按件預算」與「Agent Card Injection」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-111	C11-50403b96a2f3	按件預算	C11-8fec6f3afae4	常駐編制	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「按件預算」與「常駐編制」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-112	C11-50403b96a2f3	按件預算	C11-90ef945c09af	Agent Card	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「按件預算」與「Agent Card」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-113	C11-50403b96a2f3	按件預算	C11-a4b177e32a1c	Independent Checker	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「按件預算」與「Independent Checker」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-114	C11-50403b96a2f3	按件預算	C11-c6774ece8001	Security/Rights Checker	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「按件預算」與「Security/Rights Checker」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-115	C11-50403b96a2f3	按件預算	C11-d63b27c638ce	Different-Model Checker	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「按件預算」與「Different-Model Checker」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-116	C11-50403b96a2f3	按件預算	C11-f9480ff32d1b	LAFE	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「按件預算」與「LAFE」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-117	C11-55a4853ba6bf	源礦唯讀 ACL 強制	C11-a262066bf071	基線整包不可變（Additive）	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「源礦唯讀 ACL 強制」與「基線整包不可變（Additive）」是否互相衝突？依現行 21 條衝突與條文判定。	True	10
+CF2-118	C11-60cf407d0594	共同契約	C11-8e146f4be426	Effect Reconciliation(作用結果對帳)	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「共同契約」與「Effect Reconciliation(作用結果對帳)」是否互相衝突？依現行 21 條衝突與條文判定。	True	269
+CF2-119	C11-60cf407d0594	共同契約	C11-ad071470b634	Qualification Requirements	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「共同契約」與「Qualification Requirements」是否互相衝突？依現行 21 條衝突與條文判定。	True	269
+CF2-120	C11-60cf407d0594	共同契約	C11-ebaef6367682	Binding	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「共同契約」與「Binding」是否互相衝突？依現行 21 條衝突與條文判定。	True	269
+CF2-121	C11-6240fe406d42	PAVE	C11-749cbd945dd1	五件家族	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「PAVE」與「五件家族」是否互相衝突？依現行 21 條衝突與條文判定。	True	17
+CF2-122	C11-6240fe406d42	PAVE	C11-a4bede565bd1	IOEL	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「PAVE」與「IOEL」是否互相衝突？依現行 21 條衝突與條文判定。	True	17
+CF2-123	C11-6240fe406d42	PAVE	C11-cdb87f897d9b	CAME	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「PAVE」與「CAME」是否互相衝突？依現行 21 條衝突與條文判定。	True	17
+CF2-124	C11-6240fe406d42	PAVE	C11-f48f5a897b01	SPFR	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「PAVE」與「SPFR」是否互相衝突？依現行 21 條衝突與條文判定。	True	17
+CF2-125	C11-6240fe406d42	PAVE	C11-f8ed5c4e15ba	單一收據帳	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「PAVE」與「單一收據帳」是否互相衝突？依現行 21 條衝突與條文判定。	True	17
+CF2-126	C11-6240fe406d42	PAVE	C11-f9480ff32d1b	LAFE	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「PAVE」與「LAFE」是否互相衝突？依現行 21 條衝突與條文判定。	True	17
+CF2-127	C11-670144599eec	一常駐+按需 checker	C11-670144599eec	一常駐+按需 checker	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「一常駐+按需 checker」與「一常駐+按需 checker」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-128	C11-670144599eec	一常駐+按需 checker	C11-7e0cad7753a8	拓撲決策表	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「一常駐+按需 checker」與「拓撲決策表」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-129	C11-670144599eec	一常駐+按需 checker	C11-84652d1543ea	任務路由與狀態模型	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「一常駐+按需 checker」與「任務路由與狀態模型」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-130	C11-670144599eec	一常駐+按需 checker	C11-888191c5f20a	Independent Checker Absent	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「一常駐+按需 checker」與「Independent Checker Absent」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-131	C11-670144599eec	一常駐+按需 checker	C11-8e08a77e45bb	Agent Card Injection	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「一常駐+按需 checker」與「Agent Card Injection」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-132	C11-670144599eec	一常駐+按需 checker	C11-8fec6f3afae4	常駐編制	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「一常駐+按需 checker」與「常駐編制」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-133	C11-670144599eec	一常駐+按需 checker	C11-90ef945c09af	Agent Card	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「一常駐+按需 checker」與「Agent Card」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-134	C11-670144599eec	一常駐+按需 checker	C11-a4b177e32a1c	Independent Checker	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「一常駐+按需 checker」與「Independent Checker」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-135	C11-670144599eec	一常駐+按需 checker	C11-c6774ece8001	Security/Rights Checker	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「一常駐+按需 checker」與「Security/Rights Checker」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-136	C11-670144599eec	一常駐+按需 checker	C11-d63b27c638ce	Different-Model Checker	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「一常駐+按需 checker」與「Different-Model Checker」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-137	C11-670144599eec	一常駐+按需 checker	C11-f9480ff32d1b	LAFE	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「一常駐+按需 checker」與「LAFE」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-138	C11-6f09fdbc3749	表格+CEL	C11-d822c6819c39	CEL	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「表格+CEL」與「CEL」是否互相衝突？依現行 21 條衝突與條文判定。	True	341
+CF2-139	C11-749cbd945dd1	五件家族	C11-a4bede565bd1	IOEL	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「五件家族」與「IOEL」是否互相衝突？依現行 21 條衝突與條文判定。	True	17
+CF2-140	C11-749cbd945dd1	五件家族	C11-cdb87f897d9b	CAME	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「五件家族」與「CAME」是否互相衝突？依現行 21 條衝突與條文判定。	True	17
+CF2-141	C11-749cbd945dd1	五件家族	C11-f48f5a897b01	SPFR	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「五件家族」與「SPFR」是否互相衝突？依現行 21 條衝突與條文判定。	True	17
+CF2-142	C11-749cbd945dd1	五件家族	C11-f8ed5c4e15ba	單一收據帳	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「五件家族」與「單一收據帳」是否互相衝突？依現行 21 條衝突與條文判定。	True	17
+CF2-143	C11-749cbd945dd1	五件家族	C11-f9480ff32d1b	LAFE	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「五件家族」與「LAFE」是否互相衝突？依現行 21 條衝突與條文判定。	True	17
+CF2-144	C11-7e0cad7753a8	拓撲決策表	C11-7e0cad7753a8	拓撲決策表	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「拓撲決策表」與「拓撲決策表」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-145	C11-7e0cad7753a8	拓撲決策表	C11-84652d1543ea	任務路由與狀態模型	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「拓撲決策表」與「任務路由與狀態模型」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-146	C11-7e0cad7753a8	拓撲決策表	C11-888191c5f20a	Independent Checker Absent	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「拓撲決策表」與「Independent Checker Absent」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-147	C11-7e0cad7753a8	拓撲決策表	C11-8e08a77e45bb	Agent Card Injection	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「拓撲決策表」與「Agent Card Injection」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-148	C11-7e0cad7753a8	拓撲決策表	C11-8fec6f3afae4	常駐編制	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「拓撲決策表」與「常駐編制」是否互相衝突？依現行 21 條衝突與條文判定。	True	244,343
+CF2-149	C11-7e0cad7753a8	拓撲決策表	C11-90ef945c09af	Agent Card	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「拓撲決策表」與「Agent Card」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-150	C11-7e0cad7753a8	拓撲決策表	C11-a4b177e32a1c	Independent Checker	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「拓撲決策表」與「Independent Checker」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-151	C11-7e0cad7753a8	拓撲決策表	C11-c6774ece8001	Security/Rights Checker	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「拓撲決策表」與「Security/Rights Checker」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-152	C11-7e0cad7753a8	拓撲決策表	C11-d63b27c638ce	Different-Model Checker	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「拓撲決策表」與「Different-Model Checker」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-153	C11-7e0cad7753a8	拓撲決策表	C11-f9480ff32d1b	LAFE	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「拓撲決策表」與「LAFE」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-154	C11-807cde4f6787	Read-Only Projection	C11-e6a86e87c280	Projection Stale(投影陳舊)	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Read-Only Projection」與「Projection Stale(投影陳舊)」是否互相衝突？依現行 21 條衝突與條文判定。	True	323
+CF2-155	C11-807cde4f6787	Read-Only Projection	C11-f48f5a897b01	SPFR	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Read-Only Projection」與「SPFR」是否互相衝突？依現行 21 條衝突與條文判定。	True	323
+CF2-156	C11-84652d1543ea	任務路由與狀態模型	C11-888191c5f20a	Independent Checker Absent	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「任務路由與狀態模型」與「Independent Checker Absent」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-157	C11-84652d1543ea	任務路由與狀態模型	C11-8e08a77e45bb	Agent Card Injection	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「任務路由與狀態模型」與「Agent Card Injection」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-158	C11-84652d1543ea	任務路由與狀態模型	C11-8fec6f3afae4	常駐編制	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「任務路由與狀態模型」與「常駐編制」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-159	C11-84652d1543ea	任務路由與狀態模型	C11-90ef945c09af	Agent Card	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「任務路由與狀態模型」與「Agent Card」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-160	C11-84652d1543ea	任務路由與狀態模型	C11-a4b177e32a1c	Independent Checker	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「任務路由與狀態模型」與「Independent Checker」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-161	C11-84652d1543ea	任務路由與狀態模型	C11-c6774ece8001	Security/Rights Checker	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「任務路由與狀態模型」與「Security/Rights Checker」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-162	C11-84652d1543ea	任務路由與狀態模型	C11-d63b27c638ce	Different-Model Checker	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「任務路由與狀態模型」與「Different-Model Checker」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-163	C11-84652d1543ea	任務路由與狀態模型	C11-f9480ff32d1b	LAFE	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「任務路由與狀態模型」與「LAFE」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-164	C11-888191c5f20a	Independent Checker Absent	C11-8e08a77e45bb	Agent Card Injection	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Independent Checker Absent」與「Agent Card Injection」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-165	C11-888191c5f20a	Independent Checker Absent	C11-8fec6f3afae4	常駐編制	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Independent Checker Absent」與「常駐編制」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-166	C11-888191c5f20a	Independent Checker Absent	C11-90ef945c09af	Agent Card	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Independent Checker Absent」與「Agent Card」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-167	C11-888191c5f20a	Independent Checker Absent	C11-a4b177e32a1c	Independent Checker	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Independent Checker Absent」與「Independent Checker」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-168	C11-888191c5f20a	Independent Checker Absent	C11-c6774ece8001	Security/Rights Checker	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Independent Checker Absent」與「Security/Rights Checker」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-169	C11-888191c5f20a	Independent Checker Absent	C11-d63b27c638ce	Different-Model Checker	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Independent Checker Absent」與「Different-Model Checker」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-170	C11-888191c5f20a	Independent Checker Absent	C11-f9480ff32d1b	LAFE	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Independent Checker Absent」與「LAFE」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-171	C11-8e08a77e45bb	Agent Card Injection	C11-8fec6f3afae4	常駐編制	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Agent Card Injection」與「常駐編制」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-172	C11-8e08a77e45bb	Agent Card Injection	C11-90ef945c09af	Agent Card	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Agent Card Injection」與「Agent Card」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-173	C11-8e08a77e45bb	Agent Card Injection	C11-a4b177e32a1c	Independent Checker	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Agent Card Injection」與「Independent Checker」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-174	C11-8e08a77e45bb	Agent Card Injection	C11-c6774ece8001	Security/Rights Checker	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Agent Card Injection」與「Security/Rights Checker」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-175	C11-8e08a77e45bb	Agent Card Injection	C11-d63b27c638ce	Different-Model Checker	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Agent Card Injection」與「Different-Model Checker」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-176	C11-8e08a77e45bb	Agent Card Injection	C11-f9480ff32d1b	LAFE	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Agent Card Injection」與「LAFE」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-177	C11-8e146f4be426	Effect Reconciliation(作用結果對帳)	C11-ad071470b634	Qualification Requirements	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Effect Reconciliation(作用結果對帳)」與「Qualification Requirements」是否互相衝突？依現行 21 條衝突與條文判定。	True	269
+CF2-178	C11-8e146f4be426	Effect Reconciliation(作用結果對帳)	C11-ebaef6367682	Binding	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Effect Reconciliation(作用結果對帳)」與「Binding」是否互相衝突？依現行 21 條衝突與條文判定。	True	269
+CF2-179	C11-8fec6f3afae4	常駐編制	C11-8fec6f3afae4	常駐編制	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「常駐編制」與「常駐編制」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-180	C11-8fec6f3afae4	常駐編制	C11-90ef945c09af	Agent Card	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「常駐編制」與「Agent Card」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-181	C11-8fec6f3afae4	常駐編制	C11-a4b177e32a1c	Independent Checker	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「常駐編制」與「Independent Checker」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-182	C11-8fec6f3afae4	常駐編制	C11-c6774ece8001	Security/Rights Checker	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「常駐編制」與「Security/Rights Checker」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-183	C11-8fec6f3afae4	常駐編制	C11-d63b27c638ce	Different-Model Checker	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「常駐編制」與「Different-Model Checker」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-184	C11-8fec6f3afae4	常駐編制	C11-f9480ff32d1b	LAFE	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「常駐編制」與「LAFE」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-185	C11-90ef945c09af	Agent Card	C11-a4b177e32a1c	Independent Checker	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Agent Card」與「Independent Checker」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-186	C11-90ef945c09af	Agent Card	C11-c6774ece8001	Security/Rights Checker	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Agent Card」與「Security/Rights Checker」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-187	C11-90ef945c09af	Agent Card	C11-d63b27c638ce	Different-Model Checker	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Agent Card」與「Different-Model Checker」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-188	C11-90ef945c09af	Agent Card	C11-f9480ff32d1b	LAFE	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Agent Card」與「LAFE」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-189	C11-93b03991996f	Memory Object	C11-bc2924b86707	記憶治理	ADJUDICATED_CONTEXT_DIFFERENCE_DEFINITION_SCOPE	baseline-v1.1 下「Memory Object」與「記憶治理」是否互相衝突？依現行 21 條衝突與條文判定。	True	
+CF2-190	C11-989b94c725c5	Lease	C11-d2675b9a72a4	Grant	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Lease」與「Grant」是否互相衝突？依現行 21 條衝突與條文判定。	True	315
+CF2-191	C11-989b94c725c5	Lease	C11-e6b39929acba	EXECUTION_BINDING/1	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Lease」與「EXECUTION_BINDING/1」是否互相衝突？依現行 21 條衝突與條文判定。	True	315
+CF2-192	C11-a4b177e32a1c	Independent Checker	C11-c6774ece8001	Security/Rights Checker	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Independent Checker」與「Security/Rights Checker」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-193	C11-a4b177e32a1c	Independent Checker	C11-d63b27c638ce	Different-Model Checker	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Independent Checker」與「Different-Model Checker」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-194	C11-a4b177e32a1c	Independent Checker	C11-f9480ff32d1b	LAFE	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Independent Checker」與「LAFE」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-195	C11-a4bede565bd1	IOEL	C11-cdb87f897d9b	CAME	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「IOEL」與「CAME」是否互相衝突？依現行 21 條衝突與條文判定。	True	17
+CF2-196	C11-a4bede565bd1	IOEL	C11-f48f5a897b01	SPFR	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「IOEL」與「SPFR」是否互相衝突？依現行 21 條衝突與條文判定。	True	17
+CF2-197	C11-a4bede565bd1	IOEL	C11-f8ed5c4e15ba	單一收據帳	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「IOEL」與「單一收據帳」是否互相衝突？依現行 21 條衝突與條文判定。	True	17
+CF2-198	C11-a4bede565bd1	IOEL	C11-f9480ff32d1b	LAFE	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「IOEL」與「LAFE」是否互相衝突？依現行 21 條衝突與條文判定。	True	17
+CF2-199	C11-ad071470b634	Qualification Requirements	C11-ebaef6367682	Binding	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Qualification Requirements」與「Binding」是否互相衝突？依現行 21 條衝突與條文判定。	True	269
+CF2-200	C11-c6774ece8001	Security/Rights Checker	C11-d63b27c638ce	Different-Model Checker	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Security/Rights Checker」與「Different-Model Checker」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-201	C11-c6774ece8001	Security/Rights Checker	C11-f9480ff32d1b	LAFE	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Security/Rights Checker」與「LAFE」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-202	C11-cab1603c9c38	Protocol 介面契約	C11-e6b39929acba	EXECUTION_BINDING/1	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Protocol 介面契約」與「EXECUTION_BINDING/1」是否互相衝突？依現行 21 條衝突與條文判定。	True	330
+CF2-203	C11-cab1603c9c38	Protocol 介面契約	C11-eae8f8414719	Idempotency / Replay	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Protocol 介面契約」與「Idempotency / Replay」是否互相衝突？依現行 21 條衝突與條文判定。	True	330
+CF2-204	C11-cdb87f897d9b	CAME	C11-f48f5a897b01	SPFR	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「CAME」與「SPFR」是否互相衝突？依現行 21 條衝突與條文判定。	True	17
+CF2-205	C11-cdb87f897d9b	CAME	C11-f8ed5c4e15ba	單一收據帳	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「CAME」與「單一收據帳」是否互相衝突？依現行 21 條衝突與條文判定。	True	17
+CF2-206	C11-cdb87f897d9b	CAME	C11-f9480ff32d1b	LAFE	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「CAME」與「LAFE」是否互相衝突？依現行 21 條衝突與條文判定。	True	17
+CF2-207	C11-d2675b9a72a4	Grant	C11-e6b39929acba	EXECUTION_BINDING/1	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Grant」與「EXECUTION_BINDING/1」是否互相衝突？依現行 21 條衝突與條文判定。	True	315
+CF2-208	C11-d2675b9a72a4	Grant	C11-f5057b14a6e6	Does Not Self-Grant(不得自我授予)	ADJUDICATED_CONTEXT_DIFFERENCE_DEFINITION_SCOPE	baseline-v1.1 下「Grant」與「Does Not Self-Grant(不得自我授予)」是否互相衝突？依現行 21 條衝突與條文判定。	True	
+CF2-209	C11-d3552ec714cb	PromotionDecision	C11-d90edfeee1c3	CROSS_SESSION_HANDOFF/2	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「PromotionDecision」與「CROSS_SESSION_HANDOFF/2」是否互相衝突？依現行 21 條衝突與條文判定。	True	325
+CF2-210	C11-d3552ec714cb	PromotionDecision	C11-ebaef6367682	Binding	ADJUDICATED_CONTEXT_DIFFERENCE_DEFINITION_SCOPE	baseline-v1.1 下「PromotionDecision」與「Binding」是否互相衝突？依現行 21 條衝突與條文判定。	True	
+CF2-211	C11-d3552ec714cb	PromotionDecision	C11-f0bf6476e8e6	Handoff Artifact	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「PromotionDecision」與「Handoff Artifact」是否互相衝突？依現行 21 條衝突與條文判定。	True	325
+CF2-212	C11-d63b27c638ce	Different-Model Checker	C11-f9480ff32d1b	LAFE	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Different-Model Checker」與「LAFE」是否互相衝突？依現行 21 條衝突與條文判定。	True	244
+CF2-213	C11-d90edfeee1c3	CROSS_SESSION_HANDOFF/2	C11-f0bf6476e8e6	Handoff Artifact	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「CROSS_SESSION_HANDOFF/2」與「Handoff Artifact」是否互相衝突？依現行 21 條衝突與條文判定。	True	325
+CF2-214	C11-e6a86e87c280	Projection Stale(投影陳舊)	C11-f48f5a897b01	SPFR	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「Projection Stale(投影陳舊)」與「SPFR」是否互相衝突？依現行 21 條衝突與條文判定。	True	323
+CF2-215	C11-e6b39929acba	EXECUTION_BINDING/1	C11-eae8f8414719	Idempotency / Replay	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「EXECUTION_BINDING/1」與「Idempotency / Replay」是否互相衝突？依現行 21 條衝突與條文判定。	True	330
+CF2-216	C11-f48f5a897b01	SPFR	C11-f8ed5c4e15ba	單一收據帳	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「SPFR」與「單一收據帳」是否互相衝突？依現行 21 條衝突與條文判定。	True	17
+CF2-217	C11-f48f5a897b01	SPFR	C11-f9480ff32d1b	LAFE	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「SPFR」與「LAFE」是否互相衝突？依現行 21 條衝突與條文判定。	True	17
+CF2-218	C11-f8ed5c4e15ba	單一收據帳	C11-f9480ff32d1b	LAFE	ADJUDICATED_CO_ORDINATED_CONTEXT_DIFFERENCE	baseline-v1.1 下「單一收據帳」與「LAFE」是否互相衝突？依現行 21 條衝突與條文判定。	True	17

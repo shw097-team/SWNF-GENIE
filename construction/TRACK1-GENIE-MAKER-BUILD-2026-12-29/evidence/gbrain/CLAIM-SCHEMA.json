@@ -1,0 +1,61 @@
+{
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "example": {
+    "claim": "Context is derived projection; Memory is durable state",
+    "claim_ceiling": "TEST_ENV_ONLY",
+    "claim_digest": "sha256:b1e960a527cb04d768d6b86d99446ea1d7ad9178420af073081f604eb185909a",
+    "claim_id": "CL-DEMO-1",
+    "confidence": 0.95,
+    "generation": 1,
+    "intent_binding_id": "IB-GBRAIN-ADDENDUM",
+    "legal_position": "定案",
+    "recorded_at": "2026-12-29T00:00:00Z",
+    "schema": "GBRAIN-CLAIM/1",
+    "scope": "GBRAIN/CAME",
+    "source": "SWNDF-R1",
+    "status": "ACTIVE",
+    "support_set": [
+      "RESEARCH-01#SWNDF-R1"
+    ],
+    "valid_from": "2026-01-01T00:00:00Z",
+    "valid_until": null
+  },
+  "legal_positions": [
+    "DECISION",
+    "GOAL",
+    "PREFERENCE",
+    "REDLINE",
+    "偏好",
+    "定案",
+    "目標",
+    "紅線"
+  ],
+  "optional_fields": [
+    "supersedes_ref",
+    "concept_id",
+    "semantic_model_concept_digest"
+  ],
+  "required_fields": [
+    "claim_id",
+    "claim",
+    "source",
+    "legal_position",
+    "valid_from",
+    "confidence",
+    "status",
+    "scope",
+    "generation",
+    "recorded_at",
+    "support_set",
+    "intent_binding_id"
+  ],
+  "schema": "TRACK1-GBRAIN-CLAIM-SCHEMA/1",
+  "statuses": [
+    "ACTIVE",
+    "CANDIDATE",
+    "STALE",
+    "SUPERSEDED",
+    "TOMBSTONED",
+    "WITHDRAWN"
+  ]
+}

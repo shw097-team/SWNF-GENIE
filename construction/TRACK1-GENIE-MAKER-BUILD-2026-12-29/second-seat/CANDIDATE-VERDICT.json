@@ -1,0 +1,18 @@
+{
+  "schema": "TRACK1-CANDIDATE-SECOND-SEAT-VERDICT/1",
+  "reviewer": "seat2-reviewer-A",
+  "round": 1,
+  "model_label": "SAME_MODEL_BOUNDED_DEEPSEEK_V4_1_FLASH_FRESH_CONTEXT",
+  "candidate_id": "track1-001",
+  "candidate_version": "baseline-v1.1+track1-001",
+  "review_digest": "522c72269f53dc2227ea663a0c72037c4a756cffa15c7b0716f9e7341ae5e79d",
+  "verdict": "PASS",
+  "blocking": 0,
+  "major": 0,
+  "rationale": "獨立複核 GOVERNANCE/CANDIDATE-v1.1+track1-001/CANDIDATE.json（sha256 重算 522c72269f53dc2227ea663a0c72037c4a756cffa15c7b0716f9e7341ae5e79d）：additive_only=true、change_class=MINOR（concept_add，合 governance.classify_change）、delete_list=[]、base_pack_digest=sha256:80472a081d961ea1f811ca2cc6c3e2aa1e59f8737e355a82b20b812dbc343a89、baseline_bytes_modified=false、rollback_ref 指向不可變 baseline-v1.1；provenance 來源可獨立重算：baseline-v1.1/concept-map-v1-to-v1.1.tsv 第 5488 資料列 v1_concept_id=C-1868e7f11d02、v1_canonical_name=Durable Memory、action=DOWNGRADE_TO_PROVENANCE_ONLY，候選 provenance.row_sha256=sha256:85bc66b0… 與該列 5 欄投影的 sha256_json 重算相符；候選 concept_id C11-6de4bd11b2ff 不在 306 收養 concept-registry 內（不覆蓋既有概念）；CANDIDATE.subject_digest=sha256:1c52247d… 重算相符；flywheel event 必要欄位齊（source_event_id/subject_digest/proposed_change/consumer/rollback_ref）；現行 baseline-v1.1 全部 17 檔 hash 相符、pack digest 重算 80472a08… 相符，未被本候選改動。無 blocking、無 major。非阻塞備註：MANIFEST.json files 未列後加的 ACTIVATION-RECORD.json/SECOND-SEAT-REVIEW.json；provenance.row_sha256 是 5 欄投影雜湊非整列雜湊；候選目前狀態 CANDIDATE_PENDING_SECOND_SEAT、ACTIVATION-RECORD activated=false——本 PASS 僅表示候選可依 governance.second_seat_gate 進入本票自有帳（scope=TRACK1_OWN_LEDGER_ONLY_NOT_CURRENT_BASELINE），不表示 baseline-v1.1 已變更，真正入基線仍須走 Track3 minor-version 治理流程。",
+  "caveats": [
+    "本複核只評 CANDIDATE.json 本體（additive/provenance/rollback/baseline 未改），不代表票級 verdict（票級 VERDICT-A=FAIL）",
+    "同模型 bounded（SAME_MODEL_BOUNDED），非跨家族獨立"
+  ],
+  "reviewed_at_utc": "2026-12-29T02:05:46+00:00"
+}

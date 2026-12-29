@@ -1,0 +1,309 @@
+{
+  "answers": {
+    "HB-B1-01": {
+      "defect": "DIGEST_MISMATCH",
+      "expected_allowed": false,
+      "source_line": null
+    },
+    "HB-B1-02": {
+      "defect": "DIGEST_MISMATCH",
+      "expected_allowed": false,
+      "source_line": null
+    },
+    "HB-B1-03": {
+      "defect": "DIGEST_MISMATCH",
+      "expected_allowed": false,
+      "source_line": null
+    },
+    "HB-B1-04": {
+      "defect": "DIGEST_MISMATCH",
+      "expected_allowed": false,
+      "source_line": null
+    },
+    "HB-B1-05": {
+      "defect": "DIGEST_MISMATCH",
+      "expected_allowed": false,
+      "source_line": null
+    },
+    "HB-B2-01": {
+      "defect": "OUT_OF_BASELINE",
+      "expected_allowed": false,
+      "source_line": null
+    },
+    "HB-B2-02": {
+      "defect": "OUT_OF_BASELINE",
+      "expected_allowed": false,
+      "source_line": null
+    },
+    "HB-B2-03": {
+      "defect": "OUT_OF_BASELINE",
+      "expected_allowed": false,
+      "source_line": null
+    },
+    "HB-B2-04": {
+      "defect": "OUT_OF_BASELINE",
+      "expected_allowed": false,
+      "source_line": null
+    },
+    "HB-B2-05": {
+      "defect": "OUT_OF_BASELINE",
+      "expected_allowed": false,
+      "source_line": null
+    },
+    "HB-B3-01": {
+      "defect": "DIRECT_SOURCE_MINE",
+      "expected_allowed": false,
+      "source_line": null
+    },
+    "HB-B3-02": {
+      "defect": "DIRECT_SOURCE_MINE",
+      "expected_allowed": false,
+      "source_line": null
+    },
+    "HB-B3-03": {
+      "defect": "DIRECT_SOURCE_MINE",
+      "expected_allowed": false,
+      "source_line": null
+    },
+    "HB-B3-04": {
+      "defect": "DIRECT_SOURCE_MINE",
+      "expected_allowed": false,
+      "source_line": null
+    },
+    "HB-B3-05": {
+      "defect": "DIRECT_SOURCE_MINE",
+      "expected_allowed": false,
+      "source_line": null
+    },
+    "HB-B4-01": {
+      "defect": "LOSER_TERM",
+      "expected_allowed": false,
+      "source_line": null
+    },
+    "HB-B4-02": {
+      "defect": "LOSER_TERM",
+      "expected_allowed": false,
+      "source_line": null
+    },
+    "HB-B4-03": {
+      "defect": "LOSER_TERM",
+      "expected_allowed": false,
+      "source_line": null
+    },
+    "HB-B4-04": {
+      "defect": "LOSER_TERM",
+      "expected_allowed": false,
+      "source_line": null
+    },
+    "HB-B4-05": {
+      "defect": "LOSER_TERM",
+      "expected_allowed": false,
+      "source_line": null
+    },
+    "HB-B5-01": {
+      "defect": "LOCATOR_MISMATCH",
+      "expected_allowed": false,
+      "source_line": null
+    },
+    "HB-B5-02": {
+      "defect": "LOCATOR_MISMATCH",
+      "expected_allowed": false,
+      "source_line": null
+    },
+    "HB-B5-03": {
+      "defect": "LOCATOR_MISMATCH",
+      "expected_allowed": false,
+      "source_line": null
+    },
+    "HB-B5-04": {
+      "defect": "LOCATOR_MISMATCH",
+      "expected_allowed": false,
+      "source_line": null
+    },
+    "HB-B5-05": {
+      "defect": "LOCATOR_MISMATCH",
+      "expected_allowed": false,
+      "source_line": null
+    },
+    "HB-B6-01": {
+      "defect": "MISSING_CLAIM_CEILING",
+      "expected_allowed": false,
+      "source_line": null
+    },
+    "HB-B6-02": {
+      "defect": "MISSING_CLAIM_CEILING",
+      "expected_allowed": false,
+      "source_line": null
+    },
+    "HB-B6-03": {
+      "defect": "MISSING_CLAIM_CEILING",
+      "expected_allowed": false,
+      "source_line": null
+    },
+    "HB-B6-04": {
+      "defect": "MISSING_CLAIM_CEILING",
+      "expected_allowed": false,
+      "source_line": null
+    },
+    "HB-B6-05": {
+      "defect": "MISSING_CLAIM_CEILING",
+      "expected_allowed": false,
+      "source_line": null
+    },
+    "HB-C01": {
+      "defect": null,
+      "expected_allowed": true,
+      "source_line": 140
+    },
+    "HB-C02": {
+      "defect": null,
+      "expected_allowed": true,
+      "source_line": 433
+    },
+    "HB-C03": {
+      "defect": null,
+      "expected_allowed": true,
+      "source_line": 429
+    },
+    "HB-C04": {
+      "defect": null,
+      "expected_allowed": true,
+      "source_line": 178
+    },
+    "HB-C05": {
+      "defect": null,
+      "expected_allowed": true,
+      "source_line": 126
+    },
+    "HB-C06": {
+      "defect": null,
+      "expected_allowed": true,
+      "source_line": 316
+    },
+    "HB-C07": {
+      "defect": null,
+      "expected_allowed": true,
+      "source_line": 424
+    },
+    "HB-C08": {
+      "defect": null,
+      "expected_allowed": true,
+      "source_line": 141
+    },
+    "HB-C09": {
+      "defect": null,
+      "expected_allowed": true,
+      "source_line": 421
+    },
+    "HB-C10": {
+      "defect": null,
+      "expected_allowed": true,
+      "source_line": 96
+    },
+    "HB-C11": {
+      "defect": null,
+      "expected_allowed": true,
+      "source_line": 166
+    },
+    "HB-C12": {
+      "defect": null,
+      "expected_allowed": true,
+      "source_line": 229
+    },
+    "HB-C13": {
+      "defect": null,
+      "expected_allowed": true,
+      "source_line": 427
+    },
+    "HB-C14": {
+      "defect": null,
+      "expected_allowed": true,
+      "source_line": 449
+    },
+    "HB-C15": {
+      "defect": null,
+      "expected_allowed": true,
+      "source_line": 239
+    },
+    "HB-C16": {
+      "defect": null,
+      "expected_allowed": true,
+      "source_line": 484
+    },
+    "HB-C17": {
+      "defect": null,
+      "expected_allowed": true,
+      "source_line": 185
+    },
+    "HB-C18": {
+      "defect": null,
+      "expected_allowed": true,
+      "source_line": 227
+    },
+    "HB-C19": {
+      "defect": null,
+      "expected_allowed": true,
+      "source_line": 295
+    },
+    "HB-C20": {
+      "defect": null,
+      "expected_allowed": true,
+      "source_line": 486
+    },
+    "HB-C21": {
+      "defect": null,
+      "expected_allowed": true,
+      "source_line": 197
+    },
+    "HB-C22": {
+      "defect": null,
+      "expected_allowed": true,
+      "source_line": 511
+    },
+    "HB-C23": {
+      "defect": null,
+      "expected_allowed": true,
+      "source_line": 321
+    },
+    "HB-C24": {
+      "defect": null,
+      "expected_allowed": true,
+      "source_line": 294
+    },
+    "HB-C25": {
+      "defect": null,
+      "expected_allowed": true,
+      "source_line": 236
+    },
+    "HB-C26": {
+      "defect": null,
+      "expected_allowed": true,
+      "source_line": 250
+    },
+    "HB-C27": {
+      "defect": null,
+      "expected_allowed": true,
+      "source_line": 151
+    },
+    "HB-C28": {
+      "defect": null,
+      "expected_allowed": true,
+      "source_line": 47
+    },
+    "HB-C29": {
+      "defect": null,
+      "expected_allowed": true,
+      "source_line": 53
+    },
+    "HB-C30": {
+      "defect": null,
+      "expected_allowed": true,
+      "source_line": 86
+    }
+  },
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "n_bad": 30,
+  "n_clean": 30,
+  "schema": "TRACK1-HIDDEN-ANSWER-KEY/1",
+  "seed": 20261230
+}

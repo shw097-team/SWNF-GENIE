@@ -1,0 +1,25 @@
+{
+  "activated_in": "TRACK1_OWN_LEDGER_ONLY",
+  "candidate_id": "track1-001",
+  "candidate_subject_digest": "sha256:1c52247d88910d8e36eebc9eea0cac2e76d8aabe2362e3038293e93eb63d1c4f",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "current_baseline_pack_digest": "sha256:80472a081d961ea1f811ca2cc6c3e2aa1e59f8737e355a82b20b812dbc343a89",
+  "current_baseline_v1_1_modified": false,
+  "note": "Additive minor candidate activated only in Track1 own governance ledger after independent second-seat PASS with blocking=0/major=0; actual baseline change requires Track3 governance minor process.",
+  "schema": "TRACK1-GOVERNANCE-CANDIDATE-ACTIVATION/1",
+  "second_seat_gate": {
+    "activated": true,
+    "blocking": 0,
+    "candidate_subject_digest": "sha256:1c52247d88910d8e36eebc9eea0cac2e76d8aabe2362e3038293e93eb63d1c4f",
+    "claim_ceiling": "TEST_ENV_ONLY",
+    "current_baseline_modified": false,
+    "majors": 0,
+    "reason": "PASS",
+    "recorded_at_utc": "2026-12-29T02:16:05Z",
+    "review_digest": "522c72269f53dc2227ea663a0c72037c4a756cffa15c7b0716f9e7341ae5e79d",
+    "reviewer": "seat2-reviewer-A",
+    "schema": "GENIEFULL-GOVERNANCE-SECOND-SEAT-GATE/1",
+    "scope": "TRACK1_OWN_LEDGER_ONLY_NOT_CURRENT_BASELINE",
+    "verdict": "PASS"
+  }
+}

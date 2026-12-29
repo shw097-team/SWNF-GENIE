@@ -1,0 +1,336 @@
+{
+  "answers": [
+    {
+      "answer_excerpt": "| **Publisher/Release Authority** [C11-05d7890b2e45|L0-007178:574|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] | TERM／PAVE | Publisher/Release Authority 是 F16-01 Release／Readback 的發布權責角色；May publish only after applicable gates and tokens（僅在適用的 gates 與 tokens 均滿足後方得發布）。 |",
+      "citations": [
+        {
+          "baseline_version": "baseline-v1.1",
+          "concept_id": "C11-05d7890b2e45",
+          "digest": "v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5",
+          "locator": "L0-007178:574"
+        }
+      ],
+      "question_id": "BD-FAM-01"
+    },
+    {
+      "answer_excerpt": "| **Verify Grant Scope/Expiry** [C11-140e4ee75a0d|L0-000388:17339-17348|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] | TERM／PAVE | Verify Grant Scope/Expiry：grant 用於 bounded projection 前必須驗證其 scope 與 expiry；epoch／revocation 變更使依賴快取與收據失效。 |",
+      "citations": [
+        {
+          "baseline_version": "baseline-v1.1",
+          "concept_id": "C11-140e4ee75a0d",
+          "digest": "v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5",
+          "locator": "L0-000388:17339-17348"
+        }
+      ],
+      "question_id": "BD-FAM-02"
+    },
+    {
+      "answer_excerpt": "| **Human/Release Gate Last** [C11-15f29ef7f86e|L0-000360:11531|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] | MECHANISM／PAVE | Human/Release Gate Last：no local author-side document may self-mint production acceptance（人類／發布閘門必須位於最後）。 |",
+      "citations": [
+        {
+          "baseline_version": "baseline-v1.1",
+          "concept_id": "C11-15f29ef7f86e",
+          "digest": "v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5",
+          "locator": "L0-000360:11531"
+        }
+      ],
+      "question_id": "BD-FAM-03"
+    },
+    {
+      "answer_excerpt": "| **ConvergenceHandoff** [C11-05714e291dde|L0-000389:3621|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] | TERM／IOEL | ConvergenceHandoff：由 XDCS/XHDF Lead 向 FAR/domain owner 傳遞不可變 portfolio、契約與 authority ceiling 的收斂交接機制。 |",
+      "citations": [
+        {
+          "baseline_version": "baseline-v1.1",
+          "concept_id": "C11-05714e291dde",
+          "digest": "v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5",
+          "locator": "L0-000389:3621"
+        }
+      ],
+      "question_id": "BD-FAM-04"
+    },
+    {
+      "answer_excerpt": "| 演化資格（K-EVOLUTION-ELIGIBILITY） | IOEL | **PARTIAL** | CROSS_SESSION_HANDOFF/2 定義跨工作階段交接契約；Handoff Artifact 承載 construction content；Producer/Consumer Initial State 具 schema/authority precondition；PromotionDecision 是唯一可改 lifecycle 的 authority receipt，不是 Gate 或 RuntimeBinding。；來源：research 39 §三 接口契約 / 40 §五 / Gen1 MODULE-CONTRACT.md | [C11-d90edfeee1c3|L0-000359:158|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] [C11-f0bf6476e8e6|L0-003068:7175|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] [C11-05f11665cd43|L0",
+      "citations": [
+        {
+          "baseline_version": "baseline-v1.1",
+          "concept_id": "C11-d90edfeee1c3",
+          "digest": "v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5",
+          "locator": "L0-000359:158"
+        },
+        {
+          "baseline_version": "baseline-v1.1",
+          "concept_id": "C11-f0bf6476e8e6",
+          "digest": "v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5",
+          "locator": "L0-003068:7175"
+        },
+        {
+          "baseline_version": "baseline-v1.1",
+          "concept_id": "C11-05f11665cd43",
+          "digest": "v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5",
+          "locator": "L0-007149:3121"
+        },
+        {
+          "baseline_version": "baseline-v1.1",
+          "concept_id": "C11-d3552ec714cb",
+          "digest": "v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5",
+          "locator": "L0-007150:1086"
+        }
+      ],
+      "question_id": "BD-FAM-05"
+    },
+    {
+      "answer_excerpt": "| **Blind Retry** [C11-08ef6e4b56c6|L0-000356:2513|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] | TERM／IOEL;K-EFFECT-RECONCILIATION | Blind Retry 是在 UNKNOWN_EFFECT 尚未對帳前直接重試的 CRITICAL 風險,應以 reconcile 處理。 |",
+      "citations": [
+        {
+          "baseline_version": "baseline-v1.1",
+          "concept_id": "C11-08ef6e4b56c6",
+          "digest": "v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5",
+          "locator": "L0-000356:2513"
+        }
+      ],
+      "question_id": "BD-FAM-06"
+    },
+    {
+      "answer_excerpt": "| **共享降權能力投影** [C11-077e849f0206|L0-001570:75|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] | TERM／CAME | 共享降權能力投影：公共記憶池僅共享經降權、脫敏、可驗證且可重用之證據投影,而非暴露原始敏感資料的機制。 |",
+      "citations": [
+        {
+          "baseline_version": "baseline-v1.1",
+          "concept_id": "C11-077e849f0206",
+          "digest": "v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5",
+          "locator": "L0-001570:75"
+        }
+      ],
+      "question_id": "BD-FAM-07"
+    },
+    {
+      "answer_excerpt": "| **Provenance Ref** [C11-0d00e5ac1bd7|L0-003077:4874|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] | TERM／CAME | Provenance Ref 是 provenance evidence 的參照,僅對 provenance predicate 有效,且僅於政策要求 provenance 時觸發 HOLD。 |",
+      "citations": [
+        {
+          "baseline_version": "baseline-v1.1",
+          "concept_id": "C11-0d00e5ac1bd7",
+          "digest": "v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5",
+          "locator": "L0-003077:4874"
+        }
+      ],
+      "question_id": "BD-FAM-08"
+    },
+    {
+      "answer_excerpt": "| **Provenance Missing(來源缺失)** [C11-10a093c863b7|L0-000357:26759|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] | TERM／CAME | Provenance Missing(來源缺失)：Provenance Missing 指 active truth 缺少 provenance;此狀態必須進入 QUARANTINE。 |",
+      "citations": [
+        {
+          "baseline_version": "baseline-v1.1",
+          "concept_id": "C11-10a093c863b7",
+          "digest": "v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5",
+          "locator": "L0-000357:26759"
+        }
+      ],
+      "question_id": "BD-FAM-09"
+    },
+    {
+      "answer_excerpt": "| **State 投影(State Projection)** [C11-022800e65ecc|L0-006685:116|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] | STATE_MACHINE／SPFR | State 投影(State Projection)：State 投影 指 L1/L2 僅能將其 native state 投影到作為 semantic contract 的 L0,不得反向定義 L0;L0 由 ASCE 掌握。 |",
+      "citations": [
+        {
+          "baseline_version": "baseline-v1.1",
+          "concept_id": "C11-022800e65ecc",
+          "digest": "v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5",
+          "locator": "L0-006685:116"
+        }
+      ],
+      "question_id": "BD-FAM-10"
+    },
+    {
+      "answer_excerpt": "| **Derived Projection(衍生投影)** [C11-11722944bc34|L0-000368:26126|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] | TERM／SPFR | Derived Projection(衍生投影)：Derived Projection 是 VHEG 的機器表徵形式,屬由來源推導的投影而非 Event。 |",
+      "citations": [
+        {
+          "baseline_version": "baseline-v1.1",
+          "concept_id": "C11-11722944bc34",
+          "digest": "v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5",
+          "locator": "L0-000368:26126"
+        }
+      ],
+      "question_id": "BD-FAM-11"
+    },
+    {
+      "answer_excerpt": "| **Decision-Support Projections** [C11-1523c17c8539|L0-000354:14110|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] | TERM／SPFR | Decision-Support Projections：decision-support projections；任何 hard veto（rights／security／qualification／effect ceiling）由原 owner 執行。 |",
+      "citations": [
+        {
+          "baseline_version": "baseline-v1.1",
+          "concept_id": "C11-1523c17c8539",
+          "digest": "v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5",
+          "locator": "L0-000354:14110"
+        }
+      ],
+      "question_id": "BD-FAM-12"
+    },
+    {
+      "answer_excerpt": "| **Failure Card** [C11-2608b94d093d|L0-001553:297|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] | TERM／LAFE | 針對錯誤資料、鏈上失敗或 registry mismatch 建立結構化 failure card 的失敗記錄機制。 |",
+      "citations": [
+        {
+          "baseline_version": "baseline-v1.1",
+          "concept_id": "C11-2608b94d093d",
+          "digest": "v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5",
+          "locator": "L0-001553:297"
+        }
+      ],
+      "question_id": "BD-FAM-13"
+    },
+    {
+      "answer_excerpt": "| **PromotionReducer** [C11-28fb08e2c891|L0-000275:2941|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] | TERM／PAVE;LAFE;K-EVOLUTION-ELIGIBILITY | PromotionReducer 執行候選升格判定。 |",
+      "citations": [
+        {
+          "baseline_version": "baseline-v1.1",
+          "concept_id": "C11-28fb08e2c891",
+          "digest": "v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5",
+          "locator": "L0-000275:2941"
+        }
+      ],
+      "question_id": "BD-FAM-14"
+    },
+    {
+      "answer_excerpt": "| **Shared/Fleet** [C11-2ed8156b56a1|L0-000359:14615|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] | TERM／LAFE | Shared/Fleet 是跨 tenant/fleet 的共享機制,須符合 consent、de-identification 與 policy,並嚴格執行 tenant/retention 界線。 |",
+      "citations": [
+        {
+          "baseline_version": "baseline-v1.1",
+          "concept_id": "C11-2ed8156b56a1",
+          "digest": "v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5",
+          "locator": "L0-000359:14615"
+        }
+      ],
+      "question_id": "BD-FAM-15"
+    },
+    {
+      "answer_excerpt": "| **CEL** [C11-d822c6819c39|PACK40:133|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] | TERM／PAVE | CEL：與表格規則共同構成 PAVE 唯一執法面（表格＋CEL）的政策表達式能力。 |",
+      "citations": [
+        {
+          "baseline_version": "baseline-v1.1",
+          "concept_id": "C11-d822c6819c39",
+          "digest": "v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5",
+          "locator": "PACK40:133"
+        }
+      ],
+      "question_id": "BD-CONF-01"
+    },
+    {
+      "answer_excerpt": "CAME 擁有五層規矩、引擎選型、寫入閘、provenance／到期、RCA 三型、召回量測與 manifest；不派工、不判完成；記憶是索引、帳本是真相，單向引用禁雙寫。邊界見 [C11-cdb87f897d9b|PACK40:119-123|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-8b5a49fb631f|L0-000359:14734|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-b133245876ae|L0-000985:265|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-aab3d010bf4d|L0-000379:22061|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]。一期引擎口徑為 FTS5，見 [C",
+      "citations": [
+        {
+          "baseline_version": "baseline-v1.1",
+          "concept_id": "C11-cdb87f897d9b",
+          "digest": "v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5",
+          "locator": "PACK40:119-123"
+        },
+        {
+          "baseline_version": "baseline-v1.1",
+          "concept_id": "C11-8b5a49fb631f",
+          "digest": "v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5",
+          "locator": "L0-000359:14734"
+        },
+        {
+          "baseline_version": "baseline-v1.1",
+          "concept_id": "C11-b133245876ae",
+          "digest": "v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5",
+          "locator": "L0-000985:265"
+        },
+        {
+          "baseline_version": "baseline-v1.1",
+          "concept_id": "C11-aab3d010bf4d",
+          "digest": "v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5",
+          "locator": "L0-000379:22061"
+        },
+        {
+          "baseline_version": "baseline-v1.1",
+          "concept_id": "C11-176ca5789d9a",
+          "digest": "v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5",
+          "locator": "L0-000275:542"
+        },
+        {
+          "baseline_version": "baseline-v1.1",
+          "concept_id": "C11-93b03991996f",
+          "digest": "v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5",
+          "locator": "L0-006118:848"
+        },
+        {
+          "baseline_version": "baseline-v1.1",
+          "concept_id": "C11-d54157f12051",
+          "digest": "v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5",
+          "locator": "L0-000310:14145"
+        },
+        {
+          "baseline_version": "baseline-v1.1",
+          "concept_id": "C11-c14f24ec3d6d",
+          "digest": "v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5",
+          "locator": "L0-000357:483"
+        },
+        {
+          "baseline_version": "baseline-v1.1",
+          "concept_id": "C11-54e069a67350",
+          "digest": "v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5",
+          "locator": "L0-000902:933"
+        },
+        {
+          "baseline_version": "baseline-v1.1",
+          "concept_id": "C11-28ec5e03daee",
+          "digest": "v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5",
+          "locator": "L0-000310:10490"
+        },
+        {
+          "baseline_version": "baseline-v1.1",
+          "concept_id": "C11-1dedee374a73",
+          "digest": "v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5",
+          "locator": "L0-000366:15724"
+        },
+        {
+          "baseline_version": "baseline-v1.1",
+          "concept_id": "C11-a15aeefb240b",
+          "digest": "v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5",
+          "locator": "L0-000366:9267"
+        },
+        {
+          "baseline_version": "baseline-v1.1",
+          "concept_id": "C11-fee1005f1166",
+          "digest": "v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5",
+          "locator": "L0-001547:668"
+        },
+        {
+          "baseline_version": "baseline-v1.1",
+          "concept_id": "C11-82f065a1d302",
+          "digest": "v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5",
+          "locator": "L0-000275:11025"
+        }
+      ],
+      "question_id": "BD-CONF-02"
+    },
+    {
+      "answer_excerpt": "3. **只停等 Owner 接受一次**；v1.1 先由第二席 checker 複核過門。見 [C11-58cb9c1f6cb2|OWNER-INSTRUCTION-2026-12-28:21|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-bc9ffcb851d8|OWNER-INSTRUCTION-2026-12-28:10|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-4ebfaab79436|V3-STANDARD:152|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]、[C11-390b33e7a0b5|V3-STANDARD:152|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5]。",
+      "citations": [
+        {
+          "baseline_version": "baseline-v1.1",
+          "concept_id": "C11-58cb9c1f6cb2",
+          "digest": "v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5",
+          "locator": "OWNER-INSTRUCTION-2026-12-28:21"
+        },
+        {
+          "baseline_version": "baseline-v1.1",
+          "concept_id": "C11-bc9ffcb851d8",
+          "digest": "v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5",
+          "locator": "OWNER-INSTRUCTION-2026-12-28:10"
+        },
+        {
+          "baseline_version": "baseline-v1.1",
+          "concept_id": "C11-4ebfaab79436",
+          "digest": "v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5",
+          "locator": "V3-STANDARD:152"
+        },
+        {
+          "baseline_version": "baseline-v1.1",
+          "concept_id": "C11-390b33e7a0b5",
+          "digest": "v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5",
+          "locator": "V3-STANDARD:152"
+        }
+      ],
+      "question_id": "BD-CONF-03"
+    }
+  ],
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "input_surface": "BASELINE-V1.1.md only"
+}

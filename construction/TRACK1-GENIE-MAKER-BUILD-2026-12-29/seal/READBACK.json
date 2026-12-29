@@ -1,0 +1,10 @@
+{
+  "archive_sha256": "04afd60464a6dad23c084d80b853a4d001aeabee283d1bac4599e46384dcb920",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "files_checked": 177,
+  "mismatches": [],
+  "missing": [],
+  "readback_dir": "<TICKET_ROOT>\\seal\\readback",
+  "readback_ok": true,
+  "schema": "TRACK1-SEAL-READBACK/1"
+}

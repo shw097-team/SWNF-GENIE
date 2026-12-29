@@ -1,0 +1,301 @@
+{
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "generated_at_utc": "2026-12-29T01:36:23.673219+00:00",
+  "inputs": [
+    {
+      "bytes": 887,
+      "exists": true,
+      "name": "AES_CURRENT_STATUS",
+      "path": "<AES_WORKSPACE>\\CURRENT-STATUS.json",
+      "sha256": "519e387aa233a83e7a388ac4fae038eaff3ed9eca64fbe55673212e1565fb20f"
+    },
+    {
+      "bytes": 14296,
+      "exists": true,
+      "name": "GEN1_SWNF_HANDOFF",
+      "path": "<SWNF_WORKSPACE>\\SWNF GENIE_Workspace\\gen1\\HANDOFF.md",
+      "sha256": "1968d81e17cef032d7f05399e00d17113002ed3f526e503401521f7f0c0e69c6"
+    },
+    {
+      "bytes": 12227,
+      "exists": true,
+      "name": "GEN1_SWNF_EXIT_REPORT",
+      "path": "<SWNF_WORKSPACE>\\SWNF GENIE_Workspace\\gen1\\EXIT-REPORT.md",
+      "sha256": "f1286309bdf5997ce09857b9130499080b357025c18afe311be8215e199517eb"
+    },
+    {
+      "bytes": 14296,
+      "exists": true,
+      "name": "GEN1_MAKER_HANDOFF",
+      "path": "<SWNF_WORKSPACE>\\GENIE MAKER_Workspace\\gen1\\HANDOFF.md",
+      "sha256": "1968d81e17cef032d7f05399e00d17113002ed3f526e503401521f7f0c0e69c6"
+    },
+    {
+      "bytes": 5399,
+      "exists": true,
+      "name": "GEN1_MEAS_HANDOFF_S3",
+      "path": "<SWNF_WORKSPACE>\\SWNF GENIE_Workspace\\gen1\\measurement\\acc1-shadow-2026-12-28\\HANDOFF-S3.md",
+      "sha256": "783205c338dc24626cc133573e33a0ef98652e391e984907478c4a766d6c8c67"
+    },
+    {
+      "bytes": 9488,
+      "exists": true,
+      "name": "GEN1_MEAS_EXIT_REPORT",
+      "path": "<SWNF_WORKSPACE>\\SWNF GENIE_Workspace\\gen1\\measurement\\acc1-shadow-2026-12-28\\EXIT-REPORT.md",
+      "sha256": "cff5b68a512bff14ecf0ff98786d322f42a5f4d5c7163ba49dc65e9eedb60682"
+    },
+    {
+      "bytes": 13551,
+      "exists": true,
+      "name": "GEN1_MEAS_EXIT_GATE",
+      "path": "<SWNF_WORKSPACE>\\SWNF GENIE_Workspace\\gen1\\measurement\\acc1-shadow-2026-12-28\\receipts\\EXIT-GATE.json",
+      "sha256": "0e901d3e6b819d907269e2d70bf5c332f8c41846190f15267f88c30af7379c6f"
+    },
+    {
+      "bytes": 23340,
+      "exists": true,
+      "name": "GEN1_MEAS_RESIDUAL_LEDGER",
+      "path": "<SWNF_WORKSPACE>\\SWNF GENIE_Workspace\\gen1\\measurement\\acc1-shadow-2026-12-28\\receipts\\RESIDUAL-LEDGER.json",
+      "sha256": "3270e86ca9d7dc1013310addd7ee1a7a42889cb896818634babd36e3fed01e05"
+    },
+    {
+      "bytes": 23018,
+      "exists": true,
+      "name": "GEN1_MEAS_THRESHOLD_ADJ_TSV",
+      "path": "<SWNF_WORKSPACE>\\SWNF GENIE_Workspace\\gen1\\measurement\\acc1-shadow-2026-12-28\\rounds\\r4\\re-adjudication\\threshold-adjudication-track1.tsv",
+      "sha256": "f4490dece510d7f964639812a3caac4370e0d13185ca54e9bceab4f45ba84679"
+    },
+    {
+      "bytes": 38170,
+      "exists": true,
+      "name": "GEN1_MEAS_MAKER_ACCUM",
+      "path": "<SWNF_WORKSPACE>\\SWNF GENIE_Workspace\\gen1\\measurement\\acc1-shadow-2026-12-28\\maker\\accumulation.json",
+      "sha256": "36eab65b0aaaa0df0f09be3b70b5e2aa8950559cd881a8016c7967392b98b45d"
+    },
+    {
+      "bytes": 5221,
+      "exists": true,
+      "name": "T3_ACCEPTANCE_CARD",
+      "path": "<SWNF_WORKSPACE>\\TRACK3-BASELINE-V1.1-2026-12-28\\ACCEPTANCE-CARD.md",
+      "sha256": "7ba316f15ebe23668bcb7e4119c46c13b3da7ed9851361eda9cadd225df56e08"
+    },
+    {
+      "bytes": 2870,
+      "exists": true,
+      "name": "T3_HANDOFF",
+      "path": "<SWNF_WORKSPACE>\\TRACK3-BASELINE-V1.1-2026-12-28\\HANDOFF.md",
+      "sha256": "b095b33fa25e297dad0986bbaaf16bc947b4a07697c85074fbf6b843b22c3d5d"
+    },
+    {
+      "bytes": 460,
+      "exists": true,
+      "name": "T3_PACK_DIGEST",
+      "path": "<SWNF_WORKSPACE>\\TRACK3-BASELINE-V1.1-2026-12-28\\baseline-v1.1\\PACK-DIGEST.json",
+      "sha256": "d63d791f544eaf9a527db849736e4f6004d4cbe00fa1bd42170b63ebe3cd176f"
+    },
+    {
+      "bytes": 3682,
+      "exists": true,
+      "name": "T3_BASELINE_MANIFEST",
+      "path": "<SWNF_WORKSPACE>\\TRACK3-BASELINE-V1.1-2026-12-28\\baseline-v1.1\\BASELINE-MANIFEST.json",
+      "sha256": "dcc90b0d2624438b9245ff48e3c693f6bca6550d0d0e27a016f1ed9fc6eadf1a"
+    },
+    {
+      "bytes": 607,
+      "exists": true,
+      "name": "T3_VERSION",
+      "path": "<SWNF_WORKSPACE>\\TRACK3-BASELINE-V1.1-2026-12-28\\baseline-v1.1\\VERSION.json",
+      "sha256": "80d137503bf02dc3142ef113492f17411884bd6c5752c75b55d7db268f4be5e8"
+    },
+    {
+      "bytes": 276572,
+      "exists": true,
+      "name": "T3_CONCEPT_REGISTRY",
+      "path": "<SWNF_WORKSPACE>\\TRACK3-BASELINE-V1.1-2026-12-28\\baseline-v1.1\\concept-registry-v1.1.tsv",
+      "sha256": "4bea6873aa4870ab9f5867581de646386a95cc99acd6c8fd446a861d903d8a9a"
+    },
+    {
+      "bytes": 9605,
+      "exists": true,
+      "name": "T3_CONFLICTS",
+      "path": "<SWNF_WORKSPACE>\\TRACK3-BASELINE-V1.1-2026-12-28\\baseline-v1.1\\conflicts-v1.1.tsv",
+      "sha256": "bcea88785c17d912b7f8082bb132de560e8ddf1a7dcafcb7f1be0216f641ba42"
+    },
+    {
+      "bytes": 12764,
+      "exists": true,
+      "name": "T3_ALIASES",
+      "path": "<SWNF_WORKSPACE>\\TRACK3-BASELINE-V1.1-2026-12-28\\baseline-v1.1\\concept-aliases-v1.1.tsv",
+      "sha256": "9d1df313c158b8583cec8aed1b34aeda4ca9f13a6037f8cb97c3a4af0bfdba97"
+    },
+    {
+      "bytes": 1357,
+      "exists": true,
+      "name": "T3_DRIFT_POLICY",
+      "path": "<SWNF_WORKSPACE>\\TRACK3-BASELINE-V1.1-2026-12-28\\drift\\drift-policy.json",
+      "sha256": "afc6ba2bf685b5900e336a7f8c0d36668cb30c6dc449218863103dfc5a9df46f"
+    },
+    {
+      "bytes": 869,
+      "exists": true,
+      "name": "T3_DRIFT_FIVE_NUMBERS",
+      "path": "<SWNF_WORKSPACE>\\TRACK3-BASELINE-V1.1-2026-12-28\\drift\\drift-five-numbers.json",
+      "sha256": "05fca38d74635480597aaf22620cc68b85abd4c294e3899dd8f9f42aa7679d29"
+    },
+    {
+      "bytes": 58488,
+      "exists": true,
+      "name": "T3_DRIFT_ENFORCEMENT",
+      "path": "<SWNF_WORKSPACE>\\TRACK3-BASELINE-V1.1-2026-12-28\\evidence\\drift-enforcement.json",
+      "sha256": "837659d84bad4eaf78eec391b43a10440392f26420751eefa646556446c41df8"
+    },
+    {
+      "bytes": 1074,
+      "exists": true,
+      "name": "T3_INTERFACE_TRACK1",
+      "path": "<SWNF_WORKSPACE>\\TRACK3-BASELINE-V1.1-2026-12-28\\interfaces\\TRACK1.md",
+      "sha256": "ef478608b5d85009b3c2ddb44cfb6f47c2e4c5b2c0438cf61e3fa911646795a8"
+    },
+    {
+      "bytes": 1497,
+      "exists": true,
+      "name": "T3_INTERFACE_S3",
+      "path": "<SWNF_WORKSPACE>\\TRACK3-BASELINE-V1.1-2026-12-28\\interfaces\\S3.md",
+      "sha256": "3c41344826b7bd891f9377edcf8170442de840c0e5a2e193cfd1fe441e611f70"
+    },
+    {
+      "bytes": 184803,
+      "exists": true,
+      "name": "T2_SUPPLY_MANIFEST",
+      "path": "<E12_WORKSPACE>\\AES_CKRS_LOOP_E12_CRE_KAF_BLUEPRINT_2026-12-25\\track2-closure-2026-12-29\\supply-v3\\SUPPLY-MANIFEST.json",
+      "sha256": "b3896e1d03e855e5378aca3818ccc46fbe48aa27ac85e109823adbefcab7fcbf"
+    },
+    {
+      "bytes": 1205,
+      "exists": true,
+      "name": "T2_SUPPLY_RECEIPT",
+      "path": "<E12_WORKSPACE>\\AES_CKRS_LOOP_E12_CRE_KAF_BLUEPRINT_2026-12-25\\track2-closure-2026-12-29\\supply-v3\\SUPPLY-RECEIPT.json",
+      "sha256": "2736cf7382aef8791b96c5aaae7d988442c2d782ca82f4c7769f69b210d066f9"
+    },
+    {
+      "bytes": 4535,
+      "exists": true,
+      "name": "T2_ENVELOPE_V3",
+      "path": "<E12_WORKSPACE>\\AES_CKRS_LOOP_E12_CRE_KAF_BLUEPRINT_2026-12-25\\track2-closure-2026-12-29\\shadow\\TRACK1-HANDOFF-ENVELOPE-V3.json",
+      "sha256": "354f1c4c06cf8c68f2834955f785725393447240ecc768c3364aad9862b4de2b"
+    },
+    {
+      "bytes": 11659,
+      "exists": true,
+      "name": "T2_BACKFLOW_SPEC",
+      "path": "<E12_WORKSPACE>\\AES_CKRS_LOOP_E12_CRE_KAF_BLUEPRINT_2026-12-25\\track2-closure-2026-12-29\\shadow\\BACKFLOW-RECEIVER-SPEC.json",
+      "sha256": "218571cf26a7beed2e1689eb3f5d4a048455d01f58a54e4d7013de88415d54ea"
+    },
+    {
+      "bytes": 5429,
+      "exists": true,
+      "name": "T2_S3_HANDOFF",
+      "path": "<E12_WORKSPACE>\\AES_CKRS_LOOP_E12_CRE_KAF_BLUEPRINT_2026-12-25\\track2-closure-2026-12-29\\s3-prep\\S3-HANDOFF.md",
+      "sha256": "a9998f7624ee9fb7f88c39b3828eac0ad38a08d20474736c57037ff3ae3b6aa3"
+    },
+    {
+      "bytes": 3980,
+      "exists": true,
+      "name": "T2_CLOSURE_GOAL",
+      "path": "<E12_WORKSPACE>\\AES_CKRS_LOOP_E12_CRE_KAF_BLUEPRINT_2026-12-25\\track2-closure-2026-12-29\\GOAL.md",
+      "sha256": "41b3080eb897b4d70efcd106dab38a6262674bf2e86adf0d76589ce15d5eec77"
+    },
+    {
+      "bytes": 8784,
+      "exists": true,
+      "name": "L13_HANDOFF",
+      "path": "<AES_WORKSPACE>\\construction\\SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01\\HANDOFF.md",
+      "sha256": "85eda31515e74e59152ef98ba765e2ae8debd096500cbccaaecf76f742e239e1"
+    },
+    {
+      "bytes": 8425,
+      "exists": true,
+      "name": "L13_CLOSEOUT",
+      "path": "<AES_WORKSPACE>\\construction\\SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01\\CLOSEOUT.md",
+      "sha256": "29159f85de3297adae6afdd2214390db0ec6ff4d3b03dc41f84de419e8a3ab33"
+    },
+    {
+      "bytes": 14379,
+      "exists": true,
+      "name": "L13_T06_RECEIPT",
+      "path": "<AES_WORKSPACE>\\construction\\SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01\\evidence\\T06\\T06-TASK-RECEIPT.json",
+      "sha256": "e9740a69dee055364b0a038db82aaff942d382e161c146f31c21f4b8cba9c2a2"
+    },
+    {
+      "bytes": 10493,
+      "exists": true,
+      "name": "L13_T07_RECEIPT",
+      "path": "<AES_WORKSPACE>\\construction\\SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01\\evidence\\T07\\T07-TASK-RECEIPT.json",
+      "sha256": "254e1f5fe6b663ccd14d8facfa49f6709acd8fcd34a76d168dc66efa2f553b54"
+    },
+    {
+      "bytes": 3449,
+      "exists": true,
+      "name": "L13_T6_DECISION",
+      "path": "<AES_WORKSPACE>\\construction\\SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01\\evidence\\T01\\t6-takeover\\decision.json",
+      "sha256": "55fae976e5cefa50412a9ff53ef4c1146f4b06fb199f661c5e4a8ba02914e8c9"
+    },
+    {
+      "bytes": 4254,
+      "exists": true,
+      "name": "L13_T6_TAKEOVER_RECEIPT",
+      "path": "<AES_WORKSPACE>\\construction\\SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01\\evidence\\T01\\t6-takeover\\T6-TAKEOVER-RECEIPT.json",
+      "sha256": "2ba570e2f2688375190eab6e183c261ad9c792af31c339e69403d5fb44e8777c"
+    },
+    {
+      "bytes": 2878,
+      "exists": true,
+      "name": "L13_RESIDUALS_FOUR_COLS",
+      "path": "<AES_WORKSPACE>\\construction\\SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01\\evidence\\T06\\RESIDUALS-FOUR-COLUMNS.md",
+      "sha256": "96d957e2a742ae658e6261bb96f863e5dabf64c7cd403f5d12108647be82b489"
+    },
+    {
+      "bytes": 9786,
+      "exists": true,
+      "name": "P1_CLOSEOUT_REPORT",
+      "path": "<AES_WORKSPACE>\\construction\\AES-P1-UPGRADE-2026-12-28-01\\CLOSEOUT-REPORT.md",
+      "sha256": "53ac395ec02d830a8a8ee08305d6330a1d079f55a17f0c35e19d57a23a2426dc"
+    },
+    {
+      "bytes": 4607,
+      "exists": true,
+      "name": "P2_GOAL",
+      "path": "<AES_WORKSPACE>\\construction\\AES-P2-UPGRADE-2026-12-29-01\\GOAL.md",
+      "sha256": "3df84e84e794a841b44c0632e46b2098487680a602c8f8245f408ac829319fa5"
+    },
+    {
+      "bytes": 230,
+      "exists": true,
+      "name": "P2_HANDOFF",
+      "path": "<AES_WORKSPACE>\\construction\\AES-P2-UPGRADE-2026-12-29-01\\HANDOFF.md",
+      "sha256": "a97e6e3d8f4b0f431b6e9f142b7916a6e7060ef74626247614efbcd2286915b8"
+    },
+    {
+      "bytes": 349476,
+      "exists": true,
+      "name": "SEAT2_MANIFEST",
+      "path": "<AES_WORKSPACE>\\fleet\\seat2-claude-code\\MANIFEST.sha256",
+      "sha256": "552eacdc59fd57f6a9606a113af9e8e11d6f220c6a7cf4d9acba87bb34514b51"
+    },
+    {
+      "bytes": 1385,
+      "exists": true,
+      "name": "WO_L3_CHECK",
+      "path": "<AES_WORKSPACE>\\fleet\\l1l2-lite\\dogfood\\WO-AES-L3-CHECK-001.json",
+      "sha256": "061961e13310c31cd7a3ca2a542adef2e86986a401e687dc9cf38c39755f11de"
+    },
+    {
+      "bytes": 4969,
+      "exists": true,
+      "name": "GEN1_WO_TRUTH_EVENTS",
+      "path": "<SWNF_WORKSPACE>\\SWNF GENIE_Workspace\\gen1\\ledger\\wo-truth-events.json",
+      "sha256": "a3b968e45e65d5d27780b9ddb215825877f2efdfff03aa99c334d4118970fe0d"
+    }
+  ],
+  "schema": "TRACK1-INPUT-PINS/1"
+}

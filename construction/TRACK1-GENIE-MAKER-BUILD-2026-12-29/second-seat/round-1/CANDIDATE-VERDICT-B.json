@@ -1,0 +1,19 @@
+{
+  "schema": "TRACK1-CANDIDATE-SECOND-SEAT-VERDICT-B/1",
+  "reviewer": "seat2-reviewer-B",
+  "round": 1,
+  "model_label": "SAME_MODEL_BOUNDED_DEEPSEEK_V4_1_FLASH_FRESH_CONTEXT",
+  "candidate_id": "track1-001",
+  "candidate_version": "baseline-v1.1+track1-001",
+  "verdict": "PASS",
+  "blocking": 0,
+  "major": 0,
+  "review_digest": "522c72269f53dc2227ea663a0c72037c4a756cffa15c7b0716f9e7341ae5e79d",
+  "review_digest_prefixed": "sha256:522c72269f53dc2227ea663a0c72037c4a756cffa15c7b0716f9e7341ae5e79d",
+  "rationale": "Independent recompute: GOVERNANCE/CANDIDATE-v1.1+track1-001/CANDIDATE.json sha256=522c7226…; additive_only=true, change_class=MINOR (concept_add), delete_list=[], base_pack_digest=sha256:80472a08… (recomputed from current baseline-v1.1: 17 files match, pack digest unchanged), rollback_ref=pack digest (immutable); provenance row verified at baseline-v1.1/concept-map-v1-to-v1.1.tsv line 5488: v1_concept_id=C-1868e7f11d02, v1_canonical_name=Durable Memory, action=DOWNGRADE_TO_PROVENANCE_ONLY, projection sha256 85bc66b0bbac3cf704d9bd7c5a2b3927f10aeba09a1138590ca083329b7235ff matches; candidate concept_id C11-6de4bd11b2ff = C11- + sha256('TRACK1-CANDIDATE-001|C-1868e7f11d02')[:12] and not in adopted 306 registry; subject_digest 1c52247d… recompute match; flywheel_event subject_digest == sha256(false-negative-batch2.json) match; status CANDIDATE_PENDING_SECOND_SEAT, ACTIVATION-RECORD activated=false, baseline bytes not modified. No blocking/major. Non-blocking notes: MANIFEST.json does not list later-added ACTIVATION-RECORD.json/SECOND-SEAT-REVIEW.json; row_sha256 is over a 5-field row projection, not the raw line; provenance-only source must still go through Track3 minor-version governance before any real baseline change. Per my write boundary (second-seat/round-1/ only) this file lives at second-seat/round-1/CANDIDATE-VERDICT-B.json; A seat has also written second-seat/CANDIDATE-VERDICT.json with the same PASS.",
+  "caveats": [
+    "只評候選本體（additive/provenance/rollback/基線未改），不代表票級 verdict（VERDICT-B=FAIL）",
+    "同模型 bounded（SAME_MODEL_BOUNDED），非跨家族獨立"
+  ],
+  "reviewed_at_utc": "2026-12-29T02:20:00+00:00"
+}

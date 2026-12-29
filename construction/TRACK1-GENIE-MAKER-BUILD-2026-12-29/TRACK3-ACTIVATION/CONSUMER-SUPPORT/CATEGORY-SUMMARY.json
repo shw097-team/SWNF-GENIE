@@ -1,0 +1,24 @@
+{
+  "by_category": {
+    "CAME": 43,
+    "CROSS_CUTTING": 22,
+    "GOVERNANCE": 68,
+    "IOEL": 59,
+    "KERNEL": 32,
+    "LAFE": 16,
+    "PAVE": 43,
+    "SPFR": 23
+  },
+  "by_namespace": {
+    "BASELINE-ADJUDICATION": 35,
+    "SWNF": 186,
+    "SWOF-ASCE": 8,
+    "SWOF-GENIE": 40,
+    "SWOF-PLAN": 6,
+    "SWOF-TCA": 4,
+    "SWOF-TECH": 27
+  },
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "schema": "TRACK1-T3-CONSUMER-CATEGORY-SUMMARY/1",
+  "total_concepts": 306
+}

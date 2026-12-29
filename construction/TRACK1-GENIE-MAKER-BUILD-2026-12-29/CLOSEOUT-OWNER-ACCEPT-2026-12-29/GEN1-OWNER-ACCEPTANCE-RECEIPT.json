@@ -1,0 +1,20 @@
+{
+  "accepted_at_local": "2026-12-29T10:46:00+08:00",
+  "accepted_at_utc": "2026-12-29T02:46:00Z",
+  "agent_self_signed": false,
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "gen1_directories_modified": false,
+  "gen1_handoff_bytes_unchanged": true,
+  "gen1_handoff_path": "<SWNF_WORKSPACE>\\SWNF GENIE_Workspace\\gen1\\HANDOFF.md",
+  "gen1_handoff_sha256": "1968d81e17cef032d7f05399e00d17113002ed3f526e503401521f7f0c0e69c6",
+  "gen1_handoff_sha256_at_ticket_start": "1968d81e17cef032d7f05399e00d17113002ed3f526e503401521f7f0c0e69c6",
+  "gen1_owner_acceptance_now": "OWNER_ACCEPTED",
+  "gen1_owner_acceptance_prior": "PENDING_OWNER",
+  "gen1_ticket_id": "SWNF-GENIE-L1L2-L3-FLEET-2026-12-28-01",
+  "owner_verbatim": "收尾定案（Owner 已 ACCEPT 本票交付，含 Gen1 待接受一次呈請；Owner 2026-12-29 10:46 授權上推公開 repo）",
+  "receipt_digest": "sha256:e325c4f34154c10339f40e8792c3493148c1d29a89c861a4778d9bdf180dc36d",
+  "recorded_at_utc": "2026-12-29T02:54:01Z",
+  "recorded_by": "track1-main",
+  "recorded_via": "Track1 acceptance card one-time request (Owner accepted both ticket delivery and Gen1 pending acceptance)",
+  "schema": "TRACK1-GEN1-OWNER-ACCEPTANCE-RECEIPT/1"
+}

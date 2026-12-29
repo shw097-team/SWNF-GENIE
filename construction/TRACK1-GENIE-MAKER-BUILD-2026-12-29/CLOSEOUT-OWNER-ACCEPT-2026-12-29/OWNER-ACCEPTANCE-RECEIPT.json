@@ -1,0 +1,30 @@
+{
+  "accepted_at_local": "2026-12-29T10:46:00+08:00",
+  "accepted_at_utc": "2026-12-29T02:46:00Z",
+  "agent_self_signed": false,
+  "boundaries": {
+    "acc2_enforce_enabled": false,
+    "evidence_bytes_modified": false,
+    "residuals_kept_open": true,
+    "s3_still_hold": true,
+    "seal_bytes_modified": false,
+    "soak_elapsed_zero": true
+  },
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "goal_id": "G-TRACK1-FULL-AMBP-2026-12-29",
+  "no_new_construction_repair_verification": true,
+  "owner_acceptance": "OWNER_ACCEPTED",
+  "owner_decision": "ACCEPT",
+  "owner_verbatim": "收尾定案（Owner 已 ACCEPT 本票交付，含 Gen1 待接受一次呈請；Owner 2026-12-29 10:46 授權上推公開 repo）",
+  "private_deliverable_accepted": true,
+  "receipt_digest": "sha256:747702d8239725f8da266f6beead8d5f379b50f7b59b7c6d2ce21ed8cd6d55dc",
+  "recorded_at_utc": "2026-12-29T02:54:01Z",
+  "recorded_by": "track1-main",
+  "schema": "TRACK1-OWNER-ACCEPTANCE-RECEIPT/1",
+  "scope": [
+    "accept Track1 ticket delivery",
+    "accept Gen1 pending owner_acceptance via one-time acceptance card",
+    "authorize additive public push to shw097-team/SWNF-GENIE"
+  ],
+  "ticket_id": "TRACK1-GENIE-MAKER-BUILD-2026-12-29"
+}

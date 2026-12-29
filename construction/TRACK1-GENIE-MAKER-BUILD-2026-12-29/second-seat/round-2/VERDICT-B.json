@@ -1,0 +1,103 @@
+{
+  "schema": "TRACK1-SECOND-SEAT-VERDICT/1",
+  "reviewer": "seat2-reviewer-B",
+  "round": 2,
+  "model_label": "SAME_MODEL_BOUNDED_DEEPSEEK_V4_1_FLASH_FRESH_CONTEXT",
+  "ticket_id": "TRACK1-GENIE-MAKER-BUILD-2026-12-29",
+  "subject_digest_recomputed": "sha256:e32ebf78ee8e039f2db3a306250e34afb4d364e6064477979429ba38d5c3fbbf",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "verdict": "FAIL",
+  "blocking_count": 0,
+  "major_count": 4,
+  "minor_count": 6,
+  "findings": [
+    {
+      "id": "S2B2-M01",
+      "severity": "major",
+      "area": "shared receipt ledger: stale/contradictory segment payloads with no corrective rebind",
+      "issue": "SWNF_Workspace/SHARED-RECEIPT-ACCOUNT.jsonl 本票 segment（lines 98-109，12 events，anchor sha256:fc0a6e8b…）中，多筆 payload 仍是舊狀態且無後續更正事件：segment_seq 10 T1-SEAL-READBACK-RESTORE 記 archive_sha256=552dd300d0e31529…、file_count=168、restore_ok=FALSE、seal_digest=sha256:364a1036…；與最終 seal/SEAL-RECEIPT.json（archive 0609d481…、170 檔、seal_digest sha256:2375ac8e…）及 seal/RESTORE-DRILL.json（restore_ok=true）矛盾。segment_seq 9 T1-SECOND-SEAT 記 round1_verdict/blocking/major/sha 全 null（而 round-1 VERDICT-A/B.json 早於 append 存在，皆 FAIL 3/3/8）。segment_seq 11 T1-CLOSEOUT 記 candidate_activation=null（ACTIVATION-RECORD 已於 02:16:05Z 激活 TRACK1_OWN_LEDGER_ONLY）。僅 segment_seq 12 T1-AMBP-FULL-FINAL 以 note 重新綁定 subject e32ebf78（原 seq 2 綁 3700d6a5…/raw eec683f0…），seal 與第二席/closeout 紀錄沒有對應 rebind。成因：harness/08 依 entry_id 跳過已存在事件，第二次 append 只補新 id。append-only 帳本對外呈現的最終 seal 紀錄因此是 restore_ok=false。",
+      "evidence_path": "SWNF_Workspace/SHARED-RECEIPT-ACCOUNT.jsonl lines 98-109 (seq 9,10,11,12 payloads); seal/SEAL-RECEIPT.json; seal/RESTORE-DRILL.json; second-seat/round-1/VERDICT-A.json; second-seat/round-1/VERDICT-B.json; GOVERNANCE/CANDIDATE-v1.1+track1-001/ACTIVATION-RECORD.json; harness/08_shared_receipt_append.py"
+    },
+    {
+      "id": "S2B2-M02",
+      "severity": "major",
+      "area": "seal: content manifest no longer equals current ticket bytes (2/170); referenced post-seal narrative manifest does not exist",
+      "issue": "以 seal/TRACK1-GENIE-MAKER-BUILD-2026-12-29.zip 比對現行票內檔案：170 個封存檔中 168 個相符，2 個已被 seal 後改寫：(1) state/shared-receipt-append.json（封存版為 11 events/append_bytes 0/anchor 87ff127b…/post_size 128985；現行 12 events/append_bytes 1016/anchor fc0a6e8b…/post_size 130001）；(2) GOVERNANCE/CANDIDATE-v1.1+track1-001/ACTIVATION-RECORD.json（封存版 second_seat_gate.recorded_at_utc=02:15:08Z；現行 02:16:05Z）。另 seal/SEAL-SCOPE.json 寫『narrative docs … are attested post-seal by seal/POST-SEAL-NARRATIVE-MANIFEST.json』，但該檔不存在（無任何 harness 產生），因此被排除於 archive 的 10 個敘事/報告檔（HANDOFF.md、FINAL-REPORT.md、ACCEPTANCE-CARD.md、EXIT-GATE.json、SCOPE-RECONCILIATION.md、RESIDUAL-LEDGER.json、REPAIR-QUEUE.tsv、UNKNOWN-DISCLOSURE.md、COST-LEDGER.json、CLOSEOUT.md；SEAL-SCOPE 另列不存在的 README.md）沒有任何 post-seal 雜湊憑證；SEAL-SCOPE 的敘述與封存內容不一致。",
+      "evidence_path": "seal/CONTENT-MANIFEST.json; seal/TRACK1-GENIE-MAKER-BUILD-2026-12-29.zip; seal/SEAL-SCOPE.json; missing seal/POST-SEAL-NARRATIVE-MANIFEST.json; state/shared-receipt-append.json; GOVERNANCE/CANDIDATE-v1.1+track1-001/ACTIVATION-RECORD.json; harness/07_seal_and_readback.py"
+    },
+    {
+      "id": "S2B2-M03",
+      "severity": "major",
+      "area": "isolated restore drill is path-dependent: sealed bundle fails 1/42 when restored outside the ticket-named path",
+      "issue": "本席把封存 zip 解到乾淨暫存目錄（%TEMP%\\seat2_r2_*，路徑不含 'TRACK1-GENIE-MAKER-BUILD-2026-12-29'）並以 PYTHONPATH=restored/IMPLEMENTATION、GENIEFULL_SWNF_ROOT=真實 SWNF、python -B -m pytest tests/test_full_acceptance.py 重跑：1 failed, 41 passed（exit 1）。失敗為 test_acc_02_write_boundary_paths_inside_ticket 的 assert '\"TRACK1-GENIE-MAKER-BUILD-2026-12-29\" in TICKET.as_posix()'；即驗收套件綁定還原路徑名。票內 seal/RESTORE-DRILL.json 之 42 passed（exit 0）僅因還原目錄 seal/restore-drill 的絕對路徑本身含票名而通過。『隔離還原演練 OK』只在票內路徑成立，封存包搬到任何其他還原點即不過自己 42 測試（且該斷言對『寫入邊界』無實質檢查力）。",
+      "evidence_path": "seal/TRACK1-GENIE-MAKER-BUILD-2026-12-29.zip (tests/test_full_acceptance.py::test_acc_02_write_boundary_paths_inside_ticket); seal/RESTORE-DRILL.json; independent extract-and-run in %TEMP% -> 1 failed (ACC-02), 41 passed"
+    },
+    {
+      "id": "S2B2-M04",
+      "severity": "major",
+      "area": "owner-facing docs misreport round-1 review outcome as PENDING instead of FAIL 3/3/8",
+      "issue": "HANDOFF.md §三.11『round-1 blocking PENDING／major PENDING → round-2 blocking PENDING／major PENDING』、FINAL-REPORT.md §八『round-1 blocking PENDING/major PENDING → …』、ACCEPTANCE-CARD.md §6『round-1 blocking PENDING → round-2 blocking PENDING／major PENDING』；但 second-seat/round-1/VERDICT-A.json 與 VERDICT-B.json 皆 verdict=FAIL、blocking_count=3、major_count=3、minor_count=8，state/LOOP-LOG.jsonl round 1 也記『FAIL blocking=3 major=3 minor=8』。成因：harness/06、08、09 讀 second-seat/round-1/VERDICT.json 與 round-2/VERDICT.json（ Brief 規定的是 VERDICT-A.json／VERDICT-B.json，兩檔不存在），r1 被當成缺失→預設字串 PENDING，r1 verdict 從未進入報告；也與修補說明『docs 現寫 round-1 FAIL→round-2 pending』不符。",
+      "evidence_path": "HANDOFF.md:36; FINAL-REPORT.md:42; ACCEPTANCE-CARD.md:32; second-seat/round-1/VERDICT-A.json; second-seat/round-1/VERDICT-B.json; state/LOOP-LOG.jsonl; harness/06_finalize_reports.py (reads round-1/VERDICT.json); harness/09_final_audit.py (reads round-2/VERDICT.json)"
+    },
+    {
+      "id": "S2B2-m01",
+      "severity": "minor",
+      "area": "drift five numbers: external scope still has numerator 2 / citations denominator 0",
+      "issue": "evidence/track3/drift-five-numbers.json：internal_scope 已修好（all_zero=true；non_empty_lines 195、citations 30 之明確分母；clean real corpus 誤擋亦由 3/344 降至 0/344）；但 external_scope 仍為 invalid_version_digest_citations numerator=2、denominator citations=0（比值無定義）、all_zero=false。external_consumer_status=NOBODY_USING_BASELINE_YET 正確。真違規語料仍 82/83（caught_any=82、caught_all=82）。",
+      "evidence_path": "evidence/track3/drift-five-numbers.json (external_scope.denominators.invalid_version_digest_citations); evidence/track3/citation-gate.json"
+    },
+    {
+      "id": "S2B2-m02",
+      "severity": "minor",
+      "area": "conflict round-2: unresolved remains structurally empty; adjudicator is the builder-side rule engine",
+      "issue": "conflict-round2.json 已修好截斷與欄位：218 筆全列（candidates_truncated=false）、adjudication_log 218、每筆含 disposition/adjudicator/adjudication_basis/resolved_by/resolved、TSV 218 列、unresolved_ids=[]、方法仍異於 round-1、21 衝突覆蓋改以 concept-map v1→C11 對映。惟 harness/03b 內 row['resolved'] 仍硬寫 True 後才 `if not row['resolved']: unresolved.append(row)`，unresolved_ids 恆空（結構性）；adjudicator 全為 'track1-main/conflict-round2-rule2'（建造方規則引擎，非二席或獨立裁決），已在每列欄位明示。",
+      "evidence_path": "harness/03b_citation_drift_fn_conflict.py (conflict_round2); evidence/track3/conflict-round2.json; TRACK3-ACTIVATION/CONFLICT-REGRESSION-ROUND2.tsv"
+    },
+    {
+      "id": "S2B2-m03",
+      "severity": "minor",
+      "area": "TASKS T15 status label vs actual state",
+      "issue": "TASKS.tsv T15 status='IN_PROGRESS_UNTIL_SEAL_AND_SHARED'、TASK-LIST 同步，但 seal/readback/restore 已存在且 EXIT-GATE.json MP-T15 ok=true、state/shared-receipt-append.json existing_bytes_unchanged=true；狀態字面（UNTIL_SEAL_AND_SHARED）與實際（只在等 round-2）不符。T14 IN_REVIEW_ROUND2_PENDING、EXIT-GATE 16/17（MP-T14 false）本身誠實。",
+      "evidence_path": "TASKS.tsv T15 row; TASK-LIST.md; EXIT-GATE.json; state/shared-receipt-append.json"
+    },
+    {
+      "id": "S2B2-m04",
+      "severity": "minor",
+      "area": "FINAL-REPORT MAKER section still unqualified",
+      "issue": "HANDOFF 與 TASKS 已把 MAKER 退回率改寫為『本機完整形 FullMakerAESGate 重審；非 AES runtime 正式帳本』，但 FINAL-REPORT.md §五 標題與內容仍為『MAKER 正式 AES 送審退回率 n=20…（SAME_MODEL_BOUNDED）』，未在該節註明本機 gate／非 runtime。",
+      "evidence_path": "FINAL-REPORT.md §五; HANDOFF.md §三.6; TASKS.tsv T10"
+    },
+    {
+      "id": "S2B2-m05",
+      "severity": "minor",
+      "area": "GBRAIN persistence caveat only partially recorded",
+      "issue": "RESIDUAL-LEDGER R-T1-16 已列『GBRAIN/CAME 在自有目錄、未進現行基線、研究文件僅候選規格』，但未記 GBrainStore 為 in-memory dict、未接 came.MemoryStore(SQLite/FTS5)、無重啟持久性測試；evidence/gbrain/INHERITANCE-VERDICT.json 的 caveats 與 UNKNOWN-DISCLOSURE.md 皆無此條。",
+      "evidence_path": "RESIDUAL-LEDGER.json R-T1-16; evidence/gbrain/INHERITANCE-VERDICT.json (caveats); UNKNOWN-DISCLOSURE.md; IMPLEMENTATION/geniefull/gbrain.py"
+    },
+    {
+      "id": "S2B2-m06",
+      "severity": "minor",
+      "area": "docs nits: regeneration count & seal-scope README",
+      "issue": "SCOPE-RECONCILIATION.md §3 寫 Track2 supply-v3『原地重生一次（b3896e1d… → 92db40b0…）』，實際 TRACK2-RECHECK-LOG.jsonl 紀錄 3 個快照（b3896e1d → 8b618b95 → 92db40b0，兩次重生）；seal/SEAL-SCOPE.json excluded_narrative_docs 含不存在的 README.md。",
+      "evidence_path": "SCOPE-RECONCILIATION.md §3; evidence/recheck-loop/TRACK2-RECHECK-LOG.jsonl; seal/SEAL-SCOPE.json"
+    }
+  ],
+  "checks_run": [
+    "recompute harness/lib.py::subject_digest() -> sha256:e32ebf78ee8e039f2db3a306250e34afb4d364e6064477979429ba38d5c3fbbf == state/subject-digest.txt == evidence/acceptance/SUMMARY.json == restored-tree recompute",
+    "rerun pytest tests/test_full_acceptance.py (python -B -m pytest -v -o addopts= -p no:cacheprovider, basetemp %TEMP%, PYTHONDONTWRITEBYTECODE=1): 42 passed in 0.66s exit 0",
+    "acceptance: SUMMARY.raw_stdout_sha256 016e93fd448cd0410ca2f0328c9a7ed8cba5bce2ff14cb34ebdf4568a37c4895 == sha256(PYTEST-RAW.stdout.txt bytes); no -k in SUMMARY/ACC commands; 42/42 ACC receipt_digest recompute 0 mismatch, verifier_verdict PASS exit 0, subject all e32ebf78; raw tail '42 passed'",
+    "AMBP tables: 42/42/42, ACCEPTANCE-CASES all PASS single digest, TRACEABILITY all YES; TASKS.tsv 18 rows (header+17) all 8 columns (T05 fixed); state/LOOP-LOG.jsonl exists (4 events); evidence/implementation-receipt.json exists (14 modules, 42 clauses, subject e32ebf78)",
+    "seal: zip 0609d4816899a9083d19a3546ba647e0378934a0b3c45bf5e320c6a8a70a804a == SEAL-RECEIPT.archive_sha256 == ARCHIVE.sha256; 170 zip entries == CONTENT-MANIFEST files, 0 zip-vs-manifest mismatch; content-manifest sha e8d3eb14c5e0478ebf383cf54c529ff16340a6eda9338723a861a2882b93c5f5 == receipt; seal_digest sha256:2375ac8e1963573791c3fd84ed7fc85947acfe7123222bafae831d96db0a13c6 recompute match; readback_ok true 170/0 mism; restore-drill files_verified true exit 0 '42 passed in 0.96s' (in seal/restore-drill); BUT manifest-vs-current 2 changed files (state/shared-receipt-append.json, GOVERNANCE/CANDIDATE-v1.1+track1-001/ACTIVATION-RECORD.json); seal/POST-SEAL-NARRATIVE-MANIFEST.json missing; 10 narrative docs outside archive without hashes",
+    "independent isolated restore (my own): extract zip to %TEMP% dir not containing ticket name, GENIEFULL_SWNF_ROOT=real SWNF, run tests -> 1 failed 41 passed exit 1 (test_acc_02 asserts ticket name substring in TICKET path); restored-tree subject_digest still e32ebf78",
+    "shared receipt ledger: 130001 bytes == summary post_size; lines 109 = 97 old + 12 segment (lines 98-109); prefix sha256(raw[:128985]) == pre_sha256 b890d4b9…; line 98 starts at byte 119057 (= prior 97-line size); all 12 segment event_digest recomputed with canonical-JSON-minus-digest 12/12 ok; segment_prev_digest chain ok; last event_digest == segment_anchor_digest sha256:fc0a6e8ba8006adc248010aa3ced91d0f029e2cc9199b9ac7a7ee21b25657ff1; BUT payloads: seq2 subject 3700d6a5… (rebound by seq12), seq9 round1 nulls, seq10 archive 552dd300…/168/restore_ok=false/seal_digest 364a1036…, seq11 candidate_activation null",
+    "Track2 moving target: current SUPPLY-MANIFEST.json sha 92db40b087a211d2bd62c2fd205212c8785fd89461c58aa0290e7f739d81ed53; env sha 2a0a0e34db93a134b81db2dfbbc4a5945ca3920daed41f3df495d48beae89a3a; SHADOW-RESULT envelope manifest 92db40b0… / env 2a0a0e34… (checked 02:14:07Z) match current; shadow n=116 fb=0 wilson=0.03205564678709229 bypass=0 fake=0 decision PASS enforce false; events 120 = 115 supply+1 WO+4 bad-controls; validate_envelope ok=true issues=[] 115/83; my re-decide on current 115 -> 115 PASS 0 INTERCEPT; recheck log 3 snapshots (b3896e1d, 8b618b95, 92db40b0); RECHECK-SUMMARY current 92db40b0 status RECHECK_OK_FINALIZED; S3-DETERMINATION input 92db40b0 generation 02:14:08Z; 4 pin changes (manifest, receipt, envelope, T2_S3_HANDOFF)",
+    "conflict round2: candidates 218 = JSON 218 (truncated false) = TSV 218 unique; adjudication_log 218; dispositions 214+4; adjudicator all track1-main/conflict-round2-rule2; resolved_by RULE2_*; unresolved_ids [] (structurally via resolved literal True); method still differs",
+    "drift/citation: internal_scope all_zero true (195 lines/30 citations), external NOBODY_USING_BASELINE_YET but invalid_version_digest 2/0 all_zero false; citation-gate real WO 0/2, bad 82/83, clean 0/344 (improved)",
+    "blind drill: SCORE respondent_type DETERMINISTIC_SCRIPT_RETRIEVAL_HARNESS, 18/18, answer_key_sha 418ce55c… == file sha; maker: n=20 returned 0 Wilson lower 0.8388698745050668 label SAME_MODEL_BOUNDED_LOCAL_FULL_MAKER_GATE channel local review",
+    "gbrain/delta: nine_rules 9/9; DELTA-REVALIDATION subject e32ebf78 tests 42/42 exit 0 result PASS, 9 affected receipts match ACC-11/12/24/37-42; INHERITANCE verdict FULL_INHERITANCE_IMPLEMENTED_IN_OWN_DIR pass true; persistence caveat absent (see m05)",
+    "governance: CANDIDATE sha 522c7226…; SECOND-SEAT-REVIEW.json = A seat candidate PASS (blocking 0 major 0, review_digest 522c72…); ACTIVATION-RECORD activated_in TRACK1_OWN_LEDGER_ONLY, current_baseline_v1_1_modified false, second_seat_gate reviewer seat2-reviewer-A; MANIFEST files now include ACTIVATION-RECORD.json and SECOND-SEAT-REVIEW.json; baseline pack digest 80472a08… unchanged",
+    "docs/EXIT-GATE: EXIT-GATE.json items 16/17 pass, MP-T14 false (pending round-2), s3 HOLD, s3_pass false, acc2_enforce_enabled false, all_work_items_pass false, subject e32ebf78; HANDOFF/FINAL-REPORT/ACCEPTANCE-CARD updated seal digest 2375ac8e… & raw stdout 016e93fd… & subject e32ebf78 but report round-1 as PENDING (actual FAIL 3/3/8); no 'None' NoneType left; Track2 closure root now contains CLOSEOUT.md/EXIT-GATE.json/HANDOFF-S2-S3.md (post-snapshot; S3 determination says AT_SNAPSHOT, still HOLD for CG-19)"
+  ],
+  "notes": "B 席 round-2 複驗：verdict=FAIL（blocking 0／major 4／minor 6）。round-1 blocking 3 項均已實質修好（本席重算）：B01 seal 已產生且 zip/manifest/receipt/readback/restore 數值可重算（archive 0609d481…、170 檔、seal_digest 2375ac8e…、readback ok、restore exit 0）；B02 共用收據帳已 append（109 行、12 事件、prefix sha 128985 不變、digest chain 12/12、anchor fc0a6e8b…）；B03 不再渲染 None（docs 改 PENDING）。round-1 major 3 項均已修好：M01 shadow/recheck/S3 已綁現行 Track2 manifest 92db40b0…，我重跑 decide 115/115 PASS；M02 conflict-round2 全 218 筆（JSON=TSV、adjudication_log 218、無截斷）；M03 raw stdout sha 016e93fd… == 檔案 bytes、command 無 -k、42 收據重生一致；subject e32ebf78 與 state/SUMMARY/restored-tree 相符；我重跑 pytest 42 passed exit 0。GBRAIN/CAME additive 承接仍 PASS（9/9 規則、claim schema、多時態、未驗收不寫入、對帳、薄核邊界、delta 9 條受影響收據相符、baseline 80472a08… 未改）；軌三 306/21/36、盲答 18/18（respondent_type 已加）、FN2 120/0 重疊、citation-gate 82/83 與 clean 0/344、S3 仍 HOLD、ACC-2 OFF、soak elapsed 0。本次新發現 4 個 major（見 findings）：(1) 共用收據帳 segment 仍留舊 payload：seq10 記 restore_ok=false、archive 552dd300…、168 檔、seal_digest 364a1036…；seq9 round-1 全 null；seq11 candidate_activation null；只有 seq12 重綁 AMBP subject；(2) seal 內容清單與現行票 2/170 檔不符（state/shared-receipt-append.json、ACTIVATION-RECORD.json），且 SEAL-SCOPE 宣稱的 seal/POST-SEAL-NARRATIVE-MANIFEST.json 不存在，10 個敘事 docs 無 post-seal 雜湊；(3) 我把封存 zip 解到乾淨暫存路徑（不含票名）重跑 42 測試 → 1 failed/41 passed（test_acc_02 斷言 TICKET 路徑含票名），『隔離還原』只在票內 seal/restore-drill 路徑成立；(4) HANDOFF/FINAL-REPORT/ACCEPTANCE-CARD 把 round-1 寫成 PENDING，實際 VERDICT-A/B 為 FAIL 3/3/8（06/08/09 找 round-1/VERDICT.json 與 round-2/VERDICT.json，但 Brief 產物是 VERDICT-A.json／VERDICT-B.json，故未讀到；本席 round-2 產物亦為 VERDICT-B.json，harness 需聚合或改路徑才吃得到）。本輪 B 席僅寫 second-seat/round-2/VERDICT-B.json 與 VERDICT-B.md；pytest 重跑以 -B／-p no:cacheprovider／PYTHONDONTWRITEBYTECODE=1，basetemp 與解壓在 %TEMP%。同模型 fresh-context（SAME_MODEL_BOUNDED_DEEPSEEK_V4_1_FLASH_FRESH_CONTEXT），非跨家族獨立。",
+  "reviewed_at_utc": "2026-12-29T02:30:00+00:00"
+}

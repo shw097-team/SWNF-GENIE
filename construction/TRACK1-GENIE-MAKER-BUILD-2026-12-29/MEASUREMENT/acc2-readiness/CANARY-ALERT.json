@@ -1,0 +1,24 @@
+{
+  "alert_raised": true,
+  "blocked_in_sandbox_enforce": true,
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "post_enforce_canary": {
+    "alert": {
+      "alert_id": "ALERT-001",
+      "canary_id": "CANARY-ENFORCE-BLOCKED",
+      "severity": "HIGH"
+    },
+    "blocked": true,
+    "mode": "ENFORCE_SANDBOX"
+  },
+  "pre_enforce_canary": {
+    "alert": {
+      "alert_id": "ALERT-001",
+      "canary_id": "CANARY-SHADOW-NOT-BLOCKED",
+      "severity": "HIGH"
+    },
+    "blocked": false,
+    "mode": "SHADOW"
+  },
+  "schema": "TRACK1-ACC2-CANARY-RECEIPT/1"
+}

@@ -1,0 +1,93 @@
+{
+  "acc2_enforce_enabled": false,
+  "agent_self_signed": false,
+  "all_work_items_pass": true,
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "gbrain_came_inheritance_pass": true,
+  "goal_id": "G-TRACK1-FULL-AMBP-2026-12-29",
+  "items": [
+    {
+      "id": "MP-T00_scope_freeze",
+      "ok": true
+    },
+    {
+      "id": "MP-T01_ambp_full_42",
+      "ok": true
+    },
+    {
+      "id": "MP-T02_implementation",
+      "ok": true
+    },
+    {
+      "id": "MP-T03_acceptance_42_of_42",
+      "ok": true
+    },
+    {
+      "id": "MP-T04_consumer_support_and_blind",
+      "ok": true
+    },
+    {
+      "id": "MP-T05_citation_gate_and_drift",
+      "ok": true
+    },
+    {
+      "id": "MP-T06_false_negative_batch2",
+      "ok": true
+    },
+    {
+      "id": "MP-T07_conflict_round2_cell_governance",
+      "ok": true
+    },
+    {
+      "id": "MP-T08_shadow",
+      "ok": true
+    },
+    {
+      "id": "MP-T09_hidden_blind",
+      "ok": true
+    },
+    {
+      "id": "MP-T10_maker_formal",
+      "ok": true
+    },
+    {
+      "id": "MP-T11_unknown_residual_c2_rfleet",
+      "ok": true
+    },
+    {
+      "id": "MP-T12_s3_determination",
+      "ok": true
+    },
+    {
+      "id": "MP-T13_acc2_drill_soak",
+      "ok": true
+    },
+    {
+      "id": "MP-T14_second_seat_zero_blocking",
+      "ok": true
+    },
+    {
+      "id": "MP-T15_seal_readback_restore_shared",
+      "ok": true
+    },
+    {
+      "id": "MP-T16_gbrain_came_inheritance",
+      "ok": true
+    }
+  ],
+  "items_passed": 17,
+  "items_total": 17,
+  "owner_acceptance": "OWNER_ACCEPTED",
+  "owner_acceptance_receipt": "CLOSEOUT-OWNER-ACCEPT-2026-12-29/OWNER-ACCEPTANCE-RECEIPT.json",
+  "owner_acceptance_recorded_by": "track1-main (accounting only; not self-signed)",
+  "owner_acceptance_time_local": "2026-12-29T10:46:00+08:00",
+  "owner_acceptance_time_utc": "2026-12-29T02:46:00Z",
+  "owner_acceptance_verbatim": "收尾定案（Owner 已 ACCEPT 本票交付，含 Gen1 待接受一次呈請；Owner 2026-12-29 10:46 授權上推公開 repo）",
+  "private_deliverable_accepted": true,
+  "s3_determination": "HOLD",
+  "s3_pass": false,
+  "schema": "TRACK1-EXIT-GATE/1",
+  "stop_point": "WAIT_OWNER_ACCEPTANCE_ONCE; then stop until separate authorization for ACC-2 enforce / SUNF / S3 assembly / publication / off-disk / spend",
+  "subject_digest": "sha256:140655d71b86c9a1a05cbe7e98185f5095cd72c39e9a1f79f5902366de80d332",
+  "ticket_id": "TRACK1-GENIE-MAKER-BUILD-2026-12-29"
+}

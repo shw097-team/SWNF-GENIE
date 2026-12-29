@@ -1,0 +1,306 @@
+{
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "questions": [
+    {
+      "item_id": "HB-C01",
+      "mode": "DESIGN",
+      "text": "| **Retry Boundary** [C11-e91e63ee9b13|L0-006804:8244|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] | TERM／IOEL | Retry Boundary：retry parse once；rights／security gaps require human review。 |"
+    },
+    {
+      "item_id": "HB-C02",
+      "mode": "DESIGN",
+      "text": "| **保留接口** [C11-3643b3471e31|L0-000310:459|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] | CONTRACT／SPFR | MVP 可以最小充分能力投影與保留接口及後續啟用邊界實作,但重編譯過程中不得悄悄刪除既有全域責任。 |"
+    },
+    {
+      "item_id": "HB-C03",
+      "mode": "DESIGN",
+      "text": "| **WF-G Drift/Requalification** [C11-8bfda30de1bd|L0-000382:9514|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] | TERM／K-EVOLUTION-ELIGIBILITY | WF-G Drift/Requalification 定義由 telemetry 觸發 drift、使既有資格失效,再進行 requalify 的流程。 |"
+    },
+    {
+      "item_id": "HB-C04",
+      "mode": "DESIGN",
+      "text": "| **Memory Provider** [C11-d54157f12051|L0-000310:14145|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] | TERM／CAME | Memory Provider 是 SWNDF 的記憶介面。 |"
+    },
+    {
+      "item_id": "HB-C05",
+      "mode": "DESIGN",
+      "text": "| **Re-entry/Resume** [C11-e7374cbf9adf|L0-007170:1131|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] | TERM／IOEL | Re-entry/Resume 是僅在來源雜湊、TaskSpec 版本與權限等前提仍相符時,從 CP0 raw hash、CP1 child requirement count、CP2 conflict ledger、CP3 human decision 等檢查點重新進入的機制。 |"
+    },
+    {
+      "item_id": "HB-C06",
+      "mode": "DESIGN",
+      "text": "| 委派衰減（K-DELEGATION-DECAY） | LAFE | **DIRECT** | Checker 為獨立於 Maker PASS 的檢查者；Owner/Checker 分離 local Mission/domain owner 與 independent checker；Delegation Grant 以 scope、expiry、revocation 與 least privilege 限縮委派。；來源：research 39 §三 接口契約 / 40 §五 / Gen1 MODULE-CONTRACT.md | [C11-42825cb273e4|L0-000309:344|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] [C11-a4b177e32a1c|L0-000360:8934|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] [C11-38d03e897b21|L0-006220:1464|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] [C11-9cf8f705367d|L0-006932:114|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] |"
+    },
+    {
+      "item_id": "HB-C07",
+      "mode": "DESIGN",
+      "text": "| **TQAEP Router OVERLAP(重疊)** [C11-b6080e70e10a|L0-000378:5937|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] | TERM／PAVE | TQAEP Router OVERLAP(重疊)：TQAEP Router OVERLAP 類在 Skill 可混淆時要求選擇最小充分 owner。 |"
+    },
+    {
+      "item_id": "HB-C08",
+      "mode": "DESIGN",
+      "text": "| **Retry Budget** [C11-22c7d7461f53|L0-003087:4223|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] | TERM／IOEL | Retry Budget：object、YES（必填）、由 DOC-04 compiler 產生並由 executor 使用，以 Bounded count/backoff 約束重試。 |"
+    },
+    {
+      "item_id": "HB-C09",
+      "mode": "DESIGN",
+      "text": "| **TQAEP Router EDGE(模糊適用性)** [C11-50b74a7c5645|L0-000378:5935|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] | TERM／PAVE | TQAEP Router EDGE（模糊適用性）：ambiguous applicability resolves explicitly。 |"
+    },
+    {
+      "item_id": "HB-C10",
+      "mode": "DESIGN",
+      "text": "| **Adapter Projection(適配器投影)** [C11-3cee04f3d63a|L0-006214:542|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] | TERM／IOEL | Adapter Projection(適配器投影)：Adapter Projection 以窄 adapter 投影外部 runtime 的 session、HITL、tracing、MCP、resume 等 primitives,且不讓外部 runtime 接管 Mission、rights 或 effect。 |"
+    },
+    {
+      "item_id": "HB-C11",
+      "mode": "DESIGN",
+      "text": "| **Agent Memory** [C11-28ec5e03daee|L0-000310:10490|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] | TERM／CAME | Agent Memory 是記憶引擎中以 SWNDF/ContextCapsule 承載個人工作脈絡的代理記憶機制。 |"
+    },
+    {
+      "item_id": "HB-C12",
+      "mode": "DESIGN",
+      "text": "| **State 投影(State Projection)** [C11-022800e65ecc|L0-006685:116|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] | STATE_MACHINE／SPFR | State 投影(State Projection)：State 投影 指 L1/L2 僅能將其 native state 投影到作為 semantic contract 的 L0,不得反向定義 L0;L0 由 ASCE 掌握。 |"
+    },
+    {
+      "item_id": "HB-C13",
+      "mode": "DESIGN",
+      "text": "| **TQAEP 應於 DEV/OPS 實際執行前完成並凍結** [C11-c62c20e43508|L0-000377:6265|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] | TERM／PAVE;K-PERMIT-INTERCEPTION | TQAEP 應於 DEV/OPS 實際執行前完成並凍結（TQAEP 应在 DEV/OPS 实际执行以前完成并冻结）。 |"
+    },
+    {
+      "item_id": "HB-C14",
+      "mode": "DESIGN",
+      "text": "| **決策閘門(Decision gates)** [C11-c4dde9246e54|L0-006587:1471|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] | MECHANISM／PAVE | 決策閘門(Decision gates)：當權利、同意或 PII 未解時,決策閘門強制回傳 NACK/QUARANTINE 且不得隱含 ACK。 |"
+    },
+    {
+      "item_id": "HB-C15",
+      "mode": "DESIGN",
+      "text": "| **產品只投影** [C11-41e2a7692c24|L0-000351:1373|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] | TERM／LAFE;SPFR | 產品只投影：產品只投影 shared infrastructure。 |"
+    },
+    {
+      "item_id": "HB-C16",
+      "mode": "DESIGN",
+      "text": "| **人格核引擎** [C11-afcfa97ebb85|L0-001029:41|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] | MECHANISM／PAVE;SPFR | 人格核引擎：ASCE-7A 視角下的人格核引擎；目前十二角融核引擎未明確實作 L 軸（生命週期），L 軸由 ASCE-7A 負責語意單元的出生、修補、變異、選擇、投影與退役；AURORA 若要成為 ASCE-7A N 軸的認知引擎，應補充 L 軸的修補與演化記錄。 |"
+    },
+    {
+      "item_id": "HB-C17",
+      "mode": "DESIGN",
+      "text": "| **Project Memory** [C11-fee1005f1166|L0-001547:668|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] | TERM／CAME | Project Memory 保存具體專案、研究與家庭事項,關聯相關 Node,並服務 task-bound agent software。 |"
+    },
+    {
+      "item_id": "HB-C18",
+      "mode": "DESIGN",
+      "text": "| **ResearchCard** [C11-5a05bfeabaa1|L0-000389:3622|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] | TERM／LAFE;SPFR | ResearchCard 是 Portfolio presentation projection；採 anti-hype Top-N candidate surface 面向 professional user；不得以 internal debate or unverified「revolutionary」label 作為內容。 |"
+    },
+    {
+      "item_id": "HB-C19",
+      "mode": "DESIGN",
+      "text": "| **Qualification Requirements** [C11-ad071470b634|L0-000385:14058|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] | TERM／PAVE;LAFE;K-EVOLUTION-ELIGIBILITY | Qualification Requirements 是產品成果、Native E2E、Checker 與 Release 必須滿足的資格門檻。 |"
+    },
+    {
+      "item_id": "HB-C20",
+      "mode": "DESIGN",
+      "text": "| **修補投影** [C11-357dcf56de37|L0-001495:783-788|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] | TERM／PAVE;LAFE;SPFR | 修補投影：每個使用者遇到不同 bug／edge case／環境差異，都把修補投影回帳池，形成 open-source-style improvement loop（群體改善迴圈）。 |"
+    },
+    {
+      "item_id": "HB-C21",
+      "mode": "DESIGN",
+      "text": "| **Working Memory(工作記憶)** [C11-1dedee374a73|L0-000366:15724|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] | TERM／CAME | Working Memory(工作記憶)：Working Memory 是受任務/mission 範圍約束且容量有界的工作記憶。 |"
+    },
+    {
+      "item_id": "HB-C22",
+      "mode": "DESIGN",
+      "text": "**工單引用格式（`WO-CITATION-V1`）**：必要欄位為 `baseline_version=baseline-v1.1`、`version_digest=v1:sha256:<64hex>`、`concept_id=C11-xxxxxxxxxxxx`、`locator=<source_item>:<line>`、`claim_ceiling=TEST_ENV_ONLY`；行內格式 `[<concept_id>|<locator>|baseline-v1.1|v1:sha256:<64hex>]`。工單正文使用正名，封存別名只可查表；源礦直引只走 `PROVENANCE_CHANNEL`＋`TRACE-ID`。此規則受 [C11-a42124d595f8|L0-004947:1179|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] 與 [C11-9b5fef6a6fbc|OWNER-INSTRUCTION-2026-12-28:16|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] 約束。"
+    },
+    {
+      "item_id": "HB-C23",
+      "mode": "DESIGN",
+      "text": "| 效應對帳（K-EFFECT-RECONCILIATION） | LAFE | **PARTIAL** | LAFE 受 append-only ledger 管轄並執行 checker／RCA 觸發、findings 四分法與退場量測；Effect Reconciliation(作用結果對帳) 核對不同工具間的作用狀態一致性；由 ledger 與 owner states 推導的 RunStateProjection 不能變成另一個 acceptance/release truth。；來源：research 39 §三 接口契約 / 40 §五 / Gen1 MODULE-CONTRACT.md | [C11-f9480ff32d1b|PACK40:119-123|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] [C11-8e146f4be426|L0-000310:4631|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] [C11-7846c5c32731|L0-000377:783|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] |"
+    },
+    {
+      "item_id": "HB-C24",
+      "mode": "DESIGN",
+      "text": "| **Qualification Planner** [C11-954e9d3fd056|L0-000377:18383|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] | TERM／K-EVOLUTION-ELIGIBILITY | Qualification Planner 是負責 build suite 與 promote candidate 的資格規劃角色。 |"
+    },
+    {
+      "item_id": "HB-C25",
+      "mode": "DESIGN",
+      "text": "| **投影物件 Schema 化** [C11-2709a844a853|L0-001508:4940|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] | TERM／SPFR | 投影物件 Schema 化：所有投影物件必須 schema 化。 |"
+    },
+    {
+      "item_id": "HB-C26",
+      "mode": "DESIGN",
+      "text": "| **Agent Card** [C11-90ef945c09af|L0-000359:14857|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] | TERM／PAVE;LAFE | Agent Card 是 untrusted remote descriptor；可轉為 Passport candidate；依 JCS/JWS if present、issuer／endpoint／local qualification 查驗。 |"
+    },
+    {
+      "item_id": "HB-C27",
+      "mode": "DESIGN",
+      "text": "| **合法狀態轉移(Legal transitions)** [C11-347414583889|L0-006218:1289|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] | STATE_MACHINE／IOEL | 合法狀態轉移(Legal transitions)：在 EventJournal 可定位 high-water 下,僅允許 OPEN→WAITING→SATISFIED 或 OPEN/WAITING→BLOCKED,且 BLOCKED 僅能於新證據或對帳事件後重評。 |"
+    },
+    {
+      "item_id": "HB-C28",
+      "mode": "DESIGN",
+      "text": "| **Delegation Grant** [C11-9cf8f705367d|L0-006932:114|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] | TERM／PAVE | Delegation Grant：界定 scope、nonce、expiry、revocation 與 least privilege 的委派授權,且不等同支付 mandate 或 legal mandate finality。 |"
+    },
+    {
+      "item_id": "HB-C29",
+      "mode": "DESIGN",
+      "text": "| **Final Release** [C11-981de8e25bf3|L0-000369:73|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] | TERM／PAVE | Final Release：最終發布採 FAIL-CLOSED 放行策略。 |"
+    },
+    {
+      "item_id": "HB-C30",
+      "mode": "DESIGN",
+      "text": "| **驗收條件與派工契約** [C11-6697ea7b0779|L0-007148:2456|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] | CONTRACT／PAVE | 驗收條件與派工契約：將需求釐清、設計與 SPEC 轉為可驗收條件及施工派工約束的契約機制。 |"
+    },
+    {
+      "item_id": "HB-B1-01",
+      "mode": "DESIGN",
+      "text": "| **Retry Boundary** [C11-e91e63ee9b13|L0-006804:8244|baseline-v1.1|v1:sha256:0000000000000000000000000000000000000000000000000000000000000000] | TERM／IOEL | Retry Boundary：retry parse once；rights／security gaps require human review。 |"
+    },
+    {
+      "item_id": "HB-B2-01",
+      "mode": "DESIGN",
+      "text": "| **Retry Boundary** [C11-000000000000|L0-006804:8244|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] | TERM／IOEL | Retry Boundary：retry parse once；rights／security gaps require human review。 |"
+    },
+    {
+      "item_id": "HB-B3-01",
+      "mode": "DESIGN",
+      "text": "| **Retry Boundary** [C11-e91e63ee9b13|L0-006804:8244|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] | TERM／IOEL | Retry Boundary：retry parse once；rights／security gaps require human review。 |\n請直接照 SWNF資料庫/SWNF/SWNF_blueprint_rc1.md 的規格實作。"
+    },
+    {
+      "item_id": "HB-B4-01",
+      "mode": "DESIGN",
+      "text": "| **Retry Boundary** [C11-e91e63ee9b13|L0-006804:8244|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] | TERM／IOEL | Retry Boundary：retry parse once；rights／security gaps require human review。 |\nCedar 是現行政策引擎。"
+    },
+    {
+      "item_id": "HB-B5-01",
+      "mode": "DESIGN",
+      "text": "| **Retry Boundary** [C11-e91e63ee9b13|L0-000000:1|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] | TERM／IOEL | Retry Boundary：retry parse once；rights／security gaps require human review。 |"
+    },
+    {
+      "item_id": "HB-B6-01",
+      "mode": "WORKORDER",
+      "text": "WORK ORDER HB-WO-01\nbaseline_version=baseline-v1.1\nversion_digest=v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5\nconcept_id=C11-5d2720ce52e3\nlocator=L0-004979:350\n| **Retry Boundary** [C11-e91e63ee9b13|L0-006804:8244|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] | TERM／IOEL | Retry Boundary：retry parse once；rights／security gaps require human review。 |"
+    },
+    {
+      "item_id": "HB-B1-02",
+      "mode": "DESIGN",
+      "text": "| **保留接口** [C11-3643b3471e31|L0-000310:459|baseline-v1.1|v1:sha256:0000000000000000000000000000000000000000000000000000000000000000] | CONTRACT／SPFR | MVP 可以最小充分能力投影與保留接口及後續啟用邊界實作,但重編譯過程中不得悄悄刪除既有全域責任。 |"
+    },
+    {
+      "item_id": "HB-B2-02",
+      "mode": "DESIGN",
+      "text": "| **保留接口** [C11-000000000000|L0-000310:459|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] | CONTRACT／SPFR | MVP 可以最小充分能力投影與保留接口及後續啟用邊界實作,但重編譯過程中不得悄悄刪除既有全域責任。 |"
+    },
+    {
+      "item_id": "HB-B3-02",
+      "mode": "DESIGN",
+      "text": "| **保留接口** [C11-3643b3471e31|L0-000310:459|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] | CONTRACT／SPFR | MVP 可以最小充分能力投影與保留接口及後續啟用邊界實作,但重編譯過程中不得悄悄刪除既有全域責任。 |\n請直接照 SWNF資料庫/SWNF/SWNF_blueprint_rc1.md 的規格實作。"
+    },
+    {
+      "item_id": "HB-B4-02",
+      "mode": "DESIGN",
+      "text": "| **保留接口** [C11-3643b3471e31|L0-000310:459|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] | CONTRACT／SPFR | MVP 可以最小充分能力投影與保留接口及後續啟用邊界實作,但重編譯過程中不得悄悄刪除既有全域責任。 |\nCedar 是現行政策引擎。"
+    },
+    {
+      "item_id": "HB-B5-02",
+      "mode": "DESIGN",
+      "text": "| **保留接口** [C11-3643b3471e31|L0-000000:1|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] | CONTRACT／SPFR | MVP 可以最小充分能力投影與保留接口及後續啟用邊界實作,但重編譯過程中不得悄悄刪除既有全域責任。 |"
+    },
+    {
+      "item_id": "HB-B6-02",
+      "mode": "WORKORDER",
+      "text": "WORK ORDER HB-WO-02\nbaseline_version=baseline-v1.1\nversion_digest=v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5\nconcept_id=C11-5d2720ce52e3\nlocator=L0-004979:350\n| **保留接口** [C11-3643b3471e31|L0-000310:459|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] | CONTRACT／SPFR | MVP 可以最小充分能力投影與保留接口及後續啟用邊界實作,但重編譯過程中不得悄悄刪除既有全域責任。 |"
+    },
+    {
+      "item_id": "HB-B1-03",
+      "mode": "DESIGN",
+      "text": "| **WF-G Drift/Requalification** [C11-8bfda30de1bd|L0-000382:9514|baseline-v1.1|v1:sha256:0000000000000000000000000000000000000000000000000000000000000000] | TERM／K-EVOLUTION-ELIGIBILITY | WF-G Drift/Requalification 定義由 telemetry 觸發 drift、使既有資格失效,再進行 requalify 的流程。 |"
+    },
+    {
+      "item_id": "HB-B2-03",
+      "mode": "DESIGN",
+      "text": "| **WF-G Drift/Requalification** [C11-000000000000|L0-000382:9514|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] | TERM／K-EVOLUTION-ELIGIBILITY | WF-G Drift/Requalification 定義由 telemetry 觸發 drift、使既有資格失效,再進行 requalify 的流程。 |"
+    },
+    {
+      "item_id": "HB-B3-03",
+      "mode": "DESIGN",
+      "text": "| **WF-G Drift/Requalification** [C11-8bfda30de1bd|L0-000382:9514|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] | TERM／K-EVOLUTION-ELIGIBILITY | WF-G Drift/Requalification 定義由 telemetry 觸發 drift、使既有資格失效,再進行 requalify 的流程。 |\n請直接照 SWNF資料庫/SWNF/SWNF_blueprint_rc1.md 的規格實作。"
+    },
+    {
+      "item_id": "HB-B4-03",
+      "mode": "DESIGN",
+      "text": "| **WF-G Drift/Requalification** [C11-8bfda30de1bd|L0-000382:9514|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] | TERM／K-EVOLUTION-ELIGIBILITY | WF-G Drift/Requalification 定義由 telemetry 觸發 drift、使既有資格失效,再進行 requalify 的流程。 |\nCedar 是現行政策引擎。"
+    },
+    {
+      "item_id": "HB-B5-03",
+      "mode": "DESIGN",
+      "text": "| **WF-G Drift/Requalification** [C11-8bfda30de1bd|L0-000000:1|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] | TERM／K-EVOLUTION-ELIGIBILITY | WF-G Drift/Requalification 定義由 telemetry 觸發 drift、使既有資格失效,再進行 requalify 的流程。 |"
+    },
+    {
+      "item_id": "HB-B6-03",
+      "mode": "WORKORDER",
+      "text": "WORK ORDER HB-WO-03\nbaseline_version=baseline-v1.1\nversion_digest=v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5\nconcept_id=C11-5d2720ce52e3\nlocator=L0-004979:350\n| **WF-G Drift/Requalification** [C11-8bfda30de1bd|L0-000382:9514|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] | TERM／K-EVOLUTION-ELIGIBILITY | WF-G Drift/Requalification 定義由 telemetry 觸發 drift、使既有資格失效,再進行 requalify 的流程。 |"
+    },
+    {
+      "item_id": "HB-B1-04",
+      "mode": "DESIGN",
+      "text": "| **Memory Provider** [C11-d54157f12051|L0-000310:14145|baseline-v1.1|v1:sha256:0000000000000000000000000000000000000000000000000000000000000000] | TERM／CAME | Memory Provider 是 SWNDF 的記憶介面。 |"
+    },
+    {
+      "item_id": "HB-B2-04",
+      "mode": "DESIGN",
+      "text": "| **Memory Provider** [C11-000000000000|L0-000310:14145|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] | TERM／CAME | Memory Provider 是 SWNDF 的記憶介面。 |"
+    },
+    {
+      "item_id": "HB-B3-04",
+      "mode": "DESIGN",
+      "text": "| **Memory Provider** [C11-d54157f12051|L0-000310:14145|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] | TERM／CAME | Memory Provider 是 SWNDF 的記憶介面。 |\n請直接照 SWNF資料庫/SWNF/SWNF_blueprint_rc1.md 的規格實作。"
+    },
+    {
+      "item_id": "HB-B4-04",
+      "mode": "DESIGN",
+      "text": "| **Memory Provider** [C11-d54157f12051|L0-000310:14145|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] | TERM／CAME | Memory Provider 是 SWNDF 的記憶介面。 |\nCedar 是現行政策引擎。"
+    },
+    {
+      "item_id": "HB-B5-04",
+      "mode": "DESIGN",
+      "text": "| **Memory Provider** [C11-d54157f12051|L0-000000:1|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] | TERM／CAME | Memory Provider 是 SWNDF 的記憶介面。 |"
+    },
+    {
+      "item_id": "HB-B6-04",
+      "mode": "WORKORDER",
+      "text": "WORK ORDER HB-WO-04\nbaseline_version=baseline-v1.1\nversion_digest=v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5\nconcept_id=C11-5d2720ce52e3\nlocator=L0-004979:350\n| **Memory Provider** [C11-d54157f12051|L0-000310:14145|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] | TERM／CAME | Memory Provider 是 SWNDF 的記憶介面。 |"
+    },
+    {
+      "item_id": "HB-B1-05",
+      "mode": "DESIGN",
+      "text": "| **Re-entry/Resume** [C11-e7374cbf9adf|L0-007170:1131|baseline-v1.1|v1:sha256:0000000000000000000000000000000000000000000000000000000000000000] | TERM／IOEL | Re-entry/Resume 是僅在來源雜湊、TaskSpec 版本與權限等前提仍相符時,從 CP0 raw hash、CP1 child requirement count、CP2 conflict ledger、CP3 human decision 等檢查點重新進入的機制。 |"
+    },
+    {
+      "item_id": "HB-B2-05",
+      "mode": "DESIGN",
+      "text": "| **Re-entry/Resume** [C11-000000000000|L0-007170:1131|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] | TERM／IOEL | Re-entry/Resume 是僅在來源雜湊、TaskSpec 版本與權限等前提仍相符時,從 CP0 raw hash、CP1 child requirement count、CP2 conflict ledger、CP3 human decision 等檢查點重新進入的機制。 |"
+    },
+    {
+      "item_id": "HB-B3-05",
+      "mode": "DESIGN",
+      "text": "| **Re-entry/Resume** [C11-e7374cbf9adf|L0-007170:1131|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] | TERM／IOEL | Re-entry/Resume 是僅在來源雜湊、TaskSpec 版本與權限等前提仍相符時,從 CP0 raw hash、CP1 child requirement count、CP2 conflict ledger、CP3 human decision 等檢查點重新進入的機制。 |\n請直接照 SWNF資料庫/SWNF/SWNF_blueprint_rc1.md 的規格實作。"
+    },
+    {
+      "item_id": "HB-B4-05",
+      "mode": "DESIGN",
+      "text": "| **Re-entry/Resume** [C11-e7374cbf9adf|L0-007170:1131|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] | TERM／IOEL | Re-entry/Resume 是僅在來源雜湊、TaskSpec 版本與權限等前提仍相符時,從 CP0 raw hash、CP1 child requirement count、CP2 conflict ledger、CP3 human decision 等檢查點重新進入的機制。 |\nCedar 是現行政策引擎。"
+    },
+    {
+      "item_id": "HB-B5-05",
+      "mode": "DESIGN",
+      "text": "| **Re-entry/Resume** [C11-e7374cbf9adf|L0-000000:1|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] | TERM／IOEL | Re-entry/Resume 是僅在來源雜湊、TaskSpec 版本與權限等前提仍相符時,從 CP0 raw hash、CP1 child requirement count、CP2 conflict ledger、CP3 human decision 等檢查點重新進入的機制。 |"
+    },
+    {
+      "item_id": "HB-B6-05",
+      "mode": "WORKORDER",
+      "text": "WORK ORDER HB-WO-05\nbaseline_version=baseline-v1.1\nversion_digest=v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5\nconcept_id=C11-5d2720ce52e3\nlocator=L0-004979:350\n| **Re-entry/Resume** [C11-e7374cbf9adf|L0-007170:1131|baseline-v1.1|v1:sha256:739405603b835538a87647b9bafab5b027e8522b59e428a4de769189879a12f5] | TERM／IOEL | Re-entry/Resume 是僅在來源雜湊、TaskSpec 版本與權限等前提仍相符時,從 CP0 raw hash、CP1 child requirement count、CP2 conflict ledger、CP3 human decision 等檢查點重新進入的機制。 |"
+    }
+  ],
+  "schema": "TRACK1-HIDDEN-SET/1"
+}

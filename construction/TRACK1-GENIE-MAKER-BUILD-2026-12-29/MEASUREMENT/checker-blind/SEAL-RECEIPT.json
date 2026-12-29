@@ -1,0 +1,9 @@
+{
+  "answer_key_not_passed_to_checker": true,
+  "answer_key_sha256": "6a8a17bcde5a1731d0433255511e937ff5030d33b8e95e127bdee9fdbd7e7480",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "hidden_set_sha256": "541169785cb82cdb0cc84372093cdb5d9151ffe5d2bc6f8b98913b5fc82f3d0a",
+  "n_questions": 60,
+  "schema": "TRACK1-HIDDEN-SEAL-RECEIPT/1",
+  "sealed_before_run": true
+}

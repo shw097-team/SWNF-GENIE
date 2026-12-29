@@ -1,0 +1,83 @@
+{
+  "acceptance_summary": {
+    "exit_code": 0,
+    "raw_stdout_sha256": "129d736d33e576f061220eb318136ab318f41bfdfab5cc01b729e2b876ef7fb8",
+    "subject_digest": "sha256:140655d71b86c9a1a05cbe7e98185f5095cd72c39e9a1f79f5902366de80d332",
+    "tests_passed": 42,
+    "tests_total": 42
+  },
+  "affected_clauses": [
+    "C-11",
+    "C-12",
+    "C-24",
+    "C-37",
+    "C-38",
+    "C-39",
+    "C-40",
+    "C-41",
+    "C-42"
+  ],
+  "affected_results": {
+    "C-11": {
+      "acceptance_case": "ACC-11",
+      "receipt_digest": "sha256:7515c08564d9c84085f42bf7823aa8f656dd9351d0507db7e4d7753b083fd8fb",
+      "subject_digest": "sha256:140655d71b86c9a1a05cbe7e98185f5095cd72c39e9a1f79f5902366de80d332",
+      "verdict": "PASS"
+    },
+    "C-12": {
+      "acceptance_case": "ACC-12",
+      "receipt_digest": "sha256:3c3ea547c377a4e63e2c8a742370597b358353d93661bf408b7618f2c4e97b3c",
+      "subject_digest": "sha256:140655d71b86c9a1a05cbe7e98185f5095cd72c39e9a1f79f5902366de80d332",
+      "verdict": "PASS"
+    },
+    "C-24": {
+      "acceptance_case": "ACC-24",
+      "receipt_digest": "sha256:a42a4030bf469a6e91fcb1424f3654e733543d94c9d8793d4db45405608b4d3a",
+      "subject_digest": "sha256:140655d71b86c9a1a05cbe7e98185f5095cd72c39e9a1f79f5902366de80d332",
+      "verdict": "PASS"
+    },
+    "C-37": {
+      "acceptance_case": "ACC-37",
+      "receipt_digest": "sha256:d12dc64140576c28aa84d32d460364086bccf90db76d01cb8e440ad3ff81f8d2",
+      "subject_digest": "sha256:140655d71b86c9a1a05cbe7e98185f5095cd72c39e9a1f79f5902366de80d332",
+      "verdict": "PASS"
+    },
+    "C-38": {
+      "acceptance_case": "ACC-38",
+      "receipt_digest": "sha256:59a96a21528ac8353320ed81478b897f23005d6bbc3923859064be12285f573e",
+      "subject_digest": "sha256:140655d71b86c9a1a05cbe7e98185f5095cd72c39e9a1f79f5902366de80d332",
+      "verdict": "PASS"
+    },
+    "C-39": {
+      "acceptance_case": "ACC-39",
+      "receipt_digest": "sha256:bea1005da0a03c9a1b4dcb75a04537d7ffef9deb888837b2d974f6d04dd1155c",
+      "subject_digest": "sha256:140655d71b86c9a1a05cbe7e98185f5095cd72c39e9a1f79f5902366de80d332",
+      "verdict": "PASS"
+    },
+    "C-40": {
+      "acceptance_case": "ACC-40",
+      "receipt_digest": "sha256:d6d8f38c5098a19a857d7ccb27071ea248845cf5e7f7a5f7846de3a5f00f995f",
+      "subject_digest": "sha256:140655d71b86c9a1a05cbe7e98185f5095cd72c39e9a1f79f5902366de80d332",
+      "verdict": "PASS"
+    },
+    "C-41": {
+      "acceptance_case": "ACC-41",
+      "receipt_digest": "sha256:c9a260e153a25e7806793b09c7d5d45df994ecfbfb69549e872151983bd47dec",
+      "subject_digest": "sha256:140655d71b86c9a1a05cbe7e98185f5095cd72c39e9a1f79f5902366de80d332",
+      "verdict": "PASS"
+    },
+    "C-42": {
+      "acceptance_case": "ACC-42",
+      "receipt_digest": "sha256:7b4bc76cb85a0be6779b06f35a95d4d28d4b87c655498fd30642d416596597da",
+      "subject_digest": "sha256:140655d71b86c9a1a05cbe7e98185f5095cd72c39e9a1f79f5902366de80d332",
+      "verdict": "PASS"
+    }
+  },
+  "all_affected_pass": true,
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "delta_revalidation_result": "PASS",
+  "full_suite_pass": true,
+  "schema": "TRACK1-GBRAIN-DELTA-REVALIDATION/1",
+  "trigger": "OWNER-ADDENDUM-2026-12-29-GBRAIN",
+  "trigger_reason": "Owner additive instruction adds GBRAIN/CAME clauses C-37..C-42 and affects CAME/thin-migration clauses"
+}

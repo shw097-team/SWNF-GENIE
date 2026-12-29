@@ -1,0 +1,28 @@
+{
+  "archive_sha256": "04afd60464a6dad23c084d80b853a4d001aeabee283d1bac4599e46384dcb920",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "files_verified": true,
+  "restore_dir": "<TEMP>\\<TEMP_RESTORE_DIR>",
+  "restore_dir_outside_ticket": true,
+  "restore_dir_removed_after_drill": true,
+  "restore_ok": true,
+  "restored_test_command": [
+    "<PYTHON>",
+    "-B",
+    "-m",
+    "pytest",
+    "-q",
+    "-o",
+    "addopts=",
+    "-p",
+    "no:cacheprovider",
+    "tests/test_full_acceptance.py"
+  ],
+  "restored_test_cwd": "<TEMP>\\<TEMP_RESTORE_DIR>",
+  "restored_test_exit_code": 0,
+  "restored_test_stdout_sha256": "570cae8aa5556c4cfc8647892f2bf08e948e71b64220ed7039ce1569d59732fb",
+  "restored_test_summary_tail": "42 passed in 0.70s",
+  "restored_tests_ok": true,
+  "rto_seconds": null,
+  "schema": "TRACK1-RESTORE-DRILL/1"
+}

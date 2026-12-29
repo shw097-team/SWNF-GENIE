@@ -1,0 +1,228 @@
+{
+  "carryover_refs": {
+    "gen1_residuals_total": 30,
+    "l1l3_r_fleet": [
+      "R-FLEET-01",
+      "R-FLEET-02",
+      "R-FLEET-03",
+      "R-FLEET-04",
+      "R-FLEET-05",
+      "R-FLEET-06"
+    ],
+    "track3_open": [
+      "R-T3-02",
+      "R-T3-04",
+      "R-T3-05B"
+    ]
+  },
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "entries": [
+    {
+      "compensation": "snapshot-01 + recheck log + reran shadow",
+      "grade": "M",
+      "id": "R-T1-01",
+      "impact": "Track2 supply-v3 regenerated in place during ticket; shadow results bound to manifest snapshot",
+      "independent_acceptor": "PENDING_INDEPENDENT_ACCEPTOR",
+      "owner_ticket": "track2-closure owner",
+      "proposer": "track1-main",
+      "reopen_condition": "deadline reached or trigger event occurs",
+      "status": "OPEN_PENDING_INDEPENDENT_ACCEPTANCE",
+      "trigger_and_deadline": "next supply-v3 manifest change; 2027-01-31"
+    },
+    {
+      "compensation": "S3-DETERMINATION.json records HOLD",
+      "grade": "M",
+      "id": "R-T1-02",
+      "impact": "Track2 closure final HANDOFF/EXIT-GATE absent at snapshot → S3 HOLD",
+      "independent_acceptor": "PENDING_INDEPENDENT_ACCEPTOR",
+      "owner_ticket": "track2-closure owner",
+      "proposer": "track1-main",
+      "reopen_condition": "deadline reached or trigger event occurs",
+      "status": "OPEN_PENDING_INDEPENDENT_ACCEPTANCE",
+      "trigger_and_deadline": "Track2 closure finalization; 2027-01-31"
+    },
+    {
+      "compensation": "citation-gate evidence + repair queue RQ-03",
+      "grade": "M",
+      "id": "R-T1-03",
+      "impact": "2 real pre-v1.1 work orders have 0/2 WO-CITATION-V1 compliance",
+      "independent_acceptor": "PENDING_INDEPENDENT_ACCEPTOR",
+      "owner_ticket": "AES / L1~L3 owners",
+      "proposer": "track1-main",
+      "reopen_condition": "deadline reached or trigger event occurs",
+      "status": "OPEN_PENDING_INDEPENDENT_ACCEPTANCE",
+      "trigger_and_deadline": "before any drift-free claim or work-order gate enforce; 2027-01-31"
+    },
+    {
+      "compensation": "second-seat review disclosed SAME_MODEL_BOUNDED",
+      "grade": "M",
+      "id": "R-T1-04",
+      "impact": "Second-seat review is same-model bounded (fresh context, not cross-family); cross-family independent review absent",
+      "independent_acceptor": "PENDING_INDEPENDENT_ACCEPTOR",
+      "owner_ticket": "future cross-family checker ticket",
+      "proposer": "track1-main",
+      "reopen_condition": "deadline reached or trigger event occurs",
+      "status": "OPEN_PENDING_INDEPENDENT_ACCEPTANCE",
+      "trigger_and_deadline": "before claiming cross-family high assurance; 2027-03-28"
+    },
+    {
+      "compensation": "STATION/FIRST-WINDOW receipts",
+      "grade": "M",
+      "id": "R-T1-05",
+      "impact": "72h soak window started but elapsed=0; soak_complete=false",
+      "independent_acceptor": "PENDING_INDEPENDENT_ACCEPTOR",
+      "owner_ticket": "TRACK1 soak station owner",
+      "proposer": "track1-main",
+      "reopen_condition": "deadline reached or trigger event occurs",
+      "status": "OPEN_PENDING_INDEPENDENT_ACCEPTANCE",
+      "trigger_and_deadline": "when real wall clock elapses or new real events arrive; 2027-01-31"
+    },
+    {
+      "compensation": "drift-five-numbers.json with denominators",
+      "grade": "M",
+      "id": "R-T1-06",
+      "impact": "External baseline-v1.1 consumers = 0 events → drift five numbers mark NOBODY_USING_BASELINE_YET; 0 is not proof of no drift",
+      "independent_acceptor": "PENDING_INDEPENDENT_ACCEPTOR",
+      "owner_ticket": "Track3 governance / Track2",
+      "proposer": "track1-main",
+      "reopen_condition": "deadline reached or trigger event occurs",
+      "status": "OPEN_PENDING_INDEPENDENT_ACCEPTANCE",
+      "trigger_and_deadline": "first real external consumer work order; 2027-01-31"
+    },
+    {
+      "compensation": "citation-gate.json missed[] recorded",
+      "grade": "M",
+      "id": "R-T1-07",
+      "impact": "Real violation-corpus replay caught 82/83 strictly; 1 miss is BAD-WORKORDER-NO-CEILING detail-text artifact",
+      "independent_acceptor": "PENDING_INDEPENDENT_ACCEPTOR",
+      "owner_ticket": "Track1 checker owner",
+      "proposer": "track1-main",
+      "reopen_condition": "deadline reached or trigger event occurs",
+      "status": "OPEN_PENDING_INDEPENDENT_ACCEPTANCE",
+      "trigger_and_deadline": "before claiming 100% injection catch; 2027-01-31"
+    },
+    {
+      "compensation": "citation-gate.json blocked_samples",
+      "grade": "M",
+      "id": "R-T1-08",
+      "impact": "Clean real baseline citation lines false-block 0/344 (0.0%) after alias-rule tightening; 5% threshold met",
+      "independent_acceptor": "PENDING_INDEPENDENT_ACCEPTOR",
+      "owner_ticket": "Track1 checker owner",
+      "proposer": "track1-main",
+      "reopen_condition": "deadline reached or trigger event occurs",
+      "status": "OPEN_PENDING_INDEPENDENT_ACCEPTANCE",
+      "trigger_and_deadline": "before claiming zero false block; 2027-01-31"
+    },
+    {
+      "compensation": "seal archive + residual entry",
+      "grade": "M",
+      "id": "R-T1-09",
+      "impact": "No authorized off-disk target; ticket provides moveable seal pack but no off-disk second copy (same as Track3 R-T3-05B)",
+      "independent_acceptor": "PENDING_INDEPENDENT_ACCEPTOR",
+      "owner_ticket": "Owner / storage owner",
+      "proposer": "track1-main",
+      "reopen_condition": "deadline reached or trigger event occurs",
+      "status": "OPEN_PENDING_INDEPENDENT_ACCEPTANCE",
+      "trigger_and_deadline": "Owner provides off-disk target or before single-disk failure risk; 2027-03-28"
+    },
+    {
+      "compensation": "recheck-loop summary",
+      "grade": "M",
+      "id": "R-T1-10",
+      "impact": "AES P2 IN_PROGRESS; AES subject moving; pins are snapshot-only",
+      "independent_acceptor": "PENDING_INDEPENDENT_ACCEPTOR",
+      "owner_ticket": "AES P2 owner",
+      "proposer": "track1-main",
+      "reopen_condition": "deadline reached or trigger event occurs",
+      "status": "OPEN_PENDING_INDEPENDENT_ACCEPTANCE",
+      "trigger_and_deadline": "P2 closeout or AES subject change; 2027-01-31"
+    },
+    {
+      "compensation": "GOVERNANCE candidate bundle + rollback",
+      "grade": "M",
+      "id": "R-T1-11",
+      "impact": "Additive candidate baseline-v1.1+track1-001 not applied to current baseline; only Track1 ledger after second-seat review",
+      "independent_acceptor": "PENDING_INDEPENDENT_ACCEPTOR",
+      "owner_ticket": "Track3 version governance",
+      "proposer": "track1-main",
+      "reopen_condition": "deadline reached or trigger event occurs",
+      "status": "OPEN_PENDING_INDEPENDENT_ACCEPTANCE",
+      "trigger_and_deadline": "Track3 minor-version governance batch; 2027-03-28"
+    },
+    {
+      "compensation": "S3-DETERMINATION gaps list",
+      "grade": "M",
+      "id": "R-T1-12",
+      "impact": "Track2 S3 prep gaps remain: G4 DESIGN_ONLY, E1 NOT_RUN, formal 166 AC NOT_RUN, 12 OPEN_HOLD, value-field/terms/V5.5",
+      "independent_acceptor": "PENDING_INDEPENDENT_ACCEPTOR",
+      "owner_ticket": "track2-closure owner",
+      "proposer": "track1-main",
+      "reopen_condition": "deadline reached or trigger event occurs",
+      "status": "OPEN_PENDING_INDEPENDENT_ACCEPTANCE",
+      "trigger_and_deadline": "Track2 closure finalization; 2027-01-31"
+    },
+    {
+      "compensation": "acc2-readiness drill + request pack",
+      "grade": "M",
+      "id": "R-T1-13",
+      "impact": "ACC-2 enforce NOT enabled; readiness drill + activation request pack only",
+      "independent_acceptor": "PENDING_INDEPENDENT_ACCEPTOR",
+      "owner_ticket": "Owner",
+      "proposer": "track1-main",
+      "reopen_condition": "deadline reached or trigger event occurs",
+      "status": "OPEN_PENDING_OWNER",
+      "trigger_and_deadline": "Owner ACC-2 authorization; no date (owner gate)"
+    },
+    {
+      "compensation": "S3-DETERMINATION HOLD + what_would_change_to_pass",
+      "grade": "M",
+      "id": "R-T1-14",
+      "impact": "S3 actual assembly NOT executed (CG-19 Owner authorization absent); determination HOLD",
+      "independent_acceptor": "PENDING_INDEPENDENT_ACCEPTOR",
+      "owner_ticket": "Owner",
+      "proposer": "track1-main",
+      "reopen_condition": "deadline reached or trigger event occurs",
+      "status": "OPEN_PENDING_OWNER",
+      "trigger_and_deadline": "Owner S3 authorization; no date (owner gate)"
+    },
+    {
+      "compensation": "COST-LEDGER.json records UNKNOWN",
+      "grade": "M",
+      "id": "R-T1-15",
+      "impact": "Per-module token cost UNKNOWN (no per-module meter); wall clock and work units recorded; real spend 0",
+      "independent_acceptor": "PENDING_INDEPENDENT_ACCEPTOR",
+      "owner_ticket": "Track1 cost owner",
+      "proposer": "track1-main",
+      "reopen_condition": "deadline reached or trigger event occurs",
+      "status": "OPEN_PENDING_INDEPENDENT_ACCEPTANCE",
+      "trigger_and_deadline": "before any token-level cost claim; 2027-01-31"
+    },
+    {
+      "compensation": "Owner additive + AMBP C-37..C-42 + delta revalidation PASS",
+      "grade": "M",
+      "id": "R-T1-16",
+      "impact": "GBRAIN/CAME implementation is in Track1 own dir; not installed into baseline/current engine; research source docs are candidate spec only",
+      "independent_acceptor": "PENDING_INDEPENDENT_ACCEPTOR",
+      "owner_ticket": "Track3 version governance / future integration ticket",
+      "proposer": "track1-main",
+      "reopen_condition": "deadline reached or trigger event occurs",
+      "status": "OPEN_PENDING_INDEPENDENT_ACCEPTANCE",
+      "trigger_and_deadline": "before claiming current baseline includes GBRAIN/CAME; 2027-03-28"
+    },
+    {
+      "compensation": "gbrain.py + NINE-RULES-MATRIX + THIN-CAME-BOUNDARY; in-memory only disclosed",
+      "grade": "M",
+      "id": "R-T1-17",
+      "impact": "GBrainStore is an in-memory reference implementation of the CAME GBRAIN layer; not yet wired to CAME SQLite/FTS5 persistence; no restart durability test",
+      "independent_acceptor": "PENDING_INDEPENDENT_ACCEPTOR",
+      "owner_ticket": "future CAME GBRAIN persistence integration ticket",
+      "proposer": "track1-main",
+      "reopen_condition": "deadline reached or trigger event occurs",
+      "status": "OPEN_PENDING_INDEPENDENT_ACCEPTANCE",
+      "trigger_and_deadline": "before claiming production-persistent GBRAIN/CAME engine; 2027-03-28"
+    }
+  ],
+  "generated_at_utc": "2026-12-29T02:34:06.394542+00:00",
+  "schema": "TRACK1-RESIDUAL-LEDGER/1",
+  "self_accepted": false
+}

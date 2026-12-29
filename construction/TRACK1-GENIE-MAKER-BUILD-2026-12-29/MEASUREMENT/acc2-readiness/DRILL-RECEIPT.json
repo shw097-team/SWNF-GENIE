@@ -1,0 +1,67 @@
+{
+  "all_steps_ok": true,
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "digest": "sha256:bf9b318b03c3cbd6457452be83953d80ee10119a636956b06a1846aa9ee34505",
+  "drill_id": "ACC2-READINESS-DRILL-TRACK1-2026-12-29",
+  "enforcement_enabled_outside_sandbox": false,
+  "final_state": {
+    "alerts": [
+      {
+        "alert_id": "ALERT-001",
+        "canary_id": "CANARY-SHADOW-NOT-BLOCKED",
+        "severity": "HIGH"
+      },
+      {
+        "alert_id": "ALERT-001",
+        "canary_id": "CANARY-ENFORCE-BLOCKED",
+        "severity": "HIGH"
+      }
+    ],
+    "canary_injected": true,
+    "enforce_enabled": false,
+    "mode": "SHADOW",
+    "rollback_count": 1,
+    "would_block": [
+      "CANARY-ENFORCE-BLOCKED"
+    ]
+  },
+  "generated_at_utc": "2026-12-29T02:28:16Z",
+  "real_acc2_enabled": false,
+  "schema": "GENIEFULL-ACC2-ENFORCE-READINESS-DRILL/1",
+  "steps": [
+    {
+      "detail": {
+        "blocked": false,
+        "canary_id": "CANARY-SHADOW-NOT-BLOCKED"
+      },
+      "ok": true,
+      "step": "inject_canary",
+      "ts_utc": "2026-12-29T02:28:16Z"
+    },
+    {
+      "detail": {
+        "scope": "sandbox_only_real_acc2_untouched"
+      },
+      "ok": true,
+      "step": "enable_enforce_sandbox",
+      "ts_utc": "2026-12-29T02:28:16Z"
+    },
+    {
+      "detail": {
+        "blocked": true,
+        "canary_id": "CANARY-ENFORCE-BLOCKED"
+      },
+      "ok": true,
+      "step": "inject_canary",
+      "ts_utc": "2026-12-29T02:28:16Z"
+    },
+    {
+      "detail": {
+        "rollback_count": 1
+      },
+      "ok": true,
+      "step": "rollback_to_shadow",
+      "ts_utc": "2026-12-29T02:28:16Z"
+    }
+  ]
+}

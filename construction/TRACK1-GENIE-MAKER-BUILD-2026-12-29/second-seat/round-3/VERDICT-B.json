@@ -1,0 +1,61 @@
+{
+  "schema": "TRACK1-SECOND-SEAT-VERDICT/1",
+  "reviewer": "seat2-reviewer-B",
+  "round": 3,
+  "model_label": "SAME_MODEL_BOUNDED_DEEPSEEK_V4_1_FLASH_FRESH_CONTEXT",
+  "ticket_id": "TRACK1-GENIE-MAKER-BUILD-2026-12-29",
+  "subject_digest_recomputed": "sha256:140655d71b86c9a1a05cbe7e98185f5095cd72c39e9a1f79f5902366de80d332",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "verdict": "PASS",
+  "blocking_count": 0,
+  "major_count": 0,
+  "minor_count": 4,
+  "findings": [
+    {
+      "id": "S2B3-m01",
+      "severity": "minor",
+      "area": "SEAL-SCOPE excluded_narrative_docs lists non-existent README.md",
+      "issue": "seal/SEAL-SCOPE.json excluded_narrative_docs 仍包含 README.md（票內不存在）；POST-SEAL-NARRATIVE-MANIFEST.json 列的是 10 個實際存在的敘事/報告檔（HANDOFF、ACCEPTANCE-CARD、FINAL-REPORT、CLOSEOUT、SCOPE-RECONCILIATION、REPAIR-QUEUE、UNKNOWN-DISCLOSURE、RESIDUAL-LEDGER、COST-LEDGER、EXIT-GATE），全部 sha256 與現行檔相符。僅清單多列一項，不影響封存/讀回/還原。",
+      "evidence_path": "seal/SEAL-SCOPE.json excluded_narrative_docs; seal/POST-SEAL-NARRATIVE-MANIFEST.json; README.md (absent)"
+    },
+    {
+      "id": "S2B3-m02",
+      "severity": "minor",
+      "area": "state/LOOP-LOG.jsonl round-3 event text is stale",
+      "issue": "state/LOOP-LOG.jsonl 最後一行仍為 SECOND_SEAT_ROUND2_RECHECK / round 3 / summary='see second-seat/round-2/VERDICT.json'（06 內硬編字串），而 round-3 審查實際寫在 second-seat/round-3/VERDICT-A.json／VERDICT-B.json；屬記錄文字過期，不是完成宣稱。",
+      "evidence_path": "state/LOOP-LOG.jsonl line 4; harness/06_finalize_reports.py (LOOP-LOG round-3 constant)"
+    },
+    {
+      "id": "S2B3-m03",
+      "severity": "minor",
+      "area": "TASKS T14 status label names round-2 while round-3 is the active review",
+      "issue": "TASKS.tsv T14 status='IN_REVIEW_ROUND2_PENDING'（TASK-LIST 同步），round-3 審查正在進行；T15 仍 'IN_PROGRESS_UNTIL_SEAL_AND_SHARED' 係 orchestrator 明示待本輪 PASS 後才改 DONE 並做最終 seal。屬標籤未更新，EXIT-GATE 16/17（MP-T14 待 round-3 A/B 齊備後由 09 重算）本身誠實。",
+      "evidence_path": "TASKS.tsv T14/T15 rows; TASK-LIST.md; EXIT-GATE.json items MP-T14 false"
+    },
+    {
+      "id": "S2B3-m04",
+      "severity": "minor",
+      "area": "shared ledger has two consecutive SEAL-FINAL restate events (intermediate + final)",
+      "issue": "T1 segment seq 15（T1-SEAL-FINAL-1d9e11696685，archive dda1ba0c…，seal_digest 1d9e1169…）與 seq 17（T1-SEAL-FINAL-f53224a98616，archive c2a48ab8…，seal_digest f53224a9…）都標 'final seal restate'；seq 15 對應一個已被取代的中途封存，seq 17（最後一筆）才與現行 seal/SEAL-RECEIPT.json 相符。append-only 以最後一筆為準，但字面 'final' 重複略易混淆。",
+      "evidence_path": "SWNF_Workspace/SHARED-RECEIPT-ACCOUNT.jsonl lines 112 (seq 15), 115 (seq 17); seal/SEAL-RECEIPT.json"
+    }
+  ],
+  "checks_run": [
+    "recompute harness/lib.py::subject_digest() -> sha256:140655d71b86c9a1a05cbe7e98185f5095cd72c39e9a1f79f5902366de80d332 == state/subject-digest.txt == evidence/acceptance/SUMMARY.json == DELTA-REVALIDATION.acceptance_summary",
+    "rerun pytest tests/test_full_acceptance.py (python -B -m pytest -q -o addopts= -p no:cacheprovider, basetemp %TEMP%, PYTHONDONTWRITEBYTECODE=1): 42 passed in 0.65s, exit 0",
+    "acceptance: SUMMARY raw_stdout_sha256 129d736d33e576f061220eb318136ab318f41bfdfab5cc01b729e2b876ef7fb8 == sha256(PYTEST-RAW.stdout.txt bytes); command has no -k; 42/42 ACC receipt_digest recompute 0 mismatch, verifier_verdict PASS/exit 0, subject all 140655d7…; tests 42/42 exit 0; DELTA-REVALIDATION result PASS, 9 affected receipts match ACC-11/12/24/37-42 (0 mismatch)",
+    "seal pass3: archive sha c2a48ab87d61e7f62ea00be6e0274d890de3e1ac928314d7d65712e446b358f7 == SEAL-RECEIPT.archive_sha256 == ARCHIVE.sha256 == READBACK.archive_sha256 == RESTORE-DRILL.archive_sha256; bytes 399357 == receipt archive_bytes; CONTENT-MANIFEST sha 855cc2d9913a1618734c83409f03291a9c6f43f3d57d116415c064ca8f5449d5 == receipt content_manifest_sha256; file_count 173 == manifest file_count; bytes_total 1433174; seal_digest sha256:f53224a98616066a391a04cd3fb7b4e8adb1c0eab8fea063b57188c0f7461710 recompute match",
+    "seal zip: 173 zip entries == 173 manifest entries, 0 zip-vs-manifest mismatch, 0 missing; manifest vs current ticket: 0 missing, 0 changed-after-seal; current non-excluded files not in manifest: 0 (manifest set == current non-excluded set); readback dir 173 files 0 missing 0 mismatch; READBACK.json readback_ok true files_checked 173 mismatches [] missing []",
+    "seal scope/attestation: SEAL-SCOPE excluded_post_seal_dynamic ['state/shared-receipt-append.json'] (present); POST-SEAL-NARRATIVE-MANIFEST.json exists: 10 narrative docs with sha256, all match current files (bad=[]), seal_digest == current seal_digest; excluded list still names absent README.md (minor m01)",
+    "restore drill: seal/RESTORE-DRILL.json restore_dir <TEMP>\\<TEMP_RESTORE_DIR> (outside ticket, removed after), files_verified true, exit 0, tail '42 passed in 0.59s', restore_ok true; MY independent restore: extracted zip to my own %TEMP%\\seat2_r3_restore_* (no ticket name in path), GENIEFULL_SWNF_ROOT=real SWNF, python -B -m pytest -> 42 passed in 0.71s exit 0",
+    "shared ledger: 136729 bytes == summary post_size == len(file); 115 lines = 97 legacy + 1 Track2 closure event (line 110) + 17 Track1 segment events (seqs 1..17); prefix sha256(raw[:135555]) == pre_sha256; existing_bytes_unchanged true; all 17 Track1 event_digest recompute OK (0 bad); Track1 segment_prev_digest chain == immediately preceding ledger line (incl. Track2 event line 110) OK; last Track1 event_digest == segment_anchor_digest sha256:c0f548bc02f98c1f56610385e202f5e551cbb621a4a417f3c37b90ab5e652535",
+    "ledger corrective events: seq13 T1-SECOND-SEAT-ROUND-1 {verdict_A FAIL, verdict_B FAIL, blocking_A 3, blocking_B 3, major_A 3, major_B 3, aggregate FAIL, blocking_count_sum 6, major_count_sum 6}; seq14 T1-SECOND-SEAT-ROUND-2 {verdict_A FAIL, verdict_B FAIL, blocking_A 1, blocking_B 0, major_A 1, major_B 4, aggregate FAIL, blocking_count_sum 1, major_count_sum 5} == round-1/round-2 VERDICT-A/B files; seq16 T1-CANDIDATE-ACTIVATION-RESTATED {activated true, activated_in TRACK1_OWN_LEDGER_ONLY, candidate_subject_digest 1c52247d…, second_seat_review_digest 522c72…, current_baseline_modified false}; seq17 T1-SEAL-FINAL-f53224a98616 {seal_digest f53224a9…, archive c2a48ab8…, content_manifest 855cc2d9…, file_count 173, readback_ok true, restore_ok true, restore_dir_outside_ticket true} == current seal; earlier stale seq 9/10/11 remain only as append-only history now superseded (see notes)",
+    "docs: HANDOFF.md:36 / FINAL-REPORT.md:42 / ACCEPTANCE-CARD.md:32 now read 'round-1 FAIL (A blocking 3/major 3; B blocking 3/major 3) -> round-2 FAIL (A blocking 1/major 1; B blocking 0/major 4) -> round-3 PENDING'; no 'None' rendering; FINAL-REPORT §五 heading now 'MAKER 本機完整形正式送審退回率（FullMakerAESGate 重審；非 AES runtime 正式帳本）'; HANDOFF §三.6 same; docs seal fingerprint sha256:f53224a9…",
+    "harness: 06/08/09 now read second-seat/round-{r}/VERDICT-A.json & VERDICT-B.json and aggregate for r in (1,2,3,4); 09._round_gate requires both PASS and blocking/major 0; 07 extracts restore to tempfile.mkdtemp(prefix='track1_restore_') outside ticket and removes it; tests/test_acc_02 no longer asserts path contains ticket name (independent clean-path restore 42/42 proves it)",
+    "EXIT-GATE.json: items 16/17 ok; only MP-T14_second_seat_zero_blocking false (pending round-3 aggregation); all_work_items_pass false; subject 140655d7…; s3_determination HOLD, s3_pass false; s3_assembly_executed false; acc2_enforce_enabled false; gbrain_came_inheritance_pass true; owner_acceptance PENDING_OWNER; private_deliverable_accepted false",
+    "minor items verified: drift external_scope all_zero true (invalid_version_digest 0/0) & internal_scope all_zero true (195 lines / 30 citations), external status NOBODY_USING_BASELINE_YET; citation-gate 0/2 real WO, bad 82/83, clean 0/344; RESIDUAL-LEDGER 17 entries incl R-T1-17 (GBrainStore in-memory, not wired to CAME SQLite/FTS5, no restart durability test); conflict-round2 218 JSON == 218 log == 218 TSV, truncated false, per-row adjudication_basis/adjudicator/resolved_by, unresolved_ids []; SCOPE §3 now records 3 snapshots b3896e1d->8b618b95->92db40b0",
+    "Track2 state at review: SUPPLY-MANIFEST.json sha 92db40b087a211d2bd62c2fd205212c8785fd89461c58aa0290e7f739d81ed53 unchanged through review; SHADOW-RESULT envelope.manifest_sha256 92db40b0…; shadow n=116 fb=0 wilson=0.03205564678709229 bypass=0 fake=0 decision PASS; SEAL-RECEIPT sources match; stale-digest scan: old digests (0609d481/2375ac8e/e32ebf78/552dd300/364a1036) only inside historical second-seat/round-2 verdict files"
+  ],
+  "notes": "B 席 round-3 複驗：verdict=PASS（blocking 0／major 0／minor 4）。round-2 的 4 個 major 全部親驗已修：(M01) 共用收據帳 append-only 更正事件已補——segment 17 events，新增 seq13/14（round-1 A/B 各 3/3 FAIL；round-2 A 1/1、B 0/4 FAIL，與 VERDICT-A/B 檔一致）、seq16 候選激活重述、seq17 T1-SEAL-FINAL-f53224a9…（seal_digest/archive/manifest/173 檔/readback true/restore true/restore_dir_outside_ticket 全等現行 seal）；17/17 T1 event_digest 可重算、前一列鏈正確、anchor c0f548bc… == 最後一筆；prefix 不變（pre_size 135555）；舊 seq 9/10/11 仍在（append-only 不可刪）但已由新事件覆蓋，不再是最新狀態。(M02) seal pass3：archive c2a48ab8…、173 檔、manifest sha 855cc2d9…、seal_digest f53224a9… 全部重算相符；zip↔manifest 0 不符；manifest↔現行票 0 missing/0 changed、現行非排除檔全在 manifest；state/shared-receipt-append.json 以 excluded_post_seal_dynamic 排除；POST-SEAL-NARRATIVE-MANIFEST.json 存在且 10 個敘事/報告檔 sha256 與現行檔全符、seal_digest 相符。(M03) 還原可搬移：07 改解到票外 %TEMP%\\track1_restore_*（不含票名）且演練後刪除；本席另以自己 %TEMP% 目錄解壓封存 zip 重跑 pytest → 42 passed exit 0（test_acc_02 已不依賴目錄名）。(M04) 對 Owner 文件現正確：HANDOFF/FINAL-REPORT/ACCEPTANCE-CARD 寫 round-1 FAIL A/B 3/3 → round-2 FAIL A 1/1·B 0/4 → round-3 PENDING；06/08/09 已改讀 round-N/VERDICT-A.json 與 VERDICT-B.json 並聚合（09._round_gate 需兩席皆 PASS、blocking/major 0 才放行 MP-T14；EXIT-GATE 目前 16/17，MP-T14 待 round-3 A/B 齊備後由 09 重算）。小項亦驗：external drift invalid 0/0 且 all_zero true、external status 仍 NOBODY_USING_BASELINE_YET；GBRAIN in-memory/SQLite 入殘餘 R-T1-17；FINAL §五標題加註『本機完整形重審；非 AES runtime』；conflict 218 全列；SCOPE 移動靶改記 3 snapshots；citation-gate 0/2、82/83、0/344；Track2 manifest 審查期間固定 92db40b0…、shadow 綁定一致；pytest 我重跑 42 passed exit 0、subject 140655d7…。剩 4 個 minor（不阻擋）：SEAL-SCOPE excluded 清單仍列不存在的 README.md；LOOP-LOG round-3 行文字過期（指 round-2/VERDICT.json）；TASKS T14 狀態字樣仍 IN_REVIEW_ROUND2_PENDING（T15 IN_PROGRESS 係待本輪 PASS）；shared ledger 有兩筆連續 SEAL-FINAL restate（seq15 中途、seq17 最終，最後一筆才等於現行 seal）。本輪 B 席只寫 second-seat/round-3/VERDICT-B.json 與 VERDICT-B.md；pytest 與解壓皆在 %TEMP%，PYTHONDONTWRITEBYTECODE=1、-p no:cacheprovider。PASS 後預期 orchestrator 做最終 seal（seal digest 會再前進一次，屆時 round-3 verdict 與更新 docs 才進封存；本輪受測的 pass3 封存已對其時點自洽）。同模型 fresh-context（SAME_MODEL_BOUNDED_DEEPSEEK_V4_1_FLASH_FRESH_CONTEXT），非跨家族獨立。",
+  "reviewed_at_utc": "2026-12-29T02:38:00+00:00"
+}

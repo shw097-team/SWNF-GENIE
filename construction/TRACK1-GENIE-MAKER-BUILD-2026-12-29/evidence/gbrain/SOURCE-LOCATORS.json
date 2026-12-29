@@ -1,0 +1,30 @@
+{
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "schema": "TRACK1-GBRAIN-SOURCE-LOCATORS/1",
+  "sources": [
+    {
+      "bytes": 6671,
+      "exists": true,
+      "legal_position": "research/candidate spec used ONLY as requirement source by Owner 2026-12-29 additive instruction; not baseline-v1.1 normative text",
+      "path": "<E12_WORKSPACE>\\research\\2026-12-27_五SESSION_SUNF-VNMCE整合研究包\\07_SWNF-GENIE_GENIE-MAKER工程整合方案CKRS\\CAME_正式規格_v0.1_2026-12-27.md",
+      "read_only": true,
+      "sha256": "7c85999c49f0aed587191ebb484756d7f78e72d5d91d482ddb48a0495fbfbdfa"
+    },
+    {
+      "bytes": 5965,
+      "exists": true,
+      "legal_position": "research/candidate spec used ONLY as requirement source by Owner 2026-12-29 additive instruction; not baseline-v1.1 normative text",
+      "path": "<E12_WORKSPACE>\\research\\2026-12-27_五SESSION_SUNF-VNMCE整合研究包\\07_SWNF-GENIE_GENIE-MAKER工程整合方案CKRS\\CKRS_SWNDF-DB資料腦_應用於三層單一入口主房記憶_2026-12-27.md",
+      "read_only": true,
+      "sha256": "62201428f9418faa2832e4d6373972442905aeb3a63983230f398ec155b681dd"
+    },
+    {
+      "bytes": 26467,
+      "exists": true,
+      "legal_position": "research/candidate spec used ONLY as requirement source by Owner 2026-12-29 additive instruction; not baseline-v1.1 normative text",
+      "path": "<E12_WORKSPACE>\\research\\2026-12-27_五SESSION_SUNF-VNMCE整合研究包\\07_SWNF-GENIE_GENIE-MAKER工程整合方案CKRS\\CKRS_CAME工程整合方案_原始意圖_SWNF-GENIE上位裁決_2026-12-27.md",
+      "read_only": true,
+      "sha256": "037e47d5b353dcadfb7da9071e40088a149651b8d2f897b5bfaa9d39f575ace4"
+    }
+  ]
+}

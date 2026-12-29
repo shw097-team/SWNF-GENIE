@@ -1,0 +1,19 @@
+{
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "concepts": 306,
+  "conflicts": 21,
+  "files": [
+    "CATEGORY-SUMMARY.json",
+    "CITATION-FORMAT.md",
+    "CONCEPT-CLASSIFICATION-INDEX.tsv",
+    "CONFLICT-REGISTER.tsv",
+    "CONFLICT-SUMMARY.json",
+    "LOSER-VOCABULARY.json",
+    "LOSER-VOCABULARY.txt",
+    "PACK-MANIFEST.json",
+    "VALID-CITATION-EXAMPLES.json"
+  ],
+  "losers": 36,
+  "pack_id": "TRACK1-T3-CONSUMER-SUPPORT-2026-12-29",
+  "schema": "TRACK1-T3-CONSUMER-SUPPORT-PACK/1"
+}

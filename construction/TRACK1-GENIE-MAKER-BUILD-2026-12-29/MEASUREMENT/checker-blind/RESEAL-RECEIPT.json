@@ -1,0 +1,9 @@
+{
+  "files": {
+    "ANSWER-KEY-SEALED.json": "6a8a17bcde5a1731d0433255511e937ff5030d33b8e95e127bdee9fdbd7e7480",
+    "HIDDEN-SET.json": "541169785cb82cdb0cc84372093cdb5d9151ffe5d2bc6f8b98913b5fc82f3d0a",
+    "PREDICTIONS.json": "d819955d8b112968e5cda72ed1bb6956fdeda1aeb8516ab9274a67f0b4b64eff",
+    "REVEAL-SCORE.json": "be26d7f01355a10991abe223e17120939e53d3316b3b1d6fd51eece151632a5b"
+  },
+  "schema": "TRACK1-HIDDEN-RESEAL/1"
+}

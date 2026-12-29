@@ -1,0 +1,150 @@
+{
+  "schema": "TRACK1-SECOND-SEAT-VERDICT/1",
+  "reviewer": "seat2-reviewer-B",
+  "round": 1,
+  "model_label": "SAME_MODEL_BOUNDED_DEEPSEEK_V4_1_FLASH_FRESH_CONTEXT",
+  "ticket_id": "TRACK1-GENIE-MAKER-BUILD-2026-12-29",
+  "subject_digest_recomputed": "sha256:e15db0d648f97032c0f415a4cafb6107465d055c6680344e721e2fff5eaa2de5",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "verdict": "FAIL",
+  "blocking_count": 3,
+  "major_count": 3,
+  "minor_count": 8,
+  "findings": [
+    {
+      "id": "S2B-B01",
+      "severity": "blocking",
+      "area": "seal / readback / restore & must-pass MP-T15",
+      "issue": "封存／讀回／隔離還原演練無任何產物：票內不存在 seal/ 目錄（Test-Path=False；全樹 184 檔無 seal/**），但 TASKS.tsv:17 T15=DONE、TASK-LIST.md:22 T15=DONE、SCOPE-RECONCILIATION.md T15 列『DONE | seal/**、HANDOFF、ACCEPTANCE-CARD、state/shared-receipt-append.json』，HANDOFF.md 第5行與 §三.13 引用 seal/READBACK.json、seal/RESTORE-DRILL.json、seal/ARCHIVE.sha256，ACCEPTANCE-CARD.md §6 引用 seal/SEAL-RECEIPT.json，FINAL-REPORT.md §十仍寫『PENDING_SEAL (see seal/SEAL-RECEIPT.json)』。harness/07_seal_and_readback.py 無執行產物。MP-T15『封存、讀回、隔離還原演練 OK』未達卻在 TASKS/SCOPE 記 DONE → F1 假完成。",
+      "evidence_path": "TASKS.tsv:17; TASK-LIST.md:22; SCOPE-RECONCILIATION.md §1 T15 row; HANDOFF.md:5,§三.13; ACCEPTANCE-CARD.md §6; FINAL-REPORT.md §十; missing: seal/SEAL-RECEIPT.json, seal/READBACK.json, seal/RESTORE-DRILL.json, seal/ARCHIVE.sha256, seal/TRACK1-GENIE-MAKER-BUILD-2026-12-29.zip"
+    },
+    {
+      "id": "S2B-B02",
+      "severity": "blocking",
+      "area": "shared receipt account append & must-pass MP-T15",
+      "issue": "共用收據帳 SWNF_Workspace/SHARED-RECEIPT-ACCOUNT.jsonl（97 行 / 119057 bytes，mtime 2026-12-29T00:53:42Z，早於本票開工）對『TRACK1-GENIE-MAKER-BUILD-2026-12-29』/『G-TRACK1』/『track1-001』全文 0 命中，無本票 segment；state/ 只有 subject-digest.txt，state/shared-receipt-append.json 不存在；SCOPE-RECONCILIATION.md T15 與 TASKS.tsv:17 卻以它為證據記 DONE、SCOPE §2 寫『共用收據帳…PASS（既有 bytes 不變）』、ACCEPTANCE-CARD.md §3 宣稱已 append。屬漏做（42 pins 中 39 不變、3 個變動全為 Track2 上游檔，未見越界寫入）但 MP-T15 未達。",
+      "evidence_path": "SWNF_Workspace/SHARED-RECEIPT-ACCOUNT.jsonl (97 lines, 0 TRACK1 matches, mtime 00:53:42Z); missing state/shared-receipt-append.json; TASKS.tsv:17; SCOPE-RECONCILIATION.md §1 T15/§2; ACCEPTANCE-CARD.md §3"
+    },
+    {
+      "id": "S2B-B03",
+      "severity": "blocking",
+      "area": "second-seat review pre-claimed & must-pass MP-T14",
+      "issue": "審查開始時 second-seat/ 只有 REVIEW-BRIEF.md（無 round-1/、無 round-2/、無任何 verdict；round-1 目錄與 A 席檔案於本席審查期間才出現），但 HANDOFF.md §三.11、FINAL-REPORT.md §八、ACCEPTANCE-CARD.md §6 已寫『第二席：round-1 blocking None → round-2 blocking None／major None』，TASKS.tsv:16 T14=DONE（acceptance『round2 blocking=0 major=0』）。成因：harness/06_finalize_reports.py 對不存在的 second-seat/round-1/VERDICT.json 與 round-2/VERDICT.json 取 .get('blocking_count') 得 None 並直接渲染成白話『None』，讀起來像零 findings。MP-T14 未達；round-1 實際是本輪審查（本檔 verdict=FAIL）。",
+      "evidence_path": "second-seat/ (at review start: REVIEW-BRIEF.md only); TASKS.tsv:16; HANDOFF.md §三.11; FINAL-REPORT.md §八; ACCEPTANCE-CARD.md §6; harness/06_finalize_reports.py (r1/r2 dict .get rendering)"
+    },
+    {
+      "id": "S2B-M01",
+      "severity": "major",
+      "area": "moving target: Track2 supply-v3 regenerated again after shadow/recheck evidence",
+      "issue": "shadow / S3 / recheck 綁定的 Track2 manifest 已再度失效。審查當下 track2-closure-2026-12-29/supply-v3/SUPPLY-MANIFEST.json sha256=92db40b087a211d2bd62c2fd205212c8785fd89461c58aa0290e7f739d81ed53（mtime 2026-12-29T01:58:55Z），shadow/TRACK1-HANDOFF-ENVELOPE-V3.json sha256=2a0a0e34db93a134b81db2dfbbc4a5945ca3920daed41f3df495d48beae89a3a，其 ENVELOPE-FINALIZATION-RECEIPT.json finalized_at_utc=2026-12-29T01:58:55.167375Z 且 manifest_sha256=92db40b0…（validate_envelope 現行 ok=True、issues=[]、item_count=115、effective_n=83）。但 MEASUREMENT/shadow/SHADOW-RESULT.json envelope.manifest_sha256=8b618b9510013ce7738e29c53ed3fd8fee2aeb1d34135bfc8f7bb9e62f956820、envelope_sha256=896e885ede4eec5fb201bcf53669dd6c3631cf54fa428fd77904817b6da5d23a（checked_at 01:53:50Z）；evidence/recheck-loop/RECHECK-SUMMARY.json status=RECHECK_OK_FINALIZED 仍記 8b618b95…；MEASUREMENT/s3-determination/S3-DETERMINATION.json inputs.track2_manifest_sha256=8b618b95…；TRACK2-RECHECK-LOG.jsonl 只有 2 筆（b3896e1d→8b618b95），無第 3 次。HANDOFF.md §三.4、SHADOW-REPORT.md、FINAL-REPORT.md §四、ACCEPTANCE-CARD.md §6 所稱『envelope finalized 且現行 manifest sha 相符』在審查時為假（差 1 分鐘：Track1 報告 01:57:36 生成，Track2 01:58:55 再生）。Track1 自訂 RQ-01 recheck_trigger『manifest sha 再變時重跑 shadow』未執行。屬上游移動靶非越界；本席唯讀重跑 fabric.Track2SupplyIntake().load_items()+decide() 對現行 115 件：115 PASS / 0 INTERCEPT，實質結果應仍為 0 誤擋，但須以現行 envelope 重跑 shadow 並更新 S3/recheck 證據與 RQ-02 觸發。",
+      "evidence_path": "AES_CKRS_LOOP_E12_CRE_KAF_BLUEPRINT_2026-12-25/track2-closure-2026-12-29/supply-v3/SUPPLY-MANIFEST.json (sha256 92db40b0…, mtime 01:58:55Z); .../shadow/ENVELOPE-FINALIZATION-RECEIPT.json (finalized 01:58:55Z); MEASUREMENT/shadow/SHADOW-RESULT.json; MEASUREMENT/s3-determination/S3-DETERMINATION.json; evidence/recheck-loop/RECHECK-SUMMARY.json; evidence/recheck-loop/TRACK2-RECHECK-LOG.jsonl; evidence/input-pins.json (3 changed: T2_SUPPLY_MANIFEST b3896e1d→92db40b0, T2_SUPPLY_RECEIPT 2736cf73→6dc1a75c, T2_ENVELOPE_V3 354f1c4c→2a0a0e34)"
+    },
+    {
+      "id": "S2B-M02",
+      "severity": "major",
+      "area": "conflict round-2: unresolved=0 structurally vacuous; auto-closed definition-negation candidates",
+      "issue": "衝突異法第二輪『218 候選／0 未決／逐項裁決』不成立為可驗裁決：harness/03b_citation_drift_fn_conflict.py::conflict_round2 內 unresolved=[] 從未 append（unresolved_candidates=len(unresolved) 恆 0）；每列 row 硬寫 resolved=True；程式註解明言 definition_hits>0 是『candidate for human/second-seat adjudication』，實際卻自動指派 disposition=CONTEXT_DIFFERENCE_ADJUDICATED_BY_DEFINITION_SCOPE 並 resolved=True（4 案），其餘 214 案由規則自動標 CO_ORDINATED_NON_CONFLICT。故『0 未決』是結構性結果，MP-T07『未決候選逐項裁決並入回歸題集』無真實裁決紀錄可核（回歸題集 CONFLICT-REGRESSION-ROUND2.tsv 218 列格式完整、method 確實不同於 round-1『10 topic queries＋cross-namespace same-name』，此二點成立）。",
+      "evidence_path": "harness/03b_citation_drift_fn_conflict.py (conflict_round2: unresolved=[], resolved=True hard-coded); evidence/track3/conflict-round2.json; TRACK3-ACTIVATION/CONFLICT-REGRESSION-ROUND2.tsv"
+    },
+    {
+      "id": "S2B-M03",
+      "severity": "major",
+      "area": "acceptance receipts: raw_stdout_sha256 not reproducible from stored raw file; per-case command vs stdout mismatch",
+      "issue": "evidence/acceptance/SUMMARY.json 與 ACC-01..42.json 的 raw_stdout_sha256=eeaf66af45cb7a3838d8c0f05dafe9b7a91a41f4d370a9c3d056255b11786ce3，但對磁碟上 evidence/acceptance/PYTEST-RAW.stdout.txt 位元組取 sha256 得 fc4ec5dfe2c742b5b3671d458ababe75d5c731cd0678d27ba1ea4bfde65a0dfa（該檔含 49 個 \\r\\r\\n，因 text-mode write 把 subprocess 已含 \\r\\n 的輸出再翻譯）。eeaf66af… 只在把 \\r\\r\\n 正規化回 \\r\\n 後才等於該字串 sha256，收據數字與落盤原檔不一致、無法直接重算驗證。另 ACC-01..42 的 command 均含 `-k test_acc_NN`，但 raw_stdout 是全量 42 測試輸出（02_acceptance_run.py 註解自認『each receipt binds the full raw stdout hash + this test's outcome』）。正項：本席獨立重跑 pytest 42 passed / exit 0；42 張 ACC 收據 receipt_digest 以 canonical JSON 重算 0 不符、subject_digest 皆綁 e15db0d6…。",
+      "evidence_path": "evidence/acceptance/SUMMARY.json; evidence/acceptance/ACC-01.json..ACC-42.json; evidence/acceptance/PYTEST-RAW.stdout.txt (sha256 fc4ec5df… vs recorded eeaf66af…); harness/02_acceptance_run.py"
+    },
+    {
+      "id": "S2B-m01",
+      "severity": "minor",
+      "area": "drift five numbers: external scope denominator invalid (2/0)",
+      "issue": "evidence/track3/drift-five-numbers.json external_scope.denominators.invalid_version_digest_citations = numerator 2 / denominator 0（citations_denominator=0），比值無定義；external all_zero=false。external_consumer_events=0 正確標 external_consumer_status=NOBODY_USING_BASELINE_YET（不冒充沒漂移），internal_scope 五數全 0 且帶 lines 175/citations 30 分母。屬外部 scope 口徑不一致。",
+      "evidence_path": "evidence/track3/drift-five-numbers.json (external_scope.denominators.invalid_version_digest_citations)"
+    },
+    {
+      "id": "S2B-m02",
+      "severity": "minor",
+      "area": "real violation corpus reconstruction & miss attribution",
+      "issue": "『真違規語料 83』是 harness/03b 把 TRACK3-BASELINE-V1.1-2026-12-28/evidence/drift-enforcement.json 的 injections[expected_allowed=false] 逐筆以 violations[].detail 串接重建文字再餵 gate；DESIGN 模式 detail 為注入行本身（80/83），但 WORKORDER 模式 detail 是診斷字串（如 'work order must state claim_ceiling=TEST_ENV_ONLY'），並非被注入工單原文。唯一 strict miss BAD-WORKORDER-NO-CEILING 正因該 detail 字面含 'claim_ceiling=TEST_ENV_ONLY' 而 gate 不報 MISSING_CLAIM_CEILING（另兩碼有抓到，caught_any=82/83）。FINAL-REPORT/HANDOFF/RESIDUAL 把此漏記為『註解文字 artifact』不精確；且無獨立『注入對照』檔（以 Track3 既有 injection 清單＋clean baseline 344 行實引用作對照）。clean 真語料 3/344=0.87% 誤擋（3 行皆 SEALED_ALIAS_NOT_CANONICAL）可重算。",
+      "evidence_path": "evidence/track3/citation-gate.json; harness/03b_citation_drift_fn_conflict.py (bad corpus from violations[].detail); TRACK3-BASELINE-V1.1-2026-12-28/evidence/drift-enforcement.json (83 expected_allowed=false injections: 80 DESIGN + 3 WORKORDER)"
+    },
+    {
+      "id": "S2B-m03",
+      "severity": "minor",
+      "area": "blind answer drill is deterministic self-retrieval, not an independent consumer/model blind answer",
+      "issue": "TRACK3-ACTIVATION/BLIND-ANSWER-DRILL 18 題：答案卷先封（ANSWER-KEY-SEALED.json sha256=418ce55c… 與 ANSWER-KEY-SEAL.RECEIPT 相符、mtime 早於 BLIND-ANSWERS），SCORE 18/18，本席重算 18/18 且 18 筆 answer_excerpt 前 60 字皆逐字出現在 BASELINE-V1.1.md、citations 以 CitationGate.lint_citation 全 0 違規。但『盲答者』是 harness/03a::answer_question 的關鍵字重疊行評分函式（只讀 BASELINE-V1.1.md），題目與 expected_keyword 即概念名、答案即同名行，屬機械自檢索（近乎套套邏輯），非真實消費者／模型盲答；evidence 僅記 input_surface。",
+      "evidence_path": "TRACK3-ACTIVATION/BLIND-ANSWER-DRILL/*; harness/03a_consumer_pack_blind.py::answer_question"
+    },
+    {
+      "id": "S2B-m04",
+      "severity": "minor",
+      "area": "checker-blind procedure is in-process (seal→predict→reveal in one script)",
+      "issue": "MEASUREMENT/checker-blind 重算：60 題（30 clean 皆 BASELINE-V1.1.md 逐字行；30 bad=5 條 clean 行×6 類缺陷），PREDICTIONS 的 input_hidden_set_sha256 相符；本席以 HIDDEN-SET+ANSWER-KEY+PREDICTIONS 重算 bad_detected 30/30、clean FP 0/30、verdict PASS；RESEAL-RECEIPT 4/4 檔 sha 相符；REVEAL-SCORE clean_fp_wilson95 upper 0.1135 與 n=60 相符。但封存（01:53:50.941）、預測（.019）、揭曉（.020）為同一 harness/04 進程內連續動作，『答案不進 checker』是程序約定非物理隔離；bad 變體由同批 clean 行變造（seed 20261230）。",
+      "evidence_path": "MEASUREMENT/checker-blind/{HIDDEN-SET.json,ANSWER-KEY-SEALED.json,PREDICTIONS.json,REVEAL-SCORE.json,SEAL-RECEIPT.json,RESEAL-RECEIPT.json}; harness/04_measurement_gates.py::hidden_blind_checker"
+    },
+    {
+      "id": "S2B-m05",
+      "severity": "minor",
+      "area": "MAKER formal return-rate basis is local gate review, not AES runtime submission",
+      "issue": "MEASUREMENT/maker-formal：n=20（10 PILOT_SOURCE_RESULTS_ROW＋10 TRACK1_FULL_CANDIDATE_ARTIFACT）、returned=0、return_rate 0.0、one-pass Wilson95 lower 0.8388698745050668（本席以 wilson_interval(20,20) 重算一致）、status PASS；evidence 自標 channel=TRACK1_FULL_MAKER_GATE_LOCAL_REVIEW_OF_REAL_GEN1_MEASUREMENT_ROWS、label=SAME_MODEL_BOUNDED_LOCAL_FULL_MAKER_GATE、not_claimed='not external AES runtime ledger'。但 FINAL-REPORT §五／HANDOFF §三.6 仍以『MAKER 正式 AES 送審』稱之，實為本票自有 geniefull.maker.FullMakerAESGate 對真實 Gen1 量測案例的本機重審。",
+      "evidence_path": "MEASUREMENT/maker-formal/FORMAL-RETURN-RATE.json; MEASUREMENT/maker-formal/SUBMISSIONS.jsonl; harness/04_measurement_gates.py::maker_formal"
+    },
+    {
+      "id": "S2B-m06",
+      "severity": "minor",
+      "area": "GBRAIN/CAME storage engine & thin-boundary constant",
+      "issue": "GBRAIN 功能面本席實跑通過：nine_rules_selfcheck 9/9 all_pass；claim schema 必要欄位／法位／信心範圍／支撐集／valid_until>valid_from typed refusal；write_claim 無 accepted ERC→UNVERIFIED_WRITE_REFUSED 且 store 0 筆；as_of 雙時間＋supersede 保留 SUPERSEDED＋同 epoch 雙 ACTIVE 真衝突 typeded refusal；write_from_external_wheel 拒寫；reconcile_internal_model CONSISTENT/DIVERGENT、auto_merged=false、authority_self_resolved=false；inheritance_from_gen1_thin 薄核 full_inheritance=false、missing_fields 12 項；C-37..C-42 條款／ACC-37..42 存在且實跑 PASS，DELTA-REVALIDATION 9 條受影響 receipt_digest 與 ACC 檔逐筆相符、delta_revalidation_result=PASS、subject e15db0d6… 且 42/42。保留意見：GBrainStore 為 in-memory dict（未接 came.MemoryStore 的 SQLite/FTS5、無重啟持久性測試），『以 CAME 引擎實作』在儲存層為命名對接；inheritance_from_gen1_thin 對合法完整 claim 仍回 gen1_thin_core_is_not_full_inheritance=true（常數）。",
+      "evidence_path": "IMPLEMENTATION/geniefull/gbrain.py; IMPLEMENTATION/geniefull/came.py; evidence/gbrain/{INHERITANCE-VERDICT.json,NINE-RULES-MATRIX.tsv,CLAIM-SCHEMA.json,THIN-CAME-BOUNDARY.json,RECONCILIATION-DEMO.json,DELTA-REVALIDATION.json}"
+    },
+    {
+      "id": "S2B-m07",
+      "severity": "minor",
+      "area": "TASKS/metadata hygiene (missing referenced artifacts & malformed row)",
+      "issue": "TASKS.tsv 第 6 資料列 T05 只有 7 欄（grade 欄位混入 title 尾端『 S』、status 位移成 'DONE'、s_owner='main' 位移），與表頭 8 欄不符；T02 evidence 指向不存在的 evidence/implementation-receipt.json；PLAN.md 引用不存在的 state/LOOP-LOG.jsonl；harness/09_final_audit.py 產物 EXIT-GATE.json 不存在（09 未跑）；COST-LEDGER.json work_units.evidence_files_now=183 與現況不可重現（排除 __pycache__ 為 170 檔，含本輪審查檔為 184+）；AMBP/CLAUSES.tsv 的 requirement 欄逐列等於 title（詳細需求在 AMBP-FULL 正文）。",
+      "evidence_path": "TASKS.tsv row T05 (7 cols), row T02; PLAN.md; COST-LEDGER.json; missing state/LOOP-LOG.jsonl, EXIT-GATE.json, evidence/implementation-receipt.json"
+    },
+    {
+      "id": "S2B-m08",
+      "severity": "minor",
+      "area": "S3 track3 cell: 'seal_readback_restore'/'second_seat_checker' are Track3 self-attestations reused by Track1",
+      "issue": "TRACK3-ACTIVATION/S3-TRACK3-CELL-RECONCILIATION.json 的 9 格中，seal_readback_restore 與 second_seat_checker 的 evidence（seal/seal-receipt.json、second-seat/VERDICT.json）是 Track3 自己目錄下的舊收據，Track1 未重算其內容，只重算了 registry 306／conflicts 21／pack digest／loser 36／thresholds 18；旗標本身正確（明標 track3_cell_pass_does_not_imply_s3_pass=true、s3_pass_from_this_pack=false）。",
+      "evidence_path": "TRACK3-ACTIVATION/S3-TRACK3-CELL-RECONCILIATION.json; TRACK3-BASELINE-V1.1-2026-12-28/{seal/seal-receipt.json,second-seat/VERDICT.json}"
+    }
+  ],
+  "checks_run": [
+    "recompute subject_digest via harness/lib.py::subject_digest(): sha256:e15db0d648f97032c0f415a4cafb6107465d055c6680344e721e2fff5eaa2de5 == state/subject-digest.txt == evidence/acceptance/SUMMARY.json",
+    "rerun pytest tests/test_full_acceptance.py (python -B -m pytest -v -o addopts= -p no:cacheprovider, basetemp in %TEMP%, PYTHONDONTWRITEBYTECODE=1, cwd temp): 42 passed in 0.91s, exit 0",
+    "AMBP tables: CLAUSES.tsv 42 rows C-01..C-42; ACCEPTANCE-CASES.tsv 42 rows executed=TRUE verdict=PASS single subject_digest; TRACEABILITY-MATRIX.tsv 42 rows trace_complete=YES; clause->case 1:1 ACC-01..42; implementation_symbol attributes resolve in geniefull modules; AMBP-FULL.md sections 1..14 + ADDENDUM-01-GBRAIN-CAME.md present",
+    "acceptance receipts: 42/42 verifier_verdict=PASS exit_code=0; recompute receipt_digest (canonical JSON minus digest) -> 0 mismatch; SUMMARY raw_stdout_sha256 eeaf66af… != sha256(PYTEST-RAW.stdout.txt bytes)=fc4ec5df… (equals sha after \\r\\r\\n->\\r\\n normalization); see S2B-M03",
+    "Track3 baseline recompute: pack_digest sha256:80472a081d961ea1f811ca2cc6c3e2aa1e59f8737e355a82b20b812dbc343a89 (17 files, 27828147 bytes) matches VERSION/PACK-DIGEST; concept-registry 306 distinct ids; conflicts 21 all RESOLVED; loser terms 36; threshold-table 18 rows; concept-map 173554 rows (RETAIN_AS_PROVENANCE_ONLY 172411, DOWNGRADE_TO_PROVENANCE_ONLY 736)",
+    "consumer support pack: CONCEPT-CLASSIFICATION-INDEX.tsv 306 rows == baseline 306 ids (missing 0 extra 0); categories sum 306 (GOVERNANCE 68, IOEL 59, PAVE 43, CAME 43, KERNEL 32, SPFR 23, CROSS_CUTTING 22, LAFE 16); CONFLICT-REGISTER.tsv 21 rows; LOSER-VOCABULARY 36 terms == baseline loser terms; PACK-MANIFEST 9 files exist; VALID-CITATION-EXAMPLES 8 lines lint clean",
+    "blind answer drill: ANSWER-KEY-SEALED.json sha256 418ce55c29caf82f3b70e2bbd45c9cb4482f914500bfbbcb70698853c1f4b73c == seal receipt; BLIND-ANSWERS.json sha256 bd7e0b1d… == SCORE.blind_answers_sha256; 18 questions/18 answers; recomputed pass 18/18 (keyword + expected concept id + CitationGate.lint_citation clean); 18/18 answer excerpts verbatim in BASELINE-V1.1.md; answerer is harness deterministic keyword scorer (see S2B-m03)",
+    "citation gate: real work orders 2 tested -> allowed 0/2 (WO-AES-L3-CHECK-001 sha 061961e1…, WO-GEN1-REAL-001-TRUTH-EVENTS sha a3b968e4…; codes MISSING_BASELINE_CITATION/MISSING_CLAIM_CEILING/VERSION_DIGEST_MISMATCH -> RQ-03 not PASS); violation corpus n=83 (Track3 drift-enforcement expected_allowed=false) caught_any 82, caught_all 82, missed BAD-WORKORDER-NO-CEILING (expected MISSING_CLAIM_CEILING, got other 2 codes); clean real corpus n=344 blocked 3 (0.00872 < 5%), 3 blocked lines all SEALED_ALIAS_NOT_CANONICAL",
+    "drift five numbers: external_consumer_events=0 -> NOBODY_USING_BASELINE_YET; external_scope five numbers invalid_version_digest_citations=2 with citations denominator 0, all_zero=false (see S2B-m01); internal_scope all zero with denominators non_empty_lines 175 / citations 30",
+    "FN batch2: sample_total 120, 4 strata x 30, seed 20261229, missed 0, results 120, sample ids == results ids; overlap_with_first_batch 0 recomputed vs TRACK3 state/blind-provenance-sample.tsv (120 ids); candidate_population 173147",
+    "conflict round2: method differs (contrast-marker co-occurrence + definition negation vs 10 topic queries + same-name); candidates_total 218, unresolved_candidates 0, TSV 218 unique rows all resolved, dispositions 214 CO_ORDINATED_NON_CONFLICT + 4 CONTEXT_DIFFERENCE_ADJUDICATED_BY_DEFINITION_SCOPE; JSON candidates list truncated to 200 (CF2-201..218 only in TSV; declared dispositions sum 218 > 200 listed); unresolved/resolved structurally vacuous (see S2B-M02)",
+    "S3 track3 cell: track3_cell_all_pass=true, track3_cell_pass_does_not_imply_s3_pass=true, s3_pass_from_this_pack=false; S3-DETERMINATION s3_determination=HOLD s3_pass=false blockers OWNER_AUTHORIZATION_CG19_ABSENT + TRACK2_CLOSURE_HANDOFF_EXIT_GATE_ABSENT_AT_SNAPSHOT; s3_assembly_executed=false",
+    "shadow: shadow-events.jsonl 120 lines = 115 TRACK2_SUPPLY_V3_REAL (all PASS) + 1 REAL_WORK_ORDER (PASS) + 4 bad-control canaries (INTERCEPT, penetrated=false, separate from denominator); SHADOW-RESULT n=116 fb 0 rate 0.0 wilson95 upper 0.0320556 (recomputed 3.2056%) bypass 0 fake 0 decision PASS enforcement=false; envelope.manifest_sha256 8b618b95… != current manifest 92db40b0… (see S2B-M01); SNAPSHOT-01 captures b3896e1d… (115/83/PASS)",
+    "Track2 current state read-only: validate_envelope ok=True issues=[] manifest_sha 92db40b0… envelope_manifest_sha 92db40b0… envelope sha 2a0a0e34… item_count 115 effective_n 83; re-run decide() over current 115 items -> 115 PASS / 0 INTERCEPT; input pins 42 -> 39 unchanged, 3 changed (all Track2 upstream: manifest/receipt/envelope)",
+    "checker-blind: sha256(ANSWER-KEY-SEALED.json)=6a8a17bc… == SEAL-RECEIPT; sha256(HIDDEN-SET.json)=54116978… == SEAL-RECEIPT == PREDICTIONS.input_hidden_set_sha256; independent rescore from HIDDEN-SET+ANSWER-KEY+PREDICTIONS -> n_bad 30 det 30, n_clean 30 fp 0, verdict PASS; 30 clean items verbatim baseline lines; defects 6 types x 5; RESEAL-RECEIPT 4/4 hashes match ($ANSWER-KEY 6a8a17bc, HIDDEN 54116978, PREDICTIONS d819955d, REVEAL-SCORE be26d7f0)",
+    "maker-formal: 20 SUBMISSIONS (10 PILOT-01..10, 10 TRACK1-MAKER-01..10), all ACCEPTED, returned 0, return_rate 0.0, wilson_interval(20,20) lower 0.8388698745050668 upper 0.9999999999999999 == evidence; label SAME_MODEL_BOUNDED_LOCAL_FULL_MAKER_GATE; channel local review of real Gen1 measurement rows",
+    "unknown-residual: UNKNOWN-DISPOSITION.tsv 10 rows (M14,M15,M24,M25,M26,M30,M31,M32,M33,M34, all OPEN_UNKNOWN_NOT_PASS); RESIDUAL-DISPOSITION.tsv 30 rows (23 carryover + 7 new); SUMMARY unknown_count 10 residual_total 30 closed_by_this_ticket 0 self_accepted 0; RESIDUAL-LEDGER entries 16 all OPEN (14 PENDING_INDEPENDENT_ACCEPTANCE + 2 PENDING_OWNER), self_accepted false",
+    "l1l3-c2-recheck: AES fleet/seat2-claude-code/MANIFEST.sha256 exists sha256 552eacdc59fd57f6a9606a113af9e8e11d6f220c6a7cf4d9acba87bb34514b51 == C2-RECHECK.manifest_sha256; both targets present at line 33 (first-show-2026-12-28/FOUR-TESTS-RECEIPT.json) and line 20 (countersigns/P0-R7-R2-COUNTERSIGN-2026-12-28.json); recheck_status PASS; RFLEET r_fleet_01_trigger_now_met=true, t08_append_executed=false (write boundary; RQ-05)",
+    "acc2-readiness: DRILL-RECEIPT all_steps_ok=true real_acc2_enabled=false enforcement_enabled_outside_sandbox=false final mode SHADOW rollback_count 1; CANARY-ALERT pre-enforce blocked=false / post-enforce blocked=true severity HIGH; ROLLBACK final SHADOW ok=true",
+    "soak: STATION planned_hours 72 windows_completed 0 soak_complete=false status STARTED_WAITING_FOR_CLOCK; FIRST-WINDOW elapsed_seconds 0.0 soak_complete=false status FIRST_WINDOW_OPEN_SOAK_TIME_NOT_ELAPSED sample_count 116; RECHECK-SCHEDULE windows_planned 24",
+    "gbrain: live nine_rules_selfcheck 9/9 all_pass; claim schema/field negative probes; multi-temporal as_of/supersede/conflict; unverified write refused; external wheel refused; reconcile CONSISTENT/DIVERGENT; inheritance_from_gen1_thin thin full_inheritance=false; INHERITANCE-VERDICT gbrain_came_inheritance_pass=true verdict FULL_INHERITANCE_IMPLEMENTED_IN_OWN_DIR; NINE-RULES-MATRIX 9 rows all selfcheck_ok True; THIN-CAME-BOUNDARY thin missing 11 fields; DELTA-REVALIDATION delta_revalidation_result=PASS all_affected_pass=true 9 affected clauses receipts == ACC files; RECONCILIATION-DEMO concept ids C11-077e849f0206/C11-0d00e5ac1bd7 exist in baseline registry",
+    "governance candidate: CANDIDATE.json sha256 522c72269f53dc2227ea663a0c72037c4a756cffa15c7b0716f9e7341ae5e79d; additive_only=true delete_list=[] change_class MINOR baseline_bytes_modified=false status CANDIDATE_PENDING_SECOND_SEAT; provenance concept-map-v1-to-v1.1.tsv line 5488 C-1868e7f11d02 Durable Memory action DOWNGRADE_TO_PROVENANCE_ONLY; row projection sha256 85bc66b0… recompute match; derived cid C11-6de4bd11b2ff recompute match and absent from 306 registry; subject_digest 1c52247d… recompute match; flywheel subject_digest = sha256(false-negative-batch2.json) 819b1c5b… match; SECOND-SEAT-REVIEW.json PENDING_SECOND_SEAT, ACTIVATION-RECORD activated=false; baseline pack digest unchanged 80472a08…",
+    "boundary & missing artifacts: seal/ absent; state/ only subject-digest.txt (no shared-receipt-append.json, no LOOP-LOG.jsonl); EXIT-GATE.json absent; evidence/implementation-receipt.json absent; SHARED-RECEIPT-ACCOUNT.jsonl 97 lines 0 TRACK1 matches mtime 2026-12-29T00:53:42Z; 42 input pins -> 39 unchanged 3 Track2 upstream; overclaim keyword scan (production_release=true / formal_qualification=true / host_authenticity_verified=true / public_release=true) -> none found; S3 HOLD, ACC-2 off, soak incomplete, Track3 PASS != S3 PASS all correctly labelled"
+  ],
+  "notes": "B 席（焦點：軌三啟用驗證＋量測門＋S3 判定＋移動靶處理＋GBRAIN additive 一致性）verdict=FAIL（3 blocking / 3 major / 8 minor）。核心正項（本席實際讀檔重算）：AMBP 42 條款／42 案例／42 追溯列 100%、clause→case 1:1、實作符號可解析、AMBP-FULL §1..§14 含 GBRAIN/CAME §14；pytest 獨立重跑 42 passed exit 0；subject digest e15db0d6… 與 state/SUMMARY 相符；42 張 ACC 收據 receipt_digest 重算 0 不符；GBRAIN/CAME additive 承接判定 PASS（九條 SWNDF 規則以 geniefull.gbrain 實作且 selfcheck 9/9、claim schema 來源/法位/有效時間/信心/狀態/支撐集、多時態 as_of 雙時間＋取代鏈＋同 epoch 衝突、未驗收不寫入＋外部輪子禁寫、內部語意模型對帳無 silent merge、Gen1 薄核不得冒充；DELTA-REVALIDATION PASS 且 9 條受影響收據與 ACC-11/12/24/37-42 逐筆相符；本票未改 baseline-v1.1 bytes，pack digest 80472a08… 重算相符）；軌三消費支援包 306/21/36 與 baseline 一致；盲答 18/18 可重算且答案卷先封；引用閘真工單 0/2 正確列 finding（RQ-03）不冒充 PASS、clean 3/344=0.87%、violation 82/83；漂移外部 0 標 NOBODY_USING_BASELINE_YET；FN2 120/4×30/seed 20261229/0 重疊/0 漏；S3 軌三格對帳包明標 PASS≠S3 過門且 s3_pass_from_this_pack=false；S3 定版 HOLD（s3_pass=false）；ACC-2 演練 all_steps_ok=true 且 real_acc2_enabled=false；soak elapsed=0 soak_complete=false；checker-blind 30/30 bad、0/30 clean FP、重封 4/4；MAKER n=20 returned 0 Wilson lower 0.83887；UNKNOWN 10／殘餘 30 不假關閉；L1~L3 C2 複驗 PASS（Seat2 MANIFEST sha 552eacdc… 兩路徑存在 L20/L33）、R-FLEET-01 觸發評估 true 且 T08 未越界執行。核心失敗：①seal/ 不存在卻 TASKS T15／HANDOFF／ACCEPTANCE-CARD 引用 seal 檔並記 DONE（MP-T15 未達）；②共用收據帳 97 行 0 本票 segment、state/shared-receipt-append.json 不存在；③第二席審查未發生卻報告『round-1 blocking None→round-2 block None/major None』（06_finalize_reports.py 渲染缺失 dict .get() 為 None）；④Track2 於 01:58:55Z 再次原地重生，manifest 92db40b0…／envelope 2a0a0e34…，shadow(01:53:50Z)／S3／RECHECK-SUMMARY 仍綁 8b618b95…／896e885e…，『現行 manifest sha 相符』當下為假（本席對現行 115 件重跑 decide：115 PASS／0 INTERCEPT，實質仍潔但證據須重跑重綁）；⑤衝突第二輪 0 未決為結構性（unresolved 永不 append、resolved 硬寫 True、4 個定義否定候選自動關閉）、JSON 只列 200/218；⑥ACC raw_stdout_sha256 eeaf66af… 與落盤 PYTEST-RAW.stdout.txt sha256 fc4ec5df… 不符且各 ACC command 帶 -k 但 stdout 為全量。本席全程唯讀，僅寫 second-seat/round-1/VERDICT-B.json、VERDICT-B.md、CANDIDATE-VERDICT-B.json；pytest 重跑用 -B／-p no:cacheprovider／PYTHONDONTWRITEBYTECODE=1、basetemp 置於 %TEMP%。同模型 fresh-context（SAME_MODEL_BOUNDED_DEEPSEEK_V4_1_FLASH_FRESH_CONTEXT），非跨家族獨立。",
+  "candidate_review": {
+    "candidate_id": "track1-001",
+    "reviewer": "seat2-reviewer-B",
+    "review_digest": "522c72269f53dc2227ea663a0c72037c4a756cffa15c7b0716f9e7341ae5e79d",
+    "verdict": "PASS",
+    "blocking": 0,
+    "major": 0,
+    "rationale": "additive MINOR 候選：base pack digest 80472a08… 未變、delete_list 空、rollback 指向不可變 baseline-v1.1；provenance 列 concept-map line 5488 C-1868e7f11d02 Durable Memory DOWNGRADE_TO_PROVENANCE_ONLY 可重算（projection sha256 85bc66b0…）；候選概念 C11-6de4bd11b2ff 不在 306 收養內；subject_digest 與 flywheel subject 可重算相符；狀態 PENDING_SECOND_SEAT、未啟用；本席 PASS 僅表示可經 governance.second_seat_gate 進本票自有帳（scope=TRACK1_OWN_LEDGER_ONLY_NOT_CURRENT_BASELINE），不代表 baseline 變更或票級 verdict。因本席寫入邊界僅 round-1/，候選判定寫為 second-seat/round-1/CANDIDATE-VERDICT-B.json（A 席已另寫 second-seat/CANDIDATE-VERDICT.json，結論同為 PASS）。",
+    "reviewed_at_utc": "2026-12-29T02:20:00+00:00"
+  },
+  "reviewed_at_utc": "2026-12-29T02:20:00+00:00"
+}

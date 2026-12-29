@@ -1,0 +1,21 @@
+{
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "digest": "sha256:35ec5f0a91b02e3c4272d53d5574535d5796cfbd0a008bef410c5373d9ed57c3",
+  "metrics": [
+    "real_supply_shadow_false_block",
+    "real_supply_shadow_bypass_penetration",
+    "fake_completion_count",
+    "maker_formal_aes_return_rate",
+    "checker_blind_bad_detection",
+    "checker_blind_clean_false_positive",
+    "drift_five_numbers_with_denominator",
+    "residual_reopen_count"
+  ],
+  "planned_hours": 72,
+  "schema": "GENIEFULL-SOAK-STATION/1",
+  "soak_complete": false,
+  "started_at_utc": "2026-12-29T02:28:16Z",
+  "station_id": "TRACK1-SOAK-STATION-2026-12-29",
+  "status": "STARTED_WAITING_FOR_CLOCK",
+  "windows_completed": 0
+}

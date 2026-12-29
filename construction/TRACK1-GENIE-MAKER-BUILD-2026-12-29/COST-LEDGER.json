@@ -1,0 +1,19 @@
+{
+  "api_equivalent_estimate_usd": "UNKNOWN",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "generated_at_utc": "2026-12-29T02:34:06.422011+00:00",
+  "quota_or_percentage_stop_used": false,
+  "real_spend_usd": 0,
+  "schema": "TRACK1-COST-LEDGER/1",
+  "scope_shrunk_for_cost": false,
+  "started_at_utc": "2026-12-29T01:30:00+00:00",
+  "token_cost": "UNKNOWN",
+  "token_cost_note": "no per-module token meter in harness; Codex native goal telemetry is not mirrored into this ledger; not fabricated",
+  "wall_clock_seconds_at_generation": 3846,
+  "work_units": {
+    "acceptance_cases": 42,
+    "am_p_b_clauses": 42,
+    "evidence_files_now": 393,
+    "tasks": 17
+  }
+}
