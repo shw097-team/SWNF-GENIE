@@ -1,0 +1,67 @@
+{
+  "as_of_utc": "2026-12-30T02:56:02Z",
+  "checks": {
+    "card31_interlock_ok": true,
+    "card31_reason": "OK",
+    "denominator": "116/300",
+    "denominator_false_blocks": 0,
+    "full_enforce_enabled": false,
+    "prior_heartbeat_age_seconds": 10800.984012,
+    "segment_status": [
+      {
+        "false_blocks": 0,
+        "n": 115,
+        "segment_key": "TRACK2_SUPPLY_V3_REAL|TRACK2_SUPPLY_V3_MANIFEST|NONE",
+        "status": "ACTIVE"
+      },
+      {
+        "false_blocks": 0,
+        "n": 1,
+        "segment_key": "AES_READ_ONLY_CHECK|AES_FLEET_MIGRATED_READ_ONLY|NONE",
+        "status": "WARN_CANARY_ONLY"
+      },
+      {
+        "false_blocks": 0,
+        "n": 0,
+        "segment_key": "GEN1_TRUTH_EVENTS_READ_ONLY|AES_FLEET_MIGRATED_READ_ONLY|NONE",
+        "status": "SHADOW"
+      },
+      {
+        "false_blocks": 0,
+        "n": 0,
+        "segment_key": "READ_ONLY_CITATION_CHECK|CANARY_LOW_RISK_ALLOWLIST|NONE",
+        "status": "SHADOW"
+      }
+    ],
+    "soak_complete": false,
+    "soak_elapsed_hours": 24.4631,
+    "this_run_checks": [
+      "live_denominator_read",
+      "subject_digest_compare",
+      "criterion_digest_compare",
+      "soak_elapsed_recompute",
+      "card31_interlock_recompute",
+      "segment_threshold_status"
+    ]
+  },
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "criterion_digest": "sha256:1726e63dadeba6e75823f75317bda81d24a0575775cb4c6f33a9b4bfeee16507",
+  "criterion_revision": "CARD5-GATE-v2.0-FINAL-2026-12-29T17:38+08",
+  "denominator_current": 116,
+  "denominator_target": 300,
+  "elapsed_ms": 49.77,
+  "heartbeat_at_utc": "2026-12-30T02:56:02Z",
+  "heartbeat_digest": "sha256:0b2d16c0a9b5a7a594e775778faf40382f8bf4662f5138bbb5017abe3875289d",
+  "heartbeat_id": "HB-C44BF14722A88E2A",
+  "input_snapshot_hash": "sha256:5687e6db781f0a09e50ddf9d0c51ba6d86377c7b0c316378a3ac7b3f9163b018",
+  "kind": "CARD5_WATCHER_HEARTBEAT",
+  "pid": 17728,
+  "scheduler_kind": "WINDOWS_TASK_SCHEDULER",
+  "scheduler_task": "SWNF-CARD5-W-SOAK-C5-3H",
+  "schema": "CARD5_WATCHER_HEARTBEAT/1",
+  "status": "OK",
+  "subject_digest": "sha256:8ac7523580a7201a72c79c9095ba105ae9e8ca4eeaf1cee2e343c202684c6f0e",
+  "trigger_source": "scheduled",
+  "watcher_id": "W-SOAK-C5-3H",
+  "work_performed": true
+}

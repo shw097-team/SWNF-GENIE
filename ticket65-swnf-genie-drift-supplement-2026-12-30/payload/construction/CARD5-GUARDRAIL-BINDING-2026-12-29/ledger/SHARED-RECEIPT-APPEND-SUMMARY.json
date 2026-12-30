@@ -1,0 +1,68 @@
+{
+  "account": "C:\\Projects\\Agent_Workspace\\E12 & SUNF-VNMCE_Workspace\\SWNF_Workspace\\SHARED-RECEIPT-ACCOUNT.jsonl",
+  "append_mode": "concurrent-safe file byte lock + tail read + fsync + readback + hash-chain verification",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "ok": true,
+  "own_segment_verification": {
+    "chain_semantics": "WHOLE_FILE_PREDECESSOR_HASH_CHAIN_WITH_CONSECUTIVE_SEGMENT_SEQ; other-track interleaving allowed",
+    "errors": [],
+    "events": [
+      {
+        "entry_id": "CARD5-GUARDRAIL-BINDING-OPENED-2026-12-29",
+        "event_digest": "sha256:15f6717f7e87c4283d996d03db3bea1251020a881961107369f6f8009cf3d1c3",
+        "event_type": "CARD5_GUARDRAIL_BINDING_OPENED",
+        "line_number": 144,
+        "segment_seq": 1
+      },
+      {
+        "entry_id": "CARD5-CRITERION-FINAL-ADOPTED-2026-12-29",
+        "event_digest": "sha256:b599e696e3481a3096902c3764bb63a0282d30f57e0abdb6261015c41f39e673",
+        "event_type": "CARD5_CRITERION_FINAL_ADOPTED_2026_12_29",
+        "line_number": 145,
+        "segment_seq": 2
+      },
+      {
+        "entry_id": "CARD5-GUARDRAIL-BINDING-CONTACTS-REFRESH-2026-12-29",
+        "event_digest": "sha256:4d4bf009bfe3cc2e94192bcde078508230add7d6485f904ff37be3efe1ffffe1",
+        "event_type": "CARD5_GUARDRAIL_BINDING_CONTACTS_REFRESH",
+        "line_number": 146,
+        "segment_seq": 3
+      },
+      {
+        "entry_id": "CARD5-GUARDRAIL-BINDING-CLOSED-2026-12-29",
+        "event_digest": "sha256:1b400cfc431076ec813249a5d25eddf90870074d694486312db3912fd534991e",
+        "event_type": "CARD5_GUARDRAIL_BINDING_CLOSED",
+        "line_number": 152,
+        "segment_seq": 4
+      }
+    ],
+    "interleaved_gap_count": 1,
+    "ok": true,
+    "own_event_count": 4,
+    "own_events_contiguous": false,
+    "segment_id": "CARD5-GUARDRAIL-BINDING-2026-12-29"
+  },
+  "results": [
+    {
+      "after_line_count": 152,
+      "already_present": false,
+      "event": {
+        "entry_id": "CARD5-GUARDRAIL-BINDING-CLOSED-2026-12-29",
+        "event_digest": "sha256:1b400cfc431076ec813249a5d25eddf90870074d694486312db3912fd534991e",
+        "event_type": "CARD5_GUARDRAIL_BINDING_CLOSED",
+        "segment_id": "CARD5-GUARDRAIL-BINDING-2026-12-29",
+        "segment_prev_digest": "sha256:282ed2d5fee7be0af215aa410de0ced541843cd25dcf072edcfef8bb6335d419",
+        "segment_seq": 4
+      },
+      "event_digest_valid": true,
+      "existing_bytes_unchanged": true,
+      "key": "closing",
+      "ok": true,
+      "predecessor_chain_ok": true
+    }
+  ],
+  "schema": "CARD5_SHARED_RECEIPT_APPEND_SUMMARY/1",
+  "segment_id": "CARD5-GUARDRAIL-BINDING-2026-12-29",
+  "summary_digest": "sha256:ce6411fd66dc2e04e544274ba6c43eb3d74c5cbadbd09cff3f8966e2e63ef0d7",
+  "ticket_id": "CARD5-GUARDRAIL-BINDING-2026-12-29-01"
+}
