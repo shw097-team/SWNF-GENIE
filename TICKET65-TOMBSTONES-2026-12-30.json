@@ -1,0 +1,44 @@
+{
+  "schema": "T65_TOMBSTONES/1",
+  "repo": "shw097-team/SWNF-GENIE",
+  "tombstone_date": "2026-12-30",
+  "search_completed": true,
+  "double_anchor_rule": "closeout report OR manifest sha256 matching actual bytes AND board card-face count/date/acceptance record matching; missing either -> UNVERIFIED",
+  "search_scope": "Bounded exhaustive on 2026-12-30 across C:\\Projects\\Agent_Workspace project dirs (E12 & SUNF-VNMCE_Workspace, AES_Workspace, CMITP_Workspace; excluding clones/staging/t63/t63-readback/node_modules/.git/restore-drill/sealed-copy duplicates); filename+content patterns card-number aliases (卡N/cardN/0NN/Chinese numeral) plus board/card-face/closeout/2026-12-2x/manifest/acceptance/seal anchors; BOARD-STANDING-AUTH-2026-12-29/** included.",
+  "cards": [
+    {
+      "card": "19",
+      "verdict": "UNVERIFIED",
+      "responsible": "Owner / SWNF-GENIE card19 owner (owner not named in located evidence)",
+      "trigger": "Owner supplies card19 original path/version plus matching closeout/manifest hash and board card-face count/date/acceptance record, or confirms absent.",
+      "search_scope_summary": "three-workspace bounded filename/content search for card19 aliases + closeout/board/manifest anchors; no double-anchor candidate (BOARD-STANDING-AUTH-2026-12-29 has zero card19 references).",
+      "consumer": "SWNF-GENIE repo additive ticket65 residual tombstone index"
+    },
+    {
+      "card": "27",
+      "verdict": "UNVERIFIED",
+      "responsible": "SWNF-GENIE Owner / card27 sealed-bytes custodian (not named)",
+      "trigger": "Custodian provides sealed artifact path plus matching manifest hash and board card-face count/date/acceptance record, or confirms absent.",
+      "search_scope_summary": "three-workspace bounded search for card27 aliases + anchors; only card30 CARD5 policy no-touch references (GOAL.md sha256 e3ec66a0...), no path/hash.",
+      "consumer": "SWNF-GENIE repo additive ticket65 residual tombstone index"
+    },
+    {
+      "card": "42",
+      "verdict": "UNVERIFIED",
+      "responsible": "Owner / SWNF-GENIE card42 owner",
+      "trigger": "Owner supplies card42 supplement/engine original path/version plus matching manifest hash and board card-face count/date/acceptance record, or confirms absent; TICKET61 MATERIAL_NOT_FOUND and CMITP UNVERIFIED_NOT_LOCATED remain.",
+      "search_scope_summary": "three-workspace bounded search for card42 aliases/expected filename/engine + anchors; no original; TICKET61 TRUTH-RECONCILIATION.json (sha256 59af0c89...) MATERIAL_NOT_FOUND; CMITP ticket62 DERIVED-LAYER-RECONCILIATION.json (062956a7...) UNVERIFIED_NOT_LOCATED.",
+      "consumer": "SWNF-GENIE repo additive ticket65 residual tombstone index"
+    },
+    {
+      "card": "55",
+      "verdict": "UNVERIFIED",
+      "responsible": "Card55 owner / Owner",
+      "trigger": "Card55 owner or Owner supplies path/version plus matching manifest hash and board card-face count/date/acceptance record, or confirms absent.",
+      "search_scope_summary": "three-workspace bounded search for card55 aliases + anchors; TRACK3-BASELINE-ACTIVATION-2026-12-29 UNKNOWN-DISCLOSURE.md (2e1e5310...) UNLOCATED; residual-ledger.json (807ca919...) OPEN_UNLOCATED.",
+      "consumer": "SWNF-GENIE repo additive ticket65 residual tombstone index"
+    }
+  ],
+  "not_reconstructed": true,
+  "not_pushed_as_original": true
+}
