@@ -1,8 +1,8 @@
 # SkillSpector Security Report
 
 **Skill:** unknown  
-**Source:** `/home/hatch/workspace/muse-fde-profile-team`  
-**Input origin:** `/home/hatch/workspace/muse-fde-profile-team`  
+**Source:** `~/workspace/muse-fde-profile-team`  
+**Input origin:** `~/workspace/muse-fde-profile-team`  
 **Input type:** directory  
 **Scanned:** 2026-12-31 17:53:54 UTC  
 

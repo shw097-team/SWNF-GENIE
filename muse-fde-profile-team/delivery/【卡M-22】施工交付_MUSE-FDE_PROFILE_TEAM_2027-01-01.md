@@ -1,6 +1,6 @@
 # 【卡M-22】施工交付：MUSE-FDE PROFILE TEAM 修補升級＋自實測＋實跑＋驗收
 
-日期：2027-01-01（Asia/Taipei）。承接席：《Muse FGA設計師》（chat 1b18df8a）。
+日期：2027-01-01（（Owner 時區））。承接席：《Muse FGA設計師》（chat <id>）。
 授權：Owner 2027-01-01 01:38 原令，照卡M-21 AMBP（指紋卡M-21-20270101-v1）delta 對映表全量施工。
 宣稱上限：已授權、狗食中、待探測（證據等級：實跑收據＋checker 席 bounded 核銷；場景：本施工房合成探測＋真實狀態 manifest，真票狗食未跑）。
 計數分母只認卡M-21 §0 計數凍結表：五承重面四機制／歸責 R01–R16／痛點 16+delta 第17件（第18件為第7件變體不另計）／模板7件／信封 E01–E20／查項8+4=12／entries=33、zip檔數=entries+manifest本體=34。

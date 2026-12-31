@@ -1,6 +1,6 @@
 # 【卡M-20】MUSE-FDE PROFILE TEAM 完整審查＋檢查＋檢測＋驗收（純研究）
 
-日期：2027-01-01（Asia/Taipei）。研究抬頭：純研究（審查檢測驗收）。研究報告承繼者：《Muse FGA設計師》（chat 1b18df8a-caa6-4e14-ad1e-3786326e16f6）。指紋：卡M-20-20270101-v1。
+日期：2027-01-01（（Owner 時區））。研究抬頭：純研究（審查檢測驗收）。研究報告承繼者：《Muse FGA設計師》（chat <uuid>）。指紋：卡M-20-20270101-v1。
 Owner 原令（2027-01-01 01:31）：「你開新房，用MUSE+AES全棧全內鏈+完整工具鏈，整合M-16 & M-17 研究內容，並依照M-18的AMBP，對「MUSE-FDE PROFILE TEAM」進行完整審查 + 檢查 + 檢測 +驗收。」
 出口：報告交承繼者、本房加封存尾號封存，不走呈請、不掛選項、不施工、不改常設。
 宣稱上限：已授權、狗食中、待探測（證據等級：原件逐件核銷＋三線查核＋本房實跑複跑；場景：有人陪跑純研究、同模型分席 bounded、真票狗食未跑）。
@@ -44,7 +44,7 @@ SBB原生查核：宿主=Muse Spark 1.3（Meta personal agent，~/docs/ 官方�
 7. 段一無完工交付檔：stage1 目錄只有 T1.1＋探測集＋快照，T1.2–T1.5 無回執錨無結案三行，靠段三結案包一併宣稱。
 8. 段三啟動門繞過未升指紋：Owner 01:18 明令提前啟動照帳揭露，但 P-20270101-002 綁含啟動門的指紋、段三在門未齊下跑完屬實質改形狀未停呈、無重呈收據；授權與證據分開記，結案宣稱應降格而非全完工核銷。未定版兩件 provisional 落包，備票包「落包前承繼者核銷」未履行。
 9. 蒸餾自家規則自打：缺授權或缺釘版不進包，但 Agent Skills 版號 UNVERIFIED 仍直接整合、官方 playbook／專有／公開綜述不是授權、日期釘版／概念釘版不是釘版；OpenSpec、rpraharaj 標不進包卻仍給落點概念；第二席核銷收據與 SkillSpector 進包前掃描收據不存在。
-10. 個人真值掃描假綠：verify_package.py 明文排除 collected/ 不掃，而 collected 含 AGENTS-detail 歷史錨全進 zip，掃描樣式只有 email／token／uuid 三種；實跑「個人真值零命中」超出掃描面。personal.example.md 時區 Asia/Taipei 是真值預設進包。
+10. 個人真值掃描假綠：verify_package.py 明文排除 collected/ 不掃，而 collected 含 AGENTS-detail 歷史錨全進 zip，掃描樣式只有 email／token／uuid 三種；實跑「個人真值零命中」超出掃描面。personal.example.md 時區 （Owner 時區） 是真值預設進包。
 11. 實跑報告無收據：PASS=9 WARN=1 無 manifest 路徑、無 receipt_line、無 input hash，違反自家沒收據＝沒跑；痛點分母 18 與 AMBP 16＋1 delta＝17 對不上，第 18 件證據門事後加入未升指紋；欄位退回 7 件無程式退回機制，屬文字紀律冒充實跑結果。
 12. 指紋不綁內容：manifest 指紋沿用卡M-19-20270101-v1，修席卡重打包與啟動門繞過皆未升版；報告內嵌 receipt 的 input_sha256 與現行檔案 hash 不符，收據不可複跑對本體。
 13. 票號佔位換名：卡M-19-Tx.x 是任務識別非看板領號，查無領號回填字樣靠改名通過；blueprint HOLD 解五條件無解 HOLD 收據。

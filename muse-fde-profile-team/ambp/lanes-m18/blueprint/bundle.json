@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "mission_id": "card-m18-muse-fde-profile-team",
+  "revision": "2027.01.01-m18-1",
+  "base_ref": "aes-agents-md-upgrade-20261231/bundle-v1-superseded",
+  "target_ref": "refs/heads/main",
+  "acceptance_ref": "ambp:card-m18-20270101-v1",
+  "scope_ref": "muse-internal-only/1",
+  "scope_state": "HOLD",
+  "files": [
+    {
+      "path": "packs/01-intent-outcomes.md",
+      "role": "pack01",
+      "sha256": "5dd3d93c53fb91b549c6f30f3b3345e091ae00f1fd8f0c33b7b5bc7ce2975b9a"
+    },
+    {
+      "path": "packs/02-domain-requirements.md",
+      "role": "pack02",
+      "sha256": "4f01512434cdce61aa91061a4f9574c93f194caff31c261874b9d631bacdcbcf"
+    },
+    {
+      "path": "packs/03-architecture-contracts.md",
+      "role": "pack03",
+      "sha256": "90aea8a6a9beea04bc455e78d4ac285b3049af790d01c352cdfac12a9bf844a3"
+    },
+    {
+      "path": "packs/04-implementation-verification.md",
+      "role": "pack04",
+      "sha256": "edc907d1d5cf677d4598f49c27c33bfae78c7770614e44ca48ac3f79f5de47d4"
+    },
+    {
+      "path": "dag.tsv",
+      "role": "dag",
+      "sha256": "197aa03fcbd6cf85d59a65455cd5767f24e5ce28c7bbccf2d2e6f0b0e8cb6c1d"
+    }
+  ],
+  "content_digest": "864984692808f1e8cb6fb89fec14b608bb2ace18868ced416fa07f1e69cae172",
+  "bundle_digest": "db7dbff84f466dd0d0a1372ba797da43f228cf9b8db0a3bd795a3e9ce1555630"
+}

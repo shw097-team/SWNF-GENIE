@@ -1,6 +1,6 @@
 # SkillSpector 掃描收據（卡M-22 殘餘補跑）
 
-日期：2027-01-01 01:53（Asia/Taipei）。工具：NVIDIA SkillSpector v2.14.0（PyPI 官方安裝，Python 3.12 venv /tmp/skillspector-env；本機原未裝，`which skillspector` 無、pip list 無，依官方 README `python -m pip install --upgrade skillspector` 安裝成功）。
+日期：2027-01-01 01:53（（Owner 時區））。工具：NVIDIA SkillSpector v2.14.0（PyPI 官方安裝，Python 3.12 venv /tmp/skillspector-env；本機原未裝，`which skillspector` 無、pip list 無，依官方 README `python -m pip install --upgrade skillspector` 安裝成功）。
 模式：靜態掃描 `--no-llm`（無 API key、本地跑；語意分析器 disabled_by_configuration 照帳）。
 
 ## 指令與結果

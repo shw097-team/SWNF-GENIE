@@ -1,0 +1,443 @@
+{
+  "_meta": {
+    "checker_version": "1.3.3",
+    "conflict_rule": "卡68定版與票69暫行規格衝突時以卡68為準，差異列 tests/ACCEPTANCE.md 與結案報告",
+    "date": "2026-12-30",
+    "sources": [
+      {
+        "anchor": "卡68四表收斂定版，Owner 2026-12-30 14:30 accept；四表欄位/觸發/擋呈請/檢查器1 gate在段B後",
+        "file": "~/workspace/your_files/四表_備票出口檢查模板_收斂版_v1.md"
+      },
+      {
+        "anchor": "票69收斂版唯一有效；三檢查器/收據/驗收包/宣稱上限/不做清單",
+        "file": "~/workspace/your_files/CODEX_【票69】總管專門插件V1三檢查器薄門直做_貼入新房_2026-12-30.md"
+      },
+      {
+        "anchor": "範圍邊界/全量分波/V2觸發/FORMAT_PASS_ONLY",
+        "file": "~/workspace/your_files/CKRS_總管專門插件完整設計規畫研究_2026-12-30.md"
+      },
+      {
+        "anchor": "薄機制四欄與結案三行；卡68段B gate；卡69施工卡",
+        "file": "1號看板卡49/68/69"
+      },
+      {
+        "anchor": "票75總管側三格機械化，Owner 2026-12-30 15:44 accept備票派工；計數格/preflight+前科合併格/檢視錨併入",
+        "file": "~/workspace/your_files/CODEX_【票75】總管側三格機械化_貼入新C房_2026-12-30.md"
+      },
+      {
+        "anchor": "SBB前移，Owner 2026-12-30 18:05 accept一包（票78事故修法）：CKRS lane-zero效果觸發證據四欄，檢查器驗結構併卡68檢視錨",
+        "file": "~/workspace/your_files/CKRS_【SBB前移】CKRS強制SBB與Muse安裝P2三線鑑定_2026-12-30.md"
+      },
+      {
+        "anchor": "查框三WARN，Owner 2026-12-30 20:21 accept T2（SQS規劃未過AES最終研究RCA）：規劃履歷錨/範圍枚舉/出口門出處，WARN照出不擋",
+        "file": "~/workspace/ckrs-sqs-m2-hold-2026-12-30/rca-lane-risk.md"
+      },
+      {
+        "anchor": "結案對帳查項，Owner 2026-12-30 23:11 accept票61三處對不上RCA T1；checker實作T2併卡68錨",
+        "file": "~/workspace/your_files/CKRS_RCA_票61三處對不上_根因與解決方案_2026-12-30.md"
+      }
+    ],
+    "spec_version": "1.3.3"
+  },
+  "aging": {
+    "anchor": "票69檢查器3；72h只套等待態；updatedAt為代理、缺陷明標；report-only；卡139 P-045差集(--registry/--index-dir,25分寬限,report-only)+內部票【票N】納白名單；卡M-13 P-059查項 registered_without_anchor（已登記/已派/已轉交無房號/觸發錨/產物錨WARN，只掃分母起點後決策列）",
+    "exempt_markers": [
+      "照帳",
+      "墓碑",
+      "常設不計%",
+      "常設不計％"
+    ],
+    "output_label": "CANDIDATES",
+    "same_root_counter_kinds": [
+      "same_root_cause_warning",
+      "same_root_cause_freeze_candidate",
+      "same_root_cause_harm_trigger",
+      "same_root_cause_format"
+    ],
+    "superseded_head_markers": [
+      "本檔已作廢",
+      "本票已作廢",
+      "本檔作廢",
+      "已作廢，取代者",
+      "作廢，後繼"
+    ],
+    "ticket_filename_whitelist": "^(CODEX_)?【票\\d+[^】]*】.*\\.md$",
+    "tombstoned_filename_prefix": "作廢_",
+    "waiting_status": "waiting_owner",
+    "waiting_threshold_hours": 72
+  },
+  "board": {
+    "active_statuses": [
+      "todo",
+      "doing",
+      "review",
+      "waiting_owner"
+    ],
+    "anchor": "卡49薄機制四欄/結案三行；票69檢查器2；卡69後新卡首行（RCA落點）",
+    "closure_segments": [
+      {
+        "name": "解鎖誰",
+        "patterns": [
+          "解鎖誰\\s*[=：:]"
+        ]
+      },
+      {
+        "name": "殘餘歸哪卡及觸發",
+        "patterns": [
+          "殘餘歸[^。；\\n]*觸發",
+          "殘餘[^。；\\n]*承接[^。；\\n]*觸發"
+        ]
+      },
+      {
+        "name": "無殘餘明寫",
+        "patterns": [
+          "無其他殘餘",
+          "無殘餘",
+          "其他殘餘[:：]?無"
+        ]
+      }
+    ],
+    "first_line_prefix": "完工後Owner還要做",
+    "first_line_rule_from_card_id": 69,
+    "four_fields": [
+      {
+        "name": "負責",
+        "patterns": [
+          "負責\\s*[=：:]",
+          "負責人\\s*[=：:]"
+        ]
+      },
+      {
+        "name": "觸發",
+        "patterns": [
+          "觸發\\s*[=：:]"
+        ]
+      },
+      {
+        "name": "日期",
+        "patterns": [
+          "日期\\s*[=：:]",
+          "檢視錨",
+          "到期\\s*[:：]?\\s*20\\d\\d",
+          "兜底\\s*20\\d\\d",
+          "20\\d\\d-\\d\\d-\\d\\d"
+        ]
+      },
+      {
+        "name": "消費端",
+        "patterns": [
+          "消費端\\s*[=：:]"
+        ]
+      }
+    ],
+    "known_statuses": [
+      "todo",
+      "doing",
+      "review",
+      "waiting_owner",
+      "done",
+      "residual"
+    ],
+    "residual_ref_patterns": [
+      "殘餘歸卡\\s*(\\d+)",
+      "殘餘承接卡\\s*(\\d+)",
+      "殘餘\\s*→\\s*卡\\s*(\\d+)",
+      "承接\\s*=\\s*卡\\s*(\\d+)",
+      "殘餘歸哪卡及觸發\\s*[=：:][^。；\\n]*?卡\\s*(\\d+)",
+      "殘餘由卡\\s*(\\d+)承接",
+      "殘餘[^。；\\n]*?卡\\s*(\\d+)\\s*承接"
+    ],
+    "same_root_counter": {
+      "anchor": "票75件1：真相住卡面不建帳本不改schema；2/3門檻為私人政策參數非外部定版",
+      "checker": "check_board驗格式/M與依據長度/警戒凍結句，check_aging出CANDIDATES；report-only/shadow，不自動凍結，不攔未申報換名",
+      "counting": "M=N+1呈請前先寫；計入=前提事實錯誤的門/方法失敗揭露/副作用止血（失敗與止血合併計1，止血本身不計M但發生即視同M>=3觸發）；不計=設計內真門稅/範圍擴大/Owner新指令；預登記清單外新增門計入、清單內陪葬重呈計入",
+      "format": "同根因補充：<根因名>；已失敗 N；本張第 M 次嘗試；依據=<已失敗N張清單，、分隔，無寫無，或見下接append-only一行一張>",
+      "label_freeze": "根因標籤首次失敗寫入並凍結（標籤+一句機制）；改名須副手RCA處置行；拆卡/新票繼承母卡N與標籤（承接卡X同根因第N張）；換版本/方案名/房/呈請形狀不重置；爭議預設同根因，副手RCA解綁",
+      "reset": "只認副手外部RCA處置行/結案/Owner accept新基線，卡面寫計數重置：<日期>+<依據>；RCA方案為新基線第1次綁tripwire（再敗直接凍結）只用一次且引用RCA段落錨",
+      "triggers": "M=2警戒（明示再敗一次即凍結走副手RCA）；M>=3凍結義務（不得幫我選呈新方案，只呈凍結同族修補+開副手RCA房；限同機制族+同席位/環境；止血/安全/Owner明示覆寫例外）"
+    },
+    "tombstone_markers": [
+      "墓碑"
+    ],
+    "closure_reconciliation": {
+      "anchor": "Owner 2026-12-30 23:11 accept票61三處對不上RCA最小解法包T1",
+      "rule": "結案三行加一查項：本票動作影響的佇列/卡面/他房口徑是否已同步，或欠帳已綁觸發事件+日期（禁『等續跑』裸寫）；形狀漂移須登記supersede+舊殘餘對帳",
+      "checker_status": "declared_only_T2_pending_併卡68檢視錨_WARN先行_shadow",
+      "patterns": [
+        "對帳\\s*[=：:]",
+        "欠帳[^。；\\n]*觸發",
+        "supersede[^。；\\n]*登記"
+      ]
+    }
+  },
+  "four_tables": {
+    "banned_claim_words": [
+      "合格",
+      "通過閘門",
+      "保證不漏",
+      "孤兒清零"
+    ],
+    "disposition_keywords": [
+      "擴票",
+      "新卡",
+      "Owner選項",
+      "處置",
+      "併入票面",
+      "照帳承接"
+    ],
+    "elimination_keywords": [
+      "消除",
+      "自動",
+      "不用手",
+      "ask",
+      "wait",
+      "tell"
+    ],
+    "loop_rca": {
+      "anchor": "LOOP/RCA優先序常設條款 Owner 2026-12-30 19:18 accept；自改分級制 T2 Owner 19:46 accept（總管改、第二席驗）",
+      "level": "WARN",
+      "clause_markers_required": [
+        "A類",
+        "B類"
+      ],
+      "exempt_markers": [
+        "不適用LOOP＋單門/純同步/豁免理由"
+      ],
+      "drift_rule": "外部RCA門檻晚於同族已失敗2次（M=4+/M≥4/M>3/M為4+，全形正規化）出WARN；逐子句判（切，。；），作廢/更正子句豁免、同行真漂移不吞；漂移子句須含RCA/停/凍結/副手/門檻/外部語境（1.3.1第二席blocking修補）",
+      "claim_ceiling": "FORMAT_PASS_ONLY；WARN照出不擋、非啟用門；條款語意真假不判"
+    },
+    "gate_note": "段B驗證過關前預設shadow（判決照出、不擋呈請）；過關後改此欄為ENFORCED即啟用擋呈請，不改程式。來源：四表模板正本末節＋卡68卡面。",
+    "gate_status": "GATED_PENDING_SEGMENT_B",
+    "pass_label": "FORMAT_PASS_ONLY",
+    "preflight": {
+      "anchor": "票75件2：表3註記查項一格兩段（前科段+環境事實矩陣）、表4註記查項探測計畫；不升欄、不新增觸發族；宣告真門族缺段FAIL，詞表只WARN",
+      "claim_ceiling": "FORMAT_PASS_ONLY；只驗段存在與結構，內容真假/前科搜尋品質/語意觸發不判",
+      "declared_family_marker": "真門",
+      "denial_effect_groups": [
+        "環境目錄",
+        "沙盒",
+        "繼承",
+        "常駐"
+      ],
+      "env_trigger_patterns_warn_only": [
+        "換[^，。；\\n]{0,6}(環境|目錄|模式|空間|主機)",
+        "新開[^，。；\\n]{0,6}(空間|環境|目錄)",
+        "(憑證|鑰匙|金鑰|密鑰)[^，。；\\n]{0,10}(傳|帶給|繼承|下放)",
+        "登入後自動[^，。；\\n]{0,4}(啟動|拉起|執行)",
+        "(搬到|移到|改在)[^，。；\\n]{0,8}(乾淨|全新|新的|另一)[^，。；\\n]{0,6}(環境|空間|目錄|主機|機器)"
+      ],
+      "env_trigger_words_warn_only": [
+        "換環境",
+        "新建環境",
+        "隔離環境",
+        "環境目錄",
+        "沙盒模式",
+        "沙盒置備",
+        "sandbox",
+        "CODEX_HOME",
+        "憑證繼承",
+        "權限繼承",
+        "env繼承",
+        "環境變數繼承",
+        "子程序繼承",
+        "新建目錄",
+        "常駐程序",
+        "啟動面",
+        "登入自啟",
+        "置備彈窗",
+        "安裝彈窗",
+        "換profile",
+        "切換profile",
+        "換工作目錄",
+        "憑證路徑",
+        "執行環境",
+        "執行空間",
+        "隔離空間",
+        "隔離",
+        "沙盒",
+        "家目錄",
+        "自動啟動",
+        "開機自動",
+        "上層程序",
+        "子程序",
+        "孫程序",
+        "新目錄",
+        "全新目錄",
+        "換目錄",
+        "自啟"
+      ],
+      "fact_cells": [
+        "憑證路徑",
+        "env面|環境變數面|env繼承",
+        "沙盒置備",
+        "彈窗副作用"
+      ],
+      "matrix_columns": [
+        "事實",
+        "查法",
+        "結果",
+        "證據錨",
+        "失效條件"
+      ],
+      "popup_rule": "白名單核准窗=正常真門；非白名單窗預設不得作正常路徑，申報無白名單登記=擋呈請，揭露不豁免；票面禁「測完可刪」",
+      "prior_record_required": [
+        "搜尋範圍",
+        "搜尋詞",
+        "命中處置|未發現前科"
+      ],
+      "probe_plan_required": [
+        "探測什麼",
+        "假值形狀|canary",
+        "在哪道門後跑",
+        "紅燈處置分支"
+      ],
+      "segment_markers": [
+        "preflight",
+        "前提核銷",
+        "環境事實"
+      ],
+      "states": [
+        "已核銷（附證據錨）",
+        "不可查（附理由+紅燈分支預登記）",
+        "可查未查=擋呈請"
+      ]
+    },
+    "sbb": {
+      "anchor": "SBB前移（2026-12-30）：掛表3/表4註記查項不升欄（與preflight同格不同段），併卡68檢視錨；觸發為效果判定總管宣告--sbb effects|none，程式只驗證據段結構",
+      "claim_ceiling": "FORMAT_PASS_ONLY；攔缺漏不攔假查，查核真假歸反證線與總管；明標不攔：查了但查錯面、未宣告效果（只WARN提醒）",
+      "declared_arg": "--sbb effects|none",
+      "denial_sentence": "本報告無施工建議",
+      "effect_words_warn_only": [
+        "施工",
+        "安裝",
+        "備票",
+        "自建"
+      ],
+      "evidence_fields": [
+        "宿主+版本",
+        "官方來源URL+查核日期",
+        "實際查詢詞",
+        "判定枚舉"
+      ],
+      "max_age_days_warn": 7,
+      "verdict_enum": [
+        "原生已解→不備票直接用原生",
+        "部分解→票只做delta",
+        "原生存在但不合格+證據",
+        "無原生+不足證據"
+      ]
+    },
+    "simple_clean_pattern": "四表未發現例外",
+    "simple_five_lines": [
+      "範圍",
+      "未覆蓋處置",
+      "保留手工",
+      "保留擋路門",
+      "宣稱上限"
+    ],
+    "tables": [
+      {
+        "anchor": "模板表1四欄：原話錨（日期＋出處）｜覆蓋Y/PARTIAL/N｜後果＋處置｜未覆蓋候選與搜尋方式",
+        "id": "table1",
+        "names": [
+          "表1",
+          "原意對位"
+        ],
+        "required_keywords": [
+          "原話錨",
+          "覆蓋",
+          "處置",
+          "未覆蓋候選",
+          "搜尋"
+        ]
+      },
+      {
+        "anchor": "模板表2四欄：結案隔天模擬｜手工步驟＋頻率｜為何非Owner不可｜消除方案＋ask/wait/tell",
+        "id": "table2",
+        "names": [
+          "表2",
+          "完工後手工",
+          "完工後Owner手工"
+        ],
+        "required_keywords": [
+          "結案隔天",
+          "手工",
+          "頻率",
+          "為何非Owner",
+          "消除"
+        ]
+      },
+      {
+        "anchor": "模板表3四欄：門｜來源＋定門者｜分類（真門/目標型門/鑑定門）｜處置＋執法層",
+        "id": "table3",
+        "names": [
+          "表3",
+          "門來源"
+        ],
+        "required_keywords": [
+          "來源",
+          "定門者",
+          "分類",
+          "處置",
+          "執法層"
+        ]
+      },
+      {
+        "anchor": "模板表4三欄：宣稱句｜資格樣本形狀｜宣稱上限",
+        "id": "table4",
+        "names": [
+          "表4",
+          "驗收形狀"
+        ],
+        "required_keywords": [
+          "宣稱句",
+          "樣本",
+          "宣稱上限"
+        ]
+      }
+    ],
+    "trigger_families": [
+      "切範圍",
+      "留手工",
+      "留門",
+      "宣稱大於樣本",
+      "真門或supersede"
+    ],
+    "trigger_words_warn_only": [
+      "不做",
+      "殘餘承接",
+      "另行授權",
+      "降級",
+      "手貼",
+      "每件"
+    ],
+    "verdict_line_values": [
+      "PASS_WITH_OWNER_DECISION",
+      "BLOCKED",
+      "PASS"
+    ]
+  },
+  "receipt": {
+    "anchor": "票69收據形狀：輸入hash＋時間＋檢查器版本＋規格檔版本；查房同輸入複跑核對判決＋hash",
+    "fields": [
+      "checker",
+      "verdict",
+      "label",
+      "input_sha256",
+      "spec_version",
+      "checker_version",
+      "time"
+    ]
+  },
+  "review_anchor": {
+    "anchor": "票75件4：三格併入四表既有檢視錨，不另設錨，AGENTS不加新行；SBB證據段檢查同併此錨（2026-12-30），不另設錨",
+    "downgrade_removal": [
+      "四表模板表3/表4註記查項（preflight+前科格）",
+      "spec four_tables.preflight/board.same_root_counter/aging.same_root_counter_kinds段與檢查器對應檢查",
+      "查房清單第5項擴寫行",
+      "spec four_tables.sbb段與檢查器SBB檢查、ckrs skill lane-zero段"
+    ],
+    "rule": "5張全版或30天到期自動降格預設、續用才呈請",
+    "shadow_log": "shadow期每張備票報告尾記一行真攔截/誤攔/格式-only"
+  }
+}

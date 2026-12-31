@@ -1,8 +1,8 @@
 # SkillSpector Security Report
 
 **Skill:** muse\-fde\-distill  
-**Source:** `/home/hatch/workspace/custom-skills/muse-fde-distill`  
-**Input origin:** `/home/hatch/workspace/custom-skills/muse-fde-distill`  
+**Source:** `~/workspace/custom-skills/muse-fde-distill`  
+**Input origin:** `~/workspace/custom-skills/muse-fde-distill`  
 **Input type:** directory  
 **Scanned:** 2026-12-31 17:53:46 UTC  
 

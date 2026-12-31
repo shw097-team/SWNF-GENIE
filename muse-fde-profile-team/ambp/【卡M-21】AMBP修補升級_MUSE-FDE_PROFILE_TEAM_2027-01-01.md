@@ -1,6 +1,6 @@
 # 【卡M-21】AMBP 修補升級版：MUSE-FDE PROFILE TEAM（純研究）
 
-日期：2027-01-01（Asia/Taipei）。研究抬頭：純研究（AMBP 修補升級）。研究報告承繼者：《Muse FGA設計師》（chat 1b18df8a-caa6-4e14-ad1e-3786326e16f6）。指紋：卡M-21-20270101-v1，supersede 卡M-18-20270101-v1（墓碑見 §10）。
+日期：2027-01-01（（Owner 時區））。研究抬頭：純研究（AMBP 修補升級）。研究報告承繼者：《Muse FGA設計師》（chat <uuid>）。指紋：卡M-21-20270101-v1，supersede 卡M-18-20270101-v1（墓碑見 §10）。
 Owner 原令（2027-01-01 01:37）：「你再開新房，用AES全棧全內鏈+完整工具鏈，整合M-16 & M-17研究內容，整合M-20提出的問題和建議，先對「MUSE-FDE PROFILE TEAM」的AMBP，進行完整修補、升級。」Owner 01:34 更正：容錯非防錯，單項不過只退該項、不全盤阻斷。
 出口：本 AMBP 修補升級版交承繼者、本房加封存尾號封存，不走呈請、不掛選項、不施工、不改常設。施工另走備票→呈請 accept→施工房。
 宣稱上限：已授權、狗食中、待探測（證據等級：原件逐件核銷＋三線查核＋卡M-20 實跑複跑收據承接；場景：有人陪跑純研究、同模型分席 bounded、真票狗食未跑）。AES 宿主已知缺陷照帳：doctor OPERATIONAL_WITH_KNOWN_AES_DEFECT、TEST_ENV_ONLY，不捏造 trust anchor。

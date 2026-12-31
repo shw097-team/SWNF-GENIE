@@ -1,6 +1,6 @@
 # 【卡M-16】MUSE-FDE PROFILE TEAM 九維鑑定（純研究）
 
-日期：2027-01-01（Asia/Taipei）。研究抬頭：純研究。研究報告承繼者：《Muse FGA設計師》（chat 1b18df8a-caa6-4e14-ad1e-3786326e16f6）。指紋：卡M-16-20270101-v1。
+日期：2027-01-01（（Owner 時區））。研究抬頭：純研究。研究報告承繼者：《Muse FGA設計師》（chat <uuid>）。指紋：卡M-16-20270101-v1。
 Owner 原令（2027-01-01 00:48）：開房用 AES-CKRS＋SBB＋完整工具鏈，以 MUSE-FDE PROFILE TEAM 為主研究角度，整合本房／重生前房對話、過去研究、今日工程錯誤／事件／痛點、全部相關資料、外界方法論／技術／工具套件，網路搜索 2026-11-01 後最新資料，客觀中立高信心度裁決，完整報告。本報告不走呈請、不施工、不改 AGENTS.md／MEMORY.md 常設。
 宣稱上限：已授權、狗食中、待探測（證據等級：落盤原件逐件核銷＋三線查核＋2026-11-01 後外部資料；場景：有人陪跑研究）。
 SBB原生查核：宿主=Muse Spark 1.3（Meta personal agent，~/docs/ 官方文件本機實讀）；官方來源=https://muse.ai（查核日期 2026-12-31）；查詢詞="Palantir Echo Delta FDE / Anthropic FDE playbook December 2026 / gstack / Matt Pocock skills / FDEOps / rpraharaj / pm-skills / Spec Kit / OpenSpec / Promptfoo / SkillSpector / Agent Skills standard / AGENTS.md context file research November December 2026"；判定=部分解→票只做delta
@@ -23,7 +23,7 @@ MUSE-FDE PROFILE TEAM 成立，形狀定版如下：它是 Muse 內部的一套 
 
 ## 九維定版
 
-維1 用戶現況：Owner Owner、Asia/Taipei、無工程背景、白話先行。領域 FDE 房、★特助主管、呈請匣、核准代按匣、工票執行追蹤、檢查器 shadow 已狗食運轉。AGENTS.md 73 行、34,763 bytes 全量常駐注入，實規 55 條加模板 3 條加新增 1 條，執法以文字紀律為主。分母時效不足：卡126 分母為下午快照、當晚多次翻動，live 核銷未跑，現況欄標快照日期與 stale 警告。
+維1 用戶現況：Owner Owner、（Owner 時區）、無工程背景、白話先行。領域 FDE 房、★特助主管、呈請匣、核准代按匣、工票執行追蹤、檢查器 shadow 已狗食運轉。AGENTS.md 73 行、34,763 bytes 全量常駐注入，實規 55 條加模板 3 條加新增 1 條，執法以文字紀律為主。分母時效不足：卡126 分母為下午快照、當晚多次翻動，live 核銷未跑，現況欄標快照日期與 stale 警告。
 
 維2 原始意圖：零裁決（2026-12-26）→ GENIE 一入口自動分工、房間耗材、連續性系統負責 → 輕量私用／最快狗食 → 不可信任 Muse 規劃、外部施工過 Codex 把關、Muse 內部事項內部搞定 → 巡房抓漏痛點 → 把 Muse 做成專業等級 FDE → 本晚定界（Muse 內部專用、NATIVE FIRST 更正版、輕量四問）。原意散在多日無單一正本，定版動作＝原意一頁正本，explicit 與 inferred 分欄凍結，inferred 永不回填成原意。
 
