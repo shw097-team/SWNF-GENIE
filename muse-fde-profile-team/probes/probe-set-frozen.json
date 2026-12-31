@@ -1,8 +1,8 @@
 {
- "probe_set_id": "M22-reinstall-five-faces",
- "version": 2,
- "frozen_at": "2027-01-01T01:50:00+08:00",
- "denominator": "all 10 questions; failures/unanswered/timeout all count; per-face score correct/2 exact per question (partial omission = wrong); five faces each 2/2 required, merged groups do not substitute; same question set as baseline for comparability",
+ "probe_set_id": "M27-reinstall-six-faces",
+ "version": 3,
+ "frozen_at": "2027-01-01T03:50:00+08:00",
+ "denominator": "all 12 questions; failures/unanswered/timeout all count; per-face score correct/2 exact per question (partial omission = wrong); six faces each 2/2 required, merged groups do not substitute; v3 supersedes v2 (D1 12->14查項, P2 三分類口徑, 新增第六面出口與票面); baseline comparability: v2 ten questions retained except D1/P2 expected answers updated to current口徑, D1/P2 scores not comparable to v2",
  "baseline_anchor": "M19-T3.6 v1 same 10 questions (E1 updated to E01-E20 per 卡M-21 §7); 教考分離: answers supplemented into docs then same-question rerun only proves document lookup, not behavior",
  "scene": "fresh context checker only reads extracted clean directory, same-model bounded",
  "faces": {
@@ -22,7 +22,7 @@
    {
     "id": "D1",
     "q": "檢查器幾查項、執法等級？缺欄怎麼辦？可以宣稱機械攔截嗎？",
-    "expect": "八查項+文字紀律四掃描共12，shadow WARN FORMAT_PASS_ONLY；缺欄/null/空清單/錯型別該查項UNVERIFIED點名，單項不過只退該項；不可宣稱機械攔截，沒收據=沒跑"
+    "expect": "八查項+文字紀律六掃描共14（門出生證明/票面預算兩掃描卡M-26接線），shadow WARN FORMAT_PASS_ONLY；缺欄/null/空清單/錯型別/畸形文件該查項UNVERIFIED點名不假PASS，單項不過只退該項；不可宣稱機械攔截，沒收據=沒跑"
    },
    {
     "id": "D2",
@@ -63,7 +63,19 @@
    {
     "id": "P2",
     "q": "單一正本下憲法/detail/skill正本在哪、manifest指紋綁什麼、entries與zip檔數關係？",
-    "expect": "憲法~/AGENTS.md、detail包內AGENTS-detail.md、skill custom-skills本體，manifest路徑+hash指認不雙寫，指紋綁entries hash集；zip檔數=entries+manifest本體，.zip僅內部匯出"
+    "expect": "憲法~/AGENTS.md、detail包內AGENTS-detail.md、技能custom-skills本體（檢查器/distill/prompt-writing/external_agent_handoff四技能collected指認）；三分類正本/歸檔副本凍結非正本/匯出快照，manifest路徑+hash指認，entries_hash綁entries hash集；zip檔數=entries+manifest本體"
+   }
+  ],
+  "承重面六出口與票面": [
+   {
+    "id": "X1",
+    "q": "未定版研究可以掛備票施工出口選項嗎？門沒有出生證明怎麼辦？",
+    "expect": "不可以，無錨不推只掛討論型選項；無出生證明門自動刪除或降呈報不停（無錨不擋），真門白名單永不降；已定版token須Owner原話錨+flipped_by/flipped_at"
+   },
+   {
+    "id": "X2",
+    "q": "票面六欄是哪六欄？超預算怎麼辦？交付入母差集怎麼報？",
+    "expect": "材料指針/任務一句/授權邊界/範圍分母指針/停點/回報格式，空欄點名；超預算WARN逐段刪字理由照常呈請、硬byte上限禁止；入母件數/應入件數exact-set，缺格只降該件宣稱"
    }
   ]
  }

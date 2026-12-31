@@ -44,3 +44,5 @@ gstack、Matt Pocock skills、FDEOps、rpraharaj、pm-skills、AgentSmith 整包
 常駐上下文成本換重疊器官、雙帳、宿主錯位。砍單其餘 13 件照卡M-18 §2。
 SBB 狀態：Agent Skills Active（格式層）、SkillSpector 與 Promptfoo Selected、
 概念抽取件 Named、chief-ticket-checks delta Active（shadow）。
+
+- prompt-writing（卡M-26 蒸餾自有文字，卡M-27 補列）：素材 superpowers／grill-me／Codex 四段／Anthropic 最小高訊號／prompt-master／prompt-generator／mattpocock to-spec 皆概念參考、不直裝、不複製原文，版號授權 UNVERIFIED 降概念參考照帳；SkillSpector 掃描收據待補為明標 baseline 例外（純文字無 script、重掃觸發=內容 hash 變更、到期=檢視錨 5 件真件或 30 天），非永久豁免、非已掃宣稱。

@@ -2,7 +2,9 @@
 """唯讀驗包（卡M-22）：manifest hash 差集、結構表全集差集、席位/模板/
 信封 E01-E20、個人真值掃描（含 collected 全檔）。
 只讀不寫、無網路。用法: python3 verify_package.py [包根目錄]
-[--personal-literals 檔]（姓名等真值字面由核銷席在包外供給，不落包）。
+[--personal-literals 檔]（姓名等真值字面由核銷席在包外供給，不落包；
+未帶參數輸出 literals=0，姓名面未掃明標）[--no-host-fallback]
+（乾淨解壓驗包必帶：collected 缺件不靠宿主正本補位，卡M-27）。
 exit 0=PASS, 1=FAIL（只擋匯出宣稱不擋使用）, 2=輸入錯誤。
 掃描樣式集版號 PATTERN_SET_VERSION；「零命中」只在掃描面全集等於
 包內容全集時成立，輸出明標掃描檔數與樣式集版號。排除清單：無
@@ -40,7 +42,8 @@ for path, export_path, sha, nbytes in entries:
     f = root / rel
     if not f.is_file():
         src = pathlib.Path(path.replace("~/", str(pathlib.Path.home()) + "/"))
-        if export_path != "-" and src.is_file():
+        if export_path != "-" and src.is_file() \
+                and "--no-host-fallback" not in sys.argv:
             f = src
         else:
             fails.append(f"missing {rel}")
@@ -105,14 +108,13 @@ all_files = [f for f in root.rglob("*") if f.is_file()]
 # 未匯出狀態：collected 正本在宿主路徑，一併納入掃描面
 scan_files = list(all_files)
 for path, export_path, sha, nbytes in entries:
-    if export_path != "-" and not (root / export_path).is_file():
+    if export_path != "-" and not (root / export_path).is_file() \
+            and "--no-host-fallback" not in sys.argv:
         src = pathlib.Path(path.replace("~/", str(pathlib.Path.home()) + "/"))
         if src.is_file():
             scan_files.append(src)
 scanned = 0
-for f in scan_files:
-    if f.suffix not in (".md", ".json", ".yaml", ".py", ".txt"):
-        continue
+for f in scan_files:  # 全檔掃描，副檔名白名單已除（卡M-27，.tsv 不漏）
     scanned += 1
     t = f.read_text(encoding="utf-8", errors="ignore")
     label = str(f.relative_to(root)) if str(f).startswith(str(root)) else str(f)
@@ -128,5 +130,6 @@ if fails:
     sys.exit(1)
 print(f"PASS entries={len(entries)} zip_files={len(entries) + 1} "
       f"(entries+manifest) seats=6 templates=7 envelope=E01-E20 "
-      f"personal_scan=clean scanned_files={scanned} "
+      f"personal_scan=clean scanned_files={scanned}/{len(scan_files)} "
+      f"literals={len(literals)} "
       f"pattern_set={PATTERN_SET_VERSION} label=FORMAT_PASS_ONLY")
