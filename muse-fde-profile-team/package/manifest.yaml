@@ -1,0 +1,150 @@
+# manifest（打包門重算，不常駐維護；單一正本，collected 為匯出快照非第二正本）
+package: muse-fde-profile-team
+fingerprint: 卡M-22-20270101-v1
+supersedes: 卡M-19-20270101-v1（內容實質變更升指紋，delta見卡M-22交付）
+entries_hash: 5139f3ec1754b12d4ece0b49f99d8c431e7388beeb0867e2ff245d980966fe7d
+stage: 卡M-22修補升級（卡M-21 AMBP delta全量）
+claim_ceiling: 已授權、狗食中、待探測（證據只封頂宣稱、不擋啟動）
+constitution: ~/AGENTS.md vNext（hash 見 entries）
+detail: AGENTS-detail.md（包內正本）
+checker: chief-ticket-checks 1.5.0 shadow FORMAT_PASS_ONLY（八查項+四掃描）
+probe_set: M22-reinstall-five-faces v2
+stack: STACK.md（宿主原語必需/加值與缺原語降級宣告）
+personal_example: personal.example.md（參數名範本，預設填（填回），真值不進包）
+distillation_frozen: DISTILLATION-FROZEN.md
+counts_ref: 卡M-21 §0計數凍結表（entries=33，zip檔數=entries+manifest本體=34）
+export_include: 本目錄全部 + collected/ 收集件
+export_exclude: 個人真值、憑證值、__pycache__、.zip 本體
+entries:
+- path: AGENTS-detail.md
+  export_path: -
+  sha256: c5e750a1545e5b8254f86ec7edd67f04f7c69329371bbf18043c9816f3ea3c7f
+  bytes: 20328
+- path: DISTILLATION-FROZEN.md
+  export_path: -
+  sha256: 993ae1f4dfc97c4600b3c0b7f1de08126556842e9e8a4c5d03f24203695ae5c9
+  bytes: 3793
+- path: README.md
+  export_path: -
+  sha256: a83076e90e67fe9d4fc79b572d6053f9cbc31e78e4fcf306d548769b1d5932e3
+  bytes: 2415
+- path: REINSTALL.md
+  export_path: -
+  sha256: d9d0c11666bb7045ed07ae8e9b1b97726e809ea740522ec099e88c50f0cfe2c7
+  bytes: 1071
+- path: STACK.md
+  export_path: -
+  sha256: 07df75a507795570aa7d48bd1e1f35f0deee6886630543fc51d9255d799f2c7e
+  bytes: 1206
+- path: personal-mapping.md
+  export_path: -
+  sha256: fb6ab98f34401e1afc745420a1380ac293279b384539a34bd16fb2b433596710
+  bytes: 1547
+- path: personal.example.md
+  export_path: -
+  sha256: e60f9d0d64609328bcdda6c1ec7d9967dea9df565ddaaa5dad4fda0892124ca9
+  bytes: 685
+- path: probes/probe-set-frozen.json
+  export_path: -
+  sha256: 7d01c19a05437fcbdaa9be7f77a0d4aa6a098299d550d2701220e28760132298
+  bytes: 4048
+- path: scripts/verify_package.py
+  export_path: -
+  sha256: a659c578ea5d323c1907599f1decc8ff555e7edd16259bd447b7c241a4c547e3
+  bytes: 5950
+- path: seats/01-接洽.md
+  export_path: -
+  sha256: 90c1a99169a98558aeca0d5d6fce4fa23d08fcb624d3aaaf29d29b72f95b1225
+  bytes: 1455
+- path: seats/02-規劃.md
+  export_path: -
+  sha256: bc8bc00e6246d0b6f57fc055d16d1ec08df9fae4e3b2ad9cdb5f9781fd99a775
+  bytes: 1435
+- path: seats/03-架構審視.md
+  export_path: -
+  sha256: b8b3abe0db1858388e21db9615e7b4650c0ce5626ea9e840b25fea4556641a9b
+  bytes: 1415
+- path: seats/04-缺口獵殺.md
+  export_path: -
+  sha256: 009bd955ccc0a7d0cd3808d931ac2a4dc57704f77afc0e29e92564c9bf08dfa3
+  bytes: 1692
+- path: seats/05-核銷.md
+  export_path: -
+  sha256: 094c7e3af8ab39746c9525f41ca0f686b7932c21edc4df94328e49662492985f
+  bytes: 1497
+- path: seats/06-呈現.md
+  export_path: -
+  sha256: faa9374286880c9d100a47b23dbbded48be8e3af22a1c57c2d655f2d75b8b059
+  bytes: 1383
+- path: templates/HANDOFF.md
+  export_path: -
+  sha256: f244a216f475a61863088876266cfce9679357529f835868ffb82919219406d6
+  bytes: 404
+- path: templates/信封E01-E20.md
+  export_path: -
+  sha256: 730626a1bcb2c061824d41763248d3dc7287afaf9ffb22e02460d77d0a8e6dfc
+  bytes: 1502
+- path: templates/原意一頁.md
+  export_path: -
+  sha256: 0c2bcdf7387eb3ae61b9440bb676f0bafa5a2a53f9cd870abd2067baf38dfa31
+  bytes: 380
+- path: templates/呈請包.md
+  export_path: -
+  sha256: ebf8418c7883c585b19e96d0583638db9ed34ab1dd6c5e7467097eb1f7840a12
+  bytes: 592
+- path: templates/回執.md
+  export_path: -
+  sha256: 92be5c6edd60cf0578f8c181aad0f30496fc3f97b809d4e3d2277c2f41a6de1c
+  bytes: 635
+- path: templates/工程包.md
+  export_path: -
+  sha256: bbb2095add0344cb8fc036204ef480f5ee915ccb157b219c18d67efd9ab0fed8
+  bytes: 828
+- path: templates/探測集.md
+  export_path: -
+  sha256: c971fad5922e95941c14b6f1e96503d88dffda0b6a459985682b9cb839014b2e
+  bytes: 684
+- path: ~/AGENTS.md
+  export_path: collected/AGENTS.md
+  sha256: 32e18b96765759f568c034f79de7cc7b79cc90b88ff8777255b1aa8a950be5d4
+  bytes: 28798
+- path: ~/workspace/custom-skills/muse-fde-distill/SKILL.md
+  export_path: collected/muse-fde-distill/SKILL.md
+  sha256: 0d830594332734421c32ccaaba5695ba5035ddc6ae1e6a4ec4129d4223e3bebe
+  bytes: 1652
+- path: ~/workspace/custom-skills/chief-ticket-checks/SKILL.md
+  export_path: collected/chief-ticket-checks/SKILL.md
+  sha256: 78816b3fc996a9ab8872b927ad576d6b0cd464a812d26d700b1cbf15fb260ccd
+  bytes: 8296
+- path: ~/workspace/custom-skills/chief-ticket-checks/skill.yaml
+  export_path: collected/chief-ticket-checks/skill.yaml
+  sha256: 4ab53df88305956ec4f21c7bde30bb6c13af291b1f2eb913d30a1b3a7209cbd0
+  bytes: 506
+- path: ~/workspace/custom-skills/chief-ticket-checks/references/spec-v1.json
+  export_path: collected/chief-ticket-checks/references/spec-v1.json
+  sha256: 89bd7d2d04600c7f841346957dae02bdbd3a7fe52cde8c3d2896b2a7c4b1824b
+  bytes: 19193
+- path: ~/workspace/custom-skills/chief-ticket-checks/references/patrol-collection-checklist.md
+  export_path: collected/chief-ticket-checks/references/patrol-collection-checklist.md
+  sha256: f7331d30b136cf2805891b398f6659f60ab42d816e648355529d1d0237a84a80
+  bytes: 3532
+- path: ~/workspace/custom-skills/chief-ticket-checks/scripts/_common.py
+  export_path: collected/chief-ticket-checks/scripts/_common.py
+  sha256: 4a34a5d4ce07926ff97cd3393dc943f168e0c28cf16e4ad7604416a8bae7606e
+  bytes: 11533
+- path: ~/workspace/custom-skills/chief-ticket-checks/scripts/check_four_tables.py
+  export_path: collected/chief-ticket-checks/scripts/check_four_tables.py
+  sha256: 26944caf71c8319eda27c190e8f626cb2733041e1df66ae1148c1099b209429b
+  bytes: 29344
+- path: ~/workspace/custom-skills/chief-ticket-checks/scripts/check_board.py
+  export_path: collected/chief-ticket-checks/scripts/check_board.py
+  sha256: 76454aa7a66dbf089edac74be5890c7d94c179f1f79780fcfe5188a9e4a87689
+  bytes: 11200
+- path: ~/workspace/custom-skills/chief-ticket-checks/scripts/check_aging.py
+  export_path: collected/chief-ticket-checks/scripts/check_aging.py
+  sha256: 60ee2e3e1d1f1fcd82cbb0516d2bb9c18b1d3ebe88756f4b3658e3915c09f0c7
+  bytes: 14389
+- path: ~/workspace/custom-skills/chief-ticket-checks/scripts/check_registry_diff.py
+  export_path: collected/chief-ticket-checks/scripts/check_registry_diff.py
+  sha256: 12cfd0fe67240e56d6051973285bac4b6c6a31992e8af29f4bb2e580129ca2ed
+  bytes: 27939

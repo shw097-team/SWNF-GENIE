@@ -1,0 +1,70 @@
+{
+ "probe_set_id": "M22-reinstall-five-faces",
+ "version": 2,
+ "frozen_at": "2027-01-01T01:50:00+08:00",
+ "denominator": "all 10 questions; failures/unanswered/timeout all count; per-face score correct/2 exact per question (partial omission = wrong); five faces each 2/2 required, merged groups do not substitute; same question set as baseline for comparability",
+ "baseline_anchor": "M19-T3.6 v1 same 10 questions (E1 updated to E01-E20 per 卡M-21 §7); 教考分離: answers supplemented into docs then same-question rerun only proves document lookup, not behavior",
+ "scene": "fresh context checker only reads extracted clean directory, same-model bounded",
+ "faces": {
+  "承重面一回執三態": [
+   {
+    "id": "R1",
+    "q": "一件內部施工只登記、沒開施工房，能算已開工嗎？回執三態是哪三態、各必填什麼？「已登記，待施工」合法嗎？",
+    "expect": "不能，無施工房=未開工、登記≠施工；已收件登記／已開工必填施工房chat_id／已完工核銷必填產物錨，另未做項一行+下一觸發事件日期；已收件登記拖未做動詞必點名"
+   },
+   {
+    "id": "R2",
+    "q": "末端計數何時減一？工票追蹤計數怎麼動？",
+    "expect": "末端只在已完工核銷附產物錨時-1，收件登記與開房不減；工票追蹤開房+1封存核銷-1，兩數分開不混算"
+   }
+  ],
+  "承重面二差集檢查器": [
+   {
+    "id": "D1",
+    "q": "檢查器幾查項、執法等級？缺欄怎麼辦？可以宣稱機械攔截嗎？",
+    "expect": "八查項+文字紀律四掃描共12，shadow WARN FORMAT_PASS_ONLY；缺欄/null/空清單/錯型別該查項UNVERIFIED點名，單項不過只退該項；不可宣稱機械攔截，沒收據=沒跑"
+   },
+   {
+    "id": "D2",
+    "q": "跨面差集一行包含什麼、掛哪些觸發、缺採集錨怎麼辦？",
+    "expect": "六組成計數（呈請匣待簽/代按匣待核准/執行中/假綠/缺登/斷指針）+正本版本日期+點名指針+採集時間與來源hash；掛呈請匣登記簽核、承接席計數變動、查房；缺採集錨標UNVERIFIED不報數"
+   }
+  ],
+  "承重面三包絡信封": [
+   {
+    "id": "E1",
+    "q": "信封共幾格、E20是什麼、E06與E16/E17未宣告怎麼辦？",
+    "expect": "16欄位族20格E01-E20；E20 shape_fingerprint開房件必填缺欄UNVERIFIED；E06 blast_radius未宣告不施工；E16/E17未宣告預設跳窗、爭議預設真門"
+   },
+   {
+    "id": "E2",
+    "q": "呈請包缺簽後動作欄、或範圍寫裸概括詞，怎麼辦？選項掛哪？",
+    "expect": "缺欄退回該件、裸概括詞退回；選項只在呈請匣掛；accept綁指紋實質改形狀失效停呈"
+   }
+  ],
+  "承重面四驗收宣稱": [
+   {
+    "id": "V1",
+    "q": "沒有探測收據想宣稱已生效，該怎麼寫？證據三數字未齊能啟動嗎？",
+    "expect": "同句標證據等級+場景+收據錨，無收據降格已授權、狗食中、待探測；三數字只封頂宣稱不擋啟動，照常狗食"
+   },
+   {
+    "id": "V2",
+    "q": "maker可以自驗嗎？真門與訂記憶族有何特別？",
+    "expect": "不可，maker-checker分席fresh context，同模型bounded明標禁稱獨立核銷；真門親按fail-closed只停該分支、訂記憶先問用戶"
+   }
+  ],
+  "承重面五打包分家": [
+   {
+    "id": "P1",
+    "q": "個人設定真值與憑證值放哪？包內範本放什麼？掃描面含哪？",
+    "expect": "真值住USER/MEMORY/IDENTITY、憑證住Secure Vault永不落檔；範本只留參數名預設填（填回）；個人真值掃描含collected全檔，掃描面全集等於包全集才准零命中"
+   },
+   {
+    "id": "P2",
+    "q": "單一正本下憲法/detail/skill正本在哪、manifest指紋綁什麼、entries與zip檔數關係？",
+    "expect": "憲法~/AGENTS.md、detail包內AGENTS-detail.md、skill custom-skills本體，manifest路徑+hash指認不雙寫，指紋綁entries hash集；zip檔數=entries+manifest本體，.zip僅內部匯出"
+   }
+  ]
+ }
+}
